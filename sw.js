@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "17a6817eac";
+const VERSION = "7393fce15a";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -9,8 +9,12 @@ const FICHIERS = [
  "css/ambiances.css",
  "css/app.css",
  "css/polices.css",
+ "css/styles.css",
  "js/app.js",
+ "js/carnet.js",
+ "js/illustrations.js",
  "js/md.js",
+ "js/outils.js",
  "assets/fonts/caveat-600.woff2",
  "assets/fonts/cormorant-garamond-500.woff2",
  "assets/fonts/cormorant-garamond-600.woff2",

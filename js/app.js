@@ -7,9 +7,9 @@
   // ───────────── Stockage local (tout reste dans le téléphone) ─────────────
   const CLE = "encyclopedie.v1";
   const DEFAUT = {
-    reglages: { ambiance: "livre", mode: "auto", taille: 100, niveau: "chef", couverts: null },
+    reglages: { style: "livre", ambiance: "livre", mode: "auto", taille: 100, niveau: "chef", couverts: null, animations: true },
     favoris: [], historique: [], notes: {}, prix: {}, cases: {},
-    signalements: [], minuteurs: [], versionVue: null,
+    signalements: [], minuteurs: [], versionVue: null, courses: [], menus: [],
   };
   let S = charger();
   function charger() {
@@ -199,6 +199,8 @@
     const r = S.reglages;
     const h = document.documentElement;
     h.dataset.theme = r.ambiance;
+    h.dataset.style = r.style;
+    h.dataset.anim = r.animations ? "oui" : "non";
     h.dataset.mode = r.mode === "auto" ? (matchMedia("(prefers-color-scheme: dark)").matches ? "sombre" : "clair") : r.mode;
     h.dataset.niveau = r.niveau;
     h.style.fontSize = r.taille + "%";
@@ -211,7 +213,7 @@
   function titre(t) { $("#titre-page").textContent = t; document.title = t === "L'Encyclopédie" ? t : t + " — L'Encyclopédie"; }
   function onglet(nom) { $$(".barre-bas a").forEach((a) => a.classList.toggle("actif", a.dataset.onglet === nom)); }
   $("#btn-retour").onclick = () => (history.length > 1 ? history.back() : (location.hash = "#/"));
-  $("#btn-chercher").onclick = () => (location.hash = "#/recherche");
+  $("#btn-reglages").onclick = () => (location.hash = "#/reglages");
 
   async function route() {
     fermerCote();
@@ -226,14 +228,16 @@
       else if (vue === "fiche") await vueFiche(id);
       else if (vue === "recherche") await vueRecherche(new URLSearchParams(qs || "").get("q") || "");
       else if (vue === "favoris") await vueFavoris();
-      else if (vue === "carnet") vueCarnet();
+      else if (vue === "carnet" && !ENC.routes.carnet) vueCarnet();
       else if (vue === "reglages") await vueReglages();
+      else if (ENC.routes[vue]) await ENC.routes[vue](id, qs);
       else await vueAccueil();
     } catch (e) {
       console.error(e);
       principal.innerHTML = `<div class="vide"><p>Cette page n'est pas disponible.</p><p><a href="#/">Retour à l'accueil</a></p></div>`;
     }
     window.scrollTo(0, 0);
+    principal.classList.remove("entre"); void principal.offsetWidth; principal.classList.add("entre");
   }
   window.addEventListener("hashchange", route);
 
@@ -263,6 +267,7 @@
   // ───────────── Morceaux d'interface ─────────────
   function carteFiche(f) {
     return `<a class="carte-fiche" href="#/fiche/${f.id}">
+      <span class="cf-illu">${ILLU.type(f.type)}</span>
       <span class="cf-type">${TYPES[f.type] || ""}</span>
       <span class="cf-titre">${esc(f.titre)}</span>
       ${f.resume ? `<span class="cf-resume">${esc(f.resume)}</span>` : ""}
@@ -275,6 +280,7 @@
   }
 
   // ───────────── Accueil ─────────────
+  // Une seule structure ; chaque style (livre, magazine, carnet) la met en page à sa façon.
   async function vueAccueil() {
     titre("L'Encyclopédie"); onglet("accueil");
     const [som, idx] = await Promise.all([sommaire(), index()]);
@@ -283,25 +289,35 @@
     const jour = idx.length ? idx[Math.floor(Date.now() / 864e5) % idx.length] : null;
     const saison = saisonActuelle();
     const deSaison = idx.filter((f) => (f.saisons || []).includes(saison)).slice(0, 6);
+    const mois = new Date().toLocaleDateString("fr-FR", { month: "long" });
     principal.innerHTML = `
       <section class="accueil-tete">
+        <div class="gravure">${ILLU.gravure()}</div>
         <p class="sur-titre">Manuel de cuisine</p>
         <h2 class="grand-titre">L'Encyclopédie</h2>
+        <div class="ornement">${ILLU.ornement()}</div>
+        <p class="accroche">${mois.charAt(0).toUpperCase() + mois.slice(1)} · ${SAISONS[saison]}</p>
         <form class="recherche-grande" id="form-recherche">
           <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
-          <input type="search" name="q" placeholder="Une recette, un produit, un geste…" autocomplete="off">
+          <input type="search" name="q" placeholder="Une recette, un produit, un geste…" autocomplete="off" aria-label="Rechercher">
         </form>
       </section>
+      ${jour ? `<section class="bloc bloc-jour"><h3 class="bloc-titre">Fiche du jour</h3>
+        <a class="carte-jour" href="#/fiche/${jour.id}">
+          <span class="lettrine" aria-hidden="true">${esc(jour.titre.replace(/^(L'|Le |La |Les )/, "").charAt(0))}</span>
+          <span class="cj-corps"><span class="cf-type">${TYPES[jour.type] || ""}${jour.niveau ? " · " + jour.niveau : ""}</span>
+          <span class="cf-titre">${esc(jour.titre)}</span>${jour.resume ? `<span class="cf-resume">${esc(jour.resume)}</span>` : ""}</span>
+          <span class="cj-illu">${ILLU.type(jour.type)}</span></a></section>` : ""}
       ${recents.length ? `<section class="bloc"><h3 class="bloc-titre">Reprendre la lecture</h3><div class="grille-fiches">${recents.map(carteFiche).join("")}</div></section>` : ""}
-      ${jour ? `<section class="bloc"><h3 class="bloc-titre">Fiche du jour</h3><div class="grille-fiches">${carteFiche(jour)}</div></section>` : ""}
-      <section class="bloc"><h3 class="bloc-titre">De saison · ${SAISONS[saison]}</h3>
-        ${deSaison.length ? `<div class="grille-fiches">${deSaison.map(carteFiche).join("")}</div>` : `<p class="discret">Les fiches de saison arriveront avec les chapitres de recettes.</p>`}
-      </section>
-      <section class="bloc"><h3 class="bloc-titre">Sommaire</h3>
-        <ol class="sommaire">${som.parties.map((p) => {
+      ${deSaison.length ? `<section class="bloc"><h3 class="bloc-titre">De saison · ${SAISONS[saison]}</h3><div class="grille-fiches">${deSaison.map(carteFiche).join("")}</div></section>` : ""}
+      <section class="bloc"><h3 class="bloc-titre">Table des matières</h3>
+        <ol class="sommaire">${som.parties.map((p, i) => {
           const n = p.chapitres.reduce((a, c) => a + c.fiches.length, 0);
-          return `<li><a href="#/partie/${p.id}"><span class="s-num">${p.numero}</span>
-            <span class="s-titre">${esc(p.titre)}</span><span class="s-nb">${n ? n + (n > 1 ? " fiches" : " fiche") : "à venir"}</span></a></li>`;
+          return `<li style="--c:${ILLU.couleur(p.numero)};--i:${i}"><a href="#/partie/${p.id}">
+            <span class="s-icone">${ILLU.partie(p.id)}</span>
+            <span class="s-num">${ILLU.romain(p.numero)}</span>
+            <span class="s-titre">${esc(p.titre)}</span><span class="s-points" aria-hidden="true"></span>
+            <span class="s-nb">${n ? n + (n > 1 ? " fiches" : " fiche") : p.chapitres.length + " ch."}</span></a></li>`;
         }).join("")}</ol>
       </section>`;
     $("#form-recherche").onsubmit = (e) => { e.preventDefault(); location.hash = "#/recherche?q=" + encodeURIComponent(e.target.q.value); };
@@ -314,8 +330,11 @@
     if (!p) throw new Error("partie");
     titre(p.titre); onglet("accueil");
     principal.innerHTML = `
-      <header class="partie-tete"><span class="sur-titre">Partie ${p.numero}</span><h2 class="grand-titre">${esc(p.titre)}</h2>
-      ${p.description ? `<p class="discret">${esc(p.description)}</p>` : ""}</header>
+      <header class="partie-tete" style="--c:${ILLU.couleur(p.numero)}">
+        <span class="pt-icone">${ILLU.partie(p.id)}</span>
+        <span class="sur-titre">Partie ${ILLU.romain(p.numero)}</span><h2 class="grand-titre">${esc(p.titre)}</h2>
+        <div class="ornement">${ILLU.ornement()}</div>
+        ${p.description ? `<p class="discret">${esc(p.description)}</p>` : ""}</header>
       ${p.chapitres.map((c) => {
         let corps;
         if (!c.fiches.length) corps = `<p class="discret">À venir</p>`;
@@ -344,36 +363,40 @@
     const fav = S.favoris.includes(f.id);
     const r = f.recette;
     const chips = [];
-    if (r && r.rendement) chips.push(`${nombre(r.rendement.valeur)} ${esc(r.rendement.unite)}`);
-    if (r && r.temps_actif) chips.push(`Actif ${duree(r.temps_actif)}`);
-    if (r && r.temps_total) chips.push(`Total ${duree(r.temps_total)}`);
     (f.saisons || []).forEach((s) => chips.push(SAISONS[s] || s));
+    const stats = [];
+    if (r && r.rendement) stats.push([nombre(r.rendement.valeur), esc(r.rendement.unite)]);
+    if (r && r.temps_total) stats.push([duree(r.temps_total).replace(" ", "\u00a0"), r.temps_actif ? "dont " + duree(r.temps_actif) + " actif" : "au total"]);
+    if (f.difficulte) stats.push([`<span class="toques">${[1, 2, 3].map((i) => `<i class="${i <= f.difficulte ? "on" : ""}"></i>`).join("")}</span>`, "difficulté"]);
     const meta = (META[f.type] || []).filter(([k]) => f[k]);
     const photos = "https://www.google.com/search?tbm=isch&q=" + encodeURIComponent(f.titre.replace(/^(L'|Le |La |Les )/, "") + (f.type === "chef" ? " chef cuisinier" : " cuisine"));
 
     el.innerHTML = `
-      <article class="fiche fiche-${f.type}">
+      <article class="fiche fiche-${f.type}" style="--c:${ILLU.couleur(f.partie ? f.partie.numero : 0)}">
         <header class="fiche-tete">
+          <div class="fiche-illu">${ILLU.type(f.type)}</div>
           <p class="sur-titre">${TYPES[f.type] || ""}${f.partie ? ` · <a href="#/partie/${f.partie.id}">${esc(f.chapitre.titre)}</a>` : ""}</p>
           <h2 class="grand-titre">${esc(f.titre)}</h2>
           ${f.nom_origine ? `<p class="nom-origine">${esc(f.nom_origine)}</p>` : ""}
           <div class="badges">
             ${f.niveau ? `<span class="badge badge-${f.niveau}">${f.niveau}</span>` : ""}
-            ${f.difficulte ? `<span class="toques" title="Difficulté ${f.difficulte} sur 3">${[1, 2, 3].map((i) => `<i class="${i <= f.difficulte ? "on" : ""}"></i>`).join("")}</span>` : ""}
             ${chips.map((c) => `<span class="chip">${c}</span>`).join("")}
           </div>
+          ${stats.length ? `<div class="stats">${stats.map(([v, l]) => `<div><b>${v}</b><span>${l}</span></div>`).join("")}</div>` : ""}
           ${f.allergenes && f.allergenes.length ? `<p class="allergenes"><span>Allergènes</span> ${f.allergenes.map((a) => `<b>${ALLERGENES[a] || a}</b>`).join("")}</p>` : ""}
           ${f.classement ? `<p class="classement">${esc(f.classement)}</p>` : ""}
           ${r && r.grammage ? `<p class="classement">Grammage : ${esc(r.grammage)}</p>` : ""}
           <div class="actions">
             <button class="btn ${fav ? "actif" : ""}" data-act="favori">${fav ? "★ Favori" : "☆ Favori"}</button>
-            ${r ? `<button class="btn" data-act="cuisine">Mode cuisine</button><button class="btn" data-act="ft">Fiche technique</button>` : ""}
+            ${r ? `<button class="btn btn-plein" data-act="cuisine">Mode cuisine</button><button class="btn" data-act="ft">Fiche technique</button>
+              <button class="btn" data-act="courses">Liste de courses</button><button class="btn" data-act="menu">Ajouter à un menu</button>` : ""}
             <a class="btn" href="${photos}" target="_blank" rel="noopener">Voir des photos</a>
             <button class="btn btn-discret" data-act="signaler">Signaler une erreur</button>
           </div>
         </header>
         ${meta.length ? `<dl class="meta">${meta.map(([k, l]) => `<div><dt>${l}</dt><dd>${f.type === "epice" && k === "nom_botanique" ? `<em>${esc(f[k])}</em>` : esc(f[k])}</dd></div>`).join("")}</dl>` : ""}
         ${f.intro ? `<div class="intro">${md(f.intro)}</div>` : ""}
+        ${f.partie ? "" : ""}
         ${r ? `<div class="recette" data-id="${f.id}"></div>` : ""}
         ${f.sections.map((s) => `<section class="sec ${s.classe ? "sec-" + s.classe : ""}">
           ${s.classe && SECTIONS[s.classe] && SECTIONS[s.classe] !== s.titre ? `<span class="sec-etiquette">${SECTIONS[s.classe]}</span>` : ""}
@@ -413,6 +436,12 @@
       rec.scrollIntoView({ behavior: "smooth" });
     } else if (act === "signaler") {
       signaler(f);
+    } else if (act === "courses" && ENC.ajouterCourses) {
+      const champ = $(".rendement", el);
+      const base = f.recette.rendement ? f.recette.rendement.valeur : 1;
+      ENC.ajouterCourses(f, champ ? (parseFloat(champ.value) || base) / base : 1);
+    } else if (act === "menu" && ENC.ajouterMenu) {
+      ENC.ajouterMenu(f);
     }
   }
 
@@ -450,15 +479,15 @@
             ${r.ingredients.map((g) => `<h4>${esc(g.groupe)}</h4><ul>${g.items.map((it) => {
               const k = it.id || it.nom;
               return `<li><label class="case"><input type="checkbox" data-ing="${esc(k)}" ${cases.i.includes(k) ? "checked" : ""}>
-                <span class="q">${quantite(it, facteur)}</span><span class="n">${esc(it.nom)}${it.note ? ` <small>(${esc(it.note)})</small>` : ""}</span></label></li>`;
+                <span class="q">${quantite(it, facteur)}</span><span class="n">${esc(it.nom)}${it.note ? ` <small>(${esc(it.note)})</small>` : ""}</span><span class="pts" aria-hidden="true"></span></label></li>`;
             }).join("")}</ul>`).join("")}
           </section>
           <section class="progression"><h3>Progression</h3>
-            ${r.phases.map((ph, pi) => `<h4><span class="ph-num">Phase ${pi + 1}</span> ${esc(ph.titre)}</h4><ol>${ph.etapes.map((e) => {
+            ${r.phases.map((ph, pi) => `<h4><span class="ph-num">Phase ${ILLU.romain(pi + 1)}</span> ${esc(ph.titre)}</h4><ol>${ph.etapes.map((e, ei) => {
               const k = n++;
               const texte = mdEnLigne(e).replace(/\[\[([a-z0-9-]+)\]\]/g, (m, id) => `<b class="qte">${parId[id] ? quantite(parId[id], facteur) : id}</b>`);
               const d = durees(e)[0];
-              return `<li class="${cases.e.includes(k) ? "fait" : ""}"><label class="case"><input type="checkbox" data-etape="${k}" ${cases.e.includes(k) ? "checked" : ""}><span>${texte}</span></label>
+              return `<li class="${cases.e.includes(k) ? "fait" : ""}"><span class="num" aria-hidden="true">${ei + 1}</span><label class="case"><input type="checkbox" data-etape="${k}" ${cases.e.includes(k) ? "checked" : ""}><span>${texte}</span></label>
                 ${d ? `<button class="minut" data-sec="${d.sec}" data-label="${esc(f.titre)} · ${esc(d.label)}">⏱ ${esc(d.label)}</button>` : ""}</li>`;
             }).join("")}</ol>`).join("")}
             <button class="btn-texte" data-vider>Décocher tout</button>
@@ -541,17 +570,20 @@
   async function vueRecherche(q) {
     titre("Recherche"); onglet("recherche");
     const idx = await index();
-    let filtreType = "";
+    let filtreType = "", filtreSaison = "", filtreNiveau = "";
     principal.innerHTML = `
       <form class="recherche-grande" id="form-r"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
         <input type="search" name="q" value="${esc(q)}" placeholder="Une recette, un produit, un ingrédient…" autocomplete="off"></form>
-      <div class="filtres">${["", ...new Set(idx.map((f) => f.type))].map((t) => `<button class="chip-btn ${t === "" ? "actif" : ""}" data-type="${t}">${t ? TYPES[t] : "Tout"}</button>`).join("")}</div>
+      <div class="filtres" data-f="type">${["", ...new Set(idx.map((f) => f.type))].map((t) => `<button class="chip-btn ${t === "" ? "actif" : ""}" data-v="${t}">${t ? TYPES[t] : "Tous types"}</button>`).join("")}</div>
+      <div class="filtres" data-f="saison">${["", ...ORDRE_SAISONS].map((t) => `<button class="chip-btn ${t === "" ? "actif" : ""}" data-v="${t}">${t ? SAISONS[t] : "Toutes saisons"}</button>`).join("")}</div>
+      <div class="filtres" data-f="niveau">${["", "CAP", "BP", "Chef"].map((t) => `<button class="chip-btn ${t === "" ? "actif" : ""}" data-v="${t}">${t || "Tous niveaux"}</button>`).join("")}</div>
       <div id="resultats"></div>`;
     const champ = $("#form-r input");
     function chercher() {
       const mots = normaliser(champ.value).split(" ").filter(Boolean);
       const notesDe = (id) => normaliser(S.notes[id] || "");
-      let res = idx.filter((f) => !filtreType || f.type === filtreType);
+      let res = idx.filter((f) => (!filtreType || f.type === filtreType)
+        && (!filtreSaison || (f.saisons || []).includes(filtreSaison)) && (!filtreNiveau || f.niveau === filtreNiveau));
       if (mots.length) {
         res = res.map((f) => {
           const tt = normaliser(f.titre);
@@ -567,7 +599,9 @@
     champ.addEventListener("input", chercher);
     $("#form-r").onsubmit = (e) => { e.preventDefault(); champ.blur(); };
     $$(".filtres button").forEach((b) => b.onclick = () => {
-      filtreType = b.dataset.type; $$(".filtres button").forEach((x) => x.classList.toggle("actif", x === b)); chercher();
+      const g = b.parentNode.dataset.f;
+      if (g === "type") filtreType = b.dataset.v; else if (g === "saison") filtreSaison = b.dataset.v; else filtreNiveau = b.dataset.v;
+      $$("button", b.parentNode).forEach((x) => x.classList.toggle("actif", x === b)); chercher();
     });
     chercher();
     if (!q) champ.focus();
@@ -602,7 +636,12 @@
     const r = S.reglages;
     let ver = {};
     try { ver = await json("data/version.json"); } catch (e) {}
+    const STYLES = [["livre", "Livre illustré", "Gravures, lettrines, table des matières"], ["magazine", "Magazine", "Grandes typos, couleurs, cartes"], ["carnet", "Carnet de chef", "Kraft, fiches scotchées, notes manuscrites"]];
     principal.innerHTML = `
+      <section class="bloc"><h3 class="bloc-titre">Style de mise en page</h3>
+        <div class="styles-choix">${STYLES.map(([v, n, d]) => `<button class="style-carte ${r.style === v ? "actif" : ""}" data-style-choix="${v}">
+          <span class="sc-apercu sc-${v}" aria-hidden="true"><i></i><i></i><i></i></span><span class="sc-nom">${n}</span><span class="sc-desc">${d}</span></button>`).join("")}</div>
+        <p class="discret">Le style règle la mise en page et les illustrations ; l'ambiance, juste en dessous, règle les couleurs et les polices.</p></section>
       <section class="bloc"><h3 class="bloc-titre">Ambiance</h3>
         <div class="ambiances">${AMBIANCES.map((a) => `
           <button class="ambiance ${r.ambiance === a.id ? "actif" : ""}" data-ambiance="${a.id}" data-theme="${a.id}" data-mode="${document.documentElement.dataset.mode}">
@@ -611,6 +650,8 @@
           </button>`).join("")}</div></section>
       <section class="bloc"><h3 class="bloc-titre">Clair ou sombre</h3>
         <div class="segment">${[["auto", "Comme le téléphone"], ["clair", "Clair"], ["sombre", "Sombre"]].map(([v, l]) => `<button data-mode-choix="${v}" class="${r.mode === v ? "actif" : ""}">${l}</button>`).join("")}</div></section>
+      <section class="bloc"><h3 class="bloc-titre">Animations</h3>
+        <div class="segment">${[[true, "Oui"], [false, "Non"]].map(([v, l]) => `<button data-anim-choix="${v}" class="${r.animations === v ? "actif" : ""}">${l}</button>`).join("")}</div></section>
       <section class="bloc"><h3 class="bloc-titre">Taille du texte <span class="discret" id="val-taille">${r.taille} %</span></h3>
         <input type="range" min="85" max="140" step="5" value="${r.taille}" id="taille" class="curseur"></section>
       <section class="bloc"><h3 class="bloc-titre">Niveau affiché</h3>
@@ -631,6 +672,8 @@
       <section class="bloc"><h3 class="bloc-titre">À propos</h3>
         <p class="discret">L'Encyclopédie · ${ver.fiches || 0} fiches · version ${ver.version || "—"}<br>Fonctionne hors ligne une fois ouverte avec internet.</p></section>`;
 
+    $$("[data-style-choix]").forEach((b) => b.onclick = () => { r.style = b.dataset.styleChoix; sauver(); appliquerApparence(); vueReglages(); });
+    $$("[data-anim-choix]").forEach((b) => b.onclick = () => { r.animations = b.dataset.animChoix === "true"; sauver(); appliquerApparence(); vueReglages(); });
     $$("[data-ambiance]").forEach((b) => b.onclick = () => { r.ambiance = b.dataset.ambiance; sauver(); appliquerApparence(); vueReglages(); });
     $$("[data-mode-choix]").forEach((b) => b.onclick = () => { r.mode = b.dataset.modeChoix; sauver(); appliquerApparence(); vueReglages(); });
     $$("[data-niveau]").forEach((b) => b.onclick = () => { r.niveau = b.dataset.niveau; sauver(); appliquerApparence(); $$("[data-niveau]").forEach((x) => x.classList.toggle("actif", x === b)); });
@@ -651,9 +694,10 @@
     return (ver.nouveautes || []).slice(0, 5).map((n) => `<div class="nouveaute"><b>${esc(n.titre)}</b> <small>${esc(String(n.date))}</small>
       <ul>${(n.details || []).map((d) => `<li>${esc(d)}</li>`).join("")}</ul></div>`).join("") || `<p class="discret">—</p>`;
   }
-  function exporter() {
+  async function exporter() {
     const donnees = Object.assign({}, S, { minuteurs: [] });
-    const blob = new Blob([JSON.stringify({ app: "encyclopedie", date: new Date().toISOString(), donnees }, null, 1)], { type: "application/json" });
+    const carnet = ENC.exporterCarnet ? await ENC.exporterCarnet() : [];
+    const blob = new Blob([JSON.stringify({ app: "encyclopedie", date: new Date().toISOString(), donnees, carnet })], { type: "application/json" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
     a.download = "encyclopedie-sauvegarde-" + new Date().toISOString().slice(0, 10) + ".json";
@@ -668,6 +712,7 @@
       const j = JSON.parse(await fichier.text());
       if (j.app !== "encyclopedie" || !j.donnees) throw new Error();
       S = Object.assign(structuredClone(DEFAUT), j.donnees, { reglages: Object.assign({}, DEFAUT.reglages, j.donnees.reglages) });
+      if (j.carnet && ENC.importerCarnet) await ENC.importerCarnet(j.carnet);
       sauver(); appliquerApparence(); toast("Sauvegarde importée"); vueReglages();
     } catch (err) { toast("Ce fichier n'est pas une sauvegarde de L'Encyclopédie"); }
   }
@@ -702,8 +747,16 @@
   }
 
   // ───────────── Démarrage ─────────────
+  // Les modules (outils, carnet) s'enregistrent dans ENC avant le démarrage.
+  const ENC = window.ENC = {
+    routes: {}, $, $$, esc, md, toast, json, index, fiche, sommaire, quantite, quantiteFT, normaliser, nombre,
+    titre, onglet, principal, sauver, carteFiche, TYPES, SAISONS, ORDRE_SAISONS, ALLERGENES,
+    get S() { return S; }, set S(v) { S = v; },
+  };
   appliquerApparence();
-  dessinerMinuteurs();
-  route();
-  verifierNouveautes();
+  document.addEventListener("DOMContentLoaded", () => {
+    dessinerMinuteurs();
+    route();
+    verifierNouveautes();
+  });
 })();

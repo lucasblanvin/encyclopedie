@@ -1,6 +1,17 @@
 {
- "version": "17a6817eac",
+ "version": "7393fce15a",
  "nouveautes": [
+  {
+   "date": "2026-12-11",
+   "titre": "Trois styles, le carnet et les outils",
+   "details": [
+    "Trois styles au choix dans les réglages : Livre illustré, Magazine, Carnet de chef",
+    "Illustrations au trait, lettrines, couvertures de parties, animations",
+    "Mon carnet, avec photos, note sur 5 et journal pour les essais longs",
+    "Outils : liste de courses par rayon, menus avec coût, convertisseur, index de A à Z, calendrier des saisons",
+    "Recherche filtrée par type, saison et niveau"
+   ]
+  },
   {
    "date": "2026-12-11",
    "titre": "Première version de l'appli",

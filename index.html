@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-theme="livre" data-mode="clair">
+<html lang="fr" data-theme="livre" data-mode="clair" data-style="livre">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -12,6 +12,7 @@
 <link rel="stylesheet" href="css/polices.css">
 <link rel="stylesheet" href="css/ambiances.css">
 <link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/styles.css">
 <script>
   // Applique l'ambiance avant l'affichage, pour éviter un flash de couleurs.
   try {
@@ -19,6 +20,7 @@
     var m = r.mode || "auto";
     if (m === "auto") m = matchMedia("(prefers-color-scheme: dark)").matches ? "sombre" : "clair";
     document.documentElement.dataset.theme = r.ambiance || "livre";
+    document.documentElement.dataset.style = r.style || "livre";
     document.documentElement.dataset.mode = m;
     document.documentElement.style.fontSize = (r.taille || 100) + "%";
   } catch (e) {}
@@ -30,8 +32,8 @@
     <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
   </button>
   <h1 id="titre-page">L'Encyclopédie</h1>
-  <button class="btn-icone" id="btn-chercher" aria-label="Rechercher">
-    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+  <button class="btn-icone" id="btn-reglages" aria-label="Réglages">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"/></svg>
   </button>
 </header>
 
@@ -47,13 +49,16 @@
   <a href="#/recherche" data-onglet="recherche"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Recherche</span></a>
   <a href="#/favoris" data-onglet="favoris"><svg viewBox="0 0 24 24"><path d="M12 4l2.4 5 5.4.6-4 3.7 1.1 5.4L12 16l-4.9 2.7 1.1-5.4-4-3.7 5.4-.6z"/></svg><span>Favoris</span></a>
   <a href="#/carnet" data-onglet="carnet"><svg viewBox="0 0 24 24"><path d="M6 3.5h11a1.5 1.5 0 011.5 1.5v15H7a1.5 1.5 0 01-1.5-1.5z"/><path d="M9 8h6M9 11.5h6"/></svg><span>Carnet</span></a>
-  <a href="#/reglages" data-onglet="reglages"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"/></svg><span>Réglages</span></a>
+  <a href="#/outils" data-onglet="outils"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg><span>Outils</span></a>
 </nav>
 
 <dialog id="dialogue"></dialog>
 <div id="toast" class="toast" hidden></div>
 
 <script src="js/md.js"></script>
+<script src="js/illustrations.js"></script>
 <script src="js/app.js"></script>
+<script src="js/outils.js"></script>
+<script src="js/carnet.js"></script>
 </body>
 </html>
