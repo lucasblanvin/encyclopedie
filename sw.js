@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "fed414d06b";
+const VERSION = "6486f2eb58";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",

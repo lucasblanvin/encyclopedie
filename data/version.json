@@ -1,6 +1,13 @@
 {
- "version": "fed414d06b",
+ "version": "6486f2eb58",
  "nouveautes": [
+  {
+   "date": "2026-12-11",
+   "titre": "Petite correction",
+   "details": [
+    "Carnet : les quantités des ingrédients ne collent plus au bord de la page"
+   ]
+  },
   {
    "date": "2026-12-11",
    "titre": "Nouvelle présentation, façon maquettes",

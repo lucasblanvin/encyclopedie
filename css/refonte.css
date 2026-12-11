@@ -292,7 +292,7 @@ html.sur-fiche[data-style="magazine"] .barre-haut:not(.repliee) #btn-retour { co
 [data-style="carnet"] .onglets button[aria-selected="true"] { height: 42px; background: var(--surface); color: var(--ink); box-shadow: none; font-weight: 500; }
 [data-style="carnet"] .fiche [data-panel] { padding: 16px 16px 16px; background: var(--surface); box-shadow: 0 8px 18px rgb(80 60 30 / .10); }
 [data-style="carnet"] .fiche [data-panel="savoir"] { background: none; box-shadow: none; padding: 16px 0 0; }
-[data-style="carnet"] .fiche .ingredients { transform: none; box-shadow: none; padding: 8px 0 0 40px; margin: 8px -16px 0; background-color: transparent; }
+[data-style="carnet"] .fiche .ingredients { transform: none; box-shadow: none; padding: 8px 20px 0 40px; margin: 8px -16px 0; background-color: transparent; }
 [data-style="carnet"] .fiche .progression { position: relative; padding-left: 40px; margin: 0 -16px; background-image: linear-gradient(90deg, transparent 30px, color-mix(in srgb, var(--stylo) 45%, transparent) 30px 31px, transparent 31px); }
 [data-style="carnet"] .fiche .progression li { border-bottom: 1.5px dashed var(--ligne); padding-right: 16px; }
 [data-style="carnet"] .fiche .progression li .num { font-family: var(--f-main); color: var(--stylo); }
