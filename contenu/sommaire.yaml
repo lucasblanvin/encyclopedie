@@ -73,7 +73,7 @@ livres:
         titre: "Les produits animaux"
         description: "Poissons, crustacés, volailles, viandes, œufs et laitiers."
         chapitres:
-          - {id: poissons, titre: "Poissons", fiches: []}
+          - {id: poissons, titre: "Poissons", fiches: [les-poissons]}
           - {id: crustaces, titre: "Crustacés, coquillages, céphalopodes", fiches: []}
           - {id: volailles, titre: "Volailles et foie gras", fiches: []}
           - {id: boucherie, titre: "Viandes de boucherie", fiches: []}
@@ -121,14 +121,14 @@ livres:
         chapitres:
           - {id: taillages, titre: "Taillages et découpes", fiches: [taillages-legumes, ciseler-hacher-emincer, tourner-legumes]}
           - {id: gestes-legumes, titre: "Préparation des légumes et des fruits", fiches: [preparer-legumes-fruits]}
-          - {id: gestes-poissons, titre: "Poissons et crustacés (habillage, filets)", fiches: []}
+          - {id: gestes-poissons, titre: "Poissons et crustacés (habillage, filets)", fiches: [habiller-poissons, lever-filets, preparer-coquillages, preparer-crustaces, preparer-cephalopodes]}
           - {id: gestes-viandes, titre: "Viandes et volailles (parage, bridage, désossage)", fiches: []}
       - id: cuissons
         icone: france
         titre: "Les cuissons"
         description: "Modes de cuisson, feu, œufs, féculents, sous vide."
         chapitres:
-          - {id: cuissons, titre: "Les modes de cuisson", fiches: [modes-de-cuisson, rotir, griller, sauter, poeler, braiser, ragouts, pocher-vapeur, frire, cuissons-legumes]}
+          - {id: cuissons, titre: "Les modes de cuisson", fiches: [modes-de-cuisson, rotir, griller, sauter, poeler, braiser, ragouts, pocher-vapeur, frire, cuissons-legumes, cuire-poissons]}
           - {id: feu, titre: "Cuisine au feu", fiches: []}
           - {id: cuissons-oeufs, titre: "Cuissons des œufs", fiches: [oeufs-cuissons]}
           - {id: feculents, titre: "Cuissons du riz, des pâtes et des pommes de terre", fiches: [cuisson-riz, cuisson-pates, pommes-de-terre-cuissons]}
@@ -221,7 +221,7 @@ livres:
           - {id: france-national-traditionnel, titre: "Traditionnel et terroir", fiches: []}
           - {id: france-national-familial, titre: "Familial et populaire", fiches: []}
           - {id: france-national-bourgeoise, titre: "Cuisine bourgeoise", fiches: [blanquette-de-veau]}
-          - {id: france-national-bistrot, titre: "Bistrot et brasserie", fiches: []}
+          - {id: france-national-bistrot, titre: "Bistrot et brasserie", fiches: [sole-meuniere]}
           - {id: france-national-gastronomique, titre: "Gastronomique", fiches: []}
       - id: france-regions
         icone: france

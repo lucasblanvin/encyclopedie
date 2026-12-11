@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "aff6ce0aee";
+const VERSION = "c5c74f754f";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -35,6 +35,7 @@ const FICHIERS = [
  "data/fiches/ciseler-hacher-emincer.json",
  "data/fiches/congelation-decongelation.json",
  "data/fiches/court-bouillon-nage.json",
+ "data/fiches/cuire-poissons.json",
  "data/fiches/cuisson-pates.json",
  "data/fiches/cuisson-riz.json",
  "data/fiches/cuissons-legumes.json",
@@ -49,10 +50,13 @@ const FICHIERS = [
  "data/fiches/fumet-poisson.json",
  "data/fiches/glace-demi-glace.json",
  "data/fiches/griller.json",
+ "data/fiches/habiller-poissons.json",
  "data/fiches/haccp.json",
  "data/fiches/hygiene-personnel.json",
  "data/fiches/japon.json",
  "data/fiches/jus-de-veau.json",
+ "data/fiches/les-poissons.json",
+ "data/fiches/lever-filets.json",
  "data/fiches/liaisons-amidon.json",
  "data/fiches/liaisons-froide-chaude.json",
  "data/fiches/liaisons-proteines.json",
@@ -66,6 +70,9 @@ const FICHIERS = [
  "data/fiches/pocher-vapeur.json",
  "data/fiches/poeler.json",
  "data/fiches/pommes-de-terre-cuissons.json",
+ "data/fiches/preparer-cephalopodes.json",
+ "data/fiches/preparer-coquillages.json",
+ "data/fiches/preparer-crustaces.json",
  "data/fiches/preparer-epreuve-pratique.json",
  "data/fiches/preparer-legumes-fruits.json",
  "data/fiches/procedes-conservation.json",
@@ -86,6 +93,7 @@ const FICHIERS = [
  "data/fiches/sauces-poisson.json",
  "data/fiches/sauter.json",
  "data/fiches/securite-cuisine.json",
+ "data/fiches/sole-meuniere.json",
  "data/fiches/sous-vide-basse-temperature.json",
  "data/fiches/taillages-legumes.json",
  "data/fiches/temperatures-reglementaires.json",

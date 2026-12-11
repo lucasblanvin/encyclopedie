@@ -414,7 +414,18 @@
     {
      "id": "poissons",
      "titre": "Poissons",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "les-poissons",
+       "titre": "Les poissons",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Classer les poissons (ronds, plats, mer, eau douce, maigres, gras), juger la fraîcheur, acheter, conserver, grammages, saisons, risque anisakis et congélation.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "crustaces",
@@ -645,7 +656,58 @@
     {
      "id": "gestes-poissons",
      "titre": "Poissons et crustacés (habillage, filets)",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "habiller-poissons",
+       "titre": "Habiller un poisson",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Ébarber, écailler, vider, étêter, laver, parer ; habiller un poisson rond et un poisson plat ; peler une sole ; détailler en darnes, tronçons, pavés.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "lever-filets",
+       "titre": "Lever les filets d'un poisson",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Fileter un poisson rond (2 filets) et un poisson plat (4 filets), dépouiller, parer, tailler pavés et goujonnettes ; utiliser les arêtes.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "preparer-coquillages",
+       "titre": "Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Choisir des coquillages vivants, étiquette sanitaire, ouvrir les huîtres, gratter et ébarber les moules, ouvrir et nettoyer les Saint-Jacques, dégorger les palourdes, moules marinière.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "preparer-crustaces",
+       "titre": "Préparer et cuire les crustacés",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Homard, langouste, langoustines, crevettes, tourteau, écrevisses ; choisir, cuire au court-bouillon, décortiquer, châtrer, découper un homard à cru ; le homard à l'américaine d'Escoffier.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "preparer-cephalopodes",
+       "titre": "Préparer les céphalopodes (seiche, calamar, poulpe)",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Nettoyer seiche, calamar (encornet) et poulpe, récupérer l'encre, attendrir le poulpe ; cuissons très courtes ou très longues.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "gestes-viandes",
@@ -766,6 +828,16 @@
        "type": "technique",
        "niveau": "CAP",
        "resume": "Les cuissons propres aux légumes ; garder les légumes verts bien verts, glacer carottes et petits oignons, étuver, cuire à blanc les artichauts et champignons.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "cuire-poissons",
+       "titre": "Cuire les poissons",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Choisir la cuisson selon le poisson ; meunière, pochés (court-bouillon, court mouillement), grillés, rôtis, vapeur, frits, au bleu ; la cuisson nacrée et ses températures.",
        "saisons": [
         "toute-annee"
        ]
@@ -1386,7 +1458,18 @@
     {
      "id": "france-national-bistrot",
      "titre": "Bistrot et brasserie",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "sole-meuniere",
+       "titre": "Sole meunière",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La sole pelée, farinée, dorée au beurre, servie au beurre noisette, citron et persil. Méthode fidèle d'Escoffier, avec des quantités repères.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "france-national-gastronomique",

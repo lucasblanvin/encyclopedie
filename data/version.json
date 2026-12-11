@@ -1,6 +1,16 @@
 {
- "version": "aff6ce0aee",
+ "version": "c5c74f754f",
  "nouveautes": [
+  {
+   "date": "2026-12-11",
+   "titre": "Poissons, coquillages et crustacés (8 fiches)",
+   "details": [
+    "Les poissons : classer, juger la fraîcheur, conserver, grammages, anisakis et congélation obligatoire du poisson cru",
+    "Habiller un poisson, lever les filets, cuire les poissons (meunière et pochage selon Escoffier, cuisson nacrée)",
+    "Sole meunière d'Escoffier et ses variantes",
+    "Coquillages (huîtres, moules marinière, Saint-Jacques, étiquette sanitaire), crustacés (cuisson, décorticage, homard à l'américaine), céphalopodes"
+   ]
+  },
   {
    "date": "2026-12-11",
    "titre": "Les cuissons (15 fiches)",
@@ -229,5 +239,5 @@
    ]
   }
  ],
- "fiches": 66
+ "fiches": 74
 }
