@@ -24,7 +24,10 @@ Surnommé « le roi des cuisiniers et le cuisinier des rois », Escoffier a donn
 
 ## Philosophie
 
-Escoffier hérite de la grande cuisine de Carême, spectaculaire et chargée, et la simplifie. Sa devise : « Faites simple. » Il allège les garnitures, raccourcit les menus et met le goût avant le décor. Il veut une cuisine rationnelle, organisée et reproductible.
+> Faites simple.
+> — Auguste Escoffier
+
+Escoffier hérite de la grande cuisine de Carême, spectaculaire et chargée, et la simplifie. C'est le sens de sa devise. Il allège les garnitures, raccourcit les menus et met le goût avant le décor. Il veut une cuisine rationnelle, organisée et reproductible.
 
 ## Ce qu'il a changé
 

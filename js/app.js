@@ -209,8 +209,16 @@
   $("#btn-retour").onclick = () => (history.length > 1 ? history.back() : (location.hash = "#/"));
   $("#btn-reglages").onclick = () => (location.hash = "#/reglages");
 
-  async function route() {
+  // Transitions entre pages : l'API View Transitions quand le navigateur la connaît.
+  function route() {
+    const anim = S.reglages.animations && document.startViewTransition && !matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (anim) document.startViewTransition(() => routeInterne());
+    else routeInterne();
+  }
+  async function routeInterne() {
     fermerCote();
+    if (ENC.obsTete) { ENC.obsTete.disconnect(); ENC.obsTete = null; }
+    $(".barre-haut").classList.remove("repliee");
     const [chemin, qs] = location.hash.replace(/^#\/?/, "").split("?");
     const [vue, id] = chemin.split("/");
     $("#btn-retour").style.visibility = vue ? "visible" : "hidden";
@@ -326,6 +334,7 @@
     principal.innerHTML = `
       <header class="partie-tete" style="--c:${ILLU.couleur(p.numero)}">
         <span class="pt-icone">${ILLU.partie(p.id)}</span>
+        <span class="pt-num" aria-hidden="true">${ILLU.romain(p.numero)}</span>
         <span class="sur-titre">Partie ${ILLU.romain(p.numero)}</span><h2 class="grand-titre">${esc(p.titre)}</h2>
         <div class="ornement">${ILLU.ornement()}</div>
         ${p.description ? `<p class="discret">${esc(p.description)}</p>` : ""}</header>
@@ -346,7 +355,7 @@
 
   // ───────────── Fiche ─────────────
   async function vueFiche(id) {
-    const f = await fiche(id);
+    const [f] = await Promise.all([fiche(id), index()]);
     titre(f.titre); onglet("");
     S.historique = [id, ...S.historique.filter((x) => x !== id)].slice(0, 30);
     sauver();
@@ -368,7 +377,9 @@
     el.innerHTML = `
       <article class="fiche fiche-${f.type}" style="--c:${ILLU.couleur(f.partie ? f.partie.numero : 0)}">
         <header class="fiche-tete">
-          <div class="fiche-illu">${ILLU.type(f.type)}</div>
+          <div class="fiche-illu">${ILLU.fiche(f.id, f.type)}</div>
+          <span class="trombone" aria-hidden="true"></span>
+          <div class="tampons" aria-hidden="true">${f.niveau ? `<span class="tampon">${f.niveau}</span>` : ""}${(f.tags || []).includes("examen") ? `<span class="tampon t2">Examen</span>` : ""}${f.type === "chef" ? `<span class="tampon t2">Grand chef</span>` : ""}</div>
           <p class="sur-titre">${TYPES[f.type] || ""}${f.partie ? ` · <a href="#/partie/${f.partie.id}">${esc(f.chapitre.titre)}</a>` : ""}</p>
           <h2 class="grand-titre">${esc(f.titre)}</h2>
           ${f.nom_origine ? `<p class="nom-origine">${esc(f.nom_origine)}</p>` : ""}
@@ -395,17 +406,34 @@
         ${f.sections.map((s) => `<section class="sec ${s.classe ? "sec-" + s.classe : ""}">
           ${s.classe && SECTIONS[s.classe] && SECTIONS[s.classe] !== s.titre ? `<span class="sec-etiquette">${SECTIONS[s.classe]}</span>` : ""}
           <h3>${esc(s.titre)}</h3>${md(s.md)}</section>`).join("")}
+        <div class="cul-de-lampe" aria-hidden="true">${ILLU.culDeLampe()}</div>
         ${opts.cote ? "" : `<section class="notes"><h3>Mes notes</h3>
           <textarea placeholder="Tes remarques sur cette fiche : « chez moi, 2 min de plus »…">${esc(S.notes[f.id] || "")}</textarea></section>`}
+        <p class="folio" aria-hidden="true">— ${folio(f.id)} —</p>
       </article>`;
 
     if (r) rendreRecette(f, $(".recette", el));
+    if (!opts.cote && "IntersectionObserver" in window) {
+      const tete = $(".fiche-tete", el);
+      const barre = $(".barre-haut");
+      barre.style.setProperty("--c", ILLU.couleur(f.partie ? f.partie.numero : 0));
+      const obs = new IntersectionObserver(([e]) => barre.classList.toggle("repliee", !e.isIntersecting), { rootMargin: "-60px 0px 0px 0px" });
+      obs.observe(tete);
+      ENC.obsTete && ENC.obsTete.disconnect();
+      ENC.obsTete = obs;
+    }
     const ta = $(".notes textarea", el);
     if (ta) ta.addEventListener("input", () => {
       if (ta.value.trim()) S.notes[f.id] = ta.value; else delete S.notes[f.id];
       clearTimeout(ta.t); ta.t = setTimeout(sauver, 400);
     });
     $$("[data-act]", el).forEach((b) => b.addEventListener("click", () => actionFiche(b.dataset.act, f, el, b)));
+  }
+  // Numéro de page façon livre : la place de la fiche dans l'index.
+  function folio(id) {
+    const idx = cache["data/recherche.json"] || [];
+    const i = idx.findIndex((x) => x.id === id);
+    return i >= 0 ? i + 1 : "";
   }
   function duree(min) { return min >= 60 ? `${Math.floor(min / 60)} h${min % 60 ? " " + String(min % 60).padStart(2, "0") : ""}` : `${min} min`; }
 
@@ -778,7 +806,20 @@
     get S() { return S; }, set S(v) { S = v; },
   };
   appliquerApparence();
+  function ecranOuverture() {
+    if (sessionStorage.getItem("ouvert")) return;
+    sessionStorage.setItem("ouvert", "1");
+    const o = document.createElement("div");
+    o.className = "ouverture";
+    o.setAttribute("aria-hidden", "true");
+    o.innerHTML = `<div class="ouv-carte"><div class="ouv-gravure">${ILLU.gravure()}</div><span class="ouv-logo">E</span>
+      <span class="ouv-titre">L'Encyclopédie</span><span class="ouv-sous">Manuel de cuisine</span><span class="ouv-orn">${ILLU.ornement()}</span></div>`;
+    document.body.appendChild(o);
+    setTimeout(() => o.classList.add("fin"), S.reglages.animations ? 1300 : 300);
+    setTimeout(() => o.remove(), S.reglages.animations ? 1900 : 700);
+  }
   document.addEventListener("DOMContentLoaded", () => {
+    ecranOuverture();
     dessinerMinuteurs();
     route();
     verifierNouveautes();

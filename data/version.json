@@ -1,6 +1,16 @@
 {
- "version": "b2751414f1",
+ "version": "4f62fc9514",
  "nouveautes": [
+  {
+   "date": "2026-12-11",
+   "titre": "Des styles plus travaillés",
+   "details": [
+    "Livre : couvertures de parties, grain de papier, petites capitales, fleurons, culs-de-lampe, numéros de page",
+    "Magazine : couleur de la partie sur toute la fiche, grands chiffres, citations géantes, formes graphiques, barre qui prend la couleur au défilement",
+    "Carnet : trombones, tampons, taches et rond de tasse, coins cornés, annotations au stylo, intercalaires",
+    "Dessins propres à chaque fiche, double page sur le Fold déplié, transitions, écran d'ouverture et nouvelle icône"
+   ]
+  },
   {
    "date": "2026-12-11",
    "titre": "Mises à jour automatiques",

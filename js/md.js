@@ -42,6 +42,13 @@
         html += tableau(bloc);
         continue;
       }
+      if (/^>\s?/.test(l)) {
+        const bloc = [];
+        while (i < lignes.length && /^>\s?/.test(lignes[i])) bloc.push(lignes[i++].replace(/^>\s?/, ""));
+        const auteur = bloc.length > 1 && /^[—–-]\s/.test(bloc[bloc.length - 1]) ? bloc.pop().replace(/^[—–-]\s/, "") : "";
+        html += '<blockquote class="citation"><p>' + enLigne(bloc.join(" ")) + "</p>" + (auteur ? "<cite>" + enLigne(auteur) + "</cite>" : "") + "</blockquote>";
+        continue;
+      }
       if (/^###\s+/.test(l)) { html += "<h3>" + enLigne(l.replace(/^###\s+/, "")) + "</h3>"; i++; continue; }
       if (/^\s*[-*]\s+/.test(l)) {
         html += "<ul>";
@@ -62,7 +69,7 @@
         continue;
       }
       const para = [];
-      while (i < lignes.length && lignes[i].trim() && !/^\s*(\||[-*]\s|\d+\.\s|###)/.test(lignes[i])) para.push(lignes[i++]);
+      while (i < lignes.length && lignes[i].trim() && !/^\s*(\||[-*]\s|\d+\.\s|###|>)/.test(lignes[i])) para.push(lignes[i++]);
       html += "<p>" + enLigne(para.join(" ")) + "</p>";
     }
     return html;

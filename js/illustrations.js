@@ -39,6 +39,17 @@
     style: '<path d="M60 14c-24 0-40 16-40 36 0 15 11 24 23 24 7 0 9 5 8 10"/><circle cx="40" cy="44" r="5"/><circle cx="56" cy="30" r="5"/><circle cx="76" cy="36" r="5" stroke="var(--accent2)"/>',
   };
 
+  // Dessins propres à certaines fiches (160×110). Une fiche sans dessin prend celui de son type.
+  const FICHES = {
+    "blanquette-de-veau": '<path d="M30 58h100M36 58c0 20 16 32 44 32s44-12 44-32"/><path d="M42 66c4 10 16 16 38 16" stroke-width=".8"/><path d="M24 54c0-5 5-7 10-7h92c5 0 10 2 10 7"/><path d="M72 47c0-5 4-8 8-8s8 3 8 8"/><path d="M18 60c-7 0-9-5-3-7M142 60c7 0 9-5 3-7"/><path d="M64 32c-5-7 3-10-1-17M80 30c-5-8 4-11-1-19M96 32c-5-7 3-10-1-17" stroke="var(--accent2)" class="fumee"/><path d="M10 100h140" stroke-width=".8"/><path d="M118 96c6-10 14-12 20-11M126 90c2 0 5 1 6 4" stroke="var(--accent)"/>',
+    "sauce-hollandaise": '<path d="M28 60h70v14c0 10-8 18-18 18H46c-10 0-18-8-18-18z"/><path d="M98 64h40"/><path d="M34 60c6-6 14-8 24-8s18 2 24 8" stroke-width=".8"/><path d="M106 18c10 10 10 26-2 36-5 5-11 6-15 5M106 18c-10 0-22 10-25 22-2 7 2 12 8 13" stroke="var(--accent2)"/><path d="M89 53L76 70" stroke="var(--accent2)"/><path d="M14 100h132" stroke-width=".8"/><path d="M50 74c4 3 10 3 14 0" stroke="var(--accent)" stroke-width="1"/>',
+    oeuf: '<path d="M62 40c-14 0-22 18-22 30 0 12 10 20 22 20s22-8 22-20c0-12-8-30-22-30z"/><path d="M44 72h36l-4 18H48z"/><path d="M40 90h44" /><path d="M104 66c0-14 8-28 18-28s18 14 18 28-8 22-18 22-18-8-18-22z" stroke-width="1"/><path d="M104 64l6 4 5-6 6 6 5-5 6 5 6-4" stroke="var(--accent)"/><circle cx="122" cy="74" r="6" stroke="var(--accent2)"/><path d="M14 100h132" stroke-width=".8"/>',
+    safran: '<path d="M80 100V60"/><path d="M80 60c-8-4-18-16-16-30 10 2 16 12 16 22M80 60c8-4 18-16 16-30-10 2-16 12-16 22M80 52c-4-8-4-20 0-30 4 10 4 22 0 30"/><path d="M80 60l-8-22M80 60l1-26M80 60l9-22" stroke="var(--accent)" stroke-width="1.6"/><path d="M80 80c-10-4-20-2-26 4M80 86c10-6 22-4 28 2" stroke-width="1"/><path d="M118 86c8 0 14 4 16 10H102c2-6 8-10 16-10z" stroke="var(--accent2)"/><path d="M112 90l3-4M118 89l1-5M124 90l-1-4" stroke="var(--accent)" stroke-width="1.1"/><path d="M14 100h132" stroke-width=".8"/>',
+    japon: '<path d="M36 64h70c0 18-14 28-35 28S36 82 36 64z"/><path d="M40 64c6-8 18-12 31-12s25 4 31 12" stroke-width=".8"/><path d="M60 50c-4-5 2-8-1-13M74 48c-4-5 2-8-1-13" stroke="var(--accent2)"/><path d="M96 38l42 34M100 34l42 34" /><path d="M116 22h34M120 22v22M146 22v22M114 30h38" stroke="var(--accent)"/><path d="M14 100h132" stroke-width=".8"/><path d="M58 92h26" />',
+    "auguste-escoffier": '<path d="M56 46c-9 0-13-6-13-12 0-8 7-13 14-11 3-5 10-7 23-7s20 2 23 7c7-2 14 3 14 11 0 6-4 12-13 12"/><path d="M56 46v10h48V46"/><path d="M58 60c0 14 10 24 22 24s22-10 22-24"/><path d="M66 74c4-3 9-3 14 0 5-3 10-3 14 0" stroke="var(--accent)"/><path d="M50 100c4-10 16-14 30-14s26 4 30 14"/><path d="M72 88l8 8 8-8" stroke="var(--accent2)"/><circle cx="72" cy="66" r="1.2"/><circle cx="88" cy="66" r="1.2"/>',
+  };
+  const culDeLampe = svg("0 0 160 40", '<path d="M80 6c-6 0-10 6-18 6 8 0 12 6 18 6s10-6 18-6c-8 0-12-6-18-6z"/><path d="M20 12h36M104 12h36" stroke-width=".9"/><path d="M62 22c8 4 12 10 18 14 6-4 10-10 18-14" stroke-width="1"/><circle cx="80" cy="36" r="1.6" fill="currentColor"/><path d="M46 16c-6 4-14 4-20 0M114 16c6 4 14 4 20 0" stroke="var(--accent2)" stroke-width=".9"/>');
+
   const ornement = svg("0 0 120 14", '<path d="M0 7h46M74 7h46"/><path d="M60 2c-5 0-8 5-14 5 6 0 9 5 14 5s8-5 14-5c-6 0-9-5-14-5z"/>');
 
   const gravureAccueil = svg("0 0 210 118",
@@ -64,6 +75,8 @@
   window.ILLU = {
     partie: (id) => svg("0 0 24 24", PARTIES[id] || PARTIES.annexes),
     type: (t) => svg("0 0 120 90", TYPES[t] || TYPES.recette),
+    fiche: (id, t) => (FICHES[id] ? svg("0 0 160 110", FICHES[id]) : svg("0 0 120 90", TYPES[t] || TYPES.recette)),
+    culDeLampe: () => culDeLampe,
     ornement: () => ornement,
     gravure: () => gravureAccueil,
     romain,
