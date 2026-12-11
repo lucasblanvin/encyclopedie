@@ -17,15 +17,17 @@ de 220 questions, suivi) et « Manuel de cuisine — Charte » (règles d'écrit
 ## Écrire des fiches
 
 1. Une fiche = un fichier `contenu/fiches/<id>.md` : en-tête YAML entre `---`, puis sections `## Titre {.classe}`.
-2. Classes de section : science, hygiene, histoire, critique, astuce, bp, chef, temperatures, adaptations, sources.
+2. Classes de section : science, hygiene, histoire, critique, astuce, bp, chef, temperatures, adaptations, sources, examen, retenir.
 3. Recette : bloc `recette:` (rendement, grammage, temps_actif, temps_total en minutes, materiel,
    ingredients par groupe avec `id`, `nom`, `qte`, `unite`, et phases/etapes).
    Dans une étape, `[[id]]` affiche la quantité recalculée de l'ingrédient. Mettre entre guillemets
    toute étape qui contient « : ». Les durées (« 15 min », « 1 h 30 ») deviennent des boutons minuteur.
 4. Lien vers une autre fiche : `[texte](fiche:id)`.
-5. Ranger la fiche dans `contenu/sommaire.yaml` (partie → chapitre → liste d'ids). Règle de rangement :
-   le geste va dans Techniques (II), le produit dans Produits (III), la règle d'hygiène dans Le métier (I),
-   la recette de conservation dans Charcuterie (VI). Une fiche ne vit qu'à un endroit ; ailleurs, un lien.
+5. Ranger la fiche dans `contenu/sommaire.yaml` (livre → partie → chapitre → liste d'ids). Règle de rangement :
+   le geste va dans Les techniques, le produit dans Les produits, la règle d'hygiène dans Le métier,
+   la recette de conservation dans Charcuterie. Une fiche ne vit qu'à un endroit ; ailleurs, un lien.
+   Les fiches informatives du métier sont de type `article`. Sections spéciales : `{.examen}` (À savoir pour
+   l'examen) et `{.retenir}` (tableau À retenir), à mettre dans toute fiche utile pour le CAP.
 6. Ajouter une entrée en haut de `contenu/nouveautes.yaml`.
 7. Lancer `python3 outils/construire.py` : il vérifie tout et régénère `data/` et `sw.js`. Ne jamais
    modifier `data/` ni `sw.js` à la main.

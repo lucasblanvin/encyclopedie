@@ -1,5 +1,13 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-11
+  titre: "Livre I : hygiène, sécurité et réglementation (14 fiches)"
+  details:
+    - "Hygiène : la méthode HACCP, les microbes et dangers, la marche en avant, l'hygiène du personnel, le nettoyage et la désinfection, la réception et la traçabilité"
+    - "Conservation : les températures réglementaires, les liaisons froide et chaude, les dates et l'étiquetage, la congélation, les procédés de conservation"
+    - "Les 14 allergènes, la sécurité au travail, la réglementation, les bases de la nutrition"
+    - "Nouveaux encadrés « À savoir pour l'examen » et tableaux « À retenir » dans chaque fiche"
+    - "Toutes les règles vérifiées dans les textes officiels, cités en sources"
+- date: 2026-12-11
   titre: Les 6 fiches modèles refaites
   details:
     - "Blanquette de veau et sauce hollandaise : recettes fidèles d'Escoffier (Guide culinaire, 1903), avec la version CAP d'aujourd'hui et ses écarts"

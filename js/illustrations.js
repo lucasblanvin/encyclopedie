@@ -27,6 +27,8 @@
 
   // Une grande illustration par type de fiche (120×90)
   const TYPES = {
+    article: '<rect x="34" y="14" width="52" height="68" rx="4"/><rect x="48" y="9" width="24" height="10" rx="3"/><path d="M44 34l4 4 7-8M44 50l4 4 7-8M44 66l4 4 7-8" stroke-width="1.6"/><path d="M62 35h16M62 51h16M62 67h12" stroke-width="1.4"/><path d="M92 74c4-6 10-6 14 0" stroke-width="1"/><path d="M99 52v-14M94 43l5-5 5 5" stroke-width="1.2"/>',
+
     recette: '<ellipse cx="60" cy="56" rx="52" ry="17"/><ellipse cx="60" cy="53" rx="39" ry="11.5" stroke-width="1"/><circle cx="47" cy="51" r="5"/><circle cx="60" cy="49" r="5.5"/><circle cx="72" cy="52" r="4.5"/><circle cx="54" cy="56" r="2.6" stroke="var(--accent2)"/><circle cx="67" cy="57" r="2.6" stroke="var(--accent2)"/><path d="M42 46c1.2-1.6 3-1.6 4 0M74 47c1.2-1.6 3-1.6 4 0" stroke="var(--accent2)"/><path d="M56 30c-3-4 2-6-1-10M65 29c-3-4 2-6-1-10" stroke="var(--accent2)" stroke-width="1.1"/><path d="M8 82h104" stroke-width="1"/>',
     technique: '<path d="M74 10c12 12 12 30-2 42-6 6-13 8-18 6M74 10c-12 0-26 12-30 26-2 8 2 15 10 16"/><path d="M62 22c6 6 6 16-1 22M56 18c-6 4-10 11-10 18" stroke-width="1"/><path d="M54 58L28 84"/><path d="M84 66c6 2 10 6 12 12M90 60c3 0 6 1 8 3" stroke="var(--accent2)"/>',
     produit: '<path d="M22 46h76l-8 32H30z"/><path d="M30 46c0-16 13-28 30-28s30 12 30 28"/><path d="M38 60h44M36 70h48" stroke-width="1"/><circle cx="45" cy="38" r="7" stroke="var(--accent2)"/><path d="M62 40c4-10 14-12 20-8-4 8-12 11-20 8z" stroke="var(--accent2)"/>',

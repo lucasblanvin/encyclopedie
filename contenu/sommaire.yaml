@@ -29,12 +29,12 @@ livres:
         titre: "Hygiène, sécurité et réglementation"
         description: "HACCP, allergènes, conservation, sécurité, nutrition."
         chapitres:
-          - {id: hygiene, titre: "Hygiène et HACCP", fiches: []}
-          - {id: allergenes, titre: "Les 14 allergènes", fiches: []}
-          - {id: conservation, titre: "Conservation (règles et températures)", fiches: []}
-          - {id: securite, titre: "Sécurité au travail", fiches: []}
-          - {id: reglementation, titre: "Réglementation", fiches: []}
-          - {id: nutrition, titre: "Nutrition et équilibre alimentaire", fiches: []}
+          - {id: hygiene, titre: "Hygiène et HACCP", fiches: [haccp, dangers-alimentaires, marche-en-avant, hygiene-personnel, nettoyage-desinfection, reception-tracabilite]}
+          - {id: allergenes, titre: "Les 14 allergènes", fiches: [quatorze-allergenes]}
+          - {id: conservation, titre: "Conservation (règles et températures)", fiches: [temperatures-reglementaires, liaisons-froide-chaude, dates-etiquetage, congelation-decongelation, procedes-conservation]}
+          - {id: securite, titre: "Sécurité au travail", fiches: [securite-cuisine]}
+          - {id: reglementation, titre: "Réglementation", fiches: [reglementation-hygiene]}
+          - {id: nutrition, titre: "Nutrition et équilibre alimentaire", fiches: [nutrition-bases]}
       - id: le-poste
         icone: techniques
         titre: "Le poste de travail"

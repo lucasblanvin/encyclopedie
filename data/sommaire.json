@@ -69,32 +69,188 @@
     {
      "id": "hygiene",
      "titre": "Hygiène et HACCP",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "haccp",
+       "titre": "La méthode HACCP et le plan de maîtrise sanitaire",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Analyser les dangers, repérer les points critiques, les surveiller et le prouver ; le cœur de l'hygiène en cuisine.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "dangers-alimentaires",
+       "titre": "Les microbes et les dangers alimentaires",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Bactéries, virus, parasites, moisissures ; ce qui les fait se multiplier, les principales intoxications et comment les éviter.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "marche-en-avant",
+       "titre": "La marche en avant et l'organisation des locaux",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Faire avancer les produits du sale vers le propre, sans jamais revenir en arrière ; séparer dans l'espace ou dans le temps.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "hygiene-personnel",
+       "titre": "L'hygiène du personnel et la tenue",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Lavage des mains, tenue professionnelle, état de santé, comportement au poste ; le cuisinier est la première source de contamination.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "nettoyage-desinfection",
+       "titre": "Le nettoyage et la désinfection",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Nettoyer enlève la saleté, désinfecter tue les microbes ; le cercle de Sinner, les étapes, les produits et le plan de nettoyage.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "reception-tracabilite",
+       "titre": "La réception des marchandises et la traçabilité",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Contrôler chaque livraison, refuser ce qui n'est pas conforme, garder la trace de l'origine des produits ; retrait, rappel et plats témoins.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "allergenes",
      "titre": "Les 14 allergènes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "quatorze-allergenes",
+       "titre": "Les 14 allergènes à déclaration obligatoire",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "La liste européenne, les sources cachées, l'obligation d'informer par écrit, éviter les contaminations croisées et réagir en cas de malaise.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "conservation",
      "titre": "Conservation (règles et températures)",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "temperatures-reglementaires",
+       "titre": "Les températures réglementaires",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Le tableau à connaître par cœur ; températures de stockage, de maintien, de refroidissement et de remise en température.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "liaisons-froide-chaude",
+       "titre": "Liaison froide, liaison chaude, refroidissement et remise en température",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Préparer à l'avance sans danger ; refroidir en moins de 2 heures, réchauffer en moins d'1 heure, maintenir à 63 °C.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "dates-etiquetage",
+       "titre": "Les dates (DLC, DDM) et l'étiquetage en cuisine",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "À consommer jusqu'au, à consommer de préférence avant ; étiqueter ses préparations, gérer les produits ouverts et le premier entré, premier sorti.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "congelation-decongelation",
+       "titre": "Congélation, surgélation et décongélation",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Le froid négatif arrête les microbes sans les tuer ; congeler vite, stocker à −18 °C, décongeler au froid, ne jamais recongeler.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "procedes-conservation",
+       "titre": "Les procédés de conservation",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Froid, chaleur, retrait de l'eau, sel, sucre, acidité, fumée, absence d'air ; comment chaque procédé agit sur les microbes.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "securite",
      "titre": "Sécurité au travail",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "securite-cuisine",
+       "titre": "La sécurité au travail en cuisine",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Coupures, brûlures, chutes, dos, électricité, gaz, feu, produits chimiques ; prévenir, se protéger et réagir.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "reglementation",
      "titre": "Réglementation",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "reglementation-hygiene",
+       "titre": "La réglementation de l'hygiène en restauration",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Le paquet hygiène, l'arrêté de 2009, la formation obligatoire de 14 heures, la déclaration, les contrôles et Alim'confiance.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "nutrition",
      "titre": "Nutrition et équilibre alimentaire",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "nutrition-bases",
+       "titre": "Les bases de la nutrition et l'équilibre alimentaire",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Nutriments, énergie, groupes d'aliments, repères du PNNS, construire un menu équilibré et cuisiner sans détruire les nutriments.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },

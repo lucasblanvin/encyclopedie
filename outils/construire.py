@@ -32,7 +32,7 @@ TYPES = {
 }
 NIVEAUX = {"CAP", "BP", "Chef"}
 CLASSES_SECTION = {
-    "science", "hygiene", "histoire", "critique", "astuce", "bp", "chef",
+    "science", "hygiene", "histoire", "critique", "astuce", "bp", "chef", "examen", "retenir",
     "temperatures", "adaptations", "sources",
 }
 

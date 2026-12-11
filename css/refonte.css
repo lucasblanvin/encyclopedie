@@ -665,3 +665,14 @@ dialog.feuille [data-nv] small { display: block; font-size: .82rem; color: var(-
 .partie-tete:is(.conv-tete, .carnet-tete) { color: var(--ink); }
 .partie-tete:is(.conv-tete, .carnet-tete) :is(.grand-titre, .discret) { color: var(--ink); }
 .partie-tete:is(.conv-tete, .carnet-tete) .sur-titre { color: var(--accent); }
+
+/* ═════════ Encadrés « À savoir pour l'examen » et « À retenir » ═════════ */
+.fiche .sec-examen { position: relative; padding: 16px 16px 12px; border-radius: 14px; border: 2px solid var(--accent); background: color-mix(in srgb, var(--accent) 7%, var(--surface)); }
+.fiche .sec-examen::before { content: "CAP"; position: absolute; top: -11px; right: 14px; padding: 2px 10px; border-radius: 99px; background: var(--accent); color: var(--sur-accent); font-size: .72rem; font-weight: 700; letter-spacing: .1em; }
+.fiche .sec-examen .sec-etiquette { color: var(--accent); }
+.fiche .sec-examen h3 { color: var(--accent); }
+.fiche .sec-retenir { padding: 14px 16px; border-radius: 14px; background: var(--surface2); border-left: 4px solid var(--accent2); }
+.fiche .sec-retenir table { font-size: .95rem; }
+[data-style="livre"] .fiche .sec-examen { border-radius: 0; border-width: 1px; outline: 1px solid var(--accent); outline-offset: 3px; }
+[data-style="carnet"] .fiche .sec-examen { border-style: dashed; border-radius: 4px; transform: rotate(-.4deg); }
+[data-style="carnet"] .fiche .sec-examen::before { content: "EXAMEN"; transform: rotate(4deg); border-radius: 3px; }

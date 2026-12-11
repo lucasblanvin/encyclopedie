@@ -38,7 +38,7 @@
   const SECTIONS = {
     science: "Pourquoi ça marche", hygiene: "Hygiène", histoire: "Histoire", critique: "Points critiques",
     astuce: "Astuce de chef", bp: "Palier BP", chef: "Palier Chef", temperatures: "Températures",
-    adaptations: "Adaptations", sources: "Sources",
+    adaptations: "Adaptations", sources: "Sources", examen: "À savoir pour l'examen", retenir: "À retenir",
   };
   const META = {
     produit: [["famille", "Famille"]],
