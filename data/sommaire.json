@@ -669,7 +669,108 @@
     {
      "id": "cuissons",
      "titre": "Les modes de cuisson",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "modes-de-cuisson",
+       "titre": "Les modes de cuisson",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Ce que la chaleur fait aux aliments, les trois familles de cuisson (avec brunissement, sans brunissement, combinées), températures à cœur, repos et appoints de cuisson.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "rotir",
+       "titre": "Rôtir",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Cuire au four ou à la broche, à chaleur sèche, en arrosant ; préparer, saisir, conduire la cuisson, laisser reposer, faire le jus.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "griller",
+       "titre": "Griller",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Cuire par contact avec une grille ou une plancha très chaude ; quadriller, appoints, griller viandes, poissons, légumes, charcuteries.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "sauter",
+       "titre": "Sauter, sauter déglacer",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Cuire vivement à la poêle ou au sautoir dans peu de matière grasse ; sauter des pièces (tournedos, escalopes), déglacer, sauter des légumes ; le sauté de volaille.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "poeler",
+       "titre": "Poêler (cuisson en cocotte)",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "La cuisson classique à couvert, au four, sur matignon et au beurre ; volailles et viandes blanches tendres, fond de poêlage, cuisson en cocotte.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "braiser",
+       "titre": "Braiser",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Cuire longuement à couvert, au four, avec peu de liquide ; braiser à brun (grosses pièces de viande), à blanc (légumes, abats), à court mouillement (poissons).",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "ragouts",
+       "titre": "Les ragoûts (bruns et blancs)",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Cuire en morceaux dans une sauce ; ragoûts à brun (navarin, bourguignon, sauté de veau), à blanc (blanquette, fricassée, irish stew) ; singer, mouiller, garnir.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "pocher-vapeur",
+       "titre": "Pocher, cuire à la vapeur, en papillote",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Cuire dans un liquide frémissant (départ à froid ou à chaud), à la vapeur, en papillote ; viandes, volailles, poissons, œufs, légumes, fruits.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "frire",
+       "titre": "Frire",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Cuire en bain d'huile chaude ; températures, enrobages (fariner, paner, pâte à frire), frites en deux bains, entretien du bain, sécurité.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "cuissons-legumes",
+       "titre": "Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les cuissons propres aux légumes ; garder les légumes verts bien verts, glacer carottes et petits oignons, étuver, cuire à blanc les artichauts et champignons.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "feu",
@@ -679,12 +780,54 @@
     {
      "id": "cuissons-oeufs",
      "titre": "Cuissons des œufs",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "oeufs-cuissons",
+       "titre": "Les cuissons des œufs",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Œufs coque, mollets, durs, pochés, cocotte, au plat, brouillés, omelettes plates et roulées ; temps, gestes et températures.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "feculents",
      "titre": "Cuissons du riz, des pâtes et des pommes de terre",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisson-riz",
+       "titre": "Cuire le riz, la semoule et les céréales",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Riz créole, pilaf, risotto, riz au lait ; semoule de couscous, boulgour, quinoa ; quantités, liquides et temps.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "cuisson-pates",
+       "titre": "Cuire les pâtes",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les pâtes sèches et fraîches, la règle 1-10-100, al dente, lier à la sauce avec l'eau de cuisson, garder au chaud.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "pommes-de-terre-cuissons",
+       "titre": "Les cuissons des pommes de terre",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Choisir la variété, puis à l'anglaise, vapeur, purée, duchesse, dauphine, sautées, rissolées, château, fondantes, frites, gratin dauphinois, Anna, boulangère.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "pates-fraiches",
@@ -694,7 +837,18 @@
     {
      "id": "sous-vide",
      "titre": "Sous vide et basse température",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "sous-vide-basse-temperature",
+       "titre": "Cuisson sous vide et à basse température",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Cuire à température précise et basse, au four ou au bain-marie, en sac sous vide ou non ; principes, repères de température, hygiène stricte.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },

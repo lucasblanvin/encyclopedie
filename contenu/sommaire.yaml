@@ -128,12 +128,12 @@ livres:
         titre: "Les cuissons"
         description: "Modes de cuisson, feu, œufs, féculents, sous vide."
         chapitres:
-          - {id: cuissons, titre: "Les modes de cuisson", fiches: []}
+          - {id: cuissons, titre: "Les modes de cuisson", fiches: [modes-de-cuisson, rotir, griller, sauter, poeler, braiser, ragouts, pocher-vapeur, frire, cuissons-legumes]}
           - {id: feu, titre: "Cuisine au feu", fiches: []}
-          - {id: cuissons-oeufs, titre: "Cuissons des œufs", fiches: []}
-          - {id: feculents, titre: "Cuissons du riz, des pâtes et des pommes de terre", fiches: []}
+          - {id: cuissons-oeufs, titre: "Cuissons des œufs", fiches: [oeufs-cuissons]}
+          - {id: feculents, titre: "Cuissons du riz, des pâtes et des pommes de terre", fiches: [cuisson-riz, cuisson-pates, pommes-de-terre-cuissons]}
           - {id: pates-fraiches, titre: "Pâtes fraîches et gnocchis", fiches: []}
-          - {id: sous-vide, titre: "Sous vide et basse température", fiches: []}
+          - {id: sous-vide, titre: "Sous vide et basse température", fiches: [sous-vide-basse-temperature]}
       - id: sauces
         icone: france
         titre: "Fonds et sauces"

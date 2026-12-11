@@ -1,6 +1,17 @@
 {
- "version": "787476329c",
+ "version": "aff6ce0aee",
  "nouveautes": [
+  {
+   "date": "2026-12-11",
+   "titre": "Les cuissons (15 fiches)",
+   "details": [
+    "Les modes de cuisson : avec et sans brunissement, combinées ; températures à cœur, appoints, repos",
+    "Rôtir, griller, sauter et déglacer, poêler, braiser, ragoûts bruns et blancs, pocher et vapeur, frire",
+    "Les cuissons des légumes : anglaise, étuver, glacer, cuire à blanc",
+    "Les œufs (coque, poché, cocotte, brouillés, omelettes), le riz (créole, pilaf, risotto), les pâtes, les pommes de terre (purée, duchesse, dauphine, gratin dauphinois…)",
+    "Cuisson sous vide et à basse température, avec ses règles d'hygiène"
+   ]
+  },
   {
    "date": "2026-12-11",
    "titre": "Les sauces (10 fiches)",
@@ -218,5 +229,5 @@
    ]
   }
  ],
- "fiches": 51
+ "fiches": 66
 }

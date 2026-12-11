@@ -90,7 +90,7 @@ Dans les recettes, sauf mention contraire, on compte des œufs **moyens (M)**.
 | Dur | eau bouillante | 9 à 10 min, puis eau glacée | blanc et jaune pris |
 | Poché | eau frémissante vinaigrée, sans sel | 3 min | blanc enveloppant, jaune coulant |
 
-Les temps varient selon le calibre et la température de départ : faire un essai. Plus de détails dans la fiche « Cuissons des œufs » (à venir).
+Les temps varient selon le calibre et la température de départ : faire un essai. Plus de détails dans [les cuissons des œufs](fiche:oeufs-cuissons).
 
 ## Pourquoi ça marche {.science}
 
