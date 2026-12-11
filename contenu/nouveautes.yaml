@@ -1,5 +1,14 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-11
+  titre: Le convertisseur refait
+  details:
+    - "5 onglets : poids et volumes, températures, recette, moules, équivalences"
+    - "Volume → poids et poids → volume pour 25 produits ; unités des recettes étrangères (oz, lb, cup)"
+    - "Four en °C, °F et thermostat, chaleur tournante ; repères de cuisson du sucre"
+    - "Coefficient par couverts ou par ingrédient, et une liste d'ingrédients recalculée d'un coup"
+    - "Pourcentage du boulanger ; moules ronds, carrés et rectangulaires"
+    - "Gélatine, levure fraîche ou sèche, œufs en grammes"
+- date: 2026-12-11
   titre: Réglages repensés
   details:
     - "Un sommaire en 6 rubriques, chacune sur sa page, avec un résumé de tes choix"

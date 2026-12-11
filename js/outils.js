@@ -155,42 +155,155 @@
   };
 
   // ───────────── Convertisseur ─────────────
-  // Masses volumiques moyennes (g par mL), pour passer d'une cuillère ou d'un volume à un poids.
-  const DENSITES = [["Eau", 1], ["Lait", 1.03], ["Crème liquide", 1], ["Huile", 0.92], ["Beurre fondu", 0.91], ["Miel", 1.4],
-    ["Farine", 0.55], ["Sucre semoule", 0.85], ["Sucre glace", 0.56], ["Sel fin", 1.2], ["Riz cru", 0.85], ["Cacao en poudre", 0.45], ["Poudre d'amande", 0.4]];
-  const VOLUMES = [["mL", 1], ["cL", 10], ["dL", 100], ["L", 1000], ["cuillère à café", 5], ["cuillère à soupe", 15], ["tasse (25 cL)", 250]];
+  // Masses volumiques moyennes (g par mL), produit versé sans tasser. Valeurs indicatives : peser reste la règle.
+  const DENSITES = [
+    ["Liquides", [["Eau", 1], ["Lait entier", 1.03], ["Crème liquide", 1], ["Huile", 0.92], ["Beurre fondu", 0.91], ["Vin", 0.99], ["Vinaigre", 1.01], ["Miel", 1.42], ["Sirop d'érable", 1.32], ["Sauce soja", 1.15]]],
+    ["Poudres et sucres", [["Farine", 0.55], ["Fécule de maïs", 0.55], ["Sucre semoule", 0.85], ["Cassonade", 0.85], ["Sucre glace", 0.56], ["Sel fin", 1.2], ["Gros sel", 1], ["Cacao en poudre", 0.45], ["Poudre d'amande", 0.4], ["Levure chimique", 0.9]]],
+    ["Grains", [["Riz cru", 0.85], ["Semoule fine", 0.7], ["Flocons d'avoine", 0.4], ["Lentilles", 0.8], ["Noix de coco râpée", 0.35]]],
+  ];
+  const PRODUITS = DENSITES.flatMap(([, l]) => l);
+  const VOLUMES = [["mL", 1], ["cL", 10], ["dL", 100], ["L", 1000], ["cuillère à café", 5], ["cuillère à soupe", 15], ["verre (20 cL)", 200], ["cup US", 240], ["fl oz US", 29.57]];
+  const POIDS = [["g", 1], ["kg", 1000], ["oz", 28.35], ["lb", 453.6]];
+  const SUCRE = [["Nappé", "105 °C"], ["Petit filet", "106 à 110 °C"], ["Petit boulé", "112 à 116 °C"], ["Gros boulé", "120 à 125 °C"], ["Petit cassé", "130 à 135 °C"], ["Grand cassé", "145 à 150 °C"], ["Caramel clair", "155 à 165 °C"], ["Caramel brun", "170 à 180 °C"]];
+  const ONGLETS_CONV = [["poids", "Poids et volumes"], ["temp", "Températures"], ["recette", "Recette"], ["moule", "Moules"], ["equiv", "Équivalences"]];
+  let ongletConv = "poids";
 
   E.routes.convertisseur = async function () {
     E.titre("Convertisseur"); E.onglet("outils");
-    E.principal.innerHTML = `
-      <header class="partie-tete"><span class="sur-titre">Outils</span><h2 class="grand-titre">Convertisseur</h2></header>
-      <section class="bloc conv"><h3 class="bloc-titre">Volume → poids</h3>
-        <div class="conv-ligne"><input id="v-q" class="champ" type="number" inputmode="decimal" value="1" aria-label="Quantité">
-          <select id="v-u" class="champ" aria-label="Unité">${VOLUMES.map(([n], i) => `<option value="${i}" ${i === 5 ? "selected" : ""}>${n}</option>`).join("")}</select>
-          <span>de</span><select id="v-p" class="champ" aria-label="Produit">${DENSITES.map(([n], i) => `<option value="${i}" ${i === 6 ? "selected" : ""}>${n}</option>`).join("")}</select></div>
-        <p class="conv-resultat" id="v-r"></p>
-        <p class="discret">Valeurs moyennes, rases et non tassées : pour une recette précise, toujours peser.</p></section>
-      <section class="bloc conv"><h3 class="bloc-titre">Four</h3>
-        <div class="conv-ligne"><span>Thermostat</span><input id="f-t" class="champ" type="number" inputmode="decimal" value="6" min="1" max="10" aria-label="Thermostat"></div>
-        <p class="conv-resultat" id="f-r"></p>
-        <p class="discret">Repère courant : thermostat × 30 °C. En chaleur tournante, baisser d'environ 20 °C. Chaque four est différent : vérifier avec un thermomètre de four.</p></section>
-      <section class="bloc conv"><h3 class="bloc-titre">Changer de moule</h3>
-        <div class="conv-ligne"><span>Recette pour un moule rond de</span><input id="m-a" class="champ" type="number" inputmode="decimal" value="22" aria-label="Diamètre d'origine"><span>cm</span></div>
-        <div class="conv-ligne"><span>J'ai un moule rond de</span><input id="m-b" class="champ" type="number" inputmode="decimal" value="26" aria-label="Diamètre disponible"><span>cm</span></div>
-        <p class="conv-resultat" id="m-r"></p>
-        <p class="discret">Les quantités suivent la surface du moule (même hauteur de pâte) ; le temps de cuisson change peu si l'épaisseur reste la même.</p></section>`;
-    const calc = () => {
-      const q = parseFloat($("#v-q").value) || 0;
-      const ml = q * VOLUMES[+$("#v-u").value][1];
-      const [nom, d] = DENSITES[+$("#v-p").value];
-      $("#v-r").innerHTML = `≈ <b>${E.nombre(ml * d, ml * d < 10 ? 1 : 0)} g</b> de ${nom.toLowerCase()} <span class="discret">(${E.nombre(ml, 1)} mL)</span>`;
-      const t = parseFloat($("#f-t").value) || 0;
-      $("#f-r").innerHTML = `Thermostat ${E.nombre(t, 1)} ≈ <b>${Math.round(t * 30)} °C</b> · chaleur tournante ≈ <b>${Math.round(t * 30 - 20)} °C</b>`;
-      const a = parseFloat($("#m-a").value) || 1, b = parseFloat($("#m-b").value) || 1;
-      $("#m-r").innerHTML = `Multiplier toutes les quantités par <b>${E.nombre((b / a) ** 2, 2)}</b>`;
+    const opt = (l, sel) => l.map(([n], i) => `<option value="${i}" ${i === sel ? "selected" : ""}>${n}</option>`).join("");
+    const produits = (sel) => DENSITES.map(([g, l]) => `<optgroup label="${g}">${l.map(([n]) => { const i = PRODUITS.findIndex((x) => x[0] === n); return `<option value="${i}" ${i === sel ? "selected" : ""}>${n}</option>`; }).join("")}</optgroup>`).join("");
+    const num = (id, v, label, extra = "") => `<input id="${id}" class="champ" type="number" inputmode="decimal" value="${v}" aria-label="${label}" ${extra}>`;
+    const PANNEAUX = {
+      poids: `
+        <section class="bloc conv"><h3 class="bloc-titre">Volume → poids</h3>
+          <div class="conv-ligne">${num("v-q", 1, "Quantité")}<select id="v-u" class="champ" aria-label="Unité">${opt(VOLUMES, 5)}</select></div>
+          <div class="conv-ligne"><span>de</span><select id="v-p" class="champ" aria-label="Produit">${produits(10)}</select></div>
+          <p class="conv-resultat" id="v-r"></p></section>
+        <section class="bloc conv"><h3 class="bloc-titre">Poids → volume</h3>
+          <div class="conv-ligne">${num("w-q", 100, "Poids")}<span>g de</span><select id="w-p" class="champ" aria-label="Produit">${produits(1)}</select></div>
+          <p class="conv-resultat" id="w-r"></p></section>
+        <section class="bloc conv"><h3 class="bloc-titre">Recettes étrangères</h3>
+          <div class="conv-ligne">${num("u-q", 1, "Quantité")}<select id="u-u" class="champ" aria-label="Unité">${opt(POIDS, 2)}</select></div>
+          <p class="conv-resultat" id="u-r"></p></section>
+        <p class="discret">Valeurs moyennes, produit versé sans tasser et cuillère rase. Pour une recette précise, toujours peser.</p>`,
+      temp: `
+        <section class="bloc conv"><h3 class="bloc-titre">Four</h3>
+          <div class="conv-ligne">${num("t-c", 180, "Degrés Celsius")}<span>°C</span></div>
+          <p class="conv-resultat" id="t-r"></p>
+          <div class="conv-ligne"><span>Thermostat</span>${num("t-th", 6, "Thermostat", 'min="1" max="10" step="0.5"')}</div>
+          <p class="conv-resultat" id="t-r2"></p>
+          <div class="conv-ligne">${num("t-f", 350, "Degrés Fahrenheit")}<span>°F</span></div>
+          <p class="conv-resultat" id="t-r3"></p>
+          <p class="discret">Repère courant : thermostat × 30 °C. En chaleur tournante, baisser d'environ 20 °C. Chaque four est différent : vérifier avec un thermomètre de four.</p></section>
+        <section class="bloc conv"><h3 class="bloc-titre">Cuisson du sucre</h3>
+          <ul class="conv-table">${SUCRE.map(([n, t]) => `<li><span>${n}</span><b>${t}</b></li>`).join("")}</ul>
+          <p class="discret">Repères usuels, au thermomètre à sucre. Les manuels varient de quelques degrés.</p></section>`,
+      recette: `
+        <section class="bloc conv"><h3 class="bloc-titre">Coefficient</h3>
+          <div class="segment" id="k-mode"><button data-k="couverts" class="actif">Par couverts</button><button data-k="ingr">Par un ingrédient</button></div>
+          <div id="k-couverts"><div class="conv-ligne"><span>Recette pour</span>${num("k-a", 4, "Couverts de la recette")}<span>, j'en veux</span>${num("k-b", 10, "Couverts voulus")}</div></div>
+          <div id="k-ingr" hidden><div class="conv-ligne"><span>La recette demande</span>${num("k-c", 250, "Quantité de la recette")}<span>, j'ai</span>${num("k-d", 400, "Quantité disponible")}</div></div>
+          <p class="conv-resultat" id="k-r"></p></section>
+        <section class="bloc conv"><h3 class="bloc-titre">Recalculer une liste</h3>
+          <textarea id="k-liste" class="champ" rows="6" placeholder="Colle ou écris tes ingrédients, un par ligne :&#10;250 g farine&#10;3 œufs&#10;12 cl lait"></textarea>
+          <div id="k-sortie" class="conv-sortie"></div>
+          <button class="btn" id="k-copier">Copier le résultat</button></section>
+        <section class="bloc conv"><h3 class="bloc-titre">Pourcentage du boulanger</h3>
+          <div class="conv-ligne"><span>Farine</span>${num("b-f", 1000, "Farine en grammes")}<span>g</span></div>
+          <div class="conv-ligne"><span>Eau</span>${num("b-e", 65, "Hydratation en %")}<span>% · sel</span>${num("b-s", 2, "Sel en %")}<span>% · levure</span>${num("b-l", 2, "Levure en %")}<span>%</span></div>
+          <p class="conv-resultat" id="b-r"></p>
+          <p class="discret">En boulangerie, tout se calcule par rapport au poids de farine (100 %).</p></section>`,
+      moule: `
+        <section class="bloc conv"><h3 class="bloc-titre">Moule de la recette</h3>
+          <div class="segment" id="m1-forme"><button data-f="rond" class="actif">Rond</button><button data-f="carre">Carré</button><button data-f="rect">Rectangle</button></div>
+          <div class="conv-ligne">${num("m1-a", 22, "Dimension 1")}<span id="m1-x" hidden>×</span>${num("m1-b", 30, "Dimension 2", "hidden")}<span>cm</span></div></section>
+        <section class="bloc conv"><h3 class="bloc-titre">Mon moule</h3>
+          <div class="segment" id="m2-forme"><button data-f="rond" class="actif">Rond</button><button data-f="carre">Carré</button><button data-f="rect">Rectangle</button></div>
+          <div class="conv-ligne">${num("m2-a", 26, "Dimension 1")}<span id="m2-x" hidden>×</span>${num("m2-b", 30, "Dimension 2", "hidden")}<span>cm</span></div>
+          <p class="conv-resultat" id="m-r"></p>
+          <p class="discret">Les quantités suivent la surface du moule, pour garder la même hauteur de pâte. Si l'épaisseur reste la même, le temps de cuisson change peu ; surveiller la fin de cuisson.</p></section>`,
+      equiv: `
+        <section class="bloc conv"><h3 class="bloc-titre">Gélatine</h3>
+          <div class="conv-ligne">${num("g-f", 4, "Nombre de feuilles")}<span>feuilles de 2 g</span></div>
+          <p class="conv-resultat" id="g-r"></p>
+          <p class="discret">Gélatine en poudre et en feuilles : à poids égal, prise comparable (vérifier la force indiquée sur le paquet). L'agar-agar ne remplace pas la gélatine gramme pour gramme : il gélifie beaucoup plus et doit bouillir ; suivre le dosage du fabricant.</p></section>
+        <section class="bloc conv"><h3 class="bloc-titre">Levure de boulanger</h3>
+          <div class="conv-ligne">${num("l-f", 20, "Levure fraîche en grammes")}<span>g de levure fraîche</span></div>
+          <p class="conv-resultat" id="l-r"></p>
+          <p class="discret">Repère courant : levure sèche active ≈ moitié du poids de levure fraîche ; levure sèche instantanée ≈ un tiers.</p></section>
+        <section class="bloc conv"><h3 class="bloc-titre">Œufs</h3>
+          <div class="conv-ligne">${num("o-n", 4, "Nombre d'œufs")}<span>œufs moyens</span></div>
+          <p class="conv-resultat" id="o-r"></p>
+          <p class="discret">Œuf moyen (calibre M) sans coquille : environ 50 g, dont 30 g de blanc et 20 g de jaune. En pâtisserie, peser les œufs.</p></section>`,
     };
-    $$(".conv input, .conv select").forEach((c) => c.addEventListener("input", calc));
-    calc();
+    E.principal.innerHTML = `
+      <header class="partie-tete conv-tete"><span class="sur-titre">Outils</span><h2 class="grand-titre">Convertisseur</h2></header>
+      <div class="onglets conv-onglets" role="tablist">${ONGLETS_CONV.map(([v, l]) => `<button role="tab" data-conv="${v}" aria-selected="${v === ongletConv}">${l}</button>`).join("")}</div>
+      <div id="conv-panneau"></div>`;
+    const g = (id) => parseFloat(String(($("#" + id) || {}).value || "").replace(",", ".")) || 0;
+    const nb = (x, d) => E.nombre(x, d == null ? (x < 10 ? 1 : 0) : d);
+    let k = 1;
+    const formes = { m1: "rond", m2: "rond" };
+    const surface = (m) => { const a = g(m + "-a"), b = g(m + "-b"); return formes[m] === "rond" ? Math.PI * (a / 2) ** 2 : formes[m] === "carre" ? a * a : a * b; };
+    function recalculerListe() {
+      const t = $("#k-liste"); if (!t) return;
+      const lignes = t.value.split("\n").filter((x) => x.trim());
+      $("#k-sortie").innerHTML = lignes.length ? `<ul class="conv-table">${lignes.map((l) => {
+        const m = /^\s*(\d+(?:[.,]\d+)?)(\s*)(.*)$/.exec(l);
+        if (!m) return `<li><span>${esc(l)}</span><b>—</b></li>`;
+        const v = parseFloat(m[1].replace(",", ".")) * k;
+        return `<li><span>${esc(m[3])}</span><b>${nb(v, v < 10 ? 1 : 0)}</b></li>`;
+      }).join("")}</ul>` : "";
+    }
+    function calc() {
+      if (ongletConv === "poids") {
+        const ml = g("v-q") * VOLUMES[+$("#v-u").value][1], [n, d] = PRODUITS[+$("#v-p").value];
+        $("#v-r").innerHTML = `≈ <b>${nb(ml * d)} g</b> de ${n.toLowerCase()} <span class="discret">(${nb(ml, 1)} mL)</span>`;
+        const [n2, d2] = PRODUITS[+$("#w-p").value], ml2 = g("w-q") / d2;
+        $("#w-r").innerHTML = `≈ <b>${nb(ml2)} mL</b> · ${nb(ml2 / 15, 1)} cuillères à soupe · ${nb(ml2 / 5, 1)} cuillères à café <span class="discret">(${n2.toLowerCase()})</span>`;
+        const gr = g("u-q") * POIDS[+$("#u-u").value][1];
+        $("#u-r").innerHTML = `= <b>${nb(gr, gr < 10 ? 1 : 0)} g</b>`;
+      } else if (ongletConv === "temp") {
+        const c = g("t-c"); $("#t-r").innerHTML = `= <b>${Math.round(c * 9 / 5 + 32)} °F</b> · thermostat ≈ <b>${nb(c / 30, 1)}</b> · en chaleur tournante ≈ <b>${Math.round(c - 20)} °C</b>`;
+        const t = g("t-th"); $("#t-r2").innerHTML = `≈ <b>${Math.round(t * 30)} °C</b> · chaleur tournante ≈ <b>${Math.round(t * 30 - 20)} °C</b>`;
+        const f = g("t-f"); $("#t-r3").innerHTML = `= <b>${Math.round((f - 32) * 5 / 9)} °C</b>`;
+      } else if (ongletConv === "recette") {
+        const ingr = !$("#k-ingr").hidden;
+        k = ingr ? g("k-d") / (g("k-c") || 1) : g("k-b") / (g("k-a") || 1);
+        $("#k-r").innerHTML = `Multiplier toutes les quantités par <b>${nb(k, 2)}</b>`;
+        recalculerListe();
+        const fa = g("b-f");
+        $("#b-r").innerHTML = `Eau <b>${nb(fa * g("b-e") / 100, 0)} g</b> · sel <b>${nb(fa * g("b-s") / 100, 1)} g</b> · levure <b>${nb(fa * g("b-l") / 100, 1)} g</b> · pâte ≈ <b>${nb(fa * (1 + (g("b-e") + g("b-s") + g("b-l")) / 100), 0)} g</b>`;
+      } else if (ongletConv === "moule") {
+        const r = surface("m2") / (surface("m1") || 1);
+        $("#m-r").innerHTML = `Multiplier toutes les quantités par <b>${nb(r, 2)}</b> <span class="discret">(${nb(surface("m1"), 0)} → ${nb(surface("m2"), 0)} cm²)</span>`;
+      } else {
+        const fe = g("g-f"); $("#g-r").innerHTML = `= <b>${nb(fe * 2, 0)} g</b> de gélatine`;
+        const lf = g("l-f"); $("#l-r").innerHTML = `Sèche active ≈ <b>${nb(lf / 2, 1)} g</b> · instantanée ≈ <b>${nb(lf / 3, 1)} g</b>`;
+        const o = g("o-n"); $("#o-r").innerHTML = `≈ <b>${nb(o * 50, 0)} g</b> · blancs ${nb(o * 30, 0)} g · jaunes ${nb(o * 20, 0)} g`;
+      }
+    }
+    function panneau() {
+      $("#conv-panneau").innerHTML = PANNEAUX[ongletConv];
+      $$("#conv-panneau input, #conv-panneau select, #conv-panneau textarea").forEach((c) => c.addEventListener("input", calc));
+      $$("#k-mode [data-k]").forEach((b) => b.onclick = () => {
+        $$("#k-mode [data-k]").forEach((x) => x.classList.toggle("actif", x === b));
+        $("#k-couverts").hidden = b.dataset.k !== "couverts"; $("#k-ingr").hidden = b.dataset.k !== "ingr"; calc();
+      });
+      ["m1", "m2"].forEach((m) => $$(`#${m}-forme [data-f]`).forEach((b) => b.onclick = () => {
+        formes[m] = b.dataset.f;
+        $$(`#${m}-forme [data-f]`).forEach((x) => x.classList.toggle("actif", x === b));
+        $(`#${m}-b`).hidden = $(`#${m}-x`).hidden = b.dataset.f !== "rect"; calc();
+      }));
+      const kc = $("#k-copier");
+      if (kc) kc.onclick = async () => {
+        const t = $$("#k-sortie li").map((li) => `${li.querySelector("b").textContent} ${li.querySelector("span").textContent}`).join("\n");
+        try { await navigator.clipboard.writeText(t); toast("Liste copiée"); } catch (e) { toast("Copie impossible"); }
+      };
+      calc();
+    }
+    $$("[data-conv]").forEach((b) => b.onclick = () => { ongletConv = b.dataset.conv; $$("[data-conv]").forEach((x) => x.setAttribute("aria-selected", x === b)); panneau(); });
+    panneau();
   };
 
   // ───────────── Index de A à Z ─────────────
