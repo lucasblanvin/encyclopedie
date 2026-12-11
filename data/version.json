@@ -1,6 +1,16 @@
 {
- "version": "0517fecf86",
+ "version": "787476329c",
  "nouveautes": [
+  {
+   "date": "2026-12-11",
+   "titre": "Les sauces (10 fiches)",
+   "details": [
+    "Sauces mères d'Escoffier, recettes fidèles : béchamel, velouté, sauce tomate, avec la version CAP d'aujourd'hui",
+    "Sauce espagnole et 8 sauces brunes (bordelaise, chasseur, Robert, piquante, madère…), sauces de poisson (vin blanc, Bercy, normande)",
+    "Béarnaise d'Escoffier, beurre blanc nantais, mayonnaise et ses dérivées",
+    "Vinaigrette, ravigote, gribiche ; beurres composés et beurres cuits (clarifié, noisette, meunière)"
+   ]
+  },
   {
    "date": "2026-12-11",
    "titre": "Les fonds et les liaisons (12 fiches)",
@@ -208,5 +218,5 @@
    ]
   }
  ],
- "fiches": 41
+ "fiches": 51
 }

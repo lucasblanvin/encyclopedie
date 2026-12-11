@@ -6,7 +6,7 @@ niveau: CAP
 difficulte: 1
 resume: Arêtes de poissons blancs, oignon, persil, vin blanc et citron, 20 minutes de cuisson. Recette fidèle d'Escoffier, avec la méthode CAP (arêtes suées).
 saisons: [toute-annee]
-allergenes: [poisson, sulfites]
+allergenes: [poissons, sulfites]
 classement: France › National › Cuisine classique › Toute l'année
 tags: [fond, fumet, poisson, base, escoffier, examen]
 recette:

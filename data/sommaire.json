@@ -845,7 +845,58 @@
     {
      "id": "sauces-meres",
      "titre": "Sauces mères et dérivées",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "sauce-bechamel",
+       "titre": "Sauce béchamel et ses dérivées",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Lait lié au roux blanc ; la sauce mère blanche. Recette fidèle d'Escoffier, la version CAP en 15 minutes, et les sauces Mornay, Soubise, crème.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "sauce-veloutee",
+       "titre": "Velouté et sauces blanches dérivées",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Fond blanc lié au roux blond ; la sauce mère des volailles et des veaux. Recette fidèle d'Escoffier, et les sauces allemande, suprême, poulette.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "sauces-brunes",
+       "titre": "Sauce espagnole et sauces brunes",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "L'espagnole d'Escoffier, la demi-glace, et les sauces brunes classiques (bordelaise, chasseur, Robert, piquante, madère, poivrade, diable, lyonnaise) ; la méthode moderne au fond réduit.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "sauce-tomate",
+       "titre": "Sauce tomate",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La sauce tomate classique d'Escoffier, liée à la farine et cuite au four, et la version d'aujourd'hui sans farine ; la tomate concassée et le coulis.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "sauces-poisson",
+       "titre": "Les sauces de poisson",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Velouté de poisson, sauce vin blanc, Bercy, normande, Dugléré ; la réduction de cuisson des poissons pochés montée au beurre.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "sauces-emulsionnees",
@@ -857,6 +908,62 @@
        "type": "technique",
        "niveau": "CAP",
        "resume": "Sauce émulsionnée chaude au beurre, montée sur des jaunes cuits en sabayon. Recette fidèle d'Escoffier et version CAP.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "sauce-bearnaise",
+       "titre": "La sauce béarnaise",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Réduction d'échalote, d'estragon et de vinaigre, jaunes en sabayon, beurre ; la sœur de la hollandaise. Recette fidèle d'Escoffier, version CAP, sauces Choron, Foyot, paloise.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "beurre-blanc",
+       "titre": "Le beurre blanc",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Réduction d'échalotes grises, de vinaigre et de vin blanc, montée au beurre froid ; la sauce nantaise de Clémence Lefeuvre, et le beurre nantais à la crème.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "sauce-mayonnaise",
+       "titre": "La mayonnaise et ses dérivées",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "L'émulsion froide de jaunes et d'huile ; recette fidèle d'Escoffier, version CAP à un jaune, et les sauces rémoulade, tartare, cocktail, aïoli, verte.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sauces-froides-beurres",
+     "titre": "Sauces froides et beurres composés",
+     "fiches": [
+      {
+       "id": "vinaigrette-sauces-froides",
+       "titre": "La vinaigrette et les sauces froides",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Vinaigrette (3 d'huile pour 1 de vinaigre), ravigote et gribiche d'Escoffier, vinaigrettes modernes, sauces au fromage blanc et au yaourt.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "beurres-composes",
+       "titre": "Les beurres composés et les beurres cuits",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Beurre maître d'hôtel, Bercy, d'escargot, colbert ; beurre clarifié, noisette, noir ; recettes d'Escoffier et usages.",
        "saisons": [
         "toute-annee"
        ]

@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "0517fecf86";
+const VERSION = "787476329c";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -27,6 +27,8 @@ const FICHIERS = [
  "assets/icones/icone-maskable-512.png",
  "data/fiches/affuter-couteaux.json",
  "data/fiches/auguste-escoffier.json",
+ "data/fiches/beurre-blanc.json",
+ "data/fiches/beurres-composes.json",
  "data/fiches/blanquette-de-veau.json",
  "data/fiches/bouillon-legumes.json",
  "data/fiches/ciseler-hacher-emincer.json",
@@ -61,11 +63,19 @@ const FICHIERS = [
  "data/fiches/reglementation-hygiene.json",
  "data/fiches/roux.json",
  "data/fiches/safran.json",
+ "data/fiches/sauce-bearnaise.json",
+ "data/fiches/sauce-bechamel.json",
  "data/fiches/sauce-hollandaise.json",
+ "data/fiches/sauce-mayonnaise.json",
+ "data/fiches/sauce-tomate.json",
+ "data/fiches/sauce-veloutee.json",
+ "data/fiches/sauces-brunes.json",
+ "data/fiches/sauces-poisson.json",
  "data/fiches/securite-cuisine.json",
  "data/fiches/taillages-legumes.json",
  "data/fiches/temperatures-reglementaires.json",
  "data/fiches/tourner-legumes.json",
+ "data/fiches/vinaigrette-sauces-froides.json",
  "data/recherche.json",
  "data/sommaire.json",
  "data/version.json"

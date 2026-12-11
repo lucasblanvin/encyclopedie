@@ -141,8 +141,9 @@ livres:
         chapitres:
           - {id: fonds, titre: "Fonds, fumets et bouillons", fiches: [fond-blanc-veau, fond-blanc-volaille, fond-brun-veau, fumet-poisson, court-bouillon-nage, bouillon-legumes, glace-demi-glace, jus-de-veau]}
           - {id: liaisons, titre: "Liaisons", fiches: [roux, liaisons-amidon, liaisons-proteines, monter-au-beurre-reduire]}
-          - {id: sauces-meres, titre: "Sauces mères et dérivées", fiches: []}
-          - {id: sauces-emulsionnees, titre: "Sauces émulsionnées", fiches: [sauce-hollandaise]}
+          - {id: sauces-meres, titre: "Sauces mères et dérivées", fiches: [sauce-bechamel, sauce-veloutee, sauces-brunes, sauce-tomate, sauces-poisson]}
+          - {id: sauces-emulsionnees, titre: "Sauces émulsionnées", fiches: [sauce-hollandaise, sauce-bearnaise, beurre-blanc, sauce-mayonnaise]}
+          - {id: sauces-froides-beurres, titre: "Sauces froides et beurres composés", fiches: [vinaigrette-sauces-froides, beurres-composes]}
           - {id: sauces-modernes, titre: "Sauces modernes", fiches: []}
           - {id: sauces-monde, titre: "Sauces du monde", fiches: []}
       - id: farces
