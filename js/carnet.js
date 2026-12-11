@@ -10,18 +10,23 @@
   function db() {
     if (base) return base;
     base = new Promise((ok, ko) => {
-      const r = indexedDB.open("encyclopedie-carnet", 1);
-      r.onupgradeneeded = () => r.result.createObjectStore("entrees", { keyPath: "id" });
+      const r = indexedDB.open("encyclopedie-carnet", 2);
+      r.onupgradeneeded = () => {
+        const d = r.result;
+        if (!d.objectStoreNames.contains("entrees")) d.createObjectStore("entrees", { keyPath: "id" });
+        // Mes photos sur les fiches du manuel (une recette, une herbe, un produit…)
+        if (!d.objectStoreNames.contains("photos")) d.createObjectStore("photos", { keyPath: "id" }).createIndex("fiche", "fiche");
+      };
       r.onsuccess = () => ok(r.result);
       r.onerror = () => ko(r.error);
     });
     return base;
   }
-  async function op(mode, fn) {
+  async function op(mode, fn, magasin = "entrees") {
     const d = await db();
     return new Promise((ok, ko) => {
-      const t = d.transaction("entrees", mode);
-      const res = fn(t.objectStore("entrees"));
+      const t = d.transaction(magasin, mode);
+      const res = fn(t.objectStore(magasin));
       t.oncomplete = () => ok(res && res.result);
       t.onerror = () => ko(t.error);
     });
@@ -33,6 +38,16 @@
 
   E.exporterCarnet = () => tout().catch(() => []);
   E.importerCarnet = async (liste) => { for (const e of liste || []) await ecrire(e); };
+
+  // ───────────── Mes photos sur les fiches ─────────────
+  E.photos = {
+    deLaFiche: (fiche) => op("readonly", (s) => s.index("fiche").getAll(fiche), "photos").then((l) => (l || []).sort((a, b) => a.date - b.date)).catch(() => []),
+    toutes: () => op("readonly", (s) => s.getAll(), "photos").catch(() => []),
+    ajouter: async (fiche, fichier) => { const p = { id: "p" + Date.now() + Math.random().toString(36).slice(2, 6), fiche, data: await compresser(fichier), date: Date.now(), legende: "" }; await op("readwrite", (s) => s.put(p), "photos"); return p; },
+    modifier: (p) => op("readwrite", (s) => s.put(p), "photos"),
+    supprimer: (id) => op("readwrite", (s) => s.delete(id), "photos"),
+    importer: async (liste) => { for (const p of liste || []) await op("readwrite", (s) => s.put(p), "photos"); },
+  };
 
   // Photo réduite à 1280 px et compressée, pour ménager la mémoire du téléphone.
   function compresser(fichier) {

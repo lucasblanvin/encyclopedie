@@ -9,7 +9,7 @@
   const DEFAUT = {
     reglages: { style: "livre", mode: "auto", taille: 100, niveau: "chef", couverts: null, animations: true },
     favoris: [], historique: [], notes: {}, prix: {}, cases: {},
-    signalements: [], minuteurs: [], versionVue: null, courses: [], menus: [],
+    signalements: [], minuteurs: [], versionVue: null, courses: [], menus: [], couvertures: {},
   };
   let S = charger();
   function charger() {
@@ -468,6 +468,8 @@
         ${r ? `<div class="recette" data-id="${f.id}"></div>` : ""}
         <div data-panel="savoir">${f.intro && r ? `<div class="intro">${md(f.intro)}</div>` : ""}${savoir}</div>
         <div class="cul-de-lampe" aria-hidden="true">${ILLU.culDeLampe()}</div>
+        ${opts.cote ? "" : `<section class="mes-photos"><h3>Mes photos</h3><div class="mp-grille" id="mp-grille"></div>
+          <label class="btn mp-ajout"><input type="file" accept="image/*" id="mp-fichier" hidden multiple><svg viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M9 6l1.5-2h3L15 6"/></svg>Ajouter une photo</label></section>`}
         ${opts.cote ? "" : `<section class="notes"><h3>Mes notes</h3>
           <textarea placeholder="Tes remarques sur cette fiche : « chez moi, 2 min de plus »…">${esc(S.notes[f.id] || "")}</textarea></section>`}
         <p class="folio" aria-hidden="true">— ${folio(f.id)} —</p>
@@ -495,6 +497,49 @@
       clearTimeout(ta.t); ta.t = setTimeout(sauver, 400);
     });
     $$("[data-act]", el).forEach((b) => b.addEventListener("click", () => actionFiche(b.dataset.act, f, el, b)));
+    if (!opts.cote) mesPhotos(f, el);
+  }
+
+  // Mes photos : rangées dans le téléphone, la photo « couverture » remplace le dessin en tête de fiche.
+  async function mesPhotos(f, el) {
+    if (!ENC.photos) return;
+    const grille = $("#mp-grille", el), hero = $(".hero", el);
+    const liste = await ENC.photos.deLaFiche(f.id);
+    const couv = liste.find((p) => p.id === S.couvertures[f.id]);
+    if (couv && hero) { hero.classList.add("avec-photo"); hero.style.setProperty("--photo", `url("${couv.data}")`); }
+    grille.innerHTML = liste.length ? liste.map((p) => `<button class="mp-photo ${couv && couv.id === p.id ? "couv" : ""}" data-photo="${p.id}"><img src="${p.data}" alt="${esc(p.legende || "Ma photo")}" loading="lazy">${p.legende ? `<span>${esc(p.legende)}</span>` : ""}</button>`).join("")
+      : `<p class="discret">Ajoute tes propres photos : ton dressage, le produit acheté au marché, une herbe cueillie…</p>`;
+    $("#mp-fichier", el).onchange = async (ev) => {
+      const fichiers = [...ev.target.files];
+      if (!fichiers.length) return;
+      try {
+        for (const fi of fichiers) await ENC.photos.ajouter(f.id, fi);
+        toast(fichiers.length > 1 ? fichiers.length + " photos ajoutées" : "Photo ajoutée");
+      } catch (e) { toast("Cette image n'a pas pu être enregistrée"); }
+      mesPhotos(f, el);
+    };
+    $$("[data-photo]", grille).forEach((b) => b.onclick = () => {
+      const p = liste.find((x) => x.id === b.dataset.photo);
+      const d = $("#dialogue");
+      d.className = "visionneuse";
+      d.innerHTML = `<img src="${p.data}" alt="">
+        <input class="champ" id="mp-legende" value="${esc(p.legende || "")}" placeholder="Légende (ex. dressage du 12 mars, stage)">
+        <div class="mp-actions">
+          <button class="btn" data-v="couv">${S.couvertures[f.id] === p.id ? "Retirer de la couverture" : "Mettre en couverture"}</button>
+          <button class="btn btn-discret" data-v="suppr">Supprimer</button>
+          <button class="btn btn-plein" data-v="fermer">Fermer</button></div>`;
+      d.showModal();
+      d.onclick = async (ev) => {
+        const v = ev.target.closest("[data-v]");
+        if (!v) return;
+        const leg = $("#mp-legende").value.trim();
+        if (leg !== (p.legende || "")) { p.legende = leg; await ENC.photos.modifier(p); }
+        if (v.dataset.v === "couv") { if (S.couvertures[f.id] === p.id) delete S.couvertures[f.id]; else S.couvertures[f.id] = p.id; sauver(); }
+        if (v.dataset.v === "suppr") { await ENC.photos.supprimer(p.id); if (S.couvertures[f.id] === p.id) { delete S.couvertures[f.id]; sauver(); } toast("Photo supprimée"); }
+        d.close();
+      };
+      d.addEventListener("close", () => { d.className = ""; d.onclick = null; hero && hero.classList.remove("avec-photo"); mesPhotos(f, el); }, { once: true });
+    });
   }
   // Numéro de page façon livre : la place de la fiche dans l'index.
   function folio(id) {
@@ -528,7 +573,8 @@
     d.innerHTML = `<div class="feuille-poignee"></div><p class="feuille-titre">${esc(f.titre)}</p>
       ${r ? `<button data-m="courses"><svg viewBox="0 0 24 24"><path d="M4 5h2l2 11h10l2-8H7"/><circle cx="9.5" cy="19.5" r="1.2"/><circle cx="16.5" cy="19.5" r="1.2"/></svg>Ajouter à la liste de courses</button>
       <button data-m="menu"><svg viewBox="0 0 24 24"><path d="M6 3.5h12v17H6z"/><path d="M9 8h6M9 11.5h6M9 15h4"/></svg>Ajouter à un menu</button>` : ""}
-      <a href="${photos}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M20.5 16l-5-5-8 8"/></svg>Voir des photos</a>
+      <button data-m="maphoto"><svg viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M9 6l1.5-2h3L15 6"/></svg>Ajouter ma photo</button>
+      <a href="${photos}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M20.5 16l-5-5-8 8"/></svg>Voir des photos sur internet</a>
       <button data-m="signaler"><svg viewBox="0 0 24 24"><path d="M5 21V4h11l-1.5 4L16 12H5"/></svg>Signaler une erreur</button>
       <button data-m="fermer" class="feuille-fermer">Fermer</button>`;
     d.showModal();
@@ -540,6 +586,7 @@
       if (b.dataset.m === "courses" && ENC.ajouterCourses) ENC.ajouterCourses(f, facteurs[f.id] || 1);
       else if (b.dataset.m === "menu" && ENC.ajouterMenu) setTimeout(() => ENC.ajouterMenu(f), 50);
       else if (b.dataset.m === "signaler") setTimeout(() => signaler(f), 50);
+      else if (b.dataset.m === "maphoto") { const i = $("#mp-fichier"); if (i) { i.closest("section").scrollIntoView({ behavior: "smooth" }); i.click(); } }
     };
     d.addEventListener("close", () => { d.className = ""; d.onclick = null; }, { once: true });
   }
@@ -921,7 +968,8 @@
   async function exporter() {
     const donnees = Object.assign({}, S, { minuteurs: [] });
     const carnet = ENC.exporterCarnet ? await ENC.exporterCarnet() : [];
-    const blob = new Blob([JSON.stringify({ app: "encyclopedie", date: new Date().toISOString(), donnees, carnet })], { type: "application/json" });
+    const photos = ENC.photos ? await ENC.photos.toutes() : [];
+    const blob = new Blob([JSON.stringify({ app: "encyclopedie", date: new Date().toISOString(), donnees, carnet, photos })], { type: "application/json" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
     a.download = "encyclopedie-sauvegarde-" + new Date().toISOString().slice(0, 10) + ".json";
@@ -937,6 +985,7 @@
       if (j.app !== "encyclopedie" || !j.donnees) throw new Error();
       S = Object.assign(structuredClone(DEFAUT), j.donnees, { reglages: Object.assign({}, DEFAUT.reglages, j.donnees.reglages) });
       if (j.carnet && ENC.importerCarnet) await ENC.importerCarnet(j.carnet);
+      if (j.photos && ENC.photos) await ENC.photos.importer(j.photos);
       sauver(); appliquerApparence(); toast("Sauvegarde importée"); vueReglages();
     } catch (err) { toast("Ce fichier n'est pas une sauvegarde de L'Encyclopédie"); }
   }

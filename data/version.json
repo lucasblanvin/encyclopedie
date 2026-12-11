@@ -1,6 +1,16 @@
 {
- "version": "5ae4c0b8c9",
+ "version": "3981dd490d",
  "nouveautes": [
+  {
+   "date": "2026-12-11",
+   "titre": "Tes propres photos",
+   "details": [
+    "Sur chaque fiche : section « Mes photos » pour ajouter tes photos (appareil photo ou galerie), plusieurs à la fois",
+    "Toucher une photo : l'agrandir, lui donner une légende, la mettre en couverture de la fiche, la supprimer",
+    "La photo de couverture remplace le dessin en tête de fiche",
+    "Les photos restent dans le téléphone et sont incluses dans la sauvegarde"
+   ]
+  },
   {
    "date": "2026-12-11",
    "titre": "Le manuel en 7 livres",

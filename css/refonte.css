@@ -503,3 +503,23 @@ html.sur-fiche .barre-haut:not(.repliee) #btn-retour { pointer-events: auto; }
 [data-style="carnet"] .chapitre.vide { border-bottom: 1.5px dashed var(--ligne); }
 [data-style="carnet"] .chapitre.vide .ch-nb { font-family: var(--f-main); font-style: normal; font-size: .95rem; }
 .ch-tete h4 { text-align: left; }
+
+/* ═════════ Mes photos ═════════ */
+.mes-photos { margin-top: 32px; }
+.mp-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; margin-bottom: 12px; }
+.mp-grille > p { grid-column: 1 / -1; margin: 0; }
+.mp-photo { position: relative; padding: 0; border: 0; aspect-ratio: 1; border-radius: 12px; overflow: hidden; background: var(--surface2); cursor: pointer; }
+.mp-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mp-photo span { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 6px 4px; font-size: .7rem; color: #fff; background: linear-gradient(transparent, rgb(0 0 0 / .6)); text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mp-photo.couv { outline: 3px solid var(--accent); outline-offset: 2px; }
+.mp-ajout { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+.mp-ajout svg { width: 20px; height: 20px; }
+dialog.visionneuse { width: min(96vw, 820px); max-width: none; padding: 12px; border: 0; border-radius: 18px; }
+dialog.visionneuse img { display: block; width: 100%; max-height: 64vh; object-fit: contain; border-radius: 10px; background: #000; }
+dialog.visionneuse .champ { width: 100%; margin: 12px 0; }
+.mp-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+/* La photo en couverture remplace le dessin en tête de fiche */
+.fiche .hero.avec-photo { background: var(--photo) center / cover no-repeat; }
+.fiche .hero.avec-photo :is(.hero-illu, .hero-num, .legende) { display: none; }
+.fiche .hero.avec-photo::before { display: none; }
+[data-style="carnet"] .carte-carnet img { object-fit: cover; }

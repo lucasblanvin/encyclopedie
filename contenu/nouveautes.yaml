@@ -1,5 +1,12 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-11
+  titre: Tes propres photos
+  details:
+    - "Sur chaque fiche : section « Mes photos » pour ajouter tes photos (appareil photo ou galerie), plusieurs à la fois"
+    - "Toucher une photo : l'agrandir, lui donner une légende, la mettre en couverture de la fiche, la supprimer"
+    - "La photo de couverture remplace le dessin en tête de fiche"
+    - "Les photos restent dans le téléphone et sont incluses dans la sauvegarde"
+- date: 2026-12-11
   titre: Le manuel en 7 livres
   details:
     - "Nouvelle organisation : 7 livres (Le métier, Les produits, Les techniques, Les savoir-faire, Les cuisines, Les chefs, La cave et les boissons) et les annexes"
