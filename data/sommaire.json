@@ -1348,22 +1348,196 @@
     {
      "id": "pates",
      "titre": "Pâtes de base",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "pate-brisee",
+       "titre": "Pâte brisée et pâte à foncer",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La pâte de base des tartes et quiches. Recettes fidèles d'Escoffier (pâte à foncer ordinaire et fine), sablage ou crémage, fraiser, foncer, cuire à blanc.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "pate-sucree-sablee",
+       "titre": "Pâte sucrée et pâte sablée",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les pâtes sucrées des tartes et petits gâteaux ; crémage et sablage, proportions repères, pâte sablée bretonne, foncer et cuire.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "pate-feuilletee",
+       "titre": "Pâte feuilletée",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Détrempe, beurrage, six tours simples ; recette fidèle d'Escoffier, tours simples et doubles, feuilletage inversé et rapide, cuisson, utilisations.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "pate-a-choux",
+       "titre": "Pâte à choux",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Panade desséchée et œufs ; recette fidèle d'Escoffier et version CAP, coucher à la poche, cuire sans ouvrir le four ; choux, éclairs, gougères, pommes dauphine.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "savarin-baba",
+       "titre": "Pâte à savarin et baba au rhum",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "La pâte levée molle des savarins et babas ; recettes fidèles d'Escoffier, cuisson, sirop d'imbibage, finition.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "pate-crepes-frire",
+       "titre": "Pâtes à crêpes, à gaufres et à frire",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les pâtes liquides ; crêpes sucrées et galettes de sarrasin, gaufres, pâte à frire et à beignets, beignets soufflés d'Escoffier, tempura.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "cremes",
      "titre": "Crèmes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "creme-patissiere",
+       "titre": "Crème pâtissière et ses dérivées",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La crème de base de la pâtisserie ; proportions repères, cuisson, refroidissement rapide, crèmes diplomate, mousseline, chiboust, frangipane d'Escoffier.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "creme-anglaise",
+       "titre": "Crème anglaise",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Lait, jaunes et sucre cuits à la nappe sans bouillir ; recette fidèle d'Escoffier, températures, rattraper, utilisations (îles flottantes, bavarois, glaces, crème au beurre).",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "creme-chantilly",
+       "titre": "Crème fouettée et crème Chantilly",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Foisonner une crème ; matière grasse, froid, sucre, stabilisation ; Chantilly d'Escoffier, crème fouettée, usages et erreurs.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "creme-amande-frangipane",
+       "titre": "Crème d'amande et frangipane",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "La crème d'amande à parts égales, la frangipane (avec crème pâtissière), utilisations ; galette des rois, tarte bourdaloue, amandines.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "creme-au-beurre",
+       "titre": "Crème au beurre",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Trois méthodes (à l'anglaise selon Escoffier, à la pâte à bombe, à la meringue italienne), aromatisation, utilisations, rattraper une crème qui tranche.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "appareil-creme-prise",
+       "titre": "Les appareils à crème prise (crème caramel, flan, quiche)",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Lait ou crème et œufs cuits au bain-marie ; crème renversée au caramel, petits pots, crème brûlée, flan pâtissier, quiche et flans salés.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "biscuits-meringues",
      "titre": "Biscuits et meringues",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "genoise",
+       "titre": "Génoise",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Œufs et sucre montés au ruban au bain-marie, farine, beurre fondu ; recette fidèle d'Escoffier et version CAP 4 œufs ; cuisson, imbibage, utilisations.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "biscuits",
+       "titre": "Biscuit à la cuillère, de Savoie et biscuit roulé",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les biscuits à œufs séparés ; recettes d'Escoffier, version CAP, coucher à la poche, biscuit roulé pour bûches, charlottes.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "meringues",
+       "titre": "Les meringues (française, italienne, suisse)",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Monter les blancs, les trois meringues d'Escoffier et leurs usages ; proportions, cuisson du sucre pour l'italienne, séchage au four.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "chocolat-sucre",
      "titre": "Chocolat et sucre",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "sirops-caramel",
+       "titre": "Sirops, cuisson du sucre et caramel",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les sirops (imbibage, pochage), les stades de cuisson du sucre du nappé au caramel, faire un caramel à sec ou à l'eau, caramel beurre salé, sécurité.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "ganache-chocolat",
+       "titre": "Chocolat, ganache et tempérage",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les chocolats et leurs pourcentages, fondre sans brûler, ganaches (tarte, enrobage, montée), glaçage, tempérage (principe et courbes repères).",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "glaces",
@@ -1373,7 +1547,18 @@
     {
      "id": "entremets",
      "titre": "Entremets",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "bavarois-mousses",
+       "titre": "Bavarois, mousses et gélifiants",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Utiliser la gélatine et l'agar-agar ; bavarois à la crème anglaise et aux fruits, mousses au chocolat et aux fruits, charlottes ; montage en cercle.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "petits-fours",
@@ -1383,7 +1568,18 @@
     {
      "id": "desserts",
      "titre": "Desserts",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "coulis-compotes",
+       "titre": "Coulis, compotes, marmelades et fruits pochés",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les préparations de fruits de base ; coulis cru et cuit, compote, marmelade, compotée, fruits pochés au sirop ou au vin, nappage.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -1407,7 +1603,18 @@
     {
      "id": "viennoiserie",
      "titre": "Viennoiseries et brioches",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "pate-brioche",
+       "titre": "Pâte à brioche",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La pâte levée riche en beurre et en œufs ; recette fidèle d'Escoffier (avec levain), méthode directe d'aujourd'hui, pousse, façonnage, cuisson.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },
