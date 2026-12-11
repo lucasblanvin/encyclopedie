@@ -38,7 +38,7 @@ recette:
     - titre: Suer et cuire
       etapes:
         - "Facultatif : faire suer les légumes 5 min dans un peu d'huile ou de beurre, sans coloration, pour plus de goût."
-        - Ajouter [[eau]] d'eau froide, [[bouquet]] bouquet garni et [[ail]] gousse d'ail, une pincée de [[sel]].
+        - Ajouter [[eau]] d'eau froide, [[bouquet]] bouquet garni et [[ail]] gousse d'ail, une pincée de sel.
         - Porter à ébullition, écumer, cuire à frémissement 40 min. Ajouter [[poivre]] grains de poivre les 10 dernières minutes.
     - titre: Passer
       etapes:

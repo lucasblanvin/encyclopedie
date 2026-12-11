@@ -1557,13 +1557,34 @@
        "saisons": [
         "toute-annee"
        ]
+      },
+      {
+       "id": "paris-brest",
+       "titre": "Paris-Brest",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Couronne de pâte à choux aux amandes effilées, garnie de crème mousseline pralinée. Dans l'esprit du gâteau de Louis Durand (1910).",
+       "saisons": [
+        "toute-annee"
+       ]
       }
      ]
     },
     {
      "id": "petits-fours",
      "titre": "Petits fours et mignardises",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "eclairs",
+       "titre": "Éclairs au café et au chocolat",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Pâte à choux couchée en bâtons, crème pâtissière parfumée, glaçage au fondant. Recette classique.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "desserts",
@@ -1575,6 +1596,48 @@
        "type": "technique",
        "niveau": "CAP",
        "resume": "Les préparations de fruits de base ; coulis cru et cuit, compote, marmelade, compotée, fruits pochés au sirop ou au vin, nappage.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "tarte-aux-pommes",
+       "titre": "Tarte aux pommes (fine ou sur compote)",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Fond de pâte brisée ou sucrée, marmelade de pommes, pommes émincées en rosace, abricotage. Recette traditionnelle.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      },
+      {
+       "id": "tarte-citron-meringuee",
+       "titre": "Tarte au citron meringuée",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Pâte sucrée cuite à blanc, crème au citron (lemon curd à la française), meringue italienne dorée au chalumeau. Recette classique.",
+       "saisons": [
+        "hiver",
+        "printemps"
+       ]
+      },
+      {
+       "id": "creme-caramel",
+       "titre": "Crème renversée au caramel",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Crème vanille aux œufs entiers et aux jaunes, cuite au bain-marie dans des moules chemisés de caramel, démoulée froide. Recette fidèle d'Escoffier.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "iles-flottantes",
+       "titre": "Œufs à la neige (îles flottantes)",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Meringue pochée dans le lait vanillé, puis crème anglaise faite avec ce lait, caramel. D'après Escoffier.",
        "saisons": [
         "toute-annee"
        ]
@@ -1745,7 +1808,19 @@
     {
      "id": "france-national-traditionnel",
      "titre": "Traditionnel et terroir",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "boeuf-bourguignon",
+       "titre": "Bœuf bourguignon",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Ragoût de bœuf mariné au vin rouge, garniture bourguignonne (lardons, petits oignons, champignons). Recette traditionnelle, avec la pièce braisée d'Escoffier.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      }
+     ]
     },
     {
      "id": "france-national-familial",
@@ -1765,6 +1840,68 @@
        "saisons": [
         "toute-annee"
        ]
+      },
+      {
+       "id": "navarin-printanier",
+       "titre": "Navarin d'agneau printanier",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Ragoût brun d'agneau (ou de mouton) aux légumes nouveaux. Recette fidèle d'Escoffier.",
+       "saisons": [
+        "printemps"
+       ]
+      },
+      {
+       "id": "fricassee-volaille",
+       "titre": "Fricassée de volaille à l'ancienne",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Volaille raidie au beurre sans coloration, singée, mouillée au fond blanc, liée jaunes et crème, petits oignons et champignons. D'après Escoffier.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "saute-veau-marengo",
+       "titre": "Sauté de veau Marengo",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Ragoût brun de veau au vin blanc et à la tomate, petits oignons glacés, champignons et croûtons en cœur. Recette fidèle d'Escoffier.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "poulet-bonne-femme",
+       "titre": "Poulet en cocotte bonne femme",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Poulet coloré et cuit en cocotte avec lardons et pommes de terre en bouchons, jus de veau. Recette fidèle d'Escoffier.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "pot-au-feu",
+       "titre": "Pot-au-feu (petite marmite)",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Bœuf et abattis pochés départ à froid, légumes, os à moelle, bouillon limpide. Recette fidèle d'Escoffier (petite marmite).",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      },
+      {
+       "id": "potage-parmentier",
+       "titre": "Potage Parmentier",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Purée de pommes de terre et de blancs de poireaux, finie au lait ou à la crème, croûtons et pluches de cerfeuil. Recette fidèle d'Escoffier.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
       }
      ]
     },
@@ -1781,13 +1918,54 @@
        "saisons": [
         "toute-annee"
        ]
+      },
+      {
+       "id": "poulet-saute-chasseur",
+       "titre": "Poulet sauté chasseur",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Volaille découpée à cru, sautée, finie au four, sauce chasseur aux champignons, vin blanc, cognac et tomate. Recette fidèle d'Escoffier.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "cote-porc-charcutiere",
+       "titre": "Côtes de porc charcutière",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Côtes de porc panées à la chapelure et grillées, sauce Robert aux cornichons, purée de pommes de terre. Recette fidèle d'Escoffier.",
+       "saisons": [
+        "toute-annee"
+       ]
       }
      ]
     },
     {
      "id": "france-national-gastronomique",
      "titre": "Gastronomique",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "sole-bonne-femme",
+       "titre": "Sole (ou filets de sole) bonne femme",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Poisson poché au vin blanc sur échalotes et champignons, cuisson réduite, liée au velouté, montée au beurre et glacée. Recette fidèle d'Escoffier.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "poisson-duglere",
+       "titre": "Sole ou filets de poisson Dugléré",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Poisson poché au vin blanc sur oignon et tomate concassée, sauce à la cuisson réduite, velouté, beurre et citron. Recette fidèle d'Escoffier.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -1816,7 +1994,18 @@
     {
      "id": "france-alsace-lorraine",
      "titre": "Alsace et Lorraine",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "quiche-lorraine",
+       "titre": "Quiche lorraine",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Pâte brisée garnie de lardons et d'un appareil à crème prise (œufs, crème, lait). Recette traditionnelle.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "france-nord",
@@ -1836,7 +2025,19 @@
     {
      "id": "france-centre-berry",
      "titre": "Centre et Berry",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "tarte-tatin",
+       "titre": "Tarte Tatin",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Pommes caramélisées au beurre et au sucre, recouvertes de pâte, cuites puis retournées. Recette traditionnelle de Lamotte-Beuvron (Sologne).",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      }
+     ]
     },
     {
      "id": "france-sud-ouest",
@@ -1885,7 +2086,18 @@
     {
      "id": "europe-italie",
      "titre": "Italie",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "risotto-champignons",
+       "titre": "Risotto aux champignons (plat végétarien complet)",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Riz rond nacré, mouillé louche par louche au bouillon de légumes, champignons sautés, beurre et parmesan. Recette traditionnelle italienne, version végétarienne.",
+       "saisons": [
+        "automne"
+       ]
+      }
+     ]
     }
    ]
   },

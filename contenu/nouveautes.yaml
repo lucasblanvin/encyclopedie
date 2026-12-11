@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-12
+  titre: "20 plats classiques du CAP"
+  details:
+    - "Recettes fidèles d'Escoffier : navarin printanier, poulet sauté chasseur, sole bonne femme, sole Dugléré, sauté de veau Marengo, côtes de porc charcutière, poulet bonne femme, pot-au-feu, potage Parmentier, crème caramel ; d'après Escoffier : fricassée de volaille, œufs à la neige"
+    - "Recettes traditionnelles : bœuf bourguignon, quiche lorraine, risotto aux champignons (plat végétarien), tarte aux pommes, tarte Tatin, éclairs, tarte au citron meringuée"
+    - "Paris-Brest dans l'esprit de Louis Durand (1910)"
+- date: 2026-12-12
   titre: "La pâtisserie de base (20 fiches)"
   details:
     - "Pâtes d'Escoffier, recettes fidèles : brisée, feuilletée, choux, brioche, savarin et baba ; pâtes sucrée et sablée, crêpes et pâtes à frire"

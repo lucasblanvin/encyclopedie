@@ -36,7 +36,7 @@ recette:
         - "La sauce doit rester chaude mais ne jamais bouillir : retirer la casserole du feu dès qu'elle fume ou que le beurre fond trop vite."
     - titre: Finition
       etapes:
-        - Assaisonner de [[sel]] et de poivre blanc. Passer au chinois si on veut une sauce lisse, ou garder les échalotes (version nantaise traditionnelle).
+        - Assaisonner de sel et de poivre blanc. Passer au chinois si on veut une sauce lisse, ou garder les échalotes (version nantaise traditionnelle).
         - Maintenir au bain-marie tiède, vers 50 à 60 °C, en fouettant de temps en temps.
 ---
 Une **recette traditionnelle** de la région nantaise, qui n'appartient à personne : on ne connaît pas de recette écrite par sa créatrice ; les proportions sont des repères courants, à adapter avec le bouton de rendement.

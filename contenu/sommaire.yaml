@@ -168,9 +168,9 @@ livres:
           - {id: biscuits-meringues, titre: "Biscuits et meringues", fiches: [genoise, biscuits, meringues]}
           - {id: chocolat-sucre, titre: "Chocolat et sucre", fiches: [sirops-caramel, ganache-chocolat]}
           - {id: glaces, titre: "Glaces et sorbets", fiches: []}
-          - {id: entremets, titre: "Entremets", fiches: [bavarois-mousses]}
-          - {id: petits-fours, titre: "Petits fours et mignardises", fiches: []}
-          - {id: desserts, titre: "Desserts", fiches: [coulis-compotes]}
+          - {id: entremets, titre: "Entremets", fiches: [bavarois-mousses, paris-brest]}
+          - {id: petits-fours, titre: "Petits fours et mignardises", fiches: [eclairs]}
+          - {id: desserts, titre: "Desserts", fiches: [coulis-compotes, tarte-aux-pommes, tarte-citron-meringuee, creme-caramel, iles-flottantes]}
       - id: boulangerie
         icone: patisserie
         titre: "Boulangerie et viennoiserie"
@@ -218,11 +218,11 @@ livres:
         description: "Les grands styles de la cuisine française."
         chapitres:
           - {id: france-garnitures, titre: "Garnitures et appellations classiques", fiches: []}
-          - {id: france-national-traditionnel, titre: "Traditionnel et terroir", fiches: []}
+          - {id: france-national-traditionnel, titre: "Traditionnel et terroir", fiches: [boeuf-bourguignon]}
           - {id: france-national-familial, titre: "Familial et populaire", fiches: []}
-          - {id: france-national-bourgeoise, titre: "Cuisine bourgeoise", fiches: [blanquette-de-veau]}
-          - {id: france-national-bistrot, titre: "Bistrot et brasserie", fiches: [sole-meuniere]}
-          - {id: france-national-gastronomique, titre: "Gastronomique", fiches: []}
+          - {id: france-national-bourgeoise, titre: "Cuisine bourgeoise", fiches: [blanquette-de-veau, navarin-printanier, fricassee-volaille, saute-veau-marengo, poulet-bonne-femme, pot-au-feu, potage-parmentier]}
+          - {id: france-national-bistrot, titre: "Bistrot et brasserie", fiches: [sole-meuniere, poulet-saute-chasseur, cote-porc-charcutiere]}
+          - {id: france-national-gastronomique, titre: "Gastronomique", fiches: [sole-bonne-femme, poisson-duglere]}
       - id: france-regions
         icone: france
         titre: "La France — les régions"
@@ -230,11 +230,11 @@ livres:
         chapitres:
           - {id: france-lyonnais, titre: "Lyonnais", fiches: []}
           - {id: france-bourgogne, titre: "Bourgogne", fiches: []}
-          - {id: france-alsace-lorraine, titre: "Alsace et Lorraine", fiches: []}
+          - {id: france-alsace-lorraine, titre: "Alsace et Lorraine", fiches: [quiche-lorraine]}
           - {id: france-nord, titre: "Nord et Picardie", fiches: []}
           - {id: france-normandie, titre: "Normandie", fiches: []}
           - {id: france-bretagne, titre: "Bretagne", fiches: []}
-          - {id: france-centre-berry, titre: "Centre et Berry", fiches: []}
+          - {id: france-centre-berry, titre: "Centre et Berry", fiches: [tarte-tatin]}
           - {id: france-sud-ouest, titre: "Sud-Ouest", fiches: []}
           - {id: france-provence, titre: "Provence et Côte d'Azur", fiches: []}
           - {id: france-auvergne, titre: "Auvergne et Limousin", fiches: []}
@@ -246,7 +246,7 @@ livres:
         titre: "L'Europe"
         description: "Pays par pays."
         chapitres:
-          - {id: europe-italie, titre: "Italie", fiches: []}
+          - {id: europe-italie, titre: "Italie", fiches: [risotto-champignons]}
       - id: asie
         icone: monde
         titre: "L'Asie"

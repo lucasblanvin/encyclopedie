@@ -30,7 +30,7 @@ recette:
         - "Fouetter [[oeufs]] œufs et [[sucre]] de sucre sur un bain-marie frémissant jusqu'à ce que le mélange soit tiède (environ 45 à 50 °C), puis hors du feu jusqu'à complet refroidissement : il a triplé de volume et forme un ruban qui tombe en se pliant sans se briser."
     - titre: Incorporer
       etapes:
-        - Ajouter [[arome]] d'arôme, puis verser [[farine]] de farine en pluie et la mélanger délicatement à la maryse, en soulevant la masse, sans faire retomber l'appareil.
+        - Ajouter l'arôme, puis verser [[farine]] de farine en pluie et la mélanger délicatement à la maryse, en soulevant la masse, sans faire retomber l'appareil.
         - Prélever un peu d'appareil, le mélanger à [[beurre]] de beurre fondu tiède, puis reverser dans l'ensemble en mélangeant délicatement.
     - titre: Cuire
       etapes:
