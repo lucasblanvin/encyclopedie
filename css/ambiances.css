@@ -1,0 +1,147 @@
+/* ─────────────────────────────────────────────────────────────
+   Les 7 ambiances de L'Encyclopédie, chacune en clair et en sombre.
+   Chaque ambiance ne fait que régler des variables ; app.css les utilise.
+   ───────────────────────────────────────────────────────────── */
+
+/* Valeurs communes */
+[data-theme] {
+  --rayon: 10px;
+  --titre-casse: none;
+  --titre-espace: 0;
+  --titre-taille: 1;
+  --titre-style: normal;
+  --ombre: 0 1px 2px rgb(0 0 0 / .06), 0 4px 14px rgb(0 0 0 / .05);
+  --texture: none;
+  --texture-surface: none;
+  --filet: 1px solid var(--ligne);
+  --sur-barre: var(--ink);
+}
+
+/* 1. LIVRE DE CHEF — papier crème, typographie éditoriale, bordeaux et or */
+[data-theme="livre"] {
+  --f-titre: "Cormorant Garamond", Georgia, serif;
+  --f-texte: "Source Serif 4", Georgia, serif;
+  --titre-poids: 600; --titre-taille: 1.12;
+  --rayon: 4px;
+}
+[data-theme="livre"][data-mode="clair"] {
+  --bg: #f4eee2; --surface: #fbf8f1; --surface2: #efe6d6; --ink: #2a221c; --ink2: #6b5c4e;
+  --ligne: #e0d3bf; --accent: #7b2d26; --accent2: #9b7438; --sur-accent: #fbf3e6; --barre: #7b2d26; --sur-barre: #fbf3e6;
+  --texture: radial-gradient(1200px 600px at 10% -10%, rgb(255 255 255 / .55), transparent 60%);
+}
+[data-theme="livre"][data-mode="sombre"] {
+  --bg: #1a1613; --surface: #231e1a; --surface2: #2c2620; --ink: #eee4d4; --ink2: #b3a491;
+  --ligne: #3a322a; --accent: #d68b7c; --accent2: #c9a46a; --sur-accent: #1a1613; --barre: #1a1613;
+}
+
+/* 2. MODERNE ÉPURÉ — blanc, aéré, vert sauge */
+[data-theme="epure"] {
+  --f-titre: "Inter", system-ui, sans-serif;
+  --f-texte: "Inter", system-ui, sans-serif;
+  --titre-poids: 600; --titre-espace: -0.02em;
+  --rayon: 14px;
+}
+[data-theme="epure"][data-mode="clair"] {
+  --bg: #f7f7f5; --surface: #ffffff; --surface2: #f0f0ed; --ink: #17181a; --ink2: #6a6b70;
+  --ligne: #e6e6e2; --accent: #2e6e5d; --accent2: #2e6e5d; --sur-accent: #ffffff; --barre: #f7f7f5;
+}
+[data-theme="epure"][data-mode="sombre"] {
+  --bg: #0f1011; --surface: #17181a; --surface2: #1f2023; --ink: #ececec; --ink2: #9a9ba0;
+  --ligne: #27282b; --accent: #72c5aa; --accent2: #72c5aa; --sur-accent: #0f1011; --barre: #0f1011;
+  --ombre: none;
+}
+
+/* 3. SOMBRE PRO — graphite, cuivre, capitales espacées */
+[data-theme="sombre"] {
+  --f-titre: "Jost", system-ui, sans-serif;
+  --f-texte: "Inter", system-ui, sans-serif;
+  --titre-poids: 500; --titre-casse: uppercase; --titre-espace: 0.06em; --titre-taille: .92;
+  --rayon: 6px;
+}
+[data-theme="sombre"][data-mode="sombre"] {
+  --bg: #111111; --surface: #1a1a1a; --surface2: #222222; --ink: #f0ebe4; --ink2: #a39c92;
+  --ligne: #2c2c2c; --accent: #cf8a52; --accent2: #e3ae72; --sur-accent: #111111; --barre: #111111;
+  --ombre: none;
+  --texture: linear-gradient(180deg, rgb(207 138 82 / .06), transparent 280px);
+}
+[data-theme="sombre"][data-mode="clair"] {
+  --bg: #ebe8e3; --surface: #f6f4f0; --surface2: #e2ded7; --ink: #1c1a18; --ink2: #6a645c;
+  --ligne: #d7d2ca; --accent: #a5602c; --accent2: #a5602c; --sur-accent: #f6f4f0; --barre: #1c1a18; --sur-barre: #f3eee6;
+}
+
+/* 4. CARNET DE CUISINE — papier kraft, titres manuscrits, pages lignées */
+[data-theme="carnet"] {
+  --f-titre: "Caveat", "Segoe Print", cursive;
+  --f-texte: "Lora", Georgia, serif;
+  --titre-poids: 600; --titre-taille: 1.45;
+  --rayon: 3px;
+}
+[data-theme="carnet"][data-mode="clair"] {
+  --bg: #e4d5b8; --surface: #f4ecd9; --surface2: #ebdfc6; --ink: #3a2e21; --ink2: #6e5b46;
+  --ligne: #d2bf9b; --accent: #b14f2b; --accent2: #3e6a49; --sur-accent: #f8f0de; --barre: #8a6a43; --sur-barre: #fbf3e6;
+  --texture: repeating-radial-gradient(circle at 30% 40%, rgb(120 90 50 / .025) 0 1px, transparent 1px 4px);
+  --texture-surface: repeating-linear-gradient(transparent 0 27px, rgb(90 70 40 / .09) 27px 28px);
+  --ombre: 0 1px 0 rgb(80 60 30 / .12), 0 6px 16px rgb(80 60 30 / .10);
+}
+[data-theme="carnet"][data-mode="sombre"] {
+  --bg: #211b14; --surface: #2b241b; --surface2: #352c21; --ink: #efe2c9; --ink2: #bba98c;
+  --ligne: #43382a; --accent: #e5895e; --accent2: #8fbf98; --sur-accent: #211b14; --barre: #211b14;
+  --texture-surface: repeating-linear-gradient(transparent 0 27px, rgb(255 240 210 / .05) 27px 28px);
+  --ombre: none;
+}
+
+/* 5. JAPONAISE — washi, encre sumi, vermillon, grande sobriété */
+[data-theme="japon"] {
+  --f-titre: "Shippori Mincho", "Yu Mincho", serif;
+  --f-texte: "Source Serif 4", Georgia, serif;
+  --titre-poids: 700; --titre-espace: 0.02em;
+  --rayon: 2px;
+  --ombre: none;
+}
+[data-theme="japon"][data-mode="clair"] {
+  --bg: #f2eee5; --surface: #faf8f3; --surface2: #ebe6da; --ink: #1c1b19; --ink2: #6b655c;
+  --ligne: #ddd5c5; --accent: #b5382c; --accent2: #3b5a4a; --sur-accent: #faf8f3; --barre: #1c1b19; --sur-barre: #f3eee6;
+  --texture: repeating-linear-gradient(112deg, rgb(60 50 30 / .018) 0 2px, transparent 2px 9px);
+}
+[data-theme="japon"][data-mode="sombre"] {
+  --bg: #131211; --surface: #1b1a18; --surface2: #23221f; --ink: #ece6dc; --ink2: #a59d90;
+  --ligne: #2e2c28; --accent: #e06a5b; --accent2: #8fb39e; --sur-accent: #131211; --barre: #131211;
+}
+
+/* 6. BISTROT — crème et rouge vif le jour, ardoise et craie le soir */
+[data-theme="bistrot"] {
+  --f-titre: "Playfair Display", Georgia, serif;
+  --f-texte: "Lora", Georgia, serif;
+  --titre-poids: 600; --titre-style: italic;
+  --rayon: 6px;
+}
+[data-theme="bistrot"][data-mode="clair"] {
+  --bg: #f3ebdc; --surface: #fffaf0; --surface2: #f0e5d1; --ink: #2a1e19; --ink2: #6e5a4e;
+  --ligne: #e3d4bb; --accent: #a8221b; --accent2: #1e4a36; --sur-accent: #fff6ea; --barre: #a8221b; --sur-barre: #fbf3e6;
+  --texture: conic-gradient(from 90deg at 1px 1px, transparent 25%, rgb(168 34 27 / .035) 0 50%, transparent 0 75%, rgb(168 34 27 / .035) 0) 0 0 / 44px 44px;
+}
+[data-theme="bistrot"][data-mode="sombre"] {
+  --bg: #22272a; --surface: #2b3134; --surface2: #343b3f; --ink: #f2f0e8; --ink2: #bab8ae;
+  --ligne: #3c4347; --accent: #ecc66a; --accent2: #e8e3d3; --sur-accent: #22272a; --barre: #22272a;
+  --texture: radial-gradient(ellipse at 50% 0%, rgb(255 255 255 / .05), transparent 60%);
+  --ombre: none;
+}
+
+/* 7. HAUTE GASTRONOMIE — noir profond et or, capitales très espacées */
+[data-theme="haute"] {
+  --f-titre: "Cormorant Garamond", Georgia, serif;
+  --f-texte: "Jost", system-ui, sans-serif;
+  --titre-poids: 500; --titre-casse: uppercase; --titre-espace: 0.14em; --titre-taille: .98;
+  --rayon: 0px;
+  --ombre: none;
+}
+[data-theme="haute"][data-mode="sombre"] {
+  --bg: #0b0b0b; --surface: #131313; --surface2: #1b1b1b; --ink: #ebe5d9; --ink2: #9b9385;
+  --ligne: #2a2620; --accent: #c9a45c; --accent2: #e2c98f; --sur-accent: #0b0b0b; --barre: #0b0b0b;
+  --filet: 1px solid rgb(201 164 92 / .28);
+}
+[data-theme="haute"][data-mode="clair"] {
+  --bg: #f7f4ee; --surface: #fffdf9; --surface2: #f0ebe1; --ink: #151413; --ink2: #6d665b;
+  --ligne: #e4dccd; --accent: #8c6f34; --accent2: #8c6f34; --sur-accent: #fffdf9; --barre: #151413; --sur-barre: #f3eee6;
+  --filet: 1px solid rgb(140 111 52 / .3);
+}

@@ -1,0 +1,679 @@
+{
+ "titre": "L'Encyclopédie",
+ "parties": [
+  {
+   "id": "mode-emploi",
+   "numero": 0,
+   "titre": "Mode d'emploi",
+   "description": "Niveaux, pictogrammes, lecture d'une fiche.",
+   "chapitres": [
+    {
+     "id": "lire-le-manuel",
+     "titre": "Lire le manuel",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "metier",
+   "numero": 1,
+   "titre": "Le métier",
+   "description": "Histoire, brigade, hygiène, matériel, organisation, sciences appliquées.",
+   "chapitres": [
+    {
+     "id": "histoire",
+     "titre": "Histoire de la cuisine",
+     "fiches": []
+    },
+    {
+     "id": "brigade",
+     "titre": "La brigade",
+     "fiches": []
+    },
+    {
+     "id": "hygiene",
+     "titre": "Hygiène et HACCP",
+     "fiches": []
+    },
+    {
+     "id": "allergenes",
+     "titre": "Les 14 allergènes",
+     "fiches": []
+    },
+    {
+     "id": "conservation",
+     "titre": "Conservation",
+     "fiches": []
+    },
+    {
+     "id": "securite",
+     "titre": "Sécurité au travail",
+     "fiches": []
+    },
+    {
+     "id": "materiel",
+     "titre": "Matériel et couteaux",
+     "fiches": []
+    },
+    {
+     "id": "organisation",
+     "titre": "Organisation du poste",
+     "fiches": []
+    },
+    {
+     "id": "sciences",
+     "titre": "Sciences appliquées",
+     "fiches": []
+    },
+    {
+     "id": "anti-gaspi",
+     "titre": "Anti-gaspi et valorisation",
+     "fiches": []
+    },
+    {
+     "id": "examen-cap",
+     "titre": "L'examen du CAP",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "techniques",
+   "numero": 2,
+   "titre": "Techniques de base",
+   "description": "Taillages, cuissons, fonds, liaisons, sauces, farces, féculents.",
+   "chapitres": [
+    {
+     "id": "taillages",
+     "titre": "Taillages et découpes",
+     "fiches": []
+    },
+    {
+     "id": "cuissons",
+     "titre": "Les cuissons",
+     "fiches": []
+    },
+    {
+     "id": "feu",
+     "titre": "Cuisine au feu",
+     "fiches": []
+    },
+    {
+     "id": "fonds",
+     "titre": "Fonds",
+     "fiches": []
+    },
+    {
+     "id": "liaisons",
+     "titre": "Liaisons",
+     "fiches": []
+    },
+    {
+     "id": "sauces-meres",
+     "titre": "Sauces mères et dérivées",
+     "fiches": []
+    },
+    {
+     "id": "sauces-emulsionnees",
+     "titre": "Sauces émulsionnées",
+     "fiches": [
+      {
+       "id": "sauce-hollandaise",
+       "titre": "La sauce hollandaise",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Sauce émulsionnée chaude au beurre clarifié et aux jaunes d'œufs cuits en sabayon.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sauces-modernes",
+     "titre": "Sauces modernes",
+     "fiches": []
+    },
+    {
+     "id": "sauces-monde",
+     "titre": "Sauces du monde",
+     "fiches": []
+    },
+    {
+     "id": "farces-appareils",
+     "titre": "Farces",
+     "fiches": []
+    },
+    {
+     "id": "cuissons-oeufs",
+     "titre": "Cuissons des œufs",
+     "fiches": []
+    },
+    {
+     "id": "feculents",
+     "titre": "Riz",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "produits",
+   "numero": 3,
+   "titre": "Les produits",
+   "description": "Légumes, fruits, poissons, viandes, volailles, laitiers, épicerie.",
+   "chapitres": [
+    {
+     "id": "legumes",
+     "titre": "Légumes",
+     "fiches": []
+    },
+    {
+     "id": "fruits",
+     "titre": "Fruits",
+     "fiches": []
+    },
+    {
+     "id": "champignons",
+     "titre": "Champignons et truffes",
+     "fiches": []
+    },
+    {
+     "id": "cereales",
+     "titre": "Céréales",
+     "fiches": []
+    },
+    {
+     "id": "oeufs-laitiers",
+     "titre": "Œufs et produits laitiers",
+     "fiches": [
+      {
+       "id": "oeuf",
+       "titre": "L'œuf de poule",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Marquage, calibres, fraîcheur, conservation et coagulation de l'œuf.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "poissons",
+     "titre": "Poissons",
+     "fiches": []
+    },
+    {
+     "id": "crustaces",
+     "titre": "Crustacés",
+     "fiches": []
+    },
+    {
+     "id": "volailles",
+     "titre": "Volailles et foie gras",
+     "fiches": []
+    },
+    {
+     "id": "boucherie",
+     "titre": "Viandes de boucherie",
+     "fiches": []
+    },
+    {
+     "id": "abats-gibier",
+     "titre": "Abats et gibier",
+     "fiches": []
+    },
+    {
+     "id": "epicerie",
+     "titre": "Épicerie",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "epices",
+   "numero": 4,
+   "titre": "Épices, herbes et plantes",
+   "description": "Par origine puis par famille aromatique ; piments, herbes fraîches, plantes sauvages.",
+   "chapitres": [
+    {
+     "id": "epices-asie-occidentale",
+     "titre": "Asie occidentale et Moyen-Orient",
+     "fiches": [
+      {
+       "id": "safran",
+       "titre": "Le safran",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Stigmates séchés du crocus ; l'épice la plus chère du monde. Infuser avant d'utiliser.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "zaferan (persan)"
+      }
+     ]
+    },
+    {
+     "id": "epices-asie",
+     "titre": "Asie du Sud et de l'Est",
+     "fiches": []
+    },
+    {
+     "id": "epices-mediterranee",
+     "titre": "Méditerranée et Europe",
+     "fiches": []
+    },
+    {
+     "id": "epices-afrique",
+     "titre": "Afrique",
+     "fiches": []
+    },
+    {
+     "id": "epices-ameriques",
+     "titre": "Amériques",
+     "fiches": []
+    },
+    {
+     "id": "piments",
+     "titre": "Les piments",
+     "fiches": []
+    },
+    {
+     "id": "melanges",
+     "titre": "Mélanges d'épices",
+     "fiches": []
+    },
+    {
+     "id": "herbes",
+     "titre": "Herbes fraîches",
+     "fiches": []
+    },
+    {
+     "id": "sauvages",
+     "titre": "Plantes sauvages et fleurs",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "fromages",
+   "numero": 5,
+   "titre": "Fromages",
+   "chapitres": [
+    {
+     "id": "fromages-bases",
+     "titre": "Fabrication",
+     "fiches": []
+    },
+    {
+     "id": "fromages-france",
+     "titre": "Fromages de France",
+     "fiches": []
+    },
+    {
+     "id": "fromages-monde",
+     "titre": "Fromages du monde",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "charcuterie",
+   "numero": 6,
+   "titre": "Charcuterie, salaisons et garde-manger",
+   "chapitres": [
+    {
+     "id": "salaisons",
+     "titre": "Salage",
+     "fiches": []
+    },
+    {
+     "id": "terrines",
+     "titre": "Terrines",
+     "fiches": []
+    },
+    {
+     "id": "conserves",
+     "titre": "Conserves et confits",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "fermentation",
+   "numero": 7,
+   "titre": "Fermentation",
+   "chapitres": [
+    {
+     "id": "lactofermentation",
+     "titre": "Légumes lactofermentés",
+     "fiches": []
+    },
+    {
+     "id": "koji",
+     "titre": "Koji et dérivés",
+     "fiches": []
+    },
+    {
+     "id": "boissons-fermentees",
+     "titre": "Boissons fermentées",
+     "fiches": []
+    },
+    {
+     "id": "levains-vinaigres",
+     "titre": "Levains et vinaigres",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "patisserie",
+   "numero": 8,
+   "titre": "Pâtisserie et boulangerie",
+   "chapitres": [
+    {
+     "id": "pates",
+     "titre": "Pâtes de base",
+     "fiches": []
+    },
+    {
+     "id": "cremes",
+     "titre": "Crèmes",
+     "fiches": []
+    },
+    {
+     "id": "biscuits-meringues",
+     "titre": "Biscuits et meringues",
+     "fiches": []
+    },
+    {
+     "id": "chocolat-sucre",
+     "titre": "Chocolat et sucre",
+     "fiches": []
+    },
+    {
+     "id": "glaces",
+     "titre": "Glaces et sorbets",
+     "fiches": []
+    },
+    {
+     "id": "desserts",
+     "titre": "Desserts",
+     "fiches": []
+    },
+    {
+     "id": "pains",
+     "titre": "Pains et brioche",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "france",
+   "numero": 9,
+   "titre": "Cuisine française",
+   "description": "National ou région, puis style, puis saison.",
+   "chapitres": [
+    {
+     "id": "france-garnitures",
+     "titre": "Garnitures et appellations classiques",
+     "fiches": []
+    },
+    {
+     "id": "france-national-bourgeoise",
+     "titre": "National — Cuisine bourgeoise",
+     "fiches": [
+      {
+       "id": "blanquette-de-veau",
+       "titre": "Blanquette de veau à l'ancienne",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Ragoût blanc de veau, velouté lié aux jaunes et à la crème, garniture à l'ancienne.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "france-national-bistrot",
+     "titre": "National — Bistrot et brasserie",
+     "fiches": []
+    },
+    {
+     "id": "france-national-gastronomique",
+     "titre": "National — Gastronomique",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "numero": 10,
+   "titre": "Cuisines du monde",
+   "description": "Continent, pays, style, saison.",
+   "chapitres": [
+    {
+     "id": "asie-japon",
+     "titre": "Asie — Japon",
+     "fiches": [
+      {
+       "id": "japon",
+       "titre": "Le Japon",
+       "type": "pays",
+       "niveau": "CAP",
+       "resume": "Respect du produit, saison et équilibre ; washoku, dashi, umami.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "日本 (Nihon)"
+      }
+     ]
+    },
+    {
+     "id": "asie-chine",
+     "titre": "Asie — Chine",
+     "fiches": []
+    },
+    {
+     "id": "europe-italie",
+     "titre": "Europe — Italie",
+     "fiches": []
+    },
+    {
+     "id": "afrique-maroc",
+     "titre": "Afrique — Maroc",
+     "fiches": []
+    },
+    {
+     "id": "ameriques-bresil",
+     "titre": "Amériques — Brésil",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "moderne",
+   "numero": 11,
+   "titre": "Cuisine moderne",
+   "chapitres": [
+    {
+     "id": "sous-vide",
+     "titre": "Sous vide et basse température",
+     "fiches": []
+    },
+    {
+     "id": "texturants",
+     "titre": "Texturants",
+     "fiches": []
+    },
+    {
+     "id": "dressage",
+     "titre": "Dressage et création",
+     "fiches": []
+    },
+    {
+     "id": "appareils",
+     "titre": "Appareils modernes",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "chefs",
+   "numero": 12,
+   "titre": "Les grands chefs",
+   "chapitres": [
+    {
+     "id": "chefs-fondateurs",
+     "titre": "France — Les fondateurs",
+     "fiches": [
+      {
+       "id": "auguste-escoffier",
+       "titre": "Auguste Escoffier",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "« Le roi des cuisiniers et le cuisinier des rois » ; il a codifié la cuisine professionnelle moderne.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "chefs-nouvelle-cuisine",
+     "titre": "France — Nouvelle cuisine",
+     "fiches": []
+    },
+    {
+     "id": "chefs-contemporains",
+     "titre": "France — Contemporains",
+     "fiches": []
+    },
+    {
+     "id": "chefs-monde",
+     "titre": "Chefs du monde",
+     "fiches": []
+    },
+    {
+     "id": "patissiers",
+     "titre": "Pâtissiers",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "metier-chef",
+   "numero": 13,
+   "titre": "Le métier de chef",
+   "chapitres": [
+    {
+     "id": "gestion",
+     "titre": "Coûts",
+     "fiches": []
+    },
+    {
+     "id": "management",
+     "titre": "Management",
+     "fiches": []
+    },
+    {
+     "id": "reglementation",
+     "titre": "Réglementation",
+     "fiches": []
+    },
+    {
+     "id": "concours",
+     "titre": "Concours et distinctions",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "boissons",
+   "numero": 14,
+   "titre": "Vins et boissons",
+   "chapitres": [
+    {
+     "id": "vins-france",
+     "titre": "Vins de France",
+     "fiches": []
+    },
+    {
+     "id": "cepages",
+     "titre": "Cépages",
+     "fiches": []
+    },
+    {
+     "id": "accords",
+     "titre": "Accords mets et vins",
+     "fiches": []
+    },
+    {
+     "id": "autres-boissons",
+     "titre": "Bières",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "styles",
+   "numero": 15,
+   "titre": "Les styles de cuisine",
+   "chapitres": [
+    {
+     "id": "styles-traditionnels",
+     "titre": "Traditionnels",
+     "fiches": []
+    },
+    {
+     "id": "styles-gastronomiques",
+     "titre": "Gastronomiques",
+     "fiches": []
+    },
+    {
+     "id": "styles-modernes",
+     "titre": "Modernes",
+     "fiches": []
+    },
+    {
+     "id": "styles-populaires",
+     "titre": "Populaires",
+     "fiches": []
+    },
+    {
+     "id": "styles-transversaux",
+     "titre": "Végétal",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "annexes",
+   "numero": 16,
+   "titre": "Annexes",
+   "chapitres": [
+    {
+     "id": "dictionnaire",
+     "titre": "Dictionnaire illustré",
+     "fiches": []
+    },
+    {
+     "id": "tables",
+     "titre": "Températures et tables de cuisson",
+     "fiches": []
+    },
+    {
+     "id": "saisons",
+     "titre": "Calendrier des saisons",
+     "fiches": []
+    },
+    {
+     "id": "bibliographie",
+     "titre": "Bibliographie",
+     "fiches": []
+    }
+   ]
+  }
+ ]
+}

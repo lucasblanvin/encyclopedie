@@ -1,0 +1,228 @@
+#!/usr/bin/env python3
+"""
+Construit les données de L'Encyclopédie à partir des sources.
+
+Sources (écrites à la main) :
+  contenu/sommaire.yaml      le plan du manuel (parties, chapitres, fiches)
+  contenu/fiches/*.md        une fiche par fichier : en-tête YAML + sections Markdown
+  contenu/nouveautes.yaml    le journal des nouveautés affiché dans l'appli
+
+Résultats (générés, ne pas modifier à la main) :
+  data/sommaire.json, data/fiches/<id>.json, data/recherche.json, data/version.json
+  sw.js                      service worker avec la liste des fichiers à garder hors ligne
+
+Usage : python3 outils/construire.py
+"""
+import hashlib
+import json
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+import yaml
+
+RACINE = Path(__file__).resolve().parent.parent
+CONTENU = RACINE / "contenu"
+DATA = RACINE / "data"
+
+TYPES = {
+    "recette", "technique", "produit", "epice", "pays", "chef", "carnet",
+    "region", "style", "fromage", "vin", "dictionnaire", "article",
+}
+NIVEAUX = {"CAP", "BP", "Chef"}
+CLASSES_SECTION = {
+    "science", "hygiene", "histoire", "critique", "astuce", "bp", "chef",
+    "temperatures", "adaptations", "sources",
+}
+
+erreurs = []
+avertissements = []
+
+
+def normaliser(texte):
+    """Minuscules sans accents, pour la recherche."""
+    t = unicodedata.normalize("NFD", texte.lower())
+    t = "".join(c for c in t if unicodedata.category(c) != "Mn")
+    t = t.replace("œ", "oe").replace("æ", "ae")
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def lire_fiche(chemin):
+    brut = chemin.read_text(encoding="utf-8")
+    m = re.match(r"^---\n(.*?)\n---\n(.*)$", brut, re.S)
+    if not m:
+        erreurs.append(f"{chemin.name} : en-tête YAML manquant (bloc --- ... ---)")
+        return None
+    entete = yaml.safe_load(m.group(1)) or {}
+    corps = m.group(2)
+
+    fid = entete.get("id")
+    if not fid or fid != chemin.stem:
+        erreurs.append(f"{chemin.name} : l'id doit être identique au nom du fichier ({chemin.stem})")
+    if entete.get("type") not in TYPES:
+        erreurs.append(f"{chemin.name} : type inconnu « {entete.get('type')} »")
+    if entete.get("niveau") and entete["niveau"] not in NIVEAUX:
+        erreurs.append(f"{chemin.name} : niveau inconnu « {entete['niveau']} »")
+
+    # Sections : « ## Titre {.classe} »
+    sections = []
+    intro = []
+    courante = None
+    for ligne in corps.splitlines():
+        h = re.match(r"^##\s+(.+?)\s*(\{\.([a-z]+)\})?\s*$", ligne)
+        if h:
+            classe = h.group(3) or ""
+            if classe and classe not in CLASSES_SECTION:
+                avertissements.append(f"{chemin.name} : classe de section inconnue « {classe} »")
+            courante = {"titre": h.group(1), "classe": classe, "md": []}
+            sections.append(courante)
+        elif courante is None:
+            intro.append(ligne)
+        else:
+            courante["md"].append(ligne)
+    for s in sections:
+        s["md"] = "\n".join(s["md"]).strip()
+
+    fiche = dict(entete)
+    fiche["intro"] = "\n".join(intro).strip()
+    fiche["sections"] = sections
+
+    # Contrôles propres aux recettes
+    rec = fiche.get("recette")
+    if rec:
+        ids = set()
+        for g in rec.get("ingredients", []):
+            for it in g.get("items", []):
+                if "id" in it:
+                    if it["id"] in ids:
+                        erreurs.append(f"{chemin.name} : ingrédient en double « {it['id']} »")
+                    ids.add(it["id"])
+                if "nom" not in it:
+                    erreurs.append(f"{chemin.name} : ingrédient sans nom dans « {g.get('groupe')} »")
+        for ph in rec.get("phases", []):
+            for e in ph.get("etapes", []):
+                if not isinstance(e, str):
+                    erreurs.append(f"{chemin.name} : étape mal écrite dans « {ph.get('titre')} » "
+                                   "(mettre entre guillemets une étape qui contient « : »)")
+                    continue
+                for ref in re.findall(r"\[\[([a-z0-9-]+)\]\]", e):
+                    if ref not in ids:
+                        erreurs.append(f"{chemin.name} : l'étape cite [[{ref}]] qui n'existe pas")
+    return fiche
+
+
+def texte_recherche(f):
+    morceaux = [f.get("titre", ""), f.get("nom_origine", ""), f.get("resume", ""), f.get("intro", "")]
+    morceaux += f.get("tags", []) or []
+    rec = f.get("recette") or {}
+    for g in rec.get("ingredients", []):
+        morceaux += [it.get("nom", "") for it in g.get("items", [])]
+    for s in f.get("sections", []):
+        morceaux += [s["titre"], s["md"]]
+    t = " ".join(str(m) for m in morceaux)
+    t = re.sub(r"[#*|\[\]()_>`-]", " ", t)
+    return normaliser(t)
+
+
+def main():
+    sommaire = yaml.safe_load((CONTENU / "sommaire.yaml").read_text(encoding="utf-8"))
+    fiches = {}
+    for chemin in sorted((CONTENU / "fiches").glob("*.md")):
+        f = lire_fiche(chemin)
+        if f:
+            fiches[f["id"]] = f
+
+    # Rattacher chaque fiche à sa place dans le sommaire
+    place = {}
+    for p in sommaire["parties"]:
+        for c in p.get("chapitres", []):
+            for fid in c.get("fiches", []) or []:
+                if fid not in fiches:
+                    erreurs.append(f"sommaire : la fiche « {fid} » n'existe pas")
+                    continue
+                place.setdefault(fid, (p, c))
+    for fid in fiches:
+        if fid not in place:
+            avertissements.append(f"la fiche « {fid} » n'est rangée dans aucun chapitre")
+
+    # Liens entre fiches : [texte](fiche:id)
+    for f in fiches.values():
+        tout = f["intro"] + " ".join(s["md"] for s in f["sections"])
+        rec = f.get("recette") or {}
+        tout += json.dumps(rec, ensure_ascii=False)
+        for ref in re.findall(r"\(fiche:([a-z0-9-]+)\)", tout):
+            if ref not in fiches:
+                avertissements.append(f"{f['id']} : lien vers « {ref} », fiche pas encore écrite")
+
+    if erreurs:
+        print("ERREURS :")
+        for e in erreurs:
+            print("  -", e)
+        sys.exit(1)
+
+    # Écriture
+    (DATA / "fiches").mkdir(parents=True, exist_ok=True)
+    for vieux in (DATA / "fiches").glob("*.json"):
+        if vieux.stem not in fiches:
+            vieux.unlink()
+    for fid, f in fiches.items():
+        if fid in place:
+            p, c = place[fid]
+            f["partie"] = {"id": p["id"], "titre": p["titre"], "numero": p["numero"]}
+            f["chapitre"] = {"id": c["id"], "titre": c["titre"]}
+        (DATA / "fiches" / f"{fid}.json").write_text(
+            json.dumps(f, default=str, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+    def resume(fid):
+        f = fiches[fid]
+        return {k: f.get(k) for k in ("id", "titre", "type", "niveau", "resume", "saisons", "nom_origine") if f.get(k)}
+
+    som = {"titre": sommaire.get("titre", "L'Encyclopédie"), "parties": []}
+    for p in sommaire["parties"]:
+        pp = {k: p[k] for k in ("id", "numero", "titre", "description") if k in p}
+        pp["chapitres"] = []
+        for c in p.get("chapitres", []):
+            pp["chapitres"].append({
+                "id": c["id"], "titre": c["titre"],
+                "fiches": [resume(fid) for fid in (c.get("fiches") or []) if fid in fiches],
+            })
+        som["parties"].append(pp)
+    (DATA / "sommaire.json").write_text(json.dumps(som, default=str, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    rech = [dict(resume(fid), t=texte_recherche(f),
+                 partie=f.get("partie", {}).get("titre", "")) for fid, f in fiches.items()]
+    (DATA / "recherche.json").write_text(json.dumps(rech, default=str, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+    # Fichiers à garder hors ligne
+    fichiers = ["./", "index.html", "manifest.webmanifest"]
+    for dossier in ("css", "js", "assets", "data"):
+        for fp in sorted((RACINE / dossier).rglob("*")):
+            if fp.is_file() and not fp.name.startswith("."):
+                fichiers.append(fp.relative_to(RACINE).as_posix())
+
+    empreinte = hashlib.sha256()
+    for fp in fichiers:
+        chemin = RACINE / fp
+        if chemin.is_file() and fp != "data/version.json":
+            empreinte.update(chemin.read_bytes())
+    nouv = yaml.safe_load((CONTENU / "nouveautes.yaml").read_text(encoding="utf-8")) or []
+    version = {
+        "version": empreinte.hexdigest()[:10],
+        "nouveautes": nouv,
+        "fiches": len(fiches),
+    }
+    (DATA / "version.json").write_text(json.dumps(version, default=str, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    gabarit = (RACINE / "outils" / "sw.gabarit.js").read_text(encoding="utf-8")
+    sw = gabarit.replace("__VERSION__", version["version"]).replace(
+        "__FICHIERS__", json.dumps(fichiers, default=str, ensure_ascii=False, indent=1))
+    (RACINE / "sw.js").write_text(sw, encoding="utf-8")
+
+    for a in avertissements:
+        print("  (à noter)", a)
+    print(f"OK : {len(fiches)} fiches, {len(fichiers)} fichiers hors ligne, version {version['version']}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,8 @@
+# Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
+- date: 2026-12-11
+  titre: Première version de l'appli
+  details:
+    - Navigation, recherche, favoris, notes perso
+    - Sept ambiances, mode clair et sombre, taille du texte
+    - Mode cuisine (écran allumé, minuteurs, cases à cocher, vue fiche technique)
+    - Six fiches exemples pour tester l'affichage
