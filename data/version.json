@@ -1,6 +1,17 @@
 {
- "version": "d313c92a9b",
+ "version": "f920fb4fad",
  "nouveautes": [
+  {
+   "date": "2026-12-11",
+   "titre": "Réglages repensés",
+   "details": [
+    "Un sommaire en 6 rubriques, chacune sur sa page, avec un résumé de tes choix",
+    "Apparence : aperçu du texte en direct ; la couleur du Livre n'apparaît qu'en style Livre",
+    "Lecture : couverts par défaut avec boutons − et +, onglet d'ouverture des recettes (Ingrédients, Étapes ou Savoir)",
+    "Mode cuisine : écran allumé, son et vibration des minuteurs (au choix), taille du texte en cuisine, bouton de test",
+    "Mes données : rappel de sauvegarde, ce qui est enregistré, mémoire utilisée, remises à zéro ciblées"
+   ]
+  },
   {
    "date": "2026-12-11",
    "titre": "Le carnet refait",

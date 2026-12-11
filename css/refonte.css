@@ -610,3 +610,38 @@ dialog.feuille [data-nv] small { display: block; font-size: .82rem; color: var(-
 .cn-journal { font-size: .88rem; }
 .cn-journal td, .cn-journal th { padding: 8px 6px; vertical-align: top; }
 .cn-journal td:nth-child(-n+3) { white-space: nowrap; }
+
+/* ═════════ Réglages ═════════ */
+.reg-tete .grand-titre { margin: 8px 0 16px; text-align: left; }
+.reg-alerte { display: flex; flex-direction: column; gap: 2px; margin-bottom: 16px; padding: 14px 16px; border-radius: 14px; background: color-mix(in srgb, var(--accent) 12%, var(--surface)); border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); color: var(--ink); text-decoration: none; }
+.reg-alerte b { color: var(--accent); }
+.reg-alerte span { font-size: .9rem; color: var(--ink2); }
+.reg-menu { display: flex; flex-direction: column; border-radius: 16px; overflow: hidden; background: var(--surface); box-shadow: var(--ombre); }
+.reg-rub { display: flex; align-items: center; gap: 14px; min-height: 68px; padding: 10px 14px; color: var(--ink); text-decoration: none; }
+.reg-rub + .reg-rub { border-top: var(--filet); }
+.reg-ic { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: color-mix(in srgb, var(--accent) 12%, transparent); color: var(--accent); }
+.reg-ic svg { width: 22px; height: 22px; }
+.reg-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.reg-txt b { font-weight: 500; font-size: 1.05rem; }
+.reg-txt small { font-size: .82rem; color: var(--ink2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.reg-fl { flex: none; width: 18px; height: 18px; color: var(--ink2); }
+.reg-page .bloc:first-child { margin-top: 8px; }
+.reg-ligne { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0; cursor: pointer; }
+.reg-groupe .reg-ligne + .reg-ligne { border-top: var(--filet); }
+.reg-ligne b { display: block; font-weight: 500; }
+.reg-ligne small { display: block; font-size: .85rem; color: var(--ink2); }
+.bascule { appearance: none; -webkit-appearance: none; flex: none; position: relative; width: 52px; height: 30px; margin: 0; border-radius: 15px; background: var(--ligne); cursor: pointer; transition: background .2s; }
+.bascule::after { content: ""; position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgb(0 0 0 / .3); transition: transform .2s; }
+.bascule:checked { background: var(--accent); }
+.bascule:checked::after { transform: translateX(22px); }
+.reg-apercu { margin: 12px 0 0; padding: 12px 14px; border-radius: 12px; background: var(--surface); border: var(--filet); }
+.reg-couverts { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.reg-couverts .champ { width: 5em; text-align: center; }
+.reg-couverts .btn { width: 44px; padding: 0; justify-content: center; }
+.reg-chiffres { list-style: none; margin: 0 0 8px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; }
+.reg-chiffres li { padding: 10px 12px; border-radius: 12px; background: var(--surface); font-size: .88rem; color: var(--ink2); }
+.reg-chiffres b { display: block; font-size: 1.4rem; color: var(--ink); font-weight: 500; }
+.reg-effacer { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+/* Taille du texte en mode cuisine */
+[data-cuisine-taille="grand"] .cu-texte { font-size: clamp(1.85rem, 7.6vw, 2.5rem); }
+[data-cuisine-taille="tresgrand"] .cu-texte { font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.25; }
