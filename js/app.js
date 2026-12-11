@@ -733,7 +733,7 @@
     } catch (e) {}
   }
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js").then((reg) => {
+    navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then((reg) => {
       ENC.majReg = reg;
       // Une mise à jour déjà téléchargée attend : la proposer tout de suite.
       const proposer = (sw) => toast("Mise à jour du manuel disponible", { label: "Mettre à jour", fn: () => sw.postMessage("activer") });

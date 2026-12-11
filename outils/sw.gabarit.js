@@ -5,7 +5,9 @@ const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = __FICHIERS__;
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FICHIERS)));
+  // cache: "reload" force le téléchargement des fichiers neufs, sans passer par le cache du navigateur
+  // (sinon une mise à jour pouvait garder d'anciens fichiers CSS ou JS).
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FICHIERS.map((u) => new Request(u, { cache: "reload" })))));
 });
 
 self.addEventListener("activate", (e) => {
