@@ -128,11 +128,6 @@
 [data-style="livre"] .pt-icone svg { width: 40px; height: 40px; stroke-width: 1.2; }
 [data-style="livre"] .chapitre h3 { display: flex; gap: 12px; align-items: center; }
 [data-style="livre"] .chapitre h3::after { content: ""; flex: 1; height: 1px; background: var(--ligne); }
-[data-style="livre"] .fiche-tete { text-align: center; }
-[data-style="livre"] .fiche-tete .badges, [data-style="livre"] .fiche-tete .actions { justify-content: center; }
-[data-style="livre"] .fiche-illu { display: block; color: var(--ink); margin: 6px auto 0; width: 180px; }
-[data-style="livre"] .stats { border-top: var(--filet); border-bottom: var(--filet); }
-[data-style="livre"] .stats div + div { border-left: var(--filet); }
 [data-style="livre"] .intro > p:first-child::first-letter { float: left; font-family: var(--f-titre); font-size: 4.3em; line-height: .78; padding: .08em .1em 0 0; color: var(--accent); font-weight: var(--titre-poids); font-style: normal; text-transform: none; }
 [data-style="livre"] .ingredients ul { border-top: 0; }
 [data-style="livre"] .ingredients li { border-bottom: 0; padding: 3px 0; }
@@ -180,21 +175,6 @@
 [data-style="magazine"] .partie-tete .sur-titre, [data-style="magazine"] .partie-tete .grand-titre, [data-style="magazine"] .partie-tete .discret { color: #fff; }
 [data-style="magazine"] .pt-icone { display: block; color: #fff; margin-bottom: 14px; }
 [data-style="magazine"] .pt-icone svg { width: 40px; height: 40px; }
-[data-style="magazine"] .fiche-tete { position: relative; overflow: hidden; margin: -18px -18px 0; padding: 26px 20px 46px; background: var(--c); color: #fff; border-bottom: 0; }
-[data-style="magazine"] .fiche-tete .sur-titre, [data-style="magazine"] .fiche-tete .sur-titre a, [data-style="magazine"] .fiche-tete .grand-titre,
-[data-style="magazine"] .fiche-tete .nom-origine, [data-style="magazine"] .fiche-tete .classement, [data-style="magazine"] .fiche-tete .allergenes { color: #fff; }
-[data-style="magazine"] .fiche-tete .grand-titre { font-size: calc(2.5rem * var(--titre-taille)); max-width: 75%; position: relative; }
-[data-style="magazine"] .fiche-illu { display: block; position: absolute; right: -24px; top: 18px; width: 190px; color: #fff; opacity: .35; }
-[data-style="magazine"] .fiche-illu svg { width: 190px; height: 142px; }
-[data-style="magazine"] .fiche-tete .chip { background: rgb(255 255 255 / .16); border-color: transparent; color: #fff; }
-[data-style="magazine"] .fiche-tete .allergenes b { background: rgb(255 255 255 / .18); color: #fff; }
-[data-style="magazine"] .fiche-tete .btn { background: rgb(255 255 255 / .14); border-color: transparent; color: #fff; }
-[data-style="magazine"] .fiche-tete .btn-plein, [data-style="magazine"] .fiche-tete .btn.actif { background: #fff; color: var(--c); }
-[data-style="magazine"] .stats { gap: 8px; }
-[data-style="magazine"] .stats div { background: rgb(255 255 255 / .14); border-radius: 16px; }
-[data-style="magazine"] .stats span { color: #fff; opacity: .8; }
-[data-style="magazine"] .stats .toques i { border-color: #fff; }
-[data-style="magazine"] .stats .toques i.on { background: #fff; }
 [data-style="magazine"] .meta, [data-style="magazine"] .intro { margin-top: 18px; }
 [data-style="magazine"] .intro > p:first-child { font-family: var(--f-titre); font-size: 1.25rem; line-height: 1.4; }
 [data-style="magazine"] .rec-reglage { border-radius: 20px; }
@@ -233,25 +213,17 @@
 [data-style="carnet"] .bloc-titre { font-size: 1.5rem; border-bottom: 0; }
 [data-style="carnet"] .cf-titre { font-size: 1.3rem; line-height: 1.1; }
 [data-style="carnet"] .fiche h3 { font-size: 1.55rem; }
-[data-style="carnet"] .accueil-tete, [data-style="carnet"] .fiche-tete {
+[data-style="carnet"] .accueil-tete {
   position: relative; margin: 16px 6px 0; padding: 26px 20px 18px; background: var(--surface); background-image: var(--texture-surface, none);
   box-shadow: 0 2px 0 rgb(80 60 30 / .12), 0 12px 24px rgb(80 60 30 / .14); transform: rotate(-1deg); border-bottom: 0; text-align: left;
 }
-[data-style="carnet"] .accueil-tete::before, [data-style="carnet"] .fiche-tete::before, [data-style="carnet"] .carte-fiche::before, [data-style="carnet"] .carte-jour::before {
+[data-style="carnet"] .accueil-tete::before, [data-style="carnet"] .carte-fiche::before, [data-style="carnet"] .carte-jour::before {
   content: ""; position: absolute; top: -11px; left: 50%; width: 88px; height: 22px; margin-left: -44px; background: var(--scotch); transform: rotate(3deg);
 }
 [data-style="carnet"] .accueil-tete .grand-titre { font-family: var(--f-titre); font-size: 2.6rem; text-transform: none; letter-spacing: 0; font-style: normal; max-width: 75%; }
-[data-style="carnet"] .fiche-tete .grand-titre { font-family: var(--f-titre); font-size: 2.3rem; text-transform: none; letter-spacing: 0; font-style: normal; max-width: 75%; line-height: 1.05; }
 [data-style="carnet"] .accroche { display: block; font-family: var(--f-main); font-size: 1.15rem; color: var(--stylo); transform: rotate(-2deg); margin: 4px 0 12px; }
 [data-style="carnet"] .gravure { display: block; position: absolute; right: 8px; top: 10px; width: 96px; color: var(--ink2); }
 [data-style="carnet"] .gravure svg { width: 96px; height: 54px; }
-[data-style="carnet"] .fiche-illu { display: block; position: absolute; right: 10px; top: 14px; width: 100px; color: var(--ink2); }
-[data-style="carnet"] .fiche-illu svg { width: 100px; height: 75px; }
-[data-style="carnet"] .fiche-tete .actions { margin-top: 14px; }
-[data-style="carnet"] .stats { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 8px 0; }
-[data-style="carnet"] .stats div { flex-direction: row; gap: 6px; padding: 0; align-items: baseline; }
-[data-style="carnet"] .stats b { font-family: var(--f-main); font-size: 1.25rem; font-weight: 400; color: var(--stylo); }
-[data-style="carnet"] .stats span { text-transform: none; letter-spacing: 0; font-size: .85rem; }
 [data-style="carnet"] .carte-jour, [data-style="carnet"] .carte-fiche { position: relative; border: 0; border-radius: 2px; transform: rotate(-1.2deg); }
 [data-style="carnet"] .grille-fiches > :nth-child(even) { transform: rotate(1.3deg); background: color-mix(in srgb, #f7e7a8 70%, var(--surface)); }
 [data-style="carnet"] .lettrine { display: none; }
@@ -294,8 +266,7 @@
 /* Moins d'animations si le téléphone le demande */
 @media (prefers-reduced-motion: reduce) { main.entre, main.entre * { animation: none !important; } }
 @media (min-width: 720px) {
-  [data-style="magazine"] :is(.accueil-tete, .partie-tete, .fiche-tete) { margin-left: -28px; margin-right: -28px; padding-left: 28px; padding-right: 28px; }
-  .cote [data-style="magazine"] .fiche-tete, [data-style="magazine"] .cote .fiche-tete { margin-left: -18px; margin-right: -18px; }
+  [data-style="magazine"] :is(.accueil-tete, .partie-tete) { margin-left: -28px; margin-right: -28px; padding-left: 28px; padding-right: 28px; }
 }
 /* Ajustements après vérification */
 .accueil-tete .grand-titre, .fiche-tete .grand-titre { hyphens: manual; }
@@ -305,9 +276,6 @@
 [data-style="magazine"] .carte-fiche { padding-top: 62px; }
 [data-style="magazine"] .cf-illu { width: 60px; height: 45px; }
 [data-style="magazine"] .sommaire a { height: auto; min-height: 128px; }
-[data-style="magazine"] .fiche-tete .badge { background: #fff; color: var(--c); }
-[data-style="carnet"] .fiche-tete .sur-titre { max-width: calc(100% - 110px); }
-[data-style="carnet"] .fiche-tete + * { margin-top: 26px; }
 .ingredients .q { white-space: nowrap; }
 [data-style="carnet"] .ingredients .q { min-width: 3.4em; }
 .entree-carnet .titre-champ { font-size: calc(1.8rem * var(--titre-taille)); }
@@ -325,12 +293,9 @@ body, .fiche { font-variant-numeric: oldstyle-nums proportional-nums; }
 body { font-size: 1.12rem; line-height: 1.62; }
 [data-style="livre"] .sur-titre, [data-style="livre"] .cf-type, [data-style="livre"] .sec-etiquette { letter-spacing: .16em; }
 [data-style="livre"] .grand-titre { letter-spacing: -.005em; }
-[data-style="livre"] .fiche-tete .grand-titre { font-size: 2.35rem; line-height: 1.05; }
 [data-style="livre"] em, [data-style="livre"] .nom-origine { font-style: italic; }
 [data-style="magazine"] .grand-titre { line-height: 1; letter-spacing: -.01em; }
-[data-style="magazine"] .fiche-tete .grand-titre { font-size: calc(2.7rem * var(--titre-taille)); }
 [data-style="magazine"] .accueil-tete .grand-titre { font-size: calc(clamp(2.2rem, 11.5vw, 3.3rem) * var(--titre-taille)); }
-[data-style="magazine"] .stats b, [data-style="magazine"] .s-titre, [data-style="magazine"] .cf-titre { letter-spacing: -.005em; }
 [data-style="magazine"] .sur-titre, [data-style="magazine"] .cf-type { font-weight: 700; letter-spacing: .1em; }
 [data-style="carnet"] .grand-titre, [data-style="carnet"] .cf-titre { letter-spacing: .01em; }
 [data-style="carnet"] .accueil-tete .grand-titre { max-width: none; margin-top: 18px; font-size: clamp(2rem, 9.5vw, 2.6rem); }

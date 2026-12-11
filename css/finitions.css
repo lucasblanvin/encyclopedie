@@ -101,19 +101,13 @@ blockquote.citation cite { display: block; margin-top: 6px; font-style: normal; 
 [data-style="magazine"] .fiche .sec-science { background: color-mix(in srgb, var(--c) 14%, var(--surface)); }
 [data-style="magazine"] .fiche .sec-etiquette, [data-style="magazine"] .fiche .ph-num { color: var(--c); }
 /* Formes graphiques dans les en-têtes */
-[data-style="magazine"] .fiche-tete::before, [data-style="magazine"] .partie-tete::before {
+[data-style="magazine"] .partie-tete::before {
   content: ""; position: absolute; left: -60px; bottom: -90px; width: 220px; height: 220px; border-radius: 50%;
   background: repeating-radial-gradient(circle, rgb(255 255 255 / .1) 0 2px, transparent 2px 14px); pointer-events: none;
-}
-[data-style="magazine"] .fiche-tete::after {
-  content: ""; position: absolute; right: 18px; bottom: 16px; width: 90px; height: 10px; pointer-events: none;
-  background: repeating-linear-gradient(90deg, rgb(255 255 255 / .45) 0 10px, transparent 10px 18px);
 }
 [data-style="magazine"] .partie-tete { position: relative; overflow: hidden; }
 [data-style="magazine"] .pt-num { display: block; position: absolute; right: 16px; top: 4px; font: 600 7rem/1 var(--f-titre); color: rgb(255 255 255 / .18); }
 /* Grands chiffres */
-[data-style="magazine"] .stats b { font-size: 2rem; letter-spacing: -.02em; }
-[data-style="magazine"] .stats div:first-child b { font-size: 2.6rem; }
 /* Citations géantes */
 [data-style="magazine"] blockquote.citation { position: relative; padding: 26px 20px 18px; border-radius: 22px; background: var(--c, var(--accent)); color: #fff; }
 [data-style="magazine"] blockquote.citation::before { content: "“"; position: absolute; top: -18px; left: 14px; font: 600 6rem/1 var(--f-titre); color: rgb(255 255 255 / .35); }
@@ -122,11 +116,10 @@ blockquote.citation cite { display: block; margin-top: 6px; font-style: normal; 
 /* En-tête qui se replie : la barre du haut prend la couleur de la fiche au défilement */
 [data-style="magazine"] .barre-haut { transition: background .3s ease, color .3s ease; }
 [data-style="magazine"] .barre-haut.repliee { background: var(--c); color: #fff; border-color: transparent; }
-[data-style="magazine"] .fiche-tete .grand-titre { transition: opacity .3s; }
 
 /* ═════════ CARNET DE CHEF ═════════ */
 /* Taches, rond de tasse, coin corné */
-[data-style="carnet"] .fiche-tete, [data-style="carnet"] .accueil-tete {
+[data-style="carnet"] .accueil-tete {
   background-image:
     radial-gradient(circle at 86% 90%, transparent 25px, rgb(120 70 20 / .10) 26px 29px, transparent 30px),
     radial-gradient(circle at 8% 74%, rgb(150 90 30 / .07) 0 9px, transparent 10px),
@@ -152,7 +145,6 @@ blockquote.citation cite { display: block; margin-top: 6px; font-style: normal; 
 }
 [data-style="carnet"] .tampon.t2 { transform: rotate(7deg); border-color: #3e6a49; color: #3e6a49; }
 [data-style="carnet"][data-mode="sombre"] .tampon.t2 { border-color: #8fbf98; color: #8fbf98; }
-[data-style="carnet"] .fiche-tete .badges .badge { display: none; }
 /* Annotations au stylo : soulignés, entourés, points d'exclamation */
 [data-style="carnet"] .fiche :is(.intro, .sec) strong {
   background: bottom / 100% 6px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 6' preserveAspectRatio='none' fill='none' stroke='%23b3341f' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M1 4c20-3 40 1 60-1s28 1 38-1'/%3E%3C/svg%3E");

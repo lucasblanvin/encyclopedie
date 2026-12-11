@@ -48,6 +48,12 @@
     japon: '<path d="M36 64h70c0 18-14 28-35 28S36 82 36 64z"/><path d="M40 64c6-8 18-12 31-12s25 4 31 12" stroke-width=".8"/><path d="M60 50c-4-5 2-8-1-13M74 48c-4-5 2-8-1-13" stroke="var(--accent2)"/><path d="M96 38l42 34M100 34l42 34" /><path d="M116 22h34M120 22v22M146 22v22M114 30h38" stroke="var(--accent)"/><path d="M14 100h132" stroke-width=".8"/><path d="M58 92h26" />',
     "auguste-escoffier": '<path d="M56 46c-9 0-13-6-13-12 0-8 7-13 14-11 3-5 10-7 23-7s20 2 23 7c7-2 14 3 14 11 0 6-4 12-13 12"/><path d="M56 46v10h48V46"/><path d="M58 60c0 14 10 24 22 24s22-10 22-24"/><path d="M66 74c4-3 9-3 14 0 5-3 10-3 14 0" stroke="var(--accent)"/><path d="M50 100c4-10 16-14 30-14s26 4 30 14"/><path d="M72 88l8 8 8-8" stroke="var(--accent2)"/><circle cx="72" cy="66" r="1.2"/><circle cx="88" cy="66" r="1.2"/>',
   };
+  // Gravures ombrées par hachures (300×190), pour le grand en-tête des fiches.
+  const hach = '<defs><pattern id="hf" patternUnits="userSpaceOnUse" width="3" height="3" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="3" stroke="currentColor" stroke-width=".65"/></pattern><pattern id="hf2" patternUnits="userSpaceOnUse" width="2.2" height="2.2" patternTransform="rotate(-35)"><line x1="0" y1="0" x2="0" y2="2.2" stroke="currentColor" stroke-width=".55"/></pattern></defs>';
+  const GRAVURES = {
+    "blanquette-de-veau": hach + '<ellipse cx="150" cy="168" rx="128" ry="12" fill="url(#hf2)" stroke="none" opacity=".5"/><ellipse cx="150" cy="110" rx="132" ry="46"/><ellipse cx="150" cy="104" rx="98" ry="30" stroke-width="1.1"/><path d="M248 110c-6 26-46 44-98 44 50 0 96-18 102-44z" fill="url(#hf)" stroke="none"/><path d="M58 106c14-14 50-22 92-22s78 8 92 22c-16 12-52 20-92 20s-76-8-92-20z" fill="var(--hero-fond, transparent)" stroke-width=".8"/><circle cx="116" cy="102" r="13" stroke-width="1.2"/><path d="M106 108c4 4 12 5 18 1" stroke-width=".8"/><circle cx="150" cy="96" r="14" stroke-width="1.2"/><circle cx="184" cy="104" r="12" stroke-width="1.2"/><path d="M140 102c6 6 16 6 22 0M176 110c4 3 10 3 14 0" stroke-width=".8"/><circle cx="132" cy="114" r="6" stroke="var(--accent2)" stroke-width="1.1"/><circle cx="168" cy="116" r="6" stroke="var(--accent2)" stroke-width="1.1"/><path d="M104 92c2-4 6-4 9 0M192 94c2-4 6-4 9 0M150 80l4-5" stroke="#3e6a49" stroke-width="1.1"/><path d="M140 60c-6-8 4-12-2-21M158 58c-6-9 5-13-1-23" stroke="var(--accent2)" stroke-width="1" class="fumee"/><path d="M262 150l24-30M268 152l24-30" stroke-width="1.2"/>',
+  };
+
   const culDeLampe = svg("0 0 160 40", '<path d="M80 6c-6 0-10 6-18 6 8 0 12 6 18 6s10-6 18-6c-8 0-12-6-18-6z"/><path d="M20 12h36M104 12h36" stroke-width=".9"/><path d="M62 22c8 4 12 10 18 14 6-4 10-10 18-14" stroke-width="1"/><circle cx="80" cy="36" r="1.6" fill="currentColor"/><path d="M46 16c-6 4-14 4-20 0M114 16c6 4 14 4 20 0" stroke="var(--accent2)" stroke-width=".9"/>');
 
   const ornement = svg("0 0 120 14", '<path d="M0 7h46M74 7h46"/><path d="M60 2c-5 0-8 5-14 5 6 0 9 5 14 5s8-5 14-5c-6 0-9-5-14-5z"/>');
@@ -75,7 +81,7 @@
   window.ILLU = {
     partie: (id) => svg("0 0 24 24", PARTIES[id] || PARTIES.annexes),
     type: (t) => svg("0 0 120 90", TYPES[t] || TYPES.recette),
-    fiche: (id, t) => (FICHES[id] ? svg("0 0 160 110", FICHES[id]) : svg("0 0 120 90", TYPES[t] || TYPES.recette)),
+    fiche: (id, t) => (GRAVURES[id] ? svg("0 0 300 190", GRAVURES[id], "Gravure") : FICHES[id] ? svg("0 0 160 110", FICHES[id]) : svg("0 0 120 90", TYPES[t] || TYPES.recette)),
     culDeLampe: () => culDeLampe,
     ornement: () => ornement,
     gravure: () => gravureAccueil,

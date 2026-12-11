@@ -232,9 +232,6 @@ td.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-n
 tfoot td { font-weight: 600; border-top: 2px solid var(--ligne); }
 
 /* Mode cuisine : texte plus grand, étapes aérées */
-.mode-cuisine .progression li, .mode-cuisine .ingredients li { font-size: 1.18em; padding: 12px 0; }
-.mode-cuisine .case input { width: 26px; height: 26px; }
-.mode-cuisine .minut { font-size: 1rem; padding: 8px 16px; }
 
 /* Notes perso */
 .notes { margin: 32px 0 0; }

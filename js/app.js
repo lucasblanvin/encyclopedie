@@ -185,7 +185,7 @@
     } catch (e) { if (oui) toast("Ton navigateur refuse de garder l'écran allumé"); }
   }
   document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState === "visible" && $(".mode-cuisine")) ecranAllume(true);
+    if (document.visibilityState === "visible" && document.body.classList.contains("en-cuisine")) ecranAllume(true);
   });
 
   // ───────────── Apparence ─────────────
@@ -217,11 +217,13 @@
   }
   async function routeInterne() {
     fermerCote();
+    const cu = $(".cuisine"); if (cu) { cu.remove(); document.body.classList.remove("en-cuisine"); }
     if (ENC.obsTete) { ENC.obsTete.disconnect(); ENC.obsTete = null; }
     $(".barre-haut").classList.remove("repliee");
     const [chemin, qs] = location.hash.replace(/^#\/?/, "").split("?");
     const [vue, id] = chemin.split("/");
     $("#btn-retour").style.visibility = vue ? "visible" : "hidden";
+    document.documentElement.classList.toggle("sur-fiche", vue === "fiche");
     principal.classList.remove("mode-cuisine");
     ecranAllume(false);
     try {
@@ -292,25 +294,32 @@
     const saison = saisonActuelle();
     const deSaison = idx.filter((f) => (f.saisons || []).includes(saison)).slice(0, 6);
     const mois = new Date().toLocaleDateString("fr-FR", { month: "long" });
+    const numPartie = (f) => { const p = som.parties.find((x) => x.titre === f.partie); return p ? p.numero : 0; };
+    const semaine = Math.ceil(((Date.now() - new Date(new Date().getFullYear(), 0, 1)) / 864e5 + 1) / 7);
     principal.innerHTML = `
       <section class="accueil-tete">
         <div class="gravure">${ILLU.gravure()}</div>
+        <span class="numero" aria-hidden="true">N° ${semaine}</span>
+        <span class="elastique" aria-hidden="true"></span>
+        <div class="etiquette">
         <p class="sur-titre">Manuel de cuisine</p>
         <h2 class="grand-titre">L'Encyclopédie</h2>
         <div class="ornement">${ILLU.ornement()}</div>
         <p class="accroche">${mois.charAt(0).toUpperCase() + mois.slice(1)} · ${SAISONS[saison]}</p>
+        </div>
         <form class="recherche-grande" id="form-recherche">
           <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
           <input type="search" name="q" placeholder="Une recette, un produit, un geste…" autocomplete="off" aria-label="Rechercher">
         </form>
       </section>
       ${jour ? `<section class="bloc bloc-jour"><h3 class="bloc-titre">Fiche du jour</h3>
-        <a class="carte-jour" href="#/fiche/${jour.id}">
+        <a class="carte-jour v2" href="#/fiche/${jour.id}" style="--c:${ILLU.couleur(numPartie(jour))}">
+          <span class="cj-planche">${ILLU.fiche(jour.id, jour.type)}</span>
           <span class="lettrine" aria-hidden="true">${esc(jour.titre.replace(/^(L'|Le |La |Les )/, "").charAt(0))}</span>
           <span class="cj-corps"><span class="cf-type">${TYPES[jour.type] || ""}${jour.niveau ? " · " + jour.niveau : ""}</span>
           <span class="cf-titre">${esc(jour.titre)}</span>${jour.resume ? `<span class="cf-resume">${esc(jour.resume)}</span>` : ""}</span>
           <span class="cj-illu">${ILLU.type(jour.type)}</span></a></section>` : ""}
-      ${recents.length ? `<section class="bloc"><h3 class="bloc-titre">Reprendre la lecture</h3><div class="grille-fiches">${recents.map(carteFiche).join("")}</div></section>` : ""}
+      ${recents.length ? `<section class="bloc"><h3 class="bloc-titre">Reprendre la lecture</h3><div class="rangee">${recents.map(carteFiche).join("")}</div></section>` : ""}
       ${deSaison.length ? `<section class="bloc"><h3 class="bloc-titre">De saison · ${SAISONS[saison]}</h3><div class="grille-fiches">${deSaison.map(carteFiche).join("")}</div></section>` : ""}
       <section class="bloc"><h3 class="bloc-titre">Table des matières</h3>
         <ol class="sommaire">${som.parties.map((p, i) => {
@@ -365,58 +374,67 @@
   function rendreFiche(f, el, opts) {
     const fav = S.favoris.includes(f.id);
     const r = f.recette;
-    const chips = [];
-    (f.saisons || []).forEach((s) => chips.push(SAISONS[s] || s));
     const stats = [];
     if (r && r.rendement) stats.push([nombre(r.rendement.valeur), esc(r.rendement.unite)]);
-    if (r && r.temps_total) stats.push([duree(r.temps_total).replace(" ", "\u00a0"), r.temps_actif ? "dont " + duree(r.temps_actif) + " actif" : "au total"]);
+    if (r && r.temps_total) stats.push([duree(r.temps_total).replace(" ", " "), r.temps_actif ? "dont " + duree(r.temps_actif) + " actif" : "au total"]);
     if (f.difficulte) stats.push([`<span class="toques">${[1, 2, 3].map((i) => `<i class="${i <= f.difficulte ? "on" : ""}"></i>`).join("")}</span>`, "difficulté"]);
     const meta = (META[f.type] || []).filter(([k]) => f[k]);
-    const photos = "https://www.google.com/search?tbm=isch&q=" + encodeURIComponent(f.titre.replace(/^(L'|Le |La |Les )/, "") + (f.type === "chef" ? " chef cuisinier" : " cuisine"));
+    const infos = [];
+    if (f.niveau) infos.push(`<b class="niv">${f.niveau}</b>`);
+    (f.saisons || []).forEach((x) => infos.push(SAISONS[x] || x));
+    if (f.allergenes && f.allergenes.length) infos.push("Allergènes : " + f.allergenes.map((a) => (ALLERGENES[a] || a).toLowerCase()).join(", "));
+    const savoir = f.sections.map((s) => `<section class="sec ${s.classe ? "sec-" + s.classe : ""}">
+          ${s.classe && SECTIONS[s.classe] && SECTIONS[s.classe] !== s.titre ? `<span class="sec-etiquette">${SECTIONS[s.classe]}</span>` : ""}
+          <h3>${esc(s.titre)}</h3>${md(s.md)}</section>`).join("");
+    const onglets = r ? [["ingredients", "Ingrédients"], ["etapes", "Étapes"], ["savoir", "Savoir"], ["ft", "Fiche tech."]] : [];
+    const coul = ILLU.couleur(f.partie ? f.partie.numero : 0);
+    const planche = f.partie ? `Pl. ${ILLU.romain(folio(f.id) || 1)} — ${esc(f.titre)}` : "";
 
     el.innerHTML = `
-      <article class="fiche fiche-${f.type}" style="--c:${ILLU.couleur(f.partie ? f.partie.numero : 0)}">
-        <header class="fiche-tete">
-          <div class="fiche-illu">${ILLU.fiche(f.id, f.type)}</div>
+      <article class="fiche fiche-${f.type}" style="--c:${coul}" data-onglet="${r ? "ingredients" : "savoir"}">
+        <div class="hero">
+          <div class="hero-illu">${ILLU.fiche(f.id, f.type)}</div>
+          ${planche ? `<span class="legende">${planche}</span>` : ""}
+          <span class="hero-num" aria-hidden="true">${f.partie ? ILLU.romain(f.partie.numero) : ""}</span>
+          <div class="hero-actions">
+            <button class="rond ${fav ? "actif" : ""}" data-act="favori" aria-label="${fav ? "Retirer des favoris" : "Ajouter aux favoris"}"><svg viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></svg></button>
+            <button class="rond" data-act="plus" aria-label="Plus d'actions"><svg viewBox="0 0 24 24" class="plein"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg></button>
+          </div>
           <span class="trombone" aria-hidden="true"></span>
           <div class="tampons" aria-hidden="true">${f.niveau ? `<span class="tampon">${f.niveau}</span>` : ""}${(f.tags || []).includes("examen") ? `<span class="tampon t2">Examen</span>` : ""}${f.type === "chef" ? `<span class="tampon t2">Grand chef</span>` : ""}</div>
-          <p class="sur-titre">${TYPES[f.type] || ""}${f.partie ? ` · <a href="#/partie/${f.partie.id}">${esc(f.chapitre.titre)}</a>` : ""}</p>
+        </div>
+        <header class="fiche-tete">
+          <p class="sur-titre">${f.partie ? `${ILLU.romain(f.partie.numero)} · <a href="#/partie/${f.partie.id}">${esc(f.chapitre.titre)}</a>` : TYPES[f.type] || ""}</p>
           <h2 class="grand-titre">${esc(f.titre)}</h2>
           ${f.nom_origine ? `<p class="nom-origine">${esc(f.nom_origine)}</p>` : ""}
-          <div class="badges">
-            ${f.niveau ? `<span class="badge badge-${f.niveau}">${f.niveau}</span>` : ""}
-            ${chips.map((c) => `<span class="chip">${c}</span>`).join("")}
-          </div>
+          <div class="ornement">${ILLU.ornement()}</div>
+          ${f.resume ? `<p class="chapeau">${esc(f.resume)}</p>` : ""}
           ${stats.length ? `<div class="stats">${stats.map(([v, l]) => `<div><b>${v}</b><span>${l}</span></div>`).join("")}</div>` : ""}
-          ${f.allergenes && f.allergenes.length ? `<p class="allergenes"><span>Allergènes</span> ${f.allergenes.map((a) => `<b>${ALLERGENES[a] || a}</b>`).join("")}</p>` : ""}
-          ${f.classement ? `<p class="classement">${esc(f.classement)}</p>` : ""}
-          ${r && r.grammage ? `<p class="classement">Grammage : ${esc(r.grammage)}</p>` : ""}
-          <div class="actions">
-            <button class="btn ${fav ? "actif" : ""}" data-act="favori">${fav ? "★ Favori" : "☆ Favori"}</button>
-            ${r ? `<button class="btn btn-plein" data-act="cuisine">Mode cuisine</button><button class="btn" data-act="ft">Fiche technique</button>
-              <button class="btn" data-act="courses">Liste de courses</button><button class="btn" data-act="menu">Ajouter à un menu</button>` : ""}
-            <a class="btn" href="${photos}" target="_blank" rel="noopener">Voir des photos</a>
-            <button class="btn btn-discret" data-act="signaler">Signaler une erreur</button>
-          </div>
+          ${infos.length ? `<p class="infos">${infos.join(" · ")}</p>` : ""}
+          ${r && r.grammage ? `<p class="infos">Grammage : ${esc(r.grammage)}</p>` : ""}
         </header>
         ${meta.length ? `<dl class="meta">${meta.map(([k, l]) => `<div><dt>${l}</dt><dd>${f.type === "epice" && k === "nom_botanique" ? `<em>${esc(f[k])}</em>` : esc(f[k])}</dd></div>`).join("")}</dl>` : ""}
-        ${f.intro ? `<div class="intro">${md(f.intro)}</div>` : ""}
-        ${f.partie ? "" : ""}
+        ${f.intro && !r ? `<div class="intro">${md(f.intro)}</div>` : ""}
+        ${onglets.length ? `<div class="onglets" role="tablist" aria-label="Sections de la fiche">${onglets.map(([v, l], i) => `<button role="tab" data-onglet-choix="${v}" aria-selected="${i === 0}">${l}</button>`).join("")}</div>` : ""}
         ${r ? `<div class="recette" data-id="${f.id}"></div>` : ""}
-        ${f.sections.map((s) => `<section class="sec ${s.classe ? "sec-" + s.classe : ""}">
-          ${s.classe && SECTIONS[s.classe] && SECTIONS[s.classe] !== s.titre ? `<span class="sec-etiquette">${SECTIONS[s.classe]}</span>` : ""}
-          <h3>${esc(s.titre)}</h3>${md(s.md)}</section>`).join("")}
+        <div data-panel="savoir">${f.intro && r ? `<div class="intro">${md(f.intro)}</div>` : ""}${savoir}</div>
         <div class="cul-de-lampe" aria-hidden="true">${ILLU.culDeLampe()}</div>
         ${opts.cote ? "" : `<section class="notes"><h3>Mes notes</h3>
           <textarea placeholder="Tes remarques sur cette fiche : « chez moi, 2 min de plus »…">${esc(S.notes[f.id] || "")}</textarea></section>`}
         <p class="folio" aria-hidden="true">— ${folio(f.id)} —</p>
+        ${r && !opts.cote ? `<button class="fab" data-act="cuisine"><svg viewBox="0 0 24 24"><path d="M7 3v8M5 3v4a2 2 0 004 0V3M7 11v10M16 3c-2 2-2 7 0 9v9"/></svg><span>Mode cuisine</span></button>` : ""}
       </article>`;
 
     if (r) rendreRecette(f, $(".recette", el));
+    const art = $(".fiche", el);
+    $$("[data-onglet-choix]", el).forEach((b) => b.onclick = () => {
+      art.dataset.onglet = b.dataset.ongletChoix;
+      $$("[data-onglet-choix]", el).forEach((x) => x.setAttribute("aria-selected", x === b));
+    });
     if (!opts.cote && "IntersectionObserver" in window) {
       const tete = $(".fiche-tete", el);
       const barre = $(".barre-haut");
-      barre.style.setProperty("--c", ILLU.couleur(f.partie ? f.partie.numero : 0));
+      barre.style.setProperty("--c", coul);
       const obs = new IntersectionObserver(([e]) => barre.classList.toggle("repliee", !e.isIntersecting), { rootMargin: "-60px 0px 0px 0px" });
       obs.observe(tete);
       ENC.obsTete && ENC.obsTete.disconnect();
@@ -436,35 +454,140 @@
     return i >= 0 ? i + 1 : "";
   }
   function duree(min) { return min >= 60 ? `${Math.floor(min / 60)} h${min % 60 ? " " + String(min % 60).padStart(2, "0") : ""}` : `${min} min`; }
+  const facteurs = {};
 
   function actionFiche(act, f, el, b) {
     if (act === "favori") {
       const i = S.favoris.indexOf(f.id);
       if (i >= 0) S.favoris.splice(i, 1); else S.favoris.unshift(f.id);
       sauver();
-      const on = i < 0;
-      b.classList.toggle("actif", on); b.textContent = on ? "★ Favori" : "☆ Favori";
+      b.classList.toggle("actif", i < 0);
+      toast(i < 0 ? "Ajoutée aux favoris" : "Retirée des favoris");
     } else if (act === "cuisine") {
-      const on = !el.classList.contains("mode-cuisine");
-      el.classList.toggle("mode-cuisine", on);
-      b.classList.toggle("actif", on);
-      ecranAllume(on);
-      toast(on ? "Mode cuisine : écran allumé, texte agrandi" : "Mode cuisine désactivé");
-      if (on) $(".recette", el).scrollIntoView({ behavior: "smooth" });
-    } else if (act === "ft") {
-      const rec = $(".recette", el);
-      const on = !rec.classList.contains("vue-ft");
-      rec.classList.toggle("vue-ft", on); b.classList.toggle("actif", on);
-      rec.scrollIntoView({ behavior: "smooth" });
-    } else if (act === "signaler") {
-      signaler(f);
-    } else if (act === "courses" && ENC.ajouterCourses) {
-      const champ = $(".rendement", el);
-      const base = f.recette.rendement ? f.recette.rendement.valeur : 1;
-      ENC.ajouterCourses(f, champ ? (parseFloat(champ.value) || base) / base : 1);
-    } else if (act === "menu" && ENC.ajouterMenu) {
-      ENC.ajouterMenu(f);
+      modeCuisine(f);
+    } else if (act === "plus") {
+      menuFiche(f);
     }
+  }
+
+  // Menu ⋯ : les actions secondaires, dans une feuille qui monte du bas.
+  function menuFiche(f) {
+    const r = f.recette;
+    const photos = "https://www.google.com/search?tbm=isch&q=" + encodeURIComponent(f.titre.replace(/^(L'|Le |La |Les )/, "") + (f.type === "chef" ? " chef cuisinier" : " cuisine"));
+    const d = $("#dialogue");
+    d.className = "feuille";
+    d.innerHTML = `<div class="feuille-poignee"></div><p class="feuille-titre">${esc(f.titre)}</p>
+      ${r ? `<button data-m="courses"><svg viewBox="0 0 24 24"><path d="M4 5h2l2 11h10l2-8H7"/><circle cx="9.5" cy="19.5" r="1.2"/><circle cx="16.5" cy="19.5" r="1.2"/></svg>Ajouter à la liste de courses</button>
+      <button data-m="menu"><svg viewBox="0 0 24 24"><path d="M6 3.5h12v17H6z"/><path d="M9 8h6M9 11.5h6M9 15h4"/></svg>Ajouter à un menu</button>` : ""}
+      <a href="${photos}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M20.5 16l-5-5-8 8"/></svg>Voir des photos</a>
+      <button data-m="signaler"><svg viewBox="0 0 24 24"><path d="M5 21V4h11l-1.5 4L16 12H5"/></svg>Signaler une erreur</button>
+      <button data-m="fermer" class="feuille-fermer">Fermer</button>`;
+    d.showModal();
+    d.onclick = (e) => {
+      const b = e.target.closest("[data-m]");
+      if (e.target === d || (b && b.dataset.m === "fermer")) { d.close(); return; }
+      if (!b) { if (e.target.closest("a")) d.close(); return; }
+      d.close();
+      if (b.dataset.m === "courses" && ENC.ajouterCourses) ENC.ajouterCourses(f, facteurs[f.id] || 1);
+      else if (b.dataset.m === "menu" && ENC.ajouterMenu) setTimeout(() => ENC.ajouterMenu(f), 50);
+      else if (b.dataset.m === "signaler") setTimeout(() => signaler(f), 50);
+    };
+    d.addEventListener("close", () => { d.className = ""; d.onclick = null; }, { once: true });
+  }
+
+  // ───────────── Mode cuisine : une étape à la fois, en grand ─────────────
+  function modeCuisine(f) {
+    const r = f.recette;
+    const facteur = facteurs[f.id] || 1;
+    const items = r.ingredients.flatMap((g) => g.items);
+    const parId = Object.fromEntries(items.filter((i) => i.id).map((i) => [i.id, i]));
+    const etapes = [];
+    r.phases.forEach((ph, pi) => ph.etapes.forEach((e) => etapes.push({ ph: ph.titre, pi, texte: e })));
+    const cases = S.cases[f.id] = S.cases[f.id] || { i: [], e: [] };
+    let pos = etapes.findIndex((_, k) => !cases.e.includes(k));
+    if (pos < 0) pos = 0;
+    const o = document.createElement("div");
+    o.className = "cuisine";
+    o.style.setProperty("--c", ILLU.couleur(f.partie ? f.partie.numero : 0));
+    o.setAttribute("role", "dialog");
+    o.setAttribute("aria-label", "Mode cuisine");
+    document.body.appendChild(o);
+    document.body.classList.add("en-cuisine");
+    ecranAllume(true);
+    let tic;
+
+    function minuteurDeLEtape() {
+      const lab = f.titre + " · étape " + (pos + 1);
+      return S.minuteurs.find((m) => m.label.startsWith(lab));
+    }
+    function dessiner() {
+      const e = etapes[pos];
+      let texte = mdEnLigne(e.texte).replace(/\[\[([a-z0-9-]+)\]\]/g, (m, id) => `<b class="qte">${parId[id] ? quantite(parId[id], facteur) : id}</b>`);
+      texte = texte.replace(/(\d) (h|min|°C)/g, "$1\u00a0$2").replace(/(\d h) (\d)/g, "$1\u00a0$2");
+      const d = durees(e.texte)[0];
+      const m = minuteurDeLEtape();
+      const fait = cases.e.includes(pos);
+      o.innerHTML = `
+        <header class="cu-tete">
+          <button class="rond" data-c="quitter" aria-label="Quitter le mode cuisine"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+          <span class="cu-titre">${esc(f.titre)} · écran allumé</span>
+          <button class="rond" data-c="ingredients" aria-label="Ingrédients"><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg></button>
+        </header>
+        <div class="cu-avancement"><span class="cu-phase">Phase ${ILLU.romain(e.pi + 1)} · ${esc(e.ph)}</span><span class="cu-compte">étape ${pos + 1} sur ${etapes.length}</span>
+          <div class="cu-barre"><i style="width:${((pos + 1) / etapes.length) * 100}%"></i></div></div>
+        <div class="cu-corps">
+          <span class="cu-num">${String(pos + 1).padStart(2, "0")}</span>
+          <div class="ornement">${ILLU.ornement()}</div>
+          <p class="cu-texte">${texte}</p>
+          ${fait ? `<p class="cu-fait">Étape faite</p>` : ""}
+        </div>
+        ${m ? `<div class="cu-minuteur" data-fin="${m.fin}" data-sec="${m.sec}">
+            <svg viewBox="0 0 64 64" class="anneau"><circle cx="32" cy="32" r="27"/><circle cx="32" cy="32" r="27" class="avance"/></svg>
+            <div class="cu-min-txt"><b>—</b><span>minuteur · étape ${pos + 1}</span></div>
+            <button class="rond" data-c="stop" aria-label="Arrêter le minuteur"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>`
+          : d ? `<button class="cu-lancer" data-c="lancer" data-sec="${d.sec}"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>Lancer le minuteur · ${esc(d.label)}</button>` : ""}
+        <div class="cu-boutons">
+          <button class="cu-prec" data-c="prec" ${pos === 0 ? "disabled" : ""}>← Précédente</button>
+          <button class="cu-suiv" data-c="suiv">${pos === etapes.length - 1 ? "Terminer la recette" : "Étape faite · suivante →"}</button>
+        </div>`;
+      majMinuteur();
+    }
+    function majMinuteur() {
+      const b = $(".cu-minuteur", o);
+      if (!b) return;
+      const reste = Math.max(0, Math.round((+b.dataset.fin - Date.now()) / 1000));
+      const h = Math.floor(reste / 3600), mi = Math.floor((reste % 3600) / 60), se = reste % 60;
+      $("b", b).textContent = reste ? (h ? `${h}:${String(mi).padStart(2, "0")}:${String(se).padStart(2, "0")}` : `${mi}:${String(se).padStart(2, "0")}`) : "Terminé !";
+      $(".avance", b).style.strokeDashoffset = 170 * (1 - reste / +b.dataset.sec);
+      b.classList.toggle("sonne", !reste);
+    }
+    function fermer() {
+      clearInterval(tic); o.remove(); document.body.classList.remove("en-cuisine"); ecranAllume(false);
+      const champ = $(`.recette[data-id="${f.id}"]`);
+      if (champ) rendreFiche(f, principal, {});
+    }
+    o.onclick = (ev) => {
+      const b = ev.target.closest("[data-c]");
+      if (!b) return;
+      const c = b.dataset.c;
+      if (c === "quitter") fermer();
+      else if (c === "prec" && pos > 0) { pos--; dessiner(); }
+      else if (c === "suiv") {
+        if (!cases.e.includes(pos)) cases.e.push(pos);
+        sauver();
+        if (pos < etapes.length - 1) { pos++; dessiner(); } else { toast("Recette terminée. Bon appétit !"); fermer(); }
+      } else if (c === "lancer") { lancerMinuteur(f.titre + " · étape " + (pos + 1), +b.dataset.sec); dessiner(); }
+      else if (c === "stop") { const m = minuteurDeLEtape(); S.minuteurs = S.minuteurs.filter((x) => x !== m); sauver(); dessinerMinuteurs(); dessiner(); }
+      else if (c === "ingredients") {
+        const d = $("#dialogue");
+        d.className = "feuille";
+        d.innerHTML = `<div class="feuille-poignee"></div><p class="feuille-titre">Ingrédients · ${esc(f.titre)}</p><ul class="feuille-liste">${items.map((it) => `<li><b>${quantite(it, facteur)}</b> ${esc(it.nom)}</li>`).join("")}</ul><button class="feuille-fermer" onclick="this.closest('dialog').close()">Fermer</button>`;
+        d.showModal();
+        d.addEventListener("close", () => (d.className = ""), { once: true });
+      }
+    };
+    tic = setInterval(majMinuteur, 1000);
+    dessiner();
   }
 
   // ───────────── Recette : quantités, cases, minuteurs, fiche technique ─────────────
@@ -479,7 +602,9 @@
 
     function dessiner() {
       let n = 0;
+      facteurs[f.id] = facteur;
       el.innerHTML = `
+        <div data-panel="ingredients">
         <div class="rec-reglage">
           <label>Pour
             <span class="stepper"><button data-pas="-1" aria-label="Moins">−</button>
@@ -496,15 +621,16 @@
           ${facteur !== 1 ? `<button class="btn-texte" data-reset>Revenir à ${nombre(base)} ${esc(r.rendement.unite)}</button>` : ""}
         </div>
         ${r.materiel ? `<p class="materiel"><span>Matériel</span> ${r.materiel.map(esc).join(" · ")}</p>` : ""}
-        <div class="rec-colonnes">
-          <section class="ingredients"><h3>Ingrédients</h3>
+          <section class="ingredients">
             ${r.ingredients.map((g) => `<h4>${esc(g.groupe)}</h4><ul>${g.items.map((it) => {
               const k = it.id || it.nom;
               return `<li><label class="case"><input type="checkbox" data-ing="${esc(k)}" ${cases.i.includes(k) ? "checked" : ""}>
                 <span class="q">${quantite(it, facteur)}</span><span class="n">${esc(it.nom)}${it.note ? ` <small>(${esc(it.note)})</small>` : ""}</span><span class="pts" aria-hidden="true"></span></label></li>`;
             }).join("")}</ul>`).join("")}
           </section>
-          <section class="progression"><h3>Progression</h3>
+        </div>
+        <div data-panel="etapes">
+          <section class="progression">
             ${r.phases.map((ph, pi) => `<h4><span class="ph-num">Phase ${ILLU.romain(pi + 1)}</span> ${esc(ph.titre)}</h4><ol>${ph.etapes.map((e, ei) => {
               const k = n++;
               const texte = mdEnLigne(e).replace(/\[\[([a-z0-9-]+)\]\]/g, (m, id) => `<b class="qte">${parId[id] ? quantite(parId[id], facteur) : id}</b>`);
@@ -515,7 +641,7 @@
             <button class="btn-texte" data-vider>Décocher tout</button>
           </section>
         </div>
-        <section class="ft"><h3>Fiche technique</h3>${ficheTechnique(f, facteur)}</section>`;
+        <div data-panel="ft"><section class="ft">${ficheTechnique(f, facteur)}</section></div>`;
       brancher();
     }
 
@@ -539,7 +665,7 @@
       $$(".ft input[data-prix]", el).forEach((c) => c.onchange = () => {
         const v = parseFloat(c.value.replace(",", "."));
         if (v >= 0) S.prix[c.dataset.prix] = v; else delete S.prix[c.dataset.prix];
-        sauver(); $(".ft", el).innerHTML = "<h3>Fiche technique</h3>" + ficheTechnique(f, facteur); brancher();
+        sauver(); $(".ft", el).innerHTML = ficheTechnique(f, facteur); brancher();
       });
     }
     function basculer(liste, k, on) { const i = liste.indexOf(k); if (on && i < 0) liste.push(k); if (!on && i >= 0) liste.splice(i, 1); sauver(); }
@@ -779,7 +905,7 @@
       // Une mise à jour déjà téléchargée attend : la proposer tout de suite.
       // Une nouvelle version téléchargée s'installe toute seule, sauf en mode cuisine (on ne recharge pas en pleine recette).
       const proposer = (sw) => {
-        if (!$(".mode-cuisine")) { toast("Mise à jour du manuel…"); sw.postMessage("activer"); }
+        if (!document.body.classList.contains("en-cuisine")) { toast("Mise à jour du manuel…"); sw.postMessage("activer"); }
         else toast("Mise à jour du manuel disponible", { label: "Mettre à jour", fn: () => sw.postMessage("activer") });
       };
       if (reg.waiting && navigator.serviceWorker.controller) proposer(reg.waiting);

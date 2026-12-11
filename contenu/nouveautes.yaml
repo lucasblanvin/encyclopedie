@@ -1,5 +1,12 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-11
+  titre: Nouvelle présentation, façon maquettes
+  details:
+    - "Fiches : grande illustration en tête, titre centré, onglets Ingrédients · Étapes · Savoir · Fiche tech."
+    - "Bouton ⋯ en haut de la fiche pour les courses, les menus, les photos et les signalements"
+    - "Nouveau Mode cuisine plein écran : une étape à la fois en grand, minuteur en cercle, ingrédients à portée de doigt, écran toujours allumé"
+    - "Accueil : planche de la fiche du jour, lectures en cours à faire défiler, numéro de la semaine (Magazine), couverture en cuir (Carnet)"
+- date: 2026-12-11
   titre: Des styles plus travaillés
   details:
     - "Livre : couvertures de parties, grain de papier, petites capitales, fleurons, culs-de-lampe, numéros de page"
