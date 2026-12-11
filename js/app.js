@@ -201,6 +201,10 @@
     h.dataset.niveau = r.niveau;
     h.dataset.palette = r.palette || "douce";
     h.dataset.teinte = r.teinte || "bordeaux";
+    requestAnimationFrame(() => {
+      const c = getComputedStyle(h).getPropertyValue("--barre").trim() || getComputedStyle(document.body).backgroundColor;
+      $$('meta[name="theme-color"]').forEach((m) => m.setAttribute("content", c));
+    });
     h.style.fontSize = r.taille + "%";
     const couleur = getComputedStyle(h).getPropertyValue("--barre").trim();
     if (couleur) $('meta[name="theme-color"]').setAttribute("content", couleur);
@@ -351,19 +355,32 @@
         <span class="sur-titre">Partie ${ILLU.romain(p.numero)}</span><h2 class="grand-titre">${esc(p.titre)}</h2>
         <div class="ornement">${ILLU.ornement()}</div>
         ${p.description ? `<p class="discret">${esc(p.description)}</p>` : ""}</header>
-      ${p.chapitres.map((c) => {
-        let corps;
-        if (!c.fiches.length) corps = `<p class="discret">À venir</p>`;
-        else {
-          const groupes = {};
-          c.fiches.forEach((f) => { const s = (f.saisons || ["toute-annee"])[0]; (groupes[s] = groupes[s] || []).push(f); });
-          const cles = ORDRE_SAISONS.filter((s) => groupes[s]);
-          corps = cles.length > 1
-            ? cles.map((s) => `<h4 class="saison">${SAISONS[s]}</h4><div class="grille-fiches">${groupes[s].map(carteFiche).join("")}</div>`).join("")
-            : `<div class="grille-fiches">${c.fiches.map(carteFiche).join("")}</div>`;
-        }
-        return `<section class="chapitre"><h3>${esc(c.titre)}</h3>${corps}</section>`;
-      }).join("")}`;
+      ${(() => {
+        // Les chapitres « Groupe — Titre » (National, Région, Asie…) sont réunis sous un intertitre.
+        let groupe = null, html = "", n = 0;
+        p.chapitres.forEach((c) => {
+          const m = c.titre.match(/^(.+?) — (.+)$/);
+          const g = m ? m[1] : null, t = m ? m[2] : c.titre;
+          if (g !== groupe) {
+            if (groupe !== null || g) html += g ? `<h3 class="ch-groupe"><span>${esc(g)}</span></h3>` : "";
+            groupe = g;
+          }
+          n++;
+          const nb = c.fiches.length;
+          let corps = "";
+          if (nb) {
+            const groupes = {};
+            c.fiches.forEach((f) => { const s = (f.saisons || ["toute-annee"])[0]; (groupes[s] = groupes[s] || []).push(f); });
+            const cles = ORDRE_SAISONS.filter((s) => groupes[s]);
+            corps = cles.length > 1
+              ? cles.map((s) => `<h5 class="saison">${SAISONS[s]}</h5><div class="grille-fiches">${groupes[s].map(carteFiche).join("")}</div>`).join("")
+              : `<div class="grille-fiches">${c.fiches.map(carteFiche).join("")}</div>`;
+          }
+          html += `<section class="chapitre ${nb ? "plein" : "vide"}">
+            <header class="ch-tete"><span class="ch-num">${n}</span><h4>${esc(t)}</h4><span class="ch-nb">${nb ? nb + (nb > 1 ? " fiches" : " fiche") : "à venir"}</span></header>${corps}</section>`;
+        });
+        return `<div class="chapitres" style="--c:${ILLU.couleur(p.numero)}">${html}</div>`;
+      })()}`;
   }
 
   // ───────────── Fiche ─────────────

@@ -462,3 +462,44 @@ html.sur-fiche .barre-haut:not(.repliee) #btn-retour { pointer-events: auto; }
 [data-style="carnet"] .s-apercu { color: #fff; opacity: .85; font-family: var(--f-main); font-style: normal; font-size: .95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 [data-style="carnet"] .sommaire a { width: min(100%, calc(84% + var(--i) * 1%)); }
 [data-style="carnet"] .s-titre { line-height: 1.15; }
+
+/* ═════════ Encadrés plus lisibles ═════════ */
+.fiche .sec { hyphens: manual; -webkit-hyphens: manual; }
+.fiche .sec-histoire { font-style: normal; }
+.fiche .sec-histoire p { font-size: 1.05em; line-height: 1.6; }
+
+/* ═════════ Page de partie : chapitres numérotés et regroupés ═════════ */
+.chapitres { display: flex; flex-direction: column; gap: 12px; margin-top: 24px; }
+.ch-groupe { display: flex; align-items: center; gap: 12px; margin: 24px 0 4px; font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); font-family: var(--f-texte); font-weight: 600; }
+.ch-groupe::before, .ch-groupe::after { content: ""; flex: 1; height: 1px; background: var(--ligne); }
+.chapitre { margin: 0; padding: 0; }
+.ch-tete { display: flex; align-items: center; gap: 12px; }
+.ch-num { flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; font: 500 1rem/1 var(--f-titre); color: var(--accent); border: 1.5px solid color-mix(in srgb, var(--accent) 45%, transparent); }
+.ch-tete h4 { flex: 1; margin: 0; font-family: var(--f-titre); font-size: 1.2rem; font-weight: var(--titre-poids, 500); line-height: 1.2; }
+.ch-nb { font-size: .78rem; color: var(--ink2); white-space: nowrap; }
+.chapitre.plein { padding: 16px; border-radius: 16px; background: var(--surface); box-shadow: var(--ombre); }
+.chapitre.plein .ch-num { background: var(--accent); color: var(--sur-accent); border-color: var(--accent); }
+.chapitre.plein .grille-fiches { margin-top: 12px; }
+.chapitre.vide { padding: 4px 16px; opacity: .78; }
+.chapitre.vide .ch-tete h4 { font-size: 1.05rem; }
+.chapitre.vide .ch-nb { font-style: italic; }
+.chapitre .saison { margin: 12px 0 0; font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: var(--accent2); }
+/* Livre : filets doubles et numéros romains en petites capitales */
+[data-style="livre"] .ch-groupe { font-variant-caps: all-small-caps; text-transform: none; font-size: 1.05rem; font-weight: 500; color: var(--accent2); }
+[data-style="livre"] .ch-groupe::before, [data-style="livre"] .ch-groupe::after { height: 3px; border-top: 1px solid var(--accent2); border-bottom: 1px solid var(--accent2); background: none; }
+[data-style="livre"] .chapitre.plein { border-radius: 0; box-shadow: none; background: transparent; border-top: 3px double var(--accent2); border-bottom: 3px double var(--accent2); padding: 16px 0; }
+[data-style="livre"] .chapitre.vide { border-bottom: 1px dotted var(--ligne); padding: 8px 0; border-radius: 0; }
+/* Magazine : cartes colorées par la partie */
+[data-style="magazine"] .ch-groupe { color: var(--c); }
+[data-style="magazine"] .ch-num { border-color: var(--c); color: var(--c); }
+[data-style="magazine"] .chapitre.plein { border-radius: 22px; border-left: 6px solid var(--c); }
+[data-style="magazine"] .chapitre.plein .ch-num { background: var(--c); border-color: var(--c); color: #fff; }
+[data-style="magazine"] .chapitre.vide { background: color-mix(in srgb, var(--c) 7%, transparent); border-radius: 14px; padding: 10px 16px; }
+/* Carnet : fiches bristol et pastilles au feutre */
+[data-style="carnet"] .ch-groupe { font-family: var(--f-main); text-transform: none; letter-spacing: 0; font-size: 1.3rem; font-weight: 400; color: var(--stylo); }
+[data-style="carnet"] .ch-num { font-family: var(--f-main); border-color: var(--stylo); color: var(--stylo); border-radius: 46% 54% 50% 50%; }
+[data-style="carnet"] .chapitre.plein { border-radius: 2px; transform: rotate(-.4deg); background-image: repeating-linear-gradient(transparent 0 27px, rgb(90 120 160 / .12) 27px 28px); }
+[data-style="carnet"] .chapitre.plein .ch-num { background: var(--stylo); border-color: var(--stylo); color: #fff; }
+[data-style="carnet"] .chapitre.vide { border-bottom: 1.5px dashed var(--ligne); }
+[data-style="carnet"] .chapitre.vide .ch-nb { font-family: var(--f-main); font-style: normal; font-size: .95rem; }
+.ch-tete h4 { text-align: left; }

@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-11
+  titre: Lisibilité et pages de partie
+  details:
+    - "Pages de partie : chapitres numérotés, regroupés sous des intertitres (National, Région…), chapitres remplis mis en valeur"
+    - "Encadrés Histoire : texte droit, plus grand, sans mots coupés"
+    - "Appli installée sur l'écran d'accueil : la barre du haut du téléphone prend la couleur de l'appli"
+- date: 2026-12-11
   titre: Plan du manuel complété
   details:
     - "Techniques : préparation des légumes, des poissons et crustacés, des viandes et volailles ; pâtes fraîches"

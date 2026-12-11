@@ -1,6 +1,15 @@
 {
- "version": "5851dd8521",
+ "version": "843143378f",
  "nouveautes": [
+  {
+   "date": "2026-12-11",
+   "titre": "Lisibilité et pages de partie",
+   "details": [
+    "Pages de partie : chapitres numérotés, regroupés sous des intertitres (National, Région…), chapitres remplis mis en valeur",
+    "Encadrés Histoire : texte droit, plus grand, sans mots coupés",
+    "Appli installée sur l'écran d'accueil : la barre du haut du téléphone prend la couleur de l'appli"
+   ]
+  },
   {
    "date": "2026-12-11",
    "titre": "Plan du manuel complété",
