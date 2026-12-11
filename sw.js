@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "2dd11d317c";
+const VERSION = "7cc343cb0b";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -15,17 +15,10 @@ const FICHIERS = [
  "js/illustrations.js",
  "js/md.js",
  "js/outils.js",
- "assets/fonts/dm-sans-latin-400-normal.woff2",
- "assets/fonts/dm-sans-latin-500-normal.woff2",
- "assets/fonts/dm-sans-latin-700-normal.woff2",
- "assets/fonts/dm-serif-display-latin-400-normal.woff2",
  "assets/fonts/eb-garamond-latin-400-italic.woff2",
  "assets/fonts/eb-garamond-latin-400-normal.woff2",
  "assets/fonts/eb-garamond-latin-500-normal.woff2",
  "assets/fonts/eb-garamond-latin-600-normal.woff2",
- "assets/fonts/lora-latin-400-italic.woff2",
- "assets/fonts/lora-latin-400-normal.woff2",
- "assets/fonts/lora-latin-600-normal.woff2",
  "assets/fonts/patrick-hand-latin-400-normal.woff2",
  "assets/icones/icone-192.png",
  "assets/icones/icone-512.png",

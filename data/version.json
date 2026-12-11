@@ -1,13 +1,12 @@
 {
- "version": "2dd11d317c",
+ "version": "7cc343cb0b",
  "nouveautes": [
   {
    "date": "2026-12-11",
-   "titre": "Nouvelles typographies",
+   "titre": "Nouvelle typographie",
    "details": [
-    "Livre illustré : EB Garamond, avec chiffres elzéviriens et lettrines",
-    "Magazine : DM Serif Display et DM Sans",
-    "Carnet de chef : Patrick Hand, écriture au feutre plus lisible",
+    "EB Garamond dans les trois styles, avec chiffres elzéviriens",
+    "Carnet de chef : les annotations restent écrites au feutre (Patrick Hand)",
     "Finitions typographiques à la française (espaces fines, coupures de mots, titres équilibrés)"
    ]
   },
