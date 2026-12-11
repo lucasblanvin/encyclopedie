@@ -198,7 +198,7 @@
   function appliquerApparence() {
     const r = S.reglages;
     const h = document.documentElement;
-    h.dataset.theme = r.ambiance;
+    h.dataset.theme = { livre: "livre", magazine: "magazine", carnet: "carnet" }[r.style] || "livre";
     h.dataset.style = r.style;
     h.dataset.anim = r.animations ? "oui" : "non";
     h.dataset.mode = r.mode === "auto" ? (matchMedia("(prefers-color-scheme: dark)").matches ? "sombre" : "clair") : r.mode;
@@ -641,13 +641,7 @@
       <section class="bloc"><h3 class="bloc-titre">Style de mise en page</h3>
         <div class="styles-choix">${STYLES.map(([v, n, d]) => `<button class="style-carte ${r.style === v ? "actif" : ""}" data-style-choix="${v}">
           <span class="sc-apercu sc-${v}" aria-hidden="true"><i></i><i></i><i></i></span><span class="sc-nom">${n}</span><span class="sc-desc">${d}</span></button>`).join("")}</div>
-        <p class="discret">Le style règle la mise en page et les illustrations ; l'ambiance, juste en dessous, règle les couleurs et les polices.</p></section>
-      <section class="bloc"><h3 class="bloc-titre">Ambiance</h3>
-        <div class="ambiances">${AMBIANCES.map((a) => `
-          <button class="ambiance ${r.ambiance === a.id ? "actif" : ""}" data-ambiance="${a.id}" data-theme="${a.id}" data-mode="${document.documentElement.dataset.mode}">
-            <span class="amb-titre">Aa</span><span class="amb-nom">${a.nom}</span>
-            <span class="amb-couleurs"><i style="background:var(--bg)"></i><i style="background:var(--surface)"></i><i style="background:var(--accent)"></i><i style="background:var(--ink)"></i></span>
-          </button>`).join("")}</div></section>
+        <p class="discret">Chaque style a sa mise en page, ses illustrations, ses couleurs et ses polices, en clair et en sombre.</p></section>
       <section class="bloc"><h3 class="bloc-titre">Clair ou sombre</h3>
         <div class="segment">${[["auto", "Comme le téléphone"], ["clair", "Clair"], ["sombre", "Sombre"]].map(([v, l]) => `<button data-mode-choix="${v}" class="${r.mode === v ? "actif" : ""}">${l}</button>`).join("")}</div></section>
       <section class="bloc"><h3 class="bloc-titre">Animations</h3>
@@ -677,7 +671,6 @@
 
     $$("[data-style-choix]").forEach((b) => b.onclick = () => { r.style = b.dataset.styleChoix; sauver(); appliquerApparence(); vueReglages(); });
     $$("[data-anim-choix]").forEach((b) => b.onclick = () => { r.animations = b.dataset.animChoix === "true"; sauver(); appliquerApparence(); vueReglages(); });
-    $$("[data-ambiance]").forEach((b) => b.onclick = () => { r.ambiance = b.dataset.ambiance; sauver(); appliquerApparence(); vueReglages(); });
     $$("[data-mode-choix]").forEach((b) => b.onclick = () => { r.mode = b.dataset.modeChoix; sauver(); appliquerApparence(); vueReglages(); });
     $$("[data-niveau]").forEach((b) => b.onclick = () => { r.niveau = b.dataset.niveau; sauver(); appliquerApparence(); $$("[data-niveau]").forEach((x) => x.classList.toggle("actif", x === b)); });
     $("#taille").oninput = (e) => { r.taille = +e.target.value; $("#val-taille").textContent = r.taille + " %"; appliquerApparence(); };

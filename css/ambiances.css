@@ -145,3 +145,21 @@
   --ligne: #e4dccd; --accent: #8c6f34; --accent2: #8c6f34; --sur-accent: #fffdf9; --barre: #151413; --sur-barre: #f3eee6;
   --filet: 1px solid rgb(140 111 52 / .3);
 }
+
+/* MAGAZINE — le look du style Magazine : grandes typos, tomate, bleu nuit, moutarde */
+[data-theme="magazine"] {
+  --f-titre: "Fraunces", Georgia, serif;
+  --f-texte: "Inter", system-ui, sans-serif;
+  --titre-poids: 800; --titre-espace: -0.01em;
+  --rayon: 18px;
+}
+[data-theme="magazine"][data-mode="clair"] {
+  --bg: #f6f3ec; --surface: #ffffff; --surface2: #efebe1; --ink: #141413; --ink2: #5d5a52;
+  --ligne: #e3ded2; --accent: #e04a2b; --accent2: #c98f1c; --sur-accent: #fff7ef; --barre: #f6f3ec; --sur-barre: #141413;
+  --ombre: 0 1px 2px rgb(0 0 0 / .04), 0 6px 18px rgb(0 0 0 / .05);
+}
+[data-theme="magazine"][data-mode="sombre"] {
+  --bg: #121211; --surface: #1d1d1b; --surface2: #262623; --ink: #f6f3ec; --ink2: #aaa69b;
+  --ligne: #2f2e2a; --accent: #f0684a; --accent2: #e9b44c; --sur-accent: #121211; --barre: #121211; --sur-barre: #f6f3ec;
+  --ombre: none;
+}

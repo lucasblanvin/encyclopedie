@@ -312,3 +312,4 @@
 [data-style="carnet"] .ingredients .q { min-width: 3.4em; }
 .entree-carnet .titre-champ { font-size: calc(1.8rem * var(--titre-taille)); }
 [data-style="carnet"] .entree-carnet .titre-champ { font-size: 2.2rem; }
+[data-style="magazine"] .intro > p:first-child { font-weight: 500; }

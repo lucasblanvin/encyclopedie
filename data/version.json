@@ -1,6 +1,15 @@
 {
- "version": "57ffe2391a",
+ "version": "9c648de037",
  "nouveautes": [
+  {
+   "date": "2026-12-11",
+   "titre": "Trois styles bien finis",
+   "details": [
+    "Chaque style a désormais ses propres couleurs et polices : plus de mélanges ratés",
+    "Le réglage « Ambiance » disparaît ; il reste le style et le mode clair ou sombre",
+    "Bouton « Chercher une mise à jour » dans les réglages"
+   ]
+  },
   {
    "date": "2026-12-11",
    "titre": "Trois styles, le carnet et les outils",
