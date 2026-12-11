@@ -1,6 +1,18 @@
 {
- "version": "e02af83557",
+ "version": "916d1ec198",
  "nouveautes": [
+  {
+   "date": "2026-12-11",
+   "titre": "L'examen du CAP et les gestes de base (8 fiches)",
+   "details": [
+    "L'examen du CAP : les épreuves EP1 et EP2, durées, coefficients, conditions de réussite, d'après l'arrêté de 2023",
+    "Préparer l'épreuve pratique : l'ordonnancement en 20 minutes, la mise en place, le compte-rendu, la check-list du jour J",
+    "La fiche technique, le bon d'économat et le coût matière, avec les calculs",
+    "Les taillages des légumes et des pommes de terre, avec les dimensions",
+    "Ciseler, hacher, émincer ; tourner les légumes ; préparer légumes et fruits (monder, peler à vif, suprêmes)",
+    "Affûter et entretenir ses couteaux"
+   ]
+  },
   {
    "date": "2026-12-11",
    "titre": "Livre I : hygiène, sécurité et réglementation (14 fiches)",
@@ -185,5 +197,5 @@
    ]
   }
  ],
- "fiches": 21
+ "fiches": 29
 }

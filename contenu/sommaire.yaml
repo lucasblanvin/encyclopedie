@@ -23,7 +23,7 @@ livres:
           - {id: histoire, titre: "Histoire de la cuisine", fiches: []}
           - {id: brigade, titre: "La brigade", fiches: []}
           - {id: vocabulaire, titre: "Vocabulaire professionnel", fiches: []}
-          - {id: examen-cap, titre: "L'examen du CAP", fiches: []}
+          - {id: examen-cap, titre: "L'examen du CAP", fiches: [examen-cap-cuisine, preparer-epreuve-pratique]}
       - id: hygiene-reglementation
         icone: annexes
         titre: "Hygiène, sécurité et réglementation"
@@ -40,8 +40,8 @@ livres:
         titre: "Le poste de travail"
         description: "Matériel, organisation, sciences appliquées, anti-gaspi."
         chapitres:
-          - {id: materiel, titre: "Matériel et couteaux", fiches: []}
-          - {id: organisation, titre: "Organisation du poste", fiches: []}
+          - {id: materiel, titre: "Matériel et couteaux", fiches: [affuter-couteaux]}
+          - {id: organisation, titre: "Organisation du poste", fiches: [fiche-technique-economat]}
           - {id: sciences, titre: "Sciences appliquées", fiches: []}
           - {id: anti-gaspi, titre: "Anti-gaspi et valorisation", fiches: []}
       - id: metier-chef
@@ -119,8 +119,8 @@ livres:
         titre: "Les gestes de base"
         description: "Taillages, légumes, poissons, viandes."
         chapitres:
-          - {id: taillages, titre: "Taillages et découpes", fiches: []}
-          - {id: gestes-legumes, titre: "Préparation des légumes et des fruits", fiches: []}
+          - {id: taillages, titre: "Taillages et découpes", fiches: [taillages-legumes, ciseler-hacher-emincer, tourner-legumes]}
+          - {id: gestes-legumes, titre: "Préparation des légumes et des fruits", fiches: [preparer-legumes-fruits]}
           - {id: gestes-poissons, titre: "Poissons et crustacés (habillage, filets)", fiches: []}
           - {id: gestes-viandes, titre: "Viandes et volailles (parage, bridage, désossage)", fiches: []}
       - id: cuissons

@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "e02af83557";
+const VERSION = "916d1ec198";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -25,11 +25,15 @@ const FICHIERS = [
  "assets/icones/icone-192.png",
  "assets/icones/icone-512.png",
  "assets/icones/icone-maskable-512.png",
+ "data/fiches/affuter-couteaux.json",
  "data/fiches/auguste-escoffier.json",
  "data/fiches/blanquette-de-veau.json",
+ "data/fiches/ciseler-hacher-emincer.json",
  "data/fiches/congelation-decongelation.json",
  "data/fiches/dangers-alimentaires.json",
  "data/fiches/dates-etiquetage.json",
+ "data/fiches/examen-cap-cuisine.json",
+ "data/fiches/fiche-technique-economat.json",
  "data/fiches/haccp.json",
  "data/fiches/hygiene-personnel.json",
  "data/fiches/japon.json",
@@ -38,6 +42,8 @@ const FICHIERS = [
  "data/fiches/nettoyage-desinfection.json",
  "data/fiches/nutrition-bases.json",
  "data/fiches/oeuf.json",
+ "data/fiches/preparer-epreuve-pratique.json",
+ "data/fiches/preparer-legumes-fruits.json",
  "data/fiches/procedes-conservation.json",
  "data/fiches/quatorze-allergenes.json",
  "data/fiches/reception-tracabilite.json",
@@ -45,7 +51,9 @@ const FICHIERS = [
  "data/fiches/safran.json",
  "data/fiches/sauce-hollandaise.json",
  "data/fiches/securite-cuisine.json",
+ "data/fiches/taillages-legumes.json",
  "data/fiches/temperatures-reglementaires.json",
+ "data/fiches/tourner-legumes.json",
  "data/recherche.json",
  "data/sommaire.json",
  "data/version.json"

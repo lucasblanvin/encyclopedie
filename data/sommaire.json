@@ -50,7 +50,28 @@
     {
      "id": "examen-cap",
      "titre": "L'examen du CAP",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "examen-cap-cuisine",
+       "titre": "L'examen du CAP Cuisine",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Les deux épreuves professionnelles (EP1 écrit, EP2 pratique de 5 heures), ce que fait le candidat, ce que note le jury, et les conditions de réussite.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "preparer-epreuve-pratique",
+       "titre": "Préparer et réussir l'épreuve pratique (EP2)",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "L'ordonnancement en 20 minutes, la mise en place, gérer ses 4 h 20, le dressage, le compte-rendu ; la méthode et la check-list du jour J.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -269,12 +290,34 @@
     {
      "id": "materiel",
      "titre": "Matériel et couteaux",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "affuter-couteaux",
+       "titre": "Affûter et entretenir ses couteaux",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les couteaux de la mallette, la différence entre affûter et aiguiser (fusil, pierre), l'angle, l'entretien, le rangement et la sécurité.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "organisation",
      "titre": "Organisation du poste",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "fiche-technique-economat",
+       "titre": "La fiche technique, le bon d'économat et le coût matière",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Lire et remplir une fiche technique, passer une commande au magasin, calculer un coût matière et une portion.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "sciences",
@@ -550,12 +593,54 @@
     {
      "id": "taillages",
      "titre": "Taillages et découpes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "taillages-legumes",
+       "titre": "Les taillages des légumes",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Brunoise, macédoine, mirepoix, julienne, jardinière, paysanne, matignon et les taillages des pommes de terre ; dimensions, gestes et usages.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "ciseler-hacher-emincer",
+       "titre": "Ciseler, hacher, émincer",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Ciseler un oignon ou une échalote, hacher persil et ail, émincer, faire une chiffonnade ; les gestes de tous les jours.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "tourner-legumes",
+       "titre": "Tourner les légumes",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Donner aux légumes une forme régulière à facettes ; pommes cocotte, château, anglaise, fondantes, légumes glacés.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "gestes-legumes",
      "titre": "Préparation des légumes et des fruits",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "preparer-legumes-fruits",
+       "titre": "Préparer les légumes et les fruits",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Laver, éplucher, monder et concasser une tomate, peler à vif et lever les suprêmes, canneler, historier, lever à la cuillère, citronner.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "gestes-poissons",
