@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-11
+  titre: Mises à jour automatiques
+  details:
+    - Les nouvelles versions s'installent toutes seules à l'ouverture de l'appli
+    - "Nouveau bouton de secours dans les réglages : « Tout retélécharger »"
+- date: 2026-12-11
   titre: Nouvelle typographie
   details:
     - "EB Garamond dans les trois styles, avec chiffres elzéviriens"

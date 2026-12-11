@@ -660,6 +660,9 @@
       <section class="bloc"><h3 class="bloc-titre">Mise à jour</h3>
         <div class="actions"><button class="btn btn-plein" id="maj">Chercher une mise à jour</button></div>
         <p class="discret">À utiliser si l'appli ne propose pas d'elle-même la nouvelle version.</p></section>
+      <section class="bloc"><h3 class="bloc-titre">Réparer l'appli</h3>
+        <div class="actions"><button class="btn" id="reparer">Tout retélécharger</button></div>
+        <p class="discret">Si l'affichage semble ancien ou cassé : retélécharge toute l'appli. Tes favoris, notes, prix et ton carnet sont conservés.</p></section>
       <section class="bloc"><h3 class="bloc-titre">À propos</h3>
         <p class="discret">L'Encyclopédie · ${ver.fiches || 0} fiches · version ${ver.version || "—"}<br>Fonctionne hors ligne une fois ouverte avec internet.</p></section>`;
 
@@ -671,6 +674,16 @@
     $("#taille").onchange = sauver;
     $("#couverts").onchange = (e) => { const v = parseInt(e.target.value, 10); r.couverts = v > 0 ? v : null; sauver(); };
     $("#exporter").onclick = exporter;
+    $("#reparer").onclick = async () => {
+      toast("Retéléchargement de l'appli…");
+      try {
+        const regs = navigator.serviceWorker ? await navigator.serviceWorker.getRegistrations() : [];
+        await Promise.all(regs.map((r) => r.unregister()));
+        const cles = await caches.keys();
+        await Promise.all(cles.map((k) => caches.delete(k)));
+      } catch (e) {}
+      location.reload();
+    };
     $("#maj").onclick = async () => {
       const reg = ENC.majReg;
       if (!reg) { location.reload(); return; }
@@ -736,7 +749,11 @@
     navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then((reg) => {
       ENC.majReg = reg;
       // Une mise à jour déjà téléchargée attend : la proposer tout de suite.
-      const proposer = (sw) => toast("Mise à jour du manuel disponible", { label: "Mettre à jour", fn: () => sw.postMessage("activer") });
+      // Une nouvelle version téléchargée s'installe toute seule, sauf en mode cuisine (on ne recharge pas en pleine recette).
+      const proposer = (sw) => {
+        if (!$(".mode-cuisine")) { toast("Mise à jour du manuel…"); sw.postMessage("activer"); }
+        else toast("Mise à jour du manuel disponible", { label: "Mettre à jour", fn: () => sw.postMessage("activer") });
+      };
       if (reg.waiting && navigator.serviceWorker.controller) proposer(reg.waiting);
       reg.update().catch(() => {});
       document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") reg.update().catch(() => {}); });

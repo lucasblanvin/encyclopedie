@@ -1,6 +1,14 @@
 {
- "version": "7133cb4a60",
+ "version": "b2751414f1",
  "nouveautes": [
+  {
+   "date": "2026-12-11",
+   "titre": "Mises à jour automatiques",
+   "details": [
+    "Les nouvelles versions s'installent toutes seules à l'ouverture de l'appli",
+    "Nouveau bouton de secours dans les réglages : « Tout retélécharger »"
+   ]
+  },
   {
    "date": "2026-12-11",
    "titre": "Nouvelle typographie",
