@@ -19,9 +19,9 @@
 
 /* 1. LIVRE DE CHEF — papier crème, typographie éditoriale, bordeaux et or */
 [data-theme="livre"] {
-  --f-titre: "Cormorant Garamond", Georgia, serif;
-  --f-texte: "Source Serif 4", Georgia, serif;
-  --titre-poids: 600; --titre-taille: 1.12;
+  --f-titre: "EB Garamond", Georgia, serif;
+  --f-texte: "EB Garamond", Georgia, serif;
+  --titre-poids: 500; --titre-taille: 1.05;
   --rayon: 4px;
 }
 [data-theme="livre"][data-mode="clair"] {
@@ -36,9 +36,9 @@
 
 /* 4. CARNET DE CUISINE — papier kraft, titres manuscrits, pages lignées */
 [data-theme="carnet"] {
-  --f-titre: "Caveat", "Segoe Print", cursive;
+  --f-titre: "Patrick Hand", "Segoe Print", cursive;
   --f-texte: "Lora", Georgia, serif;
-  --titre-poids: 600; --titre-taille: 1.45;
+  --titre-poids: 400; --titre-taille: 1.1;
   --rayon: 3px;
 }
 [data-theme="carnet"][data-mode="clair"] {
@@ -57,9 +57,9 @@
 
 /* MAGAZINE — le look du style Magazine : grandes typos, tomate, bleu nuit, moutarde */
 [data-theme="magazine"] {
-  --f-titre: "Fraunces", Georgia, serif;
-  --f-texte: "Inter", system-ui, sans-serif;
-  --titre-poids: 800; --titre-espace: -0.01em;
+  --f-titre: "DM Serif Display", Georgia, serif;
+  --f-texte: "DM Sans", system-ui, sans-serif;
+  --titre-poids: 400; --titre-espace: -0.005em;
   --rayon: 18px;
 }
 [data-theme="magazine"][data-mode="clair"] {

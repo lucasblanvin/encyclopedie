@@ -1,5 +1,12 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-11
+  titre: Nouvelles typographies
+  details:
+    - "Livre illustré : EB Garamond, avec chiffres elzéviriens et lettrines"
+    - "Magazine : DM Serif Display et DM Sans"
+    - "Carnet de chef : Patrick Hand, écriture au feutre plus lisible"
+    - Finitions typographiques à la française (espaces fines, coupures de mots, titres équilibrés)
+- date: 2026-12-11
   titre: Trois styles bien finis
   details:
     - "Chaque style a désormais ses propres couleurs et polices : plus de mélanges ratés"

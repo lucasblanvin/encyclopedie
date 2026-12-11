@@ -11,6 +11,7 @@
       '<a class="fl" href="#/fiche/$2" data-fiche="$2">$1</a>');
     t = t.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g,
       '<a href="$2" target="_blank" rel="noopener">$1</a>');
+    t = t.replace(/ ([:;?!»])/g, "\u202f$1").replace(/« /g, "«\u202f");
     t = t.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
     t = t.replace(/(^|[^*\w])\*(?!\s)(.+?)\*(?!\w)/g, "$1<em>$2</em>");
     return t;
