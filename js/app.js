@@ -112,7 +112,10 @@
       return nombre(ml, 0) + " mL";
     }
     if (u === "pièce" || u === "pièces" || u === "") return fraction(v);
-    return fraction(v) + " " + u + (v >= 2 && !u.endsWith("s") ? "s" : "");
+    // Pluriel sur le premier mot : « 2 cuillères à soupe », « 3 gousses », « 2 pincées »
+    const [mot, ...reste] = u.split(" ");
+    const pl = v >= 2 && !/[sx]$/.test(mot) ? mot + "s" : mot;
+    return fraction(v) + " " + [pl, ...reste].join(" ");
   }
   // Pour la fiche technique : tout en kg, L ou pièces.
   function quantiteFT(it, f) {

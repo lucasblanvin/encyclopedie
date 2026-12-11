@@ -100,6 +100,10 @@ def lire_fiche(chemin):
                     ids.add(it["id"])
                 if "nom" not in it:
                     erreurs.append(f"{chemin.name} : ingrédient sans nom dans « {g.get('groupe')} »")
+                inconnues = set(it) - {"id", "nom", "qte", "unite", "note"}
+                if inconnues:
+                    erreurs.append(f"{chemin.name} : ingrédient « {it.get('id')} » mal écrit ({', '.join(map(str, inconnues))}) : "
+                                   "mettre entre guillemets un nom ou une note qui contient une virgule")
         for ph in rec.get("phases", []):
             for e in ph.get("etapes", []):
                 if not isinstance(e, str):

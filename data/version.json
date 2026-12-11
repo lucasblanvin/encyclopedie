@@ -1,6 +1,18 @@
 {
- "version": "a00ba78b8e",
+ "version": "411bd5a136",
  "nouveautes": [
+  {
+   "date": "2026-12-11",
+   "titre": "Les 6 fiches modèles refaites",
+   "details": [
+    "Blanquette de veau et sauce hollandaise : recettes fidèles d'Escoffier (Guide culinaire, 1903), avec la version CAP d'aujourd'hui et ses écarts",
+    "L'œuf : marquage, calibres, dates, fraîcheur, cuissons de base, coagulation, hygiène, d'après les textes officiels",
+    "Le safran : production, molécules, norme ISO, fraudes, dosage, plats du monde",
+    "Le Japon : fiche complète (garde-manger, ustensiles, techniques, régions, fêtes, conseils, erreurs, vocabulaire, où trouver les produits)",
+    "Escoffier : parcours daté, ce qu'il a changé, plats, livres, ce qu'un élève de CAP peut en retenir",
+    "Chaque fiche a ses sources, des conseils de pro, les erreurs à éviter et un vocabulaire"
+   ]
+  },
   {
    "date": "2026-12-11",
    "titre": "Le convertisseur refait",

@@ -246,7 +246,7 @@
        "titre": "L'œuf de poule",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Marquage, calibres, fraîcheur, conservation et coagulation de l'œuf.",
+       "resume": "Lire le marquage, choisir le calibre, juger la fraîcheur, conserver et maîtriser la coagulation.",
        "saisons": [
         "toute-annee"
        ]
@@ -276,7 +276,7 @@
        "titre": "Le safran",
        "type": "epice",
        "niveau": "CAP",
-       "resume": "Stigmates séchés du crocus ; l'épice la plus chère du monde. Infuser avant d'utiliser.",
+       "resume": "Les stigmates séchés d'un crocus ; l'épice la plus chère du monde au poids. À infuser avant usage.",
        "saisons": [
         "toute-annee"
        ],
@@ -493,7 +493,7 @@
        "titre": "La sauce hollandaise",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Sauce émulsionnée chaude au beurre clarifié et aux jaunes d'œufs cuits en sabayon.",
+       "resume": "Sauce émulsionnée chaude au beurre, montée sur des jaunes cuits en sabayon. Recette fidèle d'Escoffier et version CAP.",
        "saisons": [
         "toute-annee"
        ]
@@ -752,7 +752,7 @@
        "titre": "Blanquette de veau à l'ancienne",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Ragoût blanc de veau, velouté lié aux jaunes et à la crème, garniture à l'ancienne.",
+       "resume": "Ragoût blanc de veau, velouté lié aux jaunes et à la crème, oignons et champignons cuits à blanc. Recette fidèle d'Escoffier.",
        "saisons": [
         "toute-annee"
        ]
@@ -890,7 +890,7 @@
        "titre": "Le Japon",
        "type": "pays",
        "niveau": "CAP",
-       "resume": "Respect du produit, saison et équilibre ; washoku, dashi, umami.",
+       "resume": "Respect du produit, de la saison et de l'équilibre ; dashi, umami, riz et découpe précise.",
        "saisons": [
         "toute-annee"
        ],
@@ -1003,7 +1003,7 @@
        "titre": "Auguste Escoffier",
        "type": "chef",
        "niveau": "CAP",
-       "resume": "« Le roi des cuisiniers et le cuisinier des rois » ; il a codifié la cuisine professionnelle moderne.",
+       "resume": "« Le roi des cuisiniers et le cuisinier des rois » ; il a organisé la cuisine professionnelle moderne et écrit Le Guide culinaire.",
        "saisons": [
         "toute-annee"
        ]
