@@ -237,6 +237,7 @@
     try {
       if (!vue) await vueAccueil();
       else if (vue === "partie") await vuePartie(id);
+      else if (vue === "livre") await vueLivre(id);
       else if (vue === "fiche") await vueFiche(id);
       else if (vue === "recherche") await vueRecherche(new URLSearchParams(qs || "").get("q") || "");
       else if (vue === "favoris") await vueFavoris();
@@ -330,19 +331,46 @@
       ${recents.length ? `<section class="bloc"><h3 class="bloc-titre">Reprendre la lecture</h3><div class="rangee">${recents.map(carteFiche).join("")}</div></section>` : ""}
       ${deSaison.length ? `<section class="bloc"><h3 class="bloc-titre">De saison · ${SAISONS[saison]}</h3><div class="grille-fiches">${deSaison.map(carteFiche).join("")}</div></section>` : ""}
       <section class="bloc"><h3 class="bloc-titre">Table des matières</h3>
-        <ol class="sommaire">${som.parties.map((p, i) => {
-          const n = p.chapitres.reduce((a, c) => a + c.fiches.length, 0);
-          return `<li style="--c:${ILLU.couleur(p.numero)};--i:${i}"><a href="#/partie/${p.id}">
-            <span class="s-icone">${ILLU.partie(p.id)}</span>
-            <span class="s-num">${ILLU.romain(p.numero)}</span>
-            <span class="s-texte"><span class="s-titre">${esc(p.titre)}</span><span class="s-apercu">${p.chapitres.slice(0, 3).map((c) => esc(c.titre)).join(" · ")}${p.chapitres.length > 3 ? " …" : ""}</span></span><span class="s-points" aria-hidden="true"></span>
-            <span class="s-nb">${n ? n + (n > 1 ? " fiches" : " fiche") : p.chapitres.length + " ch."}</span></a></li>`;
+        <ol class="sommaire sommaire-livres">${som.livres.map((l, i) => {
+          const ps = l.parties.map((id) => som.parties.find((p) => p.id === id));
+          const n = ps.reduce((a, p) => a + p.chapitres.reduce((b, c) => b + c.fiches.length, 0), 0);
+          return `<li style="--c:${ILLU.couleur(l.numero)};--i:${i}"><a href="#/livre/${l.id}">
+            <span class="s-icone">${ILLU.partie(ICONES_LIVRES[l.id] || "annexes")}</span>
+            <span class="s-num">${l.numero < 8 ? ILLU.romain(l.numero) : "✦"}</span>
+            <span class="s-texte"><span class="s-titre">${esc(l.titre)}</span><span class="s-apercu">${ps.map((p) => esc(p.titre)).join(" · ")}</span></span><span class="s-points" aria-hidden="true"></span>
+            <span class="s-nb">${n ? n + (n > 1 ? " fiches" : " fiche") : ps.length + (ps.length > 1 ? " parties" : " partie")}</span></a></li>`;
         }).join("")}</ol>
       </section>`;
     $("#form-recherche").onsubmit = (e) => { e.preventDefault(); location.hash = "#/recherche?q=" + encodeURIComponent(e.target.q.value); };
   }
 
   // ───────────── Partie ─────────────
+  const ICONES_LIVRES = { "le-metier": "metier", "les-produits": "produits", "les-techniques": "techniques", "les-savoir-faire": "patisserie", "les-cuisines": "monde", "les-chefs": "chefs", "la-cave": "boissons", annexes: "annexes" };
+  const nomLivre = (l) => (l.numero < 8 ? "Livre " + ILLU.romain(l.numero) : "Annexes");
+
+  async function vueLivre(id) {
+    const som = await sommaire();
+    const l = som.livres.find((x) => x.id === id);
+    if (!l) throw new Error("livre");
+    titre(l.titre); onglet("accueil");
+    const ps = l.parties.map((pid) => som.parties.find((p) => p.id === pid));
+    principal.innerHTML = `
+      <header class="partie-tete livre-tete" style="--c:${ILLU.couleur(l.numero)}">
+        <span class="pt-icone">${ILLU.partie(ICONES_LIVRES[l.id] || "annexes")}</span>
+        <span class="pt-num" aria-hidden="true">${l.numero < 8 ? ILLU.romain(l.numero) : "✦"}</span>
+        <span class="sur-titre">${nomLivre(l)}</span><h2 class="grand-titre">${esc(l.titre)}</h2>
+        <div class="ornement">${ILLU.ornement()}</div>
+        ${l.description ? `<p class="discret">${esc(l.description)}</p>` : ""}</header>
+      <ol class="sommaire">${ps.map((p, i) => {
+        const n = p.chapitres.reduce((a, c) => a + c.fiches.length, 0);
+        return `<li style="--c:${ILLU.couleur(p.numero)};--i:${i}"><a href="#/partie/${p.id}">
+          <span class="s-icone">${ILLU.partie(p.icone || p.id)}</span>
+          <span class="s-num">${p.numero}</span>
+          <span class="s-texte"><span class="s-titre">${esc(p.titre)}</span><span class="s-apercu">${p.chapitres.slice(0, 4).map((c) => esc(c.titre.replace(/^.+? — /, ""))).join(" · ")}${p.chapitres.length > 4 ? " …" : ""}</span></span><span class="s-points" aria-hidden="true"></span>
+          <span class="s-nb">${n ? n + (n > 1 ? " fiches" : " fiche") : p.chapitres.length + " ch."}</span></a></li>`;
+      }).join("")}</ol>`;
+  }
+
   async function vuePartie(id) {
     const som = await sommaire();
     const p = som.parties.find((x) => x.id === id);
@@ -350,9 +378,9 @@
     titre(p.titre); onglet("accueil");
     principal.innerHTML = `
       <header class="partie-tete" style="--c:${ILLU.couleur(p.numero)}">
-        <span class="pt-icone">${ILLU.partie(p.id)}</span>
-        <span class="pt-num" aria-hidden="true">${ILLU.romain(p.numero)}</span>
-        <span class="sur-titre">Partie ${ILLU.romain(p.numero)}</span><h2 class="grand-titre">${esc(p.titre)}</h2>
+        <span class="pt-icone">${ILLU.partie(p.icone || p.id)}</span>
+        <span class="pt-num" aria-hidden="true">${p.numero}</span>
+        <span class="sur-titre">${p.livre ? `<a href="#/livre/${p.livre.id}">${nomLivre(p.livre)}</a> · ` : ""}Partie ${p.numero}</span><h2 class="grand-titre">${esc(p.titre)}</h2>
         <div class="ornement">${ILLU.ornement()}</div>
         ${p.description ? `<p class="discret">${esc(p.description)}</p>` : ""}</header>
       ${(() => {
@@ -416,7 +444,7 @@
         <div class="hero">
           <div class="hero-illu">${ILLU.fiche(f.id, f.type)}</div>
           ${planche ? `<span class="legende">${planche}</span>` : ""}
-          <span class="hero-num" aria-hidden="true">${f.partie ? ILLU.romain(f.partie.numero) : ""}</span>
+          <span class="hero-num" aria-hidden="true">${f.partie ? f.partie.numero : ""}</span>
           <div class="hero-actions">
             <button class="rond ${fav ? "actif" : ""}" data-act="favori" aria-label="${fav ? "Retirer des favoris" : "Ajouter aux favoris"}"><svg viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></svg></button>
             <button class="rond" data-act="plus" aria-label="Plus d'actions"><svg viewBox="0 0 24 24" class="plein"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg></button>
@@ -425,7 +453,7 @@
           <div class="tampons" aria-hidden="true">${f.niveau ? `<span class="tampon">${f.niveau}</span>` : ""}${(f.tags || []).includes("examen") ? `<span class="tampon t2">Examen</span>` : ""}${f.type === "chef" ? `<span class="tampon t2">Grand chef</span>` : ""}</div>
         </div>
         <header class="fiche-tete">
-          <p class="sur-titre">${f.partie ? `${ILLU.romain(f.partie.numero)} · <a href="#/partie/${f.partie.id}">${esc(f.chapitre.titre)}</a>` : TYPES[f.type] || ""}</p>
+          <p class="sur-titre">${f.partie ? `<a href="#/partie/${f.partie.id}">${esc(f.partie.titre)}</a> · ${esc(f.chapitre.titre)}` : TYPES[f.type] || ""}</p>
           <h2 class="grand-titre">${esc(f.titre)}</h2>
           ${f.nom_origine ? `<p class="nom-origine">${esc(f.nom_origine)}</p>` : ""}
           <div class="ornement">${ILLU.ornement()}</div>

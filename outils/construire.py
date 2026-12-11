@@ -127,6 +127,21 @@ def texte_recherche(f):
 
 def main():
     sommaire = yaml.safe_load((CONTENU / "sommaire.yaml").read_text(encoding="utf-8"))
+    # Livres → parties : les parties sont numérotées dans l'ordre et gardent leur livre.
+    parties, n = [], 0
+    for l in sommaire.get("livres", []):
+        for p in l.get("parties", []):
+            n += 1
+            p["numero"] = n
+            p["livre"] = {"id": l["id"], "titre": l["titre"], "numero": l["numero"]}
+            parties.append(p)
+    sommaire["parties"] = parties
+    vus = set()
+    for p in parties:
+        for c in p.get("chapitres", []):
+            if c["id"] in vus:
+                erreurs.append(f"sommaire : le chapitre « {c['id']} » apparaît deux fois")
+            vus.add(c["id"])
     fiches = {}
     for chemin in sorted((CONTENU / "fiches").glob("*.md")):
         f = lire_fiche(chemin)
@@ -169,7 +184,7 @@ def main():
     for fid, f in fiches.items():
         if fid in place:
             p, c = place[fid]
-            f["partie"] = {"id": p["id"], "titre": p["titre"], "numero": p["numero"]}
+            f["partie"] = {"id": p["id"], "titre": p["titre"], "numero": p["numero"], "livre": p["livre"]}
             f["chapitre"] = {"id": c["id"], "titre": c["titre"]}
         (DATA / "fiches" / f"{fid}.json").write_text(
             json.dumps(f, default=str, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -178,9 +193,11 @@ def main():
         f = fiches[fid]
         return {k: f.get(k) for k in ("id", "titre", "type", "niveau", "resume", "saisons", "nom_origine") if f.get(k)}
 
-    som = {"titre": sommaire.get("titre", "L'Encyclopédie"), "parties": []}
+    som = {"titre": sommaire.get("titre", "L'Encyclopédie"), "parties": [],
+           "livres": [{"id": l["id"], "numero": l["numero"], "titre": l["titre"], "description": l.get("description", ""),
+                       "parties": [p["id"] for p in l.get("parties", [])]} for l in sommaire.get("livres", [])]}
     for p in sommaire["parties"]:
-        pp = {k: p[k] for k in ("id", "numero", "titre", "description") if k in p}
+        pp = {k: p[k] for k in ("id", "numero", "titre", "description", "icone", "livre") if k in p}
         pp["chapitres"] = []
         for c in p.get("chapitres", []):
             pp["chapitres"].append({

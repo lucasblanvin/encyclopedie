@@ -1,6 +1,16 @@
 {
- "version": "843143378f",
+ "version": "5ae4c0b8c9",
  "nouveautes": [
+  {
+   "date": "2026-12-11",
+   "titre": "Le manuel en 7 livres",
+   "details": [
+    "Nouvelle organisation : 7 livres (Le métier, Les produits, Les techniques, Les savoir-faire, Les cuisines, Les chefs, La cave et les boissons) et les annexes",
+    "37 parties numérotées, 142 chapitres ; chaque continent est une partie, chaque pays un chapitre",
+    "La cave reclassée : vins, accords, bières et cidres, spiritueux, cocktails, boissons chaudes, sans alcool",
+    "Fonds et sauces deviennent une vraie partie"
+   ]
+  },
   {
    "date": "2026-12-11",
    "titre": "Lisibilité et pages de partie",

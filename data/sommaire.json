@@ -3,9 +3,15 @@
  "parties": [
   {
    "id": "mode-emploi",
-   "numero": 0,
+   "numero": 1,
    "titre": "Mode d'emploi",
    "description": "Niveaux, pictogrammes, lecture d'une fiche.",
+   "icone": "mode-emploi",
+   "livre": {
+    "id": "le-metier",
+    "titre": "Le métier",
+    "numero": 1
+   },
    "chapitres": [
     {
      "id": "lire-le-manuel",
@@ -15,10 +21,16 @@
    ]
   },
   {
-   "id": "metier",
-   "numero": 1,
-   "titre": "Le métier",
-   "description": "Histoire, brigade, hygiène, matériel, organisation, sciences appliquées.",
+   "id": "le-cuisinier",
+   "numero": 2,
+   "titre": "Le cuisinier",
+   "description": "Histoire, brigade, vocabulaire, examen.",
+   "icone": "metier",
+   "livre": {
+    "id": "le-metier",
+    "titre": "Le métier",
+    "numero": 1
+   },
    "chapitres": [
     {
      "id": "histoire",
@@ -30,6 +42,30 @@
      "titre": "La brigade",
      "fiches": []
     },
+    {
+     "id": "vocabulaire",
+     "titre": "Vocabulaire professionnel",
+     "fiches": []
+    },
+    {
+     "id": "examen-cap",
+     "titre": "L'examen du CAP",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "hygiene-reglementation",
+   "numero": 3,
+   "titre": "Hygiène, sécurité et réglementation",
+   "description": "HACCP, allergènes, conservation, sécurité, nutrition.",
+   "icone": "annexes",
+   "livre": {
+    "id": "le-metier",
+    "titre": "Le métier",
+    "numero": 1
+   },
+   "chapitres": [
     {
      "id": "hygiene",
      "titre": "Hygiène et HACCP",
@@ -51,6 +87,30 @@
      "fiches": []
     },
     {
+     "id": "reglementation",
+     "titre": "Réglementation",
+     "fiches": []
+    },
+    {
+     "id": "nutrition",
+     "titre": "Nutrition et équilibre alimentaire",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "le-poste",
+   "numero": 4,
+   "titre": "Le poste de travail",
+   "description": "Matériel, organisation, sciences appliquées, anti-gaspi.",
+   "icone": "techniques",
+   "livre": {
+    "id": "le-metier",
+    "titre": "Le métier",
+    "numero": 1
+   },
+   "chapitres": [
+    {
      "id": "materiel",
      "titre": "Matériel et couteaux",
      "fiches": []
@@ -66,126 +126,52 @@
      "fiches": []
     },
     {
-     "id": "nutrition",
-     "titre": "Nutrition et équilibre alimentaire",
-     "fiches": []
-    },
-    {
      "id": "anti-gaspi",
      "titre": "Anti-gaspi et valorisation",
      "fiches": []
-    },
-    {
-     "id": "examen-cap",
-     "titre": "L'examen du CAP",
-     "fiches": []
     }
    ]
   },
   {
-   "id": "techniques",
-   "numero": 2,
-   "titre": "Techniques de base",
-   "description": "Taillages, cuissons, fonds, liaisons, sauces, farces, féculents.",
+   "id": "metier-chef",
+   "numero": 5,
+   "titre": "Le métier de chef",
+   "description": "Coûts, carte, management, concours.",
+   "icone": "metier-chef",
+   "livre": {
+    "id": "le-metier",
+    "titre": "Le métier",
+    "numero": 1
+   },
    "chapitres": [
     {
-     "id": "taillages",
-     "titre": "Taillages et découpes",
+     "id": "gestion",
+     "titre": "Coûts, stocks, carte",
      "fiches": []
     },
     {
-     "id": "gestes-legumes",
-     "titre": "Préparation des légumes et des fruits",
+     "id": "management",
+     "titre": "Management",
      "fiches": []
     },
     {
-     "id": "gestes-poissons",
-     "titre": "Poissons et crustacés (habillage, filets)",
-     "fiches": []
-    },
-    {
-     "id": "gestes-viandes",
-     "titre": "Viandes et volailles (parage, bridage, désossage)",
-     "fiches": []
-    },
-    {
-     "id": "cuissons",
-     "titre": "Les cuissons",
-     "fiches": []
-    },
-    {
-     "id": "feu",
-     "titre": "Cuisine au feu",
-     "fiches": []
-    },
-    {
-     "id": "fonds",
-     "titre": "Fonds, fumets et bouillons",
-     "fiches": []
-    },
-    {
-     "id": "liaisons",
-     "titre": "Liaisons",
-     "fiches": []
-    },
-    {
-     "id": "sauces-meres",
-     "titre": "Sauces mères et dérivées",
-     "fiches": []
-    },
-    {
-     "id": "sauces-emulsionnees",
-     "titre": "Sauces émulsionnées",
-     "fiches": [
-      {
-       "id": "sauce-hollandaise",
-       "titre": "La sauce hollandaise",
-       "type": "technique",
-       "niveau": "CAP",
-       "resume": "Sauce émulsionnée chaude au beurre clarifié et aux jaunes d'œufs cuits en sabayon.",
-       "saisons": [
-        "toute-annee"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "sauces-modernes",
-     "titre": "Sauces modernes",
-     "fiches": []
-    },
-    {
-     "id": "sauces-monde",
-     "titre": "Sauces du monde",
-     "fiches": []
-    },
-    {
-     "id": "farces-appareils",
-     "titre": "Farces, appareils, pâtes à frire, panures",
-     "fiches": []
-    },
-    {
-     "id": "cuissons-oeufs",
-     "titre": "Cuissons des œufs",
-     "fiches": []
-    },
-    {
-     "id": "feculents",
-     "titre": "Cuissons du riz, des pâtes et des pommes de terre",
-     "fiches": []
-    },
-    {
-     "id": "pates-fraiches",
-     "titre": "Pâtes fraîches et gnocchis",
+     "id": "concours",
+     "titre": "Concours et distinctions",
      "fiches": []
     }
    ]
   },
   {
-   "id": "produits",
-   "numero": 3,
-   "titre": "Les produits",
-   "description": "Légumes, fruits, poissons, viandes, volailles, laitiers, épicerie.",
+   "id": "vegetaux",
+   "numero": 6,
+   "titre": "Les végétaux",
+   "description": "Légumes, fruits, champignons, céréales, algues.",
+   "icone": "produits",
+   "livre": {
+    "id": "les-produits",
+    "titre": "Les produits",
+    "numero": 2
+   },
    "chapitres": [
     {
      "id": "legumes",
@@ -208,21 +194,24 @@
      "fiches": []
     },
     {
-     "id": "oeufs-laitiers",
-     "titre": "Œufs et produits laitiers",
-     "fiches": [
-      {
-       "id": "oeuf",
-       "titre": "L'œuf de poule",
-       "type": "produit",
-       "niveau": "CAP",
-       "resume": "Marquage, calibres, fraîcheur, conservation et coagulation de l'œuf.",
-       "saisons": [
-        "toute-annee"
-       ]
-      }
-     ]
-    },
+     "id": "algues",
+     "titre": "Algues et végétaux marins",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "produits-animaux",
+   "numero": 7,
+   "titre": "Les produits animaux",
+   "description": "Poissons, crustacés, volailles, viandes, œufs et laitiers.",
+   "icone": "charcuterie",
+   "livre": {
+    "id": "les-produits",
+    "titre": "Les produits",
+    "numero": 2
+   },
+   "chapitres": [
     {
      "id": "poissons",
      "titre": "Poissons",
@@ -249,27 +238,34 @@
      "fiches": []
     },
     {
-     "id": "epicerie",
-     "titre": "Épicerie (farines, sucres, conserves)",
-     "fiches": []
-    },
-    {
-     "id": "huiles-vinaigres",
-     "titre": "Huiles, vinaigres et condiments",
-     "fiches": []
-    },
-    {
-     "id": "algues",
-     "titre": "Algues et végétaux marins",
-     "fiches": []
+     "id": "oeufs-laitiers",
+     "titre": "Œufs et produits laitiers",
+     "fiches": [
+      {
+       "id": "oeuf",
+       "titre": "L'œuf de poule",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Marquage, calibres, fraîcheur, conservation et coagulation de l'œuf.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },
   {
    "id": "epices",
-   "numero": 4,
-   "titre": "Épices, herbes et plantes",
-   "description": "Par origine puis par famille aromatique ; piments, herbes fraîches, plantes sauvages.",
+   "numero": 8,
+   "titre": "Épices, herbes et aromates",
+   "description": "Par origine, puis piments, mélanges, herbes, plantes sauvages.",
+   "icone": "epices",
+   "livre": {
+    "id": "les-produits",
+    "titre": "Les produits",
+    "numero": 2
+   },
    "chapitres": [
     {
      "id": "epices-asie-occidentale",
@@ -331,9 +327,40 @@
    ]
   },
   {
+   "id": "epicerie",
+   "numero": 9,
+   "titre": "L'épicerie",
+   "description": "Farines, sucres, conserves, huiles, vinaigres, condiments.",
+   "icone": "annexes",
+   "livre": {
+    "id": "les-produits",
+    "titre": "Les produits",
+    "numero": 2
+   },
+   "chapitres": [
+    {
+     "id": "epicerie",
+     "titre": "Farines, sucres et conserves",
+     "fiches": []
+    },
+    {
+     "id": "huiles-vinaigres",
+     "titre": "Huiles, vinaigres et condiments",
+     "fiches": []
+    }
+   ]
+  },
+  {
    "id": "fromages",
-   "numero": 5,
-   "titre": "Fromages",
+   "numero": 10,
+   "titre": "Les fromages",
+   "description": "Fabrication, fromages de France et du monde.",
+   "icone": "fromages",
+   "livre": {
+    "id": "les-produits",
+    "titre": "Les produits",
+    "numero": 2
+   },
    "chapitres": [
     {
      "id": "fromages-bases",
@@ -353,9 +380,246 @@
    ]
   },
   {
+   "id": "gestes",
+   "numero": 11,
+   "titre": "Les gestes de base",
+   "description": "Taillages, légumes, poissons, viandes.",
+   "icone": "techniques",
+   "livre": {
+    "id": "les-techniques",
+    "titre": "Les techniques",
+    "numero": 3
+   },
+   "chapitres": [
+    {
+     "id": "taillages",
+     "titre": "Taillages et découpes",
+     "fiches": []
+    },
+    {
+     "id": "gestes-legumes",
+     "titre": "Préparation des légumes et des fruits",
+     "fiches": []
+    },
+    {
+     "id": "gestes-poissons",
+     "titre": "Poissons et crustacés (habillage, filets)",
+     "fiches": []
+    },
+    {
+     "id": "gestes-viandes",
+     "titre": "Viandes et volailles (parage, bridage, désossage)",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "cuissons",
+   "numero": 12,
+   "titre": "Les cuissons",
+   "description": "Modes de cuisson, feu, œufs, féculents, sous vide.",
+   "icone": "france",
+   "livre": {
+    "id": "les-techniques",
+    "titre": "Les techniques",
+    "numero": 3
+   },
+   "chapitres": [
+    {
+     "id": "cuissons",
+     "titre": "Les modes de cuisson",
+     "fiches": []
+    },
+    {
+     "id": "feu",
+     "titre": "Cuisine au feu",
+     "fiches": []
+    },
+    {
+     "id": "cuissons-oeufs",
+     "titre": "Cuissons des œufs",
+     "fiches": []
+    },
+    {
+     "id": "feculents",
+     "titre": "Cuissons du riz, des pâtes et des pommes de terre",
+     "fiches": []
+    },
+    {
+     "id": "pates-fraiches",
+     "titre": "Pâtes fraîches et gnocchis",
+     "fiches": []
+    },
+    {
+     "id": "sous-vide",
+     "titre": "Sous vide et basse température",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "sauces",
+   "numero": 13,
+   "titre": "Fonds et sauces",
+   "description": "Fonds, liaisons, sauces mères, émulsionnées, modernes, du monde.",
+   "icone": "france",
+   "livre": {
+    "id": "les-techniques",
+    "titre": "Les techniques",
+    "numero": 3
+   },
+   "chapitres": [
+    {
+     "id": "fonds",
+     "titre": "Fonds, fumets et bouillons",
+     "fiches": []
+    },
+    {
+     "id": "liaisons",
+     "titre": "Liaisons",
+     "fiches": []
+    },
+    {
+     "id": "sauces-meres",
+     "titre": "Sauces mères et dérivées",
+     "fiches": []
+    },
+    {
+     "id": "sauces-emulsionnees",
+     "titre": "Sauces émulsionnées",
+     "fiches": [
+      {
+       "id": "sauce-hollandaise",
+       "titre": "La sauce hollandaise",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Sauce émulsionnée chaude au beurre clarifié et aux jaunes d'œufs cuits en sabayon.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sauces-modernes",
+     "titre": "Sauces modernes",
+     "fiches": []
+    },
+    {
+     "id": "sauces-monde",
+     "titre": "Sauces du monde",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "farces",
+   "numero": 14,
+   "titre": "Farces et appareils",
+   "description": "Farces, appareils, pâtes à frire, panures.",
+   "icone": "techniques",
+   "livre": {
+    "id": "les-techniques",
+    "titre": "Les techniques",
+    "numero": 3
+   },
+   "chapitres": [
+    {
+     "id": "farces-appareils",
+     "titre": "Farces, appareils, pâtes à frire, panures",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "patisserie",
+   "numero": 15,
+   "titre": "La pâtisserie",
+   "description": "Pâtes, crèmes, biscuits, chocolat, glaces, entremets, desserts.",
+   "icone": "patisserie",
+   "livre": {
+    "id": "les-savoir-faire",
+    "titre": "Les savoir-faire",
+    "numero": 4
+   },
+   "chapitres": [
+    {
+     "id": "pates",
+     "titre": "Pâtes de base",
+     "fiches": []
+    },
+    {
+     "id": "cremes",
+     "titre": "Crèmes",
+     "fiches": []
+    },
+    {
+     "id": "biscuits-meringues",
+     "titre": "Biscuits et meringues",
+     "fiches": []
+    },
+    {
+     "id": "chocolat-sucre",
+     "titre": "Chocolat et sucre",
+     "fiches": []
+    },
+    {
+     "id": "glaces",
+     "titre": "Glaces et sorbets",
+     "fiches": []
+    },
+    {
+     "id": "entremets",
+     "titre": "Entremets",
+     "fiches": []
+    },
+    {
+     "id": "petits-fours",
+     "titre": "Petits fours et mignardises",
+     "fiches": []
+    },
+    {
+     "id": "desserts",
+     "titre": "Desserts",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "boulangerie",
+   "numero": 16,
+   "titre": "Boulangerie et viennoiserie",
+   "description": "Pains, viennoiseries, brioches.",
+   "icone": "patisserie",
+   "livre": {
+    "id": "les-savoir-faire",
+    "titre": "Les savoir-faire",
+    "numero": 4
+   },
+   "chapitres": [
+    {
+     "id": "pains",
+     "titre": "Boulangerie et pains",
+     "fiches": []
+    },
+    {
+     "id": "viennoiserie",
+     "titre": "Viennoiseries et brioches",
+     "fiches": []
+    }
+   ]
+  },
+  {
    "id": "charcuterie",
-   "numero": 6,
-   "titre": "Charcuterie, salaisons et garde-manger",
+   "numero": 17,
+   "titre": "Charcuterie et garde-manger",
+   "description": "Salaisons, terrines, pâtés en croûte, saucisserie, conserves.",
+   "icone": "charcuterie",
+   "livre": {
+    "id": "les-savoir-faire",
+    "titre": "Les savoir-faire",
+    "numero": 4
+   },
    "chapitres": [
     {
      "id": "salaisons",
@@ -386,8 +650,15 @@
   },
   {
    "id": "fermentation",
-   "numero": 7,
-   "titre": "Fermentation",
+   "numero": 18,
+   "titre": "La fermentation",
+   "description": "Lactofermentation, koji, boissons fermentées, levains, vinaigres.",
+   "icone": "fermentation",
+   "livre": {
+    "id": "les-savoir-faire",
+    "titre": "Les savoir-faire",
+    "numero": 4
+   },
    "chapitres": [
     {
      "id": "lactofermentation",
@@ -412,67 +683,50 @@
    ]
   },
   {
-   "id": "patisserie",
-   "numero": 8,
-   "titre": "Pâtisserie et boulangerie",
+   "id": "moderne",
+   "numero": 19,
+   "titre": "La cuisine moderne",
+   "description": "Texturants, dressage, appareils, courants modernes.",
+   "icone": "moderne",
+   "livre": {
+    "id": "les-savoir-faire",
+    "titre": "Les savoir-faire",
+    "numero": 4
+   },
    "chapitres": [
     {
-     "id": "pates",
-     "titre": "Pâtes de base",
+     "id": "texturants",
+     "titre": "Texturants",
      "fiches": []
     },
     {
-     "id": "cremes",
-     "titre": "Crèmes",
+     "id": "dressage",
+     "titre": "Dressage et création",
      "fiches": []
     },
     {
-     "id": "biscuits-meringues",
-     "titre": "Biscuits et meringues",
+     "id": "appareils",
+     "titre": "Appareils modernes",
      "fiches": []
     },
     {
-     "id": "chocolat-sucre",
-     "titre": "Chocolat et sucre",
-     "fiches": []
-    },
-    {
-     "id": "glaces",
-     "titre": "Glaces et sorbets",
-     "fiches": []
-    },
-    {
-     "id": "desserts",
-     "titre": "Desserts",
-     "fiches": []
-    },
-    {
-     "id": "entremets",
-     "titre": "Entremets",
-     "fiches": []
-    },
-    {
-     "id": "petits-fours",
-     "titre": "Petits fours et mignardises",
-     "fiches": []
-    },
-    {
-     "id": "viennoiserie",
-     "titre": "Viennoiseries et brioches",
-     "fiches": []
-    },
-    {
-     "id": "pains",
-     "titre": "Boulangerie et pains",
+     "id": "courants-modernes",
+     "titre": "Courants modernes (bistronomie, naturalité)",
      "fiches": []
     }
    ]
   },
   {
    "id": "france",
-   "numero": 9,
-   "titre": "Cuisine française",
-   "description": "National ou région, puis style, puis saison.",
+   "numero": 20,
+   "titre": "La France — cuisine nationale",
+   "description": "Les grands styles de la cuisine française.",
+   "icone": "france",
+   "livre": {
+    "id": "les-cuisines",
+    "titre": "Les cuisines",
+    "numero": 5
+   },
    "chapitres": [
     {
      "id": "france-garnitures",
@@ -481,17 +735,17 @@
     },
     {
      "id": "france-national-traditionnel",
-     "titre": "National — Traditionnel et terroir",
+     "titre": "Traditionnel et terroir",
      "fiches": []
     },
     {
      "id": "france-national-familial",
-     "titre": "National — Familial et populaire",
+     "titre": "Familial et populaire",
      "fiches": []
     },
     {
      "id": "france-national-bourgeoise",
-     "titre": "National — Cuisine bourgeoise",
+     "titre": "Cuisine bourgeoise",
      "fiches": [
       {
        "id": "blanquette-de-veau",
@@ -507,90 +761,129 @@
     },
     {
      "id": "france-national-bistrot",
-     "titre": "National — Bistrot et brasserie",
+     "titre": "Bistrot et brasserie",
      "fiches": []
     },
     {
      "id": "france-national-gastronomique",
-     "titre": "National — Gastronomique",
-     "fiches": []
-    },
-    {
-     "id": "france-lyonnais",
-     "titre": "Région — Lyonnais",
-     "fiches": []
-    },
-    {
-     "id": "france-bourgogne",
-     "titre": "Région — Bourgogne",
-     "fiches": []
-    },
-    {
-     "id": "france-alsace-lorraine",
-     "titre": "Région — Alsace et Lorraine",
-     "fiches": []
-    },
-    {
-     "id": "france-nord",
-     "titre": "Région — Nord et Picardie",
-     "fiches": []
-    },
-    {
-     "id": "france-normandie",
-     "titre": "Région — Normandie",
-     "fiches": []
-    },
-    {
-     "id": "france-bretagne",
-     "titre": "Région — Bretagne",
-     "fiches": []
-    },
-    {
-     "id": "france-centre-berry",
-     "titre": "Région — Centre et Berry",
-     "fiches": []
-    },
-    {
-     "id": "france-sud-ouest",
-     "titre": "Région — Sud-Ouest",
-     "fiches": []
-    },
-    {
-     "id": "france-provence",
-     "titre": "Région — Provence et Côte d'Azur",
-     "fiches": []
-    },
-    {
-     "id": "france-auvergne",
-     "titre": "Région — Auvergne et Limousin",
-     "fiches": []
-    },
-    {
-     "id": "france-savoie",
-     "titre": "Région — Savoie et Dauphiné",
-     "fiches": []
-    },
-    {
-     "id": "france-corse",
-     "titre": "Région — Corse",
-     "fiches": []
-    },
-    {
-     "id": "france-outre-mer",
-     "titre": "Région — Outre-mer",
+     "titre": "Gastronomique",
      "fiches": []
     }
    ]
   },
   {
-   "id": "monde",
-   "numero": 10,
-   "titre": "Cuisines du monde",
-   "description": "Continent, pays, style, saison.",
+   "id": "france-regions",
+   "numero": 21,
+   "titre": "La France — les régions",
+   "description": "Treize régions, leurs produits et leurs plats.",
+   "icone": "france",
+   "livre": {
+    "id": "les-cuisines",
+    "titre": "Les cuisines",
+    "numero": 5
+   },
+   "chapitres": [
+    {
+     "id": "france-lyonnais",
+     "titre": "Lyonnais",
+     "fiches": []
+    },
+    {
+     "id": "france-bourgogne",
+     "titre": "Bourgogne",
+     "fiches": []
+    },
+    {
+     "id": "france-alsace-lorraine",
+     "titre": "Alsace et Lorraine",
+     "fiches": []
+    },
+    {
+     "id": "france-nord",
+     "titre": "Nord et Picardie",
+     "fiches": []
+    },
+    {
+     "id": "france-normandie",
+     "titre": "Normandie",
+     "fiches": []
+    },
+    {
+     "id": "france-bretagne",
+     "titre": "Bretagne",
+     "fiches": []
+    },
+    {
+     "id": "france-centre-berry",
+     "titre": "Centre et Berry",
+     "fiches": []
+    },
+    {
+     "id": "france-sud-ouest",
+     "titre": "Sud-Ouest",
+     "fiches": []
+    },
+    {
+     "id": "france-provence",
+     "titre": "Provence et Côte d'Azur",
+     "fiches": []
+    },
+    {
+     "id": "france-auvergne",
+     "titre": "Auvergne et Limousin",
+     "fiches": []
+    },
+    {
+     "id": "france-savoie",
+     "titre": "Savoie et Dauphiné",
+     "fiches": []
+    },
+    {
+     "id": "france-corse",
+     "titre": "Corse",
+     "fiches": []
+    },
+    {
+     "id": "france-outre-mer",
+     "titre": "Outre-mer",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "europe",
+   "numero": 22,
+   "titre": "L'Europe",
+   "description": "Pays par pays.",
+   "icone": "monde",
+   "livre": {
+    "id": "les-cuisines",
+    "titre": "Les cuisines",
+    "numero": 5
+   },
+   "chapitres": [
+    {
+     "id": "europe-italie",
+     "titre": "Italie",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "asie",
+   "numero": 23,
+   "titre": "L'Asie",
+   "description": "Pays par pays.",
+   "icone": "monde",
+   "livre": {
+    "id": "les-cuisines",
+    "titre": "Les cuisines",
+    "numero": 5
+   },
    "chapitres": [
     {
      "id": "asie-japon",
-     "titre": "Asie — Japon",
+     "titre": "Japon",
      "fiches": [
       {
        "id": "japon",
@@ -607,160 +900,60 @@
     },
     {
      "id": "asie-chine",
-     "titre": "Asie — Chine",
+     "titre": "Chine",
      "fiches": []
-    },
-    {
-     "id": "europe-italie",
-     "titre": "Europe — Italie",
-     "fiches": []
-    },
+    }
+   ]
+  },
+  {
+   "id": "afrique-moyen-orient",
+   "numero": 24,
+   "titre": "Afrique et Moyen-Orient",
+   "description": "Pays par pays.",
+   "icone": "monde",
+   "livre": {
+    "id": "les-cuisines",
+    "titre": "Les cuisines",
+    "numero": 5
+   },
+   "chapitres": [
     {
      "id": "afrique-maroc",
-     "titre": "Afrique — Maroc",
+     "titre": "Maroc",
      "fiches": []
-    },
+    }
+   ]
+  },
+  {
+   "id": "ameriques",
+   "numero": 25,
+   "titre": "Les Amériques",
+   "description": "Pays par pays.",
+   "icone": "monde",
+   "livre": {
+    "id": "les-cuisines",
+    "titre": "Les cuisines",
+    "numero": 5
+   },
+   "chapitres": [
     {
      "id": "ameriques-bresil",
-     "titre": "Amériques — Brésil",
+     "titre": "Brésil",
      "fiches": []
     }
    ]
   },
   {
-   "id": "moderne",
-   "numero": 11,
-   "titre": "Cuisine moderne",
-   "chapitres": [
-    {
-     "id": "sous-vide",
-     "titre": "Sous vide et basse température",
-     "fiches": []
-    },
-    {
-     "id": "texturants",
-     "titre": "Texturants",
-     "fiches": []
-    },
-    {
-     "id": "dressage",
-     "titre": "Dressage et création",
-     "fiches": []
-    },
-    {
-     "id": "courants-modernes",
-     "titre": "Courants modernes (bistronomie, naturalité)",
-     "fiches": []
-    },
-    {
-     "id": "appareils",
-     "titre": "Appareils modernes",
-     "fiches": []
-    }
-   ]
-  },
-  {
-   "id": "chefs",
-   "numero": 12,
-   "titre": "Les grands chefs",
-   "chapitres": [
-    {
-     "id": "chefs-fondateurs",
-     "titre": "France — Les fondateurs",
-     "fiches": [
-      {
-       "id": "auguste-escoffier",
-       "titre": "Auguste Escoffier",
-       "type": "chef",
-       "niveau": "CAP",
-       "resume": "« Le roi des cuisiniers et le cuisinier des rois » ; il a codifié la cuisine professionnelle moderne.",
-       "saisons": [
-        "toute-annee"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "chefs-nouvelle-cuisine",
-     "titre": "France — Nouvelle cuisine",
-     "fiches": []
-    },
-    {
-     "id": "chefs-contemporains",
-     "titre": "France — Contemporains",
-     "fiches": []
-    },
-    {
-     "id": "chefs-monde",
-     "titre": "Chefs du monde",
-     "fiches": []
-    },
-    {
-     "id": "patissiers",
-     "titre": "Pâtissiers",
-     "fiches": []
-    }
-   ]
-  },
-  {
-   "id": "metier-chef",
-   "numero": 13,
-   "titre": "Le métier de chef",
-   "chapitres": [
-    {
-     "id": "gestion",
-     "titre": "Coûts, stocks, carte",
-     "fiches": []
-    },
-    {
-     "id": "management",
-     "titre": "Management",
-     "fiches": []
-    },
-    {
-     "id": "reglementation",
-     "titre": "Réglementation",
-     "fiches": []
-    },
-    {
-     "id": "concours",
-     "titre": "Concours et distinctions",
-     "fiches": []
-    }
-   ]
-  },
-  {
-   "id": "boissons",
-   "numero": 14,
-   "titre": "Vins et boissons",
-   "chapitres": [
-    {
-     "id": "vins-france",
-     "titre": "Vins de France",
-     "fiches": []
-    },
-    {
-     "id": "cepages",
-     "titre": "Cépages",
-     "fiches": []
-    },
-    {
-     "id": "accords",
-     "titre": "Accords mets et vins",
-     "fiches": []
-    },
-    {
-     "id": "autres-boissons",
-     "titre": "Bières, spiritueux, thés, cafés, sans alcool",
-     "fiches": []
-    }
-   ]
-  },
-  {
-   "id": "styles",
-   "numero": 15,
+   "id": "courants",
+   "numero": 26,
    "titre": "Courants transversaux",
    "description": "Ce qui traverse toutes les cuisines du monde.",
+   "icone": "styles",
+   "livre": {
+    "id": "les-cuisines",
+    "titre": "Les cuisines",
+    "numero": 5
+   },
    "chapitres": [
     {
      "id": "vegetal",
@@ -790,9 +983,297 @@
    ]
   },
   {
+   "id": "chefs-francais",
+   "numero": 27,
+   "titre": "Les chefs français",
+   "description": "Des fondateurs aux contemporains.",
+   "icone": "chefs",
+   "livre": {
+    "id": "les-chefs",
+    "titre": "Les chefs",
+    "numero": 6
+   },
+   "chapitres": [
+    {
+     "id": "chefs-fondateurs",
+     "titre": "Les fondateurs",
+     "fiches": [
+      {
+       "id": "auguste-escoffier",
+       "titre": "Auguste Escoffier",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "« Le roi des cuisiniers et le cuisinier des rois » ; il a codifié la cuisine professionnelle moderne.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "chefs-nouvelle-cuisine",
+     "titre": "La nouvelle cuisine",
+     "fiches": []
+    },
+    {
+     "id": "chefs-contemporains",
+     "titre": "Les contemporains",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "chefs-monde",
+   "numero": 28,
+   "titre": "Les chefs du monde",
+   "description": "Les grandes signatures hors de France.",
+   "icone": "chefs",
+   "livre": {
+    "id": "les-chefs",
+    "titre": "Les chefs",
+    "numero": 6
+   },
+   "chapitres": [
+    {
+     "id": "chefs-monde",
+     "titre": "Grands chefs du monde",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "patissiers",
+   "numero": 29,
+   "titre": "Les grands pâtissiers",
+   "description": "Les maîtres de la pâtisserie.",
+   "icone": "patisserie",
+   "livre": {
+    "id": "les-chefs",
+    "titre": "Les chefs",
+    "numero": 6
+   },
+   "chapitres": [
+    {
+     "id": "patissiers",
+     "titre": "Grands pâtissiers",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "vins",
+   "numero": 30,
+   "titre": "Les vins",
+   "description": "Dégustation, vinification, France, monde, cépages.",
+   "icone": "boissons",
+   "livre": {
+    "id": "la-cave",
+    "titre": "La cave et les boissons",
+    "numero": 7
+   },
+   "chapitres": [
+    {
+     "id": "vins-degustation",
+     "titre": "Dégustation et vinification",
+     "fiches": []
+    },
+    {
+     "id": "vins-france",
+     "titre": "Vins de France",
+     "fiches": []
+    },
+    {
+     "id": "vins-monde",
+     "titre": "Vins du monde",
+     "fiches": []
+    },
+    {
+     "id": "cepages",
+     "titre": "Cépages",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "accords",
+   "numero": 31,
+   "titre": "Les accords",
+   "description": "Marier un plat et une boisson.",
+   "icone": "boissons",
+   "livre": {
+    "id": "la-cave",
+    "titre": "La cave et les boissons",
+    "numero": 7
+   },
+   "chapitres": [
+    {
+     "id": "accords",
+     "titre": "Accords mets et vins",
+     "fiches": []
+    },
+    {
+     "id": "accords-autres",
+     "titre": "Accords avec bières, thés et sans alcool",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "bieres-cidres",
+   "numero": 32,
+   "titre": "Bières et cidres",
+   "description": "Styles, fabrication, service.",
+   "icone": "boissons",
+   "livre": {
+    "id": "la-cave",
+    "titre": "La cave et les boissons",
+    "numero": 7
+   },
+   "chapitres": [
+    {
+     "id": "bieres",
+     "titre": "Bières",
+     "fiches": []
+    },
+    {
+     "id": "cidres",
+     "titre": "Cidres et poirés",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "spiritueux",
+   "numero": 33,
+   "titre": "Spiritueux et liqueurs",
+   "description": "Eaux-de-vie, grands spiritueux, liqueurs, cuisine aux alcools.",
+   "icone": "boissons",
+   "livre": {
+    "id": "la-cave",
+    "titre": "La cave et les boissons",
+    "numero": 7
+   },
+   "chapitres": [
+    {
+     "id": "eaux-de-vie",
+     "titre": "Eaux-de-vie, cognacs, armagnacs",
+     "fiches": []
+    },
+    {
+     "id": "spiritueux-monde",
+     "titre": "Whiskys, rhums, gins, vodkas",
+     "fiches": []
+    },
+    {
+     "id": "liqueurs",
+     "titre": "Liqueurs et apéritifs",
+     "fiches": []
+    },
+    {
+     "id": "cuisine-alcools",
+     "titre": "Cuisiner avec les alcools",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "cocktails",
+   "numero": 34,
+   "titre": "Les cocktails",
+   "description": "Les classiques et les techniques du bar.",
+   "icone": "boissons",
+   "livre": {
+    "id": "la-cave",
+    "titre": "La cave et les boissons",
+    "numero": 7
+   },
+   "chapitres": [
+    {
+     "id": "cocktails-classiques",
+     "titre": "Cocktails classiques",
+     "fiches": []
+    },
+    {
+     "id": "cocktails-techniques",
+     "titre": "Techniques du bar",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "boissons-chaudes",
+   "numero": 35,
+   "titre": "Boissons chaudes",
+   "description": "Café, thé, chocolat, infusions.",
+   "icone": "boissons",
+   "livre": {
+    "id": "la-cave",
+    "titre": "La cave et les boissons",
+    "numero": 7
+   },
+   "chapitres": [
+    {
+     "id": "cafe",
+     "titre": "Café",
+     "fiches": []
+    },
+    {
+     "id": "the",
+     "titre": "Thé",
+     "fiches": []
+    },
+    {
+     "id": "chocolat-boisson",
+     "titre": "Chocolat chaud",
+     "fiches": []
+    },
+    {
+     "id": "infusions",
+     "titre": "Infusions et tisanes",
+     "fiches": []
+    }
+   ]
+  },
+  {
+   "id": "sans-alcool",
+   "numero": 36,
+   "titre": "Sans alcool",
+   "description": "Jus, sirops, limonades, cocktails sans alcool, eaux.",
+   "icone": "boissons",
+   "livre": {
+    "id": "la-cave",
+    "titre": "La cave et les boissons",
+    "numero": 7
+   },
+   "chapitres": [
+    {
+     "id": "jus-sirops",
+     "titre": "Jus, sirops et limonades",
+     "fiches": []
+    },
+    {
+     "id": "mocktails",
+     "titre": "Cocktails sans alcool",
+     "fiches": []
+    },
+    {
+     "id": "eaux",
+     "titre": "Eaux",
+     "fiches": []
+    }
+   ]
+  },
+  {
    "id": "annexes",
-   "numero": 16,
+   "numero": 37,
    "titre": "Annexes",
+   "description": "Outils de référence.",
+   "icone": "annexes",
+   "livre": {
+    "id": "annexes",
+    "titre": "Annexes",
+    "numero": 8
+   },
    "chapitres": [
     {
      "id": "dictionnaire",
@@ -814,6 +1295,109 @@
      "titre": "Bibliographie",
      "fiches": []
     }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "id": "le-metier",
+   "numero": 1,
+   "titre": "Le métier",
+   "description": "Le cuisinier, l'hygiène, le poste de travail et le métier de chef.",
+   "parties": [
+    "mode-emploi",
+    "le-cuisinier",
+    "hygiene-reglementation",
+    "le-poste",
+    "metier-chef"
+   ]
+  },
+  {
+   "id": "les-produits",
+   "numero": 2,
+   "titre": "Les produits",
+   "description": "Choisir, connaître et conserver chaque produit.",
+   "parties": [
+    "vegetaux",
+    "produits-animaux",
+    "epices",
+    "epicerie",
+    "fromages"
+   ]
+  },
+  {
+   "id": "les-techniques",
+   "numero": 3,
+   "titre": "Les techniques",
+   "description": "Les gestes, les cuissons, les fonds et les sauces.",
+   "parties": [
+    "gestes",
+    "cuissons",
+    "sauces",
+    "farces"
+   ]
+  },
+  {
+   "id": "les-savoir-faire",
+   "numero": 4,
+   "titre": "Les savoir-faire",
+   "description": "Pâtisserie, boulangerie, charcuterie, fermentation, cuisine moderne.",
+   "parties": [
+    "patisserie",
+    "boulangerie",
+    "charcuterie",
+    "fermentation",
+    "moderne"
+   ]
+  },
+  {
+   "id": "les-cuisines",
+   "numero": 5,
+   "titre": "Les cuisines",
+   "description": "La France, puis le monde par continent, puis les courants qui traversent tout.",
+   "parties": [
+    "france",
+    "france-regions",
+    "europe",
+    "asie",
+    "afrique-moyen-orient",
+    "ameriques",
+    "courants"
+   ]
+  },
+  {
+   "id": "les-chefs",
+   "numero": 6,
+   "titre": "Les chefs",
+   "description": "Les grands chefs et les grands pâtissiers.",
+   "parties": [
+    "chefs-francais",
+    "chefs-monde",
+    "patissiers"
+   ]
+  },
+  {
+   "id": "la-cave",
+   "numero": 7,
+   "titre": "La cave et les boissons",
+   "description": "Vins, accords, bières, spiritueux, cocktails, boissons chaudes et sans alcool.",
+   "parties": [
+    "vins",
+    "accords",
+    "bieres-cidres",
+    "spiritueux",
+    "cocktails",
+    "boissons-chaudes",
+    "sans-alcool"
+   ]
+  },
+  {
+   "id": "annexes",
+   "numero": 8,
+   "titre": "Annexes",
+   "description": "Dictionnaire, tables, calendrier, bibliographie.",
+   "parties": [
+    "annexes"
    ]
   }
  ]
