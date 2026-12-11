@@ -1,11 +1,12 @@
 {
- "version": "6486f2eb58",
+ "version": "6bac3baa94",
  "nouveautes": [
   {
    "date": "2026-12-11",
    "titre": "Petite correction",
    "details": [
-    "Carnet : les quantités des ingrédients ne collent plus au bord de la page"
+    "Carnet : les quantités des ingrédients ne collent plus au bord de la page",
+    "La barre du bas garde toujours la même hauteur"
    ]
   },
   {

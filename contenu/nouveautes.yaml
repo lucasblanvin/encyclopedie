@@ -3,6 +3,7 @@
   titre: Petite correction
   details:
     - "Carnet : les quantités des ingrédients ne collent plus au bord de la page"
+    - "La barre du bas garde toujours la même hauteur"
 - date: 2026-12-11
   titre: Nouvelle présentation, façon maquettes
   details:

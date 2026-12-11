@@ -193,7 +193,7 @@
 [data-style="magazine"] .sec-science { background: color-mix(in srgb, var(--accent2) 26%, var(--surface)); }
 [data-style="magazine"] .sec-hygiene { background: color-mix(in srgb, #c0392b 18%, var(--surface)); }
 [data-style="magazine"] .sec-critique { background: color-mix(in srgb, #d08a1c 20%, var(--surface)); }
-[data-style="magazine"] .barre-bas { left: 12px; right: 12px; bottom: calc(10px + env(safe-area-inset-bottom)); border-radius: 28px; border: 0; padding: 6px; background: var(--ink); }
+[data-style="magazine"] .barre-bas { left: 12px; right: 12px; bottom: calc(10px + var(--bas)); border-radius: 28px; border: 0; padding: 6px; background: var(--ink); }
 [data-style="magazine"] .barre-bas a { color: color-mix(in srgb, var(--bg) 65%, var(--ink)); border-radius: 22px; }
 [data-style="magazine"] .barre-bas a.actif { background: var(--accent); color: var(--sur-accent); }
 [data-style="magazine"] .carte-outil, [data-style="magazine"] .carte-carnet { border: 0; border-radius: 20px; }
