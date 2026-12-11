@@ -1,6 +1,16 @@
 {
- "version": "4c63d69187",
+ "version": "ad06e0a18a",
  "nouveautes": [
+  {
+   "date": "2026-12-11",
+   "titre": "Plan du manuel complété",
+   "details": [
+    "Techniques : préparation des légumes, des poissons et crustacés, des viandes et volailles ; pâtes fraîches",
+    "Cuisine française : 13 régions ajoutées, plus le traditionnel et le familial",
+    "Nutrition, huiles et vinaigres, algues, pâtés en croûte, saucisserie, entremets, petits fours, viennoiseries",
+    "La partie XV devient « Courants transversaux » : végétal, fusion, street food, traiteur, santé"
+   ]
+  },
   {
    "date": "2026-12-11",
    "titre": "Couleurs au choix et nouvelle table des matières",

@@ -23,7 +23,9 @@ de 220 questions, suivi) et « Manuel de cuisine — Charte » (règles d'écrit
    Dans une étape, `[[id]]` affiche la quantité recalculée de l'ingrédient. Mettre entre guillemets
    toute étape qui contient « : ». Les durées (« 15 min », « 1 h 30 ») deviennent des boutons minuteur.
 4. Lien vers une autre fiche : `[texte](fiche:id)`.
-5. Ranger la fiche dans `contenu/sommaire.yaml` (partie → chapitre → liste d'ids).
+5. Ranger la fiche dans `contenu/sommaire.yaml` (partie → chapitre → liste d'ids). Règle de rangement :
+   le geste va dans Techniques (II), le produit dans Produits (III), la règle d'hygiène dans Le métier (I),
+   la recette de conservation dans Charcuterie (VI). Une fiche ne vit qu'à un endroit ; ailleurs, un lien.
 6. Ajouter une entrée en haut de `contenu/nouveautes.yaml`.
 7. Lancer `python3 outils/construire.py` : il vérifie tout et régénère `data/` et `sw.js`. Ne jamais
    modifier `data/` ni `sw.js` à la main.

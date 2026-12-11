@@ -19,11 +19,12 @@ parties:
       - {id: brigade, titre: La brigade, fiches: []}
       - {id: hygiene, titre: Hygiène et HACCP, fiches: []}
       - {id: allergenes, titre: Les 14 allergènes, fiches: []}
-      - {id: conservation, titre: Conservation, fiches: []}
+      - {id: conservation, titre: Conservation (règles et températures), fiches: []}
       - {id: securite, titre: Sécurité au travail, fiches: []}
       - {id: materiel, titre: Matériel et couteaux, fiches: []}
       - {id: organisation, titre: Organisation du poste, fiches: []}
       - {id: sciences, titre: Sciences appliquées, fiches: []}
+      - {id: nutrition, titre: Nutrition et équilibre alimentaire, fiches: []}
       - {id: anti-gaspi, titre: Anti-gaspi et valorisation, fiches: []}
       - {id: examen-cap, titre: L'examen du CAP, fiches: []}
 
@@ -33,6 +34,9 @@ parties:
     description: Taillages, cuissons, fonds, liaisons, sauces, farces, féculents.
     chapitres:
       - {id: taillages, titre: Taillages et découpes, fiches: []}
+      - {id: gestes-legumes, titre: Préparation des légumes et des fruits, fiches: []}
+      - {id: gestes-poissons, titre: Poissons et crustacés (habillage, filets), fiches: []}
+      - {id: gestes-viandes, titre: Viandes et volailles (parage, bridage, désossage), fiches: []}
       - {id: cuissons, titre: Les cuissons, fiches: []}
       - {id: feu, titre: Cuisine au feu, fiches: []}
       - {id: fonds, titre: Fonds, fumets et bouillons, fiches: []}
@@ -43,7 +47,8 @@ parties:
       - {id: sauces-monde, titre: Sauces du monde, fiches: []}
       - {id: farces-appareils, titre: Farces, appareils, pâtes à frire, panures, fiches: []}
       - {id: cuissons-oeufs, titre: Cuissons des œufs, fiches: []}
-      - {id: feculents, titre: Riz, pâtes, pommes de terre, céréales, fiches: []}
+      - {id: feculents, titre: Cuissons du riz, des pâtes et des pommes de terre, fiches: []}
+      - {id: pates-fraiches, titre: Pâtes fraîches et gnocchis, fiches: []}
 
   - id: produits
     numero: 3
@@ -60,7 +65,9 @@ parties:
       - {id: volailles, titre: Volailles et foie gras, fiches: []}
       - {id: boucherie, titre: Viandes de boucherie, fiches: []}
       - {id: abats-gibier, titre: Abats et gibier, fiches: []}
-      - {id: epicerie, titre: Épicerie, fiches: []}
+      - {id: epicerie, titre: Épicerie (farines, sucres, conserves), fiches: []}
+      - {id: huiles-vinaigres, titre: Huiles, vinaigres et condiments, fiches: []}
+      - {id: algues, titre: Algues et végétaux marins, fiches: []}
 
   - id: epices
     numero: 4
@@ -91,6 +98,8 @@ parties:
     chapitres:
       - {id: salaisons, titre: Salage, séchage, fumage, fiches: []}
       - {id: terrines, titre: Terrines, pâtés, rillettes, fiches: []}
+      - {id: pates-croute, titre: Pâtés en croûte et pièces de buffet, fiches: []}
+      - {id: saucisserie, titre: Saucisses, saucissons, boudins, fiches: []}
       - {id: conserves, titre: Conserves et confits, fiches: []}
 
   - id: fermentation
@@ -112,7 +121,10 @@ parties:
       - {id: chocolat-sucre, titre: Chocolat et sucre, fiches: []}
       - {id: glaces, titre: Glaces et sorbets, fiches: []}
       - {id: desserts, titre: Desserts, fiches: []}
-      - {id: pains, titre: Pains et brioche, fiches: []}
+      - {id: entremets, titre: Entremets, fiches: []}
+      - {id: petits-fours, titre: Petits fours et mignardises, fiches: []}
+      - {id: viennoiserie, titre: Viennoiseries et brioches, fiches: []}
+      - {id: pains, titre: Boulangerie et pains, fiches: []}
 
   - id: france
     numero: 9
@@ -120,9 +132,24 @@ parties:
     description: National ou région, puis style, puis saison.
     chapitres:
       - {id: france-garnitures, titre: Garnitures et appellations classiques, fiches: []}
+      - {id: france-national-traditionnel, titre: National — Traditionnel et terroir, fiches: []}
+      - {id: france-national-familial, titre: National — Familial et populaire, fiches: []}
       - {id: france-national-bourgeoise, titre: National — Cuisine bourgeoise, fiches: [blanquette-de-veau]}
       - {id: france-national-bistrot, titre: National — Bistrot et brasserie, fiches: []}
       - {id: france-national-gastronomique, titre: National — Gastronomique, fiches: []}
+      - {id: france-lyonnais, titre: Région — Lyonnais, fiches: []}
+      - {id: france-bourgogne, titre: Région — Bourgogne, fiches: []}
+      - {id: france-alsace-lorraine, titre: Région — Alsace et Lorraine, fiches: []}
+      - {id: france-nord, titre: Région — Nord et Picardie, fiches: []}
+      - {id: france-normandie, titre: Région — Normandie, fiches: []}
+      - {id: france-bretagne, titre: Région — Bretagne, fiches: []}
+      - {id: france-centre-berry, titre: Région — Centre et Berry, fiches: []}
+      - {id: france-sud-ouest, titre: Région — Sud-Ouest, fiches: []}
+      - {id: france-provence, titre: Région — Provence et Côte d'Azur, fiches: []}
+      - {id: france-auvergne, titre: Région — Auvergne et Limousin, fiches: []}
+      - {id: france-savoie, titre: Région — Savoie et Dauphiné, fiches: []}
+      - {id: france-corse, titre: Région — Corse, fiches: []}
+      - {id: france-outre-mer, titre: Région — Outre-mer, fiches: []}
 
   - id: monde
     numero: 10
@@ -142,6 +169,7 @@ parties:
       - {id: sous-vide, titre: Sous vide et basse température, fiches: []}
       - {id: texturants, titre: Texturants, fiches: []}
       - {id: dressage, titre: Dressage et création, fiches: []}
+      - {id: courants-modernes, titre: Courants modernes (bistronomie, naturalité), fiches: []}
       - {id: appareils, titre: Appareils modernes, fiches: []}
 
   - id: chefs
@@ -174,13 +202,14 @@ parties:
 
   - id: styles
     numero: 15
-    titre: Les styles de cuisine
+    titre: Courants transversaux
+    description: Ce qui traverse toutes les cuisines du monde.
     chapitres:
-      - {id: styles-traditionnels, titre: Traditionnels, fiches: []}
-      - {id: styles-gastronomiques, titre: Gastronomiques, fiches: []}
-      - {id: styles-modernes, titre: Modernes, fiches: []}
-      - {id: styles-populaires, titre: Populaires, fiches: []}
-      - {id: styles-transversaux, titre: Végétal, traiteur, santé, fiches: []}
+      - {id: vegetal, titre: Cuisine végétale, fiches: []}
+      - {id: fusion, titre: Cuisine fusion, fiches: []}
+      - {id: street-food, titre: Street food, fiches: []}
+      - {id: traiteur, titre: Traiteur et buffets, fiches: []}
+      - {id: sante, titre: Santé et diététique, fiches: []}
 
   - id: annexes
     numero: 16

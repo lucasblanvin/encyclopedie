@@ -42,7 +42,7 @@
     },
     {
      "id": "conservation",
-     "titre": "Conservation",
+     "titre": "Conservation (règles et températures)",
      "fiches": []
     },
     {
@@ -66,6 +66,11 @@
      "fiches": []
     },
     {
+     "id": "nutrition",
+     "titre": "Nutrition et équilibre alimentaire",
+     "fiches": []
+    },
+    {
      "id": "anti-gaspi",
      "titre": "Anti-gaspi et valorisation",
      "fiches": []
@@ -86,6 +91,21 @@
     {
      "id": "taillages",
      "titre": "Taillages et découpes",
+     "fiches": []
+    },
+    {
+     "id": "gestes-legumes",
+     "titre": "Préparation des légumes et des fruits",
+     "fiches": []
+    },
+    {
+     "id": "gestes-poissons",
+     "titre": "Poissons et crustacés (habillage",
+     "fiches": []
+    },
+    {
+     "id": "gestes-viandes",
+     "titre": "Viandes et volailles (parage",
      "fiches": []
     },
     {
@@ -151,7 +171,12 @@
     },
     {
      "id": "feculents",
-     "titre": "Riz",
+     "titre": "Cuissons du riz",
+     "fiches": []
+    },
+    {
+     "id": "pates-fraiches",
+     "titre": "Pâtes fraîches et gnocchis",
      "fiches": []
     }
    ]
@@ -225,7 +250,17 @@
     },
     {
      "id": "epicerie",
-     "titre": "Épicerie",
+     "titre": "Épicerie (farines",
+     "fiches": []
+    },
+    {
+     "id": "huiles-vinaigres",
+     "titre": "Huiles",
+     "fiches": []
+    },
+    {
+     "id": "algues",
+     "titre": "Algues et végétaux marins",
      "fiches": []
     }
    ]
@@ -333,6 +368,16 @@
      "fiches": []
     },
     {
+     "id": "pates-croute",
+     "titre": "Pâtés en croûte et pièces de buffet",
+     "fiches": []
+    },
+    {
+     "id": "saucisserie",
+     "titre": "Saucisses",
+     "fiches": []
+    },
+    {
      "id": "conserves",
      "titre": "Conserves et confits",
      "fiches": []
@@ -402,8 +447,23 @@
      "fiches": []
     },
     {
+     "id": "entremets",
+     "titre": "Entremets",
+     "fiches": []
+    },
+    {
+     "id": "petits-fours",
+     "titre": "Petits fours et mignardises",
+     "fiches": []
+    },
+    {
+     "id": "viennoiserie",
+     "titre": "Viennoiseries et brioches",
+     "fiches": []
+    },
+    {
      "id": "pains",
-     "titre": "Pains et brioche",
+     "titre": "Boulangerie et pains",
      "fiches": []
     }
    ]
@@ -417,6 +477,16 @@
     {
      "id": "france-garnitures",
      "titre": "Garnitures et appellations classiques",
+     "fiches": []
+    },
+    {
+     "id": "france-national-traditionnel",
+     "titre": "National — Traditionnel et terroir",
+     "fiches": []
+    },
+    {
+     "id": "france-national-familial",
+     "titre": "National — Familial et populaire",
      "fiches": []
     },
     {
@@ -443,6 +513,71 @@
     {
      "id": "france-national-gastronomique",
      "titre": "National — Gastronomique",
+     "fiches": []
+    },
+    {
+     "id": "france-lyonnais",
+     "titre": "Région — Lyonnais",
+     "fiches": []
+    },
+    {
+     "id": "france-bourgogne",
+     "titre": "Région — Bourgogne",
+     "fiches": []
+    },
+    {
+     "id": "france-alsace-lorraine",
+     "titre": "Région — Alsace et Lorraine",
+     "fiches": []
+    },
+    {
+     "id": "france-nord",
+     "titre": "Région — Nord et Picardie",
+     "fiches": []
+    },
+    {
+     "id": "france-normandie",
+     "titre": "Région — Normandie",
+     "fiches": []
+    },
+    {
+     "id": "france-bretagne",
+     "titre": "Région — Bretagne",
+     "fiches": []
+    },
+    {
+     "id": "france-centre-berry",
+     "titre": "Région — Centre et Berry",
+     "fiches": []
+    },
+    {
+     "id": "france-sud-ouest",
+     "titre": "Région — Sud-Ouest",
+     "fiches": []
+    },
+    {
+     "id": "france-provence",
+     "titre": "Région — Provence et Côte d'Azur",
+     "fiches": []
+    },
+    {
+     "id": "france-auvergne",
+     "titre": "Région — Auvergne et Limousin",
+     "fiches": []
+    },
+    {
+     "id": "france-savoie",
+     "titre": "Région — Savoie et Dauphiné",
+     "fiches": []
+    },
+    {
+     "id": "france-corse",
+     "titre": "Région — Corse",
+     "fiches": []
+    },
+    {
+     "id": "france-outre-mer",
+     "titre": "Région — Outre-mer",
      "fiches": []
     }
    ]
@@ -510,6 +645,11 @@
     {
      "id": "dressage",
      "titre": "Dressage et création",
+     "fiches": []
+    },
+    {
+     "id": "courants-modernes",
+     "titre": "Courants modernes (bistronomie",
      "fiches": []
     },
     {
@@ -619,31 +759,32 @@
   {
    "id": "styles",
    "numero": 15,
-   "titre": "Les styles de cuisine",
+   "titre": "Courants transversaux",
+   "description": "Ce qui traverse toutes les cuisines du monde.",
    "chapitres": [
     {
-     "id": "styles-traditionnels",
-     "titre": "Traditionnels",
+     "id": "vegetal",
+     "titre": "Cuisine végétale",
      "fiches": []
     },
     {
-     "id": "styles-gastronomiques",
-     "titre": "Gastronomiques",
+     "id": "fusion",
+     "titre": "Cuisine fusion",
      "fiches": []
     },
     {
-     "id": "styles-modernes",
-     "titre": "Modernes",
+     "id": "street-food",
+     "titre": "Street food",
      "fiches": []
     },
     {
-     "id": "styles-populaires",
-     "titre": "Populaires",
+     "id": "traiteur",
+     "titre": "Traiteur et buffets",
      "fiches": []
     },
     {
-     "id": "styles-transversaux",
-     "titre": "Végétal",
+     "id": "sante",
+     "titre": "Santé et diététique",
      "fiches": []
     }
    ]
