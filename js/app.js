@@ -669,6 +669,9 @@
           <div class="actions"><button class="btn btn-plein" id="copier-sig">Copier pour Claude</button><button class="btn btn-discret" id="vider-sig">Tout effacer</button></div>`
           : `<p class="discret">Aucun. Le bouton « Signaler une erreur » d'une fiche les ajoute ici.</p>`}</section>
       <section class="bloc"><h3 class="bloc-titre">Nouveautés</h3>${nouveautesHTML(ver)}</section>
+      <section class="bloc"><h3 class="bloc-titre">Mise à jour</h3>
+        <div class="actions"><button class="btn btn-plein" id="maj">Chercher une mise à jour</button></div>
+        <p class="discret">À utiliser si l'appli ne propose pas d'elle-même la nouvelle version.</p></section>
       <section class="bloc"><h3 class="bloc-titre">À propos</h3>
         <p class="discret">L'Encyclopédie · ${ver.fiches || 0} fiches · version ${ver.version || "—"}<br>Fonctionne hors ligne une fois ouverte avec internet.</p></section>`;
 
@@ -681,6 +684,17 @@
     $("#taille").onchange = sauver;
     $("#couverts").onchange = (e) => { const v = parseInt(e.target.value, 10); r.couverts = v > 0 ? v : null; sauver(); };
     $("#exporter").onclick = exporter;
+    $("#maj").onclick = async () => {
+      const reg = ENC.majReg;
+      if (!reg) { location.reload(); return; }
+      toast("Recherche en cours…");
+      try { await reg.update(); } catch (e) {}
+      setTimeout(() => {
+        if (reg.waiting) reg.waiting.postMessage("activer");
+        else if (reg.installing) toast("Téléchargement de la mise à jour… réessaie dans quelques secondes");
+        else toast("Tu as déjà la dernière version");
+      }, 1500);
+    };
     $("#importer").onchange = importer;
     const cs = $("#copier-sig");
     if (cs) cs.onclick = async () => {
@@ -733,11 +747,17 @@
   }
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("sw.js").then((reg) => {
+      ENC.majReg = reg;
+      // Une mise à jour déjà téléchargée attend : la proposer tout de suite.
+      const proposer = (sw) => toast("Mise à jour du manuel disponible", { label: "Mettre à jour", fn: () => sw.postMessage("activer") });
+      if (reg.waiting && navigator.serviceWorker.controller) proposer(reg.waiting);
+      reg.update().catch(() => {});
+      document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") reg.update().catch(() => {}); });
       reg.addEventListener("updatefound", () => {
         const nouveau = reg.installing;
         nouveau.addEventListener("statechange", () => {
           if (nouveau.state === "installed" && navigator.serviceWorker.controller) {
-            toast("Mise à jour du manuel disponible", { label: "Mettre à jour", fn: () => nouveau.postMessage("activer") });
+            proposer(nouveau);
           }
         });
       });
