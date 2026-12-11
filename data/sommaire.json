@@ -713,12 +713,134 @@
     {
      "id": "fonds",
      "titre": "Fonds, fumets et bouillons",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "fond-blanc-veau",
+       "titre": "Fond blanc de veau",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le fond clair et gélatineux qui mouille les blanquettes, veloutés et sauces blanches. Recette fidèle d'Escoffier, avec la version CAP en 3 à 4 heures.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "fond-blanc-volaille",
+       "titre": "Fond blanc de volaille",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le fond de base le plus utilisé au CAP, à partir de carcasses de volaille ; rapide, clair, pour les veloutés, les riz et les volailles pochées.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "fond-brun-veau",
+       "titre": "Fond brun de veau",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Os pincés au four, garniture colorée, tomate, longue cuisson ; la base des sauces brunes, des jus et des braisés.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "fumet-poisson",
+       "titre": "Fumet de poisson",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Arêtes de poissons blancs, oignon, persil, vin blanc et citron, 20 minutes de cuisson. Recette fidèle d'Escoffier, avec la méthode CAP (arêtes suées).",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "court-bouillon-nage",
+       "titre": "Court-bouillons et nage",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les liquides aromatiques pour pocher poissons et crustacés ; les trois court-bouillons d'Escoffier, le court-bouillon blanc au lait et la nage.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "bouillon-legumes",
+       "titre": "Bouillon de légumes",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le fond végétal de base, en 45 minutes ; pour les risottos, potages, cuissons de légumes et toutes les adaptations végétariennes.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "glace-demi-glace",
+       "titre": "Glaces et demi-glace",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Réduire un fond jusqu'à la glace de viande, de volaille ou de poisson ; la demi-glace d'Escoffier et celle d'aujourd'hui.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "jus-de-veau",
+       "titre": "Jus de veau corsé et jus lié",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Parures de veau rissolées, déglacées, mouillées au fond brun et réduites ; le jus court et brillant de la cuisine d'aujourd'hui, et le jus lié d'Escoffier.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "liaisons",
      "titre": "Liaisons",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "roux",
+       "titre": "Les roux (blanc, blond, brun)",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Beurre et farine à poids égal, cuits plus ou moins ; les trois roux, les proportions par litre, la règle du chaud sur froid.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "liaisons-amidon",
+       "titre": "Lier à l'amidon (beurre manié, fécule, purée)",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Beurre manié, fécule, maïzena, crème de riz, arrow-root, purée de légumes ; comment et quand les utiliser, quelles quantités.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "liaisons-proteines",
+       "titre": "Lier aux protéines (jaunes, crème, sang, corail)",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Lier une sauce aux jaunes d'œufs et à la crème, au sang, au corail ; tempérer, ne pas bouillir, les températures à respecter.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "monter-au-beurre-reduire",
+       "titre": "Réduire, monter au beurre, lier à la crème",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Lier par réduction, monter une sauce au beurre froid, lier à la crème ; les gestes des sauces modernes et du beurre blanc.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "sauces-meres",

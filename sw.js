@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "916d1ec198";
+const VERSION = "0517fecf86";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -28,17 +28,28 @@ const FICHIERS = [
  "data/fiches/affuter-couteaux.json",
  "data/fiches/auguste-escoffier.json",
  "data/fiches/blanquette-de-veau.json",
+ "data/fiches/bouillon-legumes.json",
  "data/fiches/ciseler-hacher-emincer.json",
  "data/fiches/congelation-decongelation.json",
+ "data/fiches/court-bouillon-nage.json",
  "data/fiches/dangers-alimentaires.json",
  "data/fiches/dates-etiquetage.json",
  "data/fiches/examen-cap-cuisine.json",
  "data/fiches/fiche-technique-economat.json",
+ "data/fiches/fond-blanc-veau.json",
+ "data/fiches/fond-blanc-volaille.json",
+ "data/fiches/fond-brun-veau.json",
+ "data/fiches/fumet-poisson.json",
+ "data/fiches/glace-demi-glace.json",
  "data/fiches/haccp.json",
  "data/fiches/hygiene-personnel.json",
  "data/fiches/japon.json",
+ "data/fiches/jus-de-veau.json",
+ "data/fiches/liaisons-amidon.json",
  "data/fiches/liaisons-froide-chaude.json",
+ "data/fiches/liaisons-proteines.json",
  "data/fiches/marche-en-avant.json",
+ "data/fiches/monter-au-beurre-reduire.json",
  "data/fiches/nettoyage-desinfection.json",
  "data/fiches/nutrition-bases.json",
  "data/fiches/oeuf.json",
@@ -48,6 +59,7 @@ const FICHIERS = [
  "data/fiches/quatorze-allergenes.json",
  "data/fiches/reception-tracabilite.json",
  "data/fiches/reglementation-hygiene.json",
+ "data/fiches/roux.json",
  "data/fiches/safran.json",
  "data/fiches/sauce-hollandaise.json",
  "data/fiches/securite-cuisine.json",
