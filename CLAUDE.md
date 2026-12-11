@@ -32,8 +32,23 @@ de 220 questions, suivi) et « Manuel de cuisine — Charte » (règles d'écrit
 
 Règles de la charte : infinitif, ton de livre de référence, vocabulaire pro, poids bruts, rendement adapté
 à la recette + grammage par personne, températures systématiques, encadré Hygiène si risque,
-adaptations (végétarien, sans gluten ou lactose, halal), sources si vérifié en ligne, recettes de chefs
-« fidèle » ou « dans l'esprit de », jamais recopiées. Chaque fiche est vérifiée deux fois avant publication.
+adaptations (végétarien, sans gluten ou lactose, halal). Chaque fiche est vérifiée deux fois avant publication.
+
+Recettes et sources (demande de Lucas, 11/12/2026) :
+- Priorité aux recettes des grands chefs et aux recettes qui n'appartiennent à personne (classiques, traditionnelles).
+- Recette d'un vrai chef : c'est SA recette, fidèle (ingrédients, proportions, gestes, temps et températures),
+  vérifiée en ligne ou dans ses livres, avec la source précise (livre, année, page ; site officiel ; émission).
+  Le texte est réécrit avec nos mots, jamais copié mot pour mot. Mention « Recette fidèle de … ».
+  Si on ne trouve pas de source fiable : le dire, et proposer « dans l'esprit de … » clairement signalé.
+- Bonnes sources seulement : livres des chefs, sites officiels, Escoffier, Larousse gastronomique, écoles
+  (Ferrandi, Institut Paul Bocuse), référentiel du CAP, presse culinaire sérieuse. Pas de blogs anonymes.
+- Toute fiche recette porte une section Sources, même pour un classique.
+
+Fiches informatives (pays, produit, épice, chef, technique) : développées comme un vrai livre de référence,
+jamais en quelques lignes. Une fiche pays contient au minimum : philosophie et histoire, produits clés,
+garde-manger de base, ustensiles, techniques propres, plats incontournables (avec liens), repas et service,
+saisons, conseils pratiques pour bien réussir, erreurs à éviter, vocabulaire, où trouver les produits en France,
+pour aller plus loin.
 
 ## Publier
 
