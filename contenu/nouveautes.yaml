@@ -1,5 +1,16 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-11
+  titre: Le carnet refait
+  details:
+    - "6 types d'entrées avec leur modèle : essai, création, recette perso, note de cours, révision, idée"
+    - "Une page de lecture claire, et un bouton Modifier ; tout s'enregistre tout seul pendant que tu écris"
+    - "Ingrédients en liste (avec « Ajouter aux courses »), étapes, résultat, à améliorer, dressage, accords"
+    - "Journal de suivi : poids, température, humidité, courbe de perte avec objectif, date de prochaine vérification"
+    - "Révisions : questions et réponses à découvrir en touchant la question"
+    - "Recherche, filtres par type et par statut (en cours, réussi, raté, à refaire), tri, entrées épinglées"
+    - "Dupliquer une entrée pour l'essai suivant ; « Copier pour Claude » pour en faire une fiche"
+    - "Tes anciennes entrées sont conservées"
+- date: 2026-12-11
   titre: Tes propres photos
   details:
     - "Sur chaque fiche : section « Mes photos » pour ajouter tes photos (appareil photo ou galerie), plusieurs à la fois"

@@ -523,3 +523,90 @@ dialog.visionneuse .champ { width: 100%; margin: 12px 0; }
 .fiche .hero.avec-photo :is(.hero-illu, .hero-num, .legende) { display: none; }
 .fiche .hero.avec-photo::before { display: none; }
 [data-style="carnet"] .carte-carnet img { object-fit: cover; }
+
+/* ═════════ Carnet ═════════ */
+.cn-outils { display: flex; gap: 8px; margin: 16px 0 8px; }
+.cn-cherche { flex: 1; display: flex; align-items: center; gap: 8px; padding: 0 12px; border-radius: 12px; background: var(--surface); border: var(--filet); }
+.cn-cherche svg { width: 18px; height: 18px; flex: none; color: var(--ink2); }
+.cn-cherche input { flex: 1; min-width: 0; height: 44px; border: 0; background: none; color: var(--ink); font: inherit; outline: none; }
+.cn-outils select { width: auto; }
+#cn-statuts:empty { display: none; }
+.chip-btn small { opacity: .65; margin-left: 2px; }
+.carte-carnet { position: relative; }
+.carte-carnet.epingle::after { content: ""; position: absolute; top: 8px; right: 8px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px var(--surface); }
+.cc-haut { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.cc-type { font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+.cc-statut { display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: .7rem; font-weight: 600; background: var(--surface2); color: var(--ink2); }
+.cc-statut.s-encours { background: #e9dfb8; color: #6b5310; }
+.cc-statut.s-reussi { background: #cfe4cf; color: #2f5b34; }
+.cc-statut.s-rate { background: #f1c9c3; color: #8a2c22; }
+.cc-statut.s-refaire { background: #d6dff0; color: #2f4670; }
+.cc-perte { display: block; height: 5px; border-radius: 3px; background: var(--surface2); overflow: hidden; margin-top: 4px; }
+.cc-perte i { display: block; height: 100%; background: var(--accent); }
+.cc-rappel { display: inline-block; margin-top: 4px; font-size: .75rem; font-weight: 600; color: var(--accent); }
+.cc-sans-photo { color: var(--ink2); }
+.cc-sans-photo.cc-cours, .cn-pastille.cc-cours { background: #dfe7ee; }
+.cc-sans-photo.cc-revision, .cn-pastille.cc-revision { background: #e9e0f0; }
+.cc-sans-photo.cc-creation, .cn-pastille.cc-creation { background: #f3e0d6; }
+.cc-sans-photo.cc-recette, .cn-pastille.cc-recette { background: #e6ead6; }
+.cc-sans-photo.cc-idee, .cn-pastille.cc-idee { background: #f6ecc4; }
+.cc-sans-photo.cc-essai, .cn-pastille.cc-essai { background: #efe4d2; }
+[data-mode="sombre"] .cc-sans-photo { filter: brightness(.35) saturate(.7); }
+dialog.feuille [data-nv] { gap: 14px; }
+dialog.feuille [data-nv] b { display: block; font-weight: 500; }
+dialog.feuille [data-nv] small { display: block; font-size: .82rem; color: var(--ink2); line-height: 1.3; }
+.cn-pastille { flex: none; width: 36px; height: 36px; border-radius: 10px; }
+/* Lecture */
+.cn-page { display: flex; flex-direction: column; gap: 8px; }
+.cn-photos-lecture { display: flex; gap: 8px; overflow-x: auto; margin: 0 -18px; padding: 0 18px; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.cn-photos-lecture img { flex: 0 0 86%; max-width: 520px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; scroll-snap-align: start; cursor: zoom-in; }
+.cn-entete { margin-top: 8px; }
+.cn-entete .grand-titre { margin: 4px 0 8px; }
+.cn-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.cn-rappel { margin: 8px 0 0; font-size: .9rem; color: var(--ink2); }
+.cn-rappel.du { color: var(--accent); font-weight: 600; }
+.cn-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 8px; }
+.cn-sec { padding: 16px 0; border-top: var(--filet); }
+.cn-sec h3 { margin: 0 0 8px; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-family: var(--f-texte); font-weight: 600; }
+.cn-sec p { margin: 0; }
+.cn-ingr { list-style: none; margin: 0; padding: 0; }
+.cn-ingr li { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px dotted var(--ligne); }
+.cn-ingr b { font-weight: 500; white-space: nowrap; }
+.cn-etapes { margin: 0; padding-left: 1.4em; }
+.cn-etapes li { padding: 6px 0; }
+.cn-points { margin: 0; padding-left: 1.2em; }
+.cn-points li { padding: 3px 0; }
+.cn-qr { display: flex; flex-direction: column; gap: 8px; }
+.qr { border-radius: 12px; background: var(--surface); box-shadow: var(--ombre); }
+.qr summary { display: flex; gap: 10px; align-items: baseline; padding: 12px 14px; cursor: pointer; list-style: none; font-weight: 500; }
+.qr summary::-webkit-details-marker { display: none; }
+.qr-n { flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--accent); color: var(--sur-accent); font-size: .78rem; }
+.qr p { margin: 0; padding: 0 14px 14px 48px; color: var(--ink2); }
+.qr[open] summary { color: var(--accent); }
+.cn-graphe { width: 100%; height: auto; margin-bottom: 8px; }
+.cn-graphe polyline { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linejoin: round; }
+.cn-graphe circle { fill: var(--surface); stroke: var(--accent); stroke-width: 2; }
+.cn-graphe .cible { stroke: var(--accent2); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.cn-graphe text { font-size: 10px; fill: var(--ink2); }
+/* Modification */
+.cn-types { flex-wrap: wrap; }
+.cn-types button { flex: 1 1 30%; }
+.cn-ingr-ed { display: flex; flex-direction: column; gap: 6px; margin-bottom: 8px; }
+.cn-ingr-ligne { display: grid; grid-template-columns: 4.2em 4.2em 1fr auto; gap: 6px; align-items: center; }
+.cn-ingr-ligne .champ { min-width: 0; }
+.cn-qr-ed { display: flex; flex-direction: column; gap: 6px; padding: 10px; margin-bottom: 8px; border-radius: 12px; background: var(--surface2); }
+.cn-qr-ed .btn-texte { align-self: flex-end; }
+.cn-obj { display: flex; flex-direction: column; gap: 4px; margin-bottom: 8px; font-size: .9rem; }
+.cn-releves { list-style: none; margin: 0 0 8px; padding: 0; }
+.cn-releves li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; padding: 6px 0; border-bottom: 1px dotted var(--ligne); font-size: .92rem; }
+.cn-releves .btn-texte { margin-left: auto; }
+.cn-auto { margin: 8px 0 0; text-align: center; font-size: .85rem; }
+/* En-tête du carnet compact, quel que soit le style */
+.partie-tete.carnet-tete { min-height: 0; padding: 8px 0 0; margin: 0; border: 0; outline: 0; background: none; box-shadow: none; text-align: left; transform: none; }
+.partie-tete.carnet-tete::before, .partie-tete.carnet-tete::after { display: none; }
+.carnet-tete .grand-titre { font-size: calc(2rem * var(--titre-taille)); margin: 2px 0 4px; }
+.carnet-tete p { margin: 0; }
+.cn-outils select { flex: none; max-width: 38%; }
+.cn-journal { font-size: .88rem; }
+.cn-journal td, .cn-journal th { padding: 8px 6px; vertical-align: top; }
+.cn-journal td:nth-child(-n+3) { white-space: nowrap; }
