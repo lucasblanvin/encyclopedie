@@ -7,7 +7,7 @@
   // ───────────── Stockage local (tout reste dans le téléphone) ─────────────
   const CLE = "encyclopedie.v1";
   const DEFAUT = {
-    reglages: { style: "livre", ambiance: "livre", mode: "auto", taille: 100, niveau: "chef", couverts: null, animations: true },
+    reglages: { style: "livre", mode: "auto", taille: 100, niveau: "chef", couverts: null, animations: true },
     favoris: [], historique: [], notes: {}, prix: {}, cases: {},
     signalements: [], minuteurs: [], versionVue: null, courses: [], menus: [],
   };
@@ -40,12 +40,6 @@
     astuce: "Astuce de chef", bp: "Palier BP", chef: "Palier Chef", temperatures: "Températures",
     adaptations: "Adaptations", sources: "Sources",
   };
-  const AMBIANCES = [
-    { id: "livre", nom: "Livre de chef" }, { id: "epure", nom: "Moderne épuré" },
-    { id: "sombre", nom: "Sombre pro" }, { id: "carnet", nom: "Carnet de cuisine" },
-    { id: "japon", nom: "Japonaise" }, { id: "bistrot", nom: "Bistrot" },
-    { id: "haute", nom: "Haute gastronomie" },
-  ];
   const META = {
     produit: [["famille", "Famille"]],
     epice: [["nom_botanique", "Nom botanique"], ["autres_noms", "Autres noms"], ["origine", "Origine"], ["famille_aromatique", "Famille aromatique"]],

@@ -87,7 +87,6 @@ main { padding: 18px 18px calc(96px + env(safe-area-inset-bottom)); outline: non
 /* ── Accueil ── */
 .accueil-tete { padding: 18px 0 6px; text-align: center; }
 .accueil-tete .grand-titre { font-size: calc(clamp(2rem, 10vw, 2.9rem) * var(--titre-taille)); margin-bottom: 18px; }
-[data-theme="haute"] .accueil-tete .grand-titre, [data-theme="sombre"] .accueil-tete .grand-titre { font-size: clamp(1.45rem, 7vw, 2.6rem); }
 .recherche-grande {
   display: flex; align-items: center; gap: 10px; padding: 0 14px; height: 52px;
   background: var(--surface); background-image: none; border: var(--filet); border-radius: calc(var(--rayon) + 14px);
@@ -293,9 +292,3 @@ dialog::backdrop { background: rgb(0 0 0 / .45); }
 [data-theme="carnet"] .carte-fiche, [data-theme="carnet"] .recherche-grande { background-image: var(--texture-surface); }
 [data-theme="carnet"] .carte-fiche { transform: rotate(-.25deg); }
 [data-theme="carnet"] .carte-fiche:nth-child(even) { transform: rotate(.3deg); }
-[data-theme="japon"] .fiche-tete .grand-titre::after { content: ""; display: block; width: 36px; height: 3px; background: var(--accent); margin-top: 12px; }
-[data-theme="haute"] .grand-titre, [data-theme="haute"] .bloc-titre { text-align: center; }
-[data-theme="haute"] .bloc-titre { justify-content: center; gap: 12px; border-bottom: 0; }
-[data-theme="haute"] .bloc-titre::before, [data-theme="haute"] .bloc-titre::after { content: ""; flex: 0 1 40px; height: 1px; background: var(--accent); align-self: center; }
-[data-theme="bistrot"][data-mode="clair"] .badge-Chef, [data-theme="bistrot"][data-mode="clair"] .sec-chef::after { background: var(--accent); color: #fff6ea; }
-[data-theme="sombre"] .s-num, [data-theme="haute"] .s-num { font-family: var(--f-titre); }
