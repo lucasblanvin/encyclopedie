@@ -1,6 +1,15 @@
 {
- "version": "c5c74f754f",
+ "version": "e08ce31d57",
  "nouveautes": [
+  {
+   "date": "2026-12-11",
+   "titre": "Viandes, volailles, farces (10 fiches)",
+   "details": [
+    "Les viandes de boucherie (catégories, morceaux, maturation, affichage obligatoire de l'origine), les volailles (Label Rouge, Bresse), les abats, le gibier",
+    "Habiller, brider et découper une volaille ; parer, dénerver et détailler ; ficeler, barder, larder ; désosser",
+    "Les farces (mousseline, duxelles…) et les marinades et saumures"
+   ]
+  },
   {
    "date": "2026-12-11",
    "titre": "Poissons, coquillages et crustacés (8 fiches)",
@@ -239,5 +248,5 @@
    ]
   }
  ],
- "fiches": 74
+ "fiches": 84
 }

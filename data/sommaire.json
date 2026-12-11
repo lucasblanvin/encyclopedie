@@ -435,17 +435,61 @@
     {
      "id": "volailles",
      "titre": "Volailles et foie gras",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "les-volailles",
+       "titre": "Les volailles",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Poulet, poularde, chapon, coquelet, pintade, canard, pigeon, dinde, oie, caille ; modes d'élevage, Label Rouge, bio, AOP Bresse ; choisir, conserver, hygiène.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "boucherie",
      "titre": "Viandes de boucherie",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "viandes-boucherie",
+       "titre": "Les viandes de boucherie",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Bœuf, veau, agneau, porc ; les catégories et les morceaux selon la cuisson, la qualité, la maturation, l'étiquetage et l'affichage obligatoire de l'origine en restaurant.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "abats-gibier",
      "titre": "Abats et gibier",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "abats",
+       "titre": "Les abats",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Abats blancs et rouges ; préparer ris de veau, rognons, foie, cœur, langue, tête de veau ; dégorger, blanchir, parer ; règles d'hygiène.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "le-gibier",
+       "titre": "Le gibier",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Gibier à poil et à plume, saisons, gibier sauvage ou d'élevage, faisandage, marinade, cuissons, sauces et garnitures classiques, hygiène et traçabilité.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      }
+     ]
     },
     {
      "id": "oeufs-laitiers",
@@ -712,7 +756,48 @@
     {
      "id": "gestes-viandes",
      "titre": "Viandes et volailles (parage, bridage, désossage)",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "habiller-decouper-volaille",
+       "titre": "Habiller, brider et découper une volaille",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Flamber, vider, brider ; découper une volaille à cru en 4 ou en 8, lever les suprêmes, préparer en crapaudine ; découper une volaille cuite.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "parer-detailler-viandes",
+       "titre": "Parer, dénerver et détailler les viandes",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Parer et dénerver un filet, habiller et manchonner un carré, détailler tournedos, escalopes, noisettes, médaillons, morceaux de ragoût ; grammages.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "ficeler-barder-larder",
+       "titre": "Ficeler, barder, larder, piquer",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Ficeler un rôti au nœud de boucher, barder de lard, larder et piquer une pièce ; pourquoi et quand.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "desosser",
+       "titre": "Désosser (épaule, gigot, cuisse de volaille)",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Désosser une épaule d'agneau, raccourcir et parer un gigot, désosser une cuisse de volaille pour la farcir (ballottine) ; outils et gestes.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -1223,7 +1308,28 @@
     {
      "id": "farces-appareils",
      "titre": "Farces, appareils, pâtes à frire, panures",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "farces",
+       "titre": "Les farces",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Farce fine (mousseline) de volaille ou de poisson, farce à gratin, chair à saucisse, farce à légumes, duxelles ; proportions, émulsion au froid, test de pochage, hygiène.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "marinades",
+       "titre": "Les marinades et les saumures",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Marinade crue, cuite, instantanée ; ce qu'elles font vraiment, durées, saumures et salages ; hygiène au froid.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },

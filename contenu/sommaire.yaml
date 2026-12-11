@@ -75,9 +75,9 @@ livres:
         chapitres:
           - {id: poissons, titre: "Poissons", fiches: [les-poissons]}
           - {id: crustaces, titre: "Crustacés, coquillages, céphalopodes", fiches: []}
-          - {id: volailles, titre: "Volailles et foie gras", fiches: []}
-          - {id: boucherie, titre: "Viandes de boucherie", fiches: []}
-          - {id: abats-gibier, titre: "Abats et gibier", fiches: []}
+          - {id: volailles, titre: "Volailles et foie gras", fiches: [les-volailles]}
+          - {id: boucherie, titre: "Viandes de boucherie", fiches: [viandes-boucherie]}
+          - {id: abats-gibier, titre: "Abats et gibier", fiches: [abats, le-gibier]}
           - {id: oeufs-laitiers, titre: "Œufs et produits laitiers", fiches: [oeuf]}
       - id: epices
         icone: epices
@@ -122,7 +122,7 @@ livres:
           - {id: taillages, titre: "Taillages et découpes", fiches: [taillages-legumes, ciseler-hacher-emincer, tourner-legumes]}
           - {id: gestes-legumes, titre: "Préparation des légumes et des fruits", fiches: [preparer-legumes-fruits]}
           - {id: gestes-poissons, titre: "Poissons et crustacés (habillage, filets)", fiches: [habiller-poissons, lever-filets, preparer-coquillages, preparer-crustaces, preparer-cephalopodes]}
-          - {id: gestes-viandes, titre: "Viandes et volailles (parage, bridage, désossage)", fiches: []}
+          - {id: gestes-viandes, titre: "Viandes et volailles (parage, bridage, désossage)", fiches: [habiller-decouper-volaille, parer-detailler-viandes, ficeler-barder-larder, desosser]}
       - id: cuissons
         icone: france
         titre: "Les cuissons"
@@ -151,7 +151,7 @@ livres:
         titre: "Farces et appareils"
         description: "Farces, appareils, pâtes à frire, panures."
         chapitres:
-          - {id: farces-appareils, titre: "Farces, appareils, pâtes à frire, panures", fiches: []}
+          - {id: farces-appareils, titre: "Farces, appareils, pâtes à frire, panures", fiches: [farces, marinades]}
 
   - id: les-savoir-faire
     numero: 4
