@@ -176,20 +176,10 @@ blockquote.citation cite { display: block; margin-top: 6px; font-style: normal; 
 }
 [data-style="carnet"] .pt-num { display: block; position: absolute; top: -24px; left: 30px; font: 1.1rem/28px var(--f-main); color: #fff; }
 
-/* ═════════ Fold déplié : double page ═════════ */
+/* ═════════ Fold déplié : page plus large, une seule colonne ═════════ */
 @media (min-width: 760px) {
-  .ecran:not(.deux) { max-width: 1180px; }
-  .ecran:not(.deux) .fiche { column-count: 2; column-gap: 56px; column-rule: var(--filet); }
-  .ecran:not(.deux) .fiche > :is(.fiche-tete, .meta, .intro, .recette, .notes, .folio, .cul-de-lampe) { column-span: all; }
-  .ecran:not(.deux) .fiche > .sec { break-inside: avoid; margin-top: 0; }
+  .ecran:not(.deux) { max-width: 900px; }
   .ecran:not(.deux) .rec-colonnes { grid-template-columns: minmax(260px, 1fr) 1.6fr; }
   .ecran:not(.deux) .accueil-tete ~ .bloc .grille-fiches { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  [data-style="livre"] .ecran:not(.deux) .sommaire { column-count: 2; column-gap: 56px; }
-  [data-style="livre"] .ecran:not(.deux) main { background: linear-gradient(90deg, transparent calc(50% - 26px), rgb(60 40 20 / .08) 50%, transparent calc(50% + 26px)); }
   [data-style="magazine"] .ecran:not(.deux) .sommaire { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  [data-style="carnet"] .ecran:not(.deux) main {
-    background: radial-gradient(circle at 50% 12px, var(--ink2) 0 3px, transparent 3.5px) 0 0 / 100% 28px repeat-y;
-  }
-  [data-style="carnet"] .ecran:not(.deux) .sommaire li { justify-content: flex-start; }
-  [data-style="carnet"] .ecran:not(.deux) .sommaire a { width: calc(40% + var(--i) * 1.2%); }
 }
