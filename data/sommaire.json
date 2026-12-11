@@ -100,12 +100,12 @@
     },
     {
      "id": "gestes-poissons",
-     "titre": "Poissons et crustacés (habillage",
+     "titre": "Poissons et crustacés (habillage, filets)",
      "fiches": []
     },
     {
      "id": "gestes-viandes",
-     "titre": "Viandes et volailles (parage",
+     "titre": "Viandes et volailles (parage, bridage, désossage)",
      "fiches": []
     },
     {
@@ -120,7 +120,7 @@
     },
     {
      "id": "fonds",
-     "titre": "Fonds",
+     "titre": "Fonds, fumets et bouillons",
      "fiches": []
     },
     {
@@ -161,7 +161,7 @@
     },
     {
      "id": "farces-appareils",
-     "titre": "Farces",
+     "titre": "Farces, appareils, pâtes à frire, panures",
      "fiches": []
     },
     {
@@ -171,7 +171,7 @@
     },
     {
      "id": "feculents",
-     "titre": "Cuissons du riz",
+     "titre": "Cuissons du riz, des pâtes et des pommes de terre",
      "fiches": []
     },
     {
@@ -204,7 +204,7 @@
     },
     {
      "id": "cereales",
-     "titre": "Céréales",
+     "titre": "Céréales, légumineuses, féculents",
      "fiches": []
     },
     {
@@ -230,7 +230,7 @@
     },
     {
      "id": "crustaces",
-     "titre": "Crustacés",
+     "titre": "Crustacés, coquillages, céphalopodes",
      "fiches": []
     },
     {
@@ -250,12 +250,12 @@
     },
     {
      "id": "epicerie",
-     "titre": "Épicerie (farines",
+     "titre": "Épicerie (farines, sucres, conserves)",
      "fiches": []
     },
     {
      "id": "huiles-vinaigres",
-     "titre": "Huiles",
+     "titre": "Huiles, vinaigres et condiments",
      "fiches": []
     },
     {
@@ -337,7 +337,7 @@
    "chapitres": [
     {
      "id": "fromages-bases",
-     "titre": "Fabrication",
+     "titre": "Fabrication, affinage, plateau",
      "fiches": []
     },
     {
@@ -359,12 +359,12 @@
    "chapitres": [
     {
      "id": "salaisons",
-     "titre": "Salage",
+     "titre": "Salage, séchage, fumage",
      "fiches": []
     },
     {
      "id": "terrines",
-     "titre": "Terrines",
+     "titre": "Terrines, pâtés, rillettes",
      "fiches": []
     },
     {
@@ -374,7 +374,7 @@
     },
     {
      "id": "saucisserie",
-     "titre": "Saucisses",
+     "titre": "Saucisses, saucissons, boudins",
      "fiches": []
     },
     {
@@ -649,7 +649,7 @@
     },
     {
      "id": "courants-modernes",
-     "titre": "Courants modernes (bistronomie",
+     "titre": "Courants modernes (bistronomie, naturalité)",
      "fiches": []
     },
     {
@@ -709,7 +709,7 @@
    "chapitres": [
     {
      "id": "gestion",
-     "titre": "Coûts",
+     "titre": "Coûts, stocks, carte",
      "fiches": []
     },
     {
@@ -751,7 +751,7 @@
     },
     {
      "id": "autres-boissons",
-     "titre": "Bières",
+     "titre": "Bières, spiritueux, thés, cafés, sans alcool",
      "fiches": []
     }
    ]
