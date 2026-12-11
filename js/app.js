@@ -905,7 +905,7 @@
         apparence: `${{ livre: "Livre illustré", magazine: "Magazine", carnet: "Carnet de chef" }[r.style]} · ${(PALETTES_UI.find((x) => x[0] === (r.palette || "douce")) || [])[1]} · ${{ auto: "comme le téléphone", clair: "clair", sombre: "sombre" }[r.mode]} · texte ${r.taille} %`,
         lecture: `${{ cap: "CAP", bp: "CAP + BP", chef: "Tout" }[r.niveau]} · ${r.couverts ? r.couverts + " couverts" : "couverts de la recette"}`,
         cuisine: [r.ecran !== false && "écran allumé", r.son !== false && "son", r.vibration !== false && "vibration"].filter(Boolean).join(" · ") || "tout coupé",
-        donnees: rappelSauvegarde ? (j === null ? "Jamais sauvegardé" : `Dernière sauvegarde il y a ${j} jours`) : `Sauvegardé il y a ${j} jour${j > 1 ? "s" : ""}`,
+        donnees: rappelSauvegarde ? (j === null ? "Jamais sauvegardé" : `Dernière sauvegarde il y a ${j} jours`) : (j === 0 ? "Sauvegardé aujourd'hui" : `Sauvegardé il y a ${j} jour${j > 1 ? "s" : ""}`),
         signalements: S.signalements.length ? S.signalements.length + " en attente" : "Aucun",
         appli: "Version " + (ver.version || "—"),
       };
@@ -958,7 +958,7 @@
       try { const e = await navigator.storage.estimate(); place = `${E2(e.usage)} utilisés sur ${E2(e.quota)} disponibles`; } catch (e) {}
       html = `
         <section class="bloc"><h3 class="bloc-titre">Sauvegarde</h3>
-          <p>${j === null ? "Tu n'as encore jamais sauvegardé." : `Dernière sauvegarde : il y a ${j} jour${j > 1 ? "s" : ""}.`}</p>
+          <p>${j === null ? "Tu n'as encore jamais sauvegardé." : (j === 0 ? "Dernière sauvegarde : aujourd'hui." : `Dernière sauvegarde : il y a ${j} jour${j > 1 ? "s" : ""}.`)}</p>
           <p class="discret">Favoris, notes, prix, réglages, photos et carnet restent dans le téléphone. Un fichier de sauvegarde permet de tout retrouver si tu changes de téléphone ou si Firefox efface ses données. Range-le dans un dossier (ou envoie-le-toi par mail).</p>
           <div class="actions"><button class="btn btn-plein" id="exporter">Sauvegarder maintenant</button>
           <label class="btn">Restaurer une sauvegarde<input type="file" accept="application/json,.json" id="importer" hidden></label></div></section>
