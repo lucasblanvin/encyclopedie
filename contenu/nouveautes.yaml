@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-11
+  titre: Couleurs au choix et nouvelle table des matières
+  details:
+    - "Réglages : 5 palettes de couleurs (tons doux, trois couleurs, noir et une couleur, tons nature, couleurs vives)"
+    - "Réglages : couleur du Livre illustré au choix (bordeaux, vert sapin, bleu encre ou noir, toujours avec l'or)"
+    - "Table des matières redessinée dans les 3 styles, avec une illustration et un aperçu des chapitres pour chaque partie"
+- date: 2026-12-11
   titre: Petite correction
   details:
     - "Carnet : les quantités des ingrédients ne collent plus au bord de la page"

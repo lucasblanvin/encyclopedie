@@ -1,6 +1,15 @@
 {
- "version": "6bac3baa94",
+ "version": "4c63d69187",
  "nouveautes": [
+  {
+   "date": "2026-12-11",
+   "titre": "Couleurs au choix et nouvelle table des matières",
+   "details": [
+    "Réglages : 5 palettes de couleurs (tons doux, trois couleurs, noir et une couleur, tons nature, couleurs vives)",
+    "Réglages : couleur du Livre illustré au choix (bordeaux, vert sapin, bleu encre ou noir, toujours avec l'or)",
+    "Table des matières redessinée dans les 3 styles, avec une illustration et un aperçu des chapitres pour chaque partie"
+   ]
+  },
   {
    "date": "2026-12-11",
    "titre": "Petite correction",

@@ -78,6 +78,14 @@
   const COULEURS = ["#7a6a58", "#c9603f", "#23395b", "#6e8b6b", "#d9a441", "#c7a24a", "#a8321f", "#5b7a99",
     "#d0748c", "#7b2d26", "#2e6e8e", "#6b4a7a", "#3c5a4b", "#8c6f34", "#7a3d5c", "#e04a2b", "#4a4038"];
 
+  // Palettes au choix dans les réglages (couleurs des parties)
+  const PALETTES = {
+    douce: ["#8a7d6c", "#b8714f", "#5f7385", "#7f9473", "#c49a52", "#a9875c", "#9b5a4c", "#6f8a87", "#b07a86", "#8a4f45", "#4f7186", "#7d6588", "#5a6e5a", "#8f7a4f", "#86607a", "#c07a5a", "#6b6058"],
+    trio: ["#2f4a3a", "#b0643f", "#b8955a"],
+    sobre: ["#2b2724"],
+    nature: ["#6b7a3a", "#c98f2a", "#8c2f4b", "#7a4a2b", "#a4552e", "#3f5a3a", "#9a7b3c", "#5b3a4a"],
+    vives: COULEURS,
+  };
   window.ILLU = {
     partie: (id) => svg("0 0 24 24", PARTIES[id] || PARTIES.annexes),
     type: (t) => svg("0 0 120 90", TYPES[t] || TYPES.recette),
@@ -86,6 +94,6 @@
     ornement: () => ornement,
     gravure: () => gravureAccueil,
     romain,
-    couleur: (n) => COULEURS[(n || 0) % COULEURS.length],
+    couleur: (n) => { const l = PALETTES[document.documentElement.dataset.palette] || PALETTES.douce; return l[(n || 0) % l.length]; },
   };
 })();

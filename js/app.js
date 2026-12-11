@@ -189,6 +189,8 @@
   });
 
   // ───────────── Apparence ─────────────
+  const PALETTES_UI = [["douce", "Tons doux"], ["trio", "Trois couleurs"], ["sobre", "Noir et une couleur"], ["nature", "Tons nature"], ["vives", "Couleurs vives"]];
+  const TEINTES_UI = [["bordeaux", "Bordeaux et or", "#7b2d26", "#9b7438"], ["sapin", "Vert sapin et or", "#2f4f3e", "#a8863f"], ["encre", "Bleu encre et or", "#23395b", "#a8863f"], ["noir", "Noir et or", "#222", "#a8863f"]];
   function appliquerApparence() {
     const r = S.reglages;
     const h = document.documentElement;
@@ -197,6 +199,8 @@
     h.dataset.anim = r.animations ? "oui" : "non";
     h.dataset.mode = r.mode === "auto" ? (matchMedia("(prefers-color-scheme: dark)").matches ? "sombre" : "clair") : r.mode;
     h.dataset.niveau = r.niveau;
+    h.dataset.palette = r.palette || "douce";
+    h.dataset.teinte = r.teinte || "bordeaux";
     h.style.fontSize = r.taille + "%";
     const couleur = getComputedStyle(h).getPropertyValue("--barre").trim();
     if (couleur) $('meta[name="theme-color"]').setAttribute("content", couleur);
@@ -327,7 +331,7 @@
           return `<li style="--c:${ILLU.couleur(p.numero)};--i:${i}"><a href="#/partie/${p.id}">
             <span class="s-icone">${ILLU.partie(p.id)}</span>
             <span class="s-num">${ILLU.romain(p.numero)}</span>
-            <span class="s-titre">${esc(p.titre)}</span><span class="s-points" aria-hidden="true"></span>
+            <span class="s-texte"><span class="s-titre">${esc(p.titre)}</span><span class="s-apercu">${p.chapitres.slice(0, 3).map((c) => esc(c.titre)).join(" · ")}${p.chapitres.length > 3 ? " …" : ""}</span></span><span class="s-points" aria-hidden="true"></span>
             <span class="s-nb">${n ? n + (n > 1 ? " fiches" : " fiche") : p.chapitres.length + " ch."}</span></a></li>`;
         }).join("")}</ol>
       </section>`;
@@ -790,6 +794,11 @@
         <div class="styles-choix">${STYLES.map(([v, n, d]) => `<button class="style-carte ${r.style === v ? "actif" : ""}" data-style-choix="${v}">
           <span class="sc-apercu sc-${v}" aria-hidden="true"><i></i><i></i><i></i></span><span class="sc-nom">${n}</span><span class="sc-desc">${d}</span></button>`).join("")}</div>
         <p class="discret">Chaque style a sa mise en page, ses illustrations, ses couleurs et ses polices, en clair et en sombre.</p></section>
+      <section class="bloc"><h3 class="bloc-titre">Palette de couleurs</h3>
+        <div class="choix-couleurs">${PALETTES_UI.map(([v, n]) => `<button class="pal ${(r.palette || "douce") === v ? "actif" : ""}" data-palette-choix="${v}"><span class="pal-nuancier" data-p="${v}" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>${n}</span></button>`).join("")}</div>
+        <p class="discret">Couleurs des parties, des en-têtes Magazine et des intercalaires du Carnet.</p></section>
+      <section class="bloc"><h3 class="bloc-titre">Couleur du Livre illustré</h3>
+        <div class="choix-couleurs">${TEINTES_UI.map(([v, n, c1, c2]) => `<button class="pal ${(r.teinte || "bordeaux") === v ? "actif" : ""}" data-teinte-choix="${v}"><span class="pal-nuancier" aria-hidden="true"><i style="background:${c1}"></i><i style="background:${c2}"></i></span><span>${n}</span></button>`).join("")}</div></section>
       <section class="bloc"><h3 class="bloc-titre">Clair ou sombre</h3>
         <div class="segment">${[["auto", "Comme le téléphone"], ["clair", "Clair"], ["sombre", "Sombre"]].map(([v, l]) => `<button data-mode-choix="${v}" class="${r.mode === v ? "actif" : ""}">${l}</button>`).join("")}</div></section>
       <section class="bloc"><h3 class="bloc-titre">Animations</h3>
@@ -821,6 +830,8 @@
         <p class="discret">L'Encyclopédie · ${ver.fiches || 0} fiches · version ${ver.version || "—"}<br>Fonctionne hors ligne une fois ouverte avec internet.</p></section>`;
 
     $$("[data-style-choix]").forEach((b) => b.onclick = () => { r.style = b.dataset.styleChoix; sauver(); appliquerApparence(); vueReglages(); });
+    $$("[data-palette-choix]").forEach((b) => b.onclick = () => { r.palette = b.dataset.paletteChoix; sauver(); appliquerApparence(); vueReglages(); });
+    $$("[data-teinte-choix]").forEach((b) => b.onclick = () => { r.teinte = b.dataset.teinteChoix; sauver(); appliquerApparence(); vueReglages(); });
     $$("[data-anim-choix]").forEach((b) => b.onclick = () => { r.animations = b.dataset.animChoix === "true"; sauver(); appliquerApparence(); vueReglages(); });
     $$("[data-mode-choix]").forEach((b) => b.onclick = () => { r.mode = b.dataset.modeChoix; sauver(); appliquerApparence(); vueReglages(); });
     $$("[data-niveau]").forEach((b) => b.onclick = () => { r.niveau = b.dataset.niveau; sauver(); appliquerApparence(); $$("[data-niveau]").forEach((x) => x.classList.toggle("actif", x === b)); });
