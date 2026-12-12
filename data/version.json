@@ -1,6 +1,15 @@
 {
- "version": "d00e43278d",
+ "version": "8ab285b01c",
  "nouveautes": [
+  {
+   "date": "2026-12-12",
+   "titre": "Recettes d'Espagne (7 recettes fidèles)",
+   "details": [
+    "Paella valenciana : recette officielle de la Communauté valencienne",
+    "Gazpacho andaluz, tortilla de patatas, gambas al ajillo, pulpo a feira, crema catalana : Real Academia de Gastronomía",
+    "Salmorejo cordobés : recette normalisée de la Cofradía du salmorejo"
+   ]
+  },
   {
    "date": "2026-12-12",
    "titre": "Recettes d'Italie (7 recettes fidèles)",
@@ -309,5 +318,5 @@
    ]
   }
  ],
- "fiches": 169
+ "fiches": 176
 }

@@ -248,7 +248,7 @@ livres:
         description: "Pays par pays."
         chapitres:
           - {id: europe-italie, titre: "Italie", fiches: [italie, spaghetti-carbonara, spaghetti-amatriciana, ragu-bolognese, pesto-genovese, pizza-margherita, risotto-champignons, costoletta-milanese, tiramisu]}
-          - {id: europe-espagne, titre: "Espagne", fiches: [espagne]}
+          - {id: europe-espagne, titre: "Espagne", fiches: [espagne, paella-valenciana, gazpacho-andaluz, salmorejo-cordobes, tortilla-de-patatas, gambas-al-ajillo, pulpo-a-feira, crema-catalana]}
       - id: asie
         icone: monde
         titre: "L'Asie"

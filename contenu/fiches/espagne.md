@@ -95,7 +95,17 @@ Le **jamón serrano** vient de porcs blancs (non ibériques) ; il est moins gras
 
 ## Plats incontournables
 
-Fiches à venir : paella valenciana, arroz negro, fideuà, gazpacho, salmorejo, tortilla de patatas, patatas bravas, gambas al ajillo, croquetas, pulpo a la gallega, pisto, fabada, cocido madrileño, merlu en sauce verte, morue au pil-pil, crema catalana, churros au chocolat.
+Recettes déjà dans le manuel :
+
+- [Paella valenciana](fiche:paella-valenciana) — recette officielle de la Communauté valencienne
+- [Gazpacho andaluz](fiche:gazpacho-andaluz) — Real Academia de Gastronomía
+- [Salmorejo cordobés](fiche:salmorejo-cordobes) — recette normalisée de la Cofradía du salmorejo
+- [Tortilla de patatas](fiche:tortilla-de-patatas) — Real Academia de Gastronomía
+- [Gambas al ajillo](fiche:gambas-al-ajillo) — Real Academia de Gastronomía
+- [Pulpo a feira](fiche:pulpo-a-feira) — Real Academia de Gastronomía
+- [Crema catalana](fiche:crema-catalana) — Real Academia de Gastronomía
+
+À venir : arroz negro, fideuà, patatas bravas, croquetas de jamón, pisto, fabada, cocido madrileño, merlu en sauce verte, morue au pil-pil, churros au chocolat.
 
 Ce que dit la tradition de la **paella valenciana** : riz rond, poulet et lapin, haricots plats (ferraura), gros haricots blancs (garrofó), tomate, huile d'olive, eau, sel et safran, parfois des escargots et du romarin. Pas de fruits de mer, pas de chorizo : avec des fruits de mer, c'est une paella de marisco, un autre plat.
 

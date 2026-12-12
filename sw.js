@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "d00e43278d";
+const VERSION = "8ab285b01c";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -52,6 +52,7 @@ const FICHIERS = [
  "data/fiches/coulis-compotes.json",
  "data/fiches/court-bouillon-nage.json",
  "data/fiches/couts-prix-de-vente.json",
+ "data/fiches/crema-catalana.json",
  "data/fiches/creme-amande-frangipane.json",
  "data/fiches/creme-anglaise.json",
  "data/fiches/creme-au-beurre.json",
@@ -84,7 +85,9 @@ const FICHIERS = [
  "data/fiches/fruits-rouges-noyau-exotiques.json",
  "data/fiches/fruits-secs-oleagineux.json",
  "data/fiches/fumet-poisson.json",
+ "data/fiches/gambas-al-ajillo.json",
  "data/fiches/ganache-chocolat.json",
+ "data/fiches/gazpacho-andaluz.json",
  "data/fiches/genoise.json",
  "data/fiches/glace-demi-glace.json",
  "data/fiches/griller.json",
@@ -126,6 +129,7 @@ const FICHIERS = [
  "data/fiches/oeuf.json",
  "data/fiches/oeufs-cuissons.json",
  "data/fiches/organisation-poste.json",
+ "data/fiches/paella-valenciana.json",
  "data/fiches/parer-detailler-viandes.json",
  "data/fiches/paris-brest.json",
  "data/fiches/pate-a-choux.json",
@@ -152,6 +156,7 @@ const FICHIERS = [
  "data/fiches/preparer-legumes-fruits.json",
  "data/fiches/procedes-conservation.json",
  "data/fiches/produits-semi-elabores.json",
+ "data/fiches/pulpo-a-feira.json",
  "data/fiches/quatorze-allergenes.json",
  "data/fiches/quiche-lorraine.json",
  "data/fiches/ragouts.json",
@@ -162,6 +167,7 @@ const FICHIERS = [
  "data/fiches/rotir.json",
  "data/fiches/roux.json",
  "data/fiches/safran.json",
+ "data/fiches/salmorejo-cordobes.json",
  "data/fiches/sauce-bearnaise.json",
  "data/fiches/sauce-bechamel.json",
  "data/fiches/sauce-hollandaise.json",
@@ -190,6 +196,7 @@ const FICHIERS = [
  "data/fiches/temperatures-reglementaires.json",
  "data/fiches/thailande.json",
  "data/fiches/tiramisu.json",
+ "data/fiches/tortilla-de-patatas.json",
  "data/fiches/tourner-legumes.json",
  "data/fiches/viandes-boucherie.json",
  "data/fiches/vinaigrette-sauces-froides.json",

@@ -2520,6 +2520,76 @@
         "toute-annee"
        ],
        "nom_origine": "España"
+      },
+      {
+       "id": "paella-valenciana",
+       "titre": "Paella valenciana",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Poulet, lapin, haricots plats et garrofó, tomate, pimentón, safran et riz rond, cuits en couche fine sans remuer ; la recette officielle de la Communauté valencienne, pour 4.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "gazpacho-andaluz",
+       "titre": "Gazpacho andaluz",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Soupe froide de tomates, concombre, poivron, oignon et ail, liée au pain et émulsionnée à l'huile d'olive, relevée au vinaigre de Xérès ; garnitures en petits dés. Recette de la Real Academia de Gastronomía.",
+       "saisons": [
+        "ete"
+       ]
+      },
+      {
+       "id": "salmorejo-cordobes",
+       "titre": "Salmorejo cordobés",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Crème froide épaisse de tomates, pain, huile d'olive, ail et sel, garnie d'œuf dur et de jambon ; la recette normalisée adoptée par la Cofradía del Salmorejo Cordobés.",
+       "saisons": [
+        "ete"
+       ]
+      },
+      {
+       "id": "tortilla-de-patatas",
+       "titre": "Tortilla de patatas",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Pommes de terre en fines rondelles confites dans l'huile d'olive, mêlées aux œufs battus et reposées, puis cuites des deux côtés ; dorée dehors, moelleuse dedans. Recette de la Real Academia de Gastronomía.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "gambas-al-ajillo",
+       "titre": "Gambas al ajillo",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Crevettes décortiquées saisies une minute dans l'huile d'olive très chaude avec ail en lamelles et piment, finies hors du feu au poivre blanc, sel et persil. Recette de la Real Academia de Gastronomía.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "pulpo-a-feira",
+       "titre": "Pulpo a feira (poulpe à la galicienne)",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Poulpe « effrayé » trois fois dans l'eau bouillante, cuit 40 minutes, coupé aux ciseaux et servi sur planche de bois avec huile d'olive, gros sel et deux pimentóns. Recette de la Real Academia de Gastronomía (Galice).",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "crema-catalana",
+       "titre": "Crema catalana",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Crème cuite sur le feu au lait parfumé à la cannelle et au zeste de citron, liée aux jaunes et à la fécule, caramélisée au fer ou au chalumeau. Recette de la Real Academia de Gastronomía.",
+       "saisons": [
+        "toute-annee"
+       ]
       }
      ]
     }
