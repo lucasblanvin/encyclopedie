@@ -20,9 +20,9 @@ livres:
         titre: "Le cuisinier"
         description: "Histoire, brigade, vocabulaire, examen."
         chapitres:
-          - {id: histoire, titre: "Histoire de la cuisine", fiches: []}
-          - {id: brigade, titre: "La brigade", fiches: []}
-          - {id: vocabulaire, titre: "Vocabulaire professionnel", fiches: []}
+          - {id: histoire, titre: "Histoire de la cuisine", fiches: [histoire-cuisine-francaise, cuisine-bourgeoise]}
+          - {id: brigade, titre: "La brigade", fiches: [brigade, annonces-service]}
+          - {id: vocabulaire, titre: "Vocabulaire professionnel", fiches: [vocabulaire-professionnel]}
           - {id: examen-cap, titre: "L'examen du CAP", fiches: [examen-cap-cuisine, preparer-epreuve-pratique]}
       - id: hygiene-reglementation
         icone: annexes
@@ -40,16 +40,16 @@ livres:
         titre: "Le poste de travail"
         description: "Matériel, organisation, sciences appliquées, anti-gaspi."
         chapitres:
-          - {id: materiel, titre: "Matériel et couteaux", fiches: [affuter-couteaux]}
-          - {id: organisation, titre: "Organisation du poste", fiches: [fiche-technique-economat]}
-          - {id: sciences, titre: "Sciences appliquées", fiches: []}
-          - {id: anti-gaspi, titre: "Anti-gaspi et valorisation", fiches: []}
+          - {id: materiel, titre: "Matériel et couteaux", fiches: [affuter-couteaux, materiel-cuisine]}
+          - {id: organisation, titre: "Organisation du poste", fiches: [fiche-technique-economat, organisation-poste]}
+          - {id: sciences, titre: "Sciences appliquées", fiches: [sciences-aliments]}
+          - {id: anti-gaspi, titre: "Anti-gaspi et valorisation", fiches: [anti-gaspillage]}
       - id: metier-chef
         icone: metier-chef
         titre: "Le métier de chef"
         description: "Coûts, carte, management, concours."
         chapitres:
-          - {id: gestion, titre: "Coûts, stocks, carte", fiches: []}
+          - {id: gestion, titre: "Coûts, stocks, carte", fiches: [couts-prix-de-vente]}
           - {id: management, titre: "Management", fiches: []}
           - {id: concours, titre: "Concours et distinctions", fiches: []}
 

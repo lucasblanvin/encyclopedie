@@ -35,17 +35,70 @@
     {
      "id": "histoire",
      "titre": "Histoire de la cuisine",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "histoire-cuisine-francaise",
+       "titre": "Histoire de la cuisine française",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Du Moyen Âge à aujourd'hui ; Taillevent, La Varenne, Carême, Escoffier, la nouvelle cuisine, la bistronomie ; les grands repères à connaître.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "cuisine-bourgeoise",
+       "titre": "Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Reconnaître les grands styles de la cuisine française et les types de restauration ; ce qui les distingue et des plats typiques.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "brigade",
      "titre": "La brigade",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "brigade",
+       "titre": "La brigade de cuisine",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "L'organisation hiérarchique de la cuisine créée par Escoffier ; chef, second, chefs de partie (saucier, rôtisseur, poissonnier, entremétier, garde-manger, pâtissier), tournant, commis, communard, plongeurs ; la brigade d'aujourd'hui.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "annonces-service",
+       "titre": "Le service, les annonces et la mise en place",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Le déroulement d'un service, les bons, les annonces (« ça marche », « envoyez »), la communication avec la salle, le coup de feu, la fin de service.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "vocabulaire",
      "titre": "Vocabulaire professionnel",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "vocabulaire-professionnel",
+       "titre": "Vocabulaire professionnel de cuisine",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Le lexique des gestes et des termes de cuisine, de A à Z, avec un renvoi vers la fiche qui les explique.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "examen-cap",
@@ -300,6 +353,16 @@
        "saisons": [
         "toute-annee"
        ]
+      },
+      {
+       "id": "materiel-cuisine",
+       "titre": "Le matériel de cuisine",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Gros matériel (cuisson, froid, préparation, laverie), batterie de cuisine et matériaux, petit matériel ; choisir, utiliser, entretenir en sécurité.",
+       "saisons": [
+        "toute-annee"
+       ]
       }
      ]
     },
@@ -316,18 +379,50 @@
        "saisons": [
         "toute-annee"
        ]
+      },
+      {
+       "id": "organisation-poste",
+       "titre": "Organiser son poste de travail",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Installer son poste, la mise en place, les principes d'organisation (marche en avant, ergonomie, propreté), gérer son temps, gérer ses déchets, travailler en équipe.",
+       "saisons": [
+        "toute-annee"
+       ]
       }
      ]
     },
     {
      "id": "sciences",
      "titre": "Sciences appliquées",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "sciences-aliments",
+       "titre": "Sciences appliquées aux aliments",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Les constituants des aliments (eau, protéines, glucides, lipides, vitamines, minéraux) et ce qu'ils deviennent en cuisine ; coagulation, gélatinisation, Maillard, caramélisation, émulsion, foisonnement, gélification.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "anti-gaspi",
      "titre": "Anti-gaspi et valorisation",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "anti-gaspillage",
+       "titre": "Anti-gaspillage, déchets et cuisine durable",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Réduire le gaspillage en cuisine (achats, stocks, parures, restes), obligations des restaurants (gourmet bag, tri des biodéchets), gestes durables (énergie, eau, saisonnalité).",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -346,7 +441,18 @@
     {
      "id": "gestion",
      "titre": "Coûts, stocks, carte",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "couts-prix-de-vente",
+       "titre": "Coûts, prix de vente et gestion des stocks",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Coût matière, coefficient multiplicateur, prix de vente HT et TTC, taux de TVA en restauration, ratios, stocks et inventaire, calculs pas à pas.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "management",

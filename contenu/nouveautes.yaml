@@ -1,5 +1,12 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-12
+  titre: "Le métier (10 fiches)"
+  details:
+    - "Histoire de la cuisine française, les styles de cuisine (bourgeoise, régionale, classique, bistronomie)"
+    - "La brigade, le service et les annonces, le vocabulaire professionnel de A à Z"
+    - "Le matériel, organiser son poste, les sciences des aliments"
+    - "Anti-gaspillage et obligations (gourmet bag, tri des biodéchets), coûts, prix de vente et TVA"
+- date: 2026-12-12
   titre: "20 plats classiques du CAP"
   details:
     - "Recettes fidèles d'Escoffier : navarin printanier, poulet sauté chasseur, sole bonne femme, sole Dugléré, sauté de veau Marengo, côtes de porc charcutière, poulet bonne femme, pot-au-feu, potage Parmentier, crème caramel ; d'après Escoffier : fricassée de volaille, œufs à la neige"

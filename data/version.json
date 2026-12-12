@@ -1,6 +1,16 @@
 {
- "version": "bcc39cc7c3",
+ "version": "abe10591c8",
  "nouveautes": [
+  {
+   "date": "2026-12-12",
+   "titre": "Le métier (10 fiches)",
+   "details": [
+    "Histoire de la cuisine française, les styles de cuisine (bourgeoise, régionale, classique, bistronomie)",
+    "La brigade, le service et les annonces, le vocabulaire professionnel de A à Z",
+    "Le matériel, organiser son poste, les sciences des aliments",
+    "Anti-gaspillage et obligations (gourmet bag, tri des biodéchets), coûts, prix de vente et TVA"
+   ]
+  },
   {
    "date": "2026-12-12",
    "titre": "20 plats classiques du CAP",
@@ -268,5 +278,5 @@
    ]
   }
  ],
- "fiches": 124
+ "fiches": 134
 }

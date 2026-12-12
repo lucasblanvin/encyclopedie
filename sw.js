@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "bcc39cc7c3";
+const VERSION = "abe10591c8";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -27,6 +27,8 @@ const FICHIERS = [
  "assets/icones/icone-maskable-512.png",
  "data/fiches/abats.json",
  "data/fiches/affuter-couteaux.json",
+ "data/fiches/annonces-service.json",
+ "data/fiches/anti-gaspillage.json",
  "data/fiches/appareil-creme-prise.json",
  "data/fiches/auguste-escoffier.json",
  "data/fiches/bavarois-mousses.json",
@@ -37,11 +39,13 @@ const FICHIERS = [
  "data/fiches/boeuf-bourguignon.json",
  "data/fiches/bouillon-legumes.json",
  "data/fiches/braiser.json",
+ "data/fiches/brigade.json",
  "data/fiches/ciseler-hacher-emincer.json",
  "data/fiches/congelation-decongelation.json",
  "data/fiches/cote-porc-charcutiere.json",
  "data/fiches/coulis-compotes.json",
  "data/fiches/court-bouillon-nage.json",
+ "data/fiches/couts-prix-de-vente.json",
  "data/fiches/creme-amande-frangipane.json",
  "data/fiches/creme-anglaise.json",
  "data/fiches/creme-au-beurre.json",
@@ -49,6 +53,7 @@ const FICHIERS = [
  "data/fiches/creme-chantilly.json",
  "data/fiches/creme-patissiere.json",
  "data/fiches/cuire-poissons.json",
+ "data/fiches/cuisine-bourgeoise.json",
  "data/fiches/cuisson-pates.json",
  "data/fiches/cuisson-riz.json",
  "data/fiches/cuissons-legumes.json",
@@ -73,6 +78,7 @@ const FICHIERS = [
  "data/fiches/habiller-decouper-volaille.json",
  "data/fiches/habiller-poissons.json",
  "data/fiches/haccp.json",
+ "data/fiches/histoire-cuisine-francaise.json",
  "data/fiches/hygiene-personnel.json",
  "data/fiches/iles-flottantes.json",
  "data/fiches/japon.json",
@@ -86,6 +92,7 @@ const FICHIERS = [
  "data/fiches/liaisons-proteines.json",
  "data/fiches/marche-en-avant.json",
  "data/fiches/marinades.json",
+ "data/fiches/materiel-cuisine.json",
  "data/fiches/meringues.json",
  "data/fiches/modes-de-cuisson.json",
  "data/fiches/monter-au-beurre-reduire.json",
@@ -94,6 +101,7 @@ const FICHIERS = [
  "data/fiches/nutrition-bases.json",
  "data/fiches/oeuf.json",
  "data/fiches/oeufs-cuissons.json",
+ "data/fiches/organisation-poste.json",
  "data/fiches/parer-detailler-viandes.json",
  "data/fiches/paris-brest.json",
  "data/fiches/pate-a-choux.json",
@@ -136,6 +144,7 @@ const FICHIERS = [
  "data/fiches/saute-veau-marengo.json",
  "data/fiches/sauter.json",
  "data/fiches/savarin-baba.json",
+ "data/fiches/sciences-aliments.json",
  "data/fiches/securite-cuisine.json",
  "data/fiches/sirops-caramel.json",
  "data/fiches/sole-bonne-femme.json",
@@ -149,6 +158,7 @@ const FICHIERS = [
  "data/fiches/tourner-legumes.json",
  "data/fiches/viandes-boucherie.json",
  "data/fiches/vinaigrette-sauces-froides.json",
+ "data/fiches/vocabulaire-professionnel.json",
  "data/recherche.json",
  "data/sommaire.json",
  "data/version.json"
