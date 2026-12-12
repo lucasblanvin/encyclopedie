@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-12
+  titre: "Recettes d'Inde (4 recettes fidèles de Madhur Jaffrey)"
+  details:
+    - "Masoor dal au tadka, pois chiches à la mode du Nord"
+    - "Poulet au beurre (murgh makhani), curry de poisson du Kerala"
+- date: 2026-12-12
   titre: "Recettes de Chine (5 recettes fidèles de Fuchsia Dunlop)"
   details:
     - "Sichuan : mapo tofu, poulet gong bao aux cacahuètes"

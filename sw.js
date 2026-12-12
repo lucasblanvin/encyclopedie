@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "d2bc362066";
+const VERSION = "0dab9f43c1";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -65,6 +65,7 @@ const FICHIERS = [
  "data/fiches/cuisson-pates.json",
  "data/fiches/cuisson-riz.json",
  "data/fiches/cuissons-legumes.json",
+ "data/fiches/curry-poisson-kerala.json",
  "data/fiches/dangers-alimentaires.json",
  "data/fiches/dates-etiquetage.json",
  "data/fiches/desosser.json",
@@ -120,6 +121,7 @@ const FICHIERS = [
  "data/fiches/marche-en-avant.json",
  "data/fiches/marinades.json",
  "data/fiches/maroc.json",
+ "data/fiches/masoor-dal.json",
  "data/fiches/materiel-cuisine.json",
  "data/fiches/meringues.json",
  "data/fiches/mexique.json",
@@ -144,12 +146,14 @@ const FICHIERS = [
  "data/fiches/pizza-margherita.json",
  "data/fiches/pocher-vapeur.json",
  "data/fiches/poeler.json",
+ "data/fiches/pois-chiches-nord.json",
  "data/fiches/poisson-duglere.json",
  "data/fiches/pomme-de-terre-produit.json",
  "data/fiches/pommes-de-terre-cuissons.json",
  "data/fiches/porc-braise-rouge.json",
  "data/fiches/pot-au-feu.json",
  "data/fiches/potage-parmentier.json",
+ "data/fiches/poulet-au-beurre.json",
  "data/fiches/poulet-bonne-femme.json",
  "data/fiches/poulet-gong-bao.json",
  "data/fiches/poulet-saute-chasseur.json",

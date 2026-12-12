@@ -1,6 +1,14 @@
 {
- "version": "d2bc362066",
+ "version": "0dab9f43c1",
  "nouveautes": [
+  {
+   "date": "2026-12-12",
+   "titre": "Recettes d'Inde (4 recettes fidèles de Madhur Jaffrey)",
+   "details": [
+    "Masoor dal au tadka, pois chiches à la mode du Nord",
+    "Poulet au beurre (murgh makhani), curry de poisson du Kerala"
+   ]
+  },
   {
    "date": "2026-12-12",
    "titre": "Recettes de Chine (5 recettes fidèles de Fuchsia Dunlop)",
@@ -328,5 +336,5 @@
    ]
   }
  ],
- "fiches": 181
+ "fiches": 185
 }

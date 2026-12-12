@@ -257,7 +257,7 @@ livres:
           - {id: asie-japon, titre: "Japon", fiches: [japon]}
           - {id: asie-chine, titre: "Chine", fiches: [chine, mapo-tofu, poulet-gong-bao, porc-braise-rouge, bar-vapeur-gingembre, riz-saute-yangzhou]}
           - {id: asie-thailande, titre: "Thaïlande", fiches: [thailande]}
-          - {id: asie-inde, titre: "Inde", fiches: [inde]}
+          - {id: asie-inde, titre: "Inde", fiches: [inde, masoor-dal, pois-chiches-nord, poulet-au-beurre, curry-poisson-kerala]}
       - id: afrique-moyen-orient
         icone: monde
         titre: "Afrique et Moyen-Orient"

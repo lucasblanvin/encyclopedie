@@ -84,7 +84,14 @@ L'Inde n'a pas une cuisine mais des dizaines, aussi différentes que celles de l
 
 ## Plats incontournables
 
-Fiches à venir : dal tadka, chana masala, palak paneer, butter chicken, poulet tandoori, rogan josh, korma, biryani, vindaloo, curry de poisson du Kerala, sambar, dosa, raita, chutneys (menthe, tamarin, mangue), naan, chapati, samosas, pakoras, kheer, lassi, chai masala.
+Recettes déjà dans le manuel (recettes fidèles de Madhur Jaffrey) :
+
+- [Masoor dal (lentilles corail au tadka)](fiche:masoor-dal) — Nord
+- [Pois chiches à la mode du Nord](fiche:pois-chiches-nord) — Nord
+- [Poulet au beurre (murgh makhani)](fiche:poulet-au-beurre) — Delhi
+- [Curry de poisson du Kerala](fiche:curry-poisson-kerala) — Sud
+
+À venir : palak paneer, poulet tandoori, rogan josh, korma, biryani, vindaloo, sambar, dosa, raita, chutneys, naan, chapati, samosas, kheer, lassi, chai masala.
 
 ## Repas, service et manières de table
 
