@@ -1,6 +1,14 @@
 {
- "version": "a38fbc180b",
+ "version": "9300532888",
  "nouveautes": [
+  {
+   "date": "2026-12-12",
+   "titre": "Recettes du Mexique (4 recettes fidèles)",
+   "details": [
+    "Guacamole et salsa verde cruda, de Rick Bayless",
+    "Cochinita pibil et pozole rojo, de Rick Bayless"
+   ]
+  },
   {
    "date": "2026-12-12",
    "titre": "Recettes du Liban (3 recettes fidèles)",
@@ -361,5 +369,5 @@
    ]
   }
  ],
- "fiches": 194
+ "fiches": 198
 }

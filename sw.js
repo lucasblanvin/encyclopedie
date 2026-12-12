@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "a38fbc180b";
+const VERSION = "9300532888";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -48,6 +48,7 @@ const FICHIERS = [
  "data/fiches/choux.json",
  "data/fiches/ciseler-hacher-emincer.json",
  "data/fiches/citrons-confits.json",
+ "data/fiches/cochinita-pibil.json",
  "data/fiches/congelation-decongelation.json",
  "data/fiches/costoletta-milanese.json",
  "data/fiches/cote-porc-charcutiere.json",
@@ -96,6 +97,7 @@ const FICHIERS = [
  "data/fiches/genoise.json",
  "data/fiches/glace-demi-glace.json",
  "data/fiches/griller.json",
+ "data/fiches/guacamole.json",
  "data/fiches/habiller-decouper-volaille.json",
  "data/fiches/habiller-poissons.json",
  "data/fiches/haccp.json",
@@ -164,6 +166,7 @@ const FICHIERS = [
  "data/fiches/poulet-gong-bao.json",
  "data/fiches/poulet-olives-citrons-confits.json",
  "data/fiches/poulet-saute-chasseur.json",
+ "data/fiches/pozole-rojo.json",
  "data/fiches/preparer-cephalopodes.json",
  "data/fiches/preparer-coquillages.json",
  "data/fiches/preparer-crustaces.json",
@@ -184,6 +187,7 @@ const FICHIERS = [
  "data/fiches/roux.json",
  "data/fiches/safran.json",
  "data/fiches/salmorejo-cordobes.json",
+ "data/fiches/salsa-verde-cruda.json",
  "data/fiches/sauce-bearnaise.json",
  "data/fiches/sauce-bechamel.json",
  "data/fiches/sauce-hollandaise.json",

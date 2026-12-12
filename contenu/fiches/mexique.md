@@ -84,7 +84,9 @@ La cuisine mexicaine est l'une des plus riches et des plus anciennes du monde. E
 
 ## Plats incontournables
 
-Fiches à venir : tortillas de maïs, salsa verde, salsa roja, pico de gallo, guacamole, frijoles de olla et refritos, tacos al pastor, carnitas, cochinita pibil, mole poblano, enchiladas, chilaquiles, pozole, tamales, chiles rellenos, chiles en nogada, sopa de tortilla, ceviche, arroz a la mexicana, flan, churros, chocolat chaud mexicain.
+Recettes déjà dans le manuel : [guacamole](fiche:guacamole), [salsa verde cruda](fiche:salsa-verde-cruda), [cochinita pibil](fiche:cochinita-pibil), [pozole rojo](fiche:pozole-rojo).
+
+À venir : tortillas de maïs, salsa roja, pico de gallo, frijoles de olla et refritos, tacos al pastor, carnitas, mole poblano, enchiladas, chilaquiles, tamales, chiles rellenos, chiles en nogada, sopa de tortilla, ceviche, arroz a la mexicana, flan, churros, chocolat chaud mexicain.
 
 ## Repas, service et manières de table
 

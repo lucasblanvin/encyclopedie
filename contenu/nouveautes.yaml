@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-12
+  titre: "Recettes du Mexique (4 recettes fidèles)"
+  details:
+    - "Guacamole et salsa verde cruda, de Rick Bayless"
+    - "Cochinita pibil et pozole rojo, de Rick Bayless"
+- date: 2026-12-12
   titre: "Recettes du Liban (3 recettes fidèles)"
   details:
     - "Taboulé libanais et moghrabié au poulet, de Kamal Mouzawak (Souk el Tayeb, Tawlet)"

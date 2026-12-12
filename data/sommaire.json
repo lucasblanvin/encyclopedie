@@ -2937,6 +2937,47 @@
         "toute-annee"
        ],
        "nom_origine": "México"
+      },
+      {
+       "id": "guacamole",
+       "titre": "Guacamole",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Avocats bien mûrs écrasés grossièrement, salés et citronnés au goût, avec oignon blanc rincé, tomate, piment vert et coriandre ajoutés peu à peu. Recette fidèle de Rick Bayless.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "salsa-verde-cruda",
+       "titre": "Salsa verde cruda (tomatillos et avocat)",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Tomatillos crus mixés avec piments verts, coriandre et un peu d'eau, liés à l'avocat, avec oignon blanc rincé ; vive, acidulée et crémeuse. Recette fidèle de Rick Bayless.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "cochinita-pibil",
+       "titre": "Cochinita pibil",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Épaule de porc marinée à l'achiote et au citron vert, enveloppée de feuilles de bananier et cuite 4 à 5 heures à feu doux jusqu'à être fondante ; oignons rouges au citron vert et salsa habanero. Recette fidèle de Rick Bayless.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "pozole-rojo",
+       "titre": "Pozole rojo",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Grosse soupe de maïs nixtamalisé et de porc (jarret, pieds, épaule), relevée d'une purée de piments ancho ; chacun la garnit à table d'oignon, chou, radis, citron vert, origan et tostadas. Recette fidèle de Rick Bayless.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
       }
      ]
     },

@@ -270,7 +270,7 @@ livres:
         titre: "Les Amériques"
         description: "Pays par pays."
         chapitres:
-          - {id: ameriques-mexique, titre: "Mexique", fiches: [mexique]}
+          - {id: ameriques-mexique, titre: "Mexique", fiches: [mexique, guacamole, salsa-verde-cruda, cochinita-pibil, pozole-rojo]}
           - {id: ameriques-bresil, titre: "Brésil", fiches: []}
       - id: courants
         icone: styles
