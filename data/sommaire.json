@@ -481,22 +481,151 @@
     {
      "id": "legumes",
      "titre": "Légumes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "legumes-racines",
+       "titre": "Les légumes racines et tubercules",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Carotte, navet, céleri-rave, betterave, panais, radis, salsifis, topinambour, patate douce ; choisir, saisons, préparations et cuissons.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      },
+      {
+       "id": "legumes-feuilles-tiges",
+       "titre": "Légumes feuilles, tiges et fleurs",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Salades, épinards, blettes, oseille, cresson, poireau, asperge, artichaut, fenouil, céleri branche, endive ; choisir, saisons, préparer, cuire.",
+       "saisons": [
+        "printemps"
+       ]
+      },
+      {
+       "id": "choux",
+       "titre": "Les choux",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Chou vert, frisé, blanc, rouge, chou de Bruxelles, chou-fleur, brocoli, chou romanesco, chou kale, chou-rave ; choisir, cuire sans odeur, plats classiques.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      },
+      {
+       "id": "legumes-fruits",
+       "titre": "Les légumes-fruits (tomate, courgette, aubergine, poivron, courges)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Tomates, courgettes, aubergines, poivrons, piments doux, concombres, courges et potirons, maïs, avocat ; saisons, choix, préparations et plats.",
+       "saisons": [
+        "ete"
+       ]
+      },
+      {
+       "id": "alliacees",
+       "titre": "Oignon, échalote, ail et alliacées",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Oignons jaunes, rouges, blancs, grelots ; échalotes ; ail (rose de Lautrec, violet de Cadours), ail des ours, ciboulette, cébette ; choisir, conserver, cuire.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "pomme-de-terre-produit",
+       "titre": "La pomme de terre (produit)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Variétés à chair ferme et farineuses, primeurs, labels, choisir et conserver, solanine ; renvoi vers les cuissons.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "fruits",
      "titre": "Fruits",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "fruits-pepins-agrumes",
+       "titre": "Fruits à pépins et agrumes",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Pommes, poires, coings, raisins ; citrons, oranges, pamplemousses, mandarines, yuzu, citron vert ; variétés, saisons, choix, utilisations en cuisine et pâtisserie.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      },
+      {
+       "id": "fruits-rouges-noyau-exotiques",
+       "titre": "Fruits rouges, fruits à noyau et fruits exotiques",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Fraises, framboises, myrtilles, groseilles, cassis ; cerises, abricots, pêches, prunes ; ananas, mangue, fruit de la passion, banane, kiwi, litchi ; saisons, choix, usages.",
+       "saisons": [
+        "ete"
+       ]
+      },
+      {
+       "id": "fruits-secs-oleagineux",
+       "titre": "Fruits secs et fruits à coque",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Amandes, noisettes, noix, pistaches, pignons, noix de cajou, de pécan, de macadamia ; fruits séchés (raisins, pruneaux, abricots, dattes, figues) ; torréfier, praliné, allergènes, conservation.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      }
+     ]
     },
     {
      "id": "champignons",
      "titre": "Champignons et truffes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "champignons-produit",
+       "titre": "Les champignons",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Champignons de culture (Paris, pleurotes, shiitakés) et sauvages (cèpes, girolles, morilles, trompettes) ; choisir, nettoyer, cuire, truffes ; sécurité.",
+       "saisons": [
+        "automne"
+       ]
+      }
+     ]
     },
     {
      "id": "cereales",
      "titre": "Céréales, légumineuses, féculents",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "farines-cereales",
+       "titre": "Farines, céréales et amidons",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Les types de farine de blé (T45 à T150), gluten, farines sans gluten, fécules et amidons, semoules ; riz et céréales ; choisir et conserver.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "legumineuses",
+       "titre": "Les légumineuses (légumes secs)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Lentilles, haricots secs, pois chiches, pois cassés, fèves, soja ; trempage, cuisson, protéines végétales, plats ; base des plats végétariens.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      }
+     ]
     },
     {
      "id": "algues",
@@ -610,6 +739,26 @@
        "saisons": [
         "toute-annee"
        ]
+      },
+      {
+       "id": "lait-creme",
+       "titre": "Le lait et la crème",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Laits (cru, pasteurisé, UHT ; entier, demi-écrémé, écrémé), crèmes (crue, fraîche, liquide, épaisse, légère, UHT), produits fermentés ; teneurs réglementaires, usages, conservation.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "beurre-matieres-grasses",
+       "titre": "Le beurre, les huiles et les matières grasses",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Beurre (doux, demi-sel, salé, AOP), beurre clarifié et de tourage ; huiles (olive, tournesol, colza, arachide, noix…) et leurs usages ; graisses animales ; points de fumée.",
+       "saisons": [
+        "toute-annee"
+       ]
       }
      ]
     }
@@ -627,6 +776,22 @@
     "numero": 2
    },
    "chapitres": [
+    {
+     "id": "epices-bases",
+     "titre": "Les épices de base",
+     "fiches": [
+      {
+       "id": "epices-bases",
+       "titre": "Les épices de base du cuisinier",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Poivres, muscade, clou de girofle, cannelle, vanille, paprika, piment d'Espelette, cumin, curcuma, gingembre, safran, quatre-épices ; utiliser, torréfier, conserver.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
+    },
     {
      "id": "epices-asie-occidentale",
      "titre": "Asie occidentale et Moyen-Orient",
@@ -677,7 +842,18 @@
     {
      "id": "herbes",
      "titre": "Herbes fraîches",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "herbes-aromatiques",
+       "titre": "Les herbes aromatiques",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Persil, cerfeuil, ciboulette, estragon (fines herbes), basilic, coriandre, menthe, aneth ; thym, laurier, romarin, sauge, sarriette, origan ; quand les ajouter, conserver.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "sauvages",
@@ -701,12 +877,44 @@
     {
      "id": "epicerie",
      "titre": "Farines, sucres et conserves",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "sucres",
+       "titre": "Les sucres et produits sucrants",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Sucre semoule, glace, cassonade, vergeoise, muscovado, sucre inverti, glucose, miel, sirops d'érable et d'agave ; rôles en cuisine et en pâtisserie, conservation.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "produits-semi-elabores",
+       "titre": "Les gammes de produits et les produits semi-élaborés",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Les 6 gammes (frais, conserves, surgelés, 4e et 5e gammes, déshydratés), les PAI et PCEA, les aides culinaires (fonds déshydratés), avantages et limites, utilisation au CAP.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "huiles-vinaigres",
      "titre": "Huiles, vinaigres et condiments",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "sel-vinaigres-condiments",
+       "titre": "Sel, vinaigres, moutardes et condiments",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Sels (fin, gros, fleur de sel, sel de Guérande, nitrité), vinaigres (vin, xérès, cidre, balsamique, alcool), moutardes, sauces et condiments courants ; usages et dosage.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -725,7 +933,18 @@
     {
      "id": "fromages-bases",
      "titre": "Fabrication, affinage, plateau",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "fromages-bases",
+       "titre": "Les fromages (familles, fabrication, plateau)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Fabrication du fromage, les familles (pâtes fraîches, molles à croûte fleurie et lavée, persillées, pressées non cuites et cuites, fromages de chèvre, fondus), grands AOP, plateau, service et conservation.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "fromages-france",

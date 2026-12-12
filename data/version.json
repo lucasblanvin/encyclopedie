@@ -1,6 +1,17 @@
 {
- "version": "abe10591c8",
+ "version": "722437c8d8",
  "nouveautes": [
+  {
+   "date": "2026-12-12",
+   "titre": "Les produits essentiels (20 fiches)",
+   "details": [
+    "Légumes : racines, feuilles et tiges, choux, légumes-fruits, oignon et ail, champignons, pomme de terre, légumineuses",
+    "Fruits : à pépins et agrumes, rouges, à noyau et exotiques, fruits secs et à coque",
+    "Herbes aromatiques, épices de base",
+    "Lait et crème, beurre et huiles, fromages (familles, AOP du Berry, plateau)",
+    "Farines (T45 à T150), sucres, sel, vinaigres et moutardes, gammes de produits et semi-élaborés"
+   ]
+  },
   {
    "date": "2026-12-12",
    "titre": "Le métier (10 fiches)",
@@ -278,5 +289,5 @@
    ]
   }
  ],
- "fiches": 134
+ "fiches": 154
 }

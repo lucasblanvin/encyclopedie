@@ -63,10 +63,10 @@ livres:
         titre: "Les végétaux"
         description: "Légumes, fruits, champignons, céréales, algues."
         chapitres:
-          - {id: legumes, titre: "Légumes", fiches: []}
-          - {id: fruits, titre: "Fruits", fiches: []}
-          - {id: champignons, titre: "Champignons et truffes", fiches: []}
-          - {id: cereales, titre: "Céréales, légumineuses, féculents", fiches: []}
+          - {id: legumes, titre: "Légumes", fiches: [legumes-racines, legumes-feuilles-tiges, choux, legumes-fruits, alliacees, pomme-de-terre-produit]}
+          - {id: fruits, titre: "Fruits", fiches: [fruits-pepins-agrumes, fruits-rouges-noyau-exotiques, fruits-secs-oleagineux]}
+          - {id: champignons, titre: "Champignons et truffes", fiches: [champignons-produit]}
+          - {id: cereales, titre: "Céréales, légumineuses, féculents", fiches: [farines-cereales, legumineuses]}
           - {id: algues, titre: "Algues et végétaux marins", fiches: []}
       - id: produits-animaux
         icone: charcuterie
@@ -78,12 +78,13 @@ livres:
           - {id: volailles, titre: "Volailles et foie gras", fiches: [les-volailles]}
           - {id: boucherie, titre: "Viandes de boucherie", fiches: [viandes-boucherie]}
           - {id: abats-gibier, titre: "Abats et gibier", fiches: [abats, le-gibier]}
-          - {id: oeufs-laitiers, titre: "Œufs et produits laitiers", fiches: [oeuf]}
+          - {id: oeufs-laitiers, titre: "Œufs et produits laitiers", fiches: [oeuf, lait-creme, beurre-matieres-grasses]}
       - id: epices
         icone: epices
         titre: "Épices, herbes et aromates"
         description: "Par origine, puis piments, mélanges, herbes, plantes sauvages."
         chapitres:
+          - {id: epices-bases, titre: "Les épices de base", fiches: [epices-bases]}
           - {id: epices-asie-occidentale, titre: "Asie occidentale et Moyen-Orient", fiches: [safran]}
           - {id: epices-asie, titre: "Asie du Sud et de l'Est", fiches: []}
           - {id: epices-mediterranee, titre: "Méditerranée et Europe", fiches: []}
@@ -91,21 +92,21 @@ livres:
           - {id: epices-ameriques, titre: "Amériques", fiches: []}
           - {id: piments, titre: "Les piments", fiches: []}
           - {id: melanges, titre: "Mélanges d'épices", fiches: []}
-          - {id: herbes, titre: "Herbes fraîches", fiches: []}
+          - {id: herbes, titre: "Herbes fraîches", fiches: [herbes-aromatiques]}
           - {id: sauvages, titre: "Plantes sauvages et fleurs", fiches: []}
       - id: epicerie
         icone: annexes
         titre: "L'épicerie"
         description: "Farines, sucres, conserves, huiles, vinaigres, condiments."
         chapitres:
-          - {id: epicerie, titre: "Farines, sucres et conserves", fiches: []}
-          - {id: huiles-vinaigres, titre: "Huiles, vinaigres et condiments", fiches: []}
+          - {id: epicerie, titre: "Farines, sucres et conserves", fiches: [sucres, produits-semi-elabores]}
+          - {id: huiles-vinaigres, titre: "Huiles, vinaigres et condiments", fiches: [sel-vinaigres-condiments]}
       - id: fromages
         icone: fromages
         titre: "Les fromages"
         description: "Fabrication, fromages de France et du monde."
         chapitres:
-          - {id: fromages-bases, titre: "Fabrication, affinage, plateau", fiches: []}
+          - {id: fromages-bases, titre: "Fabrication, affinage, plateau", fiches: [fromages-bases]}
           - {id: fromages-france, titre: "Fromages de France", fiches: []}
           - {id: fromages-monde, titre: "Fromages du monde", fiches: []}
 
