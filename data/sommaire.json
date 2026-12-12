@@ -2356,18 +2356,7 @@
     {
      "id": "france-bretagne",
      "titre": "Bretagne",
-     "fiches": [
-      {
-       "id": "far-breton",
-       "titre": "Far breton aux pruneaux",
-       "type": "recette",
-       "niveau": "CAP",
-       "resume": "Pâte très liquide de farine, sucre, œufs et lait chaud, versée dans un grand plat en céramique chauffé et beurré au beurre salé ; pruneaux ajoutés après 5 à 10 minutes, cuisson 200 puis 180 °C. À manger froid. Recette traditionnelle, d'après l'office de tourisme de Lorient Bretagne Sud.",
-       "saisons": [
-        "toute-annee"
-       ]
-      }
-     ]
+     "fiches": []
     },
     {
      "id": "france-centre-berry",
@@ -2389,19 +2378,7 @@
     {
      "id": "france-sud-ouest",
      "titre": "Sud-Ouest",
-     "fiches": [
-      {
-       "id": "cassoulet-castelnaudary",
-       "titre": "Cassoulet de Castelnaudary",
-       "type": "recette",
-       "niveau": "BP",
-       "resume": "Haricots lingots trempés, blanchis puis cuits au bouillon de porc ; montés en cassole avec couennes, jarret confit, cuisses de canard et saucisse de Toulouse ; deux heures de four en cassant la croûte, puis une nuit de repos. Recette traditionnelle, d'après l'Agence de développement touristique de l'Aude.",
-       "saisons": [
-        "automne",
-        "hiver"
-       ]
-      }
-     ]
+     "fiches": []
     },
     {
      "id": "france-provence",
