@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "9300532888";
+const VERSION = "0b6bfc59fb";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -43,6 +43,7 @@ const FICHIERS = [
  "data/fiches/bouillon-legumes.json",
  "data/fiches/braiser.json",
  "data/fiches/brigade.json",
+ "data/fiches/buri-teriyaki.json",
  "data/fiches/champignons-produit.json",
  "data/fiches/chine.json",
  "data/fiches/choux.json",
@@ -70,6 +71,7 @@ const FICHIERS = [
  "data/fiches/cuissons-legumes.json",
  "data/fiches/curry-poisson-kerala.json",
  "data/fiches/dangers-alimentaires.json",
+ "data/fiches/dashimaki-tamago.json",
  "data/fiches/dates-etiquetage.json",
  "data/fiches/desosser.json",
  "data/fiches/eclairs.json",
@@ -104,6 +106,7 @@ const FICHIERS = [
  "data/fiches/herbes-aromatiques.json",
  "data/fiches/histoire-cuisine-francaise.json",
  "data/fiches/hygiene-personnel.json",
+ "data/fiches/ichiban-dashi.json",
  "data/fiches/iles-flottantes.json",
  "data/fiches/inde.json",
  "data/fiches/italie.json",
@@ -130,6 +133,7 @@ const FICHIERS = [
  "data/fiches/materiel-cuisine.json",
  "data/fiches/meringues.json",
  "data/fiches/mexique.json",
+ "data/fiches/miso-shiru.json",
  "data/fiches/modes-de-cuisson.json",
  "data/fiches/moghrabie.json",
  "data/fiches/monter-au-beurre-reduire.json",
@@ -138,6 +142,7 @@ const FICHIERS = [
  "data/fiches/nutrition-bases.json",
  "data/fiches/oeuf.json",
  "data/fiches/oeufs-cuissons.json",
+ "data/fiches/onigiri.json",
  "data/fiches/organisation-poste.json",
  "data/fiches/pad-thai.json",
  "data/fiches/paella-valenciana.json",
@@ -218,6 +223,7 @@ const FICHIERS = [
  "data/fiches/temperatures-reglementaires.json",
  "data/fiches/thailande.json",
  "data/fiches/tiramisu.json",
+ "data/fiches/tonkatsu.json",
  "data/fiches/tortilla-de-patatas.json",
  "data/fiches/tourner-legumes.json",
  "data/fiches/viandes-boucherie.json",

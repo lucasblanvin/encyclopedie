@@ -87,7 +87,9 @@ Dans chaque style, les recettes seront rangées par saison, plus une rubrique «
 
 ## Plats incontournables
 
-Fiches à venir : dashi, riz à sushi, miso shiru, sushi et sashimi, tempura, ramen, soba et udon, chawanmushi, tonkatsu, karaage, okonomiyaki, yakitori, onigiri, tamagoyaki, nikujaga, teriyaki.
+Recettes déjà dans le manuel : [ichiban dashi](fiche:ichiban-dashi), [miso shiru](fiche:miso-shiru), [onigiri](fiche:onigiri), [dashimaki tamago](fiche:dashimaki-tamago), [buri no teriyaki](fiche:buri-teriyaki), [tonkatsu](fiche:tonkatsu).
+
+À venir : riz à sushi, sushi et sashimi, tempura, ramen, soba et udon, chawanmushi, karaage, okonomiyaki, yakitori, nikujaga.
 
 ## Repas, service et manières de table
 

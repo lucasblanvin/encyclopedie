@@ -2621,6 +2621,67 @@
         "toute-annee"
        ],
        "nom_origine": "日本 (Nihon)"
+      },
+      {
+       "id": "ichiban-dashi",
+       "titre": "Ichiban dashi (premier bouillon de kombu et de bonite)",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Le bouillon de base de la cuisine japonaise. Kombu infusé une heure à 60 °C, puis bonite séchée infusée à 85 °C et filtrée dès qu'elle tombe au fond. Recette fidèle de Yoshihiro Murata (Kikunoi, Kyoto).",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "miso-shiru",
+       "titre": "Miso shiru (soupe miso au tofu et au wakame)",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Dashi chaud, tofu soyeux en dés, wakame et poireau, et miso délayé hors du feu ; on ne la fait jamais bouillir. Recette classique, d'après JETRO.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "onigiri",
+       "titre": "Onigiri à l'umeboshi",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Boulettes triangulaires de riz japonais tout juste cuit, garnies d'une prune salée (umeboshi), façonnées à la main humide et salée, enveloppées de nori. Recette classique, d'après JETRO.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "dashimaki-tamago",
+       "titre": "Dashimaki tamago (omelette roulée au dashi)",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Œufs battus avec du dashi, de la sauce soja claire et du mirin, filtrés, puis cuits en couches fines roulées les unes sur les autres dans la poêle carrée ; servie avec daikon râpé et shiso. Recette classique, d'après JETRO.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "buri-teriyaki",
+       "titre": "Buri no teriyaki (sériole laquée teriyaki)",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Darnes de sériole salées, farinées et poêlées 2 minutes par face, puis laquées dans une réduction de sauce soja, mirin et sucre ; avec des piments shishito. Recette classique, d'après JETRO.",
+       "saisons": [
+        "hiver",
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "tonkatsu",
+       "titre": "Tonkatsu et sa sauce maison",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Côtes de porc désossées aplaties, panées farine, œuf, panko, frites 3 à 4 minutes par face à 175 °C ; chou émincé, citron, riz et une sauce tonkatsu maison au dashi. Recette fidèle de Sonoko Sakai.",
+       "saisons": [
+        "toute-annee"
+       ]
       }
      ]
     },

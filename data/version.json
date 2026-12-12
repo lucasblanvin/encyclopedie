@@ -1,6 +1,15 @@
 {
- "version": "9300532888",
+ "version": "0b6bfc59fb",
  "nouveautes": [
+  {
+   "date": "2026-12-12",
+   "titre": "Recettes du Japon (6 recettes)",
+   "details": [
+    "Ichiban dashi, recette fidèle de Yoshihiro Murata (Kikunoi, Kyoto)",
+    "Tonkatsu et sa sauce, recette fidèle de Sonoko Sakai",
+    "Miso shiru, onigiri, dashimaki tamago et buri no teriyaki, classiques d'après JETRO"
+   ]
+  },
   {
    "date": "2026-12-12",
    "titre": "Recettes du Mexique (4 recettes fidèles)",
@@ -369,5 +378,5 @@
    ]
   }
  ],
- "fiches": 198
+ "fiches": 204
 }
