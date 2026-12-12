@@ -2424,6 +2424,57 @@
        "nom_origine": "Italia"
       },
       {
+       "id": "spaghetti-carbonara",
+       "titre": "Spaghetti alla carbonara",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Spaghetti, guanciale croustillant, crème d'œufs et de pecorino liée hors du feu, beaucoup de poivre. Recette de référence de l'Accademia Italiana della Cucina ; sans crème.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "spaghetti-amatriciana",
+       "titre": "Spaghetti all'amatriciana",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Guanciale doré, déglacé au vin blanc, sauce tomate vive, pecorino ; la recette de la ville d'Amatrice, avec des spaghetti et sans oignon ni ail.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "ragu-bolognese",
+       "titre": "Ragù alla bolognese",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Bœuf haché gros et poitrine de porc, soffritto haché au couteau, vin, peu de tomate, mijoté 2 à 3 heures ; la recette déposée par l'Accademia Italiana della Cucina à Bologne (version 2023).",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      },
+      {
+       "id": "pesto-genovese",
+       "titre": "Pesto genovese au mortier",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Basilic à petites feuilles pilé au mortier avec ail, gros sel et pignons, puis parmesan, pecorino et huile d'olive ; la recette officielle ligure, pour 600 g de pâtes.",
+       "saisons": [
+        "ete"
+       ]
+      },
+      {
+       "id": "pizza-margherita",
+       "titre": "Pizza margherita napolitaine",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Pâte de farine, eau, sel et levure, longuement levée et abaissée à la main ; tomate, mozzarella, basilic, huile d'olive ; cuite 60 à 90 secondes au four à bois. D'après le cahier des charges de la « Pizza Napoletana » STG.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
        "id": "risotto-champignons",
        "titre": "Risotto aux champignons (plat végétarien complet)",
        "type": "recette",
@@ -2431,6 +2482,26 @@
        "resume": "Riz rond nacré, mouillé louche par louche au bouillon de légumes, champignons sautés, beurre et parmesan. Recette traditionnelle italienne, version végétarienne.",
        "saisons": [
         "automne"
+       ]
+      },
+      {
+       "id": "costoletta-milanese",
+       "titre": "Costoletta alla milanese",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Côte de veau avec l'os, aplatie, passée à l'œuf et à la chapelure, dorée au beurre 7 à 8 minutes par face ; salée seulement au moment de servir. Recette codifiée par l'Accademia Italiana della Cucina.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "tiramisu",
+       "titre": "Tiramisù",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Biscuits à la cuillère trempés dans le café, crème de mascarpone, jaunes et blancs montés, cacao amer ; la recette codifiée par l'Accademia Italiana della Cucina.",
+       "saisons": [
+        "toute-annee"
        ]
       }
      ]

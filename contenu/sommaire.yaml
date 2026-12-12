@@ -247,7 +247,7 @@ livres:
         titre: "L'Europe"
         description: "Pays par pays."
         chapitres:
-          - {id: europe-italie, titre: "Italie", fiches: [italie, risotto-champignons]}
+          - {id: europe-italie, titre: "Italie", fiches: [italie, spaghetti-carbonara, spaghetti-amatriciana, ragu-bolognese, pesto-genovese, pizza-margherita, risotto-champignons, costoletta-milanese, tiramisu]}
           - {id: europe-espagne, titre: "Espagne", fiches: [espagne]}
       - id: asie
         icone: monde

@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-12
+  titre: "Recettes d'Italie (7 recettes fidèles)"
+  details:
+    - "Spaghetti alla carbonara, costoletta alla milanese et tiramisù : recettes de l'Accademia Italiana della Cucina"
+    - "Ragù alla bolognese : recette déposée à Bologne en 2023"
+    - "Spaghetti all'amatriciana (ville d'Amatrice), pesto genovese au mortier (Ligurie), pizza margherita (cahier des charges STG)"
+- date: 2026-12-12
   titre: "Les cuisines du monde (8 fiches pays)"
   details:
     - "Europe : l'Italie, l'Espagne (avec les couleurs du jambon ibérique)"

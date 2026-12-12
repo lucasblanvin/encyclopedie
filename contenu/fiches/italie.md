@@ -92,9 +92,19 @@ La cuisine italienne repose sur une idée simple : **peu d'ingrédients, mais ex
 
 ## Plats incontournables
 
-Déjà dans le manuel : le [risotto aux champignons](fiche:risotto-champignons), la [sauce tomate](fiche:sauce-tomate) (base de nombreuses sauces italiennes).
+Recettes déjà dans le manuel :
 
-Fiches à venir : spaghetti alla carbonara, amatriciana, cacio e pepe, ragù alla bolognese et tagliatelle, lasagne alla bolognese, pesto genovese, pizza margherita, risotto alla milanese, ossobuco, vitello tonnato, saltimbocca, minestrone, focaccia, gnocchi de pommes de terre, panna cotta, tiramisù.
+- [Spaghetti alla carbonara](fiche:spaghetti-carbonara) — recette de l'Accademia Italiana della Cucina
+- [Spaghetti all'amatriciana](fiche:spaghetti-amatriciana) — recette de la ville d'Amatrice
+- [Ragù alla bolognese](fiche:ragu-bolognese) — recette déposée à Bologne (2023)
+- [Pesto genovese au mortier](fiche:pesto-genovese) — recette officielle ligure
+- [Pizza margherita napolitaine](fiche:pizza-margherita) — cahier des charges STG
+- [Risotto aux champignons](fiche:risotto-champignons)
+- [Costoletta alla milanese](fiche:costoletta-milanese) — recette de l'Accademia
+- [Tiramisù](fiche:tiramisu) — recette de l'Accademia
+- La [sauce tomate](fiche:sauce-tomate), base de nombreuses sauces italiennes
+
+À venir : cacio e pepe, lasagne alla bolognese, risotto alla milanese, ossobuco, vitello tonnato, saltimbocca, minestrone, focaccia, gnocchi, panna cotta.
 
 ## Repas, service et manières de table
 

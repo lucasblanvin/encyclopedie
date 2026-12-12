@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "c05f7beb11";
+const VERSION = "d00e43278d";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -47,6 +47,7 @@ const FICHIERS = [
  "data/fiches/choux.json",
  "data/fiches/ciseler-hacher-emincer.json",
  "data/fiches/congelation-decongelation.json",
+ "data/fiches/costoletta-milanese.json",
  "data/fiches/cote-porc-charcutiere.json",
  "data/fiches/coulis-compotes.json",
  "data/fiches/court-bouillon-nage.json",
@@ -133,6 +134,8 @@ const FICHIERS = [
  "data/fiches/pate-crepes-frire.json",
  "data/fiches/pate-feuilletee.json",
  "data/fiches/pate-sucree-sablee.json",
+ "data/fiches/pesto-genovese.json",
+ "data/fiches/pizza-margherita.json",
  "data/fiches/pocher-vapeur.json",
  "data/fiches/poeler.json",
  "data/fiches/poisson-duglere.json",
@@ -152,6 +155,7 @@ const FICHIERS = [
  "data/fiches/quatorze-allergenes.json",
  "data/fiches/quiche-lorraine.json",
  "data/fiches/ragouts.json",
+ "data/fiches/ragu-bolognese.json",
  "data/fiches/reception-tracabilite.json",
  "data/fiches/reglementation-hygiene.json",
  "data/fiches/risotto-champignons.json",
@@ -176,6 +180,8 @@ const FICHIERS = [
  "data/fiches/sole-bonne-femme.json",
  "data/fiches/sole-meuniere.json",
  "data/fiches/sous-vide-basse-temperature.json",
+ "data/fiches/spaghetti-amatriciana.json",
+ "data/fiches/spaghetti-carbonara.json",
  "data/fiches/sucres.json",
  "data/fiches/taillages-legumes.json",
  "data/fiches/tarte-aux-pommes.json",
@@ -183,6 +189,7 @@ const FICHIERS = [
  "data/fiches/tarte-tatin.json",
  "data/fiches/temperatures-reglementaires.json",
  "data/fiches/thailande.json",
+ "data/fiches/tiramisu.json",
  "data/fiches/tourner-legumes.json",
  "data/fiches/viandes-boucherie.json",
  "data/fiches/vinaigrette-sauces-froides.json",
