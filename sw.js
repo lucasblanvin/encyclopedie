@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "722437c8d8";
+const VERSION = "c05f7beb11";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -43,6 +43,7 @@ const FICHIERS = [
  "data/fiches/braiser.json",
  "data/fiches/brigade.json",
  "data/fiches/champignons-produit.json",
+ "data/fiches/chine.json",
  "data/fiches/choux.json",
  "data/fiches/ciseler-hacher-emincer.json",
  "data/fiches/congelation-decongelation.json",
@@ -66,6 +67,7 @@ const FICHIERS = [
  "data/fiches/desosser.json",
  "data/fiches/eclairs.json",
  "data/fiches/epices-bases.json",
+ "data/fiches/espagne.json",
  "data/fiches/examen-cap-cuisine.json",
  "data/fiches/farces.json",
  "data/fiches/farines-cereales.json",
@@ -92,6 +94,8 @@ const FICHIERS = [
  "data/fiches/histoire-cuisine-francaise.json",
  "data/fiches/hygiene-personnel.json",
  "data/fiches/iles-flottantes.json",
+ "data/fiches/inde.json",
+ "data/fiches/italie.json",
  "data/fiches/japon.json",
  "data/fiches/jus-de-veau.json",
  "data/fiches/lait-creme.json",
@@ -106,10 +110,13 @@ const FICHIERS = [
  "data/fiches/liaisons-amidon.json",
  "data/fiches/liaisons-froide-chaude.json",
  "data/fiches/liaisons-proteines.json",
+ "data/fiches/liban.json",
  "data/fiches/marche-en-avant.json",
  "data/fiches/marinades.json",
+ "data/fiches/maroc.json",
  "data/fiches/materiel-cuisine.json",
  "data/fiches/meringues.json",
+ "data/fiches/mexique.json",
  "data/fiches/modes-de-cuisson.json",
  "data/fiches/monter-au-beurre-reduire.json",
  "data/fiches/navarin-printanier.json",
@@ -175,6 +182,7 @@ const FICHIERS = [
  "data/fiches/tarte-citron-meringuee.json",
  "data/fiches/tarte-tatin.json",
  "data/fiches/temperatures-reglementaires.json",
+ "data/fiches/thailande.json",
  "data/fiches/tourner-legumes.json",
  "data/fiches/viandes-boucherie.json",
  "data/fiches/vinaigrette-sauces-froides.json",

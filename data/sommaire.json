@@ -2413,6 +2413,17 @@
      "titre": "Italie",
      "fiches": [
       {
+       "id": "italie",
+       "titre": "L'Italie",
+       "type": "pays",
+       "niveau": "BP",
+       "resume": "Une cuisine de produits et de régions, simple en apparence et exigeante dans le détail ; pâtes, risotto, huile d'olive, fromages et charcuteries d'appellation.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "Italia"
+      },
+      {
        "id": "risotto-champignons",
        "titre": "Risotto aux champignons (plat végétarien complet)",
        "type": "recette",
@@ -2421,6 +2432,23 @@
        "saisons": [
         "automne"
        ]
+      }
+     ]
+    },
+    {
+     "id": "europe-espagne",
+     "titre": "Espagne",
+     "fiches": [
+      {
+       "id": "espagne",
+       "titre": "L'Espagne",
+       "type": "pays",
+       "niveau": "BP",
+       "resume": "Huile d'olive, riz, jambon ibérique, tapas et sofrito ; une cuisine de régions et de partage, de la paella valencienne à la cuisine d'avant-garde catalane et basque.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "España"
       }
      ]
     }
@@ -2458,7 +2486,53 @@
     {
      "id": "asie-chine",
      "titre": "Chine",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "chine",
+       "titre": "La Chine",
+       "type": "pays",
+       "niveau": "BP",
+       "resume": "Huit grandes traditions régionales, le wok et la vapeur, l'équilibre des saveurs et des textures, la découpe avant la cuisson ; la cuisine la plus diverse du monde.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "中国 (Zhōngguó)"
+      }
+     ]
+    },
+    {
+     "id": "asie-thailande",
+     "titre": "Thaïlande",
+     "fiches": [
+      {
+       "id": "thailande",
+       "titre": "La Thaïlande",
+       "type": "pays",
+       "niveau": "BP",
+       "resume": "L'équilibre du salé, de l'acide, du sucré et du piquant ; pâtes de curry au mortier, herbes fraîches, riz jasmin et riz gluant ; tom yum kung inscrit à l'UNESCO en 2024.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "ประเทศไทย (Prathet Thai)"
+      }
+     ]
+    },
+    {
+     "id": "asie-inde",
+     "titre": "Inde",
+     "fiches": [
+      {
+       "id": "inde",
+       "titre": "L'Inde",
+       "type": "pays",
+       "niveau": "BP",
+       "resume": "Un continent de cuisines ; l'art des épices (masalas, tadka), du riz et des pains, une grande cuisine végétarienne, du tandoor du Nord aux currys de coco du Sud.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "भारत (Bhārat)"
+      }
+     ]
     }
    ]
   },
@@ -2477,7 +2551,36 @@
     {
      "id": "afrique-maroc",
      "titre": "Maroc",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "maroc",
+       "titre": "Le Maroc",
+       "type": "pays",
+       "niveau": "BP",
+       "resume": "Tajines, couscous, pastilla, ras el hanout, citrons confits et thé à la menthe ; une cuisine de cuissons lentes, d'épices douces et d'hospitalité, entre héritages amazigh, arabe, andalou et juif.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "المغرب (al-Maghrib)"
+      }
+     ]
+    },
+    {
+     "id": "moyen-orient-liban",
+     "titre": "Liban",
+     "fiches": [
+      {
+       "id": "liban",
+       "titre": "Le Liban",
+       "type": "pays",
+       "niveau": "BP",
+       "resume": "La table des mezzés, l'huile d'olive, le citron, le persil, le boulgour et les pois chiches ; taboulé, houmous, kebbé et man'ouché, une cuisine du Levant fraîche et généreuse.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "لبنان (Lubnān)"
+      }
+     ]
     }
    ]
   },
@@ -2493,6 +2596,23 @@
     "numero": 5
    },
    "chapitres": [
+    {
+     "id": "ameriques-mexique",
+     "titre": "Mexique",
+     "fiches": [
+      {
+       "id": "mexique",
+       "titre": "Le Mexique",
+       "type": "pays",
+       "niveau": "BP",
+       "resume": "Maïs nixtamalisé, haricots et piments ; tortillas, salsas, moles et tamales, une cuisine millénaire inscrite à l'UNESCO en 2010, bien loin du « tex-mex ».",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "México"
+      }
+     ]
+    },
     {
      "id": "ameriques-bresil",
      "titre": "Brésil",

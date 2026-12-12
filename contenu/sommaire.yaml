@@ -247,25 +247,30 @@ livres:
         titre: "L'Europe"
         description: "Pays par pays."
         chapitres:
-          - {id: europe-italie, titre: "Italie", fiches: [risotto-champignons]}
+          - {id: europe-italie, titre: "Italie", fiches: [italie, risotto-champignons]}
+          - {id: europe-espagne, titre: "Espagne", fiches: [espagne]}
       - id: asie
         icone: monde
         titre: "L'Asie"
         description: "Pays par pays."
         chapitres:
           - {id: asie-japon, titre: "Japon", fiches: [japon]}
-          - {id: asie-chine, titre: "Chine", fiches: []}
+          - {id: asie-chine, titre: "Chine", fiches: [chine]}
+          - {id: asie-thailande, titre: "Thaïlande", fiches: [thailande]}
+          - {id: asie-inde, titre: "Inde", fiches: [inde]}
       - id: afrique-moyen-orient
         icone: monde
         titre: "Afrique et Moyen-Orient"
         description: "Pays par pays."
         chapitres:
-          - {id: afrique-maroc, titre: "Maroc", fiches: []}
+          - {id: afrique-maroc, titre: "Maroc", fiches: [maroc]}
+          - {id: moyen-orient-liban, titre: "Liban", fiches: [liban]}
       - id: ameriques
         icone: monde
         titre: "Les Amériques"
         description: "Pays par pays."
         chapitres:
+          - {id: ameriques-mexique, titre: "Mexique", fiches: [mexique]}
           - {id: ameriques-bresil, titre: "Brésil", fiches: []}
       - id: courants
         icone: styles

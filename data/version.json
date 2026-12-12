@@ -1,6 +1,17 @@
 {
- "version": "722437c8d8",
+ "version": "c05f7beb11",
  "nouveautes": [
+  {
+   "date": "2026-12-12",
+   "titre": "Les cuisines du monde (8 fiches pays)",
+   "details": [
+    "Europe : l'Italie, l'Espagne (avec les couleurs du jambon ibérique)",
+    "Asie : la Chine (les huit grandes cuisines, le wok), l'Inde (épices, tadka, thali), la Thaïlande (pâtes de curry, équilibre des saveurs)",
+    "Afrique et Moyen-Orient : le Maroc (tajines, couscous), le Liban (mezzés, taboulé, kebbé)",
+    "Amériques : le Mexique (maïs nixtamalisé, piments, moles)",
+    "Fiche Japon complétée (tableau À retenir, liens Hygiène)"
+   ]
+  },
   {
    "date": "2026-12-12",
    "titre": "Les produits essentiels (20 fiches)",
@@ -289,5 +300,5 @@
    ]
   }
  ],
- "fiches": 154
+ "fiches": 162
 }

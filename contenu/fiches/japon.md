@@ -124,7 +124,7 @@ Fiches à venir : dashi, riz à sushi, miso shiru, sushi et sashimi, tempura, ra
 
 ## Hygiène {.hygiene}
 
-Poisson cru (sashimi, sushi) : risque de parasites (anisakis). En restauration, le poisson destiné à être consommé cru doit être **congelé** au préalable (au moins 24 h à −20 °C à cœur, ou selon les règles en vigueur), sauf s'il vient d'un fournisseur qui garantit ce traitement. Le riz à sushi assaisonné ne doit pas rester des heures à température ambiante. Voir la fiche Hygiène et HACCP (à venir).
+Poisson cru (sashimi, sushi) : risque de parasites (anisakis). En restauration, le poisson destiné à être consommé cru doit être **congelé** au préalable (au moins 24 h à −20 °C à cœur, ou selon les règles en vigueur), sauf s'il vient d'un fournisseur qui garantit ce traitement. Le riz à sushi assaisonné ne doit pas rester des heures à température ambiante. Voir [congeler et décongeler](fiche:congelation-decongelation) et [la méthode HACCP](fiche:haccp).
 
 ## Vocabulaire
 
@@ -158,6 +158,17 @@ Poisson cru (sashimi, sushi) : risque de parasites (anisakis). En restauration, 
 ## Chefs marquants
 
 Jiro Ono (sushi, Tokyo), Yoshihiro Murata (kaiseki, Kyoto), Seiji Yamamoto (cuisine japonaise moderne). Portraits à venir.
+
+## À retenir {.retenir}
+
+| Point | Repère |
+| --- | --- |
+| Philosophie | Révéler le goût du produit ; saison (shun), équilibre, présentation |
+| Bases | Dashi (kombu, bonite) et cuisson du riz |
+| Repas | Ichijū sansai : riz, soupe, trois accompagnements |
+| Assaisonnements | Sucre, sel, vinaigre, soja, miso, dans cet ordre ; le miso ne bout pas |
+| Hygiène | Poisson cru congelé au préalable (anisakis) |
+| UNESCO | Washoku, inscrit en 2013 |
 
 ## Pour aller plus loin
 
