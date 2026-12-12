@@ -1,6 +1,15 @@
 {
- "version": "d253f97351",
+ "version": "0420162244",
  "nouveautes": [
+  {
+   "date": "2026-12-12",
+   "titre": "Régions : 3 recettes fidèles de chefs",
+   "details": [
+    "Bourgogne : œufs en meurette d'Olivier Walch (Château du Clos de Vougeot)",
+    "Provence : bouillabaisse classique de Gérald Passedat (Le Petit Nice)",
+    "Dauphiné : gratin dauphinois de Laurent Gras (Chez le Per'Gras)"
+   ]
+  },
   {
    "date": "2026-12-12",
    "titre": "Cassoulet et far breton, dans l'esprit des chefs",
@@ -395,5 +404,5 @@
    ]
   }
  ],
- "fiches": 207
+ "fiches": 210
 }

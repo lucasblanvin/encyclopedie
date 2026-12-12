@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-12
+  titre: "Régions : 3 recettes fidèles de chefs"
+  details:
+    - "Bourgogne : œufs en meurette d'Olivier Walch (Château du Clos de Vougeot)"
+    - "Provence : bouillabaisse classique de Gérald Passedat (Le Petit Nice)"
+    - "Dauphiné : gratin dauphinois de Laurent Gras (Chez le Per'Gras)"
+- date: 2026-12-12
   titre: "Cassoulet et far breton, dans l'esprit des chefs"
   details:
     - "Cassoulet dans l'esprit de Christian Constant (Le Violon d'Ingres)"

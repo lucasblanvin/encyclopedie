@@ -2325,7 +2325,20 @@
     {
      "id": "france-bourgogne",
      "titre": "Bourgogne",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "oeufs-en-meurette",
+       "titre": "Œufs en meurette à la vigneronne",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Œufs pochés sur croûtons aillés, nappés d'une sauce au vin rouge de Bourgogne montée sur une mirepoix de viandes et de légumes caramélisée, avec lardons, petits oignons glacés et champignons. Recette fidèle d'Olivier Walch (Château du Clos de Vougeot).",
+       "saisons": [
+        "automne",
+        "hiver",
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "france-alsace-lorraine",
@@ -2406,7 +2419,19 @@
     {
      "id": "france-provence",
      "titre": "Provence et Côte d'Azur",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "bouillabaisse-passedat",
+       "titre": "Bouillabaisse classique de Gérald Passedat",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Bouillon de fumet, pommes de terre, fenouil, tomate, ail, safran et zeste d'orange ; sept poissons de roche ajoutés par fermeté et pochés hors du feu, puis homard et araignées ; servie arrosée d'une soupe de poissons de roche brûlante. Recette fidèle de Gérald Passedat (Le Petit Nice, Marseille).",
+       "saisons": [
+        "ete",
+        "automne"
+       ]
+      }
+     ]
     },
     {
      "id": "france-auvergne",
@@ -2416,7 +2441,20 @@
     {
      "id": "france-savoie",
      "titre": "Savoie et Dauphiné",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "gratin-dauphinois-gras",
+       "titre": "Gratin dauphinois du Per'Gras",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Pommes de terre anciennes émincées finement et non rincées, en couches salées et poivrées dans un plat frotté d'ail et beurré, couvertes de lait entier et de crème ; 20 minutes à 180 °C puis environ 20 minutes à 160 °C. Sans fromage, sans muscade. Recette fidèle de Laurent Gras (Chez le Per'Gras, Grenoble).",
+       "saisons": [
+        "automne",
+        "hiver",
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "france-corse",
