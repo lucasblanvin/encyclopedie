@@ -552,7 +552,10 @@
     const i = idx.findIndex((x) => x.id === id);
     return i >= 0 ? i + 1 : "";
   }
-  function duree(min) { return min >= 60 ? `${Math.floor(min / 60)} h${min % 60 ? " " + String(min % 60).padStart(2, "0") : ""}` : `${min} min`; }
+  function duree(min) {
+    if (min >= 2880) { const j = Math.round(min / 1440); return `${j} j`; }
+    return min >= 60 ? `${Math.floor(min / 60)} h${min % 60 ? " " + String(min % 60).padStart(2, "0") : ""}` : `${min} min`;
+  }
   const facteurs = {};
 
   function actionFiche(act, f, el, b) {

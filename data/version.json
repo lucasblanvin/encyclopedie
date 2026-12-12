@@ -1,6 +1,15 @@
 {
- "version": "a8ab4bd1e0",
+ "version": "1626984418",
  "nouveautes": [
+  {
+   "date": "2026-12-12",
+   "titre": "Recettes du Maroc (3 recettes fidèles)",
+   "details": [
+    "Couscous medfoun aux pigeons, de Fatéma Hal (Le Mansouria)",
+    "Poulet aux olives et aux citrons confits, de Joan Nathan",
+    "Citrons confits au sel, de Paula Wolfert"
+   ]
+  },
   {
    "date": "2026-12-12",
    "titre": "Recettes de Thaïlande (3 recettes fidèles de David Thompson)",
@@ -344,5 +353,5 @@
    ]
   }
  ],
- "fiches": 188
+ "fiches": 191
 }

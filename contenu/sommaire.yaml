@@ -263,7 +263,7 @@ livres:
         titre: "Afrique et Moyen-Orient"
         description: "Pays par pays."
         chapitres:
-          - {id: afrique-maroc, titre: "Maroc", fiches: [maroc]}
+          - {id: afrique-maroc, titre: "Maroc", fiches: [maroc, poulet-olives-citrons-confits, couscous-medfoun, citrons-confits]}
           - {id: moyen-orient-liban, titre: "Liban", fiches: [liban]}
       - id: ameriques
         icone: monde

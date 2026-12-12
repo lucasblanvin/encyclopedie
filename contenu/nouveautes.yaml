@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-12
+  titre: "Recettes du Maroc (3 recettes fidèles)"
+  details:
+    - "Couscous medfoun aux pigeons, de Fatéma Hal (Le Mansouria)"
+    - "Poulet aux olives et aux citrons confits, de Joan Nathan"
+    - "Citrons confits au sel, de Paula Wolfert"
+- date: 2026-12-12
   titre: "Recettes de Thaïlande (3 recettes fidèles de David Thompson)"
   details:
     - "Pad thaï et som tam (salade de papaye verte), tirés de Thai Street Food"

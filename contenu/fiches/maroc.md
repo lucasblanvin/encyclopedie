@@ -82,7 +82,13 @@ La cuisine marocaine est l'une des grandes cuisines du monde arabe et méditerra
 
 ## Plats incontournables
 
-Fiches à venir : couscous aux sept légumes, tajine de poulet aux citrons confits et olives, tajine d'agneau aux pruneaux et amandes, tajine de kefta aux œufs, pastilla au pigeon (ou au poulet), harira, tanjia, méchoui, rfissa, zaalouk, taktouka, salade d'oranges à la cannelle, briouates, msemen, baghrir, chebakia, cornes de gazelle, sellou, thé à la menthe.
+Recettes déjà dans le manuel :
+
+- [Poulet aux olives et aux citrons confits](fiche:poulet-olives-citrons-confits) — recette de Joan Nathan
+- [Couscous medfoun aux pigeons](fiche:couscous-medfoun) — recette de Fatéma Hal
+- [Citrons confits au sel](fiche:citrons-confits) — recette de Paula Wolfert
+
+À venir : couscous aux sept légumes, tajine d'agneau aux pruneaux et amandes, tajine de kefta aux œufs, pastilla, harira, tanjia, méchoui, rfissa, zaalouk, taktouka, salade d'oranges à la cannelle, briouates, msemen, baghrir, chebakia, cornes de gazelle, thé à la menthe.
 
 ## Repas, service et manières de table
 

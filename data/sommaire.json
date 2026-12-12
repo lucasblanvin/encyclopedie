@@ -2824,6 +2824,38 @@
         "toute-annee"
        ],
        "nom_origine": "المغرب (al-Maghrib)"
+      },
+      {
+       "id": "poulet-olives-citrons-confits",
+       "titre": "Poulet aux olives et aux citrons confits",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Poulet mariné une nuit à l'ail, au curcuma, au ras el hanout et à la coriandre, doré à l'huile d'olive, mijoté avec olives noires et écorce de citron confit. Recette fidèle de Joan Nathan (cuisine juive marocaine).",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "couscous-medfoun",
+       "titre": "Couscous medfoun aux pigeons (couscous « voilé »)",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Pigeons cuits au bouillon d'oignons, de safran et de cannelle, cachés sous un dôme de couscous en couches avec des oignons confits aux raisins ; décor de cannelle, sucre glace et amandes grillées. Recette fidèle de Fatéma Hal.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      },
+      {
+       "id": "citrons-confits",
+       "titre": "Citrons confits au sel",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Citrons entaillés en croix, frottés de gros sel, tassés dans un bocal et recouverts de jus de citron, puis mûris 30 jours ; on en utilise surtout l'écorce. Recette fidèle de Paula Wolfert.",
+       "saisons": [
+        "hiver",
+        "printemps"
+       ]
       }
      ]
     },
