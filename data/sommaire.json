@@ -2309,7 +2309,18 @@
     {
      "id": "france-lyonnais",
      "titre": "Lyonnais",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "poulet-au-vinaigre",
+       "titre": "Poulet au vinaigre",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Volaille découpée en 8, colorée doucement au beurre puis cuite au four ; échalotes revenues à blanc, déglacées au vinaigre de vin, réduction montée au beurre. Recette fidèle de Paul Bocuse.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "france-bourgogne",
@@ -2345,7 +2356,18 @@
     {
      "id": "france-bretagne",
      "titre": "Bretagne",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "far-breton",
+       "titre": "Far breton aux pruneaux",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Pâte très liquide de farine, sucre, œufs et lait chaud, versée dans un grand plat en céramique chauffé et beurré au beurre salé ; pruneaux ajoutés après 5 à 10 minutes, cuisson 200 puis 180 °C. À manger froid. Recette traditionnelle, d'après l'office de tourisme de Lorient Bretagne Sud.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "france-centre-berry",
@@ -2367,7 +2389,19 @@
     {
      "id": "france-sud-ouest",
      "titre": "Sud-Ouest",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cassoulet-castelnaudary",
+       "titre": "Cassoulet de Castelnaudary",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Haricots lingots trempés, blanchis puis cuits au bouillon de porc ; montés en cassole avec couennes, jarret confit, cuisses de canard et saucisse de Toulouse ; deux heures de four en cassant la croûte, puis une nuit de repos. Recette traditionnelle, d'après l'Agence de développement touristique de l'Aude.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      }
+     ]
     },
     {
      "id": "france-provence",

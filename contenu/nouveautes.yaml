@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-12
+  titre: "Régions de France : premières recettes"
+  details:
+    - "Lyonnais : poulet au vinaigre de Paul Bocuse"
+    - "Sud-Ouest : cassoulet de Castelnaudary"
+    - "Bretagne : far breton aux pruneaux"
+- date: 2026-12-12
   titre: "Recettes du Japon (6 recettes)"
   details:
     - "Ichiban dashi, recette fidèle de Yoshihiro Murata (Kikunoi, Kyoto)"

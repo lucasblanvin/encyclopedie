@@ -229,14 +229,14 @@ livres:
         titre: "La France — les régions"
         description: "Treize régions, leurs produits et leurs plats."
         chapitres:
-          - {id: france-lyonnais, titre: "Lyonnais", fiches: []}
+          - {id: france-lyonnais, titre: "Lyonnais", fiches: [poulet-au-vinaigre]}
           - {id: france-bourgogne, titre: "Bourgogne", fiches: []}
           - {id: france-alsace-lorraine, titre: "Alsace et Lorraine", fiches: [quiche-lorraine]}
           - {id: france-nord, titre: "Nord et Picardie", fiches: []}
           - {id: france-normandie, titre: "Normandie", fiches: []}
-          - {id: france-bretagne, titre: "Bretagne", fiches: []}
+          - {id: france-bretagne, titre: "Bretagne", fiches: [far-breton]}
           - {id: france-centre-berry, titre: "Centre et Berry", fiches: [tarte-tatin]}
-          - {id: france-sud-ouest, titre: "Sud-Ouest", fiches: []}
+          - {id: france-sud-ouest, titre: "Sud-Ouest", fiches: [cassoulet-castelnaudary]}
           - {id: france-provence, titre: "Provence et Côte d'Azur", fiches: []}
           - {id: france-auvergne, titre: "Auvergne et Limousin", fiches: []}
           - {id: france-savoie, titre: "Savoie et Dauphiné", fiches: []}
