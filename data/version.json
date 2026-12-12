@@ -1,6 +1,14 @@
 {
- "version": "1626984418",
+ "version": "a38fbc180b",
  "nouveautes": [
+  {
+   "date": "2026-12-12",
+   "titre": "Recettes du Liban (3 recettes fidèles)",
+   "details": [
+    "Taboulé libanais et moghrabié au poulet, de Kamal Mouzawak (Souk el Tayeb, Tawlet)",
+    "Fattouche, d'Anissa Helou"
+   ]
+  },
   {
    "date": "2026-12-12",
    "titre": "Recettes du Maroc (3 recettes fidèles)",
@@ -353,5 +361,5 @@
    ]
   }
  ],
- "fiches": 191
+ "fiches": 194
 }

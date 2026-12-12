@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-12
+  titre: "Recettes du Liban (3 recettes fidèles)"
+  details:
+    - "Taboulé libanais et moghrabié au poulet, de Kamal Mouzawak (Souk el Tayeb, Tawlet)"
+    - "Fattouche, d'Anissa Helou"
+- date: 2026-12-12
   titre: "Recettes du Maroc (3 recettes fidèles)"
   details:
     - "Couscous medfoun aux pigeons, de Fatéma Hal (Le Mansouria)"

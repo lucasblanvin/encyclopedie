@@ -264,7 +264,7 @@ livres:
         description: "Pays par pays."
         chapitres:
           - {id: afrique-maroc, titre: "Maroc", fiches: [maroc, poulet-olives-citrons-confits, couscous-medfoun, citrons-confits]}
-          - {id: moyen-orient-liban, titre: "Liban", fiches: [liban]}
+          - {id: moyen-orient-liban, titre: "Liban", fiches: [liban, taboule-libanais, fattouche, moghrabie]}
       - id: ameriques
         icone: monde
         titre: "Les Amériques"

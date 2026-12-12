@@ -2873,6 +2873,39 @@
         "toute-annee"
        ],
        "nom_origine": "لبنان (Lubnān)"
+      },
+      {
+       "id": "taboule-libanais",
+       "titre": "Taboulé libanais",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Une salade de persil plat émincé en un seul passage de couteau, avec menthe, tomate, oignon nouveau et à peine une cuillère de boulgour fin ; citron et huile d'olive au dernier moment. Recette fidèle de Kamal Mouzawak.",
+       "saisons": [
+        "printemps",
+        "ete"
+       ]
+      },
+      {
+       "id": "fattouche",
+       "titre": "Fattouche",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Salade de laitue, concombre, tomates, oignons nouveaux, persil, menthe et pourpier, avec du pain pita grillé enrobé de sumac et d'huile d'olive pour rester croustillant. Recette fidèle d'Anissa Helou.",
+       "saisons": [
+        "printemps",
+        "ete"
+       ]
+      },
+      {
+       "id": "moghrabie",
+       "titre": "Moghrabié au poulet",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Grosses perles de semoule épicées au carvi et à la cannelle, cuites au bouillon de poulet, avec pois chiches, oignons caramélisés, poulet et une sauce au roux de bouillon. Recette fidèle de Kamal Mouzawak.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
       }
      ]
     }

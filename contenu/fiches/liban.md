@@ -76,7 +76,13 @@ La cuisine libanaise est la plus connue des cuisines du **Levant** (Liban, Syrie
 
 ## Plats incontournables
 
-Fiches à venir : houmous, moutabbal, taboulé, fattouch, labneh, falafel, kebbé (nayyé, frite, au four), kafta, chich taouk, chawarma, feuilles de vigne farcies (warak enab), mjaddara (lentilles, riz ou boulgour, oignons frits), man'ouché au za'atar, fatayer, sfiha, moghrabiyé, knéfé, baklawa, maamoul, mouhallabiyé (flan au lait).
+Recettes déjà dans le manuel :
+
+- [Taboulé libanais](fiche:taboule-libanais) — recette de Kamal Mouzawak
+- [Fattouche](fiche:fattouche) — recette d'Anissa Helou
+- [Moghrabié au poulet](fiche:moghrabie) — recette de Kamal Mouzawak
+
+À venir : houmous, moutabbal, labneh, falafel, kebbé (nayyé, frite, au four), kafta, chich taouk, chawarma, feuilles de vigne farcies, mjaddara, man'ouché au za'atar, fatayer, sfiha, knéfé, baklawa, maamoul, mouhallabiyé.
 
 Le vrai **taboulé** libanais est une **salade de persil** finement ciselé, avec un peu de boulgour fin, de la tomate, de la menthe, de l'oignon, du citron et de l'huile d'olive. Ce n'est pas une salade de semoule.
 
@@ -170,6 +176,7 @@ Portraits à venir dans Les chefs.
 ## Pour aller plus loin
 
 - Anissa Helou, *Lebanese Cuisine* (1994) et *Feast: Food of the Islamic World* (2018).
+- Kamal Mouzawak, *Manger libanais*, Marabout, 2017.
 - Salma Hage, *The Lebanese Kitchen* (Phaidon, 2012), un large recueil de recettes familiales.
 - Le site de Souk el Tayeb, le marché de producteurs fondé par Kamal Mouzawak à Beyrouth.
 - Le dossier de l'UNESCO sur le man'ouché (2023).
