@@ -255,7 +255,7 @@ livres:
         description: "Pays par pays."
         chapitres:
           - {id: asie-japon, titre: "Japon", fiches: [japon]}
-          - {id: asie-chine, titre: "Chine", fiches: [chine]}
+          - {id: asie-chine, titre: "Chine", fiches: [chine, mapo-tofu, poulet-gong-bao, porc-braise-rouge, bar-vapeur-gingembre, riz-saute-yangzhou]}
           - {id: asie-thailande, titre: "Thaïlande", fiches: [thailande]}
           - {id: asie-inde, titre: "Inde", fiches: [inde]}
       - id: afrique-moyen-orient

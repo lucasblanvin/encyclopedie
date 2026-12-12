@@ -2638,6 +2638,57 @@
         "toute-annee"
        ],
        "nom_origine": "中国 (Zhōngguó)"
+      },
+      {
+       "id": "mapo-tofu",
+       "titre": "Mapo tofu",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Tofu poché, bœuf haché, pâte de fèves pimentée de Pixian, haricots noirs fermentés, ail, gingembre et ciboule, sauce liée et poivre du Sichuan. Recette fidèle de Fuchsia Dunlop.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "poulet-gong-bao",
+       "titre": "Poulet gong bao aux cacahuètes",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Dés de poulet marinés, sautés au wok avec piments secs et poivre du Sichuan, ail, gingembre, ciboule, sauce aigre-douce « litchi » et cacahuètes grillées. Recette fidèle de Fuchsia Dunlop.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "porc-braise-rouge",
+       "titre": "Porc braisé rouge du président Mao",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Poitrine de porc blanchie, enrobée de caramel, mijotée au vin de Shaoxing avec gingembre, badiane, cannelle et piments secs jusqu'à être fondante et laquée. Recette fidèle de Fuchsia Dunlop (Hunan).",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      },
+      {
+       "id": "bar-vapeur-gingembre",
+       "titre": "Bar à la vapeur, gingembre et ciboule",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Bar entier frotté de sel et de vin de Shaoxing, cuit 10 à 12 minutes à la vapeur, couvert de julienne de gingembre et de ciboule, arrosé d'huile fumante et de sauce soja. Recette fidèle de Fuchsia Dunlop (cuisine cantonaise).",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "riz-saute-yangzhou",
+       "titre": "Riz sauté de Yangzhou",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Riz jasmin cuit et refroidi, sauté au wok avec l'œuf, puis avec une garniture de porc, crevettes, jambon, poulet, shiitakés et petits pois mijotée au bouillon. Recette fidèle de Fuchsia Dunlop.",
+       "saisons": [
+        "toute-annee"
+       ]
       }
      ]
     },

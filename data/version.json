@@ -1,6 +1,16 @@
 {
- "version": "8ab285b01c",
+ "version": "d2bc362066",
  "nouveautes": [
+  {
+   "date": "2026-12-12",
+   "titre": "Recettes de Chine (5 recettes fidèles de Fuchsia Dunlop)",
+   "details": [
+    "Sichuan : mapo tofu, poulet gong bao aux cacahuètes",
+    "Hunan : porc braisé rouge du président Mao",
+    "Canton : bar à la vapeur, gingembre et ciboule",
+    "Jiangsu : riz sauté de Yangzhou"
+   ]
+  },
   {
    "date": "2026-12-12",
    "titre": "Recettes d'Espagne (7 recettes fidèles)",
@@ -318,5 +328,5 @@
    ]
   }
  ],
- "fiches": 176
+ "fiches": 181
 }

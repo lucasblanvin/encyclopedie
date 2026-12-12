@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "8ab285b01c";
+const VERSION = "d2bc362066";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -32,6 +32,7 @@ const FICHIERS = [
  "data/fiches/anti-gaspillage.json",
  "data/fiches/appareil-creme-prise.json",
  "data/fiches/auguste-escoffier.json",
+ "data/fiches/bar-vapeur-gingembre.json",
  "data/fiches/bavarois-mousses.json",
  "data/fiches/beurre-blanc.json",
  "data/fiches/beurre-matieres-grasses.json",
@@ -115,6 +116,7 @@ const FICHIERS = [
  "data/fiches/liaisons-froide-chaude.json",
  "data/fiches/liaisons-proteines.json",
  "data/fiches/liban.json",
+ "data/fiches/mapo-tofu.json",
  "data/fiches/marche-en-avant.json",
  "data/fiches/marinades.json",
  "data/fiches/maroc.json",
@@ -145,9 +147,11 @@ const FICHIERS = [
  "data/fiches/poisson-duglere.json",
  "data/fiches/pomme-de-terre-produit.json",
  "data/fiches/pommes-de-terre-cuissons.json",
+ "data/fiches/porc-braise-rouge.json",
  "data/fiches/pot-au-feu.json",
  "data/fiches/potage-parmentier.json",
  "data/fiches/poulet-bonne-femme.json",
+ "data/fiches/poulet-gong-bao.json",
  "data/fiches/poulet-saute-chasseur.json",
  "data/fiches/preparer-cephalopodes.json",
  "data/fiches/preparer-coquillages.json",
@@ -164,6 +168,7 @@ const FICHIERS = [
  "data/fiches/reception-tracabilite.json",
  "data/fiches/reglementation-hygiene.json",
  "data/fiches/risotto-champignons.json",
+ "data/fiches/riz-saute-yangzhou.json",
  "data/fiches/rotir.json",
  "data/fiches/roux.json",
  "data/fiches/safran.json",

@@ -91,7 +91,15 @@ La découpe se fait avant tout. Ensuite, les cuissons principales :
 
 ## Plats incontournables
 
-Fiches à venir : riz sauté (cantonais), mapo tofu, poulet kung pao, porc aigre-doux, porc au caramel (hongshao rou), canard laqué de Pékin, char siu, poisson entier à la vapeur au gingembre et à la ciboule, raviolis jiaozi, xiaolongbao, siu mai et har gow (dim sum), nouilles dan dan, soupe aigre-piquante, bœuf sauté aux légumes, tofu braisé, légumes verts sautés à l'ail.
+Recettes déjà dans le manuel (recettes fidèles de Fuchsia Dunlop) :
+
+- [Mapo tofu](fiche:mapo-tofu) — Sichuan
+- [Poulet gong bao aux cacahuètes](fiche:poulet-gong-bao) — Sichuan
+- [Porc braisé rouge du président Mao](fiche:porc-braise-rouge) — Hunan
+- [Bar à la vapeur, gingembre et ciboule](fiche:bar-vapeur-gingembre) — Canton
+- [Riz sauté de Yangzhou](fiche:riz-saute-yangzhou) — Jiangsu
+
+À venir : canard laqué de Pékin, char siu, raviolis jiaozi, xiaolongbao, dim sum, nouilles dan dan, soupe aigre-piquante, porc aigre-doux, légumes verts sautés à l'ail.
 
 ## Repas, service et manières de table
 

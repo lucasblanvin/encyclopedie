@@ -1,5 +1,12 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-12
+  titre: "Recettes de Chine (5 recettes fidèles de Fuchsia Dunlop)"
+  details:
+    - "Sichuan : mapo tofu, poulet gong bao aux cacahuètes"
+    - "Hunan : porc braisé rouge du président Mao"
+    - "Canton : bar à la vapeur, gingembre et ciboule"
+    - "Jiangsu : riz sauté de Yangzhou"
+- date: 2026-12-12
   titre: "Recettes d'Espagne (7 recettes fidèles)"
   details:
     - "Paella valenciana : recette officielle de la Communauté valencienne"
