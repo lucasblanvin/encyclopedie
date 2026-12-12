@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-12
+  titre: "Cassoulet et far breton, dans l'esprit des chefs"
+  details:
+    - "Cassoulet dans l'esprit de Christian Constant (Le Violon d'Ingres)"
+    - "Far breton dans l'esprit de Jean-Marc Pavoine (À la Belle Meunière)"
+    - "Gestes et secrets des chefs ; quantités du manuel, signalées comme telles"
+- date: 2026-12-12
   titre: "Régions de France : première recette de chef"
   details:
     - "Lyonnais : poulet au vinaigre de Paul Bocuse"

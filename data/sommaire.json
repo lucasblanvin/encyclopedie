@@ -2356,7 +2356,18 @@
     {
      "id": "france-bretagne",
      "titre": "Bretagne",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "far-breton-pavoine",
+       "titre": "Far breton aux pruneaux, dans l'esprit de Jean-Marc Pavoine",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Appareil riche en crème avec un peu de lait, amené doucement à 50 °C avant d'enfourner pour qu'il commence à cuire ; pruneaux au rhum, beurre demi-sel, départ à four chaud puis cuisson douce. Dans l'esprit de Jean-Marc Pavoine (À la Belle Meunière) ; quantités du manuel.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "france-centre-berry",
@@ -2378,7 +2389,19 @@
     {
      "id": "france-sud-ouest",
      "titre": "Sud-Ouest",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cassoulet-constant",
+       "titre": "Cassoulet, dans l'esprit de Christian Constant",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Haricots tarbais cuits avec poitrine, couenne et saucisson ; navarin d'agneau à part ; haricots finis à la graisse de canard avec les couennes et le jus du navarin ; montage en cassole avec confit de canard et saucisse de Toulouse, chapelure et graisse, puis four doux. Dans l'esprit de Christian Constant (Le Violon d'Ingres) ; quantités du manuel.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      }
+     ]
     },
     {
      "id": "france-provence",

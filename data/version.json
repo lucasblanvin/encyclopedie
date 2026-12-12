@@ -1,6 +1,15 @@
 {
- "version": "86c14f09b7",
+ "version": "d253f97351",
  "nouveautes": [
+  {
+   "date": "2026-12-12",
+   "titre": "Cassoulet et far breton, dans l'esprit des chefs",
+   "details": [
+    "Cassoulet dans l'esprit de Christian Constant (Le Violon d'Ingres)",
+    "Far breton dans l'esprit de Jean-Marc Pavoine (À la Belle Meunière)",
+    "Gestes et secrets des chefs ; quantités du manuel, signalées comme telles"
+   ]
+  },
   {
    "date": "2026-12-12",
    "titre": "Régions de France : première recette de chef",
@@ -386,5 +395,5 @@
    ]
   }
  ],
- "fiches": 205
+ "fiches": 207
 }
