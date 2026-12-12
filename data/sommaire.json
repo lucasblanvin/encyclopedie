@@ -2706,6 +2706,36 @@
         "toute-annee"
        ],
        "nom_origine": "ประเทศไทย (Prathet Thai)"
+      },
+      {
+       "id": "pad-thai",
+       "titre": "Pad thaï",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Nouilles de riz sautées au wok avec échalotes et œufs, sauce de sucre de palme, tamarin et nuoc-mâm, tofu, crevettes séchées, radis salé, cacahuètes, pousses de soja et ciboulette chinoise. Recette fidèle de David Thompson.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "som-tam",
+       "titre": "Som tam (salade de papaye verte)",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Papaye verte effilée, écrasée au mortier avec ail, piments, cacahuètes, crevettes séchées, tomates et haricots kilomètre, assaisonnée de sucre de palme, nam pla, citron vert et tamarin. Recette fidèle de David Thompson.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "poulet-curry-rouge-basilic",
+       "titre": "Poulet sauté au curry rouge, poivre vert et basilic sacré",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Poulet coupé avec l'os, doré dans la graisse, frit avec une pâte d'ail et de piment, puis mijoté dans une pâte de curry rouge pilée au mortier jusqu'à une sauce courte et huileuse ; poivre vert et basilic sacré. Recette fidèle de David Thompson.",
+       "saisons": [
+        "toute-annee"
+       ]
       }
      ]
     },

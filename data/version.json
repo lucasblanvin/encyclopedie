@@ -1,6 +1,14 @@
 {
- "version": "0dab9f43c1",
+ "version": "a8ab4bd1e0",
  "nouveautes": [
+  {
+   "date": "2026-12-12",
+   "titre": "Recettes de Thaïlande (3 recettes fidèles de David Thompson)",
+   "details": [
+    "Pad thaï et som tam (salade de papaye verte), tirés de Thai Street Food",
+    "Poulet sauté au curry rouge, poivre vert et basilic sacré, avec la pâte de curry pilée au mortier"
+   ]
+  },
   {
    "date": "2026-12-12",
    "titre": "Recettes d'Inde (4 recettes fidèles de Madhur Jaffrey)",
@@ -336,5 +344,5 @@
    ]
   }
  ],
- "fiches": 185
+ "fiches": 188
 }

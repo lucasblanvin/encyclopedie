@@ -83,7 +83,13 @@ La cuisine thaïe cherche dans chaque plat, et dans chaque repas, **l'équilibre
 
 ## Plats incontournables
 
-Fiches à venir : tom yum kung, tom kha gai, curry vert (gaeng keow wan), curry rouge, curry panang, curry massaman, pad thaï, pad kra pao, pad see ew, som tam, larb, yam woon sen, khao soi, gai yang, khao man gai, tod man pla, riz gluant à la mangue (khao niao mamuang).
+Recettes déjà dans le manuel (recettes fidèles de David Thompson) :
+
+- [Pad thaï](fiche:pad-thai) — cuisine de rue
+- [Som tam (salade de papaye verte)](fiche:som-tam) — Isan
+- [Poulet sauté au curry rouge, poivre vert et basilic sacré](fiche:poulet-curry-rouge-basilic) — avec la pâte de curry rouge pilée au mortier
+
+À venir : tom yum kung, tom kha gai, curry vert, curry panang, curry massaman, pad kra pao, pad see ew, larb, khao soi, gai yang, khao man gai, tod man pla, riz gluant à la mangue.
 
 ## Repas, service et manières de table
 
