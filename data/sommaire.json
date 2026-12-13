@@ -4120,6 +4120,36 @@
        "saisons": [
         "toute-annee"
        ]
+      },
+      {
+       "id": "vins-loire",
+       "titre": "Les vins de la Loire",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Le long du plus long fleuve de France, de l'Atlantique au Massif central : Pays nantais (muscadet), Anjou-Saumur (chenin, cabernet franc, liquoreux du Layon), Touraine (Vouvray, Chinon, Bourgueil), Centre-Loire (Sancerre, Pouilly-Fumé, Quincy, Reuilly, Menetou-Salon). Cépages, appellations, styles et accords avec la cuisine ligérienne.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "vins-alsace",
+       "titre": "Les vins d'Alsace",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Un vignoble de vins de cépage au pied des Vosges : géographie et climat, les trois AOC (alsace, alsace grand cru, crémant d'Alsace), les cépages et leur style, les 51 grands crus, vendanges tardives et sélection de grains nobles, la flûte d'Alsace, le service et les accords avec la cuisine alsacienne.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "vins-rhone",
+       "titre": "Les vins de la vallée du Rhône",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "De Vienne à Avignon : le Rhône septentrional (syrah et viognier sur granite : Côte-Rôtie, Condrieu, Hermitage, Cornas) et le Rhône méridional (assemblages de grenache sur galets roulés : Châteauneuf-du-Pape, Gigondas, Tavel). La pyramide des Côtes du Rhône, les crus, les vins doux naturels, les autres AOC, et les accords.",
+       "saisons": [
+        "toute-annee"
+       ]
       }
      ]
     },

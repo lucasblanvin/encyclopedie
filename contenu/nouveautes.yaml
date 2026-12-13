@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "Vins de France : Loire, Alsace, Rhône"
+  details:
+    - "Les vins de la Loire (Nantais, Anjou-Saumur, Touraine, Centre-Loire)"
+    - "Les vins d'Alsace (cépages, grands crus, VT et SGN, crémant)"
+    - "Les vins de la vallée du Rhône (nord et sud, crus, Châteauneuf-du-Pape)"
+- date: 2026-12-13
   titre: "Vins de France : Bordeaux, Bourgogne, Champagne"
   details:
     - "Les vins de Bordeaux (rives, appellations, classements)"
