@@ -30,9 +30,9 @@ recette:
         - {id: citron, nom: Citron jaune non traité, qte: 1, unite: pièce}
         - {id: ciboulette, nom: Bottes de ciboulette, qte: 2, unite: pièce}
         - {id: echalote, nom: Échalote, qte: 1, unite: pièce}
-        - {id: vinaigre, nom: Vinaigre de riz blanc, qte: 3, unite: cl}
-        - {id: mirin, nom: Mirin, qte: 2, unite: cl}
-        - {id: sake, nom: Saké (facultatif), qte: 1, unite: cl}
+        - {id: vinaigre, nom: Vinaigre de riz blanc, qte: 3, unite: cL}
+        - {id: mirin, nom: Mirin, qte: 2, unite: cL}
+        - {id: sake, nom: Saké (facultatif), qte: 1, unite: cL}
     - groupe: Petits pois et finition
       items:
         - {id: pois, nom: Petits pois frais écossés, qte: 200, unite: g}

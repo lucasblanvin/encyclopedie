@@ -1609,12 +1609,44 @@
     {
      "id": "sauces-modernes",
      "titre": "Sauces modernes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "sauce-vierge",
+       "titre": "Sauce vierge, dans l'esprit de Michel Guérard",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La sauce de la nouvelle cuisine, créée par Michel Guérard en 1976 : tomate fraîche, huile d'olive, jus de citron et herbes fraîches, infusées une à deux heures ou tiédies doucement, sans liaison ni beurre. Dans l'esprit de Michel Guérard.",
+       "saisons": [
+        "ete"
+       ]
+      }
+     ]
     },
     {
      "id": "sauces-monde",
      "titre": "Sauces du monde",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "chimichurri-mallmann",
+       "titre": "Chimichurri de Francis Mallmann",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La sauce nationale de la viande en Argentine, version Mallmann : une saumure chaude au sel et au piment, refroidie, puis persil, origan, thym, romarin, laurier, beaucoup d'ail, vinaigre de vin rouge et huile d'olive. Meilleure après quelques jours. Recette fidèle de Francis Mallmann, Seven Fires.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "romesco-andres",
+       "titre": "Sauce romesco de José Andrés",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La grande sauce catalane, née à Tarragone : poivron, tomates, ail et oignon rôtis, piments ñora, amandes et pain dorés à l'huile, vinaigre de xérès, pimentón et huile d'olive, mixés en une sauce épaisse. Recette fidèle de José Andrés.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },

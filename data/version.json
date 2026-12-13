@@ -1,6 +1,15 @@
 {
- "version": "db065c3dd9",
+ "version": "124a1615c8",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Sauces modernes et sauces du monde",
+   "details": [
+    "Sauce vierge, dans l'esprit de Michel Guérard",
+    "Chimichurri de Francis Mallmann",
+    "Romesco de José Andrés"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "La cuisine moderne s'ouvre",
@@ -532,5 +541,5 @@
    ]
   }
  ],
- "fiches": 249
+ "fiches": 252
 }

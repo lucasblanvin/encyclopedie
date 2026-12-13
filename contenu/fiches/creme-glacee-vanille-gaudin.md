@@ -19,7 +19,7 @@ recette:
     - groupe: Crème glacée
       items:
         - {id: vanille, nom: Gousses de vanille de Taha'a, qte: 2, unite: pièce}
-        - {id: lait, nom: Lait entier, qte: 25, unite: cl}
+        - {id: lait, nom: Lait entier, qte: 25, unite: cL}
         - {id: creme, nom: Crème liquide entière, qte: 250, unite: g}
         - {id: jaunes, nom: Jaunes d'œufs, qte: 6, unite: pièce}
         - {id: sucre, nom: Sucre semoule, qte: 55, unite: g}
