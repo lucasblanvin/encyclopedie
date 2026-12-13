@@ -1645,6 +1645,36 @@
        "saisons": [
         "toute-annee"
        ]
+      },
+      {
+       "id": "nuoc-cham-nguyen",
+       "titre": "Nuoc cham d'Andrea Nguyen",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La sauce de table vietnamienne : jus de citron vert, sucre et eau tiède, puis sauce de poisson ajoutée petit à petit jusqu'à l'équilibre acide, sucré, salé, et enfin piment et ail. Recette fidèle d'Andrea Nguyen, Into the Vietnamese Kitchen.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "toum-abood",
+       "titre": "Toum de Maureen Abood",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La sauce à l'ail libanaise, une émulsion sans œuf : de l'ail mixé avec le sel, puis l'huile ajoutée goutte à goutte jusqu'à une crème épaisse, et enfin le citron et l'eau glacée. Recette fidèle de Maureen Abood.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "chermoula-msouli",
+       "titre": "Chermoula de Hassan M'Souli",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La marinade maîtresse de la cuisine marocaine, version Hassan M'Souli : oignon, ail, persil, coriandre, cumin, paprika, piment, gingembre, safran, laurier, citron confit, jus de citron et huile d'olive, reposés 30 minutes. Recette fidèle de Hassan M'Souli.",
+       "saisons": [
+        "toute-annee"
+       ]
       }
      ]
     }

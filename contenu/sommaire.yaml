@@ -146,7 +146,7 @@ livres:
           - {id: sauces-emulsionnees, titre: "Sauces émulsionnées", fiches: [sauce-hollandaise, sauce-bearnaise, beurre-blanc, sauce-mayonnaise]}
           - {id: sauces-froides-beurres, titre: "Sauces froides et beurres composés", fiches: [vinaigrette-sauces-froides, beurres-composes]}
           - {id: sauces-modernes, titre: "Sauces modernes", fiches: [sauce-vierge]}
-          - {id: sauces-monde, titre: "Sauces du monde", fiches: [chimichurri-mallmann, romesco-andres]}
+          - {id: sauces-monde, titre: "Sauces du monde", fiches: [chimichurri-mallmann, romesco-andres, nuoc-cham-nguyen, toum-abood, chermoula-msouli]}
       - id: farces
         icone: techniques
         titre: "Farces et appareils"

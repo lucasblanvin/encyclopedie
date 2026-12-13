@@ -1,6 +1,15 @@
 {
- "version": "124a1615c8",
+ "version": "fcadfc2587",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Trois sauces du monde",
+   "details": [
+    "Nuoc cham d'Andrea Nguyen (Vietnam)",
+    "Toum de Maureen Abood (Liban)",
+    "Chermoula de Hassan M'Souli (Maroc)"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Sauces modernes et sauces du monde",
@@ -541,5 +550,5 @@
    ]
   }
  ],
- "fiches": 252
+ "fiches": 255
 }
