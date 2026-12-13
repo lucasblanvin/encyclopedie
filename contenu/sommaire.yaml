@@ -168,7 +168,7 @@ livres:
           - {id: cremes, titre: "Crèmes", fiches: [creme-patissiere, creme-anglaise, creme-chantilly, creme-amande-frangipane, creme-au-beurre, appareil-creme-prise]}
           - {id: biscuits-meringues, titre: "Biscuits et meringues", fiches: [genoise, biscuits, meringues]}
           - {id: chocolat-sucre, titre: "Chocolat et sucre", fiches: [sirops-caramel, ganache-chocolat]}
-          - {id: glaces, titre: "Glaces et sorbets", fiches: []}
+          - {id: glaces, titre: "Glaces et sorbets", fiches: [faire-glaces-sorbets, sorbet-chocolat-herme]}
           - {id: entremets, titre: "Entremets", fiches: [bavarois-mousses, paris-brest]}
           - {id: petits-fours, titre: "Petits fours et mignardises", fiches: [eclairs]}
           - {id: desserts, titre: "Desserts", fiches: [coulis-compotes, tarte-aux-pommes, tarte-citron-meringuee, creme-caramel, iles-flottantes]}
@@ -177,7 +177,7 @@ livres:
         titre: "Boulangerie et viennoiserie"
         description: "Pains, viennoiseries, brioches."
         chapitres:
-          - {id: pains, titre: "Boulangerie et pains", fiches: [baguette-kayser]}
+          - {id: pains, titre: "Boulangerie et pains", fiches: [baguette-kayser, pain-campagne-kayser]}
           - {id: viennoiserie, titre: "Viennoiseries et brioches", fiches: [pate-brioche]}
       - id: charcuterie
         icone: charcuterie

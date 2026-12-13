@@ -1867,7 +1867,28 @@
     {
      "id": "glaces",
      "titre": "Glaces et sorbets",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "faire-glaces-sorbets",
+       "titre": "Faire des glaces et des sorbets",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "La différence entre crème glacée et sorbet, le rôle du sucre, de la matière grasse et des matières sèches, la base anglaise cuite à 82-85 °C, le refroidissement rapide, la maturation au froid, le turbinage, le stockage à -18 °C et les règles d'hygiène.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "sorbet-chocolat-herme",
+       "titre": "Sorbet au chocolat de Pierre Hermé",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Chocolat noir, sucre et eau portés doucement à ébullition puis cuits 2 minutes, mixés, refroidis sur glace, turbinés et pris 3 heures au congélateur ; sans œufs ni crème, servi avec quelques cristaux de sel. Recette fidèle de Pierre Hermé.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "entremets",
@@ -1993,6 +2014,16 @@
        "type": "recette",
        "niveau": "CAP",
        "resume": "Autolyse farine-eau d'1 heure, puis levain naturel, un peu de levure et sel ; pâte à 23-24 °C, pointage 1 heure, division en 3, détente 30 minutes, façonnage, apprêt 2 heures sur couche, cuisson 22 à 23 minutes à 250 °C avec buée. Recette fidèle d'Éric Kayser.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "pain-campagne-kayser",
+       "titre": "Pain de campagne d'Éric Kayser",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Farine blanche et 10 % de seigle, levain naturel et un peu de levure, pâte à 23-24 °C ; pétrissage, pointage 2 heures avec un rabat, façonnage en bâtard, apprêt 1 h 30 en banneton, cuisson 30 minutes au moins à 230 °C. Recette fidèle d'Éric Kayser.",
        "saisons": [
         "toute-annee"
        ]
