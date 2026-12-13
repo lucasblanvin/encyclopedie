@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "89a1b21a56";
+const VERSION = "db065c3dd9";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -41,6 +41,7 @@ const FICHIERS = [
  "data/fiches/beurre-matieres-grasses.json",
  "data/fiches/beurres-composes.json",
  "data/fiches/biscuits.json",
+ "data/fiches/bistronomie-naturalite.json",
  "data/fiches/blanquette-de-veau.json",
  "data/fiches/boeuf-bourguignon.json",
  "data/fiches/bouillabaisse-passedat.json",
@@ -109,6 +110,7 @@ const FICHIERS = [
  "data/fiches/gambas-al-ajillo.json",
  "data/fiches/ganache-chocolat.json",
  "data/fiches/gazpacho-andaluz.json",
+ "data/fiches/gelifiants.json",
  "data/fiches/genoise.json",
  "data/fiches/glace-demi-glace.json",
  "data/fiches/gratin-dauphinois-gras.json",
@@ -132,6 +134,7 @@ const FICHIERS = [
  "data/fiches/lait-creme.json",
  "data/fiches/le-gibier.json",
  "data/fiches/le-koji.json",
+ "data/fiches/le-siphon.json",
  "data/fiches/legumes-feuilles-tiges.json",
  "data/fiches/legumes-fruits.json",
  "data/fiches/legumes-racines.json",
@@ -222,6 +225,7 @@ const FICHIERS = [
  "data/fiches/rougail-rangama.json",
  "data/fiches/roux.json",
  "data/fiches/safran.json",
+ "data/fiches/salade-asperges-camdeborde.json",
  "data/fiches/salmorejo-cordobes.json",
  "data/fiches/salsa-verde-cruda.json",
  "data/fiches/sauce-bearnaise.json",
@@ -240,6 +244,7 @@ const FICHIERS = [
  "data/fiches/securite-cuisine.json",
  "data/fiches/sel-nitrite.json",
  "data/fiches/sel-vinaigres-condiments.json",
+ "data/fiches/siphon-chevre-bouttier.json",
  "data/fiches/sirops-caramel.json",
  "data/fiches/sole-bonne-femme.json",
  "data/fiches/sole-meuniere.json",

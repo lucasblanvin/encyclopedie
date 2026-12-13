@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "La cuisine moderne s'ouvre"
+  details:
+    - "Texturants : la gélatine, l'agar-agar et la pectine, avec les dosages"
+    - "Appareils : le siphon et les espumas ; chèvre, petits pois et algues de Maxime Bouttier"
+    - "Courants : la bistronomie et la naturalité ; salade d'asperges d'Yves Camdeborde"
+- date: 2026-12-13
   titre: "Glaces et sorbets"
   details:
     - "Crème glacée à la vanille de Taha'a d'Antoine Gaudin"

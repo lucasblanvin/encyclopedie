@@ -203,10 +203,10 @@ livres:
         titre: "La cuisine moderne"
         description: "Texturants, dressage, appareils, courants modernes."
         chapitres:
-          - {id: texturants, titre: "Texturants", fiches: []}
+          - {id: texturants, titre: "Texturants", fiches: [gelifiants]}
           - {id: dressage, titre: "Dressage et création", fiches: []}
-          - {id: appareils, titre: "Appareils modernes", fiches: []}
-          - {id: courants-modernes, titre: "Courants modernes (bistronomie, naturalité)", fiches: []}
+          - {id: appareils, titre: "Appareils modernes", fiches: [le-siphon, siphon-chevre-bouttier]}
+          - {id: courants-modernes, titre: "Courants modernes (bistronomie, naturalité)", fiches: [bistronomie-naturalite, salade-asperges-camdeborde]}
 
   - id: les-cuisines
     numero: 5

@@ -1,6 +1,15 @@
 {
- "version": "89a1b21a56",
+ "version": "db065c3dd9",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "La cuisine moderne s'ouvre",
+   "details": [
+    "Texturants : la gélatine, l'agar-agar et la pectine, avec les dosages",
+    "Appareils : le siphon et les espumas ; chèvre, petits pois et algues de Maxime Bouttier",
+    "Courants : la bistronomie et la naturalité ; salade d'asperges d'Yves Camdeborde"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Glaces et sorbets",
@@ -523,5 +532,5 @@
    ]
   }
  ],
- "fiches": 244
+ "fiches": 249
 }

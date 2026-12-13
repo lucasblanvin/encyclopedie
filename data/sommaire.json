@@ -2407,7 +2407,18 @@
     {
      "id": "texturants",
      "titre": "Texturants",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "gelifiants",
+       "titre": "Les gélifiants (gélatine, agar-agar, pectine)",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Origine, mode d'emploi, températures de prise et de fusion, dosages et pièges de la gélatine, de l'agar-agar et de la pectine ; le tableau des dosages de gélatine par usage, de l'espuma au jambon persillé ; comment remplacer l'un par l'autre.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "dressage",
@@ -2417,12 +2428,54 @@
     {
      "id": "appareils",
      "titre": "Appareils modernes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "le-siphon",
+       "titre": "Le siphon et les espumas",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Le principe du siphon (gaz N2O sous pression), l'invention de l'espuma par Ferran Adrià en 1994, les bases (crème, gélatine, blancs, purée), le remplissage, les cartouches, l'usage chaud ou froid, les erreurs à éviter et les règles d'hygiène.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "siphon-chevre-bouttier",
+       "titre": "Chèvre, petits pois, algues et ciboulette de Maxime Bouttier",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Une assiette de chef en quatre éléments : crème crue fermière au fond, tartare d'algues (laitue de mer et dulse) au citron, au vinaigre de riz et au mirin, petits pois à l'anglaise mondés, et un siphon de chèvre frais, crème et blancs, posé dessus. Recette fidèle de Maxime Bouttier (Géosmine, Paris), Gault&Millau.",
+       "saisons": [
+        "printemps"
+       ]
+      }
+     ]
     },
     {
      "id": "courants-modernes",
      "titre": "Courants modernes (bistronomie, naturalité)",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "bistronomie-naturalite",
+       "titre": "La bistronomie et la naturalité",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Deux courants qui ont changé la cuisine française. La bistronomie, née avec La Régalade d'Yves Camdeborde en 1992 : une cuisine de chef à prix de bistrot. La naturalité, lancée par Alain Ducasse au Plaza Athénée en 2014 : sans viande, autour de la trilogie poissons, légumes, céréales.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "salade-asperges-camdeborde",
+       "titre": "Salade d'asperges vertes, pamplemousse et œuf poché d'Yves Camdeborde",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Asperges vertes al dente, suprêmes de pamplemousse rose et copeaux de parmesan, un œuf poché au centre, roquette, graines de tournesol torréfiées et huile d'olive fruitée. Une entrée de bistronomie simple et précise. Recette fidèle d'Yves Camdeborde, Europe 1.",
+       "saisons": [
+        "printemps"
+       ]
+      }
+     ]
     }
    ]
   },
