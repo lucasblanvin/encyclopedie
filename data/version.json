@@ -1,6 +1,15 @@
 {
- "version": "aef7e4bec6",
+ "version": "9a76a3c8b0",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Fermentation : koji, kombucha et vinaigre",
+   "details": [
+    "Le koji : ce que c'est, à quoi il sert, conditions de culture, sécurité",
+    "Kombucha à la pomme du Noma",
+    "Vinaigre de courge butternut du Noma"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Fermentation : premières fiches",
@@ -472,5 +481,5 @@
    ]
   }
  ],
- "fiches": 229
+ "fiches": 232
 }

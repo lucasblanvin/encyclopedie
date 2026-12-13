@@ -195,9 +195,9 @@ livres:
         description: "Lactofermentation, koji, boissons fermentées, levains, vinaigres."
         chapitres:
           - {id: lactofermentation, titre: "Légumes lactofermentés", fiches: [lactofermenter, kimchi-maangchi, myrtilles-lactofermentees-noma]}
-          - {id: koji, titre: "Koji et dérivés", fiches: []}
-          - {id: boissons-fermentees, titre: "Boissons fermentées", fiches: []}
-          - {id: levains-vinaigres, titre: "Levains et vinaigres", fiches: []}
+          - {id: koji, titre: "Koji et dérivés", fiches: [le-koji]}
+          - {id: boissons-fermentees, titre: "Boissons fermentées", fiches: [kombucha-pomme-noma]}
+          - {id: levains-vinaigres, titre: "Levains et vinaigres", fiches: [vinaigre-butternut-noma]}
       - id: moderne
         icone: moderne
         titre: "La cuisine moderne"

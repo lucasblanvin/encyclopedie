@@ -2221,17 +2221,52 @@
     {
      "id": "koji",
      "titre": "Koji et dérivés",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "le-koji",
+       "titre": "Le koji",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Ce qu'est le koji (céréale cuite sur laquelle pousse le champignon Aspergillus oryzae), à quoi il sert (miso, sauce soja, saké, mirin, shio koji, garum), les conditions de culture (environ 30 °C, 70 à 75 % d'humidité, 2 à 3 jours), le koji d'orge perlée du Noma et les règles de sécurité.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "boissons-fermentees",
      "titre": "Boissons fermentées",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "kombucha-pomme-noma",
+       "titre": "Kombucha à la pomme du Noma",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Jus de pomme non filtré ensemencé avec un peu de kombucha non pasteurisé et une mère de kombucha (SCOBY), couvert d'un linge et fermenté au chaud 7 à 10 jours, sans sucre ajouté. Recette fidèle de René Redzepi et David Zilber (Noma).",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      }
+     ]
     },
     {
      "id": "levains-vinaigres",
      "titre": "Levains et vinaigres",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "vinaigre-butternut-noma",
+       "titre": "Vinaigre de courge butternut du Noma",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Jus de butternut ensemencé avec 23,4 % de son poids de vinaigre non pasteurisé, additionné de 20 % d'alcool neutre, puis fermenté 10 à 14 jours avec une pompe à air jusqu'à ce que l'alcool ait disparu ; un vinaigre doux, presque une sauce. Recette fidèle de René Redzepi et David Zilber (Noma).",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      }
+     ]
     }
    ]
   },
