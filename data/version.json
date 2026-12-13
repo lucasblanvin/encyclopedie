@@ -1,6 +1,15 @@
 {
- "version": "b431e7172b",
+ "version": "9fe14652a0",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Vins de France : Beaujolais, Languedoc-Roussillon, Provence et Corse",
+   "details": [
+    "Les vins du Beaujolais (gamay, 10 crus, beaujolais nouveau)",
+    "Les vins du Languedoc et du Roussillon (Pays d'Oc, AOP, vins doux naturels)",
+    "Les vins de Provence et de Corse (rosé, Bandol, cépages corses)"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Vins de France : Loire, Alsace, Rhône",
@@ -663,5 +672,5 @@
    ]
   }
  ],
- "fiches": 302
+ "fiches": 305
 }

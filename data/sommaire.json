@@ -4150,6 +4150,37 @@
        "saisons": [
         "toute-annee"
        ]
+      },
+      {
+       "id": "vins-beaujolais",
+       "titre": "Les vins du Beaujolais",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Le pays du gamay, entre Mâcon et Lyon : les 12 AOC (beaujolais, beaujolais-villages et les 10 crus, du sud au nord), le beaujolais nouveau et son troisième jeudi de novembre, la macération des vins primeurs, le style de chaque cru, le service frais et les accords avec la cuisine lyonnaise.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "vins-languedoc-roussillon",
+       "titre": "Les vins du Languedoc et du Roussillon",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Le plus grand vignoble de France, du Gard aux Pyrénées : IGP Pays d'Oc et vins de cépage, AOP du Languedoc (Corbières, Minervois, Saint-Chinian, Faugères, Pic Saint-Loup, Picpoul de Pinet, Limoux), du Roussillon (Collioure, Côtes du Roussillon), les vins doux naturels (Banyuls, Maury, Rivesaltes, muscats), le mutage, le rancio et les accords.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "vins-provence-corse",
+       "titre": "Les vins de Provence et de Corse",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "La Provence, capitale du rosé (près de 90 % de sa production) : Côtes de Provence et ses dénominations, Coteaux d'Aix, Coteaux Varois, et les petites AOP (Bandol, Cassis, Bellet, Palette, Baux-de-Provence). La Corse : ses cépages propres (niellucciu, sciaccarellu, vermentinu), ses neuf appellations et le muscat du Cap Corse. Accords avec la cuisine méditerranéenne.",
+       "saisons": [
+        "printemps",
+        "ete"
+       ]
       }
      ]
     },
