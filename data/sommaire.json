@@ -2815,7 +2815,19 @@
     {
      "id": "france-normandie",
      "titre": "Normandie",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "paleron-cidre-fouchet",
+       "titre": "Paleron de bœuf braisé au cidre de Jordan Fouchet",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Paleron braisé 3 heures au cidre avec carottes, échalotes, lard fumé, poivre et coriandre en grains, puis effiloché ; servi avec chou pointu au beurre, ketchup de coing au vinaigre de cidre et pickles de graines de moutarde. Recette fidèle de Jordan Fouchet (Louisette, Rouen), Gault&Millau, complétée là où la source se tait.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      }
+     ]
     },
     {
      "id": "france-bretagne",
@@ -2944,6 +2956,17 @@
         "printemps",
         "automne"
        ]
+      },
+      {
+       "id": "chapon-brocciu-andrews",
+       "titre": "Filet de chapon, raviole au brocciu et blettes à la nepita de Simon Andrews",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Une assiette de chef corse : filets de chapon (rascasse) poêlés côté peau, une raviole au brocciu fermier et à la nepita, des blettes à l'oignon de Sisco, une purée de céleri au lait et à la crème et un jus de bouillabaisse au safran d'Ucciani. Recette fidèle du chef Simon Andrews (A Nepita), complétée là où la source se tait.",
+       "saisons": [
+        "printemps",
+        "automne"
+       ]
       }
      ]
     },
@@ -2959,6 +2982,16 @@
        "resume": "Version de cheffe du plat emblématique de La Réunion. Risotto au curcuma, girofle et feuilles de combava, sauce rougail de tomates, gingembre et piment oiseau compotés lentement, saucisses fumées pochées puis dorées. Recette fidèle de Kelly Rangama.",
        "saisons": [
         "toute-annee"
+       ]
+      },
+      {
+       "id": "carre-agneau-fabignon",
+       "titre": "Carré d'agneau en croûte de graines à roussir de Béatrice Fabignon",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Un carré d'agneau paré, massé à l'ail et à la cive, saisi au beurre avec ail en chemise et thym, puis pané deux fois à l'œuf et dans une chapelure de biscottes, persil et graines à roussir, et rôti 15 minutes pour rester rosé. Recette fidèle de la cheffe guadeloupéenne Béatrice Fabignon, complétée là où la source se tait.",
+       "saisons": [
+        "hiver"
        ]
       }
      ]

@@ -233,15 +233,15 @@ livres:
           - {id: france-bourgogne, titre: "Bourgogne", fiches: [oeufs-en-meurette]}
           - {id: france-alsace-lorraine, titre: "Alsace et Lorraine", fiches: [quiche-lorraine, baeckeoffe-nasti]}
           - {id: france-nord, titre: "Nord et Picardie", fiches: [carbonnade-watelet]}
-          - {id: france-normandie, titre: "Normandie", fiches: []}
+          - {id: france-normandie, titre: "Normandie", fiches: [paleron-cidre-fouchet]}
           - {id: france-bretagne, titre: "Bretagne", fiches: [far-breton-pavoine]}
           - {id: france-centre-berry, titre: "Centre et Berry", fiches: [tarte-tatin]}
           - {id: france-sud-ouest, titre: "Sud-Ouest", fiches: [cassoulet-constant]}
           - {id: france-provence, titre: "Provence et Côte d'Azur", fiches: [bouillabaisse-passedat]}
           - {id: france-auvergne, titre: "Auvergne et Limousin", fiches: [aligot-attrazic]}
           - {id: france-savoie, titre: "Savoie et Dauphiné", fiches: [gratin-dauphinois-gras, tartiflette-etchebest]}
-          - {id: france-corse, titre: "Corse", fiches: [veau-artichauts-risdonne]}
-          - {id: france-outre-mer, titre: "Outre-mer", fiches: [rougail-rangama]}
+          - {id: france-corse, titre: "Corse", fiches: [veau-artichauts-risdonne, chapon-brocciu-andrews]}
+          - {id: france-outre-mer, titre: "Outre-mer", fiches: [rougail-rangama, carre-agneau-fabignon]}
       - id: europe
         icone: monde
         titre: "L'Europe"

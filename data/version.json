@@ -1,6 +1,16 @@
 {
- "version": "b5f5c1c77f",
+ "version": "ccf6e0ff43",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Normandie, Corse, Antilles",
+   "details": [
+    "Normandie : paleron de bœuf braisé au cidre de Jordan Fouchet",
+    "Corse : filet de chapon, raviole au brocciu et blettes à la nepita de Simon Andrews",
+    "Antilles : carré d'agneau en croûte de graines à roussir de Béatrice Fabignon",
+    "Les trous des sources sont complétés par le manuel, dans un encadré à part"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Corse",
@@ -557,5 +567,5 @@
    ]
   }
  ],
- "fiches": 256
+ "fiches": 259
 }
