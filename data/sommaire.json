@@ -2183,7 +2183,40 @@
     {
      "id": "lactofermentation",
      "titre": "Légumes lactofermentés",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "lactofermenter",
+       "titre": "Lactofermenter les légumes et les fruits",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Le principe de la fermentation lactique (sel, absence d'air, bactéries lactiques, acidification sous pH 4), la règle des 2 % de sel du Noma, les deux méthodes (au sel sec, en saumure), les températures et durées, les signes d'une bonne fermentation et les règles d'hygiène.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "kimchi-maangchi",
+       "titre": "Kimchi de chou chinois (baechu-kimchi)",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Chou chinois fendu en deux, salé feuille à feuille 1 h 30, rincé et coupé en quarts ; pâte de bouillie de farine de riz gluant, ail, gingembre, oignon, sauce de poisson, piment coréen, radis, carotte, ciboule et ciboulette chinoise étalée entre les feuilles ; 1 à 2 jours de fermentation, puis au froid. Recette fidèle de Maangchi.",
+       "saisons": [
+        "automne",
+        "hiver",
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "myrtilles-lactofermentees-noma",
+       "titre": "Myrtilles lactofermentées du Noma",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Myrtilles mélangées à 2 % de leur poids en sel non iodé, fermentées au chaud (4 à 5 jours à 28 °C) sous vide ou en bocal sous un poids, jusqu'à ce qu'elles soient légèrement aigres mais encore sucrées ; fruits et jus séparés et gardés au froid. Recette fidèle de René Redzepi et David Zilber (Noma).",
+       "saisons": [
+        "ete"
+       ]
+      }
+     ]
     },
     {
      "id": "koji",

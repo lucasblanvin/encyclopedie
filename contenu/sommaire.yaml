@@ -194,7 +194,7 @@ livres:
         titre: "La fermentation"
         description: "Lactofermentation, koji, boissons fermentées, levains, vinaigres."
         chapitres:
-          - {id: lactofermentation, titre: "Légumes lactofermentés", fiches: []}
+          - {id: lactofermentation, titre: "Légumes lactofermentés", fiches: [lactofermenter, kimchi-maangchi, myrtilles-lactofermentees-noma]}
           - {id: koji, titre: "Koji et dérivés", fiches: []}
           - {id: boissons-fermentees, titre: "Boissons fermentées", fiches: []}
           - {id: levains-vinaigres, titre: "Levains et vinaigres", fiches: []}

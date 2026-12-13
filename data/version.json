@@ -1,6 +1,15 @@
 {
- "version": "e3c6e484b2",
+ "version": "aef7e4bec6",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Fermentation : premières fiches",
+   "details": [
+    "Lactofermenter les légumes et les fruits : principe, règle des 2 %, méthodes, hygiène",
+    "Myrtilles lactofermentées du Noma (René Redzepi et David Zilber)",
+    "Kimchi de chou chinois de Maangchi"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Charcuterie : fumage et saucisson sec",
@@ -463,5 +472,5 @@
    ]
   }
  ],
- "fiches": 226
+ "fiches": 229
 }
