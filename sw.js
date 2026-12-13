@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "3273d0355c";
+const VERSION = "89a1b21a56";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -70,6 +70,7 @@ const FICHIERS = [
  "data/fiches/creme-au-beurre.json",
  "data/fiches/creme-caramel.json",
  "data/fiches/creme-chantilly.json",
+ "data/fiches/creme-glacee-vanille-gaudin.json",
  "data/fiches/creme-patissiere.json",
  "data/fiches/croissant-kayser.json",
  "data/fiches/cuire-poissons.json",
@@ -244,6 +245,7 @@ const FICHIERS = [
  "data/fiches/sole-meuniere.json",
  "data/fiches/som-tam.json",
  "data/fiches/sorbet-chocolat-herme.json",
+ "data/fiches/sorbet-citron-vert-basilic-herme.json",
  "data/fiches/sous-vide-basse-temperature.json",
  "data/fiches/spaghetti-amatriciana.json",
  "data/fiches/spaghetti-carbonara.json",

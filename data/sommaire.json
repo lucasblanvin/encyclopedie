@@ -1879,11 +1879,31 @@
        ]
       },
       {
+       "id": "creme-glacee-vanille-gaudin",
+       "titre": "Crème glacée à la vanille de Taha'a d'Antoine Gaudin",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Gousses de vanille grillées puis infusées une nuit dans le lait et la crème, crème anglaise cuite à 85 °C, refroidie, turbinée. Une crème glacée riche (autant de crème que de lait) et peu sucrée. Recette fidèle d'Antoine Gaudin (restaurant Obbo), Gault&Millau.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
        "id": "sorbet-chocolat-herme",
        "titre": "Sorbet au chocolat de Pierre Hermé",
        "type": "recette",
        "niveau": "CAP",
        "resume": "Chocolat noir, sucre et eau portés doucement à ébullition puis cuits 2 minutes, mixés, refroidis sur glace, turbinés et pris 3 heures au congélateur ; sans œufs ni crème, servi avec quelques cristaux de sel. Recette fidèle de Pierre Hermé.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "sorbet-citron-vert-basilic-herme",
+       "titre": "Sorbet citron vert et basilic de Pierre Hermé",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Un sirop cuit avec une pomme et un zeste d'orange, infusé au basilic 8 à 12 heures, passé, mêlé à 200 g de jus de citron vert, puis turbiné. La pomme apporte de la tenue sans stabilisant. Recette fidèle de Pierre Hermé, Secrets gourmands.",
        "saisons": [
         "toute-annee"
        ]

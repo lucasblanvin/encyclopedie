@@ -1,6 +1,14 @@
 {
- "version": "3273d0355c",
+ "version": "89a1b21a56",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Glaces et sorbets",
+   "details": [
+    "Crème glacée à la vanille de Taha'a d'Antoine Gaudin",
+    "Sorbet citron vert et basilic de Pierre Hermé"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Viennoiseries",
@@ -515,5 +523,5 @@
    ]
   }
  ],
- "fiches": 242
+ "fiches": 244
 }
