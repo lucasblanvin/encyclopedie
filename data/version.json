@@ -1,6 +1,14 @@
 {
- "version": "9a76a3c8b0",
+ "version": "201f8913b7",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Boulangerie : levain et baguette",
+   "details": [
+    "Faire et entretenir son levain, d'après les proportions d'Éric Kayser",
+    "Baguette de tradition d'Éric Kayser"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Fermentation : koji, kombucha et vinaigre",
@@ -481,5 +489,5 @@
    ]
   }
  ],
- "fiches": 232
+ "fiches": 234
 }

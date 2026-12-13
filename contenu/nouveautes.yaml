@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "Boulangerie : levain et baguette"
+  details:
+    - "Faire et entretenir son levain, d'après les proportions d'Éric Kayser"
+    - "Baguette de tradition d'Éric Kayser"
+- date: 2026-12-13
   titre: "Fermentation : koji, kombucha et vinaigre"
   details:
     - "Le koji : ce que c'est, à quoi il sert, conditions de culture, sécurité"

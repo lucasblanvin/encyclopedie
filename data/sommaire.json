@@ -1986,7 +1986,18 @@
     {
      "id": "pains",
      "titre": "Boulangerie et pains",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "baguette-kayser",
+       "titre": "Baguette de tradition d'Éric Kayser",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Autolyse farine-eau d'1 heure, puis levain naturel, un peu de levure et sel ; pâte à 23-24 °C, pointage 1 heure, division en 3, détente 30 minutes, façonnage, apprêt 2 heures sur couche, cuisson 22 à 23 minutes à 250 °C avec buée. Recette fidèle d'Éric Kayser.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "viennoiserie",
@@ -2255,6 +2266,16 @@
      "id": "levains-vinaigres",
      "titre": "Levains et vinaigres",
      "fiches": [
+      {
+       "id": "faire-son-levain",
+       "titre": "Faire et entretenir son levain",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Créer un levain naturel en 4 jours avec de la farine de seigle puis de blé et de l'eau, en doublant la quantité à chaque rafraîchi ; reconnaître un levain actif ; l'entretenir, le garder au froid, le réveiller. Méthode du manuel d'après les proportions publiées d'Éric Kayser.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
       {
        "id": "vinaigre-butternut-noma",
        "titre": "Vinaigre de courge butternut du Noma",

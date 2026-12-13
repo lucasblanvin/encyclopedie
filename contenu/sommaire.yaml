@@ -177,7 +177,7 @@ livres:
         titre: "Boulangerie et viennoiserie"
         description: "Pains, viennoiseries, brioches."
         chapitres:
-          - {id: pains, titre: "Boulangerie et pains", fiches: []}
+          - {id: pains, titre: "Boulangerie et pains", fiches: [baguette-kayser]}
           - {id: viennoiserie, titre: "Viennoiseries et brioches", fiches: [pate-brioche]}
       - id: charcuterie
         icone: charcuterie
@@ -197,7 +197,7 @@ livres:
           - {id: lactofermentation, titre: "Légumes lactofermentés", fiches: [lactofermenter, kimchi-maangchi, myrtilles-lactofermentees-noma]}
           - {id: koji, titre: "Koji et dérivés", fiches: [le-koji]}
           - {id: boissons-fermentees, titre: "Boissons fermentées", fiches: [kombucha-pomme-noma]}
-          - {id: levains-vinaigres, titre: "Levains et vinaigres", fiches: [vinaigre-butternut-noma]}
+          - {id: levains-vinaigres, titre: "Levains et vinaigres", fiches: [faire-son-levain, vinaigre-butternut-noma]}
       - id: moderne
         icone: moderne
         titre: "La cuisine moderne"
