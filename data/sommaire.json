@@ -949,7 +949,38 @@
     {
      "id": "fromages-france",
      "titre": "Fromages de France",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "comte",
+       "titre": "Le comté (AOP)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Le grand fromage du massif du Jura : pâte pressée cuite au lait cru de vaches montbéliardes ou simmentales, meules de 32 à 45 kg, affinage de 4 mois minimum et souvent bien plus. Fabrication, affinage, choisir, conserver, cuisiner, accords.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "roquefort",
+       "titre": "Le roquefort (AOP)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Le premier fromage reconnu en appellation d'origine (1925) : pâte persillée au lait cru et entier de brebis lacaunes, ensemencée de Penicillium roqueforti, affinée au moins 90 jours dans les caves du Combalou à Roquefort-sur-Soulzon. Fabrication, caves, choisir, conserver, cuisiner, accords.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "camembert-de-normandie",
+       "titre": "Le camembert de Normandie (AOP)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Le fromage à pâte molle et croûte fleurie le plus célèbre de France. Seul le « camembert de Normandie » est une AOP : lait cru de vaches en partie normandes, moulage à la louche. À ne pas confondre avec le camembert « fabriqué en Normandie ». Fabrication, choisir, conserver, cuisiner.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "fromages-monde",

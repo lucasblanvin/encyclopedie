@@ -1,6 +1,13 @@
 {
- "version": "fb35000476",
+ "version": "92ec2c8cfa",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Fromages de France",
+   "details": [
+    "Le comté, le roquefort et le camembert de Normandie, d'après les cahiers des charges des AOP"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Les cocktails",
@@ -593,5 +600,5 @@
    ]
   }
  ],
- "fiches": 272
+ "fiches": 275
 }
