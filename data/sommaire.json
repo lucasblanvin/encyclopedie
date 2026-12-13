@@ -2057,13 +2057,36 @@
        "saisons": [
         "toute-annee"
        ]
+      },
+      {
+       "id": "rillettes-esprit-nicolas",
+       "titre": "Rillettes de porc, dans l'esprit d'Arnaud Nicolas",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Poitrine et pointe de porc taillées en gros cubes, rissolées puis cuites très lentement à couvert dans un peu de saindoux (20 % au plus) jusqu'à se défaire en filaments ; effilochées, assaisonnées, mises en pots sous une couche de graisse. Dans l'esprit d'Arnaud Nicolas (MOF charcutier) ; quantités du manuel.",
+       "saisons": [
+        "toute-annee"
+       ]
       }
      ]
     },
     {
      "id": "pates-croute",
      "titre": "Pâtés en croûte et pièces de buffet",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "pate-croute-le-guen-geffroy",
+       "titre": "Pâté-croûte du champion du monde 2023",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Pâte brisée sucrée-salée, farce de poitrine de porc hachée liée à la panade, duxelles et fondue d'oignons, garnie de blanc de poulet, magret et foies de volaille marinés au porto, noisettes et pistaches ; cuisson en trois temps jusqu'à 67 °C à cœur, gelée coulée le lendemain. Recette fidèle de Frédéric Le Guen-Geffroy.",
+       "saisons": [
+        "automne",
+        "hiver",
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "saucisserie",
@@ -2073,7 +2096,20 @@
     {
      "id": "conserves",
      "titre": "Conserves et confits",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "confit-canard-martini",
+       "titre": "Cuisses de canard confites de Magali Martini",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Cuisses de canard désossées en partie, salées 6 heures au gros sel aromatisé (genièvre, girofle, thym, romarin, ail, laurier), puis confites dans la graisse de canard environ 12 heures à 90 °C (ou 3 à 4 heures à 160 °C), et croustillées à la poêle. Recette fidèle de Magali Martini (Bombance, Paris).",
+       "saisons": [
+        "automne",
+        "hiver",
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },

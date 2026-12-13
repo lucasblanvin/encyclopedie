@@ -1,6 +1,15 @@
 {
- "version": "f990ef4e6f",
+ "version": "b011ce082f",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Charcuterie : pâté-croûte, confit et rillettes",
+   "details": [
+    "Pâté-croûte de Frédéric Le Guen-Geffroy, champion du monde 2023",
+    "Cuisses de canard confites de Magali Martini (Bombance)",
+    "Rillettes de porc, dans l'esprit d'Arnaud Nicolas (MOF charcutier)"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Charcuterie : premières fiches",
@@ -430,5 +439,5 @@
    ]
   }
  ],
- "fiches": 218
+ "fiches": 221
 }

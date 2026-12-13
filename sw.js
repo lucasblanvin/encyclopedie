@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "f990ef4e6f";
+const VERSION = "b011ce082f";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -55,6 +55,7 @@ const FICHIERS = [
  "data/fiches/ciseler-hacher-emincer.json",
  "data/fiches/citrons-confits.json",
  "data/fiches/cochinita-pibil.json",
+ "data/fiches/confit-canard-martini.json",
  "data/fiches/congelation-decongelation.json",
  "data/fiches/costoletta-milanese.json",
  "data/fiches/cote-porc-charcutiere.json",
@@ -160,6 +161,7 @@ const FICHIERS = [
  "data/fiches/pate-brioche.json",
  "data/fiches/pate-brisee.json",
  "data/fiches/pate-crepes-frire.json",
+ "data/fiches/pate-croute-le-guen-geffroy.json",
  "data/fiches/pate-de-campagne-blanc.json",
  "data/fiches/pate-feuilletee.json",
  "data/fiches/pate-grand-mere-verot.json",
@@ -197,6 +199,7 @@ const FICHIERS = [
  "data/fiches/ragu-bolognese.json",
  "data/fiches/reception-tracabilite.json",
  "data/fiches/reglementation-hygiene.json",
+ "data/fiches/rillettes-esprit-nicolas.json",
  "data/fiches/risotto-champignons.json",
  "data/fiches/riz-saute-yangzhou.json",
  "data/fiches/rotir.json",
