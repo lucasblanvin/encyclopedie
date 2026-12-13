@@ -1923,6 +1923,16 @@
        "saisons": [
         "toute-annee"
        ]
+      },
+      {
+       "id": "truffes-cacao-rey",
+       "titre": "Truffes au cacao de Fanny Rey",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Une ganache au gingembre frais, au beurre et à une pointe de piment d'Espelette, façonnée à la cuillère parisienne et roulée dans le cacao amer. 30 truffes. Recette fidèle de Fanny Rey (L'Auberge de Saint-Rémy-de-Provence), Guide Michelin, complétée là où la source se tait.",
+       "saisons": [
+        "hiver"
+       ]
       }
      ]
     },
@@ -2068,6 +2078,17 @@
        "resume": "Meringue pochée dans le lait vanillé, puis crème anglaise faite avec ce lait, caramel. D'après Escoffier.",
        "saisons": [
         "toute-annee"
+       ]
+      },
+      {
+       "id": "financier-roquette-gagnaire",
+       "titre": "Financier roquette de Pierre Gagnaire",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Un dessert de grand chef : financiers colorés et parfumés à la chlorophylle de roquette, posés sur de la roquette poudrée de sucre glace, dans un sirop à la menthe, avec une boule de glace vanille. Recette fidèle de Pierre Gagnaire, Guide Michelin, complétée là où la source se tait.",
+       "saisons": [
+        "printemps",
+        "ete"
        ]
       }
      ]
@@ -2947,6 +2968,16 @@
        "type": "recette",
        "niveau": "CAP",
        "resume": "Oignons, ail et poitrine de porc revenus à l'huile d'olive, pommes de terre en dés colorées à part ; la moitié du reblochon fondue au vin blanc pour napper, l'autre moitié posée dessus ; 20 à 40 minutes à 200 °C. Recette fidèle de Philippe Etchebest.",
+       "saisons": [
+        "hiver"
+       ]
+      },
+      {
+       "id": "fondue-reblochon-meilleur",
+       "titre": "Fondue de reblochon de René et Maxime Meilleur",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Un demi-reblochon fermier fondu dans une boule de pain de campagne évidée, arrosé de vin blanc de Savoie, passé 25 minutes au four à 200 °C ; on y trempe des pommes de terre grenailles enroulées de fines tranches de lard séché. Recette fidèle de René et Maxime Meilleur (Simple et Meilleur), Guide Michelin, complétée là où la source se tait.",
        "saisons": [
         "hiver"
        ]

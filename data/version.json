@@ -1,6 +1,15 @@
 {
- "version": "aefa33a259",
+ "version": "4451222ece",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Trois chefs du Guide Michelin",
+   "details": [
+    "Financier roquette de Pierre Gagnaire",
+    "Fondue de reblochon de René et Maxime Meilleur",
+    "Truffes au cacao de Fanny Rey"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Recettes de chefs du Guide Michelin",
@@ -576,5 +585,5 @@
    ]
   }
  ],
- "fiches": 262
+ "fiches": 265
 }
