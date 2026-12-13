@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "9dc83bf1bd";
+const VERSION = "eee42c3da3";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -133,6 +133,7 @@ const FICHIERS = [
  "data/fiches/gelifiants.json",
  "data/fiches/genoise.json",
  "data/fiches/glace-demi-glace.json",
+ "data/fiches/gorgonzola.json",
  "data/fiches/gratin-dauphinois-gras.json",
  "data/fiches/griller.json",
  "data/fiches/gruyere.json",
@@ -181,6 +182,7 @@ const FICHIERS = [
  "data/fiches/modes-de-cuisson.json",
  "data/fiches/moghrabie.json",
  "data/fiches/monter-au-beurre-reduire.json",
+ "data/fiches/mozzarella-di-bufala.json",
  "data/fiches/munster.json",
  "data/fiches/myrtilles-lactofermentees-noma.json",
  "data/fiches/navarin-printanier.json",
@@ -213,6 +215,7 @@ const FICHIERS = [
  "data/fiches/pate-feuilletee.json",
  "data/fiches/pate-grand-mere-verot.json",
  "data/fiches/pate-sucree-sablee.json",
+ "data/fiches/pecorino-romano.json",
  "data/fiches/pesto-genovese.json",
  "data/fiches/petits-pois-le-quellec.json",
  "data/fiches/pizza-margherita.json",
@@ -288,6 +291,7 @@ const FICHIERS = [
  "data/fiches/sous-vide-basse-temperature.json",
  "data/fiches/spaghetti-amatriciana.json",
  "data/fiches/spaghetti-carbonara.json",
+ "data/fiches/stilton.json",
  "data/fiches/sucres.json",
  "data/fiches/taboule-libanais.json",
  "data/fiches/taillages-legumes.json",

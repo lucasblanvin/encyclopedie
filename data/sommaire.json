@@ -1081,6 +1081,36 @@
        ]
       },
       {
+       "id": "pecorino-romano",
+       "titre": "Le pecorino romano (AOP)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Le fromage de brebis de la cuisine romaine : pâte dure cuite au lait de brebis entier et frais, salée et piquante, affinée au moins 5 mois (table) ou 8 mois (à râper), produite surtout en Sardaigne, mais aussi dans le Latium et la province de Grosseto. Le fromage de la carbonara, de l'amatriciana et du cacio e pepe.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "gorgonzola",
+       "titre": "Le gorgonzola (AOP)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Le grand bleu italien, de Piémont et de Lombardie : pâte persillée au lait de vache entier pasteurisé, en deux types, dolce (crémeux, 50 à 150 jours) et piccante (ferme et corsé, 80 à 270 jours). Fabrication, choisir, conserver, cuisiner.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "mozzarella-di-bufala",
+       "titre": "La mozzarella di bufala campana (AOP)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "La seule mozzarella AOP : fromage frais à pâte filée au lait de bufflonne entier et frais, de Campanie et de zones voisines (Latium, Pouilles, Molise). À ne pas confondre avec la « mozzarella di latte di bufala ». Fabrication, choisir, conserver, cuisiner.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
        "id": "gruyere",
        "titre": "Le gruyère (AOP suisse et IGP française)",
        "type": "produit",
@@ -1108,6 +1138,16 @@
        "resume": "Le fromage blanc en saumure de la Grèce : lait de brebis, ou de brebis et de chèvre (30 % de chèvre au plus), des régions délimitées de Grèce continentale et de Lesbos, affiné au moins 2 mois. Ce qu'est la vraie feta, fabrication, choisir, cuisiner.",
        "saisons": [
         "toute-annee"
+       ]
+      },
+      {
+       "id": "stilton",
+       "titre": "Le stilton (AOP)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Le grand bleu anglais : lait de vache pasteurisé de trois comtés (Derbyshire, Leicestershire, Nottinghamshire), pâte non pressée en cylindre, croûte naturelle, veines bleues rayonnant du centre, affiné environ 9 à 12 semaines. Blue, white, mature et vintage. Fabrication, choisir, servir.",
+       "saisons": [
+        "hiver"
        ]
       }
      ]

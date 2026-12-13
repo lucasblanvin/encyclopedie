@@ -108,7 +108,7 @@ livres:
         chapitres:
           - {id: fromages-bases, titre: "Fabrication, affinage, plateau", fiches: [fromages-bases]}
           - {id: fromages-france, titre: "Fromages de France", fiches: [comte, beaufort, reblochon, saint-nectaire, ossau-iraty, roquefort, camembert-de-normandie, brie-de-meaux, munster, epoisses, crottin-de-chavignol]}
-          - {id: fromages-monde, titre: "Fromages du monde", fiches: [parmigiano-reggiano, gruyere, manchego, feta]}
+          - {id: fromages-monde, titre: "Fromages du monde", fiches: [parmigiano-reggiano, pecorino-romano, gorgonzola, mozzarella-di-bufala, gruyere, manchego, feta, stilton]}
 
   - id: les-techniques
     numero: 3

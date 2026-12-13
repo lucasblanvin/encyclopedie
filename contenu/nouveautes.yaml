@@ -1,5 +1,9 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "Fromages du monde (suite)"
+  details:
+    - "Le pecorino romano, le gorgonzola, la mozzarella di bufala campana et le stilton"
+- date: 2026-12-13
   titre: "Fromages du monde"
   details:
     - "Le parmigiano reggiano, le gruyère (AOP suisse et IGP française), le manchego et la feta, d'après leurs cahiers des charges"

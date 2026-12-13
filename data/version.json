@@ -1,6 +1,13 @@
 {
- "version": "9dc83bf1bd",
+ "version": "eee42c3da3",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Fromages du monde (suite)",
+   "details": [
+    "Le pecorino romano, le gorgonzola, la mozzarella di bufala campana et le stilton"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Fromages du monde",
@@ -621,5 +628,5 @@
    ]
   }
  ],
- "fiches": 287
+ "fiches": 291
 }
