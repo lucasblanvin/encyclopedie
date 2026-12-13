@@ -2485,7 +2485,18 @@
     {
      "id": "dressage",
      "titre": "Dressage et création",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "petits-pois-le-quellec",
+       "titre": "Petits pois à la française de Stéphanie Le Quellec",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Une relecture des petits pois à la française par une cheffe deux étoiles : spaghetti à la farine de petits pois séchés, petits pois frais blanchis 1 minute, écume chaude de jambon ibérique et poudre de jambon séché. Recette fidèle de Stéphanie Le Quellec (La Scène, Paris), Guide Michelin, complétée là où la source se tait.",
+       "saisons": [
+        "printemps"
+       ]
+      }
+     ]
     },
     {
      "id": "appareils",
@@ -3191,6 +3202,39 @@
        "resume": "Crème cuite sur le feu au lait parfumé à la cannelle et au zeste de citron, liée aux jaunes et à la fécule, caramélisée au fer ou au chalumeau. Recette de la Real Academia de Gastronomía.",
        "saisons": [
         "toute-annee"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "europe-portugal",
+     "titre": "Portugal",
+     "fiches": [
+      {
+       "id": "pasteis-nata-van-der-kroft",
+       "titre": "Pastéis de nata de Michel van der Kroft",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Les tartelettes portugaises à la crème : une pâte feuilletée maison roulée en boudins, reposée 24 heures, détaillée en disques pressés dans les moules ; une crème au sirop citron-cannelle, au lait, à la farine et aux jaunes, reposée 24 heures ; cuisson éclair 7 minutes à 240 °C. Recette fidèle de Michel van der Kroft (Guide Michelin), complétée là où la source se tait.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "europe-belgique",
+     "titre": "Belgique",
+     "fiches": [
+      {
+       "id": "blanquette-lotte-devreker",
+       "titre": "Blanquette de lotte aux jeunes légumes de Serge Devreker",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Des morceaux de lotte braisés au beurre et à l'échalote avec vin blanc et fumet, puis une sauce réduite à la crème et relevée au citron ; servie avec des jeunes légumes cuits à l'anglaise, une pomme vapeur et de la salicorne. Recette fidèle de Serge Devreker (La Belle Maraîchère, Bruxelles), Guide Michelin, complétée là où la source se tait.",
+       "saisons": [
+        "printemps",
+        "ete"
        ]
       }
      ]

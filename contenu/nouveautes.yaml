@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "Recettes de chefs du Guide Michelin"
+  details:
+    - "Création : petits pois à la française de Stéphanie Le Quellec"
+    - "Portugal : pastéis de nata de Michel van der Kroft"
+    - "Belgique : blanquette de lotte aux jeunes légumes de Serge Devreker"
+- date: 2026-12-13
   titre: "Normandie, Corse, Antilles"
   details:
     - "Normandie : paleron de bœuf braisé au cidre de Jordan Fouchet"

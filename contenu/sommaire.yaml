@@ -204,7 +204,7 @@ livres:
         description: "Texturants, dressage, appareils, courants modernes."
         chapitres:
           - {id: texturants, titre: "Texturants", fiches: [gelifiants]}
-          - {id: dressage, titre: "Dressage et création", fiches: []}
+          - {id: dressage, titre: "Dressage et création", fiches: [petits-pois-le-quellec]}
           - {id: appareils, titre: "Appareils modernes", fiches: [le-siphon, siphon-chevre-bouttier]}
           - {id: courants-modernes, titre: "Courants modernes (bistronomie, naturalité)", fiches: [bistronomie-naturalite, salade-asperges-camdeborde]}
 
@@ -249,6 +249,8 @@ livres:
         chapitres:
           - {id: europe-italie, titre: "Italie", fiches: [italie, spaghetti-carbonara, spaghetti-amatriciana, ragu-bolognese, pesto-genovese, pizza-margherita, risotto-champignons, costoletta-milanese, tiramisu]}
           - {id: europe-espagne, titre: "Espagne", fiches: [espagne, paella-valenciana, gazpacho-andaluz, salmorejo-cordobes, tortilla-de-patatas, gambas-al-ajillo, pulpo-a-feira, crema-catalana]}
+          - {id: europe-portugal, titre: "Portugal", fiches: [pasteis-nata-van-der-kroft]}
+          - {id: europe-belgique, titre: "Belgique", fiches: [blanquette-lotte-devreker]}
       - id: asie
         icone: monde
         titre: "L'Asie"
