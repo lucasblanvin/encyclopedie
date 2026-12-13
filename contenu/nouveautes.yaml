@@ -1,5 +1,9 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "Liqueurs, crèmes et apéritifs"
+  details:
+    - "Liqueurs et crèmes (cassis de Dijon, kir, Chartreuse, Cointreau, Grand Marnier), anisés, vermouths, pineau et vins de liqueur, liqueurs en pâtisserie"
+- date: 2026-12-13
   titre: "Spiritueux du monde"
   details:
     - "Les whiskys (scotch, régions, bourbon, irlandais, japonais)"

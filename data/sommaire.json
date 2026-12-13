@@ -4452,7 +4452,18 @@
     {
      "id": "liqueurs",
      "titre": "Liqueurs et apéritifs",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "liqueurs-aperitifs",
+       "titre": "Liqueurs, crèmes et apéritifs",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Les liqueurs et crèmes de fruits (définitions et taux de sucre, crème de cassis de Dijon et de Bourgogne, kir), les grandes liqueurs françaises (Chartreuse, Bénédictine, Cointreau, Grand Marnier, génépi), les anisés (pastis, absinthe de Pontarlier), les vins aromatisés (vermouth, quinquina), les vins de liqueur (pineau des Charentes, floc, macvin, pommeau) et leurs usages au bar, en cuisine et en pâtisserie.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "cuisine-alcools",
