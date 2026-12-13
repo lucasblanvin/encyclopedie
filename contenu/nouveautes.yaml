@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "Charcuterie : premières fiches"
+  details:
+    - "Le sel nitrité, les nitrites et les nitrates : rôles, doses, risques, règles d'usage"
+    - "Pâté de campagne de Raymond Blanc"
+    - "Pâté grand-mère de Gilles et Nicolas Vérot"
+- date: 2026-12-13
   titre: "Régions : tartiflette et rougail"
   details:
     - "Savoie : tartiflette de Philippe Etchebest"

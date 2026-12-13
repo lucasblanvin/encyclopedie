@@ -184,8 +184,8 @@ livres:
         titre: "Charcuterie et garde-manger"
         description: "Salaisons, terrines, pâtés en croûte, saucisserie, conserves."
         chapitres:
-          - {id: salaisons, titre: "Salage, séchage, fumage", fiches: []}
-          - {id: terrines, titre: "Terrines, pâtés, rillettes", fiches: []}
+          - {id: salaisons, titre: "Salage, séchage, fumage", fiches: [sel-nitrite]}
+          - {id: terrines, titre: "Terrines, pâtés, rillettes", fiches: [pate-de-campagne-blanc, pate-grand-mere-verot]}
           - {id: pates-croute, titre: "Pâtés en croûte et pièces de buffet", fiches: []}
           - {id: saucisserie, titre: "Saucisses, saucissons, boudins", fiches: []}
           - {id: conserves, titre: "Conserves et confits", fiches: []}

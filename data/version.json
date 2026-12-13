@@ -1,6 +1,15 @@
 {
- "version": "6f0e1f9399",
+ "version": "f990ef4e6f",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Charcuterie : premières fiches",
+   "details": [
+    "Le sel nitrité, les nitrites et les nitrates : rôles, doses, risques, règles d'usage",
+    "Pâté de campagne de Raymond Blanc",
+    "Pâté grand-mère de Gilles et Nicolas Vérot"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Régions : tartiflette et rougail",
@@ -421,5 +430,5 @@
    ]
   }
  ],
- "fiches": 215
+ "fiches": 218
 }

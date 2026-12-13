@@ -2021,12 +2021,44 @@
     {
      "id": "salaisons",
      "titre": "Salage, séchage, fumage",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "sel-nitrite",
+       "titre": "Le sel nitrité, les nitrites et les nitrates",
+       "type": "article",
+       "niveau": "BP",
+       "resume": "Ce qu'est le sel nitrité (sel et 0,6 % de nitrite de sodium), à quoi servent nitrites et nitrates en charcuterie (bactéries, botulisme, couleur, goût), les doses maximales (150 mg/kg en Europe, 120 mg/kg en France), les risques pour la santé selon l'Anses et les règles d'usage en cuisine.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "terrines",
      "titre": "Terrines, pâtés, rillettes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "pate-de-campagne-blanc",
+       "titre": "Pâté de campagne de Raymond Blanc",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Épaule et poitrine de porc, poitrine fumée et foie de porc hachés grossièrement, assaisonnés de genièvre, cinq-épices, thym, vin blanc, cognac et pistaches ; moulés en terrine et cuits 1 h au bain-marie à 160 °C jusqu'à 65-70 °C à cœur ; deux jours de repos. Recette fidèle de Raymond Blanc.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "pate-grand-mere-verot",
+       "titre": "Pâté grand-mère de Gilles et Nicolas Vérot",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Poitrine de porc, foies de volaille et pain taillés en dés de 7 mm ; pain infusé dans la crème avec persil et échalote ; farce assaisonnée, liée aux œufs, travaillée vivement, moulée et cuite 1 h 30 à 160 °C départ four froid ; repos d'une nuit. Recette fidèle de Gilles et Nicolas Vérot.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "pates-croute",
