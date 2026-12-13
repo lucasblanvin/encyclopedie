@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "92ec2c8cfa";
+const VERSION = "7bb5b159c6";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -48,6 +48,7 @@ const FICHIERS = [
  "data/fiches/bouillabaisse-passedat.json",
  "data/fiches/bouillon-legumes.json",
  "data/fiches/braiser.json",
+ "data/fiches/brie-de-meaux.json",
  "data/fiches/brigade.json",
  "data/fiches/buri-teriyaki.json",
  "data/fiches/camembert-de-normandie.json",
@@ -87,6 +88,7 @@ const FICHIERS = [
  "data/fiches/creme-glacee-vanille-gaudin.json",
  "data/fiches/creme-patissiere.json",
  "data/fiches/croissant-kayser.json",
+ "data/fiches/crottin-de-chavignol.json",
  "data/fiches/cuire-poissons.json",
  "data/fiches/cuisine-bourgeoise.json",
  "data/fiches/cuisson-pates.json",
@@ -174,6 +176,7 @@ const FICHIERS = [
  "data/fiches/modes-de-cuisson.json",
  "data/fiches/moghrabie.json",
  "data/fiches/monter-au-beurre-reduire.json",
+ "data/fiches/munster.json",
  "data/fiches/myrtilles-lactofermentees-noma.json",
  "data/fiches/navarin-printanier.json",
  "data/fiches/nettoyage-desinfection.json",
@@ -235,6 +238,7 @@ const FICHIERS = [
  "data/fiches/quiche-lorraine.json",
  "data/fiches/ragouts.json",
  "data/fiches/ragu-bolognese.json",
+ "data/fiches/reblochon.json",
  "data/fiches/reception-tracabilite.json",
  "data/fiches/reglementation-hygiene.json",
  "data/fiches/rillettes-esprit-nicolas.json",

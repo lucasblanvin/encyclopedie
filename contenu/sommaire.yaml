@@ -107,7 +107,7 @@ livres:
         description: "Fabrication, fromages de France et du monde."
         chapitres:
           - {id: fromages-bases, titre: "Fabrication, affinage, plateau", fiches: [fromages-bases]}
-          - {id: fromages-france, titre: "Fromages de France", fiches: [comte, roquefort, camembert-de-normandie]}
+          - {id: fromages-france, titre: "Fromages de France", fiches: [comte, reblochon, roquefort, camembert-de-normandie, brie-de-meaux, munster, crottin-de-chavignol]}
           - {id: fromages-monde, titre: "Fromages du monde", fiches: []}
 
   - id: les-techniques
