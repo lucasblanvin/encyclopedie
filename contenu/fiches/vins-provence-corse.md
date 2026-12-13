@@ -103,4 +103,4 @@ Savoir que la Provence est la grande région du rosé, citer le bandol (mourvèd
 
 ## Compléments du manuel {.critique}
 
-Le pressurage direct comme méthode dominante du rosé de Provence, les cépages de Belletet les accords sont des repères du manuel. Les données sur les cépages corses viennent en partie du site de l'agence du tourisme, faute de chiffres publiés par l'interprofession trouvés en ligne.
+Le pressurage direct comme méthode dominante du rosé de Provence, les cépages de Bellet et les accords sont des repères du manuel. Les données sur les cépages corses viennent en partie du site de l'agence du tourisme, faute de chiffres publiés par l'interprofession trouvés en ligne.
