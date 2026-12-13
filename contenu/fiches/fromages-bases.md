@@ -10,6 +10,16 @@ tags: [fromages, AOP, plateau de fromages, pâte pressée, croûte fleurie, exam
 ---
 La France compte plusieurs centaines de fromages, dont **plusieurs dizaines en AOP**. Le cuisinier doit savoir les **classer**, les **utiliser** en cuisine et composer un **plateau**.
 
+## AOC, AOP, IGP : ne pas confondre
+
+- **AOC** (appellation d'origine contrôlée) : le signe **français**, attribué par l'INAO. Tout se passe dans la zone : production du lait, fabrication, affinage.
+- **AOP** (appellation d'origine protégée) : le **même principe au niveau européen**. Un fromage français est d'abord reconnu AOC par l'INAO, puis enregistré en AOP par l'Union européenne. En italien, on dit DOP ; en espagnol, DOP ; en anglais, PDO.
+- **IGP** (indication géographique protégée) : signe européen moins exigeant ; **une seule** des étapes (production, transformation ou élaboration) doit avoir lieu dans la zone. Exemples : l'emmental de Savoie, la tomme de Savoie, le gruyère français.
+
+**Sur l'étiquette** : depuis janvier 2012, le logo européen **AOP** (rouge et jaune) a remplacé la mention AOC sur les fromages ; le logo AOC ne peut plus figurer sur un produit enregistré en AOP, sauf pour les vins. On dit donc « le comté, AOC depuis 1958 » pour l'histoire, mais aujourd'hui c'est une **AOP**.
+
+**Un cas à connaître** : le gruyère français a été AOC, mais son décret a été abrogé en 2012 ; il est depuis une **IGP**. Le Gruyère suisse, lui, est une AOP… suisse (la Suisse n'est pas dans l'Union européenne).
+
 ## La fabrication en bref
 
 1. **Lait** (vache, chèvre, brebis, parfois bufflonne) cru ou pasteurisé.
@@ -72,9 +82,15 @@ Le **Berry** et la **Touraine**, autour de Châteauroux, sont une grande région
 | Pressée non cuite | Cantal, reblochon |
 | Pressée cuite | Comté, beaufort |
 | Chèvre (Berry) | Valençay, Pouligny, Selles-sur-Cher |
+| AOC | Signe français (INAO) |
+| AOP | Signe européen ; seul logo sur l'étiquette des fromages depuis 2012 |
+| IGP | Une seule étape dans la zone (gruyère français, emmental de Savoie) |
 
 ## Sources {.sources}
 
 - INAO, liste des appellations d'origine protégées laitières (fromages AOP cités).
+- Ministère de l'Économie, « AOP, AOC, IGP, AB : les labels de qualité dans l'alimentation » (2025) : l'AOC, étape vers l'AOP ; le logo AOC ne peut plus figurer sur un produit enregistré en AOP, sauf les vins ; une seule étape dans la zone pour l'IGP.
+- *LSA*, « Le fromage étale ses différences régionales » : le logo AOP remplace la mention AOC depuis janvier 2012.
+- CNAOL et INAO, « Produits laitiers AOP/AOC : les chiffres clés 2012 » : décret de l'AOC Gruyère abrogé le 30 octobre 2012, puis enregistrement en IGP.
 - Préfecture des Pyrénées-Atlantiques, annexe « Classification des fromages » : définitions réglementaires.
 - Anses, recommandations sur les fromages au lait cru et les publics sensibles (*Listeria*).

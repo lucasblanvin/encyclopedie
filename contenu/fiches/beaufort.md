@@ -74,7 +74,7 @@ Savoir classer le beaufort (pâte pressée cuite, lait cru de vache), le reconna
 
 ## Sources {.sources}
 
-- INAO, fiche produit « Beaufort » : Savoie, meule de 40 kg à talon concave, lait cru et entier, qualificatifs « été » et « chalet d'alpage », AOP de 1968, races tarine ou abondance, levains naturels, toile de lin, cercle de bois, 5 mois minimum.
+- INAO, fiche produit « Beaufort » : Savoie, meule de 40 kg à talon concave, lait cru et entier, qualificatifs « été » et « chalet d'alpage », appellation d'origine (AOC) obtenue en 1968, races tarine ou abondance, levains naturels, toile de lin, cercle de bois, 5 mois minimum.
 - Cahier des charges de l'AOP « Beaufort » (INAO, 2024) : meules de 20 à 70 kg, 35 à 75 cm de diamètre, talon de 11 à 16 cm, croûte frottée, trous « œil de perdrix ».
 - *Journal officiel de l'Union européenne*, C/2025/4106 : races tarine et abondance, production moyenne limitée à 5 000 kg de lait par vache et par an.
 - Produits laitiers AOP (CNAOL), « Beaufort » : le cercle de bois de hêtre.

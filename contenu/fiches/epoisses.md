@@ -74,7 +74,7 @@ Savoir ce qu'est un caillé lactique et une croûte lavée, et citer l'époisses
 ## Sources {.sources}
 
 - INAO, fiche produit « Époisses » : lait de vache entier, pâte molle, croûte lavée au marc de Bourgogne, zone historique de l'Auxois.
-- Cahier des charges de l'AOC « Époisses » (registre européen des indications géographiques) : croûte ivoire orangé à rouge brique due exclusivement aux bactéries de surface, colorant interdit.
+- Cahier des charges de l'AOP « Époisses » (registre européen des indications géographiques) : croûte ivoire orangé à rouge brique due exclusivement aux bactéries de surface, colorant interdit.
 - Fromagerie Lincet, « Époisses AOP » : coagulation lactique de 16 à 24 heures, démoulage après au moins 48 heures, salage au sel sec, lavages 1 à 3 fois par semaine au marc.
 - Fromagerie Hamel, fiche « Époisses AOP Berthaut » : affinage de 4 à 8 semaines, AOC « Époisses de Bourgogne » en 1991 devenue « Époisses » en 1995.
 - Wikipédia, « Époisses » : formats d'environ 10 et 18 cm, affinage d'au moins six semaines.

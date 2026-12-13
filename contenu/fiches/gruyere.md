@@ -38,7 +38,7 @@ Il faut environ **400 litres de lait** pour une meule de 35 kg.
 
 ## Et le gruyère français ?
 
-En France, le **gruyère** est une **IGP** : fromage au lait cru de vache de l'est de la France, en grosses meules plates de 53 à 63 cm, **avec des trous** de la taille d'un pois à celle d'une cerise, affiné au moins 4 mois. Les deux fromages ont la même famille (pâte pressée cuite) mais ce ne sont ni les mêmes zones, ni les mêmes règles.
+En France, le **gruyère** a d'abord été une AOC, mais son décret a été abrogé le 30 octobre 2012 ; c'est depuis une **IGP** : fromage au lait cru de vache de l'est de la France, en grosses meules plates de 53 à 63 cm, **avec des trous** de la taille d'un pois à celle d'une cerise, affiné au moins 4 mois. Les deux fromages ont la même famille (pâte pressée cuite) mais ce ne sont ni les mêmes zones, ni les mêmes règles.
 
 ## En cuisine
 
@@ -74,4 +74,5 @@ Savoir classer le gruyère (pâte pressée cuite, lait cru de vache), le disting
 - OMPI, « Cahier des charges : quelques extraits » (2022) : livraison deux fois par jour, rayon de 20 km, travail au plus tard 18 h après la traite, pas de pasteurisation ni d'additif, marque de caséine.
 - Canton de Fribourg, « Gruyère, l'origine du nom » : lait chauffé à 54 °C.
 - *Elle* Belgique, « Quel Gruyère AOP choisir ? » : Classic (5 à 9 mois), Réserve (10 mois et plus), 400 litres pour une meule de 35 kg.
+- CNAOL et INAO, « Produits laitiers AOP/AOC : les chiffres clés 2012 » : décret de l'AOC Gruyère abrogé le 30 octobre 2012, enregistrement en IGP.
 - INAO, fiche produit et document unique de l'IGP « Gruyère » : lait cru, meule de 53 à 63 cm, trous de la taille d'un pois à une cerise, affinage de 4 mois minimum.
