@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "0a7a158706";
+const VERSION = "9dc83bf1bd";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -111,6 +111,7 @@ const FICHIERS = [
  "data/fiches/farces.json",
  "data/fiches/farines-cereales.json",
  "data/fiches/fattouche.json",
+ "data/fiches/feta.json",
  "data/fiches/ficeler-barder-larder.json",
  "data/fiches/fiche-technique-economat.json",
  "data/fiches/financier-roquette-gagnaire.json",
@@ -134,6 +135,7 @@ const FICHIERS = [
  "data/fiches/glace-demi-glace.json",
  "data/fiches/gratin-dauphinois-gras.json",
  "data/fiches/griller.json",
+ "data/fiches/gruyere.json",
  "data/fiches/guacamole.json",
  "data/fiches/habiller-decouper-volaille.json",
  "data/fiches/habiller-poissons.json",
@@ -166,6 +168,7 @@ const FICHIERS = [
  "data/fiches/liaisons-proteines.json",
  "data/fiches/liban.json",
  "data/fiches/magret-seche.json",
+ "data/fiches/manchego.json",
  "data/fiches/mapo-tofu.json",
  "data/fiches/marche-en-avant.json",
  "data/fiches/marinades.json",
@@ -199,6 +202,7 @@ const FICHIERS = [
  "data/fiches/paleron-cidre-fouchet.json",
  "data/fiches/parer-detailler-viandes.json",
  "data/fiches/paris-brest.json",
+ "data/fiches/parmigiano-reggiano.json",
  "data/fiches/pasteis-nata-van-der-kroft.json",
  "data/fiches/pate-a-choux.json",
  "data/fiches/pate-brioche.json",

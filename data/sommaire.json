@@ -1069,7 +1069,48 @@
     {
      "id": "fromages-monde",
      "titre": "Fromages du monde",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "parmigiano-reggiano",
+       "titre": "Le parmigiano reggiano (AOP)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Le roi des fromages italiens : pâte dure cuite à lente maturation, au lait de vache cru partiellement écrémé par affleurement, avec seulement du lait, du sel et de la présure de veau ; affinage de 12 mois minimum, idéal vers 24 mois. Fabrication, âges, choisir, cuisiner, et la différence avec le « parmesan ».",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "gruyere",
+       "titre": "Le gruyère (AOP suisse et IGP française)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Le grand fromage de la Suisse romande : pâte pressée cuite au lait cru, meules de 25 à 40 kg, affinage de 5 mois minimum sur des planches d'épicéa, jusqu'à 18 mois. Et le gruyère français, IGP, avec ses trous. Fabrication, âges, choisir, cuisiner.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "manchego",
+       "titre": "Le queso manchego (AOP)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Le grand fromage de brebis espagnol, de la Manche : pâte pressée au lait de brebis de race manchega, cru ou pasteurisé, affinage de 30 jours (petits formats) à 60 jours minimum et 2 ans maximum. Fresco, semicurado, curado. Fabrication, choisir, servir.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "feta",
+       "titre": "La feta (AOP)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Le fromage blanc en saumure de la Grèce : lait de brebis, ou de brebis et de chèvre (30 % de chèvre au plus), des régions délimitées de Grèce continentale et de Lesbos, affiné au moins 2 mois. Ce qu'est la vraie feta, fabrication, choisir, cuisiner.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },

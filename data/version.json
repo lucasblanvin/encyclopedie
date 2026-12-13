@@ -1,6 +1,13 @@
 {
- "version": "0a7a158706",
+ "version": "9dc83bf1bd",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Fromages du monde",
+   "details": [
+    "Le parmigiano reggiano, le gruyère (AOP suisse et IGP française), le manchego et la feta, d'après leurs cahiers des charges"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Fromages de France (suite)",
@@ -614,5 +621,5 @@
    ]
   }
  ],
- "fiches": 283
+ "fiches": 287
 }
