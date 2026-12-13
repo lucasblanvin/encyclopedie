@@ -4306,7 +4306,28 @@
     {
      "id": "accords",
      "titre": "Accords mets et vins",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "accords-mets-vins",
+       "titre": "Les accords mets et vins (les principes)",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "La méthode pour marier un plat et un vin : analyser le plat (produit, cuisson, sauce, garniture), respecter l'équilibre des intensités, choisir entre harmonie et contraste, penser à l'accord régional, connaître les réactions des saveurs (acidité, sucre, sel, gras, tanins, piment), les aliments difficiles, et l'accord vertical d'un menu.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "accords-guide-rapide",
+       "titre": "Guide rapide des accords mets et vins",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Un aide-mémoire à consulter au passe ou en salle : quels vins proposer avec les entrées, les poissons et fruits de mer, les viandes blanches et rouges, les volailles, le gibier, les cuisines du monde, les fromages et les desserts. Avec des exemples d'appellations.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "accords-autres",

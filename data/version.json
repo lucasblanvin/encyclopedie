@@ -1,6 +1,14 @@
 {
- "version": "afded0ebb3",
+ "version": "00ec74c702",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Accords mets et vins",
+   "details": [
+    "Les accords mets et vins : les principes (intensité, harmonie, contraste, saveurs, menu)",
+    "Guide rapide des accords, plat par plat"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Vins du monde",
@@ -691,5 +699,5 @@
    ]
   }
  ],
- "fiches": 312
+ "fiches": 314
 }

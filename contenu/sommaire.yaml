@@ -330,7 +330,7 @@ livres:
         titre: "Les accords"
         description: "Marier un plat et une boisson."
         chapitres:
-          - {id: accords, titre: "Accords mets et vins", fiches: []}
+          - {id: accords, titre: "Accords mets et vins", fiches: [accords-mets-vins, accords-guide-rapide]}
           - {id: accords-autres, titre: "Accords avec bières, thés et sans alcool", fiches: []}
       - id: bieres-cidres
         icone: boissons

@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "Accords mets et vins"
+  details:
+    - "Les accords mets et vins : les principes (intensité, harmonie, contraste, saveurs, menu)"
+    - "Guide rapide des accords, plat par plat"
+- date: 2026-12-13
   titre: "Vins du monde"
   details:
     - "Les vins d'Italie (DOCG, Barolo, Chianti, Amarone, Prosecco)"
