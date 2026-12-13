@@ -2353,13 +2353,36 @@
        "saisons": [
         "toute-annee"
        ]
+      },
+      {
+       "id": "baeckeoffe-nasti",
+       "titre": "Baeckeoffe aux trois viandes d'Olivier Nasti",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Porc, agneau et pied de porc marinés une nuit au riesling, bœuf au vin rouge ; montés en couches avec les pommes de terre dans des terrines graissées au saindoux, mouillés de la marinade, scellés à la pâte de lutage et cuits 3 heures à 180 °C. Recette fidèle d'Olivier Nasti (Le Chambard, Kaysersberg).",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
       }
      ]
     },
     {
      "id": "france-nord",
      "titre": "Nord et Picardie",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "carbonnade-watelet",
+       "titre": "Carbonnades flamandes de Gerald Watelet",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Bœuf à braiser saisi au beurre, singé, mouillé à la bière ambrée et à l'eau avec oignons, carottes, cassonade, bouquet garni et clous de girofle, puis braisé 2 h 30 au four à 190 °C. Servi avec des frites au blanc de bœuf. Recette fidèle de Gerald Watelet.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      }
+     ]
     },
     {
      "id": "france-normandie",
@@ -2436,7 +2459,20 @@
     {
      "id": "france-auvergne",
      "titre": "Auvergne et Limousin",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "aligot-attrazic",
+       "titre": "Aligot de Cyril Attrazic",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Purée très lisse de pommes de terre Agata au beurre et à la crème, relevée d'ail, puis montée sur feu moyen avec la tomme fraîche en tournant toujours dans le même sens, jusqu'à ce qu'elle file en longs rubans. Recette fidèle de Cyril Attrazic (Aumont-Aubrac).",
+       "saisons": [
+        "automne",
+        "hiver",
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "france-savoie",

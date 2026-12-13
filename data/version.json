@@ -1,6 +1,15 @@
 {
- "version": "0420162244",
+ "version": "b6f3cd4dbc",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Régions : aligot, carbonnades et baeckeoffe",
+   "details": [
+    "Aubrac : aligot de Cyril Attrazic (2 étoiles, Aumont-Aubrac)",
+    "Nord et Flandres : carbonnades flamandes de Gerald Watelet",
+    "Alsace : baeckeoffe aux trois viandes d'Olivier Nasti (Le Chambard, 2 étoiles)"
+   ]
+  },
   {
    "date": "2026-12-12",
    "titre": "Régions : 3 recettes fidèles de chefs",
@@ -404,5 +413,5 @@
    ]
   }
  ],
- "fiches": 210
+ "fiches": 213
 }
