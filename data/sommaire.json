@@ -2933,7 +2933,19 @@
     {
      "id": "france-corse",
      "titre": "Corse",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "veau-artichauts-risdonne",
+       "titre": "Sauté de veau corse aux artichauts de Sergio Risdonne",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Un sauté de veau corse (gîte et jarret) saisi, mouillé au vin rouge et au bouillon de légumes sur une brunoise, parfumé de sauge, thym et romarin, braisé au four à 120 °C, avec des artichauts violets ajoutés en fin de cuisson. Recette fidèle du chef Sergio Risdonne.",
+       "saisons": [
+        "printemps",
+        "automne"
+       ]
+      }
+     ]
     },
     {
      "id": "france-outre-mer",

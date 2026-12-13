@@ -240,7 +240,7 @@ livres:
           - {id: france-provence, titre: "Provence et Côte d'Azur", fiches: [bouillabaisse-passedat]}
           - {id: france-auvergne, titre: "Auvergne et Limousin", fiches: [aligot-attrazic]}
           - {id: france-savoie, titre: "Savoie et Dauphiné", fiches: [gratin-dauphinois-gras, tartiflette-etchebest]}
-          - {id: france-corse, titre: "Corse", fiches: []}
+          - {id: france-corse, titre: "Corse", fiches: [veau-artichauts-risdonne]}
           - {id: france-outre-mer, titre: "Outre-mer", fiches: [rougail-rangama]}
       - id: europe
         icone: monde

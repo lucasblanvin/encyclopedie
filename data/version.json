@@ -1,6 +1,13 @@
 {
- "version": "fcadfc2587",
+ "version": "b5f5c1c77f",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Corse",
+   "details": [
+    "Sauté de veau corse aux artichauts du chef Sergio Risdonne"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Trois sauces du monde",
@@ -550,5 +557,5 @@
    ]
   }
  ],
- "fiches": 255
+ "fiches": 256
 }

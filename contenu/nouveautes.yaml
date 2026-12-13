@@ -1,5 +1,9 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "Corse"
+  details:
+    - "Sauté de veau corse aux artichauts du chef Sergio Risdonne"
+- date: 2026-12-13
   titre: "Trois sauces du monde"
   details:
     - "Nuoc cham d'Andrea Nguyen (Vietnam)"
