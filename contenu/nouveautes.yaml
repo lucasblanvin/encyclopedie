@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "Viennoiseries"
+  details:
+    - "Croissants d'Éric Kayser"
+    - "Pains au chocolat de Cédric Grolet (livre Opéra)"
+- date: 2026-12-13
   titre: "Trois pains d'Éric Kayser"
   details:
     - "Tourte de meule pétrie à la main"

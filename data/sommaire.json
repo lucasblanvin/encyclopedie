@@ -2073,6 +2073,26 @@
        "saisons": [
         "toute-annee"
        ]
+      },
+      {
+       "id": "croissant-kayser",
+       "titre": "Croissants d'Éric Kayser",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Pâte levée feuilletée à la T65 avec un peu de levain, beurre de tourage enfermé puis trois tours simples, triangles roulés serrés, deux dorures, pousse 2 heures, cuisson 15 minutes à 170 °C. Environ 20 croissants. Recette fidèle d'Éric Kayser.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "pain-au-chocolat-grolet",
+       "titre": "Pains au chocolat de Cédric Grolet",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Détrempe à la T45 avec œuf, sucre et miel, pointage 1 heure à 24-25 °C, un tour double puis un tour simple, abaisse à 3,5 mm, rectangles de 20 × 7 cm roulés autour de trois barres de chocolat, pousse 1 h 30 à 26 °C, dorure jaunes-crème, cuisson 15 minutes à 175 °C. Recette fidèle de Cédric Grolet.",
+       "saisons": [
+        "toute-annee"
+       ]
       }
      ]
     }

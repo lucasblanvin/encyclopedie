@@ -1,6 +1,14 @@
 {
- "version": "19b2b8ce75",
+ "version": "3273d0355c",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Viennoiseries",
+   "details": [
+    "Croissants d'Éric Kayser",
+    "Pains au chocolat de Cédric Grolet (livre Opéra)"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Trois pains d'Éric Kayser",
@@ -507,5 +515,5 @@
    ]
   }
  ],
- "fiches": 240
+ "fiches": 242
 }
