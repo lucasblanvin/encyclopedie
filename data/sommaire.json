@@ -2027,6 +2027,36 @@
        "saisons": [
         "toute-annee"
        ]
+      },
+      {
+       "id": "tourte-de-meule-kayser",
+       "titre": "Tourte de meule d'Éric Kayser, pétrie à la main",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Farine T80 meule et T65, beaucoup de levain liquide et 1 g de levure, pétrissage à la main 20 à 30 minutes, pointage 3 heures, apprêt 2 à 3 heures en banneton, quatre coups de lame en carré, cuisson 15 à 20 minutes à 250 °C puis 25 à 30 minutes à 230 °C. Recette fidèle d'Éric Kayser.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "pain-de-seigle-kayser",
+       "titre": "Pain de seigle d'Éric Kayser",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "70 % de farine de seigle T130 et 30 % de T65, levain liquide et un peu de levure, pétrissage court, pointage 1 heure, division en pâtons de 300 g, grignage en épi, apprêt 1 heure, cuisson 30 minutes à 230 °C avec buée. Le pain des fruits de mer. Recette fidèle d'Éric Kayser.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "pain-de-mie-japonais-kayser",
+       "titre": "Pain de mie japonais d'Éric Kayser",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Pain de mie à la japonaise, enrichi de lait en poudre, de sucre, de beurre et de crème pour une mie très moelleuse ; pétrissage 10 minutes, pointage 1 heure, quatre boules dans deux moules, apprêt 1 h 30 à 2 heures, dorure à l'œuf, cuisson 25 minutes à 230 °C. Recette fidèle d'Éric Kayser.",
+       "saisons": [
+        "toute-annee"
+       ]
       }
      ]
     },

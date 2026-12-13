@@ -177,7 +177,7 @@ livres:
         titre: "Boulangerie et viennoiserie"
         description: "Pains, viennoiseries, brioches."
         chapitres:
-          - {id: pains, titre: "Boulangerie et pains", fiches: [baguette-kayser, pain-campagne-kayser]}
+          - {id: pains, titre: "Boulangerie et pains", fiches: [baguette-kayser, pain-campagne-kayser, tourte-de-meule-kayser, pain-de-seigle-kayser, pain-de-mie-japonais-kayser]}
           - {id: viennoiserie, titre: "Viennoiseries et brioches", fiches: [pate-brioche]}
       - id: charcuterie
         icone: charcuterie

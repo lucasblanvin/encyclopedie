@@ -1,6 +1,15 @@
 {
- "version": "a41da1ab05",
+ "version": "19b2b8ce75",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Trois pains d'Éric Kayser",
+   "details": [
+    "Tourte de meule pétrie à la main",
+    "Pain de seigle, pour les fruits de mer",
+    "Pain de mie japonais"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Pain de campagne, glaces et sorbets",
@@ -498,5 +507,5 @@
    ]
   }
  ],
- "fiches": 237
+ "fiches": 240
 }
