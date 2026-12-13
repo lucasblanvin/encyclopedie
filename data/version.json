@@ -1,6 +1,13 @@
 {
- "version": "7bb5b159c6",
+ "version": "0a7a158706",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Fromages de France (suite)",
+   "details": [
+    "Le beaufort, le saint-nectaire, l'ossau-iraty et l'époisses"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Fromages de France (suite)",
@@ -607,5 +614,5 @@
    ]
   }
  ],
- "fiches": 279
+ "fiches": 283
 }

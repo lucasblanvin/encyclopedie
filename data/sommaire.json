@@ -961,11 +961,41 @@
        ]
       },
       {
+       "id": "beaufort",
+       "titre": "Le beaufort (AOP)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Le grand fromage de garde savoyard : pâte pressée cuite au lait cru et entier de vaches tarines et abondances, meules de 20 à 70 kg au talon concave, affinage de 5 mois minimum. Beaufort, beaufort d'été et beaufort chalet d'alpage. Fabrication, choisir, conserver, cuisiner.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
        "id": "reblochon",
        "titre": "Le reblochon (AOP)",
        "type": "produit",
        "niveau": "CAP",
        "resume": "Le fromage de la tartiflette : pâte pressée non cuite au lait cru et entier de vaches abondance, montbéliarde et tarine, croûte lavée safranée sous une fine mousse blanche, affinage de 15 jours minimum. Fermier (pastille verte) ou laitier (pastille rouge). Fabrication, choisir, conserver, cuisiner.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "saint-nectaire",
+       "titre": "Le saint-nectaire (AOP)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Le fromage des volcans d'Auvergne : pâte pressée non cuite au lait de vache, croûte fleurie à moisissures rases, affinage de 28 jours minimum (21 jours pour le petit). Fermier (plaque verte ovale) ou laitier (plaque carrée). Fabrication, choisir, conserver, cuisiner.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "ossau-iraty",
+       "titre": "L'ossau-iraty (AOP)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "La tomme de brebis du Pays basque et du Béarn : pâte pressée non cuite au lait de brebis manech tête noire, manech tête rousse ou basco-béarnaise, affinée 80 jours (petit format) ou 120 jours (grand format) minimum. Fabrication, choisir, conserver, cuisiner.",
        "saisons": [
         "toute-annee"
        ]
@@ -1009,6 +1039,17 @@
        "saisons": [
         "ete",
         "automne"
+       ]
+      },
+      {
+       "id": "epoisses",
+       "titre": "L'époisses (AOP)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Le grand fromage de Bourgogne : pâte molle à caillé lactique, croûte lavée au marc de Bourgogne, ivoire orangé à rouge brique sans aucun colorant. Fabrication, choisir, servir, conserver, cuisiner.",
+       "saisons": [
+        "automne",
+        "hiver"
        ]
       },
       {
