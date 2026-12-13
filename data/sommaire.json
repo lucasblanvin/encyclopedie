@@ -4181,6 +4181,28 @@
         "printemps",
         "ete"
        ]
+      },
+      {
+       "id": "vins-sud-ouest",
+       "titre": "Les vins du Sud-Ouest",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "La mosaïque de vignobles entre Bordeaux et les Pyrénées : Bergeracois et Monbazillac, Cahors (malbec), Gaillac, Fronton (négrette), Marcillac, Madiran (tannat), Jurançon (mansengs), Irouléguy, Saint-Mont, Côtes de Gascogne. Des cépages locaux uniques, des rouges de garde, des blancs moelleux, et les accords avec la cuisine du canard et du confit.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      },
+      {
+       "id": "vins-jura-savoie",
+       "titre": "Les vins du Jura, de Savoie et du Bugey",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Deux vignobles de montagne de l'Est. Le Jura : ses quatre AOC géographiques (Arbois, Château-Chalon, L'Étoile, Côtes du Jura), ses cinq cépages, le vin jaune et son clavelin, le vin de paille, le macvin et le crémant. La Savoie et le Bugey : jacquère, altesse, mondeuse, les crus (Apremont, Abymes, Chignin-Bergeron), la roussette, et les accords avec le comté, la fondue et la raclette.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
       }
      ]
     },

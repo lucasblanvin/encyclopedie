@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "Vins de France : Sud-Ouest, Jura, Savoie"
+  details:
+    - "Les vins du Sud-Ouest (Cahors, Madiran, Jurançon, Gaillac, Bergerac…)"
+    - "Les vins du Jura, de Savoie et du Bugey (vin jaune, vin de paille, jacquère, mondeuse)"
+- date: 2026-12-13
   titre: "Vins de France : Beaujolais, Languedoc-Roussillon, Provence et Corse"
   details:
     - "Les vins du Beaujolais (gamay, 10 crus, beaujolais nouveau)"

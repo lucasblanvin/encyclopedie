@@ -1,6 +1,14 @@
 {
- "version": "4fc3b8dcce",
+ "version": "f73d43e553",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Vins de France : Sud-Ouest, Jura, Savoie",
+   "details": [
+    "Les vins du Sud-Ouest (Cahors, Madiran, Jurançon, Gaillac, Bergerac…)",
+    "Les vins du Jura, de Savoie et du Bugey (vin jaune, vin de paille, jacquère, mondeuse)"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Vins de France : Beaujolais, Languedoc-Roussillon, Provence et Corse",
@@ -672,5 +680,5 @@
    ]
   }
  ],
- "fiches": 305
+ "fiches": 307
 }

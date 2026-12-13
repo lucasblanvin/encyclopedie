@@ -322,7 +322,7 @@ livres:
         description: "Dégustation, vinification, France, monde, cépages."
         chapitres:
           - {id: vins-degustation, titre: "Dégustation et vinification", fiches: [degustation-du-vin, vinification, service-du-vin]}
-          - {id: vins-france, titre: "Vins de France", fiches: [vins-bordeaux, vins-bourgogne, vins-champagne, vins-loire, vins-alsace, vins-rhone, vins-beaujolais, vins-languedoc-roussillon, vins-provence-corse]}
+          - {id: vins-france, titre: "Vins de France", fiches: [vins-bordeaux, vins-bourgogne, vins-champagne, vins-loire, vins-alsace, vins-rhone, vins-beaujolais, vins-languedoc-roussillon, vins-provence-corse, vins-sud-ouest, vins-jura-savoie]}
           - {id: vins-monde, titre: "Vins du monde", fiches: []}
           - {id: cepages, titre: "Cépages", fiches: [cepages-rouges, cepages-blancs]}
       - id: accords
