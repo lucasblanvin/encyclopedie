@@ -38,7 +38,7 @@ Second cépage blanc de Bourgogne, vif, utilisé pour le bourgogne-aligoté (et 
 - **Où** : la **Loire** (Sancerre, Pouilly-Fumé, Touraine, Menetou-Salon, Quincy, Reuilly — tout près de Châteauroux), **Bordeaux** (Graves, Entre-deux-Mers) ; la Nouvelle-Zélande.
 - **Style** : vins secs **nerveux**, très **parfumés** et **herbacés**, à l'acidité assez élevée.
 - **Arômes** : **buis**, feuille de cassis, groseille à maquereau, herbe et foin coupés, agrumes, fruits exotiques, pierre à fusil.
-- **Accords** : **fromage de chèvre** (crottin de Chavignol et sancerre), poisson grillé, asperges, fruits de mer.
+- **Accords** : **fromage de chèvre** ([crottin de Chavignol](fiche:crottin-de-chavignol) et sancerre), poisson grillé, asperges, fruits de mer.
 
 ### Sémillon
 
@@ -57,7 +57,7 @@ Troisième cépage blanc bordelais, en petite quantité, pour son parfum.
 - **Où** : l'**Anjou et la Touraine** (Vouvray, Montlouis, Savennières, Coteaux-du-Layon, Bonnezeaux, Quarts-de-Chaume, Saumur) ; l'Afrique du Sud.
 - **Style** : très polyvalent, selon la date des vendanges et l'année : **sec, demi-sec, moelleux, liquoreux** et effervescent. Grande acidité, **très longue garde**.
 - **Arômes** : pomme, coing, abricot, fleurs, noix, **miel**.
-- **Accords** : sec avec poisson de rivière au beurre blanc, volaille ; moelleux avec foie gras, tarte Tatin, fromages bleus.
+- **Accords** : sec avec poisson de rivière au [beurre blanc](fiche:beurre-blanc), volaille ; moelleux avec foie gras, tarte Tatin, fromages bleus.
 
 ### Melon de Bourgogne
 

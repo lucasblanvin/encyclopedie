@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "Vins de France : Bordeaux, Bourgogne, Champagne"
+  details:
+    - "Les vins de Bordeaux (rives, appellations, classements)"
+    - "Les vins de Bourgogne (sous-régions, pyramide des 84 appellations)"
+    - "Le champagne (zones, cépages, styles, étiquette)"
+- date: 2026-12-13
   titre: "Les vins : les cépages"
   details:
     - "Les grands cépages noirs (cabernet, merlot, pinot noir, gamay, syrah, grenache…)"

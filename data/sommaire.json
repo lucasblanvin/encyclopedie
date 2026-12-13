@@ -4090,7 +4090,38 @@
     {
      "id": "vins-france",
      "titre": "Vins de France",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "vins-bordeaux",
+       "titre": "Les vins de Bordeaux",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Le plus grand vignoble d'AOC de France : géographie (Garonne, Dordogne, Gironde ; rive gauche, rive droite, Entre-deux-Mers), cépages et assemblages, grandes appellations rouges, blanches sèches et liquoreuses, classements (1855, Graves, Saint-Émilion), lire une étiquette, accords avec la cuisine du Sud-Ouest.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "vins-bourgogne",
+       "titre": "Les vins de Bourgogne",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Le vignoble des climats : géographie (Chablis, Côte de Nuits, Côte de Beaune, Côte chalonnaise, Mâconnais), pinot noir et chardonnay, la pyramide des 84 appellations (régionales, villages, premiers crus, grands crus), les grands noms, lire une étiquette, accords avec la cuisine bourguignonne.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "vins-champagne",
+       "titre": "Le champagne",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Le vignoble champenois (34 200 ha, 319 crus, quatre grandes zones), ses trois cépages, l'élaboration, les styles (brut sans année, blanc de blancs, blanc de noirs, rosé, millésimé, cuvée de prestige), les mentions de sucre, grands et premiers crus, lire une étiquette (NM, RM, CM), les autres vins de Champagne, le service et les accords.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "vins-monde",
