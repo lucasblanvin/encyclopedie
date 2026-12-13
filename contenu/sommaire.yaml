@@ -321,7 +321,7 @@ livres:
         titre: "Les vins"
         description: "Dégustation, vinification, France, monde, cépages."
         chapitres:
-          - {id: vins-degustation, titre: "Dégustation et vinification", fiches: []}
+          - {id: vins-degustation, titre: "Dégustation et vinification", fiches: [degustation-du-vin, vinification, service-du-vin]}
           - {id: vins-france, titre: "Vins de France", fiches: []}
           - {id: vins-monde, titre: "Vins du monde", fiches: []}
           - {id: cepages, titre: "Cépages", fiches: []}

@@ -1,6 +1,15 @@
 {
- "version": "de0370ee89",
+ "version": "7fed2bba72",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Les vins : les bases",
+   "details": [
+    "La dégustation du vin (œil, nez, bouche, arômes, caudalies)",
+    "La vinification (rouge, blanc, rosé, liquoreux, méthode champenoise)",
+    "Le service du vin (températures, verres, carafe, ouverture, ordre de service)"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Fromages du monde (suite)",
@@ -628,5 +637,5 @@
    ]
   }
  ],
- "fiches": 291
+ "fiches": 294
 }

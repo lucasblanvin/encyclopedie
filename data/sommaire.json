@@ -4054,7 +4054,38 @@
     {
      "id": "vins-degustation",
      "titre": "Dégustation et vinification",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "degustation-du-vin",
+       "titre": "La dégustation du vin",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les trois étapes de la dégustation (l'œil, le nez, la bouche), ce qu'on observe à chaque étape, les trois familles d'arômes (primaires, secondaires, tertiaires), l'équilibre en bouche, la persistance en caudalies, le vocabulaire de base et une grille simple à remplir.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "vinification",
+       "titre": "La vinification (rouge, blanc, rosé, liquoreux, effervescent)",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Comment le raisin devient vin : les étapes de la vinification en rouge (éraflage, foulage, cuvaison, fermentation alcoolique et malolactique, écoulage, pressurage, élevage), en blanc (pressurage immédiat, débourbage), en rosé (pressurage direct ou saignée), des vins liquoreux (pourriture noble) et de la méthode champenoise. Avec le vocabulaire.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "service-du-vin",
+       "titre": "Le service du vin (températures, verres, carafe)",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Servir un vin à la bonne température selon son style, choisir le verre, décanter ou aérer en carafe, ouvrir une bouteille de vin tranquille et de champagne, l'ordre de service des vins pendant un repas.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "vins-france",

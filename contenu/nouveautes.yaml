@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "Les vins : les bases"
+  details:
+    - "La dégustation du vin (œil, nez, bouche, arômes, caudalies)"
+    - "La vinification (rouge, blanc, rosé, liquoreux, méthode champenoise)"
+    - "Le service du vin (températures, verres, carafe, ouverture, ordre de service)"
+- date: 2026-12-13
   titre: "Fromages du monde (suite)"
   details:
     - "Le pecorino romano, le gorgonzola, la mozzarella di bufala campana et le stilton"
