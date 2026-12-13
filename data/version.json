@@ -1,6 +1,14 @@
 {
- "version": "b6f3cd4dbc",
+ "version": "6f0e1f9399",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Régions : tartiflette et rougail",
+   "details": [
+    "Savoie : tartiflette de Philippe Etchebest",
+    "La Réunion : rougail saucisses revisité de Kelly Rangama"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Régions : aligot, carbonnades et baeckeoffe",
@@ -413,5 +421,5 @@
    ]
   }
  ],
- "fiches": 213
+ "fiches": 215
 }

@@ -2489,6 +2489,16 @@
         "hiver",
         "toute-annee"
        ]
+      },
+      {
+       "id": "tartiflette-etchebest",
+       "titre": "Tartiflette de Philippe Etchebest",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Oignons, ail et poitrine de porc revenus à l'huile d'olive, pommes de terre en dés colorées à part ; la moitié du reblochon fondue au vin blanc pour napper, l'autre moitié posée dessus ; 20 à 40 minutes à 200 °C. Recette fidèle de Philippe Etchebest.",
+       "saisons": [
+        "hiver"
+       ]
       }
      ]
     },
@@ -2500,7 +2510,18 @@
     {
      "id": "france-outre-mer",
      "titre": "Outre-mer",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "rougail-rangama",
+       "titre": "Rougail saucisses revisité de Kelly Rangama",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Version de cheffe du plat emblématique de La Réunion. Risotto au curcuma, girofle et feuilles de combava, sauce rougail de tomates, gingembre et piment oiseau compotés lentement, saucisses fumées pochées puis dorées. Recette fidèle de Kelly Rangama.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },
