@@ -4426,7 +4426,28 @@
     {
      "id": "spiritueux-monde",
      "titre": "Whiskys, rhums, gins, vodkas",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "les-whiskys",
+       "titre": "Les whiskys",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Le whisky (ou whiskey) : définition européenne, fabrication (maltage, tourbe, brassage, fermentation, distillation, vieillissement au moins 3 ans), les cinq catégories de scotch (single malt, blended…), les régions écossaises (Speyside, Highlands, Islay…), le bourbon et les whiskeys américains, irlandais, japonais et français ; service, dégustation et accords.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "rhums-gins-vodkas",
+       "titre": "Rhums, gins, vodkas et spiritueux d'agave",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Les grands spiritueux du bar et de la cuisine : le rhum (agricole de jus de canne, traditionnel de mélasse, blanc, ambré, vieux, AOC Martinique), le gin (genièvre, gin, gin distillé, London gin, dry), la vodka, et la tequila et le mezcal. Définitions officielles, styles, service, cocktails et usages en cuisine et pâtisserie.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "liqueurs",

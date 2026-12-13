@@ -345,7 +345,7 @@ livres:
         description: "Eaux-de-vie, grands spiritueux, liqueurs, cuisine aux alcools."
         chapitres:
           - {id: eaux-de-vie, titre: "Eaux-de-vie, cognacs, armagnacs", fiches: [cognac-armagnac, calvados-eaux-de-vie-fruits]}
-          - {id: spiritueux-monde, titre: "Whiskys, rhums, gins, vodkas", fiches: []}
+          - {id: spiritueux-monde, titre: "Whiskys, rhums, gins, vodkas", fiches: [les-whiskys, rhums-gins-vodkas]}
           - {id: liqueurs, titre: "Liqueurs et apéritifs", fiches: []}
           - {id: cuisine-alcools, titre: "Cuisiner avec les alcools", fiches: []}
       - id: cocktails

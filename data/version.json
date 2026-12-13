@@ -1,6 +1,14 @@
 {
- "version": "423d00108d",
+ "version": "a7bc2c928c",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Spiritueux du monde",
+   "details": [
+    "Les whiskys (scotch, régions, bourbon, irlandais, japonais)",
+    "Rhums, gins, vodkas et spiritueux d'agave (rhum agricole, AOC Martinique, London gin, tequila)"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Spiritueux : les eaux-de-vie",
@@ -715,5 +723,5 @@
    ]
   }
  ],
- "fiches": 318
+ "fiches": 320
 }

@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "Spiritueux du monde"
+  details:
+    - "Les whiskys (scotch, régions, bourbon, irlandais, japonais)"
+    - "Rhums, gins, vodkas et spiritueux d'agave (rhum agricole, AOC Martinique, London gin, tequila)"
+- date: 2026-12-13
   titre: "Spiritueux : les eaux-de-vie"
   details:
     - "Cognac, armagnac et eaux-de-vie de vin (distillation, crus, mentions d'âge, flambage)"
