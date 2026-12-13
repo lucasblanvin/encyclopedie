@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "Bières et cidres"
+  details:
+    - "Les bières (fabrication, fermentations, styles, trappistes, service, accords)"
+    - "Le cidre, le poiré et le pommeau (pommes à cidre, mentions, AOP, cuisine au cidre)"
+- date: 2026-12-13
   titre: "Accords mets et vins"
   details:
     - "Les accords mets et vins : les principes (intensité, harmonie, contraste, saveurs, menu)"

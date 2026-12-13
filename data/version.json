@@ -1,6 +1,14 @@
 {
- "version": "00ec74c702",
+ "version": "20fea51198",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Bières et cidres",
+   "details": [
+    "Les bières (fabrication, fermentations, styles, trappistes, service, accords)",
+    "Le cidre, le poiré et le pommeau (pommes à cidre, mentions, AOP, cuisine au cidre)"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Accords mets et vins",
@@ -699,5 +707,5 @@
    ]
   }
  ],
- "fiches": 314
+ "fiches": 316
 }

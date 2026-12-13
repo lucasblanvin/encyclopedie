@@ -337,8 +337,8 @@ livres:
         titre: "Bières et cidres"
         description: "Styles, fabrication, service."
         chapitres:
-          - {id: bieres, titre: "Bières", fiches: []}
-          - {id: cidres, titre: "Cidres et poirés", fiches: []}
+          - {id: bieres, titre: "Bières", fiches: [les-bieres]}
+          - {id: cidres, titre: "Cidres et poirés", fiches: [cidres-poires]}
       - id: spiritueux
         icone: boissons
         titre: "Spiritueux et liqueurs"

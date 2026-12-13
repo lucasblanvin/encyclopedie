@@ -4351,12 +4351,35 @@
     {
      "id": "bieres",
      "titre": "Bières",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "les-bieres",
+       "titre": "Les bières",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Tout savoir sur la bière : ses quatre ingrédients (eau, malt, houblon, levure), les étapes de fabrication (maltage, concassage, brassage, filtration, ébullition et houblonnage, fermentation, garde), les trois familles de fermentation (basse, haute, spontanée), les grands styles (pils, IPA, stout, blanche, triple, lambic, bière de garde…), trappistes et bières d'abbaye, le service, les accords et la cuisine à la bière.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "cidres",
      "titre": "Cidres et poirés",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cidres-poires",
+       "titre": "Le cidre, le poiré et le pommeau",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Le cidre et le poiré : les pommes à cidre (douces, douces-amères, amères, acidulées), la fabrication (brassage, pressage, défécation, fermentation lente, prise de mousse), les mentions (doux, demi-sec, brut, bouché), les AOP (Pays d'Auge, Cornouaille, Cotentin, Poiré Domfront), le pommeau, le service, les accords et la cuisine au cidre.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      }
+     ]
     }
    ]
   },
