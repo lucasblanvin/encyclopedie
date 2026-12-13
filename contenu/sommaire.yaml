@@ -353,8 +353,8 @@ livres:
         titre: "Les cocktails"
         description: "Les classiques et les techniques du bar."
         chapitres:
-          - {id: cocktails-classiques, titre: "Cocktails classiques", fiches: []}
-          - {id: cocktails-techniques, titre: "Techniques du bar", fiches: []}
+          - {id: cocktails-classiques, titre: "Cocktails classiques", fiches: [cocktail-negroni, cocktail-dry-martini, cocktail-old-fashioned, cocktail-daiquiri, cocktail-margarita, cocktail-mojito]}
+          - {id: cocktails-techniques, titre: "Techniques du bar", fiches: [techniques-du-bar]}
       - id: boissons-chaudes
         icone: boissons
         titre: "Boissons chaudes"

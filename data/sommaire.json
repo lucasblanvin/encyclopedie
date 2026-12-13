@@ -3974,12 +3974,84 @@
     {
      "id": "cocktails-classiques",
      "titre": "Cocktails classiques",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cocktail-negroni",
+       "titre": "Negroni",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Gin, Campari et vermouth rouge à parts égales, montés sur glace dans le verre et décorés d'une demi-tranche d'orange. Recette officielle de l'IBA.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "cocktail-dry-martini",
+       "titre": "Dry Martini",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Gin et un trait de vermouth dry, remués sur glace au verre à mélange, filtrés dans un verre à martini rafraîchi, parfumés d'un zeste de citron ou servis avec une olive verte. Recette officielle de l'IBA.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "cocktail-old-fashioned",
+       "titre": "Old Fashioned",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Un sucre imbibé d'Angostura et de quelques gouttes d'eau, écrasé dans le verre, puis bourbon ou rye sur glace, remué doucement et décoré d'orange et d'une cerise. Recette officielle de l'IBA.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "cocktail-daiquiri",
+       "titre": "Daiquiri",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Rhum blanc cubain, jus de citron vert frais et sucre en poudre fin, frappés au shaker et servis sans glace dans un verre à cocktail rafraîchi. Recette officielle de l'IBA.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "cocktail-margarita",
+       "titre": "Margarita",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Tequila 100 % agave, triple sec et jus de citron vert frais, frappés au shaker et servis dans un verre à cocktail rafraîchi, avec une demi-croûte de sel au choix. Recette officielle de l'IBA.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "cocktail-mojito",
+       "titre": "Mojito",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Menthe pilonnée avec sucre de canne et citron vert, glace, rhum blanc cubain et eau gazeuse, mélangés doucement dans le verre. Recette officielle de l'IBA.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "cocktails-techniques",
      "titre": "Techniques du bar",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "techniques-du-bar",
+       "titre": "Les techniques du bar",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les quatre façons de faire un cocktail (monté au verre, au verre à mélange, au shaker, pilonné), le matériel, les mesures, la glace, les verres et les décors, et les grandes familles de cocktails (sour, à l'amer, long drink).",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },

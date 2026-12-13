@@ -1,6 +1,14 @@
 {
- "version": "4451222ece",
+ "version": "fb35000476",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Les cocktails",
+   "details": [
+    "Les techniques du bar : matériel, méthodes, glace, verres, familles",
+    "Six classiques selon les recettes officielles de l'IBA : Negroni, Dry Martini, Old Fashioned, Daiquiri, Margarita, Mojito"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Trois chefs du Guide Michelin",
@@ -585,5 +593,5 @@
    ]
   }
  ],
- "fiches": 265
+ "fiches": 272
 }

@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "Les cocktails"
+  details:
+    - "Les techniques du bar : matériel, méthodes, glace, verres, familles"
+    - "Six classiques selon les recettes officielles de l'IBA : Negroni, Dry Martini, Old Fashioned, Daiquiri, Margarita, Mojito"
+- date: 2026-12-13
   titre: "Trois chefs du Guide Michelin"
   details:
     - "Financier roquette de Pierre Gagnaire"
