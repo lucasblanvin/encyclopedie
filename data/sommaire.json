@@ -4100,7 +4100,28 @@
     {
      "id": "cepages",
      "titre": "Cépages",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cepages-rouges",
+       "titre": "Les grands cépages noirs (vins rouges)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Les cépages noirs à connaître : cabernet-sauvignon, merlot, cabernet franc, pinot noir, gamay, syrah, grenache, mourvèdre, carignan, cinsault, malbec (côt), tannat, mondeuse, poulsard et trousseau. Pour chacun : régions, appellations, arômes, style de vin et accords.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "cepages-blancs",
+       "titre": "Les grands cépages blancs",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Les cépages blancs à connaître : chardonnay, sauvignon, sémillon, chenin, melon de Bourgogne, riesling, gewurztraminer, pinot gris, muscat, sylvaner, viognier, marsanne, roussanne, savagnin, petit et gros manseng, ugni blanc, et d'autres. Pour chacun : régions, appellations, arômes, style et accords.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },

@@ -324,7 +324,7 @@ livres:
           - {id: vins-degustation, titre: "Dégustation et vinification", fiches: [degustation-du-vin, vinification, service-du-vin]}
           - {id: vins-france, titre: "Vins de France", fiches: []}
           - {id: vins-monde, titre: "Vins du monde", fiches: []}
-          - {id: cepages, titre: "Cépages", fiches: []}
+          - {id: cepages, titre: "Cépages", fiches: [cepages-rouges, cepages-blancs]}
       - id: accords
         icone: boissons
         titre: "Les accords"

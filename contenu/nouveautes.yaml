@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "Les vins : les cépages"
+  details:
+    - "Les grands cépages noirs (cabernet, merlot, pinot noir, gamay, syrah, grenache…)"
+    - "Les grands cépages blancs (chardonnay, sauvignon, chenin, riesling, viognier, savagnin…)"
+- date: 2026-12-13
   titre: "Les vins : les bases"
   details:
     - "La dégustation du vin (œil, nez, bouche, arômes, caudalies)"
