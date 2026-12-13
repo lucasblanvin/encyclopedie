@@ -1,5 +1,13 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "Vins du monde"
+  details:
+    - "Les vins d'Italie (DOCG, Barolo, Chianti, Amarone, Prosecco)"
+    - "Les vins d'Espagne (Rioja, crianza et reserva, cava, xérès)"
+    - "Les vins du Portugal (porto ruby et tawny, madère, vinho verde)"
+    - "Les vins d'Allemagne (riesling, Kabinett, Spätlese, Eiswein)"
+    - "Les vins du Nouveau Monde (Californie, Argentine, Chili, Australie, Nouvelle-Zélande, Afrique du Sud)"
+- date: 2026-12-13
   titre: "Vins de France : Sud-Ouest, Jura, Savoie"
   details:
     - "Les vins du Sud-Ouest (Cahors, Madiran, Jurançon, Gaillac, Bergerac…)"

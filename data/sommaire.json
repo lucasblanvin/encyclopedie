@@ -4209,7 +4209,59 @@
     {
      "id": "vins-monde",
      "titre": "Vins du monde",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "vins-italie",
+       "titre": "Les vins d'Italie",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Le premier producteur de vin du monde : la classification (DOCG, DOC, IGT), les grandes régions (Piémont, Toscane, Vénétie, et le Sud), les cépages autochtones (nebbiolo, sangiovese, corvina, glera, aglianico, nero d'avola…), les vins à connaître (Barolo, Chianti Classico, Brunello, Amarone, Prosecco, Franciacorta) et les accords avec la cuisine italienne.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "vins-espagne",
+       "titre": "Les vins d'Espagne",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Le plus grand vignoble du monde en surface : la classification (Vino de Pago, DOCa, DO, Vino de la Tierra), les mentions de vieillissement (joven, crianza, reserva, gran reserva), le tempranillo, les grandes régions (Rioja, Ribera del Duero, Priorat, Rías Baixas, Rueda), le cava et le xérès (fino, manzanilla, amontillado, oloroso, solera), et les accords avec les tapas.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "vins-portugal",
+       "titre": "Les vins du Portugal (porto, madère, vinho verde)",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Le Portugal et ses cépages autochtones : le porto (Douro, mutage à l'eau-de-vie, styles ruby et tawny, LBV, vintage, colheita, âge indiqué), le madère, le vinho verde, les rouges du Douro, de l'Alentejo et du Dão, le service et les accords.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      },
+      {
+       "id": "vins-allemagne",
+       "titre": "Les vins d'Allemagne",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Le pays du riesling : les 13 régions (Mosel, Rheingau, Pfalz, Rheinhessen, Nahe, Baden…), la classification selon la maturité des raisins (Qualitätswein, Prädikatswein : Kabinett, Spätlese, Auslese, Beerenauslese, Trockenbeerenauslese, Eiswein), le degré Oechsle, les mentions trocken et feinherb, le classement du VDP, et les accords.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "vins-nouveau-monde",
+       "titre": "Les vins du Nouveau Monde",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Les vignobles hors d'Europe : États-Unis (Californie, Napa Valley, Oregon), Argentine (malbec de Mendoza), Chili (carménère), Australie (shiraz), Nouvelle-Zélande (sauvignon de Marlborough), Afrique du Sud (pinotage, chenin). Des vins de cépage, la mention du cépage sur l'étiquette, les styles et les accords.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "cepages",

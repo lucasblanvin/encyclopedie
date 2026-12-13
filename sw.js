@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "f73d43e553";
+const VERSION = "afded0ebb3";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -320,14 +320,19 @@ const FICHIERS = [
  "data/fiches/vinaigre-butternut-noma.json",
  "data/fiches/vinaigrette-sauces-froides.json",
  "data/fiches/vinification.json",
+ "data/fiches/vins-allemagne.json",
  "data/fiches/vins-alsace.json",
  "data/fiches/vins-beaujolais.json",
  "data/fiches/vins-bordeaux.json",
  "data/fiches/vins-bourgogne.json",
  "data/fiches/vins-champagne.json",
+ "data/fiches/vins-espagne.json",
+ "data/fiches/vins-italie.json",
  "data/fiches/vins-jura-savoie.json",
  "data/fiches/vins-languedoc-roussillon.json",
  "data/fiches/vins-loire.json",
+ "data/fiches/vins-nouveau-monde.json",
+ "data/fiches/vins-portugal.json",
  "data/fiches/vins-provence-corse.json",
  "data/fiches/vins-rhone.json",
  "data/fiches/vins-sud-ouest.json",
