@@ -1,6 +1,15 @@
 {
- "version": "0372b19565",
+ "version": "e3c6e484b2",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Charcuterie : fumage et saucisson sec",
+   "details": [
+    "Fumer à froid et à chaud : températures, bois, matériel, hygiène",
+    "Truite fumée maison de Romain Meder",
+    "Le saucisson sec, étape par étape : étuvage, séchage, pH, activité de l'eau"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Magret séché : les épices au choix",
@@ -454,5 +463,5 @@
    ]
   }
  ],
- "fiches": 223
+ "fiches": 226
 }

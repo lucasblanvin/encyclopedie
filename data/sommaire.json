@@ -2043,6 +2043,26 @@
         "hiver",
         "toute-annee"
        ]
+      },
+      {
+       "id": "fumage",
+       "titre": "Fumer à froid et à chaud",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Les deux fumages (à froid sous 30 °C, qui parfume sans cuire ; à chaud au-dessus de 60 °C, qui cuit en parfumant), le salage préalable, le choix du bois, le matériel, les produits adaptés et les règles d'hygiène, dont la congélation des poissons fumés à froid.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "truite-fumee-meder",
+       "titre": "Truite fumée maison de Romain Meder",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Truite ouverte en deux, salée 8 heures au froid avec gros sel gris, sucre, poivre, bicarbonate et zeste de citron, rincée, désarêtée, puis fumée à froid environ 1 heure à la fumée de coquilles de noix, sans cuire. Recette fidèle de Romain Meder.",
+       "saisons": [
+        "toute-annee"
+       ]
       }
      ]
     },
@@ -2104,6 +2124,17 @@
      "id": "saucisserie",
      "titre": "Saucisses, saucissons, boudins",
      "fiches": [
+      {
+       "id": "saucisson-sec-etapes",
+       "titre": "Le saucisson sec, étape par étape",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Comment se fabrique un saucisson sec fermenté (mêlée, embossage, ensemencement, égouttage, étuvage, séchage), avec les températures, humidités et durées de la profession, les repères de pH, d'activité de l'eau et de perte de poids, et les conditions pour le faire sans danger.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      },
       {
        "id": "terrine-boudin-kohen",
        "titre": "Terrine de boudin noir d'Olivier Kohen",
