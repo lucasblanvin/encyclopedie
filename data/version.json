@@ -1,6 +1,14 @@
 {
- "version": "b011ce082f",
+ "version": "3f8daf1bde",
  "nouveautes": [
+  {
+   "date": "2026-12-13",
+   "titre": "Charcuterie : magret séché et boudin noir",
+   "details": [
+    "Magret de canard séché : la méthode testée, avec contrôle à la balance",
+    "Terrine de boudin noir d'Olivier Kohen (Bouille, Lyon)"
+   ]
+  },
   {
    "date": "2026-12-13",
    "titre": "Charcuterie : pâté-croûte, confit et rillettes",
@@ -439,5 +447,5 @@
    ]
   }
  ],
- "fiches": 221
+ "fiches": 223
 }

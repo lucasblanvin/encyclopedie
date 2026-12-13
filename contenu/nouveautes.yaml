@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "Charcuterie : magret séché et boudin noir"
+  details:
+    - "Magret de canard séché : la méthode testée, avec contrôle à la balance"
+    - "Terrine de boudin noir d'Olivier Kohen (Bouille, Lyon)"
+- date: 2026-12-13
   titre: "Charcuterie : pâté-croûte, confit et rillettes"
   details:
     - "Pâté-croûte de Frédéric Le Guen-Geffroy, champion du monde 2023"
