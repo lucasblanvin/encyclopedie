@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-13
+  titre: "Spiritueux : les eaux-de-vie"
+  details:
+    - "Cognac, armagnac et eaux-de-vie de vin (distillation, crus, mentions d'âge, flambage)"
+    - "Calvados et eaux-de-vie de fruits (trois AOC du calvados, kirsch, mirabelle, poire, framboise)"
+- date: 2026-12-13
   titre: "Bières et cidres"
   details:
     - "Les bières (fabrication, fermentations, styles, trappistes, service, accords)"

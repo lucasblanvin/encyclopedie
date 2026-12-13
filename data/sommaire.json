@@ -4398,7 +4398,30 @@
     {
      "id": "eaux-de-vie",
      "titre": "Eaux-de-vie, cognacs, armagnacs",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cognac-armagnac",
+       "titre": "Cognac, armagnac et eaux-de-vie de vin",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Comprendre la distillation (alambic à repasse, alambic à colonne, têtes, cœur, queues) et les grandes eaux-de-vie de vin françaises : le cognac (six crus, double distillation charentaise, VS, VSOP, XO), l'armagnac (trois terroirs, alambic armagnacais, millésimes, blanche d'Armagnac), les marcs et les fines. Service, dégustation, accords et cuisine.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      },
+      {
+       "id": "calvados-eaux-de-vie-fruits",
+       "titre": "Calvados et eaux-de-vie de fruits",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Les eaux-de-vie de cidre et de poiré (calvados, calvados Pays d'Auge, calvados Domfrontais, eaux-de-vie de cidre de Bretagne et du Maine) et les eaux-de-vie de fruits (kirsch, mirabelle, quetsche, poire Williams, framboise) : fermentation ou macération, distillation, vieillissement, mentions, service, le trou normand et la cuisine.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      }
+     ]
     },
     {
      "id": "spiritueux-monde",
