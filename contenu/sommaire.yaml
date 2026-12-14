@@ -74,7 +74,7 @@ livres:
         description: "Poissons, crustacés, volailles, viandes, œufs et laitiers."
         chapitres:
           - {id: poissons, titre: "Poissons", fiches: [les-poissons]}
-          - {id: crustaces, titre: "Crustacés, coquillages, céphalopodes", fiches: []}
+          - {id: crustaces, titre: "Crustacés, coquillages, céphalopodes", fiches: [les-crustaces, les-huitres, moules-saint-jacques-coquillages]}
           - {id: volailles, titre: "Volailles et foie gras", fiches: [les-volailles]}
           - {id: boucherie, titre: "Viandes de boucherie", fiches: [viandes-boucherie]}
           - {id: abats-gibier, titre: "Abats et gibier", fiches: [abats, le-gibier]}

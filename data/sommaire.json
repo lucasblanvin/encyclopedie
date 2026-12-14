@@ -665,7 +665,40 @@
     {
      "id": "crustaces",
      "titre": "Crustacés, coquillages, céphalopodes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "les-crustaces",
+       "titre": "Les crustacés (le produit)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Connaître les crustacés du marché : homard, langouste, langoustine, crevettes (grise, bouquet, tropicales), tourteau, araignée, étrille, écrevisses. Reconnaître chaque espèce, ses saisons et ses origines, juger la fraîcheur, les tailles minimales de pêche, les grammages et rendements, la conservation et l'allergène.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "les-huitres",
+       "titre": "Les huîtres",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Tout sur l'huître : creuse et plate (belon), élevage (ostréiculture), calibres (n° 0 à 5 et 000 à 6), fines et spéciales (indice de remplissage), affinage en claires (fines de claires, spéciales de claires, pousse en claire, vertes), IGP et Label Rouge, régions, étiquette sanitaire, conservation, service et plateau, huîtres chaudes.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      },
+      {
+       "id": "moules-saint-jacques-coquillages",
+       "titre": "Moules, Saint-Jacques et autres coquillages",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Les coquillages du marché hors huîtres : moules (bouchot, STG et AOP Mont-Saint-Michel, corde, Méditerranée, saisons), coquilles Saint-Jacques (saison du 1er octobre au 15 mai, tailles minimales, IGP et Label Rouge, noix et corail), pétoncles, palourdes, coques, praires, couteaux, bulots, bigorneaux, ormeaux, oursins ; choisir, conserver, grammages.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      }
+     ]
     },
     {
      "id": "volailles",

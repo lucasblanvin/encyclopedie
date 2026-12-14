@@ -1,6 +1,15 @@
 {
- "version": "041c3a7343",
+ "version": "cd17103b51",
  "nouveautes": [
+  {
+   "date": "2026-12-15",
+   "titre": "Crustacés et coquillages : les produits",
+   "details": [
+    "Les crustacés (espèces, fraîcheur, tailles minimales, grammages, conservation)",
+    "Les huîtres (calibres, fines et spéciales, claires, labels, conservation, service)",
+    "Moules, Saint-Jacques et autres coquillages (bouchot, saisons, labels, pièges du marché)"
+   ]
+  },
   {
    "date": "2026-12-14",
    "titre": "Accords avec bières, thés et sans alcool",
@@ -744,5 +753,5 @@
    ]
   }
  ],
- "fiches": 323
+ "fiches": 326
 }
