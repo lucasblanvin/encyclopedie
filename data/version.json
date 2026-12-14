@@ -1,6 +1,13 @@
 {
- "version": "f7b879b8b3",
+ "version": "041c3a7343",
  "nouveautes": [
+  {
+   "date": "2026-12-14",
+   "titre": "Accords avec bières, thés et sans alcool",
+   "details": [
+    "Accords mets et bières, mets et thés (familles, infusion, accords), accords sans alcool des grands restaurants et pistes simples"
+   ]
+  },
   {
    "date": "2026-12-14",
    "titre": "Cuisiner avec les alcools",
@@ -737,5 +744,5 @@
    ]
   }
  ],
- "fiches": 322
+ "fiches": 323
 }

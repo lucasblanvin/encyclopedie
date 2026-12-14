@@ -4332,7 +4332,18 @@
     {
      "id": "accords-autres",
      "titre": "Accords avec bières, thés et sans alcool",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "accords-bieres-thes-sans-alcool",
+       "titre": "Accords avec les bières, les thés et les boissons sans alcool",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Proposer autre chose que du vin à table : les accords mets et bières, mets et cidres, mets et thés (familles de thé, températures d'infusion, accords par plat, thé et fromage, thé et chocolat), et les accords sans alcool des restaurants gastronomiques (jus, infusions, kombucha, boissons créatives), avec des pistes faciles à mettre en place.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },
