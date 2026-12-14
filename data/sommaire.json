@@ -4468,7 +4468,18 @@
     {
      "id": "cuisine-alcools",
      "titre": "Cuisiner avec les alcools",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisiner-avec-les-alcools",
+       "titre": "Cuisiner avec les alcools",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les vins, bières, cidres, eaux-de-vie et liqueurs en cuisine : leurs rôles (alcool, acidité, tanins, sucre, arômes), les gestes (déglacer, mouiller, réduire, mariner, flamber, pocher, imbiber, macérer), comment choisir le vin de cuisine, ce qui reste d'alcool après cuisson, la sécurité du flambage et les remplacements sans alcool.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },
