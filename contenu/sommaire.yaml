@@ -222,8 +222,8 @@ livres:
           - {id: france-national-traditionnel, titre: "Traditionnel et terroir", fiches: [boeuf-bourguignon]}
           - {id: france-national-familial, titre: "Familial et populaire", fiches: []}
           - {id: france-national-bourgeoise, titre: "Cuisine bourgeoise", fiches: [blanquette-de-veau, navarin-printanier, fricassee-volaille, saute-veau-marengo, poulet-bonne-femme, pot-au-feu, potage-parmentier]}
-          - {id: france-national-bistrot, titre: "Bistrot et brasserie", fiches: [sole-meuniere, poulet-saute-chasseur, cote-porc-charcutiere]}
-          - {id: france-national-gastronomique, titre: "Gastronomique", fiches: [sole-bonne-femme, poisson-duglere]}
+          - {id: france-national-bistrot, titre: "Bistrot et brasserie", fiches: [sole-meuniere, poulet-saute-chasseur, cote-porc-charcutiere, tartare-saint-jacques-davoux]}
+          - {id: france-national-gastronomique, titre: "Gastronomique", fiches: [sole-bonne-femme, poisson-duglere, tartare-langoustines-coutanceau]}
       - id: france-regions
         icone: france
         titre: "La France — les régions"
@@ -233,7 +233,7 @@ livres:
           - {id: france-bourgogne, titre: "Bourgogne", fiches: [oeufs-en-meurette]}
           - {id: france-alsace-lorraine, titre: "Alsace et Lorraine", fiches: [quiche-lorraine, baeckeoffe-nasti]}
           - {id: france-nord, titre: "Nord et Picardie", fiches: [carbonnade-watelet]}
-          - {id: france-normandie, titre: "Normandie", fiches: [paleron-cidre-fouchet]}
+          - {id: france-normandie, titre: "Normandie", fiches: [paleron-cidre-fouchet, saint-jacques-gingembre-perrodin]}
           - {id: france-bretagne, titre: "Bretagne", fiches: [far-breton-pavoine]}
           - {id: france-centre-berry, titre: "Centre et Berry", fiches: [tarte-tatin]}
           - {id: france-sud-ouest, titre: "Sud-Ouest", fiches: [cassoulet-constant]}

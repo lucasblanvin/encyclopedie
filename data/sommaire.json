@@ -2952,6 +2952,17 @@
        "saisons": [
         "toute-annee"
        ]
+      },
+      {
+       "id": "tartare-saint-jacques-davoux",
+       "titre": "Tartare de Saint-Jacques, purée de citron et chips de topinambour d'Olive Davoux",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Noix de Saint-Jacques crues en tranches, assaisonnées de coriandre torréfiée, d'huile d'olive, de citron et de fleur de sel, avec de fines lamelles de cédrat, servies dans la coquille sur une purée de citron confit au beurre, avec des chips de topinambour. Recette fidèle d'Olive Davoux (Sur Mer, Paris), Le Fooding.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
       }
      ]
     },
@@ -2977,6 +2988,18 @@
        "resume": "Poisson poché au vin blanc sur oignon et tomate concassée, sauce à la cuisson réduite, velouté, beurre et citron. Recette fidèle d'Escoffier.",
        "saisons": [
         "toute-annee"
+       ]
+      },
+      {
+       "id": "tartare-langoustines-coutanceau",
+       "titre": "Tartare de langoustines, fine gelée et tête croustillante de Christopher Coutanceau",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Chair de langoustine crue hachée au couteau, liée de mayonnaise et de crème montée, relevée de jus d'huître, de citron et de ciboulette ; une gelée claire faite avec les têtes, et les têtes farinées puis frites. Recette fidèle de Christopher Coutanceau (La Rochelle), magazine Gault&Millau n° 10.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
        ]
       }
      ]
@@ -3086,6 +3109,18 @@
        "saisons": [
         "automne",
         "hiver"
+       ]
+      },
+      {
+       "id": "saint-jacques-gingembre-perrodin",
+       "titre": "Noix de Saint-Jacques marinées au gingembre confit de Julien Perrodin",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Noix de Saint-Jacques crues, d'abord couvertes de gros sel, rincées et dessalées, puis marinées dans un sirop vinaigré au vinaigre de riz ; servies coupées en deux sous une pointe de condiment de gingembre confit, soja et sésame. Recette fidèle de Julien Perrodin (Au Petit Vatel, Alençon), Guide Michelin.",
+       "saisons": [
+        "automne",
+        "hiver",
+        "printemps"
        ]
       }
      ]

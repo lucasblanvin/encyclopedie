@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-15
+  titre: "Recettes de chefs : langoustines et Saint-Jacques"
+  details:
+    - "Tartare de langoustines, fine gelée et tête croustillante de Christopher Coutanceau"
+    - "Noix de Saint-Jacques marinées au gingembre confit de Julien Perrodin"
+    - "Tartare de Saint-Jacques, purée de citron et chips de topinambour d'Olive Davoux"
+- date: 2026-12-15
   titre: "Crustacés et coquillages : les produits"
   details:
     - "Les crustacés (espèces, fraîcheur, tailles minimales, grammages, conservation)"

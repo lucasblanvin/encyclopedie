@@ -77,6 +77,12 @@ Juste **saisie** (1 min par face, cœur nacré), crue en carpaccio ou en tartare
 - Les **noix de Saint-Jacques** décortiquées se gardent au froid (0 à +3 °C) et se consomment très vite ; pour les congeler, les **sécher** et les surgeler à plat sur un plateau.
 - Conserver l'**étiquette sanitaire** des coquillages vivants (voir [préparer les coquillages](fiche:preparer-coquillages)).
 
+## Recettes du manuel
+
+- [Noix de Saint-Jacques marinées au gingembre confit de Julien Perrodin](fiche:saint-jacques-gingembre-perrodin)
+- [Tartare de Saint-Jacques d'Olive Davoux](fiche:tartare-saint-jacques-davoux)
+- Les moules marinière, dans [préparer les coquillages](fiche:preparer-coquillages)
+
 ## Hygiène et sécurité {.hygiene}
 
 - Coquillages **vivants** jusqu'à la préparation ; une moule qui reste **fermée après cuisson** est jetée (elle était probablement morte).

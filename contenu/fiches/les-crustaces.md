@@ -79,6 +79,11 @@ Le **rendement** en chair est **faible** : environ 30 à 40 % pour un homard et 
 - **Cuits** : au froid (0 à +3 °C), couverts, à consommer rapidement (1 à 2 jours).
 - **Surgelés** (crevettes, queues de langouste) : décongeler au **réfrigérateur**, ne jamais recongeler ; attention aux crevettes **glazées** (la couche de glace compte dans le poids).
 
+## Recettes du manuel
+
+- [Tartare de langoustines de Christopher Coutanceau](fiche:tartare-langoustines-coutanceau)
+- Le homard à l'américaine d'Escoffier, dans [préparer et cuire les crustacés](fiche:preparer-crustaces)
+
 ## Hygiène et sécurité {.hygiene}
 
 - **Allergène majeur** : les **crustacés** font partie des 14 allergènes à déclarer ; les réactions peuvent être graves. Prévenir les **contaminations croisées** (ustensiles, plans de travail, huile de friture, fumets et bisques qui contiennent des crustacés).
