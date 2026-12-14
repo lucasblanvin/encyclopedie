@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "f96d216d30";
+const VERSION = "833ed4d42e";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -36,6 +36,7 @@ const FICHIERS = [
  "data/fiches/anti-gaspillage.json",
  "data/fiches/appareil-creme-prise.json",
  "data/fiches/auguste-escoffier.json",
+ "data/fiches/badiane-gingembre-curcuma.json",
  "data/fiches/baeckeoffe-nasti.json",
  "data/fiches/baguette-kayser.json",
  "data/fiches/bar-vapeur-gingembre.json",
@@ -57,7 +58,9 @@ const FICHIERS = [
  "data/fiches/buri-teriyaki.json",
  "data/fiches/calvados-eaux-de-vie-fruits.json",
  "data/fiches/camembert-de-normandie.json",
+ "data/fiches/cannelle.json",
  "data/fiches/carbonnade-watelet.json",
+ "data/fiches/cardamome.json",
  "data/fiches/carre-agneau-fabignon.json",
  "data/fiches/cassoulet-constant.json",
  "data/fiches/cepages-blancs.json",
@@ -142,6 +145,7 @@ const FICHIERS = [
  "data/fiches/gazpacho-andaluz.json",
  "data/fiches/gelifiants.json",
  "data/fiches/genoise.json",
+ "data/fiches/girofle-muscade.json",
  "data/fiches/glace-demi-glace.json",
  "data/fiches/gorgonzola.json",
  "data/fiches/gratin-dauphinois-gras.json",
@@ -239,6 +243,7 @@ const FICHIERS = [
  "data/fiches/poeler.json",
  "data/fiches/pois-chiches-nord.json",
  "data/fiches/poisson-duglere.json",
+ "data/fiches/poivres.json",
  "data/fiches/pomme-de-terre-produit.json",
  "data/fiches/pommes-de-terre-cuissons.json",
  "data/fiches/porc-braise-rouge.json",

@@ -1,6 +1,17 @@
 {
- "version": "f96d216d30",
+ "version": "833ed4d42e",
  "nouveautes": [
+  {
+   "date": "2026-12-15",
+   "titre": "Épices d'Asie : cinq grandes fiches",
+   "details": [
+    "Les poivres : les quatre couleurs, les cousins, les faux poivres (Sichuan, baies roses), Kampot et Penja",
+    "La cannelle : Ceylan ou casse, et la coumarine",
+    "La cardamome verte et noire",
+    "Le clou de girofle, la muscade et le macis",
+    "La badiane (et le danger de la badiane du Japon), le gingembre, le curcuma et le galanga"
+   ]
+  },
   {
    "date": "2026-12-15",
    "titre": "Recettes de chefs : langoustines et Saint-Jacques",
@@ -762,5 +773,5 @@
    ]
   }
  ],
- "fiches": 329
+ "fiches": 334
 }

@@ -845,7 +845,63 @@
     {
      "id": "epices-asie",
      "titre": "Asie du Sud et de l'Est",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "poivres",
+       "titre": "Les poivres",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Le poivre noir, blanc, vert et rouge viennent tous de la même liane, Piper nigrum ; seuls la cueillette et le traitement changent. Avec les cousins (poivre long, cubèbe), les faux poivres (Sichuan, baies roses) et les poivres d'origine (Kampot, Penja).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "pippali (sanskrit, le poivre long)"
+      },
+      {
+       "id": "cannelle",
+       "titre": "La cannelle",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Une écorce séchée et roulée. Deux grandes familles : la cannelle de Ceylan, douce et fine, et la casse (cannelle de Chine, d'Indonésie ou du Vietnam), plus forte et riche en coumarine.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "canna (latin, le roseau, pour la forme du bâton roulé)"
+      },
+      {
+       "id": "cardamome",
+       "titre": "La cardamome",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Petites capsules vertes remplies de graines noires très parfumées (citron, eucalyptus, menthe). La cardamome noire, fumée, est une autre plante. Indispensable en Inde, au Moyen-Orient et en Scandinavie.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "kardamomon (grec)"
+      },
+      {
+       "id": "girofle-muscade",
+       "titre": "Le clou de girofle, la noix de muscade et le macis",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Les deux épices des îles Moluques. Le clou de girofle est un bouton de fleur séché ; la muscade est la graine d'un autre arbre, et le macis la fine enveloppe rouge qui l'entoure. Puissants, à doser avec soin.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "clavus (latin, le clou) ; muscatus (latin, musqué)"
+      },
+      {
+       "id": "badiane-gingembre-curcuma",
+       "titre": "La badiane, le gingembre, le curcuma et le galanga",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Les épices d'Asie de l'Est et du Sud-Est. La badiane (anis étoilé), fruit en étoile au goût d'anis, à ne jamais confondre avec la badiane du Japon, toxique. Le gingembre, le curcuma et le galanga, trois rhizomes de la même famille, frais ou secs.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "badian (persan, le fenouil) ; zingiber (latin) ; kurkum (arabe)"
+      }
+     ]
     },
     {
      "id": "epices-mediterranee",
