@@ -1,6 +1,15 @@
 {
- "version": "868785664d",
+ "version": "55d7bb9ba9",
  "nouveautes": [
+  {
+   "date": "2026-12-15",
+   "titre": "Cuisine fusion",
+   "details": [
+    "Article : fusions historiques (nikkei, créole, tex-mex…), grands chefs, comment réussir une fusion",
+    "Morue noire au miso de Nobu Matsuhisa",
+    "Galbi jjim sur lentilles au kimchi de Pierre Sang Boyer"
+   ]
+  },
   {
    "date": "2026-12-15",
    "titre": "Cuisine végétale",
@@ -877,5 +886,5 @@
    ]
   }
  ],
- "fiches": 372
+ "fiches": 375
 }

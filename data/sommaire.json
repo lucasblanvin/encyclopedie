@@ -4454,7 +4454,39 @@
     {
      "id": "fusion",
      "titre": "Cuisine fusion",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisine-fusion",
+       "titre": "La cuisine fusion",
+       "type": "article",
+       "niveau": "BP",
+       "resume": "Ce qu'est la cuisine fusion, ses origines (les cuisines de métissage nées des migrations, puis la fusion des années 1980 en Californie), ses grands noms (Nobu Matsuhisa, Roy Choi, Pierre Sang Boyer…), et comment associer deux cuisines sans faire n'importe quoi.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "black-cod-miso-nobu",
+       "titre": "Morue noire au miso de Nobu Matsuhisa",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Le plat le plus célèbre de Nobu : des filets de morue noire (sablefish), riche et fondante, marinés 2 à 3 jours dans un miso blanc sucré au saké et au mirin, puis caramélisés sous le gril et finis au four. Recette fidèle de Nobu Matsuhisa, Nobu : The Cookbook (2001).",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "galbi-jjim-pierre-sang",
+       "titre": "Galbi jjim, côtes de bœuf braisées à la coréenne sur lentilles au kimchi de Pierre Sang Boyer",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Un plat franco-coréen : côtes de bœuf dégorgées, blanchies, mijotées puis braisées dans une sauce sucrée-salée au soja, à la poire, au sésame et à l'ail, avec marrons, jujubes, shiitakés et carottes, servies sur des lentilles vertes du Puy cuites avec du kimchi. Recette fidèle de Pierre Sang Boyer.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      }
+     ]
     },
     {
      "id": "street-food",

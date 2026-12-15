@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "868785664d";
+const VERSION = "55d7bb9ba9";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -48,6 +48,7 @@ const FICHIERS = [
  "data/fiches/beurres-composes.json",
  "data/fiches/biscuits.json",
  "data/fiches/bistronomie-naturalite.json",
+ "data/fiches/black-cod-miso-nobu.json",
  "data/fiches/blanquette-de-veau.json",
  "data/fiches/blanquette-lotte-devreker.json",
  "data/fiches/boeuf-bourguignon.json",
@@ -108,6 +109,7 @@ const FICHIERS = [
  "data/fiches/cuire-poissons.json",
  "data/fiches/cuisine-au-feu.json",
  "data/fiches/cuisine-bourgeoise.json",
+ "data/fiches/cuisine-fusion.json",
  "data/fiches/cuisine-vegetale.json",
  "data/fiches/cuisiner-avec-les-alcools.json",
  "data/fiches/cuisson-pates.json",
@@ -150,6 +152,7 @@ const FICHIERS = [
  "data/fiches/fruits-secs-oleagineux.json",
  "data/fiches/fumage.json",
  "data/fiches/fumet-poisson.json",
+ "data/fiches/galbi-jjim-pierre-sang.json",
  "data/fiches/gambas-al-ajillo.json",
  "data/fiches/ganache-chocolat.json",
  "data/fiches/garam-masala-jaffrey.json",
