@@ -133,7 +133,7 @@ livres:
           - {id: feu, titre: "Cuisine au feu", fiches: []}
           - {id: cuissons-oeufs, titre: "Cuissons des œufs", fiches: [oeufs-cuissons]}
           - {id: feculents, titre: "Cuissons du riz, des pâtes et des pommes de terre", fiches: [cuisson-riz, cuisson-pates, pommes-de-terre-cuissons]}
-          - {id: pates-fraiches, titre: "Pâtes fraîches et gnocchis", fiches: []}
+          - {id: pates-fraiches, titre: "Pâtes fraîches et gnocchis", fiches: [pates-fraiches, tagliatelle-vigano, tagliatelles-gambas-durand, gnocchis-keller]}
           - {id: sous-vide, titre: "Sous vide et basse température", fiches: [sous-vide-basse-temperature]}
       - id: sauces
         icone: france

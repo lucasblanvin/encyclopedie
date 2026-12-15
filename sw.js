@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "25013f8dd7";
+const VERSION = "9262c1aab5";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -151,6 +151,7 @@ const FICHIERS = [
  "data/fiches/genoise.json",
  "data/fiches/girofle-muscade.json",
  "data/fiches/glace-demi-glace.json",
+ "data/fiches/gnocchis-keller.json",
  "data/fiches/gorgonzola.json",
  "data/fiches/graines-ombelliferes.json",
  "data/fiches/gratin-dauphinois-gras.json",
@@ -246,6 +247,7 @@ const FICHIERS = [
  "data/fiches/pate-feuilletee.json",
  "data/fiches/pate-grand-mere-verot.json",
  "data/fiches/pate-sucree-sablee.json",
+ "data/fiches/pates-fraiches.json",
  "data/fiches/pecorino-romano.json",
  "data/fiches/pesto-genovese.json",
  "data/fiches/petits-pois-le-quellec.json",
@@ -333,6 +335,8 @@ const FICHIERS = [
  "data/fiches/sucres.json",
  "data/fiches/sumac-fenugrec-nigelle.json",
  "data/fiches/taboule-libanais.json",
+ "data/fiches/tagliatelle-vigano.json",
+ "data/fiches/tagliatelles-gambas-durand.json",
  "data/fiches/taillages-legumes.json",
  "data/fiches/tartare-langoustines-coutanceau.json",
  "data/fiches/tartare-saint-jacques-davoux.json",

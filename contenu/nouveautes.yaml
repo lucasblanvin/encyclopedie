@@ -1,5 +1,12 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-15
+  titre: "Pâtes fraîches et gnocchis"
+  details:
+    - "Technique : la pâte aux œufs, le laminage, les formes, les pâtes farcies, les trois familles de gnocchis"
+    - "Tagliatelle aux jaunes, sauce tomate et fenouil caramélisé de Marco Vigano"
+    - "Tagliatelles aux gambas d'Irwin Durand"
+    - "Gnocchis de pommes de terre de Thomas Keller"
+- date: 2026-12-15
   titre: "Plantes sauvages, fleurs, algues et épices du Moyen-Orient"
   details:
     - "Cueillir et cuisiner les plantes sauvages : règles de sécurité, confusions mortelles (ail des ours et colchique), ortie, pissenlit, sureau"

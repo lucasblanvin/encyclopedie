@@ -1781,7 +1781,48 @@
     {
      "id": "pates-fraiches",
      "titre": "Pâtes fraîches et gnocchis",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "pates-fraiches",
+       "titre": "Faire des pâtes fraîches et des gnocchis",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "La pâte aux œufs (farine 00 ou semoule, œufs entiers ou jaunes), le pétrissage, le repos, le laminage, les formes (tagliatelle, lasagnes, raviolis), et les trois familles de gnocchis : de pommes de terre, à la parisienne, à la romaine.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "tagliatelle-vigano",
+       "titre": "Tagliatelle aux jaunes, sauce tomate et fenouil caramélisé de Marco Vigano",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Tagliatelle maison très riches (270 g de jaunes pour 400 g de farine 00), sautées au beurre et à la ciboulette, dressées sur un disque de sauce tomate avec une brunoise de fenouil caramélisée au miel et déglacée au balsamique blanc. Recette fidèle de Marco Vigano (Piero TT), Gault&Millau.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "tagliatelles-gambas-durand",
+       "titre": "Tagliatelles aux gambas d'Irwin Durand",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Tagliatelles fraîches aux jaunes d'œufs, liées d'un jus de crustacés concentré au cognac fait avec les têtes et carapaces, et gambas poêlées au beurre, ail et persil. Recette fidèle d'Irwin Durand (restaurant Irwin), Gault&Millau.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "gnocchis-keller",
+       "titre": "Gnocchis de pommes de terre de Thomas Keller",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Gnocchis à l'italienne : pommes de terre cuites au four sur un lit de sel, passées chaudes au presse-purée, liées de très peu de farine et de jaunes d'œufs, sans pétrir, façonnés à la planchette et pochés jusqu'à ce qu'ils remontent. Recette fidèle de Thomas Keller (The French Laundry, Per Se).",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "sous-vide",

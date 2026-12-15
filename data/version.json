@@ -1,6 +1,16 @@
 {
- "version": "25013f8dd7",
+ "version": "9262c1aab5",
  "nouveautes": [
+  {
+   "date": "2026-12-15",
+   "titre": "Pâtes fraîches et gnocchis",
+   "details": [
+    "Technique : la pâte aux œufs, le laminage, les formes, les pâtes farcies, les trois familles de gnocchis",
+    "Tagliatelle aux jaunes, sauce tomate et fenouil caramélisé de Marco Vigano",
+    "Tagliatelles aux gambas d'Irwin Durand",
+    "Gnocchis de pommes de terre de Thomas Keller"
+   ]
+  },
   {
    "date": "2026-12-15",
    "titre": "Plantes sauvages, fleurs, algues et épices du Moyen-Orient",
@@ -813,5 +823,5 @@
    ]
   }
  ],
- "fiches": 350
+ "fiches": 354
 }
