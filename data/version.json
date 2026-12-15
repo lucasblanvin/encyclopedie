@@ -1,6 +1,16 @@
 {
- "version": "59c1137ff7",
+ "version": "868785664d",
  "nouveautes": [
+  {
+   "date": "2026-12-15",
+   "titre": "Cuisine végétale",
+   "details": [
+    "Article : végétarien, végétalien, ingrédients animaux cachés, protéines végétales, repères de l'Anses, goût et liaison sans produit animal",
+    "Saint-Jacques d'eryngii de Claire Vallée (ONA, végétalien étoilé)",
+    "Rôti de légumes aux algues d'Alexandre L'Horphelin",
+    "Carotte-dog de Baptiste Berger"
+   ]
+  },
   {
    "date": "2026-12-15",
    "titre": "Cuisine au feu",
@@ -867,5 +877,5 @@
    ]
   }
  ],
- "fiches": 368
+ "fiches": 372
 }

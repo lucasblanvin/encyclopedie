@@ -279,7 +279,7 @@ livres:
         titre: "Courants transversaux"
         description: "Ce qui traverse toutes les cuisines du monde."
         chapitres:
-          - {id: vegetal, titre: "Cuisine végétale", fiches: []}
+          - {id: vegetal, titre: "Cuisine végétale", fiches: [cuisine-vegetale, saint-jacques-eryngii-vallee, roti-legumes-algues-lhorphelin, carotte-dog-berger]}
           - {id: fusion, titre: "Cuisine fusion", fiches: []}
           - {id: street-food, titre: "Street food", fiches: [street-food, falafel-ottolenghi, panisses-antoni]}
           - {id: traiteur, titre: "Traiteur et buffets", fiches: []}

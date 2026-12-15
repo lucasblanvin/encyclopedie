@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "59c1137ff7";
+const VERSION = "868785664d";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -63,6 +63,7 @@ const FICHIERS = [
  "data/fiches/cannelle.json",
  "data/fiches/carbonnade-watelet.json",
  "data/fiches/cardamome.json",
+ "data/fiches/carotte-dog-berger.json",
  "data/fiches/carre-agneau-fabignon.json",
  "data/fiches/cassoulet-constant.json",
  "data/fiches/cepages-blancs.json",
@@ -107,6 +108,7 @@ const FICHIERS = [
  "data/fiches/cuire-poissons.json",
  "data/fiches/cuisine-au-feu.json",
  "data/fiches/cuisine-bourgeoise.json",
+ "data/fiches/cuisine-vegetale.json",
  "data/fiches/cuisiner-avec-les-alcools.json",
  "data/fiches/cuisson-pates.json",
  "data/fiches/cuisson-riz.json",
@@ -307,10 +309,12 @@ const FICHIERS = [
  "data/fiches/riz-saute-yangzhou.json",
  "data/fiches/romesco-andres.json",
  "data/fiches/roquefort.json",
+ "data/fiches/roti-legumes-algues-lhorphelin.json",
  "data/fiches/rotir.json",
  "data/fiches/rougail-rangama.json",
  "data/fiches/roux.json",
  "data/fiches/safran.json",
+ "data/fiches/saint-jacques-eryngii-vallee.json",
  "data/fiches/saint-jacques-gingembre-perrodin.json",
  "data/fiches/saint-nectaire.json",
  "data/fiches/salade-asperges-camdeborde.json",

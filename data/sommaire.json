@@ -4406,7 +4406,50 @@
     {
      "id": "vegetal",
      "titre": "Cuisine végétale",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisine-vegetale",
+       "titre": "La cuisine végétale",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Végétarien, végétalien, flexitarien : ce que chaque client mange et ne mange pas ; les ingrédients animaux cachés ; les protéines végétales et leur association ; donner du goût, du corps et de la liaison sans produit animal ; repères nutritionnels de l'Anses ; et la place du végétal dans la grande cuisine.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "saint-jacques-eryngii-vallee",
+       "titre": "Saint-Jacques d'eryngii, douceur au charbon et sauce vierge au fenouil de Claire Vallée",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "De fausses Saint-Jacques taillées dans le pied de gros champignons eryngii, marquées à la poêle-gril puis laquées au four d'une sauce teriyaki, sur une purée noire au charbon végétal et à l'huile d'argan, avec une sauce vierge au fenouil. Plat végétalien. Recette fidèle de Claire Vallée (ONA, Arès, une étoile Michelin en 2021).",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "roti-legumes-algues-lhorphelin",
+       "titre": "Rôti de légumes aux algues d'Alexandre L'Horphelin",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Des légumes de printemps blanchis (poireaux, ail nouveau, ciboulette, artichauts, céleri, radis noir) roulés dans une feuille de nori comme un maki, puis dans des feuilles de chou et d'épinards, rôtis au four et servis sur une sauce de topinambours au nori. Plat végétalien. Recette fidèle d'Alexandre L'Horphelin (Skáli, Rives-en-Seine), Gault&Millau.",
+       "saisons": [
+        "printemps"
+       ]
+      },
+      {
+       "id": "carotte-dog-berger",
+       "titre": "Carotte-dog de Baptiste Berger",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Un hot-dog végétarien où la saucisse est une carotte entière rôtie au beurre en cocotte, servie avec un ketchup de carottes rôties, une fausse mayonnaise au fromage blanc et à la moutarde, des pickles de graines de moutarde, des oignons frits et une poudre de brioche. Recette fidèle de Baptiste Berger (Grabuge, Saint-Étienne), Gault&Millau.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ]
+      }
+     ]
     },
     {
      "id": "fusion",
