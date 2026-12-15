@@ -4380,7 +4380,38 @@
     {
      "id": "street-food",
      "titre": "Street food",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "street-food",
+       "titre": "La street food, cuisine de rue du monde",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Ce qu'est la cuisine de rue, ses grandes familles à travers le monde (marchés de nuit d'Asie, taquerías, falafels, panisses, bánh mì, arepas…), le phénomène des food trucks, et les règles d'hygiène d'une activité de vente ambulante en France.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "falafel-ottolenghi",
+       "titre": "Falafels de Yotam Ottolenghi et Sami Tamimi",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Les falafels des rues de Jérusalem : pois chiches secs trempés une nuit (jamais cuits), hachés avec oignon, ail, persil et coriandre, relevés de cumin, coriandre, cardamome et cayenne, roulés en boulettes, parsemés de sésame et frits à 180 °C. Recette fidèle du livre Jerusalem (2012).",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "panisses-antoni",
+       "titre": "Panisses de Marseille d'Antonio Antoni",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Les frites de farine de pois chiche de Marseille et de l'Estaque : bouillie cuite dans une eau parfumée à l'ail et au bouquet garni, étalée, reposée 13 h, taillée en bâtonnets et frite à 180 °C, croustillante dehors et fondante dedans. Recette fidèle d'Antonio Antoni (La Pagaille, Marseille), Gault&Millau.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "traiteur",

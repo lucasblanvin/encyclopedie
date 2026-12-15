@@ -281,7 +281,7 @@ livres:
         chapitres:
           - {id: vegetal, titre: "Cuisine végétale", fiches: []}
           - {id: fusion, titre: "Cuisine fusion", fiches: []}
-          - {id: street-food, titre: "Street food", fiches: []}
+          - {id: street-food, titre: "Street food", fiches: [street-food, falafel-ottolenghi, panisses-antoni]}
           - {id: traiteur, titre: "Traiteur et buffets", fiches: []}
           - {id: sante, titre: "Santé et diététique", fiches: []}
 

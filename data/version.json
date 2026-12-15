@@ -1,6 +1,15 @@
 {
- "version": "7d818b36ed",
+ "version": "b627368895",
  "nouveautes": [
+  {
+   "date": "2026-12-15",
+   "titre": "Street food",
+   "details": [
+    "La cuisine de rue du monde, les food trucks et leurs règles d'hygiène",
+    "Falafels de Yotam Ottolenghi et Sami Tamimi",
+    "Panisses de Marseille d'Antonio Antoni"
+   ]
+  },
   {
    "date": "2026-12-15",
    "titre": "Le Brésil",
@@ -849,5 +858,5 @@
    ]
   }
  ],
- "fiches": 362
+ "fiches": 365
 }

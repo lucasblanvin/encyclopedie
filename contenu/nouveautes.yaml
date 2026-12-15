@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-15
+  titre: "Street food"
+  details:
+    - "La cuisine de rue du monde, les food trucks et leurs règles d'hygiène"
+    - "Falafels de Yotam Ottolenghi et Sami Tamimi"
+    - "Panisses de Marseille d'Antonio Antoni"
+- date: 2026-12-15
   titre: "Le Brésil"
   details:
     - "Fiche pays : manioc, régions, plats, produits, sécurité du manioc"
