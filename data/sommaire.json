@@ -906,17 +906,75 @@
     {
      "id": "epices-mediterranee",
      "titre": "Méditerranée et Europe",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "graines-ombelliferes",
+       "titre": "Cumin, coriandre, fenouil, anis, carvi et aneth",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Les graines des ombellifères (Apiacées), la famille de la carotte et du persil : cumin, coriandre, fenouil, anis vert, carvi et aneth. Proches d'aspect, très différentes de goût. À torréfier et moudre au moment.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "kuminon (grec) ; koriannon (grec) ; foeniculum (latin)"
+      },
+      {
+       "id": "genievre-moutarde-graines",
+       "titre": "Le genièvre et les graines de moutarde",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Deux épices d'Europe. Le genièvre, petite baie bleu-noir d'un conifère, au goût de résine, pour la choucroute, le gibier et le gin. Les graines de moutarde, jaunes, brunes ou noires, qui ne piquent qu'une fois broyées et mouillées ; allergène majeur.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "juniperus (latin) ; mustum ardens (latin, « moût brûlant », origine de « moutarde »)"
+      }
+     ]
     },
     {
      "id": "epices-afrique",
      "titre": "Afrique",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "epices-afrique",
+       "titre": "Les épices d'Afrique (maniguette, poivre de Selim et les autres)",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "La maniguette (graine de paradis), le poivre de Selim, le poivre de Penja et les grands mélanges du continent (berbéré, ras el hanout, dukkah, suya). Ce que l'Afrique a donné aux épices du monde, et comment les utiliser.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "malaguetta (portugais, pour la maniguette)"
+      }
+     ]
     },
     {
      "id": "epices-ameriques",
      "titre": "Amériques",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "vanille",
+       "titre": "La vanille",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Le fruit d'une orchidée du Mexique, pollinisé à la main et préparé pendant des mois (échaudage, étuvage, séchage, affinage). Vanille Bourbon (Madagascar, La Réunion IGP), de Tahiti, du Mexique ; gousse, poudre, extrait ; vanilline.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "vainilla (espagnol, « petite gaine »)"
+      },
+      {
+       "id": "piment-jamaique-roucou",
+       "titre": "Les épices des Amériques (piment de la Jamaïque, roucou, tonka…)",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Ce que les Amériques ont donné aux épices du monde : la vanille et les piments (fiches à part), le piment de la Jamaïque (« toute-épice »), le roucou (achiote) qui colore en rouge, la fève tonka (à doser avec soin), l'épazote et les mélanges des Antilles.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "pimienta (espagnol) ; urucu (tupi, pour le roucou)"
+      }
+     ]
     },
     {
      "id": "piments",

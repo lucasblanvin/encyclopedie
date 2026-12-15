@@ -7,7 +7,7 @@ resume: Poivres, muscade, clou de girofle, cannelle, vanille, paprika, piment d'
 saisons: [toute-annee]
 tags: [épices, poivre, vanille, muscade, paprika, piment d'Espelette, examen]
 ---
-Les **épices** sont des parties **séchées** de plantes (graines, écorces, fruits, racines, fleurs) au goût puissant. Les herbes fraîches sont traitées dans [les herbes aromatiques](fiche:herbes-aromatiques). Les grandes épices ont leur propre fiche : [le safran](fiche:safran), [les poivres](fiche:poivres), [la cannelle](fiche:cannelle), [la cardamome](fiche:cardamome), [le girofle et la muscade](fiche:girofle-muscade), [la badiane, le gingembre et le curcuma](fiche:badiane-gingembre-curcuma).
+Les **épices** sont des parties **séchées** de plantes (graines, écorces, fruits, racines, fleurs) au goût puissant. Les herbes fraîches sont traitées dans [les herbes aromatiques](fiche:herbes-aromatiques). Les grandes épices ont leur propre fiche : [le safran](fiche:safran), [les poivres](fiche:poivres), [la cannelle](fiche:cannelle), [la cardamome](fiche:cardamome), [le girofle et la muscade](fiche:girofle-muscade), [la badiane, le gingembre et le curcuma](fiche:badiane-gingembre-curcuma), [les graines (cumin, coriandre, carvi…)](fiche:graines-ombelliferes), [le genièvre et la moutarde](fiche:genievre-moutarde-graines), [la vanille](fiche:vanille).
 
 ## Les épices de base
 

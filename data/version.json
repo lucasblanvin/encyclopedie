@@ -1,6 +1,17 @@
 {
- "version": "833ed4d42e",
+ "version": "b4c293af08",
  "nouveautes": [
+  {
+   "date": "2026-12-15",
+   "titre": "Épices de Méditerranée, d'Afrique et des Amériques",
+   "details": [
+    "Cumin, coriandre, fenouil, anis, carvi et aneth : les reconnaître et les torréfier",
+    "Le genièvre et les graines de moutarde (pourquoi la moutarde pique)",
+    "Les épices d'Afrique : maniguette, poivre de Selim, grands mélanges",
+    "La vanille : préparation, Bourbon, Tahiti, IGP de La Réunion, vanilline",
+    "Piment de la Jamaïque, roucou, fève tonka et mélanges des Antilles"
+   ]
+  },
   {
    "date": "2026-12-15",
    "titre": "Épices d'Asie : cinq grandes fiches",
@@ -773,5 +784,5 @@
    ]
   }
  ],
- "fiches": 334
+ "fiches": 339
 }

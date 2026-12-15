@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "833ed4d42e";
+const VERSION = "b4c293af08";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -114,6 +114,7 @@ const FICHIERS = [
  "data/fiches/degustation-du-vin.json",
  "data/fiches/desosser.json",
  "data/fiches/eclairs.json",
+ "data/fiches/epices-afrique.json",
  "data/fiches/epices-bases.json",
  "data/fiches/epoisses.json",
  "data/fiches/espagne.json",
@@ -144,10 +145,12 @@ const FICHIERS = [
  "data/fiches/ganache-chocolat.json",
  "data/fiches/gazpacho-andaluz.json",
  "data/fiches/gelifiants.json",
+ "data/fiches/genievre-moutarde-graines.json",
  "data/fiches/genoise.json",
  "data/fiches/girofle-muscade.json",
  "data/fiches/glace-demi-glace.json",
  "data/fiches/gorgonzola.json",
+ "data/fiches/graines-ombelliferes.json",
  "data/fiches/gratin-dauphinois-gras.json",
  "data/fiches/griller.json",
  "data/fiches/gruyere.json",
@@ -238,6 +241,7 @@ const FICHIERS = [
  "data/fiches/pecorino-romano.json",
  "data/fiches/pesto-genovese.json",
  "data/fiches/petits-pois-le-quellec.json",
+ "data/fiches/piment-jamaique-roucou.json",
  "data/fiches/pizza-margherita.json",
  "data/fiches/pocher-vapeur.json",
  "data/fiches/poeler.json",
@@ -337,6 +341,7 @@ const FICHIERS = [
  "data/fiches/tourte-de-meule-kayser.json",
  "data/fiches/truffes-cacao-rey.json",
  "data/fiches/truite-fumee-meder.json",
+ "data/fiches/vanille.json",
  "data/fiches/veau-artichauts-risdonne.json",
  "data/fiches/viandes-boucherie.json",
  "data/fiches/vinaigre-butternut-noma.json",
