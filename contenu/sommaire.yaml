@@ -218,7 +218,7 @@ livres:
         titre: "La France — cuisine nationale"
         description: "Les grands styles de la cuisine française."
         chapitres:
-          - {id: france-garnitures, titre: "Garnitures et appellations classiques", fiches: []}
+          - {id: france-garnitures, titre: "Garnitures et appellations classiques", fiches: [garnitures-classiques]}
           - {id: france-national-traditionnel, titre: "Traditionnel et terroir", fiches: [boeuf-bourguignon]}
           - {id: france-national-familial, titre: "Familial et populaire", fiches: []}
           - {id: france-national-bourgeoise, titre: "Cuisine bourgeoise", fiches: [blanquette-de-veau, navarin-printanier, fricassee-volaille, saute-veau-marengo, poulet-bonne-femme, pot-au-feu, potage-parmentier]}

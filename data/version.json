@@ -1,6 +1,13 @@
 {
- "version": "9262c1aab5",
+ "version": "27d616ef54",
  "nouveautes": [
+  {
+   "date": "2026-12-15",
+   "titre": "Les garnitures et appellations classiques",
+   "details": [
+    "Bouquetière, Clamart, Du Barry, Rossini, Henri IV, Choron, grenobloise, dieppoise… d'après Escoffier et les académies"
+   ]
+  },
   {
    "date": "2026-12-15",
    "titre": "Pâtes fraîches et gnocchis",
@@ -823,5 +830,5 @@
    ]
   }
  ],
- "fiches": 354
+ "fiches": 355
 }

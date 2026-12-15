@@ -3096,7 +3096,18 @@
     {
      "id": "france-garnitures",
      "titre": "Garnitures et appellations classiques",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "garnitures-classiques",
+       "titre": "Les garnitures et appellations classiques",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Comment lire une carte classique : « à la bouquetière », « Clamart », « Du Barry », « Rossini », « Henri IV »… La composition des grandes garnitures d'Escoffier, les appellations liées aux légumes et aux lieux, et celles des poissons, des œufs et des préparations régionales.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "france-national-traditionnel",
