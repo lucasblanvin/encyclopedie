@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "55d7bb9ba9";
+const VERSION = "d12fc6fd32";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -74,6 +74,7 @@ const FICHIERS = [
  "data/fiches/chermoula-msouli.json",
  "data/fiches/chimichurri-mallmann.json",
  "data/fiches/chine.json",
+ "data/fiches/chocolat-chaud.json",
  "data/fiches/choux.json",
  "data/fiches/cidres-poires.json",
  "data/fiches/ciseler-hacher-emincer.json",
@@ -180,6 +181,7 @@ const FICHIERS = [
  "data/fiches/ichiban-dashi.json",
  "data/fiches/iles-flottantes.json",
  "data/fiches/inde.json",
+ "data/fiches/infusions-tisanes.json",
  "data/fiches/italie.json",
  "data/fiches/japon.json",
  "data/fiches/jus-de-veau.json",
@@ -188,9 +190,11 @@ const FICHIERS = [
  "data/fiches/lactofermenter.json",
  "data/fiches/lait-creme.json",
  "data/fiches/laitue-grillee-pierre.json",
+ "data/fiches/le-cafe.json",
  "data/fiches/le-gibier.json",
  "data/fiches/le-koji.json",
  "data/fiches/le-siphon.json",
+ "data/fiches/le-the.json",
  "data/fiches/legumes-feuilles-tiges.json",
  "data/fiches/legumes-fruits.json",
  "data/fiches/legumes-racines.json",

@@ -1,6 +1,16 @@
 {
- "version": "55d7bb9ba9",
+ "version": "d12fc6fd32",
  "nouveautes": [
+  {
+   "date": "2026-12-16",
+   "titre": "Boissons chaudes",
+   "details": [
+    "Le café : arabica et robusta, torréfaction, mouture, espresso, méthodes, service",
+    "Le thé : les six familles, l'infusion, le matcha, le service, le thé en cuisine",
+    "Le chocolat chaud : chocolat ou cacao, méthode, proportions de Jean-Paul Hévin, variantes",
+    "Les infusions et tisanes : infusion, décoction, macération, plantes, précautions"
+   ]
+  },
   {
    "date": "2026-12-15",
    "titre": "Cuisine fusion",
@@ -886,5 +896,5 @@
    ]
   }
  ],
- "fiches": 375
+ "fiches": 379
 }

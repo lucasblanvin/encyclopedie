@@ -5180,22 +5180,67 @@
     {
      "id": "cafe",
      "titre": "Café",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "le-cafe",
+       "titre": "Le café",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Du fruit du caféier à la tasse : arabica et robusta, traitement des cerises, torréfaction, mouture ; l'espresso (pression, température, temps, ratio) et les autres méthodes (filtre, piston, moka, café turc) ; le service en restaurant, le café en pâtisserie et la conservation.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "the",
      "titre": "Thé",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "le-the",
+       "titre": "Le thé",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Tous les thés viennent d'une seule plante, le théier (Camellia sinensis) ; seule la transformation change. Les six familles (blanc, jaune, vert, oolong, noir, sombre comme le pu-erh), l'infusion (dose, température, temps), le service, le thé en cuisine et en pâtisserie, la conservation.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "chocolat-boisson",
      "titre": "Chocolat chaud",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "chocolat-chaud",
+       "titre": "Le chocolat chaud",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "La boisson au cacao, de la cour de Versailles aux salons de thé parisiens : chocolat fondu ou poudre de cacao, lait ou eau, épaississement et émulsion au mixeur, proportions repères (dont celles du chocolatier Jean-Paul Hévin), variantes (à l'ancienne, viennois, épicé, blanc) et service.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      }
+     ]
     },
     {
      "id": "infusions",
      "titre": "Infusions et tisanes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "infusions-tisanes",
+       "titre": "Les infusions et tisanes",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les boissons de plantes autres que le thé : infusion, décoction, macération ; températures et temps selon les parties de plante (fleurs, feuilles, racines) ; les grandes plantes (verveine, tilleul, camomille, menthe, rooibos, hibiscus, gingembre…) ; les précautions (plantes médicinales, grossesse, interactions, réglisse) et le service en restaurant.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },

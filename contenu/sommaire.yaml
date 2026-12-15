@@ -360,10 +360,10 @@ livres:
         titre: "Boissons chaudes"
         description: "Café, thé, chocolat, infusions."
         chapitres:
-          - {id: cafe, titre: "Café", fiches: []}
-          - {id: the, titre: "Thé", fiches: []}
-          - {id: chocolat-boisson, titre: "Chocolat chaud", fiches: []}
-          - {id: infusions, titre: "Infusions et tisanes", fiches: []}
+          - {id: cafe, titre: "Café", fiches: [le-cafe]}
+          - {id: the, titre: "Thé", fiches: [le-the]}
+          - {id: chocolat-boisson, titre: "Chocolat chaud", fiches: [chocolat-chaud]}
+          - {id: infusions, titre: "Infusions et tisanes", fiches: [infusions-tisanes]}
       - id: sans-alcool
         icone: boissons
         titre: "Sans alcool"
