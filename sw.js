@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "27d616ef54";
+const VERSION = "6a96c0e744";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -100,6 +100,7 @@ const FICHIERS = [
  "data/fiches/creme-glacee-vanille-gaudin.json",
  "data/fiches/creme-patissiere.json",
  "data/fiches/croissant-kayser.json",
+ "data/fiches/croque-monsieur-brahimi.json",
  "data/fiches/crottin-de-chavignol.json",
  "data/fiches/cuire-poissons.json",
  "data/fiches/cuisine-bourgeoise.json",
@@ -162,6 +163,7 @@ const FICHIERS = [
  "data/fiches/habiller-decouper-volaille.json",
  "data/fiches/habiller-poissons.json",
  "data/fiches/haccp.json",
+ "data/fiches/hachis-parmentier-etchebest.json",
  "data/fiches/herbes-aromatiques.json",
  "data/fiches/histoire-cuisine-francaise.json",
  "data/fiches/hygiene-personnel.json",
@@ -237,6 +239,7 @@ const FICHIERS = [
  "data/fiches/paprikas-pimenton.json",
  "data/fiches/parer-detailler-viandes.json",
  "data/fiches/paris-brest.json",
+ "data/fiches/parmentier-cochon-miso-bauduret.json",
  "data/fiches/parmigiano-reggiano.json",
  "data/fiches/pasteis-nata-van-der-kroft.json",
  "data/fiches/pate-a-choux.json",

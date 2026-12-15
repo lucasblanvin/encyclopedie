@@ -1,6 +1,15 @@
 {
- "version": "27d616ef54",
+ "version": "6a96c0e744",
  "nouveautes": [
+  {
+   "date": "2026-12-15",
+   "titre": "Cuisine familiale et populaire",
+   "details": [
+    "Hachis Parmentier de Philippe Etchebest",
+    "Croque-monsieur de Guillaume Brahimi",
+    "Parmentier de cochon au miso noir de Charlotte Bauduret"
+   ]
+  },
   {
    "date": "2026-12-15",
    "titre": "Les garnitures et appellations classiques",
@@ -830,5 +839,5 @@
    ]
   }
  ],
- "fiches": 355
+ "fiches": 358
 }

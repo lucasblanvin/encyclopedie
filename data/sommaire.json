@@ -3129,7 +3129,40 @@
     {
      "id": "france-national-familial",
      "titre": "Familial et populaire",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "hachis-parmentier-etchebest",
+       "titre": "Hachis Parmentier de Philippe Etchebest",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le hachis Parmentier de la grand-mère de Philippe Etchebest, avec ses tours de main de chef : pommes de terre cuites au four sur gros sel pour une purée plus sèche et plus goûteuse, viande liée au fond, herbes fraîches ajoutées hors du feu, gratiné à la chapelure.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      },
+      {
+       "id": "croque-monsieur-brahimi",
+       "titre": "Croque-monsieur de Guillaume Brahimi",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le croque-monsieur des cafés parisiens : pain au levain, moutarde de Dijon, comté et jambon, nappé d'une béchamel au laurier et gratiné au four. Recette fidèle de Guillaume Brahimi, chef français installé en Australie.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "parmentier-cochon-miso-bauduret",
+       "titre": "Parmentier de cochon au miso noir de Charlotte Bauduret",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Le hachis Parmentier revu par une jeune cheffe : échine de porc braisée au vin blanc puis effilochée avec du miso noir, purée aux herbes dressée à la poche en escargot, pickles de graines de moutarde, feuilles de brick frites et sauce à l'estragon. Sans four. Recette fidèle de Charlotte Bauduret (Bonnie, Cahors), Gault&Millau.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ]
+      }
+     ]
     },
     {
      "id": "france-national-bourgeoise",

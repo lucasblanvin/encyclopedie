@@ -220,7 +220,7 @@ livres:
         chapitres:
           - {id: france-garnitures, titre: "Garnitures et appellations classiques", fiches: [garnitures-classiques]}
           - {id: france-national-traditionnel, titre: "Traditionnel et terroir", fiches: [boeuf-bourguignon]}
-          - {id: france-national-familial, titre: "Familial et populaire", fiches: []}
+          - {id: france-national-familial, titre: "Familial et populaire", fiches: [hachis-parmentier-etchebest, croque-monsieur-brahimi, parmentier-cochon-miso-bauduret]}
           - {id: france-national-bourgeoise, titre: "Cuisine bourgeoise", fiches: [blanquette-de-veau, navarin-printanier, fricassee-volaille, saute-veau-marengo, poulet-bonne-femme, pot-au-feu, potage-parmentier]}
           - {id: france-national-bistrot, titre: "Bistrot et brasserie", fiches: [sole-meuniere, poulet-saute-chasseur, cote-porc-charcutiere, tartare-saint-jacques-davoux]}
           - {id: france-national-gastronomique, titre: "Gastronomique", fiches: [sole-bonne-femme, poisson-duglere, tartare-langoustines-coutanceau]}
