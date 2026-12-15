@@ -630,7 +630,18 @@
     {
      "id": "algues",
      "titre": "Algues et végétaux marins",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "les-algues",
+       "titre": "Les algues",
+       "type": "produit",
+       "niveau": "BP",
+       "resume": "Algues brunes (kombu, wakamé, haricot de mer), rouges (nori, dulse) et vertes (laitue de mer), et la salicorne, plante de bord de mer. Où les trouver en France, comment les préparer, et les précautions de l'Anses (iode, cadmium).",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -839,6 +850,17 @@
         "toute-annee"
        ],
        "nom_origine": "zaferan (persan)"
+      },
+      {
+       "id": "sumac-fenugrec-nigelle",
+       "titre": "Sumac, fenugrec, nigelle, mahaleb et citron noir",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Les épices propres au Moyen-Orient et à l'Asie occidentale : le sumac acide, le fenugrec au parfum de sirop d'érable, la nigelle aux graines noires, le mahaleb au goût d'amande et de cerise, le citron noir séché (loomi) et la mélasse de grenade.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "summāq (arabe) ; faenum graecum (latin, « foin grec ») ; nigellus (latin, « noirâtre »)"
       }
      ]
     },
@@ -1082,7 +1104,32 @@
     {
      "id": "sauvages",
      "titre": "Plantes sauvages et fleurs",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "plantes-sauvages",
+       "titre": "Cueillir et cuisiner les plantes sauvages",
+       "type": "produit",
+       "niveau": "BP",
+       "resume": "Les règles de cueillette (ne jamais manger une plante dont on n'est pas certain), les confusions mortelles (ail des ours et colchique, carotte sauvage et œnanthe ou ciguë, sureau noir et hièble), et les grandes plantes sauvages de la cuisine : ail des ours, ortie, pissenlit, sureau, oseille, mauve, pourpier, aspérule.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ]
+      },
+      {
+       "id": "fleurs-comestibles",
+       "titre": "Les fleurs comestibles",
+       "type": "produit",
+       "niveau": "BP",
+       "resume": "Les fleurs que l'on mange (capucine, bourrache, souci, pensée, violette, rose, fleur de courgette, sureau, lavande, fleurs d'herbes et de légumes), d'où les acheter, comment les conserver et les utiliser, et les fleurs toxiques à ne jamais servir.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ]
+      }
+     ]
     }
    ]
   },

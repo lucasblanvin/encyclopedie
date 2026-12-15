@@ -1,5 +1,12 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-15
+  titre: "Plantes sauvages, fleurs, algues et épices du Moyen-Orient"
+  details:
+    - "Cueillir et cuisiner les plantes sauvages : règles de sécurité, confusions mortelles (ail des ours et colchique), ortie, pissenlit, sureau"
+    - "Les fleurs comestibles : où les acheter, les fleurs toxiques, usages"
+    - "Les algues : kombu, nori, wakamé, dulse, salicorne ; dashi ; précautions de l'Anses (iode, cadmium)"
+    - "Sumac, fenugrec, nigelle, mahaleb et citron noir"
+- date: 2026-12-15
   titre: "Mélanges d'épices"
   details:
     - "Les mélanges français : quatre-épices, herbes de Provence Label Rouge, bouquet garni, fines herbes"

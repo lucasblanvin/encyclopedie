@@ -1,6 +1,16 @@
 {
- "version": "f00f164cad",
+ "version": "25013f8dd7",
  "nouveautes": [
+  {
+   "date": "2026-12-15",
+   "titre": "Plantes sauvages, fleurs, algues et épices du Moyen-Orient",
+   "details": [
+    "Cueillir et cuisiner les plantes sauvages : règles de sécurité, confusions mortelles (ail des ours et colchique), ortie, pissenlit, sureau",
+    "Les fleurs comestibles : où les acheter, les fleurs toxiques, usages",
+    "Les algues : kombu, nori, wakamé, dulse, salicorne ; dashi ; précautions de l'Anses (iode, cadmium)",
+    "Sumac, fenugrec, nigelle, mahaleb et citron noir"
+   ]
+  },
   {
    "date": "2026-12-15",
    "titre": "Mélanges d'épices",
@@ -803,5 +813,5 @@
    ]
   }
  ],
- "fiches": 346
+ "fiches": 350
 }

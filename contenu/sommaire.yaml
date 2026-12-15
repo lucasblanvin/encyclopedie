@@ -67,7 +67,7 @@ livres:
           - {id: fruits, titre: "Fruits", fiches: [fruits-pepins-agrumes, fruits-rouges-noyau-exotiques, fruits-secs-oleagineux]}
           - {id: champignons, titre: "Champignons et truffes", fiches: [champignons-produit]}
           - {id: cereales, titre: "Céréales, légumineuses, féculents", fiches: [farines-cereales, legumineuses]}
-          - {id: algues, titre: "Algues et végétaux marins", fiches: []}
+          - {id: algues, titre: "Algues et végétaux marins", fiches: [les-algues]}
       - id: produits-animaux
         icone: charcuterie
         titre: "Les produits animaux"
@@ -85,7 +85,7 @@ livres:
         description: "Par origine, puis piments, mélanges, herbes, plantes sauvages."
         chapitres:
           - {id: epices-bases, titre: "Les épices de base", fiches: [epices-bases]}
-          - {id: epices-asie-occidentale, titre: "Asie occidentale et Moyen-Orient", fiches: [safran]}
+          - {id: epices-asie-occidentale, titre: "Asie occidentale et Moyen-Orient", fiches: [safran, sumac-fenugrec-nigelle]}
           - {id: epices-asie, titre: "Asie du Sud et de l'Est", fiches: [poivres, cannelle, cardamome, girofle-muscade, badiane-gingembre-curcuma]}
           - {id: epices-mediterranee, titre: "Méditerranée et Europe", fiches: [graines-ombelliferes, genievre-moutarde-graines]}
           - {id: epices-afrique, titre: "Afrique", fiches: [epices-afrique]}
@@ -93,7 +93,7 @@ livres:
           - {id: piments, titre: "Les piments", fiches: [les-piments, piment-espelette, paprikas-pimenton]}
           - {id: melanges, titre: "Mélanges d'épices", fiches: [melanges-france, melanges-asie, garam-masala-jaffrey, melanges-orient-maghreb]}
           - {id: herbes, titre: "Herbes fraîches", fiches: [herbes-aromatiques]}
-          - {id: sauvages, titre: "Plantes sauvages et fleurs", fiches: []}
+          - {id: sauvages, titre: "Plantes sauvages et fleurs", fiches: [plantes-sauvages, fleurs-comestibles]}
       - id: epicerie
         icone: annexes
         titre: "L'épicerie"

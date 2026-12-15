@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "f00f164cad";
+const VERSION = "25013f8dd7";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -129,6 +129,7 @@ const FICHIERS = [
  "data/fiches/ficeler-barder-larder.json",
  "data/fiches/fiche-technique-economat.json",
  "data/fiches/financier-roquette-gagnaire.json",
+ "data/fiches/fleurs-comestibles.json",
  "data/fiches/fond-blanc-veau.json",
  "data/fiches/fond-blanc-volaille.json",
  "data/fiches/fond-brun-veau.json",
@@ -179,6 +180,7 @@ const FICHIERS = [
  "data/fiches/legumes-fruits.json",
  "data/fiches/legumes-racines.json",
  "data/fiches/legumineuses.json",
+ "data/fiches/les-algues.json",
  "data/fiches/les-bieres.json",
  "data/fiches/les-crustaces.json",
  "data/fiches/les-huitres.json",
@@ -250,6 +252,7 @@ const FICHIERS = [
  "data/fiches/piment-espelette.json",
  "data/fiches/piment-jamaique-roucou.json",
  "data/fiches/pizza-margherita.json",
+ "data/fiches/plantes-sauvages.json",
  "data/fiches/pocher-vapeur.json",
  "data/fiches/poeler.json",
  "data/fiches/pois-chiches-nord.json",
@@ -328,6 +331,7 @@ const FICHIERS = [
  "data/fiches/spaghetti-carbonara.json",
  "data/fiches/stilton.json",
  "data/fiches/sucres.json",
+ "data/fiches/sumac-fenugrec-nigelle.json",
  "data/fiches/taboule-libanais.json",
  "data/fiches/taillages-legumes.json",
  "data/fiches/tartare-langoustines-coutanceau.json",
