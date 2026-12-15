@@ -1,6 +1,16 @@
 {
- "version": "09d472f875",
+ "version": "f00f164cad",
  "nouveautes": [
+  {
+   "date": "2026-12-15",
+   "titre": "Mélanges d'épices",
+   "details": [
+    "Les mélanges français : quatre-épices, herbes de Provence Label Rouge, bouquet garni, fines herbes",
+    "Les mélanges d'Asie : curry, panch phoron, chaat masala, cinq-épices, shichimi, pâtes de curry thaïes",
+    "Recette : le garam masala de Madhur Jaffrey",
+    "Les mélanges du Maghreb et du Moyen-Orient : ras el hanout, za'atar (avec recette), baharat, dukkah, harissa"
+   ]
+  },
   {
    "date": "2026-12-15",
    "titre": "Les piments",
@@ -793,5 +803,5 @@
    ]
   }
  ],
- "fiches": 342
+ "fiches": 346
 }

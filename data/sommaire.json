@@ -1020,7 +1020,48 @@
     {
      "id": "melanges",
      "titre": "Mélanges d'épices",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "melanges-france",
+       "titre": "Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Les mélanges de la cuisine française : quatre-épices de la charcuterie, épices à pain d'épices, herbes de Provence (Label Rouge : romarin, origan, sarriette, thym), bouquet garni, fines herbes, mignonnette. Compositions et usages.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "melanges-asie",
+       "titre": "Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Les grands mélanges d'Inde et d'Asie de l'Est : garam masala, curry en poudre (une invention britannique), curry de Madras, panch phoron, chaat masala, cinq-épices chinois, shichimi togarashi japonais, pâtes de curry thaïes. Compositions types et usages.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "garam-masala-jaffrey",
+       "titre": "Garam masala de Madhur Jaffrey",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le mélange d'épices « chaudes » du nord de l'Inde : cardamome, cannelle, cumin noir, girofle, poivre noir et muscade, moulus ensemble. Recette fidèle de Madhur Jaffrey, Madhur Jaffrey's Indian Cooking (1983).",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "melanges-orient-maghreb",
+       "titre": "Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Ras el hanout, za'atar, baharat, dukkah, hawaij, harissa, sumac et zhug : les mélanges du Maghreb, du Levant, d'Égypte et du Yémen. Compositions types, usages, et une recette classique de za'atar.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "herbes",
