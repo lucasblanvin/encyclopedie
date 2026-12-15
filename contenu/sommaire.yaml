@@ -90,7 +90,7 @@ livres:
           - {id: epices-mediterranee, titre: "Méditerranée et Europe", fiches: [graines-ombelliferes, genievre-moutarde-graines]}
           - {id: epices-afrique, titre: "Afrique", fiches: [epices-afrique]}
           - {id: epices-ameriques, titre: "Amériques", fiches: [vanille, piment-jamaique-roucou]}
-          - {id: piments, titre: "Les piments", fiches: []}
+          - {id: piments, titre: "Les piments", fiches: [les-piments, piment-espelette, paprikas-pimenton]}
           - {id: melanges, titre: "Mélanges d'épices", fiches: []}
           - {id: herbes, titre: "Herbes fraîches", fiches: [herbes-aromatiques]}
           - {id: sauvages, titre: "Plantes sauvages et fleurs", fiches: []}

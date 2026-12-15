@@ -979,7 +979,43 @@
     {
      "id": "piments",
      "titre": "Les piments",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "les-piments",
+       "titre": "Les piments",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Tous les piments et poivrons sont des Capsicum, venus des Amériques. Les cinq espèces cultivées, la capsaïcine et l'échelle de Scoville, les piments frais et secs du monde, et comment les travailler sans se brûler.",
+       "saisons": [
+        "ete",
+        "automne"
+       ],
+       "nom_origine": "pigmentum (latin, la couleur) ; chilli (nahuatl)"
+      },
+      {
+       "id": "piment-espelette",
+       "titre": "Le piment d'Espelette",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Le piment du Pays basque, AOP : une seule espèce (Capsicum annuum, variété Gorria), dix communes, trois formes (frais, en corde, en poudre). Piquant fort mais non brûlant, parfum fruité. Le remplaçant du poivre dans la cuisine basque.",
+       "saisons": [
+        "ete",
+        "automne"
+       ],
+       "nom_origine": "Ezpeletako biperra (basque)"
+      },
+      {
+       "id": "paprikas-pimenton",
+       "titre": "Les paprikas et le pimentón",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Poudres de piments rouges séchés, doux ou forts. Le paprika de Hongrie (Szeged et Kalocsa, AOP) et le pimentón d'Espagne (de la Vera, AOP, fumé au bois de chêne ; de Murcia, non fumé). Doux, mi-fort, fort ; fumé ou non.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "paprika (hongrois, du serbe papar, le poivre) ; pimentón (espagnol)"
+      }
+     ]
     },
     {
      "id": "melanges",

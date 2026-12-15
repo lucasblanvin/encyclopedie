@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "b4c293af08";
+const VERSION = "09d472f875";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -181,6 +181,7 @@ const FICHIERS = [
  "data/fiches/les-bieres.json",
  "data/fiches/les-crustaces.json",
  "data/fiches/les-huitres.json",
+ "data/fiches/les-piments.json",
  "data/fiches/les-poissons.json",
  "data/fiches/les-volailles.json",
  "data/fiches/les-whiskys.json",
@@ -225,6 +226,7 @@ const FICHIERS = [
  "data/fiches/pain-de-mie-japonais-kayser.json",
  "data/fiches/pain-de-seigle-kayser.json",
  "data/fiches/paleron-cidre-fouchet.json",
+ "data/fiches/paprikas-pimenton.json",
  "data/fiches/parer-detailler-viandes.json",
  "data/fiches/paris-brest.json",
  "data/fiches/parmigiano-reggiano.json",
@@ -241,6 +243,7 @@ const FICHIERS = [
  "data/fiches/pecorino-romano.json",
  "data/fiches/pesto-genovese.json",
  "data/fiches/petits-pois-le-quellec.json",
+ "data/fiches/piment-espelette.json",
  "data/fiches/piment-jamaique-roucou.json",
  "data/fiches/pizza-margherita.json",
  "data/fiches/pocher-vapeur.json",

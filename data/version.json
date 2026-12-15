@@ -1,6 +1,15 @@
 {
- "version": "b4c293af08",
+ "version": "09d472f875",
  "nouveautes": [
+  {
+   "date": "2026-12-15",
+   "titre": "Les piments",
+   "details": [
+    "Les piments : les cinq espèces, la capsaïcine, l'échelle de Scoville, les piments du monde, la sécurité",
+    "Le piment d'Espelette AOP : variété Gorria, dix communes, trois formes",
+    "Les paprikas de Hongrie (Szeged, Kalocsa) et le pimentón d'Espagne (La Vera, Murcia)"
+   ]
+  },
   {
    "date": "2026-12-15",
    "titre": "Épices de Méditerranée, d'Afrique et des Amériques",
@@ -784,5 +793,5 @@
    ]
   }
  ],
- "fiches": 339
+ "fiches": 342
 }
