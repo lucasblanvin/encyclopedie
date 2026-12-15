@@ -273,7 +273,7 @@ livres:
         description: "Pays par pays."
         chapitres:
           - {id: ameriques-mexique, titre: "Mexique", fiches: [mexique, guacamole, salsa-verde-cruda, cochinita-pibil, pozole-rojo]}
-          - {id: ameriques-bresil, titre: "Brésil", fiches: []}
+          - {id: ameriques-bresil, titre: "Brésil", fiches: [bresil, dadinho-tapioca-oliveira, moqueca-camarao-paim, baiao-de-dois-oliveira]}
       - id: courants
         icone: styles
         titre: "Courants transversaux"

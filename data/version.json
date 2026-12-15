@@ -1,6 +1,16 @@
 {
- "version": "6a96c0e744",
+ "version": "7d818b36ed",
  "nouveautes": [
+  {
+   "date": "2026-12-15",
+   "titre": "Le Brésil",
+   "details": [
+    "Fiche pays : manioc, régions, plats, produits, sécurité du manioc",
+    "Dadinhos de tapioca et sauce pimentée de Rodrigo Oliveira (Mocotó)",
+    "Moqueca de crevettes de Tereza Paim (Salvador de Bahia)",
+    "Baião de dois et carne de sol de Rodrigo Oliveira"
+   ]
+  },
   {
    "date": "2026-12-15",
    "titre": "Cuisine familiale et populaire",
@@ -839,5 +849,5 @@
    ]
   }
  ],
- "fiches": 358
+ "fiches": 362
 }

@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "6a96c0e744";
+const VERSION = "7d818b36ed";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -39,6 +39,7 @@ const FICHIERS = [
  "data/fiches/badiane-gingembre-curcuma.json",
  "data/fiches/baeckeoffe-nasti.json",
  "data/fiches/baguette-kayser.json",
+ "data/fiches/baiao-de-dois-oliveira.json",
  "data/fiches/bar-vapeur-gingembre.json",
  "data/fiches/bavarois-mousses.json",
  "data/fiches/beaufort.json",
@@ -53,6 +54,7 @@ const FICHIERS = [
  "data/fiches/bouillabaisse-passedat.json",
  "data/fiches/bouillon-legumes.json",
  "data/fiches/braiser.json",
+ "data/fiches/bresil.json",
  "data/fiches/brie-de-meaux.json",
  "data/fiches/brigade.json",
  "data/fiches/buri-teriyaki.json",
@@ -109,6 +111,7 @@ const FICHIERS = [
  "data/fiches/cuisson-riz.json",
  "data/fiches/cuissons-legumes.json",
  "data/fiches/curry-poisson-kerala.json",
+ "data/fiches/dadinho-tapioca-oliveira.json",
  "data/fiches/dangers-alimentaires.json",
  "data/fiches/dashimaki-tamago.json",
  "data/fiches/dates-etiquetage.json",
@@ -215,6 +218,7 @@ const FICHIERS = [
  "data/fiches/modes-de-cuisson.json",
  "data/fiches/moghrabie.json",
  "data/fiches/monter-au-beurre-reduire.json",
+ "data/fiches/moqueca-camarao-paim.json",
  "data/fiches/moules-saint-jacques-coquillages.json",
  "data/fiches/mozzarella-di-bufala.json",
  "data/fiches/munster.json",

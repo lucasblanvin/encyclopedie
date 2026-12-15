@@ -4309,7 +4309,49 @@
     {
      "id": "ameriques-bresil",
      "titre": "Brésil",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "bresil",
+       "titre": "Le Brésil",
+       "type": "pays",
+       "niveau": "BP",
+       "resume": "Une cuisine de métissage entre peuples amérindiens, Portugais et Africains : le manioc sous toutes ses formes, le riz et les haricots, le dendê et le lait de coco de Bahia, le churrasco du Sud, le pão de queijo du Minas Gerais, les fruits et les produits de l'Amazonie.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "nom_origine": "Brasil"
+      },
+      {
+       "id": "dadinho-tapioca-oliveira",
+       "titre": "Dadinhos de tapioca et sauce pimentée de Rodrigo Oliveira (Mocotó)",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Cubes de tapioca granulée et de queijo de coalho cuits au lait bouillant, refroidis, taillés et frits, servis avec une sauce aux trois piments, à l'ail rôti, au caramel et à la cachaça. Recette fidèle de Rodrigo Oliveira, qui les a inventés au Mocotó (São Paulo).",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "moqueca-camarao-paim",
+       "titre": "Moqueca de crevettes de Tereza Paim",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La moqueca de Bahia : crevettes assaisonnées à l'ail et au sel, cuites entre deux couches d'oignon, de tomate et de poivron en rondelles, avec coriandre et ciboule, dans le lait de coco et l'huile de dendê, dans une marmite en terre. Recette fidèle de Tereza Paim (Casa de Tereza, Salvador de Bahia).",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "baiao-de-dois-oliveira",
+       "titre": "Baião de dois sertanejo et carne de sol de Rodrigo Oliveira",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Le riz crémeux du sertão du Nordeste brésilien, avec potiron, queijo de coalho, tomate et ciboule, lié à la crème réduite et au bouillon de viande, servi avec une carne de sol (bœuf salé et séché 3 à 4 jours au frais) grillée au beurre clarifié. Recette d'Esquina Mocotó (une étoile Michelin), Guide Michelin Brésil.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },
