@@ -1724,7 +1724,43 @@
     {
      "id": "feu",
      "titre": "Cuisine au feu",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisine-au-feu",
+       "titre": "Cuisiner au feu de bois et à la braise",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Allumer et conduire un feu, les deux zones de chaleur, la braise et non la flamme, le fumage au couvercle, les températures à cœur et le repos ; les « sept feux » de Francis Mallmann (parrilla, chapa, infiernillo, four de terre, rescoldo, asador, chaudron) ; et les règles de l'Anses pour limiter les composés cancérigènes.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ]
+      },
+      {
+       "id": "praires-feu-cadre",
+       "titre": "Praires au feu, sauce au vin jaune et patates douces de Noémie Cadré",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Praires ouvertes au barbecue sous couvercle puis laissées dans la fumée, patates douces cuites dans les braises, sauce au vin jaune montée au beurre, gel d'oseille à l'agar-agar et crème épaisse. Recette fidèle de Noémie Cadré (Caravane Palace, Rennes), Gault&Millau.",
+       "saisons": [
+        "automne",
+        "hiver",
+        "printemps"
+       ]
+      },
+      {
+       "id": "laitue-grillee-pierre",
+       "titre": "Laitue en deux cuissons, mayonnaise aux herbes et sauce Soubise de Quentin Pierre",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Une laitue pochée puis grillée au barbecue, servie avec une sauce Soubise (oignons fondus liés au lait), une mayonnaise à la purée d'herbes et des chips d'oignon séchées au four. Recette fidèle de Quentin Pierre (La Mangeoire, Nonsard-Lamarche, Meuse), Gault&Millau.",
+       "saisons": [
+        "printemps",
+        "ete"
+       ]
+      }
+     ]
     },
     {
      "id": "cuissons-oeufs",

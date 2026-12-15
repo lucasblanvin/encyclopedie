@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-15
+  titre: "Cuisine au feu"
+  details:
+    - "Technique : conduire un feu, braise et zones de chaleur, fumage, sept feux de Francis Mallmann, conseils de l'Anses"
+    - "Praires au feu, sauce au vin jaune de Noémie Cadré"
+    - "Laitue grillée, mayonnaise aux herbes et sauce Soubise de Quentin Pierre"
+- date: 2026-12-15
   titre: "Street food"
   details:
     - "La cuisine de rue du monde, les food trucks et leurs règles d'hygiène"

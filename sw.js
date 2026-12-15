@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "b627368895";
+const VERSION = "59c1137ff7";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -105,6 +105,7 @@ const FICHIERS = [
  "data/fiches/croque-monsieur-brahimi.json",
  "data/fiches/crottin-de-chavignol.json",
  "data/fiches/cuire-poissons.json",
+ "data/fiches/cuisine-au-feu.json",
  "data/fiches/cuisine-bourgeoise.json",
  "data/fiches/cuisiner-avec-les-alcools.json",
  "data/fiches/cuisson-pates.json",
@@ -181,6 +182,7 @@ const FICHIERS = [
  "data/fiches/kombucha-pomme-noma.json",
  "data/fiches/lactofermenter.json",
  "data/fiches/lait-creme.json",
+ "data/fiches/laitue-grillee-pierre.json",
  "data/fiches/le-gibier.json",
  "data/fiches/le-koji.json",
  "data/fiches/le-siphon.json",
@@ -283,6 +285,7 @@ const FICHIERS = [
  "data/fiches/poulet-olives-citrons-confits.json",
  "data/fiches/poulet-saute-chasseur.json",
  "data/fiches/pozole-rojo.json",
+ "data/fiches/praires-feu-cadre.json",
  "data/fiches/preparer-cephalopodes.json",
  "data/fiches/preparer-coquillages.json",
  "data/fiches/preparer-crustaces.json",

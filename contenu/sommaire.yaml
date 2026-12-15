@@ -130,7 +130,7 @@ livres:
         description: "Modes de cuisson, feu, œufs, féculents, sous vide."
         chapitres:
           - {id: cuissons, titre: "Les modes de cuisson", fiches: [modes-de-cuisson, rotir, griller, sauter, poeler, braiser, ragouts, pocher-vapeur, frire, cuissons-legumes, cuire-poissons]}
-          - {id: feu, titre: "Cuisine au feu", fiches: []}
+          - {id: feu, titre: "Cuisine au feu", fiches: [cuisine-au-feu, praires-feu-cadre, laitue-grillee-pierre]}
           - {id: cuissons-oeufs, titre: "Cuissons des œufs", fiches: [oeufs-cuissons]}
           - {id: feculents, titre: "Cuissons du riz, des pâtes et des pommes de terre", fiches: [cuisson-riz, cuisson-pates, pommes-de-terre-cuissons]}
           - {id: pates-fraiches, titre: "Pâtes fraîches et gnocchis", fiches: [pates-fraiches, tagliatelle-vigano, tagliatelles-gambas-durand, gnocchis-keller]}
