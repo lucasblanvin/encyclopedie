@@ -14,7 +14,11 @@ $("#btn-reglages").onclick = () => (location.hash = "#/reglages");
 // Transitions entre pages : l'API View Transitions quand le navigateur la connaît.
 function route() {
   const anim = S.reglages.animations && document.startViewTransition && !matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (anim) document.startViewTransition(() => routeInterne());
+  if (anim) {
+    // Deux changements de page rapprochés interrompent l'animation : sans conséquence, on l'ignore.
+    const t = document.startViewTransition(() => routeInterne());
+    for (const p of [t.ready, t.finished, t.updateCallbackDone]) if (p) p.catch(() => {});
+  }
   else routeInterne();
 }
 async function routeInterne() {

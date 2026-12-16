@@ -2,7 +2,7 @@
 import { DEFAUT, S, remplacerS, sauver } from "../noyau/etat.js";
 import { $, $$, esc, fiche, json, nombre, principal, toast } from "../noyau/base.js";
 import { bip } from "../noyau/minuteurs.js";
-import { PALETTES_UI, TEINTES_UI, appliquerApparence } from "../noyau/apparence.js";
+import { STYLES, appliquerApparence } from "../noyau/apparence.js";
 import { onglet, titre } from "../noyau/navigation.js";
 import { ENC } from "../noyau/enc.js";
 
@@ -31,7 +31,7 @@ async function vueReglages(rub) {
   if (!rub) {
     titre("Réglages");
     const resume = {
-      apparence: `${{ livre: "Livre illustré", magazine: "Magazine", carnet: "Carnet de chef" }[r.style]} · ${(PALETTES_UI.find((x) => x[0] === (r.palette || "douce")) || [])[1]} · ${{ auto: "comme le téléphone", clair: "clair", sombre: "sombre" }[r.mode]} · texte ${r.taille} %`,
+      apparence: `${(STYLES.find((x) => x.id === r.style) || STYLES[0]).nom} · ${((STYLES.find((x) => x.id === r.style) || STYLES[0]).variantes.find((v) => v.id === r.variante) || {}).nom || ""} · ${{ auto: "comme le téléphone", clair: "clair", sombre: "sombre" }[r.mode]} · texte ${r.taille} %`,
       lecture: `${{ cap: "CAP", bp: "CAP + BP", chef: "Tout" }[r.niveau]} · ${r.couverts ? r.couverts + " couverts" : "couverts de la recette"}`,
       cuisine: [r.ecran !== false && "écran allumé", r.son !== false && "son", r.vibration !== false && "vibration"].filter(Boolean).join(" · ") || "tout coupé",
       donnees: rappelSauvegarde ? (j === null ? "Jamais sauvegardé" : `Dernière sauvegarde il y a ${j} jours`) : (j === 0 ? "Sauvegardé aujourd'hui" : `Sauvegardé il y a ${j} jour${j > 1 ? "s" : ""}`),
@@ -49,16 +49,13 @@ async function vueReglages(rub) {
   titre(R ? R[1] : "Réglages");
   let html = "";
   if (rub === "apparence") {
-    const STYLES = [["livre", "Livre illustré", "Gravures, lettrines, table des matières"], ["magazine", "Magazine", "Grandes typos, couleurs, cartes"], ["carnet", "Carnet de chef", "Kraft, fiches scotchées, notes manuscrites"]];
+    const st = STYLES.find((x) => x.id === r.style) || STYLES[0];
     html = `
       <section class="bloc"><h3 class="bloc-titre">Style de mise en page</h3>
-        <div class="styles-choix">${STYLES.map(([v, n, d]) => `<button class="style-carte ${r.style === v ? "actif" : ""}" data-reg="style" data-val='"${v}"'>
-          <span class="sc-apercu sc-${v}" aria-hidden="true"><i></i><i></i><i></i></span><span class="sc-nom">${n}</span><span class="sc-desc">${d}</span></button>`).join("")}</div></section>
-      <section class="bloc"><h3 class="bloc-titre">Palette de couleurs</h3>
-        <div class="choix-couleurs">${PALETTES_UI.map(([v, n]) => `<button class="pal ${(r.palette || "douce") === v ? "actif" : ""}" data-reg="palette" data-val='"${v}"'><span class="pal-nuancier" data-p="${v}" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>${n}</span></button>`).join("")}</div>
-        <p class="discret">Couleurs des parties, des en-têtes Magazine et des intercalaires du Carnet.</p></section>
-      ${r.style === "livre" ? `<section class="bloc"><h3 class="bloc-titre">Couleur du Livre illustré</h3>
-        <div class="choix-couleurs">${TEINTES_UI.map(([v, n, c1, c2]) => `<button class="pal ${(r.teinte || "bordeaux") === v ? "actif" : ""}" data-reg="teinte" data-val='"${v}"'><span class="pal-nuancier" aria-hidden="true"><i style="background:${c1}"></i><i style="background:${c2}"></i></span><span>${n}</span></button>`).join("")}</div></section>` : ""}
+        <div class="styles-choix">${STYLES.map((x) => `<button class="style-carte ${r.style === x.id ? "actif" : ""}" data-reg="style" data-val='"${x.id}"'>
+          <span class="sc-apercu sc-${x.id}" aria-hidden="true" style="--sc-fond:${x.fond};--sc-a:${x.variantes[0].c[0]};--sc-b:${x.variantes[0].c[1]}"><i></i><i></i><i></i></span><span class="sc-nom">${x.nom}</span><span class="sc-desc">${x.desc}</span></button>`).join("")}</div></section>
+      <section class="bloc"><h3 class="bloc-titre">Couleurs du style ${esc(st.nom)}</h3>
+        <div class="choix-couleurs">${st.variantes.map((v) => `<button class="pal ${r.variante === v.id ? "actif" : ""}" data-reg="variante" data-val='"${v.id}"'><span class="pal-nuancier" aria-hidden="true"><i style="background:${v.c[0]}"></i><i style="background:${v.c[1]}"></i></span><span>${v.nom}</span></button>`).join("")}</div></section>
       <section class="bloc"><h3 class="bloc-titre">Clair ou sombre</h3>${seg("mode", [["auto", "Comme le téléphone"], ["clair", "Clair"], ["sombre", "Sombre"]], r.mode)}</section>
       <section class="bloc"><h3 class="bloc-titre">Taille du texte <span class="discret" id="val-taille">${r.taille} %</span></h3>
         <input type="range" min="85" max="140" step="5" value="${r.taille}" id="taille" class="curseur">
@@ -118,8 +115,10 @@ async function vueReglages(rub) {
 
   // Branchements communs
   $$("[data-reg]").forEach((b) => b.onclick = () => {
-    r[b.dataset.reg] = JSON.parse(b.dataset.val); sauver(); appliquerApparence();
-    if (["style", "palette", "teinte", "mode"].includes(b.dataset.reg)) vueReglages(rub);
+    r[b.dataset.reg] = JSON.parse(b.dataset.val);
+    if (b.dataset.reg === "style") r.variante = (STYLES.find((x) => x.id === r.style) || STYLES[0]).variantes[0].id;
+    sauver(); appliquerApparence();
+    if (["style", "variante", "mode"].includes(b.dataset.reg)) vueReglages(rub);
     else $$(`[data-reg="${b.dataset.reg}"]`).forEach((x) => x.classList.toggle("actif", x === b));
   });
   $$("[data-bascule]").forEach((c) => c.onchange = () => { r[c.dataset.bascule] = c.checked; sauver(); appliquerApparence(); });

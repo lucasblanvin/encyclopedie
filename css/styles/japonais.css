@@ -1,0 +1,51 @@
+/* Style « Japonais épuré » : papier washi, encre sumi, beaucoup d'espace, une seule couleur.
+   Sombre : fond d'encre, texte couleur papier. Pas d'ombres, des filets fins. */
+[data-style="japonais"] {
+  --f-titre: "EB Garamond", Georgia, serif; --f-texte: "EB Garamond", Georgia, serif;
+  --titre-poids: 400; --titre-taille: 1.04; --titre-espace: .02em; --rayon: 0px;
+  --ombre: none; --filet: 1px solid var(--ligne);
+}
+[data-style="japonais"][data-mode="clair"] {
+  --bg: #f6f3ec; --surface: #fbf9f4; --surface2: #eeeae0; --ink: #1b1b1b; --ink2: #5c5a55;
+  --ligne: #dcd7cc; --accent: #c23b22; --accent2: #1b1b1b; --sur-accent: #fbf9f4; --barre: #f6f3ec; --sur-barre: #1b1b1b;
+}
+[data-style="japonais"][data-mode="sombre"] {
+  --bg: #141414; --surface: #1b1b1a; --surface2: #232321; --ink: #ece8df; --ink2: #a9a59c;
+  --ligne: #33322f; --accent: #e0644b; --accent2: #ece8df; --sur-accent: #141414; --barre: #141414; --sur-barre: #ece8df;
+}
+[data-style="japonais"][data-variante="indigo"][data-mode="clair"] { --accent: #264a73; }
+[data-style="japonais"][data-variante="indigo"][data-mode="sombre"] { --accent: #8fb3dc; }
+[data-style="japonais"][data-variante="matcha"][data-mode="clair"] { --accent: #4f6e30; }
+[data-style="japonais"][data-variante="matcha"][data-mode="sombre"] { --accent: #a9c57f; }
+
+/* ── Décor ── */
+/* De l'espace, des filets très fins, un seul point de couleur */
+[data-style="japonais"] .barre-haut { border-bottom: 1px solid var(--ligne); }
+[data-style="japonais"] .barre-haut h1 { font-weight: 400; letter-spacing: .12em; }
+[data-style="japonais"] .sur-titre, [data-style="japonais"] .cf-type { letter-spacing: .3em; }
+[data-style="japonais"] .ornement { display: none; }
+[data-style="japonais"] .accueil-tete .etiquette { padding: 18px 0 10px; }
+[data-style="japonais"] .grand-titre { font-weight: 400; letter-spacing: .02em; }
+/* Le point rouge (ou indigo, ou matcha) devant chaque titre de bloc */
+[data-style="japonais"] .bloc-titre { display: flex; align-items: center; justify-content: flex-start; gap: 12px; border: 0; font-weight: 400; letter-spacing: .06em; margin-top: 30px; }
+[data-style="japonais"] .bloc-titre::after { display: none; }
+[data-style="japonais"] .bloc-titre::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); flex: none; }
+[data-style="japonais"] .bloc { margin-bottom: 34px; }
+[data-style="japonais"] .carte-fiche, [data-style="japonais"] .carte-jour { border: 0; border-top: 1px solid var(--ink); border-radius: 0; background: none; box-shadow: none; padding-left: 0; padding-right: 0; }
+[data-style="japonais"] .carte-jour .cj-planche { background: var(--surface2); }
+[data-style="japonais"] .ch-num { border: 1px solid var(--ink); color: var(--ink); }
+[data-style="japonais"] .s-num { color: var(--ink2); font-weight: 400; }
+/* Fiche : un trait vertical à la couleur de la variante, comme un sceau */
+[data-style="japonais"] .fiche-tete { position: relative; }
+[data-style="japonais"] .fiche-tete .grand-titre::after { content: ""; display: block; width: 40px; height: 3px; margin: 14px auto 0; background: var(--accent); }
+[data-style="japonais"] .sec { margin: 34px 0; }
+[data-style="japonais"] .sec:is(.sec-science, .sec-hygiene, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-examen, .sec-jury) {
+  border: 0; border-left: 1px solid var(--ink); border-radius: 0; background: none; padding: 2px 0 2px 16px; }
+[data-style="japonais"] .sec h3 { font-weight: 400; letter-spacing: .04em; }
+[data-style="japonais"] .onglets { background: none; border-bottom: 1px solid var(--ligne); border-radius: 0; }
+[data-style="japonais"] .onglets button { border-radius: 0; letter-spacing: .06em; }
+[data-style="japonais"] .onglets button[aria-selected="true"] { background: none; box-shadow: inset 0 -2px 0 var(--accent); color: var(--ink); }
+[data-style="japonais"] .stats { border-top: 1px solid var(--ligne); border-bottom: 1px solid var(--ligne); }
+[data-style="japonais"] .fab { border-radius: 0; background: var(--ink); color: var(--bg); letter-spacing: .08em; }
+[data-style="japonais"] .barre-bas { border-top: 1px solid var(--ligne); }
+[data-style="japonais"] .barre-bas a.actif { color: var(--accent); }

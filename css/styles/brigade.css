@@ -1,0 +1,46 @@
+/* Style « Brigade inox » : net, très contrasté, lisible de loin en plein service.
+   Clair : inox et blanc, texte noir. Sombre : graphite, texte blanc. Une seule couleur de signal. */
+[data-style="brigade"] {
+  --f-titre: "EB Garamond", Georgia, serif; --f-texte: "EB Garamond", Georgia, serif;
+  --titre-poids: 600; --titre-taille: 1; --titre-casse: none; --rayon: 2px;
+  --ombre: none; --filet: 2px solid var(--ink);
+}
+[data-style="brigade"][data-mode="clair"] {
+  --bg: #eceff1; --surface: #ffffff; --surface2: #dde2e6; --ink: #111416; --ink2: #3f474e;
+  --ligne: #c3cad0; --accent: #c8461a; --accent2: #111416; --sur-accent: #ffffff; --barre: #1d2125; --sur-barre: #ffffff;
+}
+[data-style="brigade"][data-mode="sombre"] {
+  --bg: #121416; --surface: #1c1f22; --surface2: #262a2e; --ink: #f4f6f7; --ink2: #b7bfc6;
+  --ligne: #3a4046; --accent: #ff7a45; --accent2: #f4f6f7; --sur-accent: #121416; --barre: #000000; --sur-barre: #f4f6f7;
+}
+[data-style="brigade"][data-variante="acier"][data-mode="clair"] { --accent: #1f6fb2; }
+[data-style="brigade"][data-variante="acier"][data-mode="sombre"] { --accent: #6fb4ef; }
+
+/* ── Décor ── */
+/* Tout ce qui se lit de loin : étiquettes en capitales espacées, filets épais, angles droits, grandes cibles tactiles */
+[data-style="brigade"] .barre-haut h1 { text-transform: uppercase; letter-spacing: .14em; font-size: 1rem; }
+[data-style="brigade"] .sur-titre, [data-style="brigade"] .cf-type, [data-style="brigade"] .bloc-titre, [data-style="brigade"] .sec-etiquette {
+  text-transform: uppercase; letter-spacing: .14em; }
+[data-style="brigade"] .bloc-titre { font-size: 1rem; font-weight: 700; border-bottom: 3px solid var(--ink); padding-bottom: 6px; }
+[data-style="brigade"] .grand-titre { letter-spacing: -.01em; }
+[data-style="brigade"] .ornement { display: none; }
+[data-style="brigade"] .carte-fiche, [data-style="brigade"] .carte-jour { border: 2px solid var(--ink); border-left: 8px solid var(--accent); border-radius: 0; box-shadow: none; }
+[data-style="brigade"] .carte-jour .cj-planche { border-bottom: 2px solid var(--ink); }
+[data-style="brigade"] .ch-num { border-radius: 0; background: var(--ink); color: var(--bg); border: 0; font-weight: 700; }
+[data-style="brigade"] .s-num { font-weight: 700; color: var(--ink); }
+[data-style="brigade"] .sec:is(.sec-science, .sec-hygiene, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-examen, .sec-jury) {
+  border: 2px solid var(--ink); border-left-width: 8px; border-radius: 0; background: var(--surface); }
+[data-style="brigade"] .sec-hygiene { border-left-color: var(--accent) !important; }
+[data-style="brigade"] .onglets { border: 2px solid var(--ink); border-radius: 0; padding: 0; background: var(--surface); }
+[data-style="brigade"] .onglets button { border-radius: 0; height: 46px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: .78rem; color: var(--ink); }
+[data-style="brigade"] .onglets button[aria-selected="true"] { background: var(--ink); color: var(--bg); box-shadow: none; }
+[data-style="brigade"] .stats { border: 2px solid var(--ink); }
+[data-style="brigade"] .stats div + div { border-left: 2px solid var(--ink); }
+[data-style="brigade"] .fab { border-radius: 0; background: var(--accent); color: #fff; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
+[data-style="brigade"] .ingredients .q, [data-style="brigade"] .qte { font-weight: 700; }
+[data-style="brigade"] .progression .num { font-weight: 700; color: var(--accent); }
+[data-style="brigade"] .barre-bas { border-top: 2px solid var(--ink); }
+[data-style="brigade"] .barre-bas a.actif { color: var(--accent); font-weight: 700; }
+/* Mode cuisine : encore plus gros, pour lire posé sur le plan de travail */
+[data-style="brigade"] .cuisine .cu-texte { font-size: 1.18em; font-weight: 500; }
+[data-style="brigade"] .cuisine .cu-suiv { border-radius: 0; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; }

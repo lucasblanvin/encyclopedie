@@ -1,0 +1,45 @@
+/* Style « Grimoire 1900 » : l'esprit des grands traités (Guide culinaire, 1903) — sépia, doubles filets,
+   petites capitales, lettrines et rubriques rouges. Sombre : reliure de cuir brun, encre claire. */
+[data-style="grimoire"] {
+  --f-titre: "EB Garamond", Georgia, serif; --f-texte: "EB Garamond", Georgia, serif;
+  --titre-poids: 500; --titre-taille: 1.08; --rayon: 0px;
+  --ombre: none; --filet: 3px double var(--ink2);
+}
+[data-style="grimoire"][data-mode="clair"] {
+  --bg: #ece0c6; --surface: #f4ead3; --surface2: #e3d4b4; --ink: #2b1f14; --ink2: #6a5640;
+  --ligne: #cdb990; --accent: #9e2a1c; --accent2: #6b4a2b; --sur-accent: #f4ead3; --barre: #3b2a1a; --sur-barre: #f1e3c4;
+  --texture: radial-gradient(1000px 700px at 50% -20%, rgb(255 250 235 / .5), transparent 60%), radial-gradient(800px 600px at 100% 120%, rgb(120 80 30 / .12), transparent 60%);
+}
+[data-style="grimoire"][data-mode="sombre"] {
+  --bg: #1d150f; --surface: #271d15; --surface2: #31251b; --ink: #eadcbf; --ink2: #b8a27f;
+  --ligne: #45362a; --accent: #e07d63; --accent2: #c9a46a; --sur-accent: #1d150f; --barre: #120d09; --sur-barre: #eadcbf;
+}
+[data-style="grimoire"][data-variante="sepia"][data-mode="clair"] { --accent: #6b4a2b; }
+[data-style="grimoire"][data-variante="sepia"][data-mode="sombre"] { --accent: #d2ad7a; }
+
+/* ── Décor ── */
+/* Petites capitales, doubles filets, rubriques rouges et lettrines, comme les traités de 1900 */
+[data-style="grimoire"] .barre-haut { border-bottom: 3px double var(--accent2); }
+[data-style="grimoire"] .barre-haut h1 { font-variant: small-caps; letter-spacing: .08em; }
+[data-style="grimoire"] .sur-titre, [data-style="grimoire"] .cf-type, [data-style="grimoire"] .sec-etiquette { font-variant: small-caps; text-transform: lowercase; letter-spacing: .1em; font-size: .95em; }
+[data-style="grimoire"] .accueil-tete .etiquette { border-top: 3px double var(--ink); border-bottom: 3px double var(--ink); padding: 12px 0; margin: 0 10px 14px; }
+[data-style="grimoire"] .grand-titre { letter-spacing: .01em; }
+[data-style="grimoire"] .accueil-tete .grand-titre { font-variant: small-caps; letter-spacing: .03em; }
+[data-style="grimoire"] .bloc-titre { text-align: center; font-variant: small-caps; letter-spacing: .08em; border: 0; color: var(--accent); }
+[data-style="grimoire"] .bloc-titre::before, [data-style="grimoire"] .bloc-titre::after { content: " ❧ "; color: var(--ink2); font-variant: normal; }
+[data-style="grimoire"] .bloc-titre::before { content: " ☙ "; }
+[data-style="grimoire"] .carte-fiche, [data-style="grimoire"] .carte-jour { border: 3px double var(--ligne); border-radius: 0; box-shadow: none; }
+[data-style="grimoire"] .fiche-tete { border-top: 3px double var(--ink2); border-bottom: 3px double var(--ink2); padding-bottom: 12px; }
+[data-style="grimoire"] .sec h3 { color: var(--accent); font-variant: small-caps; letter-spacing: .05em; }
+[data-style="grimoire"] .sec:is(.sec-science, .sec-hygiene, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-examen, .sec-jury) {
+  border: 0; border-top: 1px solid var(--ligne); border-bottom: 1px solid var(--ligne); border-radius: 0; background: none; padding-left: 0; padding-right: 0; }
+/* Lettrine rouge sur le premier paragraphe d'une fiche */
+[data-style="grimoire"] .intro > p:first-child::first-letter { float: left; font-size: 3.4em; line-height: .82; padding: 6px 8px 0 0; color: var(--accent); font-weight: 500; }
+[data-style="grimoire"] .ch-num { border-radius: 0; border: 3px double var(--accent2); font-variant: small-caps; }
+[data-style="grimoire"] .s-num { font-variant: small-caps; color: var(--accent); }
+[data-style="grimoire"] .onglets { border-radius: 0; }
+[data-style="grimoire"] .onglets button { border-radius: 0; font-variant: small-caps; letter-spacing: .05em; }
+[data-style="grimoire"] .onglets button[aria-selected="true"] { background: none; color: var(--accent); box-shadow: inset 0 -3px 0 var(--accent); }
+[data-style="grimoire"] .stats { border-top: 3px double var(--ink2); border-bottom: 3px double var(--ink2); }
+[data-style="grimoire"] table th { font-variant: small-caps; letter-spacing: .05em; }
+[data-style="grimoire"] .fab { border-radius: 0; font-variant: small-caps; letter-spacing: .05em; }

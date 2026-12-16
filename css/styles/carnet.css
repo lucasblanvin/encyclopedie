@@ -172,10 +172,9 @@
 [data-style="carnet"] .accueil-tete .recherche-grande { margin-right: 24px; background: rgb(255 248 235 / .92); border: 0; }
 [data-style="carnet"] .cj-planche { background: transparent; border-bottom: 1.5px dashed var(--ligne); color: var(--ink2); }
 [data-style="carnet"] .accueil-tete .etiquette .sur-titre { max-width: none; }
-[data-style="carnet"][data-palette="douce"][data-mode="clair"] { --accent: #a8644a; --barre: #7d6449; }
-[data-style="carnet"][data-palette="trio"][data-mode="clair"] { --accent: #2f4a3a; --barre: #2f4a3a; }
-[data-style="carnet"][data-palette="sobre"][data-mode="clair"] { --accent: #2b2724; --barre: #2b2724; }
-[data-style="carnet"][data-palette="nature"][data-mode="clair"] { --accent: #6b7a3a; --barre: #5d5530; }
+[data-style="carnet"][data-variante="terre"][data-mode="clair"] { --accent: #a8644a; --barre: #7d6449; }
+[data-style="carnet"][data-variante="sapin"][data-mode="clair"] { --accent: #2f4a3a; --barre: #2f4a3a; }
+[data-style="carnet"][data-variante="encre"][data-mode="clair"] { --accent: #2b2724; --barre: #2b2724; }
 [data-style="carnet"] .sommaire { gap: 8px; }
 [data-style="carnet"] .sommaire a { position: relative; min-height: 64px; padding: 10px 16px 10px 14px; gap: 12px;
   border-radius: 18px 4px 4px 18px;

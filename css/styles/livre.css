@@ -97,12 +97,10 @@
 [data-style="livre"] .carte-jour.v2 .cj-corps { text-align: center; }
 [data-style="livre"] .bloc-jour .bloc-titre { display: block; }
 [data-style="livre"] .carte-jour.v2::before { display: none; }
-[data-style="livre"][data-teinte="sapin"][data-mode="clair"] { --accent: #2f4f3e; --barre: #2f4f3e; --accent2: #a8863f; }
-[data-style="livre"][data-teinte="encre"][data-mode="clair"] { --accent: #23395b; --barre: #23395b; --accent2: #a8863f; }
-[data-style="livre"][data-teinte="noir"][data-mode="clair"] { --accent: #2a2622; --barre: #2a2622; --accent2: #a8863f; }
-[data-style="livre"][data-teinte="sapin"][data-mode="sombre"] { --accent: #93c0a4; --accent2: #c9a46a; }
-[data-style="livre"][data-teinte="encre"][data-mode="sombre"] { --accent: #9cb4dc; --accent2: #c9a46a; }
-[data-style="livre"][data-teinte="noir"][data-mode="sombre"] { --accent: #e4d6b4; --accent2: #c9a46a; }
+[data-style="livre"][data-variante="sapin"][data-mode="clair"] { --accent: #2f4f3e; --barre: #2f4f3e; --accent2: #a8863f; }
+[data-style="livre"][data-variante="encre"][data-mode="clair"] { --accent: #23395b; --barre: #23395b; --accent2: #a8863f; }
+[data-style="livre"][data-variante="sapin"][data-mode="sombre"] { --accent: #93c0a4; --accent2: #c9a46a; }
+[data-style="livre"][data-variante="encre"][data-mode="sombre"] { --accent: #9cb4dc; --accent2: #c9a46a; }
 [data-style="livre"] .sommaire { display: flex; flex-direction: column; gap: 0; }
 [data-style="livre"] .sommaire li { border-bottom: 1px solid var(--ligne); }
 [data-style="livre"] .sommaire li:last-child { border-bottom: 0; }

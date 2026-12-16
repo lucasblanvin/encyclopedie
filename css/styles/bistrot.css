@@ -1,0 +1,43 @@
+/* Style « Bistrot parisien » : ardoise, craie, vert bouteille et laiton.
+   Clair : la carte imprimée du bistrot (papier crème, filets laiton). Sombre : l'ardoise écrite à la craie. */
+[data-style="bistrot"] {
+  --f-titre: "EB Garamond", Georgia, serif; --f-texte: "EB Garamond", Georgia, serif;
+  --titre-poids: 600; --titre-taille: 1.06; --titre-style: italic; --rayon: 3px;
+  --ombre: 0 1px 0 rgb(0 0 0 / .08), 0 6px 18px rgb(0 0 0 / .08);
+}
+[data-style="bistrot"][data-mode="clair"] {
+  --bg: #efe9da; --surface: #fbf7ec; --surface2: #e7dfca; --ink: #1d2420; --ink2: #5a5f55;
+  --ligne: #d6ccb2; --accent: #1f4a3b; --accent2: #a8823c; --sur-accent: #f6efdc; --barre: #1f4a3b; --sur-barre: #f3ead2;
+}
+[data-style="bistrot"][data-mode="sombre"] {
+  --bg: #1e2723; --surface: #26312c; --surface2: #2e3a34; --ink: #efe9da; --ink2: #b9b6a6;
+  --ligne: #3c4a43; --accent: #e6d9a8; --accent2: #c9a45c; --sur-accent: #1e2723; --barre: #161d1a; --sur-barre: #efe9da;
+  --texture: radial-gradient(900px 500px at 20% 0%, rgb(255 255 255 / .05), transparent 60%);
+  --ombre: none;
+}
+[data-style="bistrot"][data-variante="bordeaux"][data-mode="clair"] { --accent: #6e1f2a; --barre: #6e1f2a; }
+[data-style="bistrot"][data-variante="bordeaux"][data-mode="sombre"] { --accent: #eab3a6; }
+
+/* ── Décor ── */
+[data-style="bistrot"] .barre-haut { border-bottom: 3px solid var(--accent2); }
+[data-style="bistrot"] .barre-haut h1 { font-style: italic; letter-spacing: .02em; }
+/* L'en-tête d'accueil comme l'ardoise ou la carte du jour : cadre laiton aux coins arrondis */
+[data-style="bistrot"] .accueil-tete .etiquette { border: 2px solid var(--accent2); border-radius: 14px; padding: 16px 12px 14px; margin: 0 6px 14px;
+  outline: 1px solid var(--accent2); outline-offset: 4px; }
+[data-style="bistrot"] .grand-titre { font-style: italic; }
+[data-style="bistrot"] .sur-titre { letter-spacing: .22em; color: var(--accent2); }
+/* Titres de blocs façon carte : texte, puis pointillés jusqu'au bord */
+[data-style="bistrot"] .bloc-titre { display: flex; align-items: baseline; gap: 10px; border: 0; font-style: italic; }
+[data-style="bistrot"] .bloc-titre::after { content: ""; flex: 1; border-bottom: 2px dotted var(--accent2); transform: translateY(-4px); }
+[data-style="bistrot"] .carte-fiche, [data-style="bistrot"] .carte-jour { border: 1px solid var(--ligne); border-top: 3px solid var(--accent2); }
+[data-style="bistrot"][data-mode="sombre"] .carte-fiche, [data-style="bistrot"][data-mode="sombre"] .carte-jour { border-style: dashed; border-top-style: solid; }
+[data-style="bistrot"] .cf-titre { font-style: italic; }
+[data-style="bistrot"] .s-num, [data-style="bistrot"] .ch-num { font-style: italic; color: var(--accent2); }
+[data-style="bistrot"] .ch-num { border-color: var(--accent2); }
+/* Encadrés : filet laiton à gauche */
+[data-style="bistrot"] .sec:is(.sec-science, .sec-hygiene, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-examen, .sec-jury) {
+  border: 0; border-left: 3px solid var(--accent2); border-radius: 0; background: var(--surface); }
+[data-style="bistrot"] .onglets button[aria-selected="true"] { background: var(--accent); color: var(--sur-accent); box-shadow: none; }
+[data-style="bistrot"] .stats { border-top: 2px solid var(--accent2); border-bottom: 2px solid var(--accent2); }
+[data-style="bistrot"] .fab { background: var(--accent2); color: #1b1a14; border-radius: 999px; }
+[data-style="bistrot"] .barre-bas a.actif { color: var(--accent2); }

@@ -42,10 +42,8 @@ MODES = ["clair", "sombre"]
 
 def styles_de_l_appli():
     """Les styles proposés par l'appli (liste tenue dans js/styles.json si elle existe)."""
-    f = RACINE / "js" / "styles.json"
-    if f.exists():
-        return [s["id"] for s in json.loads(f.read_text(encoding="utf-8"))]
-    return ["livre", "magazine", "carnet"]
+    import re
+    return re.findall(r'\{ id: "([a-z]+)", fond:', (RACINE / "js" / "noyau" / "styles.js").read_text(encoding="utf-8"))
 
 
 def pages_par_defaut():

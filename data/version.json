@@ -1,6 +1,14 @@
 {
- "version": "a0e2edcd5a",
+ "version": "d0dc7ca8b4",
  "nouveautes": [
+  {
+   "date": "2026-12-16",
+   "titre": "Six styles au choix",
+   "details": [
+    "Nouveaux styles : Bistrot parisien, Brigade inox, Grimoire 1900, Japonais épuré, en plus du Livre illustré et du Carnet de chef",
+    "Chaque style en clair et en sombre, avec 2 ou 3 couleurs au choix (Réglages, Apparence) ; le style Magazine est retiré"
+   ]
+  },
   {
    "date": "2026-12-16",
    "titre": "Nouveau sommaire : 9 livres et les annexes",
