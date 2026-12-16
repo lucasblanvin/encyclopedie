@@ -4645,7 +4645,68 @@
     {
      "id": "chefs-contemporains",
      "titre": "Les contemporains",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "joel-robuchon",
+       "titre": "Joël Robuchon",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Le chef le plus étoilé de l'histoire du guide Michelin (32 étoiles en 2016) ; trois étoiles en trois ans au Jamin, « cuisinier du siècle », perfectionniste de la simplicité, célèbre pour sa purée de pommes de terre et ses Ateliers.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "puree-robuchon",
+       "titre": "Purée de pommes de terre (Joël Robuchon)",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Recette fidèle de Joël Robuchon, décrite par le chef à la télévision : pommes de terre rattes cuites en robe des champs, passées au moulin à légumes, travaillées sur feu doux avec 250 g de beurre très froid par kilo, puis détendues au lait entier bouillant, au fouet, et passées au tamis.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "alain-ducasse",
+       "titre": "Alain Ducasse",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Le chef landais du Louis XV à Monaco, premier restaurant d'hôtel à obtenir trois étoiles (1990) ; l'un des chefs les plus étoilés au monde, bâtisseur d'un groupe de restaurants, d'écoles et de manufactures, inventeur de la « naturalité ».",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "pierre-gagnaire",
+       "titre": "Pierre Gagnaire",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Le chef le plus libre et le plus créatif de sa génération : trois étoiles à Saint-Étienne en 1993, faillite en 1996, renaissance à Paris rue Balzac avec trois étoiles retrouvées en 1998 ; une cuisine d'auteur, faite d'associations inattendues, travaillée avec le chimiste Hervé This.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "alain-passard",
+       "titre": "Alain Passard",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Le chef de L'Arpège à Paris, trois étoiles depuis 1996 ; grand rôtisseur, il a retiré la viande de sa carte en 2001 pour se consacrer aux légumes de ses propres potagers, et a ouvert la voie à la grande cuisine végétale.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "anne-sophie-pic",
+       "titre": "Anne-Sophie Pic",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Héritière de la Maison Pic à Valence, quatrième génération d'une famille de cuisiniers ; diplômée d'une école de commerce, elle a reconquis les trois étoiles perdues après la mort de son père et devient en 2007 la seule femme triplement étoilée en France à ce moment-là, avec une cuisine audacieuse et personnelle.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },

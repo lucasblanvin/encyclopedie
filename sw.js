@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "bf65fc50dd";
+const VERSION = "6599edc707";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -31,8 +31,11 @@ const FICHIERS = [
  "data/fiches/accords-mets-vins.json",
  "data/fiches/affuter-couteaux.json",
  "data/fiches/alain-chapel.json",
+ "data/fiches/alain-ducasse.json",
+ "data/fiches/alain-passard.json",
  "data/fiches/aligot-attrazic.json",
  "data/fiches/alliacees.json",
+ "data/fiches/anne-sophie-pic.json",
  "data/fiches/annonces-service.json",
  "data/fiches/anti-gaspillage.json",
  "data/fiches/appareil-creme-prise.json",
@@ -187,6 +190,7 @@ const FICHIERS = [
  "data/fiches/infusions-tisanes.json",
  "data/fiches/italie.json",
  "data/fiches/japon.json",
+ "data/fiches/joel-robuchon.json",
  "data/fiches/jus-de-veau.json",
  "data/fiches/jus-sirops-limonades.json",
  "data/fiches/kimchi-maangchi.json",
@@ -281,6 +285,7 @@ const FICHIERS = [
  "data/fiches/pecorino-romano.json",
  "data/fiches/pesto-genovese.json",
  "data/fiches/petits-pois-le-quellec.json",
+ "data/fiches/pierre-gagnaire.json",
  "data/fiches/piment-espelette.json",
  "data/fiches/piment-jamaique-roucou.json",
  "data/fiches/pizza-margherita.json",
@@ -312,6 +317,7 @@ const FICHIERS = [
  "data/fiches/procedes-conservation.json",
  "data/fiches/produits-semi-elabores.json",
  "data/fiches/pulpo-a-feira.json",
+ "data/fiches/puree-robuchon.json",
  "data/fiches/quatorze-allergenes.json",
  "data/fiches/quiche-lorraine.json",
  "data/fiches/ragouts.json",

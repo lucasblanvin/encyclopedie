@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-16
+  titre: "Les chefs contemporains"
+  details:
+    - "Joël Robuchon, Alain Ducasse, Pierre Gagnaire, Alain Passard, Anne-Sophie Pic"
+    - "Recette fidèle : la purée de Joël Robuchon"
+- date: 2026-12-16
   titre: "Les chefs de la nouvelle cuisine"
   details:
     - "La nouvelle cuisine : les dix commandements de Gault et Millau (1973), les chefs, ce qu'il en reste"

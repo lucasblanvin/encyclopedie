@@ -1,6 +1,14 @@
 {
- "version": "bf65fc50dd",
+ "version": "6599edc707",
  "nouveautes": [
+  {
+   "date": "2026-12-16",
+   "titre": "Les chefs contemporains",
+   "details": [
+    "Joël Robuchon, Alain Ducasse, Pierre Gagnaire, Alain Passard, Anne-Sophie Pic",
+    "Recette fidèle : la purée de Joël Robuchon"
+   ]
+  },
   {
    "date": "2026-12-16",
    "titre": "Les chefs de la nouvelle cuisine",
@@ -916,5 +924,5 @@
    ]
   }
  ],
- "fiches": 392
+ "fiches": 398
 }

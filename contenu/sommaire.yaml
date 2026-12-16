@@ -297,7 +297,7 @@ livres:
         chapitres:
           - {id: chefs-fondateurs, titre: "Les fondateurs", fiches: [auguste-escoffier]}
           - {id: chefs-nouvelle-cuisine, titre: "La nouvelle cuisine", fiches: [nouvelle-cuisine, paul-bocuse, soupe-vge-bocuse, freres-troisgros, saumon-oseille-troisgros, michel-guerard, alain-chapel]}
-          - {id: chefs-contemporains, titre: "Les contemporains", fiches: []}
+          - {id: chefs-contemporains, titre: "Les contemporains", fiches: [joel-robuchon, puree-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic]}
       - id: chefs-monde
         icone: chefs
         titre: "Les chefs du monde"
