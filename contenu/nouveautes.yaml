@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-16
+  titre: "Annexes : tables"
+  details:
+    - "Tables de conversion : mesures américaines et britanniques, Fahrenheit, thermostat, calibres des œufs"
+    - "Températures à cœur : repères de goût et de sécurité pour les viandes et les poissons"
+- date: 2026-12-16
   titre: "Santé et diététique"
   details:
     - "Cuisiner léger et sain : sel, gras, sucre, cuissons douces, liaisons aux légumes"

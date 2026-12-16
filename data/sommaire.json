@@ -5656,7 +5656,28 @@
     {
      "id": "tables",
      "titre": "Températures et tables de cuisson",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "tables-conversion",
+       "titre": "Tables de conversion",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Convertir les recettes du monde entier : poids et volumes métriques, mesures américaines et britanniques (tasse, cuillères, once, livre, pinte), Fahrenheit et Celsius, thermostat du four, calibres des œufs et repères utiles.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "temperatures-a-coeur",
+       "titre": "Températures à cœur des viandes et des poissons",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Contrôler une cuisson au thermomètre : repères de goût (bleu, saignant, à point, bien cuit) pour le bœuf, l'agneau, le porc, la volaille et les poissons, et températures de sécurité sanitaire recommandées (viandes hachées, volailles, porc), avec les écarts entre les sources.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "saisons",

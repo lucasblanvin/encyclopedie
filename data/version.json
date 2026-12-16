@@ -1,6 +1,14 @@
 {
- "version": "f6dada21f0",
+ "version": "5e536c5ff0",
  "nouveautes": [
+  {
+   "date": "2026-12-16",
+   "titre": "Annexes : tables",
+   "details": [
+    "Tables de conversion : mesures américaines et britanniques, Fahrenheit, thermostat, calibres des œufs",
+    "Températures à cœur : repères de goût et de sécurité pour les viandes et les poissons"
+   ]
+  },
   {
    "date": "2026-12-16",
    "titre": "Santé et diététique",
@@ -957,5 +965,5 @@
    ]
   }
  ],
- "fiches": 414
+ "fiches": 416
 }
