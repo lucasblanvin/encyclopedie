@@ -1,6 +1,15 @@
 {
- "version": "4fc6a9d2ab",
+ "version": "bf65fc50dd",
  "nouveautes": [
+  {
+   "date": "2026-12-16",
+   "titre": "Les chefs de la nouvelle cuisine",
+   "details": [
+    "La nouvelle cuisine : les dix commandements de Gault et Millau (1973), les chefs, ce qu'il en reste",
+    "Paul Bocuse, les frères Troisgros, Michel Guérard, Alain Chapel",
+    "Recettes fidèles : soupe aux truffes noires VGE (Bocuse) et escalope de saumon à l'oseille (Troisgros)"
+   ]
+  },
   {
    "date": "2026-12-16",
    "titre": "Boissons sans alcool",
@@ -907,5 +916,5 @@
    ]
   }
  ],
- "fiches": 385
+ "fiches": 392
 }

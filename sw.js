@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "4fc6a9d2ab";
+const VERSION = "bf65fc50dd";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -30,6 +30,7 @@ const FICHIERS = [
  "data/fiches/accords-guide-rapide.json",
  "data/fiches/accords-mets-vins.json",
  "data/fiches/affuter-couteaux.json",
+ "data/fiches/alain-chapel.json",
  "data/fiches/aligot-attrazic.json",
  "data/fiches/alliacees.json",
  "data/fiches/annonces-service.json",
@@ -146,6 +147,7 @@ const FICHIERS = [
  "data/fiches/fond-blanc-volaille.json",
  "data/fiches/fond-brun-veau.json",
  "data/fiches/fondue-reblochon-meilleur.json",
+ "data/fiches/freres-troisgros.json",
  "data/fiches/fricassee-volaille.json",
  "data/fiches/frire.json",
  "data/fiches/fromages-bases.json",
@@ -230,6 +232,7 @@ const FICHIERS = [
  "data/fiches/melanges-orient-maghreb.json",
  "data/fiches/meringues.json",
  "data/fiches/mexique.json",
+ "data/fiches/michel-guerard.json",
  "data/fiches/miso-shiru.json",
  "data/fiches/modes-de-cuisson.json",
  "data/fiches/moghrabie.json",
@@ -241,6 +244,7 @@ const FICHIERS = [
  "data/fiches/myrtilles-lactofermentees-noma.json",
  "data/fiches/navarin-printanier.json",
  "data/fiches/nettoyage-desinfection.json",
+ "data/fiches/nouvelle-cuisine.json",
  "data/fiches/nuoc-cham-nguyen.json",
  "data/fiches/nutrition-bases.json",
  "data/fiches/oeuf.json",
@@ -273,6 +277,7 @@ const FICHIERS = [
  "data/fiches/pate-grand-mere-verot.json",
  "data/fiches/pate-sucree-sablee.json",
  "data/fiches/pates-fraiches.json",
+ "data/fiches/paul-bocuse.json",
  "data/fiches/pecorino-romano.json",
  "data/fiches/pesto-genovese.json",
  "data/fiches/petits-pois-le-quellec.json",
@@ -341,6 +346,7 @@ const FICHIERS = [
  "data/fiches/sauces-brunes.json",
  "data/fiches/sauces-poisson.json",
  "data/fiches/saucisson-sec-etapes.json",
+ "data/fiches/saumon-oseille-troisgros.json",
  "data/fiches/saute-veau-marengo.json",
  "data/fiches/sauter.json",
  "data/fiches/savarin-baba.json",
@@ -357,6 +363,7 @@ const FICHIERS = [
  "data/fiches/som-tam.json",
  "data/fiches/sorbet-chocolat-herme.json",
  "data/fiches/sorbet-citron-vert-basilic-herme.json",
+ "data/fiches/soupe-vge-bocuse.json",
  "data/fiches/sous-vide-basse-temperature.json",
  "data/fiches/spaghetti-amatriciana.json",
  "data/fiches/spaghetti-carbonara.json",

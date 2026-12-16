@@ -296,7 +296,7 @@ livres:
         description: "Des fondateurs aux contemporains."
         chapitres:
           - {id: chefs-fondateurs, titre: "Les fondateurs", fiches: [auguste-escoffier]}
-          - {id: chefs-nouvelle-cuisine, titre: "La nouvelle cuisine", fiches: []}
+          - {id: chefs-nouvelle-cuisine, titre: "La nouvelle cuisine", fiches: [nouvelle-cuisine, paul-bocuse, soupe-vge-bocuse, freres-troisgros, saumon-oseille-troisgros, michel-guerard, alain-chapel]}
           - {id: chefs-contemporains, titre: "Les contemporains", fiches: []}
       - id: chefs-monde
         icone: chefs

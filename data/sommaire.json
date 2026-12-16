@@ -4567,7 +4567,80 @@
     {
      "id": "chefs-nouvelle-cuisine",
      "titre": "La nouvelle cuisine",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "nouvelle-cuisine",
+       "titre": "La nouvelle cuisine",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Le mouvement qui a renouvelé la grande cuisine française dans les années 1960-1970 : cuissons courtes, produits frais du marché, sauces légères, cartes courtes, assiette dressée en cuisine. Les « dix commandements » de Gault et Millau (1973), les chefs du mouvement, ses excès et ce qu'il en reste aujourd'hui.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "paul-bocuse",
+       "titre": "Paul Bocuse",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "« Monsieur Paul », le chef de l'Auberge du Pont de Collonges près de Lyon, trois étoiles de 1965 à sa mort ; figure de la nouvelle cuisine, créateur de la soupe VGE et du Bocuse d'Or, « cuisinier du siècle ».",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "soupe-vge-bocuse",
+       "titre": "Soupe aux truffes noires VGE (Paul Bocuse)",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Recette fidèle de Paul Bocuse, créée le 25 février 1975 pour le président Valéry Giscard d'Estaing : une soupière garnie de brunoise, de dés de bœuf, de foie gras et de lamelles de truffe noire, mouillée de consommé double et de Noilly Prat, couverte d'un disque de pâte feuilletée doré et cuit au four.",
+       "saisons": [
+        "hiver"
+       ]
+      },
+      {
+       "id": "freres-troisgros",
+       "titre": "Les frères Troisgros",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Jean et Pierre Troisgros, chefs de la maison familiale de Roanne, trois étoiles depuis 1968 ; leur escalope de saumon à l'oseille est devenue le symbole de la nouvelle cuisine. La maison, aujourd'hui à Ouches, en est à sa quatrième génération.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "saumon-oseille-troisgros",
+       "titre": "Escalope de saumon à l'oseille (Troisgros)",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Recette fidèle des frères Troisgros, le plat emblème de la nouvelle cuisine : escalopes de saumon aplaties, saisies dix secondes de chaque côté, posées sur une sauce réduite au fumet, au Sancerre et au vermouth, montée à la crème et relevée d'oseille fraîche.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ]
+      },
+      {
+       "id": "michel-guerard",
+       "titre": "Michel Guérard",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Le chef des Prés d'Eugénie à Eugénie-les-Bains (Landes), trois étoiles depuis 1977 ; l'un des fondateurs de la nouvelle cuisine et l'inventeur de la « cuisine minceur », une grande cuisine légère sans renoncer au plaisir.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "alain-chapel",
+       "titre": "Alain Chapel",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Le chef de Mionnay, dans la Dombes (Ain), trois étoiles en 1973, élève de Fernand Point ; une cuisine du terroir d'une grande simplicité et d'une grande exigence, qui a inspiré des générations de cuisiniers. Mort à 52 ans en 1990.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "chefs-contemporains",
