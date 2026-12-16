@@ -385,5 +385,5 @@ livres:
         chapitres:
           - {id: dictionnaire, titre: "Dictionnaire illustré", fiches: []}
           - {id: tables, titre: "Températures et tables de cuisson", fiches: [tables-conversion, temperatures-a-coeur]}
-          - {id: saisons, titre: "Calendrier des saisons", fiches: []}
+          - {id: saisons, titre: "Calendrier des saisons", fiches: [calendrier-saisons]}
           - {id: bibliographie, titre: "Bibliographie", fiches: []}

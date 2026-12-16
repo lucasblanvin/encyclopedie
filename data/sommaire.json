@@ -5682,7 +5682,21 @@
     {
      "id": "saisons",
      "titre": "Calendrier des saisons",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "calendrier-saisons",
+       "titre": "Calendrier des saisons",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Ce qui est de saison au printemps, en été, en automne et en hiver : légumes, fruits, champignons, poissons et fruits de mer, fromages (d'après le calendrier Manger Bouger de Santé publique France), règles utiles (mois en « r », Mr.Goodfish) et périodes de chasse du gibier.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+       ]
+      }
+     ]
     },
     {
      "id": "bibliographie",

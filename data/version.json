@@ -1,6 +1,13 @@
 {
- "version": "5e536c5ff0",
+ "version": "5129bd76b2",
  "nouveautes": [
+  {
+   "date": "2026-12-16",
+   "titre": "Annexes : calendrier des saisons",
+   "details": [
+    "Légumes, fruits, champignons, poissons, fruits de mer, fromages et gibier, saison par saison"
+   ]
+  },
   {
    "date": "2026-12-16",
    "titre": "Annexes : tables",
@@ -965,5 +972,5 @@
    ]
   }
  ],
- "fiches": 416
+ "fiches": 417
 }

@@ -1,5 +1,9 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-16
+  titre: "Annexes : calendrier des saisons"
+  details:
+    - "Légumes, fruits, champignons, poissons, fruits de mer, fromages et gibier, saison par saison"
+- date: 2026-12-16
   titre: "Annexes : tables"
   details:
     - "Tables de conversion : mesures américaines et britanniques, Fahrenheit, thermostat, calibres des œufs"
