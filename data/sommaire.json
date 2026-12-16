@@ -5259,17 +5259,81 @@
     {
      "id": "jus-sirops",
      "titre": "Jus, sirops et limonades",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "jus-sirops-limonades",
+       "titre": "Jus, sirops et limonades",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les boissons sans alcool faites maison : presser et extraire les jus, ce que veulent dire « jus », « à base de concentré » et « nectar » sur l'étiquette, le sirop de sucre (simple et riche), les sirops parfumés (grenadine, menthe, gingembre, sureau), limonade et citronnade, hygiène et conservation.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "limonade-mcmahon",
+       "titre": "Limonade au citron et à la mélisse (JP McMahon)",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Recette fidèle du chef irlandais JP McMahon (Aniar, Galway, une étoile Michelin) : un sirop aux zestes de citron et à la mélisse, refroidi, puis du jus de citron frais ; mise en bouteille et repos d'un ou deux jours au froid.",
+       "saisons": [
+        "printemps",
+        "ete"
+       ]
+      }
+     ]
     },
     {
      "id": "mocktails",
      "titre": "Cocktails sans alcool",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cocktails-sans-alcool",
+       "titre": "Les cocktails sans alcool",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Construire une boisson sans alcool aussi travaillée qu'un cocktail : l'équilibre (sucré, acide, amer), la dilution, les bases (jus, sirops, infusions, eaux gazeuses, thé, verjus, kombucha, spiritueux sans alcool), les techniques du bar, les classiques (Shirley Temple, Virgin Mary, virgin mojito) et la place des boissons sans alcool à la carte.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "shirley-temple",
+       "titre": "Shirley Temple",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le plus célèbre des cocktails sans alcool : un trait de grenadine et de jus de citron, allongés de ginger ale dans un grand verre rempli de glace, décoré d'une rondelle de citron et d'une cerise. Recette de référence du Difford's Guide.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "virgin-mary",
+       "titre": "Virgin Mary",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le Bloody Mary sans vodka : jus de tomate assaisonné de citron, Tabasco, sauce Worcestershire, raifort, sel de céleri et poivre, « roulé » sur glace pour ne pas le faire mousser, servi avec une branche de céleri. Recette de référence du Difford's Guide.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "eaux",
      "titre": "Eaux",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "les-eaux",
+       "titre": "Les eaux",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Eau du robinet, eau minérale naturelle, eau de source, eau rendue potable par traitement, plate ou gazeuse : ce que dit la loi, comment choisir et servir l'eau au restaurant (la carafe d'eau gratuite est obligatoire), la glace, et l'eau en cuisine.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },

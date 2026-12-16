@@ -369,9 +369,9 @@ livres:
         titre: "Sans alcool"
         description: "Jus, sirops, limonades, cocktails sans alcool, eaux."
         chapitres:
-          - {id: jus-sirops, titre: "Jus, sirops et limonades", fiches: []}
-          - {id: mocktails, titre: "Cocktails sans alcool", fiches: []}
-          - {id: eaux, titre: "Eaux", fiches: []}
+          - {id: jus-sirops, titre: "Jus, sirops et limonades", fiches: [jus-sirops-limonades, limonade-mcmahon]}
+          - {id: mocktails, titre: "Cocktails sans alcool", fiches: [cocktails-sans-alcool, shirley-temple, virgin-mary]}
+          - {id: eaux, titre: "Eaux", fiches: [les-eaux]}
 
   - id: annexes
     numero: 8

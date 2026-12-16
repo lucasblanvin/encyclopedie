@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "d12fc6fd32";
+const VERSION = "4fc6a9d2ab";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -86,6 +86,7 @@ const FICHIERS = [
  "data/fiches/cocktail-mojito.json",
  "data/fiches/cocktail-negroni.json",
  "data/fiches/cocktail-old-fashioned.json",
+ "data/fiches/cocktails-sans-alcool.json",
  "data/fiches/cognac-armagnac.json",
  "data/fiches/comte.json",
  "data/fiches/confit-canard-martini.json",
@@ -185,6 +186,7 @@ const FICHIERS = [
  "data/fiches/italie.json",
  "data/fiches/japon.json",
  "data/fiches/jus-de-veau.json",
+ "data/fiches/jus-sirops-limonades.json",
  "data/fiches/kimchi-maangchi.json",
  "data/fiches/kombucha-pomme-noma.json",
  "data/fiches/lactofermenter.json",
@@ -202,6 +204,7 @@ const FICHIERS = [
  "data/fiches/les-algues.json",
  "data/fiches/les-bieres.json",
  "data/fiches/les-crustaces.json",
+ "data/fiches/les-eaux.json",
  "data/fiches/les-huitres.json",
  "data/fiches/les-piments.json",
  "data/fiches/les-poissons.json",
@@ -212,6 +215,7 @@ const FICHIERS = [
  "data/fiches/liaisons-froide-chaude.json",
  "data/fiches/liaisons-proteines.json",
  "data/fiches/liban.json",
+ "data/fiches/limonade-mcmahon.json",
  "data/fiches/liqueurs-aperitifs.json",
  "data/fiches/magret-seche.json",
  "data/fiches/manchego.json",
@@ -345,6 +349,7 @@ const FICHIERS = [
  "data/fiches/sel-nitrite.json",
  "data/fiches/sel-vinaigres-condiments.json",
  "data/fiches/service-du-vin.json",
+ "data/fiches/shirley-temple.json",
  "data/fiches/siphon-chevre-bouttier.json",
  "data/fiches/sirops-caramel.json",
  "data/fiches/sole-bonne-femme.json",
@@ -403,6 +408,7 @@ const FICHIERS = [
  "data/fiches/vins-provence-corse.json",
  "data/fiches/vins-rhone.json",
  "data/fiches/vins-sud-ouest.json",
+ "data/fiches/virgin-mary.json",
  "data/fiches/vocabulaire-professionnel.json",
  "data/recherche.json",
  "data/sommaire.json",

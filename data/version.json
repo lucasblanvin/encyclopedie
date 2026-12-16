@@ -1,6 +1,17 @@
 {
- "version": "d12fc6fd32",
+ "version": "4fc6a9d2ab",
  "nouveautes": [
+  {
+   "date": "2026-12-16",
+   "titre": "Boissons sans alcool",
+   "details": [
+    "Jus, sirops et limonades : extraction, étiquette des jus, sirops maison, limonade ou citronnade",
+    "Limonade au citron et à la mélisse, recette fidèle de JP McMahon (Aniar, Galway)",
+    "Les cocktails sans alcool : équilibre, bases, techniques, classiques",
+    "Shirley Temple et Virgin Mary (Difford's Guide)",
+    "Les eaux : bouteilles, robinet, carafe gratuite, glace, eau en cuisine"
+   ]
+  },
   {
    "date": "2026-12-16",
    "titre": "Boissons chaudes",
@@ -896,5 +907,5 @@
    ]
   }
  ],
- "fiches": 379
+ "fiches": 385
 }
