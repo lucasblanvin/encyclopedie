@@ -1,6 +1,14 @@
 {
- "version": "6309f7fe18",
+ "version": "529f9d2ecb",
  "nouveautes": [
+  {
+   "date": "2026-12-16",
+   "titre": "Les grands chefs du monde",
+   "details": [
+    "Ferran Adrià, René Redzepi, Massimo Bottura, Thomas Keller, Jiro Ono",
+    "Liens vers les recettes du manuel (Noma, Keller)"
+   ]
+  },
   {
    "date": "2026-12-16",
    "titre": "Les grands pâtissiers",
@@ -932,5 +940,5 @@
    ]
   }
  ],
- "fiches": 404
+ "fiches": 409
 }

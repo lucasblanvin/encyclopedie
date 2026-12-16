@@ -303,7 +303,7 @@ livres:
         titre: "Les chefs du monde"
         description: "Les grandes signatures hors de France."
         chapitres:
-          - {id: chefs-monde, titre: "Grands chefs du monde", fiches: []}
+          - {id: chefs-monde, titre: "Grands chefs du monde", fiches: [ferran-adria, rene-redzepi, massimo-bottura, thomas-keller, jiro-ono]}
       - id: patissiers
         icone: patisserie
         titre: "Les grands pâtissiers"

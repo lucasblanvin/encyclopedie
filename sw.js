@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "6309f7fe18";
+const VERSION = "529f9d2ecb";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -143,6 +143,7 @@ const FICHIERS = [
  "data/fiches/farces.json",
  "data/fiches/farines-cereales.json",
  "data/fiches/fattouche.json",
+ "data/fiches/ferran-adria.json",
  "data/fiches/feta.json",
  "data/fiches/ficeler-barder-larder.json",
  "data/fiches/fiche-technique-economat.json",
@@ -193,6 +194,7 @@ const FICHIERS = [
  "data/fiches/infusions-tisanes.json",
  "data/fiches/italie.json",
  "data/fiches/japon.json",
+ "data/fiches/jiro-ono.json",
  "data/fiches/joel-robuchon.json",
  "data/fiches/jus-de-veau.json",
  "data/fiches/jus-sirops-limonades.json",
@@ -233,6 +235,7 @@ const FICHIERS = [
  "data/fiches/marinades.json",
  "data/fiches/maroc.json",
  "data/fiches/masoor-dal.json",
+ "data/fiches/massimo-bottura.json",
  "data/fiches/materiel-cuisine.json",
  "data/fiches/melanges-asie.json",
  "data/fiches/melanges-france.json",
@@ -331,6 +334,7 @@ const FICHIERS = [
  "data/fiches/reblochon.json",
  "data/fiches/reception-tracabilite.json",
  "data/fiches/reglementation-hygiene.json",
+ "data/fiches/rene-redzepi.json",
  "data/fiches/rhums-gins-vodkas.json",
  "data/fiches/rillettes-esprit-nicolas.json",
  "data/fiches/risotto-champignons.json",
@@ -397,6 +401,7 @@ const FICHIERS = [
  "data/fiches/temperatures-reglementaires.json",
  "data/fiches/terrine-boudin-kohen.json",
  "data/fiches/thailande.json",
+ "data/fiches/thomas-keller.json",
  "data/fiches/tiramisu.json",
  "data/fiches/tonkatsu.json",
  "data/fiches/tortilla-de-patatas.json",

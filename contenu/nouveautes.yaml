@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-16
+  titre: "Les grands chefs du monde"
+  details:
+    - "Ferran Adrià, René Redzepi, Massimo Bottura, Thomas Keller, Jiro Ono"
+    - "Liens vers les recettes du manuel (Noma, Keller)"
+- date: 2026-12-16
   titre: "Les grands pâtissiers"
   details:
     - "Antonin Carême, Gaston Lenôtre, Pierre Hermé, Philippe Conticini, Cédric Grolet"

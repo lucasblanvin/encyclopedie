@@ -4725,7 +4725,58 @@
     {
      "id": "chefs-monde",
      "titre": "Grands chefs du monde",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "ferran-adria",
+       "titre": "Ferran Adrià",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Le chef catalan d'elBulli, à Cala Montjoi (Espagne), trois étoiles en 1997 et cinq fois meilleur restaurant du monde ; le plus grand inventeur de la cuisine de la fin du XXe siècle (espumas, sphérification, déconstruction). Il a fermé elBulli en 2011 pour créer une fondation consacrée à la créativité.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "rene-redzepi",
+       "titre": "René Redzepi",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Le chef danois cofondateur de Noma à Copenhague (2003), cinq fois meilleur restaurant du monde, trois étoiles en 2021, figure de la cuisine nordique (cueillette, fermentation, produits locaux). Il a quitté Noma en mars 2026 après des accusations de violences envers son personnel.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "massimo-bottura",
+       "titre": "Massimo Bottura",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Le chef de l'Osteria Francescana à Modène (Italie), trois étoiles et deux fois meilleur restaurant du monde (2016, 2018) ; il réinvente la tradition émilienne avec humour (« Oups ! J'ai fait tomber la tarte au citron ») et lutte contre le gaspillage alimentaire avec Food for Soul.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "thomas-keller",
+       "titre": "Thomas Keller",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Le chef américain de The French Laundry (Californie) et de Per Se (New York), seul chef né aux États-Unis à avoir eu deux restaurants trois étoiles en même temps ; un artisan de la cuisine française, perfectionniste, connu pour sa rigueur, ses menus dégustation et ses livres.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "jiro-ono",
+       "titre": "Jiro Ono",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Le maître sushi de Sukiyabashi Jiro, comptoir de dix places à Ginza (Tokyo), premier restaurant de sushis trois étoiles (2007) ; symbole de la recherche de la perfection par la répétition, héros du documentaire Jiro Dreams of Sushi. Toujours au comptoir à 100 ans.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },
