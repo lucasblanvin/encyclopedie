@@ -282,7 +282,7 @@ livres:
           - {id: vegetal, titre: "Cuisine végétale", fiches: [cuisine-vegetale, saint-jacques-eryngii-vallee, roti-legumes-algues-lhorphelin, carotte-dog-berger]}
           - {id: fusion, titre: "Cuisine fusion", fiches: [cuisine-fusion, black-cod-miso-nobu, galbi-jjim-pierre-sang]}
           - {id: street-food, titre: "Street food", fiches: [street-food, falafel-ottolenghi, panisses-antoni]}
-          - {id: traiteur, titre: "Traiteur et buffets", fiches: []}
+          - {id: traiteur, titre: "Traiteur et buffets", fiches: [traiteur-buffets, gougeres-keller]}
           - {id: sante, titre: "Santé et diététique", fiches: []}
 
   - id: les-chefs

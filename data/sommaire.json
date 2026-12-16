@@ -4527,7 +4527,28 @@
     {
      "id": "traiteur",
      "titre": "Traiteur et buffets",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "traiteur-buffets",
+       "titre": "Traiteur, cocktails et buffets",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Le métier de traiteur : les formules (cocktail apéritif, cocktail dînatoire, buffet, repas assis, plateaux), les quantités par personne, les pièces cocktail, l'organisation de la production, le transport en liaison froide ou chaude, les plats témoins, les allergènes et le service sur place.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "gougeres-keller",
+       "titre": "Gougères au gruyère (Thomas Keller)",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Recette fidèle de Thomas Keller (The French Laundry Cookbook, 1999) : une pâte à choux au gruyère, pochée en petites boules, parsemée de fromage, cuite d'abord à four très chaud puis à four moyen. Elle se congèle crue : la pièce chaude idéale pour un cocktail.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     },
     {
      "id": "sante",
