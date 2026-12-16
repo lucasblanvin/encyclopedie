@@ -283,7 +283,7 @@ livres:
           - {id: fusion, titre: "Cuisine fusion", fiches: [cuisine-fusion, black-cod-miso-nobu, galbi-jjim-pierre-sang]}
           - {id: street-food, titre: "Street food", fiches: [street-food, falafel-ottolenghi, panisses-antoni]}
           - {id: traiteur, titre: "Traiteur et buffets", fiches: [traiteur-buffets, gougeres-keller]}
-          - {id: sante, titre: "Santé et diététique", fiches: []}
+          - {id: sante, titre: "Santé et diététique", fiches: [cuisine-sante, regimes-particuliers, oeuf-mollet-habit-vert-guerard]}
 
   - id: les-chefs
     numero: 6

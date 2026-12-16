@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-16
+  titre: "Santé et diététique"
+  details:
+    - "Cuisiner léger et sain : sel, gras, sucre, cuissons douces, liaisons aux légumes"
+    - "Régimes et besoins particuliers : sans gluten, sans lactose, végétarien, halal, casher, textures modifiées"
+    - "Recette fidèle : l'œuf mollet en habit vert de Michel Guérard"
+- date: 2026-12-16
   titre: "Traiteur et buffets"
   details:
     - "Traiteur, cocktails et buffets : formules, quantités par personne, pièces cocktail, transport, plats témoins, allergènes"

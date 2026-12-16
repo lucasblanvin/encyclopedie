@@ -1,6 +1,6 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
-const VERSION = "65a139fd96";
+const VERSION = "f6dada21f0";
 const CACHE = "encyclopedie-" + VERSION;
 const FICHIERS = [
  "./",
@@ -118,6 +118,7 @@ const FICHIERS = [
  "data/fiches/cuisine-au-feu.json",
  "data/fiches/cuisine-bourgeoise.json",
  "data/fiches/cuisine-fusion.json",
+ "data/fiches/cuisine-sante.json",
  "data/fiches/cuisine-vegetale.json",
  "data/fiches/cuisiner-avec-les-alcools.json",
  "data/fiches/cuisson-pates.json",
@@ -258,6 +259,7 @@ const FICHIERS = [
  "data/fiches/nouvelle-cuisine.json",
  "data/fiches/nuoc-cham-nguyen.json",
  "data/fiches/nutrition-bases.json",
+ "data/fiches/oeuf-mollet-habit-vert-guerard.json",
  "data/fiches/oeuf.json",
  "data/fiches/oeufs-cuissons.json",
  "data/fiches/oeufs-en-meurette.json",
@@ -334,6 +336,7 @@ const FICHIERS = [
  "data/fiches/ragu-bolognese.json",
  "data/fiches/reblochon.json",
  "data/fiches/reception-tracabilite.json",
+ "data/fiches/regimes-particuliers.json",
  "data/fiches/reglementation-hygiene.json",
  "data/fiches/rene-redzepi.json",
  "data/fiches/rhums-gins-vodkas.json",

@@ -4553,7 +4553,39 @@
     {
      "id": "sante",
      "titre": "Santé et diététique",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisine-sante",
+       "titre": "Cuisiner léger et sain",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Alléger un plat sans perdre le goût : moins de sel (objectifs du PNNS et de l'OMS), moins de matières grasses et de sucres ajoutés, cuissons douces, liaisons aux légumes et bouillons parfumés à la manière de Michel Guérard, et plus de légumes, de légumineuses et de céréales complètes.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "regimes-particuliers",
+       "titre": "Régimes et besoins particuliers des convives",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Accueillir tous les convives : allergies et intolérances (sans gluten, sans lactose), végétariens et végétaliens, prescriptions religieuses (halal, casher, jeûnes), textures modifiées pour les personnes qui ont du mal à avaler (IDDSI), et comment organiser la cuisine pour éviter les erreurs.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "oeuf-mollet-habit-vert-guerard",
+       "titre": "Œuf mollet en habit vert (Michel Guérard)",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Recette fidèle de Michel Guérard (cuisine santé) : un œuf mollet posé sur un nid de haricots verts et de champignons crus, nappé d'une sauce verte liée aux légumes (poireau, courgette, cresson, estragon) et au lait demi-écrémé, sans crème ni beurre.",
+       "saisons": [
+        "printemps",
+        "ete"
+       ]
+      }
+     ]
     }
    ]
   },
