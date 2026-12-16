@@ -16,6 +16,10 @@
 <link rel="stylesheet" href="css/finitions.css">
 <link rel="stylesheet" href="css/refonte.css">
 <script>
+  // Garde les erreurs du code pour les tests automatiques (outils/tester.py).
+  window.__erreurs = [];
+  addEventListener("error", function (e) { window.__erreurs.push(String(e.message || e)); });
+  addEventListener("unhandledrejection", function (e) { window.__erreurs.push("promesse : " + String(e.reason)); });
   // Applique l'ambiance avant l'affichage, pour éviter un flash de couleurs.
   try {
     var r = (JSON.parse(localStorage.getItem("encyclopedie.v1")) || {}).reglages || {};
