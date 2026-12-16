@@ -25,7 +25,7 @@
   // ───────────── Libellés ─────────────
   const TYPES = {
     recette: "Recette", technique: "Technique", produit: "Produit", epice: "Épice", pays: "Pays",
-    chef: "Portrait de chef", region: "Région", style: "Style de cuisine", fromage: "Fromage",
+    chef: "Portrait de chef", region: "Région", histoire: "Histoire", style: "Style de cuisine", fromage: "Fromage",
     vin: "Vin", dictionnaire: "Dictionnaire", article: "Article", carnet: "Carnet",
   };
   const SAISONS = { printemps: "Printemps", ete: "Été", automne: "Automne", hiver: "Hiver", "toute-annee": "Toute l'année" };
@@ -39,6 +39,10 @@
     science: "Pourquoi ça marche", hygiene: "Hygiène", histoire: "Histoire", critique: "Points critiques",
     astuce: "Astuce de chef", bp: "Palier BP", chef: "Palier Chef", temperatures: "Températures",
     adaptations: "Adaptations", sources: "Sources", examen: "À savoir pour l'examen", retenir: "À retenir",
+    erreurs: "Erreurs fréquentes", criteres: "Critères de réussite", jury: "Questions du jury", dressage: "Dressage",
+    variantes: "Variantes", versions: "Les versions", conservation: "Conservation", accords: "Accord",
+    antigaspi: "Rien ne se perd", application: "Recettes d'application", videos: "Vidéos de référence",
+    voir: "Voir aussi", durabilite: "Pêche responsable",
   };
   const META = {
     produit: [["famille", "Famille"]],
@@ -244,6 +248,7 @@
       else if (vue === "partie") await vuePartie(id);
       else if (vue === "livre") await vueLivre(id);
       else if (vue === "fiche") await vueFiche(id);
+      else if (vue === "dico") await vueDico(id);
       else if (vue === "recherche") await vueRecherche(new URLSearchParams(qs || "").get("q") || "");
       else if (vue === "favoris") await vueFavoris();
       else if (vue === "carnet" && !ENC.routes.carnet) vueCarnet();
@@ -262,7 +267,7 @@
   // Liens entre fiches : sur grand écran (Fold déplié), ouverture à côté.
   document.addEventListener("click", (e) => {
     const a = e.target.closest("a.fl");
-    if (!a || !largeEcran.matches || !a.closest("#principal .fiche")) return;
+    if (!a || a.classList.contains("dico") || !largeEcran.matches || !a.closest("#principal .fiche")) return;
     e.preventDefault();
     ouvrirCote(a.dataset.fiche);
   });
@@ -425,6 +430,16 @@
     rendreFiche(f, principal, {});
   }
 
+  // Lien [mot](dico:cle) : ouvre la page du dictionnaire et met le terme en évidence.
+  async function vueDico(cle) {
+    const index = await json("data/dico.json");
+    const e = index[cle];
+    if (!e) throw new Error("dico");
+    await vueFiche(e[0]);
+    const li = $$("li", principal).find((x) => { const b = $("strong", x); return b && normaliser(b.textContent) === normaliser(e[1]); });
+    if (li) { li.classList.add("terme-vise"); setTimeout(() => li.scrollIntoView({ block: "center" }), 50); }
+  }
+
   function rendreFiche(f, el, opts) {
     const fav = S.favoris.includes(f.id);
     const r = f.recette;
@@ -442,7 +457,7 @@
           <h3>${esc(s.titre)}</h3>${md(s.md)}</section>`).join("");
     const onglets = r ? [["ingredients", "Ingrédients"], ["etapes", "Étapes"], ["savoir", "Savoir"], ["ft", "Fiche tech."]] : [];
     const coul = ILLU.couleur(f.partie ? f.partie.numero : 0);
-    const planche = f.partie ? `Pl. ${ILLU.romain(folio(f.id) || 1)} — ${esc(f.titre)}` : "";
+    const planche = f.partie ? `Pl. ${ILLU.romain(f.numero || folio(f.id) || 1)} — ${esc(f.titre)}` : "";
 
     el.innerHTML = `
       <article class="fiche fiche-${f.type}" style="--c:${coul}" data-onglet="${r ? S.reglages.ongletDefaut || "ingredients" : "savoir"}">
@@ -477,7 +492,7 @@
           <label class="btn mp-ajout"><input type="file" accept="image/*" id="mp-fichier" hidden multiple><svg viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M9 6l1.5-2h3L15 6"/></svg>Ajouter une photo</label></section>`}
         ${opts.cote ? "" : `<section class="notes"><h3>Mes notes</h3>
           <textarea placeholder="Tes remarques sur cette fiche : « chez moi, 2 min de plus »…">${esc(S.notes[f.id] || "")}</textarea></section>`}
-        <p class="folio" aria-hidden="true">— ${folio(f.id)} —</p>
+        <p class="folio" aria-hidden="true">— ${f.numero || folio(f.id)} —</p>
         ${r && !opts.cote ? `<button class="fab" data-act="cuisine"><svg viewBox="0 0 24 24"><path d="M7 3v8M5 3v4a2 2 0 004 0V3M7 11v10M16 3c-2 2-2 7 0 9v9"/></svg><span>Mode cuisine</span></button>` : ""}
       </article>`;
 

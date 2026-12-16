@@ -54,7 +54,8 @@
        "resume": "L'organisation hiérarchique de la cuisine créée par Escoffier ; chef, second, chefs de partie (saucier, rôtisseur, poissonnier, entremétier, garde-manger, pâtissier), tournant, commis, communard, plongeurs ; la brigade d'aujourd'hui.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 39
       },
       {
        "id": "annonces-service",
@@ -64,7 +65,8 @@
        "resume": "Le déroulement d'un service, les bons, les annonces (« ça marche », « envoyez »), la communication avec la salle, le coup de feu, la fin de service.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 12
       }
      ]
     },
@@ -80,7 +82,8 @@
        "resume": "Le lexique des gestes et des termes de cuisine, de A à Z, avec un renvoi vers la fiche qui les explique.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 431
       }
      ]
     },
@@ -96,7 +99,8 @@
        "resume": "Les deux épreuves professionnelles (EP1 écrit, EP2 pratique de 5 heures), ce que fait le candidat, ce que note le jury, et les conditions de réussite.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 127
       },
       {
        "id": "preparer-epreuve-pratique",
@@ -106,7 +110,8 @@
        "resume": "L'ordonnancement en 20 minutes, la mise en place, gérer ses 4 h 20, le dressage, le compte-rendu ; la méthode et la check-list du jour J.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 315
       }
      ]
     }
@@ -136,7 +141,8 @@
        "resume": "Analyser les dangers, repérer les points critiques, les surveiller et le prouver ; le cœur de l'hygiène en cuisine.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 176
       },
       {
        "id": "dangers-alimentaires",
@@ -146,7 +152,8 @@
        "resume": "Bactéries, virus, parasites, moisissures ; ce qui les fait se multiplier, les principales intoxications et comment les éviter.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 104
       }
      ]
     },
@@ -162,7 +169,8 @@
        "resume": "Faire avancer les produits du sale vers le propre, sans jamais revenir en arrière ; séparer dans l'espace ou dans le temps.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 224
       },
       {
        "id": "nettoyage-desinfection",
@@ -172,7 +180,8 @@
        "resume": "Nettoyer enlève la saleté, désinfecter tue les microbes ; le cercle de Sinner, les étapes, les produits et le plan de nettoyage.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 246
       }
      ]
     },
@@ -188,7 +197,8 @@
        "resume": "Lavage des mains, tenue professionnelle, état de santé, comportement au poste ; le cuisinier est la première source de contamination.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 180
       }
      ]
     },
@@ -204,7 +214,8 @@
        "resume": "Le tableau à connaître par cœur ; températures de stockage, de maintien, de refroidissement et de remise en température.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 395
       },
       {
        "id": "liaisons-froide-chaude",
@@ -214,7 +225,8 @@
        "resume": "Préparer à l'avance sans danger ; refroidir en moins de 2 heures, réchauffer en moins d'1 heure, maintenir à 63 °C.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 216
       },
       {
        "id": "congelation-decongelation",
@@ -224,7 +236,8 @@
        "resume": "Le froid négatif arrête les microbes sans les tuer ; congeler vite, stocker à −18 °C, décongeler au froid, ne jamais recongeler.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 74
       },
       {
        "id": "procedes-conservation",
@@ -234,7 +247,8 @@
        "resume": "Froid, chaleur, retrait de l'eau, sel, sucre, acidité, fumée, absence d'air ; comment chaque procédé agit sur les microbes.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 317
       }
      ]
     },
@@ -250,7 +264,8 @@
        "resume": "Contrôler chaque livraison, refuser ce qui n'est pas conforme, garder la trace de l'origine des produits ; retrait, rappel et plats témoins.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 326
       },
       {
        "id": "dates-etiquetage",
@@ -260,7 +275,8 @@
        "resume": "À consommer jusqu'au, à consommer de préférence avant ; étiqueter ses préparations, gérer les produits ouverts et le premier entré, premier sorti.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 106
       }
      ]
     },
@@ -276,7 +292,8 @@
        "resume": "La liste européenne, les sources cachées, l'obligation d'informer par écrit, éviter les contaminations croisées et réagir en cas de malaise.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 321
       }
      ]
     },
@@ -292,7 +309,8 @@
        "resume": "Le paquet hygiène, l'arrêté de 2009, la formation obligatoire de 14 heures, la déclaration, les contrôles et Alim'confiance.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 328
       }
      ]
     }
@@ -322,7 +340,8 @@
        "resume": "Coupures, brûlures, chutes, dos, électricité, gaz, feu, produits chimiques ; prévenir, se protéger et réagir.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 362
       }
      ]
     },
@@ -362,7 +381,8 @@
        "resume": "Gros matériel (cuisson, froid, préparation, laverie), batterie de cuisine et matériaux, petit matériel ; choisir, utiliser, entretenir en sécurité.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 229
       },
       {
        "id": "affuter-couteaux",
@@ -372,7 +392,9 @@
        "resume": "Les couteaux de la mallette, la différence entre affûter et aiguiser (fusil, pierre), l'angle, l'entretien, le rangement et la sécurité.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 5,
+       "difficulte": 2
       }
      ]
     },
@@ -388,7 +410,8 @@
        "resume": "Installer son poste, la mise en place, les principes d'organisation (marche en avant, ergonomie, propreté), gérer son temps, gérer ses déchets, travailler en équipe.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 255
       },
       {
        "id": "fiche-technique-economat",
@@ -398,7 +421,8 @@
        "resume": "Lire et remplir une fiche technique, passer une commande au magasin, calculer un coût matière et une portion.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 138
       }
      ]
     },
@@ -414,7 +438,8 @@
        "resume": "Les constituants des aliments (eau, protéines, glucides, lipides, vitamines, minéraux) et ce qu'ils deviennent en cuisine ; coagulation, gélatinisation, Maillard, caramélisation, émulsion, foisonnement, gélification.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 361
       }
      ]
     }
@@ -444,7 +469,8 @@
        "resume": "Coût matière, coefficient multiplicateur, prix de vente HT et TTC, taux de TVA en restauration, ratios, stocks et inventaire, calculs pas à pas.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 80
       }
      ]
     },
@@ -495,7 +521,8 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 203
       }
      ]
     },
@@ -511,7 +538,8 @@
        "resume": "Variétés à chair ferme et farineuses, primeurs, labels, choisir et conserver, solanine ; renvoi vers les cuissons.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 298
       }
      ]
     },
@@ -527,7 +555,8 @@
        "resume": "Oignons jaunes, rouges, blancs, grelots ; échalotes ; ail (rose de Lautrec, violet de Cadours), ail des ours, ciboulette, cébette ; choisir, conserver, cuire.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 10
       }
      ]
     },
@@ -543,7 +572,8 @@
        "resume": "Salades, épinards, blettes, oseille, cresson, poireau, asperge, artichaut, fenouil, céleri branche, endive ; choisir, saisons, préparer, cuire.",
        "saisons": [
         "printemps"
-       ]
+       ],
+       "numero": 201
       }
      ]
     },
@@ -560,7 +590,8 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 59
       }
      ]
     },
@@ -576,7 +607,8 @@
        "resume": "Tomates, courgettes, aubergines, poivrons, piments doux, concombres, courges et potirons, maïs, avocat ; saisons, choix, préparations et plats.",
        "saisons": [
         "ete"
-       ]
+       ],
+       "numero": 202
       }
      ]
     },
@@ -602,7 +634,8 @@
        "resume": "Algues brunes (kombu, wakamé, haricot de mer), rouges (nori, dulse) et vertes (laitue de mer), et la salicorne, plante de bord de mer. Où les trouver en France, comment les préparer, et les précautions de l'Anses (iode, cadmium).",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 205
       }
      ]
     }
@@ -638,7 +671,8 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 149
       }
      ]
     },
@@ -659,7 +693,8 @@
        "resume": "Fraises, framboises, myrtilles, groseilles, cassis ; cerises, abricots, pêches, prunes ; ananas, mangue, fruit de la passion, banane, kiwi, litchi ; saisons, choix, usages.",
        "saisons": [
         "ete"
-       ]
+       ],
+       "numero": 150
       }
      ]
     },
@@ -681,7 +716,8 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 151
       }
      ]
     }
@@ -711,7 +747,8 @@
        "resume": "Champignons de culture (Paris, pleurotes, shiitakés) et sauvages (cèpes, girolles, morilles, trompettes) ; choisir, nettoyer, cuire, truffes ; sécurité.",
        "saisons": [
         "automne"
-       ]
+       ],
+       "numero": 53
       }
      ]
     },
@@ -739,7 +776,8 @@
         "printemps",
         "ete",
         "automne"
-       ]
+       ],
+       "numero": 292
       },
       {
        "id": "fleurs-comestibles",
@@ -751,7 +789,8 @@
         "printemps",
         "ete",
         "automne"
-       ]
+       ],
+       "numero": 140
       }
      ]
     }
@@ -781,7 +820,8 @@
        "resume": "Les types de farine de blé (T45 à T150), gluten, farines sans gluten, fécules et amidons, semoules ; riz et céréales ; choisir et conserver.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 133
       }
      ]
     },
@@ -813,7 +853,8 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 204
       }
      ]
     }
@@ -843,7 +884,8 @@
        "resume": "Classer les poissons (ronds, plats, mer, eau douce, maigres, gras), juger la fraîcheur, acheter, conserver, grammages, saisons, risque anisakis et congélation.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 211
       }
      ]
     },
@@ -898,7 +940,9 @@
        "resume": "Connaître les crustacés du marché : homard, langouste, langoustine, crevettes (grise, bouquet, tropicales), tourteau, araignée, étrille, écrevisses. Reconnaître chaque espèce, ses saisons et ses origines, juger la fraîcheur, les tailles minimales de pêche, les grammages et rendements, la conservation et l'allergène.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 207,
+       "difficulte": 1
       }
      ]
     },
@@ -915,7 +959,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 209,
+       "difficulte": 1
       },
       {
        "id": "moules-saint-jacques-coquillages",
@@ -926,7 +972,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 241,
+       "difficulte": 1
       }
      ]
     },
@@ -971,7 +1019,8 @@
        "resume": "Bœuf, veau, agneau, porc ; les catégories et les morceaux selon la cuisson, la qualité, la maturation, l'étiquetage et l'affichage obligatoire de l'origine en restaurant.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 410
       }
      ]
     },
@@ -1002,7 +1051,8 @@
        "resume": "Abats blancs et rouges ; préparer ris de veau, rognons, foie, cœur, langue, tête de veau ; dégorger, blanchir, parer ; règles d'hygiène.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 1
       }
      ]
     }
@@ -1032,7 +1082,8 @@
        "resume": "Poulet, poularde, chapon, coquelet, pintade, canard, pigeon, dinde, oie, caille ; modes d'élevage, Label Rouge, bio, AOP Bresse ; choisir, conserver, hygiène.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 212
       }
      ]
     },
@@ -1054,7 +1105,8 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 197
       }
      ]
     },
@@ -1089,7 +1141,8 @@
        "resume": "Lire le marquage, choisir le calibre, juger la fraîcheur, conserver et maîtriser la coagulation.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 250
       }
      ]
     },
@@ -1105,7 +1158,8 @@
        "resume": "Laits (cru, pasteurisé, UHT ; entier, demi-écrémé, écrémé), crèmes (crue, fraîche, liquide, épaisse, légère, UHT), produits fermentés ; teneurs réglementaires, usages, conservation.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 194
       }
      ]
     },
@@ -1121,7 +1175,8 @@
        "resume": "Beurre (doux, demi-sel, salé, AOP), beurre clarifié et de tourage ; huiles (olive, tournesol, colza, arachide, noix…) et leurs usages ; graisses animales ; points de fumée.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 25
       }
      ]
     },
@@ -1156,7 +1211,8 @@
        "resume": "Fabrication du fromage, les familles (pâtes fraîches, molles à croûte fleurie et lavée, persillées, pressées non cuites et cuites, fromages de chèvre, fondus), grands AOP, plateau, service et conservation.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 148
       }
      ]
     },
@@ -1172,7 +1228,8 @@
        "resume": "Le fromage à pâte molle et croûte fleurie le plus célèbre de France. Seul le « camembert de Normandie » est une AOP : lait cru de vaches en partie normandes, moulage à la louche. À ne pas confondre avec le camembert « fabriqué en Normandie ». Fabrication, choisir, conserver, cuisiner.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 43
       },
       {
        "id": "brie-de-meaux",
@@ -1182,7 +1239,8 @@
        "resume": "Le grand brie : pâte molle à croûte fleurie au lait cru de vache, moulé à la pelle à brie dans des moules de 36 à 37 cm, affiné au moins 4 semaines. Avec son cousin le brie de Melun. Fabrication, choisir, découper, conserver, cuisiner.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 38
       }
      ]
     },
@@ -1199,7 +1257,8 @@
        "saisons": [
         "ete",
         "automne"
-       ]
+       ],
+       "numero": 243
       },
       {
        "id": "epoisses",
@@ -1210,7 +1269,8 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 125
       }
      ]
     },
@@ -1226,7 +1286,8 @@
        "resume": "Le fromage de la tartiflette : pâte pressée non cuite au lait cru et entier de vaches abondance, montbéliarde et tarine, croûte lavée safranée sous une fine mousse blanche, affinage de 15 jours minimum. Fermier (pastille verte) ou laitier (pastille rouge). Fabrication, choisir, conserver, cuisiner.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 325
       },
       {
        "id": "saint-nectaire",
@@ -1236,7 +1297,8 @@
        "resume": "Le fromage des volcans d'Auvergne : pâte pressée non cuite au lait de vache, croûte fleurie à moisissures rases, affinage de 28 jours minimum (21 jours pour le petit). Fermier (plaque verte ovale) ou laitier (plaque carrée). Fabrication, choisir, conserver, cuisiner.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 343
       },
       {
        "id": "ossau-iraty",
@@ -1246,7 +1308,8 @@
        "resume": "La tomme de brebis du Pays basque et du Béarn : pâte pressée non cuite au lait de brebis manech tête noire, manech tête rousse ou basco-béarnaise, affinée 80 jours (petit format) ou 120 jours (grand format) minimum. Fabrication, choisir, conserver, cuisiner.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 256
       }
      ]
     },
@@ -1262,7 +1325,8 @@
        "resume": "Le grand fromage du massif du Jura : pâte pressée cuite au lait cru de vaches montbéliardes ou simmentales, meules de 32 à 45 kg, affinage de 4 mois minimum et souvent bien plus. Fabrication, affinage, choisir, conserver, cuisiner, accords.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 72
       },
       {
        "id": "beaufort",
@@ -1272,7 +1336,8 @@
        "resume": "Le grand fromage de garde savoyard : pâte pressée cuite au lait cru et entier de vaches tarines et abondances, meules de 20 à 70 kg au talon concave, affinage de 5 mois minimum. Beaufort, beaufort d'été et beaufort chalet d'alpage. Fabrication, choisir, conserver, cuisiner.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 23
       }
      ]
     },
@@ -1288,7 +1353,8 @@
        "resume": "Le premier fromage reconnu en appellation d'origine (1925) : pâte persillée au lait cru et entier de brebis lacaunes, ensemencée de Penicillium roqueforti, affinée au moins 90 jours dans les caves du Combalou à Roquefort-sur-Soulzon. Fabrication, caves, choisir, conserver, cuisiner, accords.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 335
       }
      ]
     },
@@ -1306,7 +1372,8 @@
         "printemps",
         "ete",
         "automne"
-       ]
+       ],
+       "numero": 91
       }
      ]
     },
@@ -1327,7 +1394,8 @@
        "resume": "Le roi des fromages italiens : pâte dure cuite à lente maturation, au lait de vache cru partiellement écrémé par affleurement, avec seulement du lait, du sel et de la présure de veau ; affinage de 12 mois minimum, idéal vers 24 mois. Fabrication, âges, choisir, cuisiner, et la différence avec le « parmesan ».",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 270
       },
       {
        "id": "pecorino-romano",
@@ -1337,7 +1405,8 @@
        "resume": "Le fromage de brebis de la cuisine romaine : pâte dure cuite au lait de brebis entier et frais, salée et piquante, affinée au moins 5 mois (table) ou 8 mois (à râper), produite surtout en Sardaigne, mais aussi dans le Latium et la province de Grosseto. Le fromage de la carbonara, de l'amatriciana et du cacio e pepe.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 283
       },
       {
        "id": "gorgonzola",
@@ -1347,7 +1416,8 @@
        "resume": "Le grand bleu italien, de Piémont et de Lombardie : pâte persillée au lait de vache entier pasteurisé, en deux types, dolce (crémeux, 50 à 150 jours) et piccante (ferme et corsé, 80 à 270 jours). Fabrication, choisir, conserver, cuisiner.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 167
       },
       {
        "id": "mozzarella-di-bufala",
@@ -1357,7 +1427,8 @@
        "resume": "La seule mozzarella AOP : fromage frais à pâte filée au lait de bufflonne entier et frais, de Campanie et de zones voisines (Latium, Pouilles, Molise). À ne pas confondre avec la « mozzarella di latte di bufala ». Fabrication, choisir, conserver, cuisiner.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 242
       }
      ]
     },
@@ -1373,7 +1444,8 @@
        "resume": "Le grand fromage de brebis espagnol, de la Manche : pâte pressée au lait de brebis de race manchega, cru ou pasteurisé, affinage de 30 jours (petits formats) à 60 jours minimum et 2 ans maximum. Fresco, semicurado, curado. Fabrication, choisir, servir.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 222
       }
      ]
     },
@@ -1389,7 +1461,8 @@
        "resume": "Le grand fromage de la Suisse romande : pâte pressée cuite au lait cru, meules de 25 à 40 kg, affinage de 5 mois minimum sur des planches d'épicéa, jusqu'à 18 mois. Et le gruyère français, IGP, avec ses trous. Fabrication, âges, choisir, cuisiner.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 172
       }
      ]
     },
@@ -1405,7 +1478,8 @@
        "resume": "Le grand bleu anglais : lait de vache pasteurisé de trois comtés (Derbyshire, Leicestershire, Nottinghamshire), pâte non pressée en cylindre, croûte naturelle, veines bleues rayonnant du centre, affiné environ 9 à 12 semaines. Blue, white, mature et vintage. Fabrication, choisir, servir.",
        "saisons": [
         "hiver"
-       ]
+       ],
+       "numero": 378
       }
      ]
     },
@@ -1426,7 +1500,8 @@
        "resume": "Le fromage blanc en saumure de la Grèce : lait de brebis, ou de brebis et de chèvre (30 % de chèvre au plus), des régions délimitées de Grèce continentale et de Lesbos, affiné au moins 2 mois. Ce qu'est la vraie feta, fabrication, choisir, cuisiner.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 136
       }
      ]
     },
@@ -1461,7 +1536,8 @@
        "resume": "Persil, cerfeuil, ciboulette, estragon (fines herbes), basilic, coriandre, menthe, aneth ; thym, laurier, romarin, sauge, sarriette, origan ; quand les ajouter, conserver.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 178
       }
      ]
     },
@@ -1477,7 +1553,8 @@
        "resume": "Poivres, muscade, clou de girofle, cannelle, vanille, paprika, piment d'Espelette, cumin, curcuma, gingembre, safran, quatre-épices ; utiliser, torréfier, conserver.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 124
       }
      ]
     },
@@ -1494,7 +1571,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "zaferan (persan)"
+       "nom_origine": "zaferan (persan)",
+       "numero": 340
       },
       {
        "id": "sumac-fenugrec-nigelle",
@@ -1505,7 +1583,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "summāq (arabe) ; faenum graecum (latin, « foin grec ») ; nigellus (latin, « noirâtre »)"
+       "nom_origine": "summāq (arabe) ; faenum graecum (latin, « foin grec ») ; nigellus (latin, « noirâtre »)",
+       "numero": 381
       }
      ]
     },
@@ -1522,7 +1601,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "pippali (sanskrit, le poivre long)"
+       "nom_origine": "pippali (sanskrit, le poivre long)",
+       "numero": 297
       },
       {
        "id": "cannelle",
@@ -1533,7 +1613,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "canna (latin, le roseau, pour la forme du bâton roulé)"
+       "nom_origine": "canna (latin, le roseau, pour la forme du bâton roulé)",
+       "numero": 44
       },
       {
        "id": "cardamome",
@@ -1544,7 +1625,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "kardamomon (grec)"
+       "nom_origine": "kardamomon (grec)",
+       "numero": 46
       },
       {
        "id": "girofle-muscade",
@@ -1555,7 +1637,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "clavus (latin, le clou) ; muscatus (latin, musqué)"
+       "nom_origine": "clavus (latin, le clou) ; muscatus (latin, musqué)",
+       "numero": 164
       },
       {
        "id": "badiane-gingembre-curcuma",
@@ -1566,7 +1649,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "badian (persan, le fenouil) ; zingiber (latin) ; kurkum (arabe)"
+       "nom_origine": "badian (persan, le fenouil) ; zingiber (latin) ; kurkum (arabe)",
+       "numero": 17
       }
      ]
     },
@@ -1583,7 +1667,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "kuminon (grec) ; koriannon (grec) ; foeniculum (latin)"
+       "nom_origine": "kuminon (grec) ; koriannon (grec) ; foeniculum (latin)",
+       "numero": 169
       },
       {
        "id": "genievre-moutarde-graines",
@@ -1594,7 +1679,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "juniperus (latin) ; mustum ardens (latin, « moût brûlant », origine de « moutarde »)"
+       "nom_origine": "juniperus (latin) ; mustum ardens (latin, « moût brûlant », origine de « moutarde »)",
+       "numero": 162
       }
      ]
     },
@@ -1611,7 +1697,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "malaguetta (portugais, pour la maniguette)"
+       "nom_origine": "malaguetta (portugais, pour la maniguette)",
+       "numero": 123
       }
      ]
     },
@@ -1628,7 +1715,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "vainilla (espagnol, « petite gaine »)"
+       "nom_origine": "vainilla (espagnol, « petite gaine »)",
+       "numero": 408
       },
       {
        "id": "piment-jamaique-roucou",
@@ -1639,7 +1727,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "pimienta (espagnol) ; urucu (tupi, pour le roucou)"
+       "nom_origine": "pimienta (espagnol) ; urucu (tupi, pour le roucou)",
+       "numero": 290
       }
      ]
     },
@@ -1657,7 +1746,8 @@
         "ete",
         "automne"
        ],
-       "nom_origine": "pigmentum (latin, la couleur) ; chilli (nahuatl)"
+       "nom_origine": "pigmentum (latin, la couleur) ; chilli (nahuatl)",
+       "numero": 210
       },
       {
        "id": "piment-espelette",
@@ -1669,7 +1759,8 @@
         "ete",
         "automne"
        ],
-       "nom_origine": "Ezpeletako biperra (basque)"
+       "nom_origine": "Ezpeletako biperra (basque)",
+       "numero": 289
       },
       {
        "id": "paprikas-pimenton",
@@ -1680,7 +1771,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "paprika (hongrois, du serbe papar, le poivre) ; pimentón (espagnol)"
+       "nom_origine": "paprika (hongrois, du serbe papar, le poivre) ; pimentón (espagnol)",
+       "numero": 265
       }
      ]
     },
@@ -1696,7 +1788,8 @@
        "resume": "Les mélanges de la cuisine française : quatre-épices de la charcuterie, épices à pain d'épices, herbes de Provence (Label Rouge : romarin, origan, sarriette, thym), bouquet garni, fines herbes, mignonnette. Compositions et usages.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 231
       },
       {
        "id": "melanges-asie",
@@ -1706,7 +1799,8 @@
        "resume": "Les grands mélanges d'Inde et d'Asie de l'Est : garam masala, curry en poudre (une invention britannique), curry de Madras, panch phoron, chaat masala, cinq-épices chinois, shichimi togarashi japonais, pâtes de curry thaïes. Compositions types et usages.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 230
       },
       {
        "id": "garam-masala-jaffrey",
@@ -1716,7 +1810,9 @@
        "resume": "Le mélange d'épices « chaudes » du nord de l'Inde : cardamome, cannelle, cumin noir, girofle, poivre noir et muscade, moulus ensemble. Recette fidèle de Madhur Jaffrey, Madhur Jaffrey's Indian Cooking (1983).",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 157,
+       "difficulte": 1
       },
       {
        "id": "melanges-orient-maghreb",
@@ -1726,7 +1822,8 @@
        "resume": "Ras el hanout, za'atar, baharat, dukkah, hawaij, harissa, sumac et zhug : les mélanges du Maghreb, du Levant, d'Égypte et du Yémen. Compositions types, usages, et une recette classique de za'atar.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 232
       }
      ]
     }
@@ -1756,7 +1853,8 @@
        "resume": "Sels (fin, gros, fleur de sel, sel de Guérande, nitrité), vinaigres (vin, xérès, cidre, balsamique, alcool), moutardes, sauces et condiments courants ; usages et dosage.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 364
       }
      ]
     },
@@ -1772,7 +1870,8 @@
        "resume": "Sucre semoule, glace, cassonade, vergeoise, muscovado, sucre inverti, glucose, miel, sirops d'érable et d'agave ; rôles en cuisine et en pâtisserie, conservation.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 380
       }
      ]
     },
@@ -1808,7 +1907,8 @@
        "resume": "Les 6 gammes (frais, conserves, surgelés, 4e et 5e gammes, déshydratés), les PAI et PCEA, les aides culinaires (fonds déshydratés), avantages et limites, utilisation au CAP.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 318
       }
      ]
     }
@@ -1838,7 +1938,9 @@
        "resume": "Brunoise, macédoine, mirepoix, julienne, jardinière, paysanne, matignon et les taillages des pommes de terre ; dimensions, gestes et usages.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 386,
+       "difficulte": 2
       }
      ]
     },
@@ -1854,7 +1956,9 @@
        "resume": "Ciseler un oignon ou une échalote, hacher persil et ail, émincer, faire une chiffonnade ; les gestes de tous les jours.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 61,
+       "difficulte": 1
       }
      ]
     },
@@ -1870,7 +1974,9 @@
        "resume": "Laver, éplucher, monder et concasser une tomate, peler à vif et lever les suprêmes, canneler, historier, lever à la cuillère, citronner.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 316,
+       "difficulte": 2
       }
      ]
     },
@@ -1886,7 +1992,9 @@
        "resume": "Donner aux légumes une forme régulière à facettes ; pommes cocotte, château, anglaise, fondantes, légumes glacés.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 403,
+       "difficulte": 3
       }
      ]
     }
@@ -1916,7 +2024,9 @@
        "resume": "Ébarber, écailler, vider, étêter, laver, parer ; habiller un poisson rond et un poisson plat ; peler une sole ; détailler en darnes, tronçons, pavés.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 175,
+       "difficulte": 2
       }
      ]
     },
@@ -1932,7 +2042,9 @@
        "resume": "Fileter un poisson rond (2 filets) et un poisson plat (4 filets), dépouiller, parer, tailler pavés et goujonnettes ; utiliser les arêtes.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 214,
+       "difficulte": 3
       }
      ]
     },
@@ -1948,7 +2060,9 @@
        "resume": "Choisir des coquillages vivants, étiquette sanitaire, ouvrir les huîtres, gratter et ébarber les moules, ouvrir et nettoyer les Saint-Jacques, dégorger les palourdes, moules marinière.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 313,
+       "difficulte": 2
       }
      ]
     },
@@ -1964,7 +2078,9 @@
        "resume": "Homard, langouste, langoustines, crevettes, tourteau, écrevisses ; choisir, cuire au court-bouillon, décortiquer, châtrer, découper un homard à cru ; le homard à l'américaine d'Escoffier.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 314,
+       "difficulte": 2
       }
      ]
     },
@@ -1980,7 +2096,9 @@
        "resume": "Nettoyer seiche, calamar (encornet) et poulpe, récupérer l'encre, attendrir le poulpe ; cuissons très courtes ou très longues.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 312,
+       "difficulte": 2
       }
      ]
     }
@@ -2010,7 +2128,9 @@
        "resume": "Parer et dénerver un filet, habiller et manchonner un carré, détailler tournedos, escalopes, noisettes, médaillons, morceaux de ragoût ; grammages.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 266,
+       "difficulte": 2
       }
      ]
     },
@@ -2026,7 +2146,9 @@
        "resume": "Ficeler un rôti au nœud de boucher, barder de lard, larder et piquer une pièce ; pourquoi et quand.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 137,
+       "difficulte": 2
       }
      ]
     },
@@ -2042,7 +2164,9 @@
        "resume": "Flamber, vider, brider ; découper une volaille à cru en 4 ou en 8, lever les suprêmes, préparer en crapaudine ; découper une volaille cuite.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 174,
+       "difficulte": 3
       }
      ]
     },
@@ -2058,7 +2182,9 @@
        "resume": "Désosser une épaule d'agneau, raccourcir et parer un gigot, désosser une cuisse de volaille pour la farcir (ballottine) ; outils et gestes.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 108,
+       "difficulte": 3
       }
      ]
     },
@@ -2093,7 +2219,8 @@
        "resume": "Ce que la chaleur fait aux aliments, les trois familles de cuisson (avec brunissement, sans brunissement, combinées), températures à cœur, repos et appoints de cuisson.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 237
       }
      ]
     },
@@ -2109,7 +2236,9 @@
        "resume": "Cuire dans un liquide frémissant (départ à froid ou à chaud), à la vapeur, en papillote ; viandes, volailles, poissons, œufs, légumes, fruits.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 293,
+       "difficulte": 1
       },
       {
        "id": "cuire-poissons",
@@ -2119,7 +2248,9 @@
        "resume": "Choisir la cuisson selon le poisson ; meunière, pochés (court-bouillon, court mouillement), grillés, rôtis, vapeur, frits, au bleu ; la cuisson nacrée et ses températures.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 92,
+       "difficulte": 2
       }
      ]
     },
@@ -2135,7 +2266,9 @@
        "resume": "Cuire vivement à la poêle ou au sautoir dans peu de matière grasse ; sauter des pièces (tournedos, escalopes), déglacer, sauter des légumes ; le sauté de volaille.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 359,
+       "difficulte": 2
       },
       {
        "id": "poeler",
@@ -2145,7 +2278,9 @@
        "resume": "La cuisson classique à couvert, au four, sur matignon et au beurre ; volailles et viandes blanches tendres, fond de poêlage, cuisson en cocotte.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 294,
+       "difficulte": 2
       }
      ]
     },
@@ -2161,7 +2296,9 @@
        "resume": "Cuire au four ou à la broche, à chaleur sèche, en arrosant ; préparer, saisir, conduire la cuisson, laisser reposer, faire le jus.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 337,
+       "difficulte": 2
       },
       {
        "id": "griller",
@@ -2171,7 +2308,9 @@
        "resume": "Cuire par contact avec une grille ou une plancha très chaude ; quadriller, appoints, griller viandes, poissons, légumes, charcuteries.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 171,
+       "difficulte": 1
       }
      ]
     },
@@ -2187,7 +2326,9 @@
        "resume": "Cuire longuement à couvert, au four, avec peu de liquide ; braiser à brun (grosses pièces de viande), à blanc (légumes, abats), à court mouillement (poissons).",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 36,
+       "difficulte": 2
       },
       {
        "id": "ragouts",
@@ -2197,7 +2338,9 @@
        "resume": "Cuire en morceaux dans une sauce ; ragoûts à brun (navarin, bourguignon, sauté de veau), à blanc (blanquette, fricassée, irish stew) ; singer, mouiller, garnir.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 323,
+       "difficulte": 2
       }
      ]
     },
@@ -2213,7 +2356,9 @@
        "resume": "Cuire en bain d'huile chaude ; températures, enrobages (fariner, paner, pâte à frire), frites en deux bains, entretien du bain, sécurité.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 147,
+       "difficulte": 2
       }
      ]
     },
@@ -2231,7 +2376,9 @@
         "printemps",
         "ete",
         "automne"
-       ]
+       ],
+       "numero": 93,
+       "difficulte": 3
       },
       {
        "id": "praires-feu-cadre",
@@ -2243,7 +2390,9 @@
         "automne",
         "hiver",
         "printemps"
-       ]
+       ],
+       "numero": 311,
+       "difficulte": 2
       },
       {
        "id": "laitue-grillee-pierre",
@@ -2254,7 +2403,9 @@
        "saisons": [
         "printemps",
         "ete"
-       ]
+       ],
+       "numero": 195,
+       "difficulte": 2
       }
      ]
     },
@@ -2270,7 +2421,9 @@
        "resume": "Cuire à température précise et basse, au four ou au bain-marie, en sac sous vide ou non ; principes, repères de température, hygiène stricte.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 375,
+       "difficulte": 2
       }
      ]
     },
@@ -2286,7 +2439,9 @@
        "resume": "Œufs coque, mollets, durs, pochés, cocotte, au plat, brouillés, omelettes plates et roulées ; temps, gestes et températures.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 252,
+       "difficulte": 1
       }
      ]
     },
@@ -2302,7 +2457,9 @@
        "resume": "Les cuissons propres aux légumes ; garder les légumes verts bien verts, glacer carottes et petits oignons, étuver, cuire à blanc les artichauts et champignons.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 101,
+       "difficulte": 1
       }
      ]
     },
@@ -2318,7 +2475,9 @@
        "resume": "Riz créole, pilaf, risotto, riz au lait ; semoule de couscous, boulgour, quinoa ; quantités, liquides et temps.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 100,
+       "difficulte": 1
       },
       {
        "id": "cuisson-pates",
@@ -2328,7 +2487,9 @@
        "resume": "Les pâtes sèches et fraîches, la règle 1-10-100, al dente, lier à la sauce avec l'eau de cuisson, garder au chaud.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 99,
+       "difficulte": 1
       },
       {
        "id": "pommes-de-terre-cuissons",
@@ -2338,7 +2499,9 @@
        "resume": "Choisir la variété, puis à l'anglaise, vapeur, purée, duchesse, dauphine, sautées, rissolées, château, fondantes, frites, gratin dauphinois, Anna, boulangère.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 299,
+       "difficulte": 2
       }
      ]
     }
@@ -2368,7 +2531,9 @@
        "resume": "Le fond clair et gélatineux qui mouille les blanquettes, veloutés et sauces blanches. Recette fidèle d'Escoffier, avec la version CAP en 3 à 4 heures.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 141,
+       "difficulte": 2
       },
       {
        "id": "fond-blanc-volaille",
@@ -2378,7 +2543,9 @@
        "resume": "Le fond de base le plus utilisé au CAP, à partir de carcasses de volaille ; rapide, clair, pour les veloutés, les riz et les volailles pochées.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 142,
+       "difficulte": 1
       },
       {
        "id": "fond-brun-veau",
@@ -2388,7 +2555,9 @@
        "resume": "Os pincés au four, garniture colorée, tomate, longue cuisson ; la base des sauces brunes, des jus et des braisés.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 143,
+       "difficulte": 2
       },
       {
        "id": "fumet-poisson",
@@ -2398,7 +2567,9 @@
        "resume": "Arêtes de poissons blancs, oignon, persil, vin blanc et citron, 20 minutes de cuisson. Recette fidèle d'Escoffier, avec la méthode CAP (arêtes suées).",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 153,
+       "difficulte": 1
       },
       {
        "id": "court-bouillon-nage",
@@ -2408,7 +2579,9 @@
        "resume": "Les liquides aromatiques pour pocher poissons et crustacés ; les trois court-bouillons d'Escoffier, le court-bouillon blanc au lait et la nage.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 78,
+       "difficulte": 1
       },
       {
        "id": "bouillon-legumes",
@@ -2418,7 +2591,9 @@
        "resume": "Le fond végétal de base, en 45 minutes ; pour les risottos, potages, cuissons de légumes et toutes les adaptations végétariennes.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 35,
+       "difficulte": 1
       }
      ]
     },
@@ -2434,7 +2609,9 @@
        "resume": "Réduire un fond jusqu'à la glace de viande, de volaille ou de poisson ; la demi-glace d'Escoffier et celle d'aujourd'hui.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 165,
+       "difficulte": 2
       },
       {
        "id": "jus-de-veau",
@@ -2444,7 +2621,9 @@
        "resume": "Parures de veau rissolées, déglacées, mouillées au fond brun et réduites ; le jus court et brillant de la cuisine d'aujourd'hui, et le jus lié d'Escoffier.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 189,
+       "difficulte": 2
       }
      ]
     },
@@ -2460,7 +2639,9 @@
        "resume": "Beurre et farine à poids égal, cuits plus ou moins ; les trois roux, les proportions par litre, la règle du chaud sur froid.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 339,
+       "difficulte": 1
       },
       {
        "id": "liaisons-amidon",
@@ -2470,7 +2651,9 @@
        "resume": "Beurre manié, fécule, maïzena, crème de riz, arrow-root, purée de légumes ; comment et quand les utiliser, quelles quantités.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 215,
+       "difficulte": 1
       },
       {
        "id": "liaisons-proteines",
@@ -2480,7 +2663,9 @@
        "resume": "Lier une sauce aux jaunes d'œufs et à la crème, au sang, au corail ; tempérer, ne pas bouillir, les températures à respecter.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 217,
+       "difficulte": 2
       },
       {
        "id": "monter-au-beurre-reduire",
@@ -2490,7 +2675,9 @@
        "resume": "Lier par réduction, monter une sauce au beurre froid, lier à la crème ; les gestes des sauces modernes et du beurre blanc.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 239,
+       "difficulte": 2
       }
      ]
     },
@@ -2506,7 +2693,9 @@
        "resume": "Lait lié au roux blanc ; la sauce mère blanche. Recette fidèle d'Escoffier, la version CAP en 15 minutes, et les sauces Mornay, Soubise, crème.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 348,
+       "difficulte": 1
       },
       {
        "id": "sauce-veloutee",
@@ -2516,7 +2705,9 @@
        "resume": "Fond blanc lié au roux blond ; la sauce mère des volailles et des veaux. Recette fidèle d'Escoffier, et les sauces allemande, suprême, poulette.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 352,
+       "difficulte": 2
       },
       {
        "id": "sauces-brunes",
@@ -2526,7 +2717,9 @@
        "resume": "L'espagnole d'Escoffier, la demi-glace, et les sauces brunes classiques (bordelaise, chasseur, Robert, piquante, madère, poivrade, diable, lyonnaise) ; la méthode moderne au fond réduit.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 354,
+       "difficulte": 2
       },
       {
        "id": "sauce-tomate",
@@ -2536,7 +2729,9 @@
        "resume": "La sauce tomate classique d'Escoffier, liée à la farine et cuite au four, et la version d'aujourd'hui sans farine ; la tomate concassée et le coulis.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 351,
+       "difficulte": 1
       },
       {
        "id": "sauces-poisson",
@@ -2546,7 +2741,9 @@
        "resume": "Velouté de poisson, sauce vin blanc, Bercy, normande, Dugléré ; la réduction de cuisson des poissons pochés montée au beurre.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 355,
+       "difficulte": 2
       }
      ]
     },
@@ -2562,7 +2759,9 @@
        "resume": "Sauce émulsionnée chaude au beurre, montée sur des jaunes cuits en sabayon. Recette fidèle d'Escoffier et version CAP.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 349,
+       "difficulte": 2
       },
       {
        "id": "sauce-bearnaise",
@@ -2572,7 +2771,9 @@
        "resume": "Réduction d'échalote, d'estragon et de vinaigre, jaunes en sabayon, beurre ; la sœur de la hollandaise. Recette fidèle d'Escoffier, version CAP, sauces Choron, Foyot, paloise.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 347,
+       "difficulte": 2
       },
       {
        "id": "beurre-blanc",
@@ -2582,7 +2783,9 @@
        "resume": "Réduction d'échalotes grises, de vinaigre et de vin blanc, montée au beurre froid ; la sauce nantaise de Clémence Lefeuvre, et le beurre nantais à la crème.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 24,
+       "difficulte": 2
       },
       {
        "id": "sauce-mayonnaise",
@@ -2592,7 +2795,9 @@
        "resume": "L'émulsion froide de jaunes et d'huile ; recette fidèle d'Escoffier, version CAP à un jaune, et les sauces rémoulade, tartare, cocktail, aïoli, verte.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 350,
+       "difficulte": 1
       }
      ]
     },
@@ -2608,7 +2813,9 @@
        "resume": "Beurre maître d'hôtel, Bercy, d'escargot, colbert ; beurre clarifié, noisette, noir ; recettes d'Escoffier et usages.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 26,
+       "difficulte": 1
       }
      ]
     },
@@ -2624,7 +2831,9 @@
        "resume": "Vinaigrette (3 d'huile pour 1 de vinaigre), ravigote et gribiche d'Escoffier, vinaigrettes modernes, sauces au fromage blanc et au yaourt.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 412,
+       "difficulte": 1
       }
      ]
     },
@@ -2640,7 +2849,9 @@
        "resume": "La sauce de la nouvelle cuisine, créée par Michel Guérard en 1976 : tomate fraîche, huile d'olive, jus de citron et herbes fraîches, infusées une à deux heures ou tiédies doucement, sans liaison ni beurre. Dans l'esprit de Michel Guérard.",
        "saisons": [
         "ete"
-       ]
+       ],
+       "numero": 353,
+       "difficulte": 1
       }
      ]
     },
@@ -2656,7 +2867,9 @@
        "resume": "La sauce nationale de la viande en Argentine, version Mallmann : une saumure chaude au sel et au piment, refroidie, puis persil, origan, thym, romarin, laurier, beaucoup d'ail, vinaigre de vin rouge et huile d'olive. Meilleure après quelques jours. Recette fidèle de Francis Mallmann, Seven Fires.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 56,
+       "difficulte": 1
       },
       {
        "id": "romesco-andres",
@@ -2666,7 +2879,9 @@
        "resume": "La grande sauce catalane, née à Tarragone : poivron, tomates, ail et oignon rôtis, piments ñora, amandes et pain dorés à l'huile, vinaigre de xérès, pimentón et huile d'olive, mixés en une sauce épaisse. Recette fidèle de José Andrés.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 334,
+       "difficulte": 2
       },
       {
        "id": "nuoc-cham-nguyen",
@@ -2676,7 +2891,9 @@
        "resume": "La sauce de table vietnamienne : jus de citron vert, sucre et eau tiède, puis sauce de poisson ajoutée petit à petit jusqu'à l'équilibre acide, sucré, salé, et enfin piment et ail. Recette fidèle d'Andrea Nguyen, Into the Vietnamese Kitchen.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 248,
+       "difficulte": 1
       },
       {
        "id": "toum-abood",
@@ -2686,7 +2903,9 @@
        "resume": "La sauce à l'ail libanaise, une émulsion sans œuf : de l'ail mixé avec le sel, puis l'huile ajoutée goutte à goutte jusqu'à une crème épaisse, et enfin le citron et l'eau glacée. Recette fidèle de Maureen Abood.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 402,
+       "difficulte": 2
       },
       {
        "id": "chermoula-msouli",
@@ -2696,7 +2915,9 @@
        "resume": "La marinade maîtresse de la cuisine marocaine, version Hassan M'Souli : oignon, ail, persil, coriandre, cumin, paprika, piment, gingembre, safran, laurier, citron confit, jus de citron et huile d'olive, reposés 30 minutes. Recette fidèle de Hassan M'Souli.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 55,
+       "difficulte": 1
       }
      ]
     },
@@ -2731,7 +2952,9 @@
        "resume": "Farce fine (mousseline) de volaille ou de poisson, farce à gratin, chair à saucisse, farce à légumes, duxelles ; proportions, émulsion au froid, test de pochage, hygiène.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 132,
+       "difficulte": 2
       }
      ]
     },
@@ -2747,7 +2970,9 @@
        "resume": "Lait ou crème et œufs cuits au bain-marie ; crème renversée au caramel, petits pots, crème brûlée, flan pâtissier, quiche et flans salés.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 15,
+       "difficulte": 1
       },
       {
        "id": "marinades",
@@ -2757,7 +2982,9 @@
        "resume": "Marinade crue, cuite, instantanée ; ce qu'elles font vraiment, durées, saumures et salages ; hygiène au froid.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 225,
+       "difficulte": 1
       }
      ]
     },
@@ -2778,7 +3005,9 @@
        "resume": "La pâte aux œufs (farine 00 ou semoule, œufs entiers ou jaunes), le pétrissage, le repos, le laminage, les formes (tagliatelle, lasagnes, raviolis), et les trois familles de gnocchis : de pommes de terre, à la parisienne, à la romaine.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 281,
+       "difficulte": 2
       },
       {
        "id": "tagliatelle-vigano",
@@ -2788,7 +3017,9 @@
        "resume": "Tagliatelle maison très riches (270 g de jaunes pour 400 g de farine 00), sautées au beurre et à la ciboulette, dressées sur un disque de sauce tomate avec une brunoise de fenouil caramélisée au miel et déglacée au balsamique blanc. Recette fidèle de Marco Vigano (Piero TT), Gault&Millau.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 384,
+       "difficulte": 3
       },
       {
        "id": "tagliatelles-gambas-durand",
@@ -2798,7 +3029,9 @@
        "resume": "Tagliatelles fraîches aux jaunes d'œufs, liées d'un jus de crustacés concentré au cognac fait avec les têtes et carapaces, et gambas poêlées au beurre, ail et persil. Recette fidèle d'Irwin Durand (restaurant Irwin), Gault&Millau.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 385,
+       "difficulte": 2
       },
       {
        "id": "gnocchis-keller",
@@ -2808,7 +3041,9 @@
        "resume": "Gnocchis à l'italienne : pommes de terre cuites au four sur un lit de sel, passées chaudes au presse-purée, liées de très peu de farine et de jaunes d'œufs, sans pétrir, façonnés à la planchette et pochés jusqu'à ce qu'ils remontent. Recette fidèle de Thomas Keller (The French Laundry, Per Se).",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 166,
+       "difficulte": 2
       }
      ]
     },
@@ -2843,7 +3078,9 @@
        "resume": "La pâte de base des tartes et quiches. Recettes fidèles d'Escoffier (pâte à foncer ordinaire et fine), sablage ou crémage, fraiser, foncer, cuire à blanc.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 274,
+       "difficulte": 1
       },
       {
        "id": "pate-sucree-sablee",
@@ -2853,7 +3090,9 @@
        "resume": "Les pâtes sucrées des tartes et petits gâteaux ; crémage et sablage, proportions repères, pâte sablée bretonne, foncer et cuire.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 280,
+       "difficulte": 2
       },
       {
        "id": "pate-feuilletee",
@@ -2863,7 +3102,9 @@
        "resume": "Détrempe, beurrage, six tours simples ; recette fidèle d'Escoffier, tours simples et doubles, feuilletage inversé et rapide, cuisson, utilisations.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 278,
+       "difficulte": 3
       },
       {
        "id": "pate-a-choux",
@@ -2873,7 +3114,9 @@
        "resume": "Panade desséchée et œufs ; recette fidèle d'Escoffier et version CAP, coucher à la poche, cuire sans ouvrir le four ; choux, éclairs, gougères, pommes dauphine.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 272,
+       "difficulte": 2
       },
       {
        "id": "savarin-baba",
@@ -2883,7 +3126,9 @@
        "resume": "La pâte levée molle des savarins et babas ; recettes fidèles d'Escoffier, cuisson, sirop d'imbibage, finition.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 360,
+       "difficulte": 2
       },
       {
        "id": "pate-crepes-frire",
@@ -2893,7 +3138,9 @@
        "resume": "Les pâtes liquides ; crêpes sucrées et galettes de sarrasin, gaufres, pâte à frire et à beignets, beignets soufflés d'Escoffier, tempura.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 275,
+       "difficulte": 1
       }
      ]
     },
@@ -2909,7 +3156,9 @@
        "resume": "Œufs et sucre montés au ruban au bain-marie, farine, beurre fondu ; recette fidèle d'Escoffier et version CAP 4 œufs ; cuisson, imbibage, utilisations.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 163,
+       "difficulte": 2
       },
       {
        "id": "biscuits",
@@ -2919,7 +3168,9 @@
        "resume": "Les biscuits à œufs séparés ; recettes d'Escoffier, version CAP, coucher à la poche, biscuit roulé pour bûches, charlottes.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 28,
+       "difficulte": 2
       }
      ]
     },
@@ -2935,7 +3186,9 @@
        "resume": "La crème de base de la pâtisserie ; proportions repères, cuisson, refroidissement rapide, crèmes diplomate, mousseline, chiboust, frangipane d'Escoffier.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 88,
+       "difficulte": 2
       },
       {
        "id": "creme-anglaise",
@@ -2945,7 +3198,9 @@
        "resume": "Lait, jaunes et sucre cuits à la nappe sans bouillir ; recette fidèle d'Escoffier, températures, rattraper, utilisations (îles flottantes, bavarois, glaces, crème au beurre).",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 83,
+       "difficulte": 2
       },
       {
        "id": "creme-chantilly",
@@ -2955,7 +3210,9 @@
        "resume": "Foisonner une crème ; matière grasse, froid, sucre, stabilisation ; Chantilly d'Escoffier, crème fouettée, usages et erreurs.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 86,
+       "difficulte": 1
       },
       {
        "id": "creme-amande-frangipane",
@@ -2965,7 +3222,9 @@
        "resume": "La crème d'amande à parts égales, la frangipane (avec crème pâtissière), utilisations ; galette des rois, tarte bourdaloue, amandines.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 82,
+       "difficulte": 1
       },
       {
        "id": "creme-au-beurre",
@@ -2975,7 +3234,9 @@
        "resume": "Trois méthodes (à l'anglaise selon Escoffier, à la pâte à bombe, à la meringue italienne), aromatisation, utilisations, rattraper une crème qui tranche.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 84,
+       "difficulte": 2
       }
      ]
     },
@@ -2991,7 +3252,9 @@
        "resume": "Monter les blancs, les trois meringues d'Escoffier et leurs usages ; proportions, cuisson du sucre pour l'italienne, séchage au four.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 233,
+       "difficulte": 2
       }
      ]
     },
@@ -3007,7 +3270,9 @@
        "resume": "Les sirops (imbibage, pochage), les stades de cuisson du sucre du nappé au caramel, faire un caramel à sec ou à l'eau, caramel beurre salé, sécurité.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 368,
+       "difficulte": 2
       }
      ]
     },
@@ -3042,7 +3307,9 @@
        "resume": "Les chocolats et leurs pourcentages, fondre sans brûler, ganaches (tarte, enrobage, montée), glaçage, tempérage (principe et courbes repères).",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 156,
+       "difficulte": 2
       }
      ]
     },
@@ -3063,7 +3330,9 @@
        "resume": "Une ganache au gingembre frais, au beurre et à une pointe de piment d'Espelette, façonnée à la cuillère parisienne et roulée dans le cacao amer. 30 truffes. Recette fidèle de Fanny Rey (L'Auberge de Saint-Rémy-de-Provence), Guide Michelin, complétée là où la source se tait.",
        "saisons": [
         "hiver"
-       ]
+       ],
+       "numero": 406,
+       "difficulte": 1
       }
      ]
     },
@@ -3127,7 +3396,9 @@
        "resume": "La différence entre crème glacée et sorbet, le rôle du sucre, de la matière grasse et des matières sèches, la base anglaise cuite à 82-85 °C, le refroidissement rapide, la maturation au froid, le turbinage, le stockage à -18 °C et les règles d'hygiène.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 128,
+       "difficulte": 2
       }
      ]
     },
@@ -3143,7 +3414,9 @@
        "resume": "Gousses de vanille grillées puis infusées une nuit dans le lait et la crème, crème anglaise cuite à 85 °C, refroidie, turbinée. Une crème glacée riche (autant de crème que de lait) et peu sucrée. Recette fidèle d'Antoine Gaudin (restaurant Obbo), Gault&Millau.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 87,
+       "difficulte": 2
       }
      ]
     },
@@ -3159,7 +3432,9 @@
        "resume": "Chocolat noir, sucre et eau portés doucement à ébullition puis cuits 2 minutes, mixés, refroidis sur glace, turbinés et pris 3 heures au congélateur ; sans œufs ni crème, servi avec quelques cristaux de sel. Recette fidèle de Pierre Hermé.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 372,
+       "difficulte": 1
       },
       {
        "id": "sorbet-citron-vert-basilic-herme",
@@ -3169,7 +3444,9 @@
        "resume": "Un sirop cuit avec une pomme et un zeste d'orange, infusé au basilic 8 à 12 heures, passé, mêlé à 200 g de jus de citron vert, puis turbiné. La pomme apporte de la tenue sans stabilisant. Recette fidèle de Pierre Hermé, Secrets gourmands.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 373,
+       "difficulte": 1
       }
      ]
     },
@@ -3209,7 +3486,9 @@
        "resume": "Utiliser la gélatine et l'agar-agar ; bavarois à la crème anglaise et aux fruits, mousses au chocolat et aux fruits, charlottes ; montage en cercle.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 22,
+       "difficulte": 2
       }
      ]
     },
@@ -3245,7 +3524,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 389,
+       "difficulte": 1
       },
       {
        "id": "tarte-citron-meringuee",
@@ -3256,7 +3537,9 @@
        "saisons": [
         "hiver",
         "printemps"
-       ]
+       ],
+       "numero": 390,
+       "difficulte": 2
       }
      ]
     },
@@ -3272,7 +3555,9 @@
        "resume": "Pâte à choux couchée en bâtons, crème pâtissière parfumée, glaçage au fondant. Recette classique.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 122,
+       "difficulte": 2
       },
       {
        "id": "paris-brest",
@@ -3282,7 +3567,9 @@
        "resume": "Couronne de pâte à choux aux amandes effilées, garnie de crème mousseline pralinée. Dans l'esprit du gâteau de Louis Durand (1910).",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 267,
+       "difficulte": 3
       },
       {
        "id": "paris-brest-conticini",
@@ -3292,7 +3579,9 @@
        "resume": "Recette fidèle de Philippe Conticini, publiée par sa maison : une couronne de huit choux recouverts de craquelin, garnie de crème au praliné et d'un cœur de praliné coulant congelé. La version qui a inspiré tous les Paris-Brest modernes.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 268,
+       "difficulte": 4
       }
      ]
     },
@@ -3309,7 +3598,9 @@
        "saisons": [
         "printemps",
         "ete"
-       ]
+       ],
+       "numero": 139,
+       "difficulte": 3
       }
      ]
     },
@@ -3349,7 +3640,9 @@
        "resume": "Les préparations de fruits de base ; coulis cru et cuit, compote, marmelade, compotée, fruits pochés au sirop ou au vin, nappage.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 77,
+       "difficulte": 1
       },
       {
        "id": "creme-caramel",
@@ -3359,7 +3652,9 @@
        "resume": "Crème vanille aux œufs entiers et aux jaunes, cuite au bain-marie dans des moules chemisés de caramel, démoulée froide. Recette fidèle d'Escoffier.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 85,
+       "difficulte": 1
       },
       {
        "id": "iles-flottantes",
@@ -3369,7 +3664,9 @@
        "resume": "Meringue pochée dans le lait vanillé, puis crème anglaise faite avec ce lait, caramel. D'après Escoffier.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 182,
+       "difficulte": 2
       }
      ]
     },
@@ -3404,7 +3701,9 @@
        "resume": "Créer un levain naturel en 4 jours avec de la farine de seigle puis de blé et de l'eau, en doublant la quantité à chaque rafraîchi ; reconnaître un levain actif ; l'entretenir, le garder au froid, le réveiller. Méthode du manuel d'après les proportions publiées d'Éric Kayser.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 129,
+       "difficulte": 2
       }
      ]
     },
@@ -3420,7 +3719,9 @@
        "resume": "Autolyse farine-eau d'1 heure, puis levain naturel, un peu de levure et sel ; pâte à 23-24 °C, pointage 1 heure, division en 3, détente 30 minutes, façonnage, apprêt 2 heures sur couche, cuisson 22 à 23 minutes à 250 °C avec buée. Recette fidèle d'Éric Kayser.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 19,
+       "difficulte": 3
       },
       {
        "id": "pain-campagne-kayser",
@@ -3430,7 +3731,9 @@
        "resume": "Farine blanche et 10 % de seigle, levain naturel et un peu de levure, pâte à 23-24 °C ; pétrissage, pointage 2 heures avec un rabat, façonnage en bâtard, apprêt 1 h 30 en banneton, cuisson 30 minutes au moins à 230 °C. Recette fidèle d'Éric Kayser.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 260,
+       "difficulte": 3
       },
       {
        "id": "tourte-de-meule-kayser",
@@ -3440,7 +3743,9 @@
        "resume": "Farine T80 meule et T65, beaucoup de levain liquide et 1 g de levure, pétrissage à la main 20 à 30 minutes, pointage 3 heures, apprêt 2 à 3 heures en banneton, quatre coups de lame en carré, cuisson 15 à 20 minutes à 250 °C puis 25 à 30 minutes à 230 °C. Recette fidèle d'Éric Kayser.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 404,
+       "difficulte": 3
       },
       {
        "id": "pain-de-seigle-kayser",
@@ -3450,7 +3755,9 @@
        "resume": "70 % de farine de seigle T130 et 30 % de T65, levain liquide et un peu de levure, pétrissage court, pointage 1 heure, division en pâtons de 300 g, grignage en épi, apprêt 1 heure, cuisson 30 minutes à 230 °C avec buée. Le pain des fruits de mer. Recette fidèle d'Éric Kayser.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 262,
+       "difficulte": 2
       }
      ]
     },
@@ -3471,7 +3778,9 @@
        "resume": "Pain de mie à la japonaise, enrichi de lait en poudre, de sucre, de beurre et de crème pour une mie très moelleuse ; pétrissage 10 minutes, pointage 1 heure, quatre boules dans deux moules, apprêt 1 h 30 à 2 heures, dorure à l'œuf, cuisson 25 minutes à 230 °C. Recette fidèle d'Éric Kayser.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 261,
+       "difficulte": 2
       }
      ]
     }
@@ -3501,7 +3810,9 @@
        "resume": "Pâte levée feuilletée à la T65 avec un peu de levain, beurre de tourage enfermé puis trois tours simples, triangles roulés serrés, deux dorures, pousse 2 heures, cuisson 15 minutes à 170 °C. Environ 20 croissants. Recette fidèle d'Éric Kayser.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 89,
+       "difficulte": 3
       },
       {
        "id": "pain-au-chocolat-grolet",
@@ -3511,7 +3822,9 @@
        "resume": "Détrempe à la T45 avec œuf, sucre et miel, pointage 1 heure à 24-25 °C, un tour double puis un tour simple, abaisse à 3,5 mm, rectangles de 20 × 7 cm roulés autour de trois barres de chocolat, pousse 1 h 30 à 26 °C, dorure jaunes-crème, cuisson 15 minutes à 175 °C. Recette fidèle de Cédric Grolet.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 259,
+       "difficulte": 3
       }
      ]
     },
@@ -3527,7 +3840,9 @@
        "resume": "La pâte levée riche en beurre et en œufs ; recette fidèle d'Escoffier (avec levain), méthode directe d'aujourd'hui, pousse, façonnage, cuisson.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 273,
+       "difficulte": 3
       }
      ]
     }
@@ -3557,7 +3872,9 @@
        "resume": "Ce qu'est le sel nitrité (sel et 0,6 % de nitrite de sodium), à quoi servent nitrites et nitrates en charcuterie (bactéries, botulisme, couleur, goût), les doses maximales (150 mg/kg en Europe, 120 mg/kg en France), les risques pour la santé selon l'Anses et les règles d'usage en cuisine.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 363,
+       "difficulte": 2
       }
      ]
     },
@@ -3575,7 +3892,9 @@
         "automne",
         "hiver",
         "toute-annee"
-       ]
+       ],
+       "numero": 221,
+       "difficulte": 1
       }
      ]
     },
@@ -3591,7 +3910,9 @@
        "resume": "Épaule et poitrine de porc, poitrine fumée et foie de porc hachés grossièrement, assaisonnés de genièvre, cinq-épices, thym, vin blanc, cognac et pistaches ; moulés en terrine et cuits 1 h au bain-marie à 160 °C jusqu'à 65-70 °C à cœur ; deux jours de repos. Recette fidèle de Raymond Blanc.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 277,
+       "difficulte": 2
       },
       {
        "id": "pate-grand-mere-verot",
@@ -3601,7 +3922,9 @@
        "resume": "Poitrine de porc, foies de volaille et pain taillés en dés de 7 mm ; pain infusé dans la crème avec persil et échalote ; farce assaisonnée, liée aux œufs, travaillée vivement, moulée et cuite 1 h 30 à 160 °C départ four froid ; repos d'une nuit. Recette fidèle de Gilles et Nicolas Vérot.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 279,
+       "difficulte": 2
       },
       {
        "id": "rillettes-esprit-nicolas",
@@ -3611,7 +3934,9 @@
        "resume": "Poitrine et pointe de porc taillées en gros cubes, rissolées puis cuites très lentement à couvert dans un peu de saindoux (20 % au plus) jusqu'à se défaire en filaments ; effilochées, assaisonnées, mises en pots sous une couche de graisse. Dans l'esprit d'Arnaud Nicolas (MOF charcutier) ; quantités du manuel.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 331,
+       "difficulte": 2
       },
       {
        "id": "terrine-boudin-kohen",
@@ -3622,7 +3947,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 396,
+       "difficulte": 2
       }
      ]
     },
@@ -3640,7 +3967,9 @@
         "automne",
         "hiver",
         "toute-annee"
-       ]
+       ],
+       "numero": 276,
+       "difficulte": 4
       }
      ]
     },
@@ -3657,7 +3986,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 356,
+       "difficulte": 4
       }
      ]
     },
@@ -3675,7 +4006,9 @@
         "automne",
         "hiver",
         "toute-annee"
-       ]
+       ],
+       "numero": 73,
+       "difficulte": 2
       }
      ]
     },
@@ -3691,7 +4024,9 @@
        "resume": "Les deux fumages (à froid sous 30 °C, qui parfume sans cuire ; à chaud au-dessus de 60 °C, qui cuit en parfumant), le salage préalable, le choix du bois, le matériel, les produits adaptés et les règles d'hygiène, dont la congélation des poissons fumés à froid.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 152,
+       "difficulte": 3
       },
       {
        "id": "truite-fumee-meder",
@@ -3701,7 +4036,9 @@
        "resume": "Truite ouverte en deux, salée 8 heures au froid avec gros sel gris, sucre, poivre, bicarbonate et zeste de citron, rincée, désarêtée, puis fumée à froid environ 1 heure à la fumée de coquilles de noix, sans cuire. Recette fidèle de Romain Meder.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 407,
+       "difficulte": 2
       }
      ]
     }
@@ -3760,7 +4097,9 @@
        "resume": "Le principe de la fermentation lactique (sel, absence d'air, bactéries lactiques, acidification sous pH 4), la règle des 2 % de sel du Noma, les deux méthodes (au sel sec, en saumure), les températures et durées, les signes d'une bonne fermentation et les règles d'hygiène.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 193,
+       "difficulte": 2
       }
      ]
     },
@@ -3778,7 +4117,9 @@
         "automne",
         "hiver",
         "toute-annee"
-       ]
+       ],
+       "numero": 191,
+       "difficulte": 2
       },
       {
        "id": "myrtilles-lactofermentees-noma",
@@ -3788,7 +4129,9 @@
        "resume": "Myrtilles mélangées à 2 % de leur poids en sel non iodé, fermentées au chaud (4 à 5 jours à 28 °C) sous vide ou en bocal sous un poids, jusqu'à ce qu'elles soient légèrement aigres mais encore sucrées ; fruits et jus séparés et gardés au froid. Recette fidèle de René Redzepi et David Zilber (Noma).",
        "saisons": [
         "ete"
-       ]
+       ],
+       "numero": 244,
+       "difficulte": 1
       }
      ]
     },
@@ -3804,7 +4147,9 @@
        "resume": "Ce qu'est le koji (céréale cuite sur laquelle pousse le champignon Aspergillus oryzae), à quoi il sert (miso, sauce soja, saké, mirin, shio koji, garum), les conditions de culture (environ 30 °C, 70 à 75 % d'humidité, 2 à 3 jours), le koji d'orge perlée du Noma et les règles de sécurité.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 198,
+       "difficulte": 4
       }
      ]
     },
@@ -3821,7 +4166,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 411,
+       "difficulte": 3
       }
      ]
     },
@@ -3838,7 +4185,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 192,
+       "difficulte": 2
       }
      ]
     },
@@ -3878,7 +4227,9 @@
        "resume": "Origine, mode d'emploi, températures de prise et de fusion, dosages et pièges de la gélatine, de l'agar-agar et de la pectine ; le tableau des dosages de gélatine par usage, de l'espuma au jambon persillé ; comment remplacer l'un par l'autre.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 161,
+       "difficulte": 2
       }
      ]
     },
@@ -3894,7 +4245,9 @@
        "resume": "Le principe du siphon (gaz N2O sous pression), l'invention de l'espuma par Ferran Adrià en 1994, les bases (crème, gélatine, blancs, purée), le remplissage, les cartouches, l'usage chaud ou froid, les erreurs à éviter et les règles d'hygiène.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 199,
+       "difficulte": 2
       },
       {
        "id": "siphon-chevre-bouttier",
@@ -3904,7 +4257,9 @@
        "resume": "Une assiette de chef en quatre éléments : crème crue fermière au fond, tartare d'algues (laitue de mer et dulse) au citron, au vinaigre de riz et au mirin, petits pois à l'anglaise mondés, et un siphon de chèvre frais, crème et blancs, posé dessus. Recette fidèle de Maxime Bouttier (Géosmine, Paris), Gault&Millau.",
        "saisons": [
         "printemps"
-       ]
+       ],
+       "numero": 367,
+       "difficulte": 2
       }
      ]
     },
@@ -3925,7 +4280,9 @@
        "resume": "Une relecture des petits pois à la française par une cheffe deux étoiles : spaghetti à la farine de petits pois séchés, petits pois frais blanchis 1 minute, écume chaude de jambon ibérique et poudre de jambon séché. Recette fidèle de Stéphanie Le Quellec (La Scène, Paris), Guide Michelin, complétée là où la source se tait.",
        "saisons": [
         "printemps"
-       ]
+       ],
+       "numero": 285,
+       "difficulte": 3
       }
      ]
     },
@@ -3941,7 +4298,8 @@
        "resume": "Ce qu'est la cuisine fusion, ses origines (les cuisines de métissage nées des migrations, puis la fusion des années 1980 en Californie), ses grands noms (Nobu Matsuhisa, Roy Choi, Pierre Sang Boyer…), et comment associer deux cuisines sans faire n'importe quoi.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 95
       },
       {
        "id": "black-cod-miso-nobu",
@@ -3951,7 +4309,9 @@
        "resume": "Le plat le plus célèbre de Nobu : des filets de morue noire (sablefish), riche et fondante, marinés 2 à 3 jours dans un miso blanc sucré au saké et au mirin, puis caramélisés sous le gril et finis au four. Recette fidèle de Nobu Matsuhisa, Nobu : The Cookbook (2001).",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 30,
+       "difficulte": 2
       },
       {
        "id": "galbi-jjim-pierre-sang",
@@ -3962,7 +4322,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 154,
+       "difficulte": 3
       }
      ]
     }
@@ -3992,7 +4354,8 @@
        "resume": "Végétarien, végétalien, flexitarien : ce que chaque client mange et ne mange pas ; les ingrédients animaux cachés ; les protéines végétales et leur association ; donner du goût, du corps et de la liaison sans produit animal ; repères nutritionnels de l'Anses ; et la place du végétal dans la grande cuisine.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 97
       }
      ]
     },
@@ -4013,7 +4376,9 @@
        "resume": "De fausses Saint-Jacques taillées dans le pied de gros champignons eryngii, marquées à la poêle-gril puis laquées au four d'une sauce teriyaki, sur une purée noire au charbon végétal et à l'huile d'argan, avec une sauce vierge au fenouil. Plat végétalien. Recette fidèle de Claire Vallée (ONA, Arès, une étoile Michelin en 2021).",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 341,
+       "difficulte": 2
       },
       {
        "id": "roti-legumes-algues-lhorphelin",
@@ -4023,7 +4388,9 @@
        "resume": "Des légumes de printemps blanchis (poireaux, ail nouveau, ciboulette, artichauts, céleri, radis noir) roulés dans une feuille de nori comme un maki, puis dans des feuilles de chou et d'épinards, rôtis au four et servis sur une sauce de topinambours au nori. Plat végétalien. Recette fidèle d'Alexandre L'Horphelin (Skáli, Rives-en-Seine), Gault&Millau.",
        "saisons": [
         "printemps"
-       ]
+       ],
+       "numero": 336,
+       "difficulte": 2
       },
       {
        "id": "carotte-dog-berger",
@@ -4035,7 +4402,9 @@
         "printemps",
         "ete",
         "automne"
-       ]
+       ],
+       "numero": 47,
+       "difficulte": 2
       }
      ]
     }
@@ -4065,7 +4434,8 @@
        "resume": "Nutriments, énergie, groupes d'aliments, repères du PNNS, construire un menu équilibré et cuisiner sans détruire les nutriments.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 249
       }
      ]
     },
@@ -4086,7 +4456,8 @@
        "resume": "Accueillir tous les convives : allergies et intolérances (sans gluten, sans lactose), végétariens et végétaliens, prescriptions religieuses (halal, casher, jeûnes), textures modifiées pour les personnes qui ont du mal à avaler (IDDSI), et comment organiser la cuisine pour éviter les erreurs.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 327
       }
      ]
     },
@@ -4102,7 +4473,8 @@
        "resume": "Alléger un plat sans perdre le goût : moins de sel (objectifs du PNNS et de l'OMS), moins de matières grasses et de sucres ajoutés, cuissons douces, liaisons aux légumes et bouillons parfumés à la manière de Michel Guérard, et plus de légumes, de légumineuses et de céréales complètes.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 96
       },
       {
        "id": "oeuf-mollet-habit-vert-guerard",
@@ -4113,7 +4485,9 @@
        "saisons": [
         "printemps",
         "ete"
-       ]
+       ],
+       "numero": 251,
+       "difficulte": 2
       }
      ]
     }
@@ -4143,7 +4517,8 @@
        "resume": "Le métier de traiteur : les formules (cocktail apéritif, cocktail dînatoire, buffet, repas assis, plateaux), les quantités par personne, les pièces cocktail, l'organisation de la production, le transport en liaison froide ou chaude, les plats témoins, les allergènes et le service sur place.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 405
       }
      ]
     },
@@ -4159,7 +4534,9 @@
        "resume": "Recette fidèle de Thomas Keller (The French Laundry Cookbook, 1999) : une pâte à choux au gruyère, pochée en petites boules, parsemée de fromage, cuite d'abord à four très chaud puis à four moyen. Elle se congèle crue : la pièce chaude idéale pour un cocktail.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 168,
+       "difficulte": 2
       }
      ]
     },
@@ -4194,7 +4571,8 @@
        "resume": "Réduire le gaspillage en cuisine (achats, stocks, parures, restes), obligations des restaurants (gourmet bag, tri des biodéchets), gestes durables (énergie, eau, saisonnalité).",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 13
       }
      ]
     },
@@ -4234,7 +4612,8 @@
        "resume": "Reconnaître les grands styles de la cuisine française et les types de restauration ; ce qui les distingue et des plats typiques.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 94
       },
       {
        "id": "bistronomie-naturalite",
@@ -4244,7 +4623,8 @@
        "resume": "Deux courants qui ont changé la cuisine française. La bistronomie, née avec La Régalade d'Yves Camdeborde en 1992 : une cuisine de chef à prix de bistrot. La naturalité, lancée par Alain Ducasse au Plaza Athénée en 2014 : sans viande, autour de la trilogie poissons, légumes, céréales.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 29
       }
      ]
     },
@@ -4260,7 +4640,8 @@
        "resume": "Comment lire une carte classique : « à la bouquetière », « Clamart », « Du Barry », « Rossini », « Henri IV »… La composition des grandes garnitures d'Escoffier, les appellations liées aux légumes et aux lieux, et celles des poissons, des œufs et des préparations régionales.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 158
       }
      ]
     },
@@ -4276,7 +4657,9 @@
        "resume": "Asperges vertes al dente, suprêmes de pamplemousse rose et copeaux de parmesan, un œuf poché au centre, roquette, graines de tournesol torréfiées et huile d'olive fruitée. Une entrée de bistronomie simple et précise. Recette fidèle d'Yves Camdeborde, Europe 1.",
        "saisons": [
         "printemps"
-       ]
+       ],
+       "numero": 344,
+       "difficulte": 1
       },
       {
        "id": "tartare-saint-jacques-davoux",
@@ -4287,7 +4670,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 388,
+       "difficulte": 2
       },
       {
        "id": "tartare-langoustines-coutanceau",
@@ -4299,7 +4684,9 @@
         "printemps",
         "ete",
         "automne"
-       ]
+       ],
+       "numero": 387,
+       "difficulte": 3
       }
      ]
     },
@@ -4316,7 +4703,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 302,
+       "difficulte": 1
       },
       {
        "id": "soupe-vge-bocuse",
@@ -4326,7 +4715,9 @@
        "resume": "Recette fidèle de Paul Bocuse, créée le 25 février 1975 pour le président Valéry Giscard d'Estaing : une soupière garnie de brunoise, de dés de bœuf, de foie gras et de lamelles de truffe noire, mouillée de consommé double et de Noilly Prat, couverte d'un disque de pâte feuilletée doré et cuit au four.",
        "saisons": [
         "hiver"
-       ]
+       ],
+       "numero": 374,
+       "difficulte": 3
       }
      ]
     },
@@ -4347,7 +4738,9 @@
        "resume": "La sole pelée, farinée, dorée au beurre, servie au beurre noisette, citron et persil. Méthode fidèle d'Escoffier, avec des quantités repères.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 370,
+       "difficulte": 2
       },
       {
        "id": "sole-bonne-femme",
@@ -4357,7 +4750,9 @@
        "resume": "Poisson poché au vin blanc sur échalotes et champignons, cuisson réduite, liée au velouté, montée au beurre et glacée. Recette fidèle d'Escoffier.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 369,
+       "difficulte": 2
       },
       {
        "id": "poisson-duglere",
@@ -4367,7 +4762,9 @@
        "resume": "Poisson poché au vin blanc sur oignon et tomate concassée, sauce à la cuisson réduite, velouté, beurre et citron. Recette fidèle d'Escoffier.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 296,
+       "difficulte": 2
       },
       {
        "id": "saumon-oseille-troisgros",
@@ -4379,7 +4776,9 @@
         "printemps",
         "ete",
         "automne"
-       ]
+       ],
+       "numero": 357,
+       "difficulte": 2
       }
      ]
     },
@@ -4401,7 +4800,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 33,
+       "difficulte": 2
       },
       {
        "id": "blanquette-de-veau",
@@ -4411,7 +4812,9 @@
        "resume": "Ragoût blanc de veau, velouté lié aux jaunes et à la crème, oignons et champignons cuits à blanc. Recette fidèle d'Escoffier.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 31,
+       "difficulte": 2
       },
       {
        "id": "navarin-printanier",
@@ -4421,7 +4824,9 @@
        "resume": "Ragoût brun d'agneau (ou de mouton) aux légumes nouveaux. Recette fidèle d'Escoffier.",
        "saisons": [
         "printemps"
-       ]
+       ],
+       "numero": 245,
+       "difficulte": 2
       },
       {
        "id": "saute-veau-marengo",
@@ -4431,7 +4836,9 @@
        "resume": "Ragoût brun de veau au vin blanc et à la tomate, petits oignons glacés, champignons et croûtons en cœur. Recette fidèle d'Escoffier.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 358,
+       "difficulte": 2
       },
       {
        "id": "pot-au-feu",
@@ -4442,7 +4849,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 301,
+       "difficulte": 1
       },
       {
        "id": "cote-porc-charcutiere",
@@ -4452,7 +4861,9 @@
        "resume": "Côtes de porc panées à la chapelure et grillées, sauce Robert aux cornichons, purée de pommes de terre. Recette fidèle d'Escoffier.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 76,
+       "difficulte": 1
       }
      ]
     },
@@ -4468,7 +4879,9 @@
        "resume": "Volaille raidie au beurre sans coloration, singée, mouillée au fond blanc, liée jaunes et crème, petits oignons et champignons. D'après Escoffier.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 146,
+       "difficulte": 2
       },
       {
        "id": "poulet-bonne-femme",
@@ -4478,7 +4891,9 @@
        "resume": "Poulet coloré et cuit en cocotte avec lardons et pommes de terre en bouchons, jus de veau. Recette fidèle d'Escoffier.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 305,
+       "difficulte": 1
       },
       {
        "id": "poulet-saute-chasseur",
@@ -4488,7 +4903,9 @@
        "resume": "Volaille découpée à cru, sautée, finie au four, sauce chasseur aux champignons, vin blanc, cognac et tomate. Recette fidèle d'Escoffier.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 309,
+       "difficulte": 2
       }
      ]
     },
@@ -4509,7 +4926,9 @@
        "resume": "Recette fidèle de Joël Robuchon, décrite par le chef à la télévision : pommes de terre rattes cuites en robe des champs, passées au moulin à légumes, travaillées sur feu doux avec 250 g de beurre très froid par kilo, puis détendues au lait entier bouillant, au fouet, et passées au tamis.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 320,
+       "difficulte": 2
       }
      ]
     },
@@ -4526,7 +4945,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 177,
+       "difficulte": 1
       },
       {
        "id": "croque-monsieur-brahimi",
@@ -4536,7 +4957,9 @@
        "resume": "Le croque-monsieur des cafés parisiens : pain au levain, moutarde de Dijon, comté et jambon, nappé d'une béchamel au laurier et gratiné au four. Recette fidèle de Guillaume Brahimi, chef français installé en Australie.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 90,
+       "difficulte": 1
       },
       {
        "id": "parmentier-cochon-miso-bauduret",
@@ -4547,7 +4970,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 269,
+       "difficulte": 2
       }
      ]
     }
@@ -4578,7 +5003,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 45,
+       "difficulte": 2
       }
      ]
     },
@@ -4599,7 +5026,9 @@
        "resume": "Pâte brisée garnie de lardons et d'un appareil à crème prise (œufs, crème, lait). Recette traditionnelle.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 322,
+       "difficulte": 1
       }
      ]
     },
@@ -4616,7 +5045,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 18,
+       "difficulte": 2
       }
      ]
     },
@@ -4652,7 +5083,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 263,
+       "difficulte": 2
       },
       {
        "id": "saint-jacques-gingembre-perrodin",
@@ -4664,7 +5097,9 @@
         "automne",
         "hiver",
         "printemps"
-       ]
+       ],
+       "numero": 342,
+       "difficulte": 2
       }
      ]
     },
@@ -4680,7 +5115,9 @@
        "resume": "Appareil riche en crème avec un peu de lait, amené doucement à 50 °C avant d'enfourner pour qu'il commence à cuire ; pruneaux au rhum, beurre demi-sel, départ à four chaud puis cuisson douce. Dans l'esprit de Jean-Marc Pavoine (À la Belle Meunière) ; quantités du manuel.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 131,
+       "difficulte": 1
       }
      ]
     },
@@ -4731,7 +5168,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 391,
+       "difficulte": 2
       }
      ]
     },
@@ -4749,7 +5188,9 @@
         "automne",
         "hiver",
         "toute-annee"
-       ]
+       ],
+       "numero": 253,
+       "difficulte": 3
       }
      ]
     },
@@ -4765,7 +5206,9 @@
        "resume": "Volaille découpée en 8, colorée doucement au beurre puis cuite au four ; échalotes revenues à blanc, déglacées au vinaigre de vin, réduction montée au beurre. Recette fidèle de Paul Bocuse.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 304,
+       "difficulte": 2
       }
      ]
     },
@@ -4783,7 +5226,9 @@
         "automne",
         "hiver",
         "toute-annee"
-       ]
+       ],
+       "numero": 9,
+       "difficulte": 2
       }
      ]
     },
@@ -4839,7 +5284,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 49,
+       "difficulte": 3
       }
      ]
     },
@@ -4875,7 +5322,9 @@
        "saisons": [
         "ete",
         "automne"
-       ]
+       ],
+       "numero": 34,
+       "difficulte": 3
       },
       {
        "id": "panisses-antoni",
@@ -4885,7 +5334,9 @@
        "resume": "Les frites de farine de pois chiche de Marseille et de l'Estaque : bouillie cuite dans une eau parfumée à l'ail et au bouquet garni, étalée, reposée 13 h, taillée en bâtonnets et frite à 180 °C, croustillante dehors et fondante dedans. Recette fidèle d'Antonio Antoni (La Pagaille, Marseille), Gault&Millau.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 264,
+       "difficulte": 1
       }
      ]
     },
@@ -4913,7 +5364,9 @@
         "automne",
         "hiver",
         "toute-annee"
-       ]
+       ],
+       "numero": 170,
+       "difficulte": 1
       }
      ]
     },
@@ -4929,7 +5382,9 @@
        "resume": "Oignons, ail et poitrine de porc revenus à l'huile d'olive, pommes de terre en dés colorées à part ; la moitié du reblochon fondue au vin blanc pour napper, l'autre moitié posée dessus ; 20 à 40 minutes à 200 °C. Recette fidèle de Philippe Etchebest.",
        "saisons": [
         "hiver"
-       ]
+       ],
+       "numero": 392,
+       "difficulte": 1
       },
       {
        "id": "fondue-reblochon-meilleur",
@@ -4939,7 +5394,9 @@
        "resume": "Un demi-reblochon fermier fondu dans une boule de pain de campagne évidée, arrosé de vin blanc de Savoie, passé 25 minutes au four à 200 °C ; on y trempe des pommes de terre grenailles enroulées de fines tranches de lard séché. Recette fidèle de René et Maxime Meilleur (Simple et Meilleur), Guide Michelin, complétée là où la source se tait.",
        "saisons": [
         "hiver"
-       ]
+       ],
+       "numero": 144,
+       "difficulte": 1
       }
      ]
     },
@@ -4956,7 +5413,9 @@
        "saisons": [
         "printemps",
         "automne"
-       ]
+       ],
+       "numero": 409,
+       "difficulte": 2
       },
       {
        "id": "chapon-brocciu-andrews",
@@ -4967,7 +5426,9 @@
        "saisons": [
         "printemps",
         "automne"
-       ]
+       ],
+       "numero": 54,
+       "difficulte": 3
       }
      ]
     }
@@ -4997,7 +5458,9 @@
        "resume": "Un carré d'agneau paré, massé à l'ail et à la cive, saisi au beurre avec ail en chemise et thym, puis pané deux fois à l'œuf et dans une chapelure de biscottes, persil et graines à roussir, et rôti 15 minutes pour rester rosé. Recette fidèle de la cheffe guadeloupéenne Béatrice Fabignon, complétée là où la source se tait.",
        "saisons": [
         "hiver"
-       ]
+       ],
+       "numero": 48,
+       "difficulte": 3
       }
      ]
     },
@@ -5013,7 +5476,9 @@
        "resume": "Version de cheffe du plat emblématique de La Réunion. Risotto au curcuma, girofle et feuilles de combava, sauce rougail de tomates, gingembre et piment oiseau compotés lentement, saucisses fumées pochées puis dorées. Recette fidèle de Kelly Rangama.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 338,
+       "difficulte": 2
       }
      ]
     },
@@ -5053,7 +5518,8 @@
        "resume": "Ce qu'est la cuisine de rue, ses grandes familles à travers le monde (marchés de nuit d'Asie, taquerías, falafels, panisses, bánh mì, arepas…), le phénomène des food trucks, et les règles d'hygiène d'une activité de vente ambulante en France.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 379
       }
      ]
     }
@@ -5084,7 +5550,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "Italia"
+       "nom_origine": "Italia",
+       "numero": 185
       },
       {
        "id": "spaghetti-carbonara",
@@ -5094,7 +5561,9 @@
        "resume": "Spaghetti, guanciale croustillant, crème d'œufs et de pecorino liée hors du feu, beaucoup de poivre. Recette de référence de l'Accademia Italiana della Cucina ; sans crème.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 377,
+       "difficulte": 2
       },
       {
        "id": "spaghetti-amatriciana",
@@ -5104,7 +5573,9 @@
        "resume": "Guanciale doré, déglacé au vin blanc, sauce tomate vive, pecorino ; la recette de la ville d'Amatrice, avec des spaghetti et sans oignon ni ail.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 376,
+       "difficulte": 1
       },
       {
        "id": "ragu-bolognese",
@@ -5115,7 +5586,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 324,
+       "difficulte": 2
       },
       {
        "id": "pesto-genovese",
@@ -5125,7 +5598,9 @@
        "resume": "Basilic à petites feuilles pilé au mortier avec ail, gros sel et pignons, puis parmesan, pecorino et huile d'olive ; la recette officielle ligure, pour 600 g de pâtes.",
        "saisons": [
         "ete"
-       ]
+       ],
+       "numero": 284,
+       "difficulte": 1
       },
       {
        "id": "pizza-margherita",
@@ -5135,7 +5610,9 @@
        "resume": "Pâte de farine, eau, sel et levure, longuement levée et abaissée à la main ; tomate, mozzarella, basilic, huile d'olive ; cuite 60 à 90 secondes au four à bois. D'après le cahier des charges de la « Pizza Napoletana » STG.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 291,
+       "difficulte": 3
       },
       {
        "id": "risotto-champignons",
@@ -5145,7 +5622,9 @@
        "resume": "Riz rond nacré, mouillé louche par louche au bouillon de légumes, champignons sautés, beurre et parmesan. Recette traditionnelle italienne, version végétarienne.",
        "saisons": [
         "automne"
-       ]
+       ],
+       "numero": 332,
+       "difficulte": 2
       },
       {
        "id": "costoletta-milanese",
@@ -5155,7 +5634,9 @@
        "resume": "Côte de veau avec l'os, aplatie, passée à l'œuf et à la chapelure, dorée au beurre 7 à 8 minutes par face ; salée seulement au moment de servir. Recette codifiée par l'Accademia Italiana della Cucina.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 75,
+       "difficulte": 2
       },
       {
        "id": "tiramisu",
@@ -5165,7 +5646,9 @@
        "resume": "Biscuits à la cuillère trempés dans le café, crème de mascarpone, jaunes et blancs montés, cacao amer ; la recette codifiée par l'Accademia Italiana della Cucina.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 399,
+       "difficulte": 1
       }
      ]
     },
@@ -5182,7 +5665,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "España"
+       "nom_origine": "España",
+       "numero": 126
       },
       {
        "id": "paella-valenciana",
@@ -5192,7 +5676,9 @@
        "resume": "Poulet, lapin, haricots plats et garrofó, tomate, pimentón, safran et riz rond, cuits en couche fine sans remuer ; la recette officielle de la Communauté valencienne, pour 4.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 258,
+       "difficulte": 2
       },
       {
        "id": "gazpacho-andaluz",
@@ -5202,7 +5688,9 @@
        "resume": "Soupe froide de tomates, concombre, poivron, oignon et ail, liée au pain et émulsionnée à l'huile d'olive, relevée au vinaigre de Xérès ; garnitures en petits dés. Recette de la Real Academia de Gastronomía.",
        "saisons": [
         "ete"
-       ]
+       ],
+       "numero": 160,
+       "difficulte": 1
       },
       {
        "id": "salmorejo-cordobes",
@@ -5212,7 +5700,9 @@
        "resume": "Crème froide épaisse de tomates, pain, huile d'olive, ail et sel, garnie d'œuf dur et de jambon ; la recette normalisée adoptée par la Cofradía del Salmorejo Cordobés.",
        "saisons": [
         "ete"
-       ]
+       ],
+       "numero": 345,
+       "difficulte": 1
       },
       {
        "id": "tortilla-de-patatas",
@@ -5222,7 +5712,9 @@
        "resume": "Pommes de terre en fines rondelles confites dans l'huile d'olive, mêlées aux œufs battus et reposées, puis cuites des deux côtés ; dorée dehors, moelleuse dedans. Recette de la Real Academia de Gastronomía.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 401,
+       "difficulte": 2
       },
       {
        "id": "gambas-al-ajillo",
@@ -5232,7 +5724,9 @@
        "resume": "Crevettes décortiquées saisies une minute dans l'huile d'olive très chaude avec ail en lamelles et piment, finies hors du feu au poivre blanc, sel et persil. Recette de la Real Academia de Gastronomía.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 155,
+       "difficulte": 1
       },
       {
        "id": "pulpo-a-feira",
@@ -5242,7 +5736,9 @@
        "resume": "Poulpe « effrayé » trois fois dans l'eau bouillante, cuit 40 minutes, coupé aux ciseaux et servi sur planche de bois avec huile d'olive, gros sel et deux pimentóns. Recette de la Real Academia de Gastronomía (Galice).",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 319,
+       "difficulte": 2
       },
       {
        "id": "crema-catalana",
@@ -5252,7 +5748,9 @@
        "resume": "Crème cuite sur le feu au lait parfumé à la cannelle et au zeste de citron, liée aux jaunes et à la fécule, caramélisée au fer ou au chalumeau. Recette de la Real Academia de Gastronomía.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 81,
+       "difficulte": 1
       }
      ]
     },
@@ -5268,7 +5766,9 @@
        "resume": "Les tartelettes portugaises à la crème : une pâte feuilletée maison roulée en boudins, reposée 24 heures, détaillée en disques pressés dans les moules ; une crème au sirop citron-cannelle, au lait, à la farine et aux jaunes, reposée 24 heures ; cuisson éclair 7 minutes à 240 °C. Recette fidèle de Michel van der Kroft (Guide Michelin), complétée là où la source se tait.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 271,
+       "difficulte": 3
       }
      ]
     },
@@ -5300,7 +5800,9 @@
        "saisons": [
         "printemps",
         "ete"
-       ]
+       ],
+       "numero": 32,
+       "difficulte": 2
       }
      ]
     },
@@ -5351,7 +5853,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "لبنان (Lubnān)"
+       "nom_origine": "لبنان (Lubnān)",
+       "numero": 218
       },
       {
        "id": "taboule-libanais",
@@ -5362,7 +5865,9 @@
        "saisons": [
         "printemps",
         "ete"
-       ]
+       ],
+       "numero": 383,
+       "difficulte": 1
       },
       {
        "id": "fattouche",
@@ -5373,7 +5878,9 @@
        "saisons": [
         "printemps",
         "ete"
-       ]
+       ],
+       "numero": 134,
+       "difficulte": 1
       },
       {
        "id": "moghrabie",
@@ -5384,7 +5891,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 238,
+       "difficulte": 2
       }
      ]
     },
@@ -5400,7 +5909,9 @@
        "resume": "Les falafels des rues de Jérusalem : pois chiches secs trempés une nuit (jamais cuits), hachés avec oignon, ail, persil et coriandre, relevés de cumin, coriandre, cardamome et cayenne, roulés en boulettes, parsemés de sésame et frits à 180 °C. Recette fidèle du livre Jerusalem (2012).",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 130,
+       "difficulte": 2
       }
      ]
     },
@@ -5441,7 +5952,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "المغرب (al-Maghrib)"
+       "nom_origine": "المغرب (al-Maghrib)",
+       "numero": 226
       },
       {
        "id": "poulet-olives-citrons-confits",
@@ -5451,7 +5963,9 @@
        "resume": "Poulet mariné une nuit à l'ail, au curcuma, au ras el hanout et à la coriandre, doré à l'huile d'olive, mijoté avec olives noires et écorce de citron confit. Recette fidèle de Joan Nathan (cuisine juive marocaine).",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 308,
+       "difficulte": 1
       },
       {
        "id": "couscous-medfoun",
@@ -5462,7 +5976,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 79,
+       "difficulte": 3
       },
       {
        "id": "citrons-confits",
@@ -5473,7 +5989,9 @@
        "saisons": [
         "hiver",
         "printemps"
-       ]
+       ],
+       "numero": 62,
+       "difficulte": 1
       }
      ]
     },
@@ -5534,7 +6052,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "日本 (Nihon)"
+       "nom_origine": "日本 (Nihon)",
+       "numero": 186
       },
       {
        "id": "ichiban-dashi",
@@ -5544,7 +6063,9 @@
        "resume": "Le bouillon de base de la cuisine japonaise. Kombu infusé une heure à 60 °C, puis bonite séchée infusée à 85 °C et filtrée dès qu'elle tombe au fond. Recette fidèle de Yoshihiro Murata (Kikunoi, Kyoto).",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 181,
+       "difficulte": 2
       },
       {
        "id": "miso-shiru",
@@ -5554,7 +6075,9 @@
        "resume": "Dashi chaud, tofu soyeux en dés, wakame et poireau, et miso délayé hors du feu ; on ne la fait jamais bouillir. Recette classique, d'après JETRO.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 236,
+       "difficulte": 1
       },
       {
        "id": "onigiri",
@@ -5564,7 +6087,9 @@
        "resume": "Boulettes triangulaires de riz japonais tout juste cuit, garnies d'une prune salée (umeboshi), façonnées à la main humide et salée, enveloppées de nori. Recette classique, d'après JETRO.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 254,
+       "difficulte": 1
       },
       {
        "id": "dashimaki-tamago",
@@ -5574,7 +6099,9 @@
        "resume": "Œufs battus avec du dashi, de la sauce soja claire et du mirin, filtrés, puis cuits en couches fines roulées les unes sur les autres dans la poêle carrée ; servie avec daikon râpé et shiso. Recette classique, d'après JETRO.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 105,
+       "difficulte": 3
       },
       {
        "id": "buri-teriyaki",
@@ -5585,7 +6112,9 @@
        "saisons": [
         "hiver",
         "toute-annee"
-       ]
+       ],
+       "numero": 40,
+       "difficulte": 1
       },
       {
        "id": "tonkatsu",
@@ -5595,7 +6124,9 @@
        "resume": "Côtes de porc désossées aplaties, panées farine, œuf, panko, frites 3 à 4 minutes par face à 175 °C ; chou émincé, citron, riz et une sauce tonkatsu maison au dashi. Recette fidèle de Sonoko Sakai.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 400,
+       "difficulte": 2
       }
      ]
     },
@@ -5612,7 +6143,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "中国 (Zhōngguó)"
+       "nom_origine": "中国 (Zhōngguó)",
+       "numero": 57
       },
       {
        "id": "mapo-tofu",
@@ -5622,7 +6154,9 @@
        "resume": "Tofu poché, bœuf haché, pâte de fèves pimentée de Pixian, haricots noirs fermentés, ail, gingembre et ciboule, sauce liée et poivre du Sichuan. Recette fidèle de Fuchsia Dunlop.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 223,
+       "difficulte": 2
       },
       {
        "id": "poulet-gong-bao",
@@ -5632,7 +6166,9 @@
        "resume": "Dés de poulet marinés, sautés au wok avec piments secs et poivre du Sichuan, ail, gingembre, ciboule, sauce aigre-douce « litchi » et cacahuètes grillées. Recette fidèle de Fuchsia Dunlop.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 307,
+       "difficulte": 2
       },
       {
        "id": "porc-braise-rouge",
@@ -5643,7 +6179,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 300,
+       "difficulte": 2
       },
       {
        "id": "bar-vapeur-gingembre",
@@ -5653,7 +6191,9 @@
        "resume": "Bar entier frotté de sel et de vin de Shaoxing, cuit 10 à 12 minutes à la vapeur, couvert de julienne de gingembre et de ciboule, arrosé d'huile fumante et de sauce soja. Recette fidèle de Fuchsia Dunlop (cuisine cantonaise).",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 21,
+       "difficulte": 1
       },
       {
        "id": "riz-saute-yangzhou",
@@ -5663,7 +6203,9 @@
        "resume": "Riz jasmin cuit et refroidi, sauté au wok avec l'œuf, puis avec une garniture de porc, crevettes, jambon, poulet, shiitakés et petits pois mijotée au bouillon. Recette fidèle de Fuchsia Dunlop.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 333,
+       "difficulte": 2
       }
      ]
     },
@@ -5695,7 +6237,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "ประเทศไทย (Prathet Thai)"
+       "nom_origine": "ประเทศไทย (Prathet Thai)",
+       "numero": 397
       },
       {
        "id": "pad-thai",
@@ -5705,7 +6248,9 @@
        "resume": "Nouilles de riz sautées au wok avec échalotes et œufs, sauce de sucre de palme, tamarin et nuoc-mâm, tofu, crevettes séchées, radis salé, cacahuètes, pousses de soja et ciboulette chinoise. Recette fidèle de David Thompson.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 257,
+       "difficulte": 2
       },
       {
        "id": "som-tam",
@@ -5715,7 +6260,9 @@
        "resume": "Papaye verte effilée, écrasée au mortier avec ail, piments, cacahuètes, crevettes séchées, tomates et haricots kilomètre, assaisonnée de sucre de palme, nam pla, citron vert et tamarin. Recette fidèle de David Thompson.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 371,
+       "difficulte": 1
       },
       {
        "id": "poulet-curry-rouge-basilic",
@@ -5725,7 +6272,9 @@
        "resume": "Poulet coupé avec l'os, doré dans la graisse, frit avec une pâte d'ail et de piment, puis mijoté dans une pâte de curry rouge pilée au mortier jusqu'à une sauce courte et huileuse ; poivre vert et basilic sacré. Recette fidèle de David Thompson.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 306,
+       "difficulte": 3
       }
      ]
     },
@@ -5762,7 +6311,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "भारत (Bhārat)"
+       "nom_origine": "भारत (Bhārat)",
+       "numero": 183
       },
       {
        "id": "masoor-dal",
@@ -5772,7 +6322,9 @@
        "resume": "Lentilles corail cuites au curcuma jusqu'à fondre, puis parfumées au dernier moment d'un tadka d'asa-fœtida, de cumin et de piments secs frits dans le ghee. Recette fidèle de Madhur Jaffrey.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 227,
+       "difficulte": 1
       },
       {
        "id": "pois-chiches-nord",
@@ -5782,7 +6334,9 @@
        "resume": "Pois chiches mijotés 30 minutes dans une base d'oignon doré, gingembre, ail, piment vert, coriandre, cumin, curcuma et concentré de tomate. Recette fidèle de Madhur Jaffrey.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 295,
+       "difficulte": 1
       },
       {
        "id": "poulet-au-beurre",
@@ -5792,7 +6346,9 @@
        "resume": "Morceaux de poulet tandoori nappés d'une sauce tomate à la crème, au gingembre, au garam masala et au cumin grillé, montée au beurre au dernier moment. Recette fidèle de Madhur Jaffrey.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 303,
+       "difficulte": 1
       },
       {
        "id": "curry-poisson-kerala",
@@ -5802,7 +6358,9 @@
        "resume": "Morceaux de bar pochés dans une sauce d'échalotes, gingembre, ail, curcuma, paprika et piment, liée au lait de coco et relevée de citron. Recette fidèle de Madhur Jaffrey.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 102,
+       "difficulte": 1
       }
      ]
     },
@@ -5848,7 +6406,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "México"
+       "nom_origine": "México",
+       "numero": 234
       },
       {
        "id": "guacamole",
@@ -5858,7 +6417,9 @@
        "resume": "Avocats bien mûrs écrasés grossièrement, salés et citronnés au goût, avec oignon blanc rincé, tomate, piment vert et coriandre ajoutés peu à peu. Recette fidèle de Rick Bayless.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 173,
+       "difficulte": 1
       },
       {
        "id": "salsa-verde-cruda",
@@ -5868,7 +6429,9 @@
        "resume": "Tomatillos crus mixés avec piments verts, coriandre et un peu d'eau, liés à l'avocat, avec oignon blanc rincé ; vive, acidulée et crémeuse. Recette fidèle de Rick Bayless.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 346,
+       "difficulte": 1
       },
       {
        "id": "cochinita-pibil",
@@ -5878,7 +6441,9 @@
        "resume": "Épaule de porc marinée à l'achiote et au citron vert, enveloppée de feuilles de bananier et cuite 4 à 5 heures à feu doux jusqu'à être fondante ; oignons rouges au citron vert et salsa habanero. Recette fidèle de Rick Bayless.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 63,
+       "difficulte": 2
       },
       {
        "id": "pozole-rojo",
@@ -5889,7 +6454,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 310,
+       "difficulte": 2
       }
      ]
     },
@@ -5916,7 +6483,8 @@
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "Brasil"
+       "nom_origine": "Brasil",
+       "numero": 37
       },
       {
        "id": "dadinho-tapioca-oliveira",
@@ -5926,7 +6494,9 @@
        "resume": "Cubes de tapioca granulée et de queijo de coalho cuits au lait bouillant, refroidis, taillés et frits, servis avec une sauce aux trois piments, à l'ail rôti, au caramel et à la cachaça. Recette fidèle de Rodrigo Oliveira, qui les a inventés au Mocotó (São Paulo).",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 103,
+       "difficulte": 2
       },
       {
        "id": "moqueca-camarao-paim",
@@ -5936,7 +6506,9 @@
        "resume": "La moqueca de Bahia : crevettes assaisonnées à l'ail et au sel, cuites entre deux couches d'oignon, de tomate et de poivron en rondelles, avec coriandre et ciboule, dans le lait de coco et l'huile de dendê, dans une marmite en terre. Recette fidèle de Tereza Paim (Casa de Tereza, Salvador de Bahia).",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 240,
+       "difficulte": 1
       },
       {
        "id": "baiao-de-dois-oliveira",
@@ -5946,7 +6518,9 @@
        "resume": "Le riz crémeux du sertão du Nordeste brésilien, avec potiron, queijo de coalho, tomate et ciboule, lié à la crème réduite et au bouillon de viande, servi avec une carne de sol (bœuf salé et séché 3 à 4 jours au frais) grillée au beurre clarifié. Recette d'Esquina Mocotó (une étoile Michelin), Guide Michelin Brésil.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 20,
+       "difficulte": 2
       }
      ]
     },
@@ -6005,7 +6579,8 @@
        "resume": "Du Moyen Âge à aujourd'hui ; Taillevent, La Varenne, Carême, Escoffier, la nouvelle cuisine, la bistronomie ; les grands repères à connaître.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 179
       }
      ]
     },
@@ -6046,7 +6621,9 @@
        "resume": "Le mouvement qui a renouvelé la grande cuisine française dans les années 1960-1970 : cuissons courtes, produits frais du marché, sauces légères, cartes courtes, assiette dressée en cuisine. Les « dix commandements » de Gault et Millau (1973), les chefs du mouvement, ses excès et ce qu'il en reste aujourd'hui.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 247,
+       "difficulte": 1
       }
      ]
     },
@@ -6081,7 +6658,8 @@
        "resume": "« Le roi des cuisiniers et le cuisinier des rois » ; il a organisé la cuisine professionnelle moderne et écrit Le Guide culinaire.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 16
       }
      ]
     },
@@ -6102,7 +6680,8 @@
        "resume": "« Monsieur Paul », le chef de l'Auberge du Pont de Collonges près de Lyon, trois étoiles de 1965 à sa mort ; figure de la nouvelle cuisine, créateur de la soupe VGE et du Bocuse d'Or, « cuisinier du siècle ».",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 282
       },
       {
        "id": "freres-troisgros",
@@ -6112,7 +6691,8 @@
        "resume": "Jean et Pierre Troisgros, chefs de la maison familiale de Roanne, trois étoiles depuis 1968 ; leur escalope de saumon à l'oseille est devenue le symbole de la nouvelle cuisine. La maison, aujourd'hui à Ouches, en est à sa quatrième génération.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 145
       },
       {
        "id": "michel-guerard",
@@ -6122,7 +6702,8 @@
        "resume": "Le chef des Prés d'Eugénie à Eugénie-les-Bains (Landes), trois étoiles depuis 1977 ; l'un des fondateurs de la nouvelle cuisine et l'inventeur de la « cuisine minceur », une grande cuisine légère sans renoncer au plaisir.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 235
       },
       {
        "id": "alain-chapel",
@@ -6132,7 +6713,8 @@
        "resume": "Le chef de Mionnay, dans la Dombes (Ain), trois étoiles en 1973, élève de Fernand Point ; une cuisine du terroir d'une grande simplicité et d'une grande exigence, qui a inspiré des générations de cuisiniers. Mort à 52 ans en 1990.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 6
       }
      ]
     },
@@ -6148,7 +6730,8 @@
        "resume": "Le chef le plus étoilé de l'histoire du guide Michelin (32 étoiles en 2016) ; trois étoiles en trois ans au Jamin, « cuisinier du siècle », perfectionniste de la simplicité, célèbre pour sa purée de pommes de terre et ses Ateliers.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 188
       },
       {
        "id": "alain-ducasse",
@@ -6158,7 +6741,8 @@
        "resume": "Le chef landais du Louis XV à Monaco, premier restaurant d'hôtel à obtenir trois étoiles (1990) ; l'un des chefs les plus étoilés au monde, bâtisseur d'un groupe de restaurants, d'écoles et de manufactures, inventeur de la « naturalité ».",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 7
       },
       {
        "id": "pierre-gagnaire",
@@ -6168,7 +6752,8 @@
        "resume": "Le chef le plus libre et le plus créatif de sa génération : trois étoiles à Saint-Étienne en 1993, faillite en 1996, renaissance à Paris rue Balzac avec trois étoiles retrouvées en 1998 ; une cuisine d'auteur, faite d'associations inattendues, travaillée avec le chimiste Hervé This.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 287
       },
       {
        "id": "alain-passard",
@@ -6178,7 +6763,8 @@
        "resume": "Le chef de L'Arpège à Paris, trois étoiles depuis 1996 ; grand rôtisseur, il a retiré la viande de sa carte en 2001 pour se consacrer aux légumes de ses propres potagers, et a ouvert la voie à la grande cuisine végétale.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 8
       },
       {
        "id": "anne-sophie-pic",
@@ -6188,7 +6774,8 @@
        "resume": "Héritière de la Maison Pic à Valence, quatrième génération d'une famille de cuisiniers ; diplômée d'une école de commerce, elle a reconquis les trois étoiles perdues après la mort de son père et devient en 2007 la seule femme triplement étoilée en France à ce moment-là, avec une cuisine audacieuse et personnelle.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 11
       }
      ]
     },
@@ -6223,7 +6810,8 @@
        "resume": "Le chef catalan d'elBulli, à Cala Montjoi (Espagne), trois étoiles en 1997 et cinq fois meilleur restaurant du monde ; le plus grand inventeur de la cuisine de la fin du XXe siècle (espumas, sphérification, déconstruction). Il a fermé elBulli en 2011 pour créer une fondation consacrée à la créativité.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 135
       },
       {
        "id": "rene-redzepi",
@@ -6233,7 +6821,8 @@
        "resume": "Le chef danois cofondateur de Noma à Copenhague (2003), cinq fois meilleur restaurant du monde, trois étoiles en 2021, figure de la cuisine nordique (cueillette, fermentation, produits locaux). Il a quitté Noma en mars 2026 après des accusations de violences envers son personnel.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 329
       },
       {
        "id": "massimo-bottura",
@@ -6243,7 +6832,8 @@
        "resume": "Le chef de l'Osteria Francescana à Modène (Italie), trois étoiles et deux fois meilleur restaurant du monde (2016, 2018) ; il réinvente la tradition émilienne avec humour (« Oups ! J'ai fait tomber la tarte au citron ») et lutte contre le gaspillage alimentaire avec Food for Soul.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 228
       }
      ]
     },
@@ -6264,7 +6854,8 @@
        "resume": "Le maître sushi de Sukiyabashi Jiro, comptoir de dix places à Ginza (Tokyo), premier restaurant de sushis trois étoiles (2007) ; symbole de la recherche de la perfection par la répétition, héros du documentaire Jiro Dreams of Sushi. Toujours au comptoir à 100 ans.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 187
       }
      ]
     },
@@ -6280,7 +6871,8 @@
        "resume": "Le chef américain de The French Laundry (Californie) et de Per Se (New York), seul chef né aux États-Unis à avoir eu deux restaurants trois étoiles en même temps ; un artisan de la cuisine française, perfectionniste, connu pour sa rigueur, ses menus dégustation et ses livres.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 398
       }
      ]
     },
@@ -6315,7 +6907,8 @@
        "resume": "Le « roi des cuisiniers et cuisinier des rois » (1783 ou 1784 – 1833) : enfant abandonné devenu pâtissier, célèbre pour ses pièces montées inspirées de l'architecture, chef de Talleyrand et des souverains d'Europe, premier grand théoricien de la cuisine et de la pâtisserie françaises.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 14
       },
       {
        "id": "gaston-lenotre",
@@ -6325,7 +6918,8 @@
        "resume": "Le pâtissier normand qui a modernisé la pâtisserie française au XXe siècle : des desserts plus légers (mousses, bavarois), moins sucrés, une maison devenue une grande entreprise, et l'École Lenôtre (1971), qui a formé Pierre Hermé et des générations de pâtissiers.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 159
       }
      ]
     },
@@ -6341,7 +6935,8 @@
        "resume": "Le « Picasso de la pâtisserie », pâtissier alsacien formé chez Lenôtre, chef pâtissier de Fauchon, fondateur de la Maison Pierre Hermé Paris (1997) ; il a remis le macaron à la mode et inventé l'Ispahan (rose, litchi, framboise). Meilleur pâtissier du monde en 2016.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 288
       },
       {
        "id": "philippe-conticini",
@@ -6351,7 +6946,8 @@
        "resume": "Pâtissier autodidacte venu de la cuisine, inventeur des verrines (1994), cofondateur de La Pâtisserie des Rêves (2009) où il a revisité les grands classiques ; son Paris-Brest au cœur de praliné coulant a inspiré toute la pâtisserie moderne.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 286
       },
       {
        "id": "cedric-grolet",
@@ -6361,7 +6957,8 @@
        "resume": "Le chef pâtissier du Meurice, à Paris, célèbre pour ses fruits sculptés en trompe-l'œil ; meilleur pâtissier du monde en 2018, il a ouvert ses boutiques à Paris, Londres et ailleurs, et a fait de la pâtisserie un phénomène des réseaux sociaux.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 50
       }
      ]
     }
@@ -6425,7 +7022,9 @@
        "resume": "Comment le raisin devient vin : les étapes de la vinification en rouge (éraflage, foulage, cuvaison, fermentation alcoolique et malolactique, écoulage, pressurage, élevage), en blanc (pressurage immédiat, débourbage), en rosé (pressurage direct ou saignée), des vins liquoreux (pourriture noble) et de la méthode champenoise. Avec le vocabulaire.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 413,
+       "difficulte": 2
       }
      ]
     },
@@ -6441,7 +7040,9 @@
        "resume": "Les trois étapes de la dégustation (l'œil, le nez, la bouche), ce qu'on observe à chaque étape, les trois familles d'arômes (primaires, secondaires, tertiaires), l'équilibre en bouche, la persistance en caudalies, le vocabulaire de base et une grille simple à remplir.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 107,
+       "difficulte": 1
       }
      ]
     },
@@ -6457,7 +7058,9 @@
        "resume": "Servir un vin à la bonne température selon son style, choisir le verre, décanter ou aérer en carafe, ouvrir une bouteille de vin tranquille et de champagne, l'ordre de service des vins pendant un repas.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 365,
+       "difficulte": 1
       }
      ]
     },
@@ -6473,7 +7076,9 @@
        "resume": "Les cépages blancs à connaître : chardonnay, sauvignon, sémillon, chenin, melon de Bourgogne, riesling, gewurztraminer, pinot gris, muscat, sylvaner, viognier, marsanne, roussanne, savagnin, petit et gros manseng, ugni blanc, et d'autres. Pour chacun : régions, appellations, arômes, style et accords.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 51,
+       "difficulte": 1
       }
      ]
     },
@@ -6489,7 +7094,9 @@
        "resume": "Les cépages noirs à connaître : cabernet-sauvignon, merlot, cabernet franc, pinot noir, gamay, syrah, grenache, mourvèdre, carignan, cinsault, malbec (côt), tannat, mondeuse, poulsard et trousseau. Pour chacun : régions, appellations, arômes, style de vin et accords.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 52,
+       "difficulte": 1
       }
      ]
     }
@@ -6519,7 +7126,9 @@
        "resume": "Un vignoble de vins de cépage au pied des Vosges : géographie et climat, les trois AOC (alsace, alsace grand cru, crémant d'Alsace), les cépages et leur style, les 51 grands crus, vendanges tardives et sélection de grains nobles, la flûte d'Alsace, le service et les accords avec la cuisine alsacienne.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 415,
+       "difficulte": 2
       }
      ]
     },
@@ -6535,7 +7144,9 @@
        "resume": "Le pays du gamay, entre Mâcon et Lyon : les 12 AOC (beaujolais, beaujolais-villages et les 10 crus, du sud au nord), le beaujolais nouveau et son troisième jeudi de novembre, la macération des vins primeurs, le style de chaque cru, le service frais et les accords avec la cuisine lyonnaise.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 416,
+       "difficulte": 1
       }
      ]
     },
@@ -6551,7 +7162,9 @@
        "resume": "Le plus grand vignoble d'AOC de France : géographie (Garonne, Dordogne, Gironde ; rive gauche, rive droite, Entre-deux-Mers), cépages et assemblages, grandes appellations rouges, blanches sèches et liquoreuses, classements (1855, Graves, Saint-Émilion), lire une étiquette, accords avec la cuisine du Sud-Ouest.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 417,
+       "difficulte": 2
       }
      ]
     },
@@ -6567,7 +7180,9 @@
        "resume": "Le vignoble des climats : géographie (Chablis, Côte de Nuits, Côte de Beaune, Côte chalonnaise, Mâconnais), pinot noir et chardonnay, la pyramide des 84 appellations (régionales, villages, premiers crus, grands crus), les grands noms, lire une étiquette, accords avec la cuisine bourguignonne.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 418,
+       "difficulte": 2
       }
      ]
     },
@@ -6583,7 +7198,9 @@
        "resume": "Le vignoble champenois (34 200 ha, 319 crus, quatre grandes zones), ses trois cépages, l'élaboration, les styles (brut sans année, blanc de blancs, blanc de noirs, rosé, millésimé, cuvée de prestige), les mentions de sucre, grands et premiers crus, lire une étiquette (NM, RM, CM), les autres vins de Champagne, le service et les accords.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 419,
+       "difficulte": 2
       }
      ]
     },
@@ -6600,7 +7217,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 422,
+       "difficulte": 2
       }
      ]
     },
@@ -6616,7 +7235,9 @@
        "resume": "Le plus grand vignoble de France, du Gard aux Pyrénées : IGP Pays d'Oc et vins de cépage, AOP du Languedoc (Corbières, Minervois, Saint-Chinian, Faugères, Pic Saint-Loup, Picpoul de Pinet, Limoux), du Roussillon (Collioure, Côtes du Roussillon), les vins doux naturels (Banyuls, Maury, Rivesaltes, muscats), le mutage, le rancio et les accords.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 423,
+       "difficulte": 2
       }
      ]
     },
@@ -6632,7 +7253,9 @@
        "resume": "Le long du plus long fleuve de France, de l'Atlantique au Massif central : Pays nantais (muscadet), Anjou-Saumur (chenin, cabernet franc, liquoreux du Layon), Touraine (Vouvray, Chinon, Bourgueil), Centre-Loire (Sancerre, Pouilly-Fumé, Quincy, Reuilly, Menetou-Salon). Cépages, appellations, styles et accords avec la cuisine ligérienne.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 424,
+       "difficulte": 2
       }
      ]
     },
@@ -6649,7 +7272,9 @@
        "saisons": [
         "printemps",
         "ete"
-       ]
+       ],
+       "numero": 427,
+       "difficulte": 1
       }
      ]
     },
@@ -6665,7 +7290,9 @@
        "resume": "De Vienne à Avignon : le Rhône septentrional (syrah et viognier sur granite : Côte-Rôtie, Condrieu, Hermitage, Cornas) et le Rhône méridional (assemblages de grenache sur galets roulés : Châteauneuf-du-Pape, Gigondas, Tavel). La pyramide des Côtes du Rhône, les crus, les vins doux naturels, les autres AOC, et les accords.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 428,
+       "difficulte": 2
       }
      ]
     },
@@ -6682,7 +7309,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 429,
+       "difficulte": 2
       }
      ]
     }
@@ -6712,7 +7341,9 @@
        "resume": "Le premier producteur de vin du monde : la classification (DOCG, DOC, IGT), les grandes régions (Piémont, Toscane, Vénétie, et le Sud), les cépages autochtones (nebbiolo, sangiovese, corvina, glera, aglianico, nero d'avola…), les vins à connaître (Barolo, Chianti Classico, Brunello, Amarone, Prosecco, Franciacorta) et les accords avec la cuisine italienne.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 421,
+       "difficulte": 2
       },
       {
        "id": "vins-espagne",
@@ -6722,7 +7353,9 @@
        "resume": "Le plus grand vignoble du monde en surface : la classification (Vino de Pago, DOCa, DO, Vino de la Tierra), les mentions de vieillissement (joven, crianza, reserva, gran reserva), le tempranillo, les grandes régions (Rioja, Ribera del Duero, Priorat, Rías Baixas, Rueda), le cava et le xérès (fino, manzanilla, amontillado, oloroso, solera), et les accords avec les tapas.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 420,
+       "difficulte": 2
       },
       {
        "id": "vins-portugal",
@@ -6733,7 +7366,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 426,
+       "difficulte": 2
       },
       {
        "id": "vins-allemagne",
@@ -6743,7 +7378,9 @@
        "resume": "Le pays du riesling : les 13 régions (Mosel, Rheingau, Pfalz, Rheinhessen, Nahe, Baden…), la classification selon la maturité des raisins (Qualitätswein, Prädikatswein : Kabinett, Spätlese, Auslese, Beerenauslese, Trockenbeerenauslese, Eiswein), le degré Oechsle, les mentions trocken et feinherb, le classement du VDP, et les accords.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 414,
+       "difficulte": 2
       }
      ]
     },
@@ -6759,7 +7396,9 @@
        "resume": "Les vignobles hors d'Europe : États-Unis (Californie, Napa Valley, Oregon), Argentine (malbec de Mendoza), Chili (carménère), Australie (shiraz), Nouvelle-Zélande (sauvignon de Marlborough), Afrique du Sud (pinotage, chenin). Des vins de cépage, la mention du cépage sur l'étiquette, les styles et les accords.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 425,
+       "difficulte": 1
       }
      ]
     },
@@ -6799,7 +7438,9 @@
        "resume": "La méthode pour marier un plat et un vin : analyser le plat (produit, cuisson, sauce, garniture), respecter l'équilibre des intensités, choisir entre harmonie et contraste, penser à l'accord régional, connaître les réactions des saveurs (acidité, sucre, sel, gras, tanins, piment), les aliments difficiles, et l'accord vertical d'un menu.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 4,
+       "difficulte": 2
       }
      ]
     },
@@ -6815,7 +7456,9 @@
        "resume": "Un aide-mémoire à consulter au passe ou en salle : quels vins proposer avec les entrées, les poissons et fruits de mer, les viandes blanches et rouges, les volailles, le gibier, les cuisines du monde, les fromages et les desserts. Avec des exemples d'appellations.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 3,
+       "difficulte": 1
       }
      ]
     },
@@ -6831,7 +7474,9 @@
        "resume": "Proposer autre chose que du vin à table : les accords mets et bières, mets et cidres, mets et thés (familles de thé, températures d'infusion, accords par plat, thé et fromage, thé et chocolat), et les accords sans alcool des restaurants gastronomiques (jus, infusions, kombucha, boissons créatives), avec des pistes faciles à mettre en place.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 2,
+       "difficulte": 1
       }
      ]
     }
@@ -6861,7 +7506,9 @@
        "resume": "Tout savoir sur la bière : ses quatre ingrédients (eau, malt, houblon, levure), les étapes de fabrication (maltage, concassage, brassage, filtration, ébullition et houblonnage, fermentation, garde), les trois familles de fermentation (basse, haute, spontanée), les grands styles (pils, IPA, stout, blanche, triple, lambic, bière de garde…), trappistes et bières d'abbaye, le service, les accords et la cuisine à la bière.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 206,
+       "difficulte": 2
       }
      ]
     },
@@ -6878,7 +7525,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 60,
+       "difficulte": 1
       }
      ]
     },
@@ -6914,7 +7563,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 71,
+       "difficulte": 2
       },
       {
        "id": "calvados-eaux-de-vie-fruits",
@@ -6925,7 +7576,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 42,
+       "difficulte": 2
       }
      ]
     },
@@ -6941,7 +7594,9 @@
        "resume": "Le whisky (ou whiskey) : définition européenne, fabrication (maltage, tourbe, brassage, fermentation, distillation, vieillissement au moins 3 ans), les cinq catégories de scotch (single malt, blended…), les régions écossaises (Speyside, Highlands, Islay…), le bourbon et les whiskeys américains, irlandais, japonais et français ; service, dégustation et accords.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 213,
+       "difficulte": 2
       }
      ]
     },
@@ -6962,7 +7617,9 @@
        "resume": "Les grands spiritueux du bar et de la cuisine : le rhum (agricole de jus de canne, traditionnel de mélasse, blanc, ambré, vieux, AOC Martinique), le gin (genièvre, gin, gin distillé, London gin, dry), la vodka, et la tequila et le mezcal. Définitions officielles, styles, service, cocktails et usages en cuisine et pâtisserie.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 330,
+       "difficulte": 2
       }
      ]
     },
@@ -6978,7 +7635,9 @@
        "resume": "Les liqueurs et crèmes de fruits (définitions et taux de sucre, crème de cassis de Dijon et de Bourgogne, kir), les grandes liqueurs françaises (Chartreuse, Bénédictine, Cointreau, Grand Marnier, génépi), les anisés (pastis, absinthe de Pontarlier), les vins aromatisés (vermouth, quinquina), les vins de liqueur (pineau des Charentes, floc, macvin, pommeau) et leurs usages au bar, en cuisine et en pâtisserie.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 220,
+       "difficulte": 2
       }
      ]
     },
@@ -6994,7 +7653,9 @@
        "resume": "Les vins, bières, cidres, eaux-de-vie et liqueurs en cuisine : leurs rôles (alcool, acidité, tanins, sucre, arômes), les gestes (déglacer, mouiller, réduire, mariner, flamber, pocher, imbiber, macérer), comment choisir le vin de cuisine, ce qui reste d'alcool après cuisson, la sécurité du flambage et les remplacements sans alcool.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 98,
+       "difficulte": 2
       }
      ]
     }
@@ -7024,7 +7685,9 @@
        "resume": "Les quatre façons de faire un cocktail (monté au verre, au verre à mélange, au shaker, pilonné), le matériel, les mesures, la glace, les verres et les décors, et les grandes familles de cocktails (sour, à l'amer, long drink).",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 393,
+       "difficulte": 1
       }
      ]
     },
@@ -7040,7 +7703,9 @@
        "resume": "Gin, Campari et vermouth rouge à parts égales, montés sur glace dans le verre et décorés d'une demi-tranche d'orange. Recette officielle de l'IBA.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 68,
+       "difficulte": 1
       },
       {
        "id": "cocktail-dry-martini",
@@ -7050,7 +7715,9 @@
        "resume": "Gin et un trait de vermouth dry, remués sur glace au verre à mélange, filtrés dans un verre à martini rafraîchi, parfumés d'un zeste de citron ou servis avec une olive verte. Recette officielle de l'IBA.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 65,
+       "difficulte": 1
       },
       {
        "id": "cocktail-old-fashioned",
@@ -7060,7 +7727,9 @@
        "resume": "Un sucre imbibé d'Angostura et de quelques gouttes d'eau, écrasé dans le verre, puis bourbon ou rye sur glace, remué doucement et décoré d'orange et d'une cerise. Recette officielle de l'IBA.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 69,
+       "difficulte": 1
       },
       {
        "id": "cocktail-daiquiri",
@@ -7070,7 +7739,9 @@
        "resume": "Rhum blanc cubain, jus de citron vert frais et sucre en poudre fin, frappés au shaker et servis sans glace dans un verre à cocktail rafraîchi. Recette officielle de l'IBA.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 64,
+       "difficulte": 1
       },
       {
        "id": "cocktail-margarita",
@@ -7080,7 +7751,9 @@
        "resume": "Tequila 100 % agave, triple sec et jus de citron vert frais, frappés au shaker et servis dans un verre à cocktail rafraîchi, avec une demi-croûte de sel au choix. Recette officielle de l'IBA.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 66,
+       "difficulte": 1
       },
       {
        "id": "cocktail-mojito",
@@ -7090,7 +7763,9 @@
        "resume": "Menthe pilonnée avec sucre de canne et citron vert, glace, rhum blanc cubain et eau gazeuse, mélangés doucement dans le verre. Recette officielle de l'IBA.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 67,
+       "difficulte": 1
       }
      ]
     },
@@ -7125,7 +7800,8 @@
        "resume": "Du fruit du caféier à la tasse : arabica et robusta, traitement des cerises, torréfaction, mouture ; l'espresso (pression, température, temps, ratio) et les autres méthodes (filtre, piston, moka, café turc) ; le service en restaurant, le café en pâtisserie et la conservation.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 196
       }
      ]
     },
@@ -7141,7 +7817,8 @@
        "resume": "Tous les thés viennent d'une seule plante, le théier (Camellia sinensis) ; seule la transformation change. Les six familles (blanc, jaune, vert, oolong, noir, sombre comme le pu-erh), l'infusion (dose, température, temps), le service, le thé en cuisine et en pâtisserie, la conservation.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 200
       }
      ]
     },
@@ -7158,7 +7835,9 @@
        "saisons": [
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 58,
+       "difficulte": 1
       }
      ]
     },
@@ -7174,7 +7853,9 @@
        "resume": "Les boissons de plantes autres que le thé : infusion, décoction, macération ; températures et temps selon les parties de plante (fleurs, feuilles, racines) ; les grandes plantes (verveine, tilleul, camomille, menthe, rooibos, hibiscus, gingembre…) ; les précautions (plantes médicinales, grossesse, interactions, réglisse) et le service en restaurant.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 184,
+       "difficulte": 1
       }
      ]
     }
@@ -7204,7 +7885,9 @@
        "resume": "Les boissons sans alcool faites maison : presser et extraire les jus, ce que veulent dire « jus », « à base de concentré » et « nectar » sur l'étiquette, le sirop de sucre (simple et riche), les sirops parfumés (grenadine, menthe, gingembre, sureau), limonade et citronnade, hygiène et conservation.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 190,
+       "difficulte": 1
       },
       {
        "id": "limonade-mcmahon",
@@ -7215,7 +7898,9 @@
        "saisons": [
         "printemps",
         "ete"
-       ]
+       ],
+       "numero": 219,
+       "difficulte": 1
       }
      ]
     },
@@ -7231,7 +7916,9 @@
        "resume": "Construire une boisson sans alcool aussi travaillée qu'un cocktail : l'équilibre (sucré, acide, amer), la dilution, les bases (jus, sirops, infusions, eaux gazeuses, thé, verjus, kombucha, spiritueux sans alcool), les techniques du bar, les classiques (Shirley Temple, Virgin Mary, virgin mojito) et la place des boissons sans alcool à la carte.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 70,
+       "difficulte": 1
       },
       {
        "id": "shirley-temple",
@@ -7241,7 +7928,9 @@
        "resume": "Le plus célèbre des cocktails sans alcool : un trait de grenadine et de jus de citron, allongés de ginger ale dans un grand verre rempli de glace, décoré d'une rondelle de citron et d'une cerise. Recette de référence du Difford's Guide.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 366,
+       "difficulte": 1
       },
       {
        "id": "virgin-mary",
@@ -7251,7 +7940,9 @@
        "resume": "Le Bloody Mary sans vodka : jus de tomate assaisonné de citron, Tabasco, sauce Worcestershire, raifort, sel de céleri et poivre, « roulé » sur glace pour ne pas le faire mousser, servi avec une branche de céleri. Recette de référence du Difford's Guide.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 430,
+       "difficulte": 1
       }
      ]
     },
@@ -7267,7 +7958,9 @@
        "resume": "Eau du robinet, eau minérale naturelle, eau de source, eau rendue potable par traitement, plate ou gazeuse : ce que dit la loi, comment choisir et servir l'eau au restaurant (la carafe d'eau gratuite est obligatoire), la glace, et l'eau en cuisine.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 208,
+       "difficulte": 1
       }
      ]
     }
@@ -7297,7 +7990,8 @@
        "resume": "Les termes de cuisine de A : 44 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 109
       },
       {
        "id": "dictionnaire-b",
@@ -7307,7 +8001,8 @@
        "resume": "Les termes de cuisine de B : 53 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 110
       },
       {
        "id": "dictionnaire-c",
@@ -7317,7 +8012,8 @@
        "resume": "Les termes de cuisine de C : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 111
       },
       {
        "id": "dictionnaire-d",
@@ -7327,7 +8023,8 @@
        "resume": "Les termes de cuisine de D : 42 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 112
       },
       {
        "id": "dictionnaire-e",
@@ -7337,7 +8034,8 @@
        "resume": "Les termes de cuisine de E : 47 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 113
       },
       {
        "id": "dictionnaire-f-g",
@@ -7347,7 +8045,8 @@
        "resume": "Les termes de cuisine de F à G : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 114
       },
       {
        "id": "dictionnaire-h-l",
@@ -7357,7 +8056,8 @@
        "resume": "Les termes de cuisine de H à L : 44 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 115
       },
       {
        "id": "dictionnaire-m",
@@ -7367,7 +8067,8 @@
        "resume": "Les termes de cuisine de M : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 116
       },
       {
        "id": "dictionnaire-n-o",
@@ -7377,7 +8078,8 @@
        "resume": "Les termes de cuisine de N à O : 29 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 117
       },
       {
        "id": "dictionnaire-p",
@@ -7387,7 +8089,8 @@
        "resume": "Les termes de cuisine de P : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 118
       },
       {
        "id": "dictionnaire-q-r",
@@ -7397,7 +8100,8 @@
        "resume": "Les termes de cuisine de Q à R : 35 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 119
       },
       {
        "id": "dictionnaire-s",
@@ -7407,7 +8111,8 @@
        "resume": "Les termes de cuisine de S : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 120
       },
       {
        "id": "dictionnaire-t-z",
@@ -7417,7 +8122,8 @@
        "resume": "Les termes de cuisine de T à Z : 53 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 121
       }
      ]
     },
@@ -7433,7 +8139,8 @@
        "resume": "Convertir les recettes du monde entier : poids et volumes métriques, mesures américaines et britanniques (tasse, cuillères, once, livre, pinte), Fahrenheit et Celsius, thermostat du four, calibres des œufs et repères utiles.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 382
       },
       {
        "id": "temperatures-a-coeur",
@@ -7443,7 +8150,8 @@
        "resume": "Contrôler une cuisson au thermomètre : repères de goût (bleu, saignant, à point, bien cuit) pour le bœuf, l'agneau, le porc, la volaille et les poissons, et températures de sécurité sanitaire recommandées (viandes hachées, volailles, porc), avec les écarts entre les sources.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 394
       }
      ]
     },
@@ -7462,7 +8170,8 @@
         "ete",
         "automne",
         "hiver"
-       ]
+       ],
+       "numero": 41
       }
      ]
     },
@@ -7498,7 +8207,8 @@
        "resume": "Les livres et les sources sur lesquels repose le manuel : grands textes de la cuisine française (La Varenne, Menon, Carême, Escoffier), livres des chefs français et du monde, ouvrages de science culinaire, textes d'hygiène et de nutrition, sources en ligne de référence, et une liste de lecture pour progresser.",
        "saisons": [
         "toute-annee"
-       ]
+       ],
+       "numero": 27
       }
      ]
     }

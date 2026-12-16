@@ -28,12 +28,15 @@ DATA = RACINE / "data"
 
 TYPES = {
     "recette", "technique", "produit", "epice", "pays", "chef", "carnet",
-    "region", "style", "fromage", "vin", "dictionnaire", "article",
+    "region", "style", "fromage", "vin", "dictionnaire", "article", "histoire",
 }
 NIVEAUX = {"CAP", "BP", "Chef"}
 CLASSES_SECTION = {
     "science", "hygiene", "histoire", "critique", "astuce", "bp", "chef", "examen", "retenir",
     "temperatures", "adaptations", "sources",
+    # charte du 16/12/2026
+    "erreurs", "criteres", "jury", "dressage", "variantes", "versions", "conservation", "accords",
+    "antigaspi", "application", "videos", "voir", "durabilite",
 }
 
 erreurs = []
@@ -133,7 +136,8 @@ def main():
     # Le dictionnaire (annexe) est régénéré à partir des sections Vocabulaire des fiches.
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import dictionnaire
-    dictionnaire.main()
+    import controle
+    dico = dictionnaire.main()
     sommaire = yaml.safe_load((CONTENU / "sommaire.yaml").read_text(encoding="utf-8"))
     # Livres → parties : les parties sont numérotées dans l'ordre et gardent leur livre.
     parties, n = [], 0
@@ -178,6 +182,29 @@ def main():
             if ref not in fiches:
                 avertissements.append(f"{f['id']} : lien vers « {ref} », fiche pas encore écrite")
 
+    # Numéros fixes (planche, folio) : attribués une fois pour toutes, dans contenu/numeros.yaml
+    fnum = CONTENU / "numeros.yaml"
+    numeros = yaml.safe_load(fnum.read_text(encoding="utf-8")) if fnum.exists() else {}
+    numeros = numeros or {}
+    nouveaux = [fid for fid in sorted(fiches) if fid not in numeros]
+    suivant = max(numeros.values(), default=0) + 1
+    for fid in nouveaux:
+        numeros[fid] = suivant
+        suivant += 1
+    if nouveaux:
+        lignes = ["# Numéros fixes des fiches (planche et folio). Attribués une fois pour toutes par construire.py :",
+                  "# ne jamais modifier ni réutiliser un numéro, même si la fiche est supprimée."]
+        lignes += [f"{k}: {v}" for k, v in sorted(numeros.items(), key=lambda x: x[1])]
+        fnum.write_text("\n".join(lignes) + "\n", encoding="utf-8")
+    for fid, f in fiches.items():
+        f["numero"] = numeros[fid]
+
+    # Contrôle qualité (charte, section 10) : bloquant pour les fiches reprises (charte: 2)
+    schemas = {x.stem for x in (RACINE / "assets" / "schemas").glob("*.svg")}
+    bloquants, anciennes, avert_q = controle.controler(fiches, place, dico, schemas)
+    erreurs.extend(bloquants)
+    avertissements.extend(avert_q)
+
     if erreurs:
         print("ERREURS :")
         for e in erreurs:
@@ -199,7 +226,8 @@ def main():
 
     def resume(fid):
         f = fiches[fid]
-        return {k: f.get(k) for k in ("id", "titre", "type", "niveau", "resume", "saisons", "nom_origine") if f.get(k)}
+        return {k: f.get(k) for k in ("id", "titre", "type", "niveau", "resume", "saisons", "nom_origine", "numero",
+                                      "badges", "difficulte", "fidelite") if f.get(k)}
 
     som = {"titre": sommaire.get("titre", "L'Encyclopédie"), "parties": [],
            "livres": [{"id": l["id"], "numero": l["numero"], "titre": l["titre"], "description": l.get("description", ""),
@@ -218,6 +246,8 @@ def main():
     rech = [dict(resume(fid), t=texte_recherche(f),
                  partie=f.get("partie", {}).get("titre", "")) for fid, f in fiches.items()]
     (DATA / "recherche.json").write_text(json.dumps(rech, default=str, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+    (DATA / "dico.json").write_text(json.dumps(dico, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
     # Fichiers à garder hors ligne
     fichiers = ["./", "index.html", "manifest.webmanifest"]
@@ -239,13 +269,27 @@ def main():
     }
     (DATA / "version.json").write_text(json.dumps(version, default=str, ensure_ascii=False, indent=1), encoding="utf-8")
 
+    # Le service worker reçoit chaque fichier avec l'empreinte de son contenu : à la mise à jour,
+    # le téléphone ne retélécharge que les fichiers dont l'empreinte a changé.
+    def empreinte_de(fp):
+        chemin = RACINE / fp
+        if fp == "./" or not chemin.is_file():
+            chemin = RACINE / "index.html"
+        return hashlib.sha256(chemin.read_bytes()).hexdigest()[:12]
+    liste = [[fp, version["version"] if fp == "data/version.json" else empreinte_de(fp)] for fp in fichiers]
     gabarit = (RACINE / "outils" / "sw.gabarit.js").read_text(encoding="utf-8")
     sw = gabarit.replace("__VERSION__", version["version"]).replace(
-        "__FICHIERS__", json.dumps(fichiers, default=str, ensure_ascii=False, indent=1))
+        "__FICHIERS__", json.dumps(liste, ensure_ascii=False, separators=(",", ":")))
     (RACINE / "sw.js").write_text(sw, encoding="utf-8")
 
     for a in avertissements:
         print("  (à noter)", a)
+    n_rep = sum(1 for f in fiches.values() if f.get("charte") == 2)
+    print(f"Qualité : {n_rep} fiche(s) reprise(s), conformes à la charte ; "
+          f"{len(anciennes)} ancienne(s) fiche(s) à reprendre ({sum(len(v) for v in anciennes.values())} manquements)")
+    if "--qualite" in sys.argv:
+        for fid, pbs in sorted(anciennes.items()):
+            print(f"  {fid} : " + " ; ".join(pbs))
     print(f"OK : {len(fiches)} fiches, {len(fichiers)} fichiers hors ligne, version {version['version']}")
 
 

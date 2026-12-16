@@ -43,6 +43,23 @@ En cas de doute, la charte l'emporte sur ce fichier.
    à la main : corriger la fiche source ou ajouter/réécrire l'entrée dans les compléments.
 7. Lancer `python3 outils/construire.py` : il vérifie tout et régénère `data/` et `sw.js`. Ne jamais
    modifier `data/` ni `sw.js` à la main.
+8. **Fiche reprise** : ajouter `charte: 2` dans l'en-tête. Le contrôle qualité (`outils/controle.py`, charte §10)
+   devient alors **bloquant** pour cette fiche. Les anciennes fiches sont seulement comptées dans le bilan ;
+   `python3 outils/construire.py --qualite` donne le détail fiche par fiche.
+9. Lien vers le dictionnaire : `[mot](dico:cle)` (clé = le terme en minuscules sans accents, mots reliés par
+   des tirets : `beurre-manie`). Schéma : `![Légende](schema:id)` → `assets/schemas/id.svg`.
+10. Numéros fixes des fiches : `contenu/numeros.yaml`, attribués automatiquement, jamais modifiés à la main.
+
+## Tester (obligatoire avant chaque publication)
+
+`python3 outils/tester.py` ouvre l'appli dans **Firefox** (plié 412 px, déplié 884 px, chaque style, clair
+et sombre) et signale erreurs du code, pages cassées, « undefined », « NaN », « [[ ». Options : `--rapide`,
+`--pages fiche/<id> …`, `--captures` (images dans /tmp/captures, à regarder).
+Firefox n'est pas dans le dépôt : l'installer une fois par session si besoin, depuis conda-forge :
+télécharger micromamba (`conda.anaconda.org/conda-forge/linux-64/micromamba-*.tar.bz2`), puis
+`micromamba create -y -p /opt/ff -c conda-forge firefox geckodriver`, et `pip install --break-system-packages selenium`.
+
+Mises à jour : `sw.js` connaît l'empreinte de chaque fichier ; le téléphone ne retélécharge que ce qui a changé.
 
 ## Publier
 

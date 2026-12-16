@@ -290,3 +290,5 @@ dialog::backdrop { background: rgb(0 0 0 / .45); }
 [data-theme="carnet"] .carte-fiche, [data-theme="carnet"] .recherche-grande { background-image: var(--texture-surface); }
 [data-theme="carnet"] .carte-fiche { transform: rotate(-.25deg); }
 [data-theme="carnet"] .carte-fiche:nth-child(even) { transform: rotate(.3deg); }
+/* Terme du dictionnaire atteint par un lien [mot](dico:cle) */
+.terme-vise { background: color-mix(in srgb, var(--accent) 14%, transparent); border-radius: 6px; outline: 2px solid color-mix(in srgb, var(--accent) 40%, transparent); outline-offset: 2px; }

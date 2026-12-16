@@ -150,6 +150,18 @@ def main():
         ]
         (FICHES / f"dictionnaire-{g}.md").write_text("\n".join(lignes), encoding="utf-8")
     print(f"Dictionnaire : {total} termes en {len(GROUPES)} fiches")
+    # Index des termes pour les liens [mot](dico:cle) : cle -> (fiche du dictionnaire, terme affiché)
+    index = {}
+    for g in GROUPES:
+        for k, e in par_groupe[g]:
+            _, terme, _ = sorted(e["defs"], key=lambda x: x[0])[0]
+            index[cle_lien(terme)] = [f"dictionnaire-{g}", terme]
+    return index
+
+
+def cle_lien(terme):
+    """Clé d'un terme dans un lien : « Beurre manié » -> beurre-manie."""
+    return re.sub(r"[^a-z0-9]+", "-", cle(terme)).strip("-")
 
 
 if __name__ == "__main__":

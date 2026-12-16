@@ -1,14 +1,40 @@
 // Service worker de L'Encyclopédie — fichier GÉNÉRÉ par outils/construire.py, ne pas modifier.
 // Il garde une copie de tout le manuel dans le téléphone pour qu'il marche sans internet.
+// Mises à jour partielles : chaque fichier vient avec l'empreinte de son contenu ; à l'installation
+// d'une nouvelle version, un fichier dont l'empreinte n'a pas changé est recopié depuis l'ancienne copie
+// au lieu d'être retéléchargé.
 const VERSION = "__VERSION__";
 const CACHE = "encyclopedie-" + VERSION;
-const FICHIERS = __FICHIERS__;
+const FICHIERS = __FICHIERS__; // [chemin, empreinte]
+const MANIFESTE = "__manifeste__"; // dans chaque copie : { chemin: empreinte }
 
-self.addEventListener("install", (e) => {
-  // cache: "reload" force le téléchargement des fichiers neufs, sans passer par le cache du navigateur
-  // (sinon une mise à jour pouvait garder d'anciens fichiers CSS ou JS).
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FICHIERS.map((u) => new Request(u, { cache: "reload" })))));
-});
+async function installer() {
+  const neuf = await caches.open(CACHE);
+  // Retrouver l'ancienne copie la plus récente et son manifeste
+  let ancien = null, anciennes = {};
+  for (const nom of await caches.keys()) {
+    if (nom === CACHE || !nom.startsWith("encyclopedie-")) continue;
+    const c = await caches.open(nom);
+    const m = await c.match(MANIFESTE);
+    if (m) { ancien = c; anciennes = await m.json(); }
+  }
+  const manifeste = {};
+  const aTelecharger = [];
+  for (const [chemin, emp] of FICHIERS) {
+    manifeste[chemin] = emp;
+    const garde = ancien && anciennes[chemin] === emp ? await ancien.match(chemin) : null;
+    if (garde) await neuf.put(chemin, garde);
+    else aTelecharger.push(chemin);
+  }
+  // cache: "reload" force le téléchargement des fichiers neufs, sans passer par le cache du navigateur.
+  // Par paquets de 20 pour ne pas saturer le réseau du téléphone.
+  for (let i = 0; i < aTelecharger.length; i += 20) {
+    await neuf.addAll(aTelecharger.slice(i, i + 20).map((u) => new Request(u, { cache: "reload" })));
+  }
+  await neuf.put(MANIFESTE, new Response(JSON.stringify(manifeste), { headers: { "Content-Type": "application/json" } }));
+}
+
+self.addEventListener("install", (e) => e.waitUntil(installer()));
 
 self.addEventListener("activate", (e) => {
   e.waitUntil(
