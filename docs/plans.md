@@ -1,0 +1,73 @@
+# L'Encyclopédie — Plans
+
+Version du 16 décembre 2026. Remplace le plan de travail et le cahier des charges du 11 décembre 2026.
+Même contenu ici et dans le document « Manuel de cuisine — Plans » sur claude.ai, où Lucas suit l'avancement.
+Les règles d'écriture et de contenu sont dans la **Charte** ; le sommaire détaillé dans `docs/sommaire-cible.md`.
+
+## 1. Le chantier de reprise
+
+Décidé le 16/12/2026 après une analyse complète du code et du contenu et deux questionnaires (198 réponses).
+Constat : moteur solide, contenu très inégal (les fiches de base écrites le premier jour sont trop minces),
+sources pas toujours sûres, apparence et organisation à revoir. Décision : **tout repasser, fiche par fiche**.
+
+| Étape | Contenu | Statut |
+| --- | --- | --- |
+| 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
+| 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | À faire |
+| 3. Fiches modèles | Une vraie fiche par type (recette, technique, produit, famille, épice, fromage, vin, cépage, pays, région, province, chef, histoire, article), validée par Lucas | À faire |
+| 4. Reprise du contenu | Par lots (une partie entière), dans l'ordre du sommaire, Le métier en dernier | À faire |
+
+Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
+
+## 2. Cahier des charges — le contenu
+
+| Domaine | Décision |
+| --- | --- |
+| Produits | Une fiche par famille **et** une fiche par produit (bien au-delà des seuls grands produits) ; une fiche par espèce de poisson, de crustacé, de coquillage, de volaille et de gibier ; schéma de l'animal + une fiche par grand morceau de viande ; races et signes de qualité détaillés ; variétés en tableau détaillé ; pêche responsable détaillée ; plantes sauvages et champignons avec la sécurité de cueillette ; œufs d'autres espèces et œufs de poisson ; tous les fromages sous signe de qualité + grands fromages étrangers |
+| Techniques | Fiches par famille de gestes, chaque geste détaillé ; critères de réussite ; recettes d'application ; matériel par famille ; températures partout + tableaux en annexe |
+| Recettes de base | Les grandes dérivées (béarnaise, chiboust…) ont leur fiche ; les petites restent dans la fiche mère |
+| Pâtisserie | Tout : bases, entremets modernes (une fiche par technique de montage), chocolat et sucre artistiques (niveau concours), glaces, desserts à l'assiette ; pain et viennoiserie pour le four de maison |
+| Savoir-faire | Charcuterie complète (pâtés, salaisons, saucisses, confits, fumage), sécurité détaillée et chiffrée ; conserves ; fermentation complète (légumes, boissons, koji et garums, bière, cidre, hydromel) ; produits laitiers maison ; cuisine moderne développée ; cuisine végétale développée ; allergies et régimes détaillés ; anti-gaspillage (partie + section dans les fiches) |
+| Cuisine française | Répertoire national par type de plat ; ~30 provinces culinaires, chacune avec sa fiche et 15 à 20 recettes minimum |
+| Cuisines du monde | Toutes les grandes cuisines (~42) ; régions pour les grands pays ; au moins 20 recettes par pays ; recette fidèle + substitut pour les ingrédients introuvables |
+| Chefs | Un portrait par chef cité ; controverses mentionnées, sourcées ; partie MOF ; classement par spécialité et époque, index par pays |
+| Histoire | Une partie dédiée, une fiche par grande période |
+| Boissons | Vins : toutes les régions et appellations (fiche par région + tableau), une fiche par pays viticole, une par grand cépage ; bières, cidres, spiritueux, thés, cafés : culture générale ; cocktails classiques + créations de grands bartenders ; accords dans les recettes quand c'est pertinent |
+| Métier (en dernier) | Fiches examen ; métiers voisins ; sécurité au travail (seulement ici) |
+| Annexes | Dictionnaire illustré avec l'anglais ; tables ; calendrier ; chronologie ; index des signes de qualité ; index des chefs et des recettes ; index par ingrédient ; bibliographie |
+| Indépendance | Pas de documents du CFA ; badge Examen selon le référentiel officiel |
+
+## 3. Cahier des charges — l'appli
+
+| Domaine | Décision |
+| --- | --- |
+| Styles | **6 styles** : Livre illustré, Carnet de chef (gardés), Bistrot parisien, Brigade inox, Grimoire 1900, Japonais épuré (nouveaux) ; Magazine retiré. Chaque style en clair **et** en sombre, avec 2 ou 3 variantes de couleur, chacune vérifiée partout. **EB Garamond partout** pour le texte. Taille et interligne actuels conservés. |
+| Illustrations | Dessins plus variés ; dessin propre pour les grands plats ; schémas pour gestes clés, découpes, dressages ; numéros de planche et de folio **fixes** |
+| Fold déplié | Recette côte à côte (ingrédients \| étapes) ; sommaire du chapitre à gauche + fiche à droite ; lien ouvert à côté (gardé) ; pas de texte en deux colonnes ; mode cuisine : étape à gauche, ingrédients et minuteurs à droite |
+| Fiche | Table des matières cliquable ; sections repliables (ouvertes par défaut) ; onglets recette : Ingrédients, Progression, Étapes, Savoir, Fiche tech. ; badges Examen CAP, Grand classique, Recette de chef, BP/Chef, Nouveau/Revu ; difficulté 1 à 5 ; pas de date de vérification affichée ; pas de boutons fiche précédente/suivante |
+| Accueil et navigation | Accueil : reprendre la lecture, fiche du jour (au hasard, hors dictionnaire), de saison (variée chaque jour) ; barre du bas inchangée ; listes de fiches en cartes ou en liste compacte au choix ; filtres dans les chapitres ; tri par saison ; écran d'ouverture et animations gardés |
+| Recherche | Résultats groupés par type ; tolérante aux fautes ; outil « Que cuisiner avec… » |
+| Mode cuisine | Ingrédients de l'étape sous l'étape ; plusieurs recettes à la fois (depuis un menu avec ordre commun des tâches, ou à la volée) ; toucher la moitié droite = suivante, gauche = précédente ; notes perso par étape |
+| Minuteurs | Toutes les durées d'une étape ; alerte appli fermée (notifications Firefox, pour les minuteurs seulement) ; minuteur libre |
+| Quantités | Arrondis de cuisine |
+| Outils | Gardés : courses (inchangée), menus, convertisseur (+ volume/poids par ingrédient, gélifiants, levures), index et saisons (fusionnés avec dictionnaire et calendrier). Nouveaux : coût et prix de vente (depuis la fiche technique et calculateur libre), calcul de salaison avec suivi du séchage dans le carnet, rétroplanning de production, température à cœur express |
+| Carnet et mes recettes | Lier un essai à une fiche ; transformer un essai en recette perso ; livre « Mes recettes » ; « Faire ma version » d'une recette ; suivi du levain (rafraîchis, rappels, journal) ; favoris en listes nommées |
+| Partage | PDF sobre et imprimable (une recette sur une page A4 quand c'est possible) : fiche, menu entier, mes recettes et carnet ; notes perso au choix |
+| Données perso | Restent dans le téléphone (sauvegarde manuelle avec rappel) ; signalements retirés (Lucas écrit directement à Claude) |
+| Mises à jour | Automatiques (sauf en mode cuisine) ; écran des nouveautés gardé ; tout le manuel hors ligne même lourd → **mises à jour partielles** (ne retélécharger que ce qui change) |
+| Code | Sans framework ni compilation, découpé en modules ; GitHub Pages ; contrôle qualité bloquant ; tests automatiques dans **Firefox** à chaque publication (plié, déplié, clair, sombre, chaque style) |
+
+## 4. Le sommaire
+
+9 livres + annexes, détaillés dans `docs/sommaire-cible.md` :
+I Le métier · II Les produits · III Les techniques · IV La pâtisserie et la boulangerie · V Les savoir-faire ·
+VI La cuisine française · VII Les cuisines du monde · VIII Histoire et grands chefs · IX La cave et les boissons · Annexes,
+plus le livre « Mes recettes » créé par l'appli.
+
+## 5. Suivi
+
+| Date | Étape | Ce qui a été fait |
+| --- | --- | --- |
+| 11-16/12/2026 | Première version | 418 fiches publiées, dictionnaire de 671 termes |
+| 16/12/2026 | Analyse et questionnaires | Analyse du code et du contenu ; 198 réponses |
+| 16/12/2026 | Étape 1 | Charte et sommaire cible |
