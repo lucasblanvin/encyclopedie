@@ -1,6 +1,13 @@
 {
- "version": "5129bd76b2",
+ "version": "c599a026bc",
  "nouveautes": [
+  {
+   "date": "2026-12-16",
+   "titre": "Annexes : bibliographie",
+   "details": [
+    "Grands textes, science, livres des chefs français et du monde, hygiène, sources en ligne, liste de lecture"
+   ]
+  },
   {
    "date": "2026-12-16",
    "titre": "Annexes : calendrier des saisons",
@@ -972,5 +979,5 @@
    ]
   }
  ],
- "fiches": 417
+ "fiches": 418
 }

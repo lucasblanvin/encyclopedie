@@ -5701,7 +5701,18 @@
     {
      "id": "bibliographie",
      "titre": "Bibliographie",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "bibliographie",
+       "titre": "Bibliographie",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Les livres et les sources sur lesquels repose le manuel : grands textes de la cuisine française (La Varenne, Menon, Carême, Escoffier), livres des chefs français et du monde, ouvrages de science culinaire, textes d'hygiène et de nutrition, sources en ligne de référence, et une liste de lecture pour progresser.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   }
