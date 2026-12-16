@@ -1,0 +1,118 @@
+# Définitions de base pour le dictionnaire (annexe).
+# Le dictionnaire reprend d'abord les sections « Vocabulaire » des fiches et la fiche
+# vocabulaire-professionnel ; ce fichier ajoute les mots de base qui n'y figurent pas.
+# Chaque entrée : terme, def (définition courte, à nos mots), fiches (ids des fiches qui en parlent).
+
+# --- Gestes ---
+- {terme: Assaisonner, def: "Ajouter sel, poivre et condiments pour relever le goût ; on goûte et on rectifie en fin de cuisson.", fiches: [sel-vinaigres-condiments]}
+- {terme: Caraméliser, def: "Cuire du sucre jusqu'à la couleur caramel ; par extension, colorer en surface un aliment sucré ou glacé.", fiches: [sirops-caramel]}
+- {terme: Crémer, def: "Travailler beurre et sucre jusqu'à obtenir une texture lisse et légère, comme une crème ; aussi : ajouter de la crème.", fiches: [creme-au-beurre]}
+- {terme: Décanter, def: "Laisser reposer un liquide pour que les impuretés tombent au fond, puis le verser doucement sans les reprendre.", fiches: [glace-demi-glace]}
+- {terme: Désosser, def: "Retirer les os d'une pièce de viande ou de volaille sans abîmer la chair.", fiches: [desosser]}
+- {terme: Détendre, def: "Rendre une préparation plus souple ou plus fluide en ajoutant un liquide (lait, fond, crème).", fiches: [creme-patissiere]}
+- {terme: Dorer, def: "Badigeonner de dorure (œuf battu) pour donner une belle couleur à la cuisson ; aussi : colorer en cuisant.", fiches: [pate-feuilletee]}
+- {terme: Dresser, def: "Disposer les éléments d'un plat sur l'assiette ou le plat de service, au moment d'envoyer.", fiches: [annonces-service]}
+- {terme: Émonder, def: "Retirer la peau d'un fruit ou d'un légume (tomate, amande, pêche) après un court passage à l'eau bouillante puis à l'eau glacée.", fiches: [preparer-legumes-fruits]}
+- {terme: Escaloper, def: "Couper en tranches fines et larges, en biais (escalopes de viande, de poisson, de champignon).", fiches: [parer-detailler-viandes]}
+- {terme: Évider, def: "Retirer le cœur ou l'intérieur d'un fruit ou d'un légume (pomme, tomate) pour le garnir ou le cuire.", fiches: [tarte-tatin]}
+- {terme: Façonner, def: "Donner sa forme définitive à une pâte ou à une préparation (pain, boulettes, croquettes).", fiches: [pain-de-seigle-kayser]}
+- {terme: Farcir, def: "Garnir l'intérieur d'un aliment avec une farce.", fiches: [farces]}
+- {terme: Ficeler, def: "Maintenir une pièce avec de la ficelle de cuisine pour qu'elle garde sa forme à la cuisson.", fiches: [ficeler-barder-larder]}
+- {terme: Fontaine, def: "Farine disposée en cercle, avec un creux au centre où l'on verse les liquides avant de mélanger.", fiches: [pate-brisee]}
+- {terme: Frasage, def: "Première phase du pétrissage : mélanger farine et eau à petite vitesse jusqu'à une pâte homogène.", fiches: [pain-de-seigle-kayser]}
+- {terme: Gratiner, def: "Faire dorer la surface d'un plat sous la salamandre ou au four (souvent avec fromage, chapelure ou sauce).", fiches: [modes-de-cuisson]}
+- {terme: Lever, def: "Prélever proprement une partie (lever les filets d'un poisson, les suprêmes d'une volaille) ; pour une pâte, gonfler sous l'effet de la levure.", fiches: [lever-filets]}
+- {terme: Macérer, def: "Laisser tremper un aliment (souvent des fruits) dans un liquide aromatique (alcool, sirop) pour le parfumer.", fiches: [cuisiner-avec-les-alcools]}
+- {terme: Marquer, def: "Préparer une cuisson (marquer en cuisson) : mettre en place la pièce, la garniture et le liquide dans le récipient.", fiches: [braiser]}
+- {terme: Masquer, def: "Recouvrir entièrement un aliment ou un gâteau d'une couche de sauce, de crème ou de glaçage.", fiches: [creme-au-beurre]}
+- {terme: Mijoter, def: "Cuire doucement et longtemps, à petits frémissements.", fiches: [ragouts]}
+- {terme: Paner, def: "Enrober de farine, d'œuf battu (anglaise) puis de chapelure avant de cuire.", fiches: [costoletta-milanese]}
+- {terme: Réserver, def: "Mettre de côté une préparation, au chaud ou au froid selon le cas, en attendant de l'utiliser.", fiches: []}
+- {terme: Rôtir, def: "Cuire au four ou à la broche, à feu vif, avec de la matière grasse, en arrosant.", fiches: [rotir]}
+- {terme: Saumurer, def: "Plonger un aliment dans une saumure (eau salée, parfois sucrée et aromatisée) pour le conserver ou l'assaisonner à cœur.", fiches: [marinades]}
+- {terme: Tailler, def: "Couper des légumes ou des fruits en formes et dimensions régulières (brunoise, julienne…).", fiches: [taillages-legumes]}
+- {terme: Tomber, def: "Faire cuire à couvert, sans coloration, des légumes riches en eau jusqu'à ce qu'ils perdent leur volume (faire tomber des épinards) ; tomber à glace : réduire jusqu'à consistance sirupeuse.", fiches: [cuissons-legumes]}
+- {terme: Confire, def: "Cuire lentement et conserver un aliment dans une matière grasse (confit de canard), du sucre (fruits confits) ou du sel (citrons confits).", fiches: [confit-canard-martini, citrons-confits]}
+- {terme: Fumer, def: "Exposer un aliment à la fumée d'un bois, à froid ou à chaud, pour le parfumer et aider à sa conservation.", fiches: [fumage]}
+- {terme: Frire, def: "Cuire en plongeant dans un bain de matière grasse très chaude.", fiches: [frire]}
+- {terme: Griller, def: "Cuire par contact avec une source de chaleur vive (gril, plancha, braise), sans liquide.", fiches: [griller]}
+- {terme: Glacer à blanc, def: "Cuire des légumes avec un peu d'eau, de beurre et de sucre jusqu'à évaporation, pour les enrober d'une pellicule brillante sans coloration.", fiches: [cuissons-legumes]}
+- {terme: Glacer à brun, def: "Comme glacer à blanc, mais en poursuivant jusqu'à une légère coloration caramélisée.", fiches: [cuissons-legumes]}
+- {terme: À l'anglaise, def: "Cuisson à l'eau bouillante salée (légumes) ; panure à l'anglaise : farine, œuf battu, chapelure.", fiches: [cuissons-legumes]}
+- {terme: Étouffée, def: "Cuisson à l'étouffée : à couvert, à feu doux, presque sans liquide, l'aliment cuisant dans sa propre vapeur.", fiches: [modes-de-cuisson]}
+- {terme: Envoyer, def: "Faire partir un plat de la cuisine vers la salle, à l'annonce du chef (« Envoyez ! »).", fiches: [annonces-service]}
+
+# --- Taillages ---
+- {terme: Brunoise, def: "Petits dés de 1 à 3 mm de côté (souvent 2 mm).", fiches: [taillages-legumes]}
+- {terme: Macédoine, def: "Dés de 4 à 5 mm de côté ; aussi le mélange de légumes taillés ainsi.", fiches: [taillages-legumes]}
+- {terme: Julienne, def: "Bâtonnets très fins, de 1 à 2 mm d'épaisseur et 4 à 6 cm de long.", fiches: [taillages-legumes]}
+- {terme: Bâtonnets, def: "Taillage en petites baguettes ; la jardinière mesure 4 à 5 mm d'épaisseur et 3,5 à 5 cm de long.", fiches: [taillages-legumes]}
+- {terme: Dés, def: "Cubes réguliers ; selon la taille : brunoise, macédoine, mirepoix.", fiches: [taillages-legumes]}
+- {terme: Chiffonnade, def: "Feuilles (salade, oseille, basilic) roulées puis taillées en fines lanières.", fiches: [ciseler-hacher-emincer]}
+- {terme: Filet, def: "Partie charnue levée le long de l'arête d'un poisson ; en boucherie, muscle tendre situé sous les lombes.", fiches: [lever-filets]}
+
+# --- Fonds, sauces, liaisons ---
+- {terme: Fond, def: "Bouillon de base, blanc ou brun, obtenu en cuisant os, parures et garniture aromatique ; il sert à mouiller et à faire les sauces.", fiches: [fond-blanc-veau, fond-brun-veau]}
+- {terme: Fond blanc, def: "Fond cuit sans coloration préalable des os et de la garniture.", fiches: [fond-blanc-veau, fond-blanc-volaille]}
+- {terme: Fond brun, def: "Fond dont les os et la garniture sont d'abord colorés au four ou au sautoir.", fiches: [fond-brun-veau]}
+- {terme: Jus, def: "Liquide de cuisson concentré d'une viande, dégraissé et réduit ; jus lié : épaissi à la fécule.", fiches: [jus-de-veau]}
+- {terme: Glace de viande, def: "Fond brun réduit jusqu'à une consistance sirupeuse, qui se fige en refroidissant.", fiches: [glace-demi-glace]}
+- {terme: Court-bouillon, def: "Liquide aromatique (eau, vin ou vinaigre, légumes, aromates) pour pocher poissons et crustacés.", fiches: [court-bouillon-nage]}
+- {terme: Roux, def: "Mélange de matière grasse et de farine cuit ensemble, blanc, blond ou brun, pour lier un liquide.", fiches: [roux]}
+- {terme: Beurre manié, def: "Beurre mélangé à froid avec de la farine, ajouté en fin de cuisson pour lier rapidement une sauce.", fiches: [roux]}
+- {terme: Béchamel, def: "Sauce mère blanche : roux blanc mouillé au lait.", fiches: [sauce-bechamel]}
+- {terme: Hollandaise, def: "Sauce émulsionnée chaude : jaunes d'œufs montés en sabayon puis beurre (clarifié ou non).", fiches: [sauce-hollandaise]}
+- {terme: Béarnaise, def: "Sauce émulsionnée chaude au beurre et aux jaunes, parfumée d'une réduction d'échalote, d'estragon et de vinaigre.", fiches: [sauce-bearnaise]}
+- {terme: Mayonnaise, def: "Sauce émulsionnée froide : huile montée sur jaune d'œuf, moutarde et vinaigre ou citron.", fiches: [sauce-mayonnaise]}
+- {terme: Vinaigrette, def: "Sauce froide instable : vinaigre, sel, poivre et huile (souvent 1 volume de vinaigre pour 3 d'huile).", fiches: [vinaigrette-sauces-froides]}
+- {terme: Beurre blanc, def: "Réduction d'échalote, de vin blanc et de vinaigre, montée au beurre froid.", fiches: [beurre-blanc]}
+- {terme: Nappe, def: "Consistance d'une sauce ou d'une crème qui recouvre le dos d'une cuillère (crème anglaise « à la nappe »).", fiches: [creme-anglaise]}
+
+# --- Pâtisserie ---
+- {terme: Crème anglaise, def: "Crème cuite de lait, jaunes et sucre, cuite à la nappe, sans ébullition.", fiches: [creme-anglaise]}
+- {terme: Crème pâtissière, def: "Crème de lait, jaunes, sucre et amidon (farine ou poudre à crème), cuite jusqu'à ébullition.", fiches: [creme-patissiere]}
+- {terme: Ganache, def: "Émulsion de chocolat et de crème (parfois de beurre).", fiches: [ganache-chocolat]}
+- {terme: Meringue, def: "Blancs d'œufs montés et sucrés ; française, italienne ou suisse selon la façon d'ajouter le sucre.", fiches: [meringues]}
+- {terme: Pâte brisée, def: "Pâte friable de farine, beurre, eau et sel, peu travaillée, pour tartes et quiches.", fiches: [pate-brisee]}
+- {terme: Pâte sablée, def: "Pâte sucrée, très friable, obtenue en sablant la farine avec le beurre.", fiches: [pate-sucree-sablee]}
+- {terme: Pâte feuilletée, def: "Pâte faite de couches alternées de détrempe et de beurre, obtenues par tourage ; elle gonfle en feuillets à la cuisson.", fiches: [pate-feuilletee]}
+- {terme: Pâte à choux, def: "Panade d'eau ou de lait, de beurre et de farine, desséchée puis additionnée d'œufs ; elle gonfle et se creuse à la cuisson.", fiches: [pate-a-choux]}
+- {terme: Génoise, def: "Biscuit léger d'œufs entiers et de sucre montés au bain-marie, puis de farine.", fiches: [genoise]}
+- {terme: Chablonner, def: "Étaler une fine couche de chocolat fondu sur un biscuit ou une pâte pour l'imperméabiliser ou faciliter le démoulage.", fiches: []}
+
+# --- Science ---
+- {terme: Réaction de Maillard, def: "Réaction entre sucres et protéines, à la chaleur, qui donne aux aliments leur couleur brune et leurs arômes grillés.", fiches: [modes-de-cuisson, sciences-aliments]}
+- {terme: Coagulation, def: "Prise des protéines sous l'effet de la chaleur ou d'un acide (œuf qui cuit, lait qui caille).", fiches: [appareil-creme-prise, sciences-aliments]}
+
+# --- Produits et plats ---
+- {terme: Abats, def: "Parties comestibles d'un animal autres que la viande des muscles (foie, rognons, ris, langue, tripes…).", fiches: [abats]}
+- {terme: Blanquette, def: "Ragoût blanc : viande cuite dans un fond blanc, sans coloration, liée à la crème et aux jaunes.", fiches: [blanquette-de-veau, ragouts]}
+- {terme: Ragoût, def: "Pièces de viande cuites dans un liquide lié, à couvert ; brun (avec coloration) ou blanc.", fiches: [ragouts]}
+- {terme: Sauté, def: "Ragoût de pièces de viande saisies puis cuites dans une sauce (sauté de veau) ; aussi : cuit à feu vif dans une sauteuse.", fiches: [sauter]}
+- {terme: Croûtons, def: "Petits morceaux de pain dorés au beurre ou à l'huile, servis avec potages ou garnitures.", fiches: [garnitures-classiques]}
+
+# --- Matériel ---
+- {terme: Chinois, def: "Passoire conique à maille fine, pour filtrer fonds et sauces.", fiches: [materiel-cuisine]}
+- {terme: Écumoire, def: "Grande cuillère plate et percée, pour écumer et égoutter.", fiches: [materiel-cuisine]}
+- {terme: Cul-de-poule, def: "Bassine ronde à fond arrondi, en inox, pour mélanger et fouetter.", fiches: [materiel-cuisine]}
+- {terme: Rondeau, def: "Grande casserole basse à deux anses, pour braiser et cuire en sauce.", fiches: [materiel-cuisine]}
+- {terme: Salamandre, def: "Gril à chaleur venant du haut, pour gratiner et glacer.", fiches: [materiel-cuisine]}
+- {terme: Toque, def: "Coiffe du cuisinier, qui fait partie de la tenue et retient les cheveux.", fiches: [hygiene-personnel]}
+
+# --- Organisation, hygiène, gestion ---
+- {terme: Commis, def: "Cuisinier débutant de la brigade, qui assiste un chef de partie.", fiches: [brigade]}
+- {terme: Garde-manger, def: "Poste de la brigade chargé des préparations froides ; aussi : le local froid où l'on stocke.", fiches: [brigade]}
+- {terme: Saucier, def: "Chef de partie chargé des sauces et des viandes en sauce.", fiches: [brigade]}
+- {terme: Entremétier, def: "Chef de partie chargé des légumes, des potages, des œufs et des garnitures.", fiches: [brigade]}
+- {terme: Marche en avant, def: "Principe d'organisation : les produits avancent du sale vers le propre, sans retour en arrière ni croisement.", fiches: [marche-en-avant]}
+- {terme: HACCP, def: "Méthode d'analyse des dangers et de maîtrise des points critiques, base du plan de maîtrise sanitaire.", fiches: [haccp]}
+- {terme: Traçabilité, def: "Possibilité de retrouver l'origine d'un produit et son parcours (étiquettes, bons de livraison, registres).", fiches: [reception-tracabilite]}
+- {terme: FIFO, def: "« Premier entré, premier sorti » : on utilise d'abord les produits les plus anciens.", fiches: [couts-prix-de-vente]}
+- {terme: Fiche technique, def: "Document qui décrit une recette : ingrédients, quantités, étapes, coût et rendement.", fiches: [fiche-technique-economat]}
+- {terme: Bon de commande, def: "Document qui passe commande des marchandises au fournisseur ou à l'économat.", fiches: [fiche-technique-economat]}
+- {terme: Coefficient, def: "Nombre par lequel on multiplie le coût matière pour obtenir le prix de vente.", fiches: [couts-prix-de-vente]}
+
+# --- Définitions réécrites (la ligne d'origine dépend de son contexte dans la fiche) ---
+- {terme: Battuto, def: "En Italie, hachis aromatique cru (oignon, carotte, céleri, parfois ail ou pancetta) ; cuit doucement dans la matière grasse, il devient le soffritto.", fiches: [italie]}
+- {terme: Baharat, def: "Mot arabe qui signifie « épices » : mélange du Moyen-Orient à dominante de poivre, avec piment de la Jamaïque, cannelle et girofle.", fiches: [melanges-orient-maghreb]}
+- {terme: Dukkah, def: "Mélange égyptien (le nom vient du verbe « piler ») de noisettes, sésame, coriandre et cumin grillés, concassés grossièrement.", fiches: [melanges-orient-maghreb]}

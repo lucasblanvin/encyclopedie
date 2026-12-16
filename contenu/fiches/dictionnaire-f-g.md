@@ -1,0 +1,94 @@
+---
+id: dictionnaire-f-g
+type: article
+titre: "Dictionnaire : F à G"
+niveau: CAP
+resume: "Les termes de cuisine de F à G : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+saisons: [toute-annee]
+allergenes: []
+tags: [dictionnaire, vocabulaire, lexique, annexe]
+# Fiche générée par outils/dictionnaire.py : ne pas modifier à la main.
+---
+
+Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Lexique de base de l'examen : [vocabulaire professionnel](fiche:vocabulaire-professionnel).
+
+## F
+
+- **Façonner** : Donner sa forme définitive à une pâte ou à une préparation (pain, boulettes, croquettes). → [Pain de seigle d'Éric Kayser](fiche:pain-de-seigle-kayser)
+- **Farcir** : Garnir l'intérieur d'un aliment avec une farce. → [Les farces](fiche:farces)
+- **Farofa** : Farine de manioc grillée et assaisonnée. → [Le Brésil](fiche:bresil)
+- **Ficeler** : Maintenir une pièce avec de la ficelle de cuisine pour qu'elle garde sa forme à la cuisson. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
+- **Fiche de données de sécurité (FDS)** : Document du fabricant qui décrit les dangers d'un produit et les précautions. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
+- **Fiche technique** : Document qui décrit une recette : ingrédients, quantités, étapes, coût et rendement. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
+- **Fiel** : Vésicule biliaire. → [Les abats](fiche:abats)
+- **FIFO** : « Premier entré, premier sorti » : on utilise d'abord les produits les plus anciens. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
+- **Fil** : Le tranchant de la lame. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux)
+- **Filet** : Partie charnue levée le long de l'arête d'un poisson ; en boucherie, muscle tendre situé sous les lombes. → [Lever les filets d'un poisson](fiche:lever-filets)
+- **Fileter** : Lever les filets. → [Lever les filets d'un poisson](fiche:lever-filets)
+- **Filmer au contact** : Poser le film directement sur la crème. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
+- **Fines herbes** : Persil, cerfeuil, ciboulette, estragon. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [La vinaigrette et les sauces froides](fiche:vinaigrette-sauces-froides)
+- **Flamber** : Brûler le duvet d'une volaille ; ou enflammer un alcool.
+- **Fleurines** : Failles naturelles qui ventilent les caves. → [Le roquefort (AOP)](fiche:roquefort)
+- **Flexitarien** : Qui réduit sans supprimer la viande. → [La cuisine végétale](fiche:cuisine-vegetale)
+- **Foisonner** : Incorporer de l'air pour augmenter le volume. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
+- **Foncer** : Garnir un moule de pâte. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
+- **Fond** : Bouillon de base, blanc ou brun, obtenu en cuisant os, parures et garniture aromatique ; il sert à mouiller et à faire les sauces. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond brun de veau](fiche:fond-brun-veau)
+- **Fond blanc** : Fond cuit sans coloration préalable des os et de la garniture. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond blanc de volaille](fiche:fond-blanc-volaille)
+- **Fond brun** : Fond dont les os et la garniture sont d'abord colorés au four ou au sautoir. → [Fond brun de veau](fiche:fond-brun-veau)
+- **Fond de poêlage** : Sauce faite avec les sucs et la matignon. → [Poêler (cuisson en cocotte)](fiche:poeler)
+- **Fontaine** : Farine disposée en cercle, avec un creux au centre où l'on verse les liquides avant de mélanger. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
+- **Food truck** : Camion-cuisine. → [La street food, cuisine de rue du monde](fiche:street-food)
+- **Fouler** : Presser dans le chinois (à éviter pour un fond clair). → [Fond blanc de veau](fiche:fond-blanc-veau)
+- **Fraise** : Mésentère (membrane de l'intestin) du veau. → [Les abats](fiche:abats)
+- **Fraiser** : Écraser une pâte avec la paume. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
+- **Frasage** : Première phase du pétrissage : mélanger farine et eau à petite vitesse jusqu'à une pâte homogène. → [Pain de seigle d'Éric Kayser](fiche:pain-de-seigle-kayser)
+- **Frémir** : Être au bord de l'ébullition.
+- **Frémissement** : Quelques petites bulles en surface, environ 90 à 95 °C. → [Pocher, cuire à la vapeur, en papillote](fiche:pocher-vapeur)
+- **Fricandeau** : Pièce de veau piquée et braisée. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
+- **Fricassée** : Ragoût à blanc de volaille ou de veau raidi au beurre. → [Les ragoûts (bruns et blancs)](fiche:ragouts)
+- **Frire** : Cuire en plongeant dans un bain de matière grasse très chaude. → [Frire](fiche:frire)
+- **Fritto misto** : Friture mélangée. → [L'Italie](fiche:italie)
+- **Froid positif** : Au-dessus de 0 °C ; **froid négatif** : en dessous. → [Les températures réglementaires](fiche:temperatures-reglementaires)
+- **Fruitière** : Fromagerie de village où les éleveurs mettent leur lait en commun. → [Le comté (AOP)](fiche:comte)
+- **Fumer** : Exposer un aliment à la fumée d'un bois, à froid ou à chaud, pour le parfumer et aider à sa conservation. → [Fumer à froid et à chaud](fiche:fumage)
+- **Fumet** : Fond court de poisson (ou de champignons, de gibier). → [Fumet de poisson](fiche:fumet-poisson)
+- **Fusil** : Tige qui redresse le fil. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux)
+## G
+
+- **Gaeng** : Curry, plat en sauce. → [La Thaïlande](fiche:thailande)
+- **Gaiwan** : Tasse chinoise à couvercle pour infuser. → [Le thé](fiche:le-the)
+- **Ganache** : Émulsion de chocolat et de crème (parfois de beurre). → [Chocolat, ganache et tempérage](fiche:ganache-chocolat)
+- **Garam masala** : « Mélange chaud » d'épices torréfiées, ajouté en fin de cuisson. → [L'Inde](fiche:inde)
+- **Garde-manger** : Poste de la brigade chargé des préparations froides ; aussi : le local froid où l'on stocke. → [La brigade de cuisine](fiche:brigade)
+- **Gari** : Gingembre mariné au vinaigre, servi avec les sushis. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma)
+- **Garum** : Sauce fermentée (à l'origine romaine, à base de poisson) ; Noma en fait avec toutes sortes de produits. → [René Redzepi](fiche:rene-redzepi)
+- **Gastronomie moléculaire** : Étude scientifique des transformations des aliments en cuisine (Hervé This). → [Pierre Gagnaire](fiche:pierre-gagnaire)
+- **Genévrier** : L'arbuste qui donne le genièvre. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines)
+- **Génoise** : Biscuit léger d'œufs entiers et de sucre montés au bain-marie, puis de farine. → [Génoise](fiche:genoise)
+- **Ghee** : Beurre clarifié cuit. → [L'Inde](fiche:inde)
+- **Gigue** : Cuisse du grand gibier. → [Le gibier](fiche:le-gibier)
+- **Gin khao** : Manger (littéralement « manger du riz »). → [La Thaïlande](fiche:thailande)
+- **Givre** : Cristaux de vanilline à la surface d'une gousse. → [La vanille](fiche:vanille)
+- **Glace de viande** : Fond brun réduit jusqu'à une consistance sirupeuse, qui se fige en refroidissant. → [Glaces et demi-glace](fiche:glace-demi-glace)
+- **Glacer** : Rendre brillant (légumes, viande, sauce dorée à la salamandre, glaçage). → [Les sauces de poisson](fiche:sauces-poisson), [Tourner les légumes](fiche:tourner-legumes)
+- **Glacer à blanc** : Cuire des légumes avec un peu d'eau, de beurre et de sucre jusqu'à évaporation, pour les enrober d'une pellicule brillante sans coloration. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
+- **Glacer à brun** : Comme glacer à blanc, mais en poursuivant jusqu'à une légère coloration caramélisée. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
+- **Glucides complexes** : Amidon (féculents) ; **glucides simples** : sucres. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
+- **GN** : Gastronorme, format normalisé de bacs. → [Le matériel de cuisine](fiche:materiel-cuisine)
+- **Gorria** : La variété du piment d'Espelette (« rouge » en basque). → [Le piment d'Espelette](fiche:piment-espelette)
+- **Goujonnettes** : Lanières de filets de poisson. → [Habiller un poisson](fiche:habiller-poissons)
+- **Gousse** : Le fruit de la vanille. → [La vanille](fiche:vanille)
+- **Grainer** : Se séparer en grumeaux (blancs trop battus). → [Les meringues (française, italienne, suisse)](fiche:meringues)
+- **Grand cru** / **first flush** : Thé de la première récolte de printemps (Darjeeling). → [Le thé](fiche:le-the)
+- **Grand veneur** : Sauce poivrade à la groseille et à la crème. → [Le gibier](fiche:le-gibier)
+- **Gratiner** : Faire dorer la surface d'un plat sous la salamandre ou au four (souvent avec fromage, chapelure ou sauce). → [Les modes de cuisson](fiche:modes-de-cuisson)
+- **Grenadin** : Petite tranche épaisse de filet de veau. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
+- **Griller** : Cuire par contact avec une source de chaleur vive (gril, plancha, braise), sans liquide. → [Griller](fiche:griller)
+- **Gros boulé** : Stade de cuisson du sucre vers 118 à 121 °C. → [Les meringues (française, italienne, suisse)](fiche:meringues)
+- **Gsaa** : Grand plat pour rouler le couscous. → [Le Maroc](fiche:maroc)
+- **Gulyás** : Goulasch, soupe de bœuf au paprika. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
+
+## Sources {.sources}
+
+- Sections Vocabulaire des fiches du manuel (chaque terme renvoie à sa fiche, où figurent les sources).
+- Fiche [Vocabulaire professionnel de cuisine](fiche:vocabulaire-professionnel) et définitions de base du manuel.

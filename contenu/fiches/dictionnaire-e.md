@@ -1,0 +1,68 @@
+---
+id: dictionnaire-e
+type: article
+titre: "Dictionnaire : E"
+niveau: CAP
+resume: "Les termes de cuisine de E : 47 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+saisons: [toute-annee]
+allergenes: []
+tags: [dictionnaire, vocabulaire, lexique, annexe]
+# Fiche générée par outils/dictionnaire.py : ne pas modifier à la main.
+---
+
+Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Lexique de base de l'examen : [vocabulaire professionnel](fiche:vocabulaire-professionnel).
+
+## E
+
+- **Eau dure** : Riche en calcaire (calcium et magnésium). → [Les eaux](fiche:les-eaux)
+- **Eau pétillante** : Gazeuse. → [Les eaux](fiche:les-eaux)
+- **Eau plate** : Sans gaz. → [Les eaux](fiche:les-eaux)
+- **Ébarber** : Couper les nageoires ; ou retirer les filaments d'un œuf poché. → [Habiller un poisson](fiche:habiller-poissons), [Les cuissons des œufs](fiche:oeufs-cuissons)
+- **Écaler** : Retirer la coquille. → [Les cuissons des œufs](fiche:oeufs-cuissons)
+- **Échalote grise** : Variété au goût plus fin et plus marqué, traditionnelle du beurre blanc. → [Le beurre blanc](fiche:beurre-blanc)
+- **Échaudage, étuvage** : Les deux premières étapes de la préparation des gousses. → [La vanille](fiche:vanille)
+- **Échauder** : Plonger dans l'eau très chaude pour retirer poils et peau. → [Les abats](fiche:abats)
+- **Économat** : Le magasin de la cuisine où sont stockées les denrées. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
+- **Écumer** : Retirer l'écume. → [Fond blanc de veau](fiche:fond-blanc-veau)
+- **Écumoire** : Grande cuillère plate et percée, pour écumer et égoutter. → [Le matériel de cuisine](fiche:materiel-cuisine)
+- **Édesnemes** : Paprika hongrois « doux noble ». → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
+- **Effilée** : Volaille dont on a retiré les intestins. → [Les volailles](fiche:les-volailles)
+- **Égrainer** : Séparer les grains à la fourchette. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz)
+- **Elaichi** : La cardamome verte en hindi. → [La cardamome](fiche:cardamome)
+- **Émincer** : Couper en tranches fines. → [Les taillages des légumes](fiche:taillages-legumes)
+- **Émondage** : Le geste de séparer les stigmates de la fleur. → [Le safran](fiche:safran)
+- **Émonder** : Retirer la peau d'un fruit ou d'un légume (tomate, amande, pêche) après un court passage à l'eau bouillante puis à l'eau glacée. → [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
+- **Empois** : Gel formé par l'amidon cuit dans l'eau. → [Les roux (blanc, blond, brun)](fiche:roux)
+- **Émulsifiant** : Molécule qui stabilise une émulsion (lécithine du jaune). → [Sciences appliquées aux aliments](fiche:sciences-aliments)
+- **Émulsion** : Mélange stable de gras et d'eau. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [La sauce hollandaise](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
+- **Émulsion instable** : Qui se sépare au repos. → [La vinaigrette et les sauces froides](fiche:vinaigrette-sauces-froides)
+- **Enceinte froide** : Chambre froide, armoire réfrigérée, frigo. → [Les températures réglementaires](fiche:temperatures-reglementaires)
+- **Entremétier** : Chef de partie chargé des légumes, des potages, des œufs et des garnitures. → [La brigade de cuisine](fiche:brigade)
+- **Entremets** : Aujourd'hui, gâteau composé de plusieurs couches (biscuit, mousse, insert, glaçage). → [Gaston Lenôtre](fiche:gaston-lenotre)
+- **Envoi** : Le moment où l'assiette part au client (ici au jury). → [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
+- **Envoyer** : Faire partir un plat de la cuisine vers la salle, à l'annonce du chef (« Envoyez ! »). → [Le service, les annonces et la mise en place](fiche:annonces-service)
+- **Enzyme** : Protéine qui accélère une réaction. → [Sciences appliquées aux aliments](fiche:sciences-aliments)
+- **EPI** : Équipement de protection individuelle. → [La sécurité au travail en cuisine](fiche:securite-cuisine)
+- **Épinette** : Cage de finition des volailles de Bresse. → [Les volailles](fiche:les-volailles)
+- **Épreuve blanche** : Entraînement dans les conditions de l'examen. → [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
+- **Épreuve ponctuelle** : Épreuve passée en une fois, le jour de l'examen. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
+- **Ergonomie** : Adaptation du poste au corps du travailleur. → [Organiser son poste de travail](fiche:organisation-poste)
+- **Escalope de poisson** : Tranche fine, taillée en biais ou dédoublée dans l'épaisseur. → [Les frères Troisgros](fiche:freres-troisgros)
+- **Escaloper** : Couper en tranches fines et larges, en biais (escalopes de viande, de poisson, de champignon). → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
+- **Espagnole** : Sauce mère brune liée au roux brun. → [Glaces et demi-glace](fiche:glace-demi-glace)
+- **Espuma** : Écume légère obtenue au siphon. → [Ferran Adrià](fiche:ferran-adria)
+- **Estampille sanitaire** : Marque ovale qui identifie l'établissement agréé ayant produit une denrée animale. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
+- **Estouffade** : Nom ancien du fond brun. → [Fond brun de veau](fiche:fond-brun-veau)
+- **Étamine** : Tissu fin (ou chinois très fin) pour passer une sauce. → [La sauce hollandaise](fiche:sauce-hollandaise)
+- **Étoile verte** : Distinction du guide Michelin pour les restaurants engagés dans une gastronomie durable. → [Massimo Bottura](fiche:massimo-bottura)
+- **Étouffée** : Cuisson à l'étouffée : à couvert, à feu doux, presque sans liquide, l'aliment cuisant dans sa propre vapeur. → [Les modes de cuisson](fiche:modes-de-cuisson)
+- **Étuver** : Cuire à couvert dans sa propre eau. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
+- **Eugénol** : Molécule aromatique du girofle. → [Le clou de girofle, la noix de muscade et le macis](fiche:girofle-muscade)
+- **Évider** : Retirer le cœur ou l'intérieur d'un fruit ou d'un légume (pomme, tomate) pour le garnir ou le cuire. → [Tarte Tatin](fiche:tarte-tatin)
+- **Exsudat** : Liquide rendu par un produit qui décongèle. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation), [Les viandes de boucherie](fiche:viandes-boucherie)
+- **Extraction** : Passage des arômes et des matières du café dans l'eau. → [Le café](fiche:le-cafe)
+
+## Sources {.sources}
+
+- Sections Vocabulaire des fiches du manuel (chaque terme renvoie à sa fiche, où figurent les sources).
+- Fiche [Vocabulaire professionnel de cuisine](fiche:vocabulaire-professionnel) et définitions de base du manuel.

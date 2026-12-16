@@ -29,7 +29,11 @@ de 220 questions, suivi) et « Manuel de cuisine — Charte » (règles d'écrit
    Les fiches informatives du métier sont de type `article`. Sections spéciales : `{.examen}` (À savoir pour
    l'examen) et `{.retenir}` (tableau À retenir), à mettre dans toute fiche utile pour le CAP.
 6. Ajouter une entrée en haut de `contenu/nouveautes.yaml`.
-7. Lancer `python3 outils/construire.py` : il vérifie tout et régénère `data/` et `sw.js`. Ne jamais
+7. Dictionnaire (annexe) : les fiches `dictionnaire-*` sont générées par `outils/dictionnaire.py` (appelé par
+   construire.py) à partir des sections `## Vocabulaire` (listes « **Mot** : sens » ou tableaux « Mot | Sens »),
+   de la fiche vocabulaire-professionnel et de `contenu/dictionnaire-complements.yaml`. Ne jamais les modifier
+   à la main : corriger la fiche source ou ajouter/réécrire l'entrée dans les compléments.
+8. Lancer `python3 outils/construire.py` : il vérifie tout et régénère `data/` et `sw.js`. Ne jamais
    modifier `data/` ni `sw.js` à la main.
 
 Règles de la charte : infinitif, ton de livre de référence, vocabulaire pro, poids bruts, rendement adapté

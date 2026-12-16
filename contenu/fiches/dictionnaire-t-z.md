@@ -1,0 +1,84 @@
+---
+id: dictionnaire-t-z
+type: article
+titre: "Dictionnaire : T à Z"
+niveau: CAP
+resume: "Les termes de cuisine de T à Z : 53 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+saisons: [toute-annee]
+allergenes: []
+tags: [dictionnaire, vocabulaire, lexique, annexe]
+# Fiche générée par outils/dictionnaire.py : ne pas modifier à la main.
+---
+
+Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Lexique de base de l'examen : [vocabulaire professionnel](fiche:vocabulaire-professionnel).
+
+## T
+
+- **Tadka** : Graines frites dans l'huile chaude, en Inde. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines), [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes), [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
+- **Tadka (tarka)** : Épices frites dans le ghee versées sur un plat. → [L'Inde](fiche:inde)
+- **Tahini (tahiné)** : Purée de sésame. → [Le Liban](fiche:liban)
+- **Tailler** : Couper des légumes ou des fruits en formes et dimensions régulières (brunoise, julienne…). → [Les taillages des légumes](fiche:taillages-legumes)
+- **Tajine** : Plat en terre à couvercle conique, et le mets qu'on y cuit. → [Le Maroc](fiche:maroc)
+- **Talon** : Partie de la lame la plus proche du manche. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux), [Le comté (AOP)](fiche:comte)
+- **Tamiser** : Passer au tamis.
+- **Tamponner** : Passer du beurre sur une sauce pour éviter la peau. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
+- **Tapa, pintxo, ración** : Petite portion ; bouchée sur pain (Pays basque) ; portion à partager. → [L'Espagne](fiche:espagne)
+- **Taquería** : Échoppe de tacos. → [La street food, cuisine de rue du monde](fiche:street-food)
+- **Tasser** : Presser la mouture dans le porte-filtre. → [Le café](fiche:le-cafe)
+- **Tatemar** : Griller à sec jusqu'à noircir. → [Le Mexique](fiche:mexique)
+- **Tempeh** : Soja fermenté en galette (Indonésie). → [La cuisine végétale](fiche:cuisine-vegetale)
+- **Température à cœur** : Température au centre du produit. → [Les températures réglementaires](fiche:temperatures-reglementaires)
+- **Tempérer** : Réchauffer doucement (liaison) ; ou faire cristalliser le chocolat. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines)
+- **Terroir** : Un lieu, ses produits et ses savoir-faire. → [Alain Chapel](fiche:alain-chapel)
+- **Thali** : Plateau-repas de petits bols. → [L'Inde](fiche:inde)
+- **Timbale** : Récipient creux et rond de service. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
+- **Tisane** : Boisson de plantes, préparée par infusion, décoction ou macération. → [Les infusions et tisanes](fiche:infusions-tisanes)
+- **TMS** : Troubles musculosquelettiques (douleurs du dos, des épaules, des poignets). → [La sécurité au travail en cuisine](fiche:securite-cuisine)
+- **Tofu** : Lait de soja caillé et pressé. → [La cuisine végétale](fiche:cuisine-vegetale)
+- **Tom** : Bouillir, soupe. → [La Thaïlande](fiche:thailande)
+- **Tomber** : Faire cuire à couvert, sans coloration, des légumes riches en eau jusqu'à ce qu'ils perdent leur volume (faire tomber des épinards) ; tomber à glace : réduire jusqu'à consistance sirupeuse. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
+- **Tomber à glace** : Réduire jusqu'à ce que le liquide devienne sirupeux et attache. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
+- **Toque** : Coiffe du cuisinier, qui fait partie de la tenue et retient les cheveux. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
+- **Torréfaction** : Cuisson des grains verts. → [Le café](fiche:le-cafe)
+- **Torréfier** : Faire griller légèrement (la farine). → [Les ragoûts (bruns et blancs)](fiche:ragouts)
+- **Tourage** : Donner les tours. → [Pâte feuilletée](fiche:pate-feuilletee)
+- **Tourner** : Tailler en forme régulière ([tourner](fiche:tourner-legumes)). → [Le beurre blanc](fiche:beurre-blanc), [Tourner les légumes](fiche:tourner-legumes)
+- **Tourner, trancher** : Se séparer. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire)
+- **Toxine** : Poison produit par certaines bactéries ou moisissures. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires)
+- **Traçabilité** : Possibilité de retrouver l'origine d'un produit et son parcours (étiquettes, bons de livraison, registres). → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
+- **Trancher** : Se séparer en grains. → [Crème anglaise](fiche:creme-anglaise), [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines), [La sauce béarnaise](fiche:sauce-bearnaise), [La sauce hollandaise](fiche:sauce-hollandaise)
+- **Tripier** : Commerçant spécialisé dans les abats. → [Les abats](fiche:abats)
+- **Trompe-l'œil** : Création qui imite parfaitement un autre objet (ici un fruit). → [Cédric Grolet](fiche:cedric-grolet)
+- **Tronçon** : Tranche d'un gros poisson plat, avec l'arête. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Les poissons](fiche:les-poissons)
+- **Tuyau** : Bâton de casse, fait d'une seule écorce épaisse. → [La cannelle](fiche:cannelle)
+## U
+
+- **Umami** : La cinquième saveur, apportée notamment par le glutamate du kombu. → [Les algues](fiche:les-algues)
+- **Usage unique** : Utilisé une seule fois puis jeté. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
+## V
+
+- **Vanille Bourbon** : Vanille *planifolia* de l'océan Indien (de l'ancien nom de La Réunion). → [La vanille](fiche:vanille)
+- **Vanilline** : La principale molécule aromatique de la vanille, aussi fabriquée industriellement. → [La vanille](fiche:vanille)
+- **Vanner** : Remuer une sauce qui refroidit. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Velouté et sauces blanches dérivées](fiche:sauce-veloutee)
+- **Velouté** : Sauce mère blanche à base de fond ; aussi un potage lié (velouté de légumes). → [Velouté et sauces blanches dérivées](fiche:sauce-veloutee)
+- **Venaison** : Chair du grand gibier. → [Les marinades et les saumures](fiche:marinades)
+- **Verrine** : Préparation servie en couches dans un verre. → [Philippe Conticini](fiche:philippe-conticini)
+- **Vestiaire** : Local où l'on se change, séparé de la cuisine. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
+- **Vinaigrette** : Sauce froide instable : vinaigre, sel, poivre et huile (souvent 1 volume de vinaigre pour 3 d'huile). → [La vinaigrette et les sauces froides](fiche:vinaigrette-sauces-froides)
+## W
+
+- **Warqa** : Feuilles de pâte très fines. → [Le Maroc](fiche:maroc)
+## Y
+
+- **Yam** : Salade acidulée et piquante. → [La Thaïlande](fiche:thailande)
+- **Yōshoku** : Plats japonais d'inspiration occidentale. → [La cuisine fusion](fiche:cuisine-fusion)
+## Z
+
+- **Za'atar** : Plante sauvage et mélange (za'atar, sumac, sésame). → [Le Liban](fiche:liban)
+- **Zester** : Prélever le zeste d'un agrume.
+- **Ziste** : La peau blanche sous le zeste des agrumes. → [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
+
+## Sources {.sources}
+
+- Sections Vocabulaire des fiches du manuel (chaque terme renvoie à sa fiche, où figurent les sources).
+- Fiche [Vocabulaire professionnel de cuisine](fiche:vocabulaire-professionnel) et définitions de base du manuel.

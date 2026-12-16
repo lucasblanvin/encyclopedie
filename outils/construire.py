@@ -130,6 +130,10 @@ def texte_recherche(f):
 
 
 def main():
+    # Le dictionnaire (annexe) est régénéré à partir des sections Vocabulaire des fiches.
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import dictionnaire
+    dictionnaire.main()
     sommaire = yaml.safe_load((CONTENU / "sommaire.yaml").read_text(encoding="utf-8"))
     # Livres → parties : les parties sont numérotées dans l'ordre et gardent leur livre.
     parties, n = [], 0

@@ -1,0 +1,58 @@
+---
+id: dictionnaire-q-r
+type: article
+titre: "Dictionnaire : Q à R"
+niveau: CAP
+resume: "Les termes de cuisine de Q à R : 35 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+saisons: [toute-annee]
+allergenes: []
+tags: [dictionnaire, vocabulaire, lexique, annexe]
+# Fiche générée par outils/dictionnaire.py : ne pas modifier à la main.
+---
+
+Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Lexique de base de l'examen : [vocabulaire professionnel](fiche:vocabulaire-professionnel).
+
+## Q
+
+- **Qahwa** : Café arabe, souvent parfumé à la cardamome. → [La cardamome](fiche:cardamome)
+- **Quadriller** : Marquer de stries croisées. → [Griller](fiche:griller)
+- **Quatre-épices** : Poivre, muscade, girofle, cannelle ou gingembre. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france)
+- **¡Que aproveche!** : Bon appétit. → [L'Espagne](fiche:espagne)
+- **Quenelle** : Farce moulée à la cuillère et pochée. → [Les farces](fiche:farces)
+## R
+
+- **Rabattre** : Dégazer la pâte en la repliant. → [Pâte à brioche](fiche:pate-brioche)
+- **Râble** : Dos du lièvre et du lapin. → [Le gibier](fiche:le-gibier)
+- **Rafraîchir** : Refroidir rapidement dans l'eau glacée. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
+- **Ragoût** : Pièces de viande cuites dans un liquide lié, à couvert ; brun (avec coloration) ou blanc. → [Les ragoûts (bruns et blancs)](fiche:ragouts)
+- **Raidir** : Saisir sans colorer pour raffermir. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
+- **Ras el hanout** : « Tête de la boutique », mélange d'épices. → [Le Maroc](fiche:maroc), [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
+- **Réaction de Maillard** : Réaction entre sucres et protéines, à la chaleur, qui donne aux aliments leur couleur brune et leurs arômes grillés. → [Les modes de cuisson](fiche:modes-de-cuisson), [Sciences appliquées aux aliments](fiche:sciences-aliments)
+- **Recado** : Pâte d'épices du Yucatán. → [Les épices des Amériques (piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou)
+- **Réduction** : Liquide aromatique qu'on fait évaporer au début d'une sauce. → [Sauce espagnole et sauces brunes](fiche:sauces-brunes)
+- **Réduire** : Faire évaporer pour concentrer. → [Glaces et demi-glace](fiche:glace-demi-glace)
+- **Référentiel** : Texte officiel qui décrit le diplôme, les compétences et les épreuves. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
+- **Refettorio** : Réfectoire ; ici, cantine solidaire de Food for Soul. → [Massimo Bottura](fiche:massimo-bottura)
+- **Remise en température** : Réchauffage d'un plat déjà cuit, sans nouvelle cuisson. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude)
+- **Rescoldo** : Cuisson dans les cendres chaudes. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
+- **Réserver** : Mettre de côté une préparation, au chaud ou au froid selon le cas, en attendant de l'utiliser.
+- **Résidence** : Installation temporaire d'un restaurant dans un autre pays. → [René Redzepi](fiche:rene-redzepi)
+- **Résidu sec** : Minéraux restant après évaporation de l'eau, en mg/L. → [Les eaux](fiche:les-eaux)
+- **Rhizome** : Tige souterraine, gonflée de réserves (gingembre, curcuma, galanga). → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma)
+- **Rhodoïd** : Feuille plastique transparente pour chemiser les cercles. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses)
+- **Rissoler** : Colorer dans un corps gras chaud. → [Jus de veau corsé et jus lié](fiche:jus-de-veau), [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons)
+- **Rodízio** : Service à volonté. → [Le Brésil](fiche:bresil)
+- **Rognures** : Chutes de feuilletage. → [Pâte feuilletée](fiche:pate-feuilletee)
+- **Rondeau** : Grande casserole basse à deux anses, pour braiser et cuire en sauce. → [Le matériel de cuisine](fiche:materiel-cuisine)
+- **Rooibos** : Arbuste sud-africain dont on infuse les feuilles oxydées. → [Les infusions et tisanes](fiche:infusions-tisanes)
+- **Rôtir** : Cuire au four ou à la broche, à feu vif, avec de la matière grasse, en arrosant. → [Rôtir](fiche:rotir)
+- **Rôtisseur** : Cuisinier spécialiste des rôtis (dans la brigade, le chef de partie rôtisseur). → [Alain Passard](fiche:alain-passard), [Rôtir](fiche:rotir)
+- **Rouissage** : Trempage des baies mûres pour en retirer la peau et obtenir le poivre blanc. → [Les poivres](fiche:poivres)
+- **Roulé** : Pièce désossée, roulée et ficelée. → [Désosser (épaule, gigot, cuisse de volaille)](fiche:desosser)
+- **Roux** : Mélange de matière grasse et de farine cuit ensemble, blanc, blond ou brun, pour lier un liquide. → [Les roux (blanc, blond, brun)](fiche:roux)
+- **Ruban** : Mélange monté qui tombe du fouet en formant un ruban qui se plie. → [Génoise](fiche:genoise)
+
+## Sources {.sources}
+
+- Sections Vocabulaire des fiches du manuel (chaque terme renvoie à sa fiche, où figurent les sources).
+- Fiche [Vocabulaire professionnel de cuisine](fiche:vocabulaire-professionnel) et définitions de base du manuel.

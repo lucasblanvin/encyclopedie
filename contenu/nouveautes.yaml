@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-16
+  titre: "Annexes : le dictionnaire"
+  details:
+    - "671 termes de cuisine de A à Z, en 13 pages, avec un lien vers la fiche qui en parle"
+    - "Il se met à jour tout seul : chaque nouveau mot d'une section Vocabulaire y entre automatiquement"
+- date: 2026-12-16
   titre: "Annexes : bibliographie"
   details:
     - "Grands textes, science, livres des chefs français et du monde, hygiène, sources en ligne, liste de lecture"

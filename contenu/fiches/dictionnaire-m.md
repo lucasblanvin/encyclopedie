@@ -1,0 +1,75 @@
+---
+id: dictionnaire-m
+type: article
+titre: "Dictionnaire : M"
+niveau: CAP
+resume: "Les termes de cuisine de M : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+saisons: [toute-annee]
+allergenes: []
+tags: [dictionnaire, vocabulaire, lexique, annexe]
+# Fiche générée par outils/dictionnaire.py : ne pas modifier à la main.
+---
+
+Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Lexique de base de l'examen : [vocabulaire professionnel](fiche:vocabulaire-professionnel).
+
+## M
+
+- **Macaron** : Petit gâteau de meringue aux amandes, en deux coques garnies. → [Pierre Hermé](fiche:pierre-herme)
+- **Macédoine** : Dés de 4 à 5 mm de côté ; aussi le mélange de légumes taillés ainsi. → [Les taillages des légumes](fiche:taillages-legumes)
+- **Macération** : Plante trempée à froid. → [Les infusions et tisanes](fiche:infusions-tisanes)
+- **Macérer** : Laisser tremper un aliment (souvent des fruits) dans un liquide aromatique (alcool, sirop) pour le parfumer. → [Cuisiner avec les alcools](fiche:cuisiner-avec-les-alcools)
+- **Macis** : Arille rouge, puis orangé, qui entoure la noix de muscade. → [Le clou de girofle, la noix de muscade et le macis](fiche:girofle-muscade)
+- **Manakish** : Galette levantine au za'atar. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
+- **Manchonner** : Dégager l'os du bout d'une côte ou d'une aile. → [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille), [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
+- **Maniguette** : Graine de paradis, *Aframomum melegueta*. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
+- **Mantecare** : Lier un risotto au beurre et au parmesan, hors du feu. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz), [L'Italie](fiche:italie)
+- **Marche en avant** : Principe d'organisation : les produits avancent du sale vers le propre, sans retour en arrière ni croisement. → [La marche en avant et l'organisation des locaux](fiche:marche-en-avant)
+- **Marge brute** : Ce qui reste du prix de vente HT après le coût matière. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
+- **Mariner** : Faire tremper dans une marinade. → [Les marinades et les saumures](fiche:marinades)
+- **Marmelade** : Compote très réduite. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes)
+- **Marquer** : Préparer une cuisson (marquer en cuisson) : mettre en place la pièce, la garniture et le liquide dans le récipient. → [Braiser](fiche:braiser)
+- **Marquer en cuisson** : Mettre un produit à cuire. → [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
+- **Maryse** : Spatule souple. → [Génoise](fiche:genoise)
+- **Masa** : Pâte de maïs nixtamalisé. → [Le Mexique](fiche:mexique)
+- **Masala** : Mélange d'épices (sec ou en pâte). → [L'Inde](fiche:inde), [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
+- **Masquer** : Recouvrir entièrement un aliment ou un gâteau d'une couche de sauce, de crème ou de glaçage. → [Crème au beurre](fiche:creme-au-beurre)
+- **Masser** : Devenir épais et granuleux (au contact de l'eau ou par surchauffe). → [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
+- **Matignon** : Garniture aromatique émincée finement, suée au beurre. → [Poêler (cuisson en cocotte)](fiche:poeler)
+- **Maturation** : Attendrissement naturel de la viande au froid. → [Les viandes de boucherie](fiche:viandes-boucherie)
+- **Mayonnaise** : Sauce émulsionnée froide : huile montée sur jaune d'œuf, moutarde et vinaigre ou citron. → [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
+- **Mazaher** : Eau de fleur d'oranger ; le « café blanc » est de l'eau chaude parfumée à la fleur d'oranger. → [Le Liban](fiche:liban)
+- **Mention « peut contenir des traces »** : Étiquetage de précaution que certains fabricants ajoutent ; il n'est pas réglementé comme la liste des 14. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
+- **Menu dégustation** : Suite de nombreuses petites portions. → [Thomas Keller](fiche:thomas-keller)
+- **Meringue** : Blancs d'œufs montés et sucrés ; française, italienne ou suisse selon la façon d'ajouter le sucre. → [Les meringues (française, italienne, suisse)](fiche:meringues)
+- **Méthanisation** : Transformation des biodéchets en biogaz. → [Anti-gaspillage, déchets et cuisine durable](fiche:anti-gaspillage)
+- **Meunière** : Fariné, cuit au beurre, servi au beurre noisette, citron et persil. → [Cuire les poissons](fiche:cuire-poissons), [Sole meunière](fiche:sole-meuniere)
+- **Mezzé** : Assortiment de petits plats partagés. → [Le Liban](fiche:liban)
+- **Mignonnette** : Poivre concassé. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [Les poivres](fiche:poivres), [La sauce béarnaise](fiche:sauce-bearnaise), [La sauce hollandaise](fiche:sauce-hollandaise)
+- **Mijoter** : Cuire doucement et longtemps, à petits frémissements. → [Les ragoûts (bruns et blancs)](fiche:ragouts)
+- **Mirepoix** : Garniture aromatique en gros dés. → [Fond brun de veau](fiche:fond-brun-veau)
+- **Miroir** : Œuf au plat dont le jaune est voilé de beurre. → [Les cuissons des œufs](fiche:oeufs-cuissons)
+- **Mise en demeure** : Obligation officielle de corriger dans un délai. → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
+- **Mise en place** : Préparation de tout ce qui est nécessaire avant de produire. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat), [Organiser son poste de travail](fiche:organisation-poste)
+- **Mise sous vide** : Retrait de l'air d'un emballage avant soudure. → [Cuisson sous vide et à basse température](fiche:sous-vide-basse-temperature)
+- **Moelle** : Substance grasse à l'intérieur des os à moelle. → [Sauce espagnole et sauces brunes](fiche:sauces-brunes)
+- **MOF** : Meilleur Ouvrier de France, titre décerné par un concours d'excellence professionnelle. → [Paul Bocuse](fiche:paul-bocuse)
+- **Moka** : Entremets génoise et crème au beurre au café. → [Crème au beurre](fiche:creme-au-beurre)
+- **Molcajete** : Mortier en pierre volcanique. → [Le Mexique](fiche:mexique)
+- **Mole** : Sauce complexe aux piments (du nahuatl *mulli*, sauce). → [Le Mexique](fiche:mexique)
+- **Molinillo** : Moussoir mexicain en bois. → [Le chocolat chaud](fiche:chocolat-chaud)
+- **Monder** : Retirer la peau après un passage dans l'eau bouillante. → [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits), [Sauce tomate](fiche:sauce-tomate)
+- **Monter** : Fouetter pour incorporer de l'air ; ou incorporer du beurre. → [La sauce hollandaise](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
+- **Monter au beurre** : Incorporer du beurre froid en fouettant pour lier une sauce. → [Le beurre blanc](fiche:beurre-blanc)
+- **Morceaux du boucher** : Petites pièces très goûteuses (onglet, hampe, araignée). → [Les viandes de boucherie](fiche:viandes-boucherie)
+- **Morfil** : Bavure de métal formée pendant l'affûtage. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux)
+- **Mouillement** : Quantité de liquide ajoutée. → [Braiser](fiche:braiser)
+- **Mouiller** : Ajouter un liquide. → [Fond blanc de veau](fiche:fond-blanc-veau), [Les roux (blanc, blond, brun)](fiche:roux)
+- **Mouné** : Provisions préparées pour l'hiver. → [Le Liban](fiche:liban)
+- **Mousseline** : Farce fine montée à la crème. → [Les farces](fiche:farces), [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons)
+- **Mqualli, mhammer** : Sauce jaune (gingembre, safran) ; sauce rouge (paprika, cumin). → [Le Maroc](fiche:maroc)
+- **Myrosinase** : L'enzyme qui fait piquer la moutarde quand on la mouille. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines)
+
+## Sources {.sources}
+
+- Sections Vocabulaire des fiches du manuel (chaque terme renvoie à sa fiche, où figurent les sources).
+- Fiche [Vocabulaire professionnel de cuisine](fiche:vocabulaire-professionnel) et définitions de base du manuel.

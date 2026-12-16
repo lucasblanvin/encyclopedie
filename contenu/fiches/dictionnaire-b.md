@@ -1,0 +1,74 @@
+---
+id: dictionnaire-b
+type: article
+titre: "Dictionnaire : B"
+niveau: CAP
+resume: "Les termes de cuisine de B : 53 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+saisons: [toute-annee]
+allergenes: []
+tags: [dictionnaire, vocabulaire, lexique, annexe]
+# Fiche générée par outils/dictionnaire.py : ne pas modifier à la main.
+---
+
+Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Lexique de base de l'examen : [vocabulaire professionnel](fiche:vocabulaire-professionnel).
+
+## B
+
+- **Babeurre** : Liquide qui reste quand la crème tourne en beurre. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
+- **Badi elaichi** : La grande cardamome, noire. → [La cardamome](fiche:cardamome)
+- **Baharat** : Mot arabe qui signifie « épices » : mélange du Moyen-Orient à dominante de poivre, avec piment de la Jamaïque, cannelle et girofle. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
+- **Bain-marie** : Cuisson dans un récipient posé dans de l'eau chaude. → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise)
+- **Ballottine** : Cuisse ou volaille désossée, farcie et roulée. → [Désosser (épaule, gigot, cuisse de volaille)](fiche:desosser)
+- **Barde** : Fine tranche de lard gras. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
+- **Barder** : Envelopper d'une barde de lard ([ficeler, barder](fiche:ficeler-barder-larder)).
+- **Barème** : Couple temps et température d'un traitement thermique. → [Les procédés de conservation](fiche:procedes-conservation)
+- **Barista** : Spécialiste de la préparation du café. → [Le café](fiche:le-cafe)
+- **Bâtonnets** : Taillage en petites baguettes ; la jardinière mesure 4 à 5 mm d'épaisseur et 3,5 à 5 cm de long. → [Les taillages des légumes](fiche:taillages-legumes)
+- **Batterie** : Ensemble des ustensiles de cuisson. → [La brigade de cuisine](fiche:brigade), [Le matériel de cuisine](fiche:materiel-cuisine)
+- **Battuto** : En Italie, hachis aromatique cru (oignon, carotte, céleri, parfois ail ou pancetta) ; cuit doucement dans la matière grasse, il devient le soffritto. → [L'Italie](fiche:italie)
+- **Bavarois** : Entremets à base de crème anglaise ou de purée de fruits, gélatine et crème fouettée. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses)
+- **Baveuse** : Omelette encore crémeuse au centre. → [Les cuissons des œufs](fiche:oeufs-cuissons)
+- **Béarnaise** : Sauce émulsionnée chaude au beurre et aux jaunes, parfumée d'une réduction d'échalote, d'estragon et de vinaigre. → [La sauce béarnaise](fiche:sauce-bearnaise)
+- **Bec d'oiseau** : Pointe recourbée d'une meringue bien montée. → [Les meringues (française, italienne, suisse)](fiche:meringues)
+- **Béchamel** : Sauce mère blanche : roux blanc mouillé au lait. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
+- **Beldi** : « Du pays », traditionnel, fermier. → [Le Maroc](fiche:maroc)
+- **Bellota** : Gland ; porc engraissé aux glands. → [L'Espagne](fiche:espagne)
+- **Beurrage** : Enfermer le beurre dans la détrempe. → [Pâte feuilletée](fiche:pate-feuilletee)
+- **Beurre blanc** : Réduction d'échalote, de vin blanc et de vinaigre, montée au beurre froid. → [Le beurre blanc](fiche:beurre-blanc)
+- **Beurre clarifié** : Beurre fondu débarrassé de son petit-lait. → [Les roux (blanc, blond, brun)](fiche:roux), [La sauce béarnaise](fiche:sauce-bearnaise)
+- **Beurre manié** : Beurre mélangé à froid avec de la farine, ajouté en fin de cuisson pour lier rapidement une sauce. → [Les roux (blanc, blond, brun)](fiche:roux)
+- **Beurre noisette** : Beurre cuit jusqu'à couleur et odeur de noisette. → [Sole meunière](fiche:sole-meuniere)
+- **Bhuna** : Faire revenir jusqu'à ce que l'huile se sépare. → [L'Inde](fiche:inde)
+- **Bilig** : Grande crêpière bretonne en fonte. → [Pâtes à crêpes, à gaufres et à frire](fiche:pate-crepes-frire)
+- **Biocide** : Produit qui détruit des organismes vivants (désinfectants). → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
+- **Biodéchets** : Déchets alimentaires et végétaux biodégradables. → [Anti-gaspillage, déchets et cuisine durable](fiche:anti-gaspillage)
+- **Bismillah** : « Au nom de Dieu », dit avant de manger. → [Le Maroc](fiche:maroc)
+- **Bisque** : Potage de crustacés, lié et crémé. → [Préparer et cuire les crustacés](fiche:preparer-crustaces)
+- **Bistronomie** : Contraction de bistrot et gastronomie. → [Histoire de la cuisine française](fiche:histoire-cuisine-francaise)
+- **Bivalve** : Mollusque à deux coquilles. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages)
+- **Blanchir** : Plonger dans l'eau bouillante (ou départ à froid) puis rafraîchir ; ou fouetter jaunes et sucre. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits), [Crème pâtissière et ses dérivées](fiche:creme-patissiere), [Fond blanc de volaille](fiche:fond-blanc-volaille), [L'œuf de poule](fiche:oeuf)
+- **Blanquette** : Ragoût blanc : viande cuite dans un fond blanc, sans coloration, liée à la crème et aux jaunes. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Les ragoûts (bruns et blancs)](fiche:ragouts)
+- **Bois d'Inde** : Feuilles aromatiques des Antilles. → [Les épices des Amériques (piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou)
+- **Bon** : Ticket de commande. → [Le service, les annonces et la mise en place](fiche:annonces-service)
+- **Bon de commande** : Document qui passe commande des marchandises au fournisseur ou à l'économat. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
+- **Bon de livraison** : Document qui accompagne la marchandise. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
+- **Botulisme** : Intoxication grave due à une toxine produite sans air (conserves mal faites). → [Les procédés de conservation](fiche:procedes-conservation)
+- **Bouquet garni** : Thym, laurier, queues de persil ficelés, souvent dans du vert de poireau. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france)
+- **Bractée** : Feuille modifiée à la base des fleurs du tilleul. → [Les infusions et tisanes](fiche:infusions-tisanes)
+- **Braise** : Bois ou charbon incandescent, sans flamme. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
+- **Braiser** : Cuire longuement, à couvert, avec peu de liquide ([braiser](fiche:braiser)).
+- **Braisière** : Récipient épais à couvercle, pour braiser. → [Braiser](fiche:braiser)
+- **Bréchet** : Os en forme de quille du sternum. → [Les volailles](fiche:les-volailles)
+- **Brider** : Ficeler une volaille ([volaille](fiche:habiller-decouper-volaille)). → [Rôtir](fiche:rotir)
+- **Brigade** : L'équipe de cuisine, organisée en postes. → [Auguste Escoffier](fiche:auguste-escoffier)
+- **Brodo** : Bouillon. → [L'Italie](fiche:italie)
+- **Brûlure de congélation** : Zones sèches et grisâtres sur un produit mal emballé. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation)
+- **Brunoise** : Petits dés de 1 à 3 mm de côté (souvent 2 mm). → [Les taillages des légumes](fiche:taillages-legumes)
+- **Bssaha** : « À ta santé », bon appétit. → [Le Maroc](fiche:maroc)
+- **¡Buen provecho!** : Bon appétit. → [Le Mexique](fiche:mexique)
+- **Byssus** : Filaments par lesquels la moule s'accroche. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages)
+
+## Sources {.sources}
+
+- Sections Vocabulaire des fiches du manuel (chaque terme renvoie à sa fiche, où figurent les sources).
+- Fiche [Vocabulaire professionnel de cuisine](fiche:vocabulaire-professionnel) et définitions de base du manuel.

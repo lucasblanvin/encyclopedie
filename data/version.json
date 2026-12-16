@@ -1,6 +1,14 @@
 {
- "version": "c599a026bc",
+ "version": "ab7db9570a",
  "nouveautes": [
+  {
+   "date": "2026-12-16",
+   "titre": "Annexes : le dictionnaire",
+   "details": [
+    "671 termes de cuisine de A à Z, en 13 pages, avec un lien vers la fiche qui en parle",
+    "Il se met à jour tout seul : chaque nouveau mot d'une section Vocabulaire y entre automatiquement"
+   ]
+  },
   {
    "date": "2026-12-16",
    "titre": "Annexes : bibliographie",
@@ -979,5 +987,5 @@
    ]
   }
  ],
- "fiches": 418
+ "fiches": 431
 }

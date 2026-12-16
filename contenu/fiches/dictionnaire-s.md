@@ -1,0 +1,78 @@
+---
+id: dictionnaire-s
+type: article
+titre: "Dictionnaire : S"
+niveau: CAP
+resume: "Les termes de cuisine de S : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+saisons: [toute-annee]
+allergenes: []
+tags: [dictionnaire, vocabulaire, lexique, annexe]
+# Fiche générée par outils/dictionnaire.py : ne pas modifier à la main.
+---
+
+Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Lexique de base de l'examen : [vocabulaire professionnel](fiche:vocabulaire-professionnel).
+
+## S
+
+- **Sabayon** : Jaunes fouettés et cuits jusqu'à devenir mousseux et crémeux. → [La sauce béarnaise](fiche:sauce-bearnaise), [La sauce hollandaise](fiche:sauce-hollandaise)
+- **Sablage** : Frotter beurre froid et farine en un sable. → [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
+- **Sabzi** : Plat de légumes. → [L'Inde](fiche:inde)
+- **Safranière** : Champ de crocus à safran. → [Le safran](fiche:safran)
+- **Sahtein** : « Deux santés » : bon appétit. → [Le Liban](fiche:liban)
+- **Saisir** : Colorer rapidement à forte chaleur. → [Les modes de cuisson](fiche:modes-de-cuisson)
+- **Saj** : Dôme métallique pour cuire le pain fin. → [Le Liban](fiche:liban)
+- **Salamandre** : Gril à chaleur venant du haut, pour gratiner et glacer. → [Le matériel de cuisine](fiche:materiel-cuisine)
+- **Salicorne** : Plante comestible des prés salés (pas une algue). → [Les algues](fiche:les-algues)
+- **Salmis** : Ragoût de gibier à plume rôti puis fini en sauce avec la carcasse. → [Le gibier](fiche:le-gibier)
+- **Salsa** : Sauce (souvent pimentée). → [Le Mexique](fiche:mexique)
+- **Sauce mère** : Sauce de base dont on tire d'autres sauces (les dérivées). → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
+- **Saucier** : Chef de partie chargé des sauces et des viandes en sauce. → [La brigade de cuisine](fiche:brigade)
+- **Saumure** : Solution salée. → [Les marinades et les saumures](fiche:marinades)
+- **Saumurer** : Plonger un aliment dans une saumure (eau salée, parfois sucrée et aromatisée) pour le conserver ou l'assaisonner à cœur. → [Les marinades et les saumures](fiche:marinades)
+- **Sauté** : Ragoût de pièces de viande saisies puis cuites dans une sauce (sauté de veau) ; aussi : cuit à feu vif dans une sauteuse. → [Sauter, sauter déglacer](fiche:sauter)
+- **Sauter** : Cuire vivement dans peu de matière grasse.
+- **Sauteuse** : Récipient à bords évasés. → [Sauter, sauter déglacer](fiche:sauter)
+- **Sautoir** : Récipient à bords droits, pour sauter et faire la sauce. → [Sauter, sauter déglacer](fiche:sauter)
+- **Savarin** : Couronne en hommage au gastronome Brillat-Savarin. → [Pâte à savarin et baba au rhum](fiche:savarin-baba)
+- **SBM** : Société des bains de mer de Monaco, propriétaire de l'Hôtel de Paris. → [Alain Ducasse](fiche:alain-ducasse)
+- **Scarpetta** : Le pain qu'on passe dans l'assiette pour saucer. → [L'Italie](fiche:italie)
+- **Se relâcher** : Redevenir liquide. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon)
+- **Seitan** : Gluten de blé cuit, à la texture de viande. → [La cuisine végétale](fiche:cuisine-vegetale)
+- **Semola rimacinata** : Semoule de blé dur remoulue, très fine. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
+- **Semoule de blé dur** : Farine granuleuse de blé dur, riche en gluten. → [Cuire les pâtes](fiche:cuisson-pates)
+- **Sénevé** : Ancien nom de la graine de moutarde. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines)
+- **Sépia** : Encre de seiche ; aussi le nom latin de la seiche. → [Préparer les céphalopodes (seiche, calamar, poulpe)](fiche:preparer-cephalopodes)
+- **Serrer** : Fouetter vivement des blancs en fin de montage pour les raffermir. → [L'œuf de poule](fiche:oeuf)
+- **Sertão** : L'intérieur semi-aride du Nordeste. → [Le Brésil](fiche:bresil)
+- **Service à la française** : Tous les plats d'un même service posés ensemble sur la table. → [Histoire de la cuisine française](fiche:histoire-cuisine-francaise)
+- **Service à la russe** : Les plats servis l'un après l'autre. → [Auguste Escoffier](fiche:auguste-escoffier), [Histoire de la cuisine française](fiche:histoire-cuisine-francaise)
+- **Shokunin** : Artisan qui consacre sa vie à son métier. → [Jiro Ono](fiche:jiro-ono)
+- **SHU** : *Scoville Heat Units*, unités Scoville. → [Les piments](fiche:les-piments)
+- **Sicot** : Reste de plume dans la peau. → [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille)
+- **Singer** : Saupoudrer de farine. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon), [Les ragoûts (bruns et blancs)](fiche:ragouts), [Sauce tomate](fiche:sauce-tomate)
+- **Siphon** : Appareil qui foisonne une crème avec du gaz. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
+- **Smen** : Beurre salé fermenté et vieilli. → [Le Maroc](fiche:maroc)
+- **Snacker** : Saisir vivement sur plaque très chaude. → [Griller](fiche:griller)
+- **Sobremesa** : Le temps passé à table après le repas. → [L'Espagne](fiche:espagne)
+- **Socarrat** : Riz légèrement grillé au fond de la paella. → [L'Espagne](fiche:espagne)
+- **Soffritto** : Base aromatique d'oignon, carotte, céleri. → [L'Italie](fiche:italie)
+- **Sofrito** : Base d'oignon, ail, poivron, tomate cuits à l'huile. → [L'Espagne](fiche:espagne)
+- **Sonde** : Thermomètre à pointe pour mesurer la température à cœur. → [Les modes de cuisson](fiche:modes-de-cuisson)
+- **Sot-l'y-laisse** : Petit muscle tendre sur le dos, près de la cuisse. → [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille)
+- **Soumbala** : Graines de néré fermentées. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
+- **Sous vide** : Cuisson en sachet étanche, à basse température précise. → [Thomas Keller](fiche:thomas-keller)
+- **Sphérification** : Technique qui enferme un liquide dans une fine membrane gélifiée (alginate et calcium). → [Ferran Adrià](fiche:ferran-adria)
+- **Spore** : Forme de résistance de certaines bactéries, qui supporte la cuisson. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [Les procédés de conservation](fiche:procedes-conservation)
+- **Stigmate** : Partie femelle de la fleur, qui reçoit le pollen ; ce sont les filaments rouges. → [Le safran](fiche:safran)
+- **Street food** : Cuisine de rue. → [La street food, cuisine de rue du monde](fiche:street-food)
+- **Style** : La tige pâle qui relie les stigmates à la fleur. → [Le safran](fiche:safran)
+- **Suer** : Cuire doucement sans coloration pour faire rendre l'eau. → [Bouillon de légumes](fiche:bouillon-legumes), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
+- **Sugo, ragù** : Sauce ; sauce à la viande longuement mijotée. → [L'Italie](fiche:italie)
+- **Sumac** : Baie rouge acidulée, moulue. → [Le Liban](fiche:liban), [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
+- **Suprême** : Filet de volaille avec le manchon de l'aile. → [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
+- **Sushi-ya** : Restaurant de sushis. → [Jiro Ono](fiche:jiro-ono)
+
+## Sources {.sources}
+
+- Sections Vocabulaire des fiches du manuel (chaque terme renvoie à sa fiche, où figurent les sources).
+- Fiche [Vocabulaire professionnel de cuisine](fiche:vocabulaire-professionnel) et définitions de base du manuel.

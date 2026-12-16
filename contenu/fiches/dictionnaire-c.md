@@ -1,0 +1,92 @@
+---
+id: dictionnaire-c
+type: article
+titre: "Dictionnaire : C"
+niveau: CAP
+resume: "Les termes de cuisine de C : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+saisons: [toute-annee]
+allergenes: []
+tags: [dictionnaire, vocabulaire, lexique, annexe]
+# Fiche générée par outils/dictionnaire.py : ne pas modifier à la main.
+---
+
+Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Lexique de base de l'examen : [vocabulaire professionnel](fiche:vocabulaire-professionnel).
+
+## C
+
+- **Cacao en poudre** : Cacao dégraissé et moulu, sans sucre. → [Le chocolat chaud](fiche:chocolat-chaud)
+- **Calibrer** : Mettre à la même taille. → [Tourner les légumes](fiche:tourner-legumes)
+- **Canneler** : Creuser des sillons sur un légume ou un agrume.
+- **Capsaïcine** : La molécule piquante des piments. → [Les piments](fiche:les-piments)
+- **Caraméliser** : Cuire du sucre jusqu'à la couleur caramel ; par extension, colorer en surface un aliment sucré ou glacé. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
+- **Carcasse** : Squelette de la volaille après prélèvement des morceaux. → [Fond blanc de volaille](fiche:fond-blanc-volaille)
+- **Casse** : Nom des cannelles autres que celle de Ceylan. → [La cannelle](fiche:cannelle)
+- **CCF** : Contrôle en cours de formation. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
+- **Cellule de refroidissement** : Appareil qui fait descendre très vite la température des préparations chaudes. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude)
+- **Cellule de surgélation** : Appareil qui fait descendre très vite à −18 °C à cœur. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation)
+- **Céphalopode** : « tête-pied », mollusque dont les bras partent de la tête. → [Préparer les céphalopodes (seiche, calamar, poulpe)](fiche:preparer-cephalopodes)
+- **Chablonner** : Étaler une fine couche de chocolat fondu sur un biscuit ou une pâte pour l'imperméabiliser ou faciliter le démoulage.
+- **Chai** : Thé au lait et aux épices. → [L'Inde](fiche:inde)
+- **Chaîne du froid** : Maintien continu d'un produit à sa température, de la fabrication à la consommation. → [Les températures réglementaires](fiche:temperatures-reglementaires)
+- **Chaînette** : Muscle long qui longe le filet de bœuf. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
+- **Chaleur directe / indirecte** : Au-dessus des braises / à côté. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
+- **Chapa** : Plaque de fonte posée sur le feu. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
+- **Chasen** : Fouet en bambou du matcha. → [Le thé](fiche:le-the)
+- **Châtrer** : Retirer l'intestin d'une écrevisse. → [Préparer et cuire les crustacés](fiche:preparer-crustaces)
+- **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier)
+- **Chemiser** : Tapisser un moule (de caramel). → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
+- **Chifa** : Cuisine sino-péruvienne. → [La cuisine fusion](fiche:cuisine-fusion)
+- **Chiffonnade** : Feuilles (salade, oseille, basilic) roulées puis taillées en fines lanières. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
+- **Chinois** : Passoire conique à maille fine, pour filtrer fonds et sauces. → [Le matériel de cuisine](fiche:materiel-cuisine)
+- **Chinoiser** : Passer au chinois.
+- **Chipotle** : Jalapeño mûr séché et fumé. → [Les piments](fiche:les-piments)
+- **Chocolat de couverture** : Chocolat riche en beurre de cacao, pour la pâtisserie. → [Le chocolat chaud](fiche:chocolat-chaud)
+- **Ciseler** : Tailler finement oignon, échalote ou herbes ([ciseler](fiche:ciseler-hacher-emincer)).
+- **Ciseler un poisson** : Faire des entailles sur les flancs. → [Griller](fiche:griller)
+- **Civet** : Ragoût au vin lié au sang. → [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines)
+- **Clarifier** : Rendre limpide (beurre, consommé). → [Les beurres composés et les beurres cuits](fiche:beurres-composes), [L'œuf de poule](fiche:oeuf)
+- **Clouter** : Piquer de clous de girofle. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
+- **Coagulation** : Prise des protéines sous l'effet de la chaleur ou d'un acide (œuf qui cuit, lait qui caille). → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise), [Sciences appliquées aux aliments](fiche:sciences-aliments)
+- **Codex Alimentarius** : Le recueil international de normes alimentaires (FAO et OMS). → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
+- **Coefficient** : Nombre par lequel on multiplie le coût matière pour obtenir le prix de vente. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
+- **Collection** : Série de créations autour d'un thème ou d'un goût, renouvelée selon les saisons. → [Pierre Hermé](fiche:pierre-herme)
+- **Comal** : Plaque de cuisson ronde. → [Le Mexique](fiche:mexique)
+- **Commis** : Cuisinier débutant de la brigade, qui assiste un chef de partie. → [La brigade de cuisine](fiche:brigade)
+- **Compagnons du Devoir** : Association qui forme des artisans par le voyage (« tour de France ») et le travail en entreprise. → [Joël Robuchon](fiche:joel-robuchon)
+- **Composés polaires** : Produits de dégradation de l'huile. → [Frire](fiche:frire)
+- **Concasser** : Couper grossièrement ou en dés. → [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
+- **Confire** : Cuire lentement et conserver un aliment dans une matière grasse (confit de canard), du sucre (fruits confits) ou du sel (citrons confits). → [Cuisses de canard confites de Magali Martini](fiche:confit-canard-martini), [Citrons confits au sel](fiche:citrons-confits)
+- **Contamination croisée** : Passage de microbes d'un aliment (souvent cru) à un autre (souvent cuit), par les mains, le matériel ou le contact. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
+- **Corail** : Glande génitale orangée de la Saint-Jacques. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages), [Préparer et cuire les crustacés](fiche:preparer-crustaces)
+- **Corme** : Le bulbe du crocus. → [Le safran](fiche:safran)
+- **Corser** : Renforcer le goût. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
+- **Coucher** : Déposer à la poche. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits), [Pâte à choux](fiche:pate-a-choux)
+- **Coulis** : Purée de fruits fluide et passée. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes), [Sauce tomate](fiche:sauce-tomate)
+- **Coumarine** : Molécule odorante de la casse, à limiter. → [La cannelle](fiche:cannelle)
+- **Coup de feu** : Pointe du service. → [Le service, les annonces et la mise en place](fiche:annonces-service), [La sécurité au travail en cuisine](fiche:securite-cuisine)
+- **Court-bouillon** : Liquide aromatique (eau, vin ou vinaigre, légumes, aromates) pour pocher poissons et crustacés. → [Court-bouillons et nage](fiche:court-bouillon-nage)
+- **Couteau à tourner** : Petit couteau à lame courbe. → [Tourner les légumes](fiche:tourner-legumes)
+- **Couvert** : Un client servi (on compte les couverts). → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
+- **Couverture** : Chocolat riche en beurre de cacao, pour enrober et mouler. → [Chocolat, ganache et tempérage](fiche:ganache-chocolat)
+- **Crapaudine** : Volaille ouverte par le dos et aplatie pour être grillée. → [Griller](fiche:griller)
+- **Craquelin** : Fine pâte sucrée posée sur les choux avant cuisson. → [Pâte à choux](fiche:pate-a-choux), [Philippe Conticini](fiche:philippe-conticini)
+- **Crémage** : Mélanger beurre pommade et sucre avant d'ajouter les autres ingrédients. → [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
+- **Crème** : Mousse noisette à la surface de l'espresso. → [Le café](fiche:le-cafe)
+- **Crème anglaise** : Crème cuite de lait, jaunes et sucre, cuite à la nappe, sans ébullition. → [Crème anglaise](fiche:creme-anglaise)
+- **Crème pâtissière** : Crème de lait, jaunes, sucre et amidon (farine ou poudre à crème), cuite jusqu'à ébullition. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
+- **Crème prise** : Crème qui se solidifie à la cuisson grâce aux œufs. → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise)
+- **Crémer** : Travailler beurre et sucre jusqu'à obtenir une texture lisse et légère, comme une crème ; aussi : ajouter de la crème. → [Crème au beurre](fiche:creme-au-beurre)
+- **Croûte fleurie** : Croûte couverte d'un duvet de moisissure blanche. → [Le camembert de Normandie (AOP)](fiche:camembert-de-normandie)
+- **Croûtons** : Petits morceaux de pain dorés au beurre ou à l'huile, servis avec potages ou garnitures. → [Les garnitures et appellations classiques](fiche:garnitures-classiques)
+- **Cuire à blanc** : Cuire un fond de tarte vide, lesté. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
+- **Cuisine d'auteur** : Cuisine très personnelle, signée par son chef. → [Pierre Gagnaire](fiche:pierre-gagnaire)
+- **Cuisine gourmande** : Sa cuisine généreuse, pour le plaisir. → [Michel Guérard](fiche:michel-guerard)
+- **Cuisine minceur** : Cuisine pauvre en graisses et en sucres, inventée par Guérard. → [Michel Guérard](fiche:michel-guerard)
+- **Cul-de-poule** : Bassine ronde à fond arrondi, en inox, pour mélanger et fouetter. → [Le matériel de cuisine](fiche:materiel-cuisine)
+- **Curcumine (E100)** : Le pigment jaune du curcuma. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma)
+- **Curiste** : Personne qui fait une cure dans une station thermale. → [Michel Guérard](fiche:michel-guerard)
+
+## Sources {.sources}
+
+- Sections Vocabulaire des fiches du manuel (chaque terme renvoie à sa fiche, où figurent les sources).
+- Fiche [Vocabulaire professionnel de cuisine](fiche:vocabulaire-professionnel) et définitions de base du manuel.

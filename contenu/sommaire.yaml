@@ -383,7 +383,7 @@ livres:
         titre: "Annexes"
         description: "Outils de référence."
         chapitres:
-          - {id: dictionnaire, titre: "Dictionnaire illustré", fiches: []}
+          - {id: dictionnaire, titre: "Dictionnaire", fiches: [dictionnaire-a, dictionnaire-b, dictionnaire-c, dictionnaire-d, dictionnaire-e, dictionnaire-f-g, dictionnaire-h-l, dictionnaire-m, dictionnaire-n-o, dictionnaire-p, dictionnaire-q-r, dictionnaire-s, dictionnaire-t-z]}
           - {id: tables, titre: "Températures et tables de cuisson", fiches: [tables-conversion, temperatures-a-coeur]}
           - {id: saisons, titre: "Calendrier des saisons", fiches: [calendrier-saisons]}
           - {id: bibliographie, titre: "Bibliographie", fiches: [bibliographie]}

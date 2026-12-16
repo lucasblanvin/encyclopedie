@@ -1,0 +1,65 @@
+---
+id: dictionnaire-a
+type: article
+titre: "Dictionnaire : A"
+niveau: CAP
+resume: "Les termes de cuisine de A : 44 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+saisons: [toute-annee]
+allergenes: []
+tags: [dictionnaire, vocabulaire, lexique, annexe]
+# Fiche générée par outils/dictionnaire.py : ne pas modifier à la main.
+---
+
+Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Lexique de base de l'examen : [vocabulaire professionnel](fiche:vocabulaire-professionnel).
+
+## A
+
+- **À blanc** : Cuit sans coloration. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
+- **À cœur** : Affiné jusqu'au centre. → [Le camembert de Normandie (AOP)](fiche:camembert-de-normandie)
+- **À l'anglaise** : Cuisson à l'eau bouillante salée (légumes) ; panure à l'anglaise : farine, œuf battu, chapelure. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
+- **À la grecque** : Légumes cuits dans une nage à l'huile d'olive, citron, coriandre en grains et aromates, servis froids. → [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
+- **À la nappe** : Cuite jusqu'à napper la spatule. → [Crème anglaise](fiche:creme-anglaise)
+- **A la plancha** : Cuit sur plaque très chaude. → [L'Espagne](fiche:espagne)
+- **Abaisser** : Étaler une pâte au rouleau ([pâte brisée](fiche:pate-brisee)). → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
+- **Abats** : Parties comestibles d'un animal autres que la viande des muscles (foie, rognons, ris, langue, tripes…). → [Les abats](fiche:abats)
+- **Abricoter** : Napper de nappage ou de confiture d'abricot. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes), [Crème d'amande et frangipane](fiche:creme-amande-frangipane), [Pâte à savarin et baba au rhum](fiche:savarin-baba)
+- **Achar** : Pickle (fruits ou légumes au sel, à l'huile et aux épices). → [L'Inde](fiche:inde)
+- **Achiote** : Roucou (Mexique) ; **annatto** (anglais). → [Les épices des Amériques (piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou)
+- **Acides gras essentiels** : Graisses que le corps ne sait pas fabriquer (oméga-3, oméga-6). → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
+- **Affineur** : Celui qui fait vieillir les meules en cave. → [Le comté (AOP)](fiche:comte)
+- **Agrément sanitaire** : Autorisation spéciale pour certaines activités (cuisines centrales, ateliers de transformation). → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
+- **Al ajillo** : À l'ail (dans l'huile chaude). → [L'Espagne](fiche:espagne)
+- **Al dente** : « à la dent », cuit mais encore ferme. → [Cuire les pâtes](fiche:cuisson-pates), [L'Italie](fiche:italie)
+- **Allergène** : Substance qui déclenche une allergie. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
+- **Allspice** : Piment de la Jamaïque (anglais). → [Les épices des Amériques (piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou)
+- **Amchur** : Poudre de mangue verte séchée. → [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
+- **Anaphylaxie** : Réaction allergique grave, généralisée, qui peut être mortelle. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
+- **Anardana** : Graines de grenade séchées. → [Sumac, fenugrec, nigelle, mahaleb et citron noir](fiche:sumac-fenugrec-nigelle)
+- **Ancho** : Poblano séché. → [Les piments](fiche:les-piments)
+- **Anéthol** : Molécule de l'anis, de la badiane et du fenouil. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma)
+- **Anglaise** : Œuf battu avec un peu d'huile, sel et poivre, pour paner. → [Frire](fiche:frire)
+- **Anisakis** : Ver parasite des poissons de mer. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation)
+- **Antojitos** : « Petites envies » : en-cas à base de maïs (tacos, sopes, quesadillas). → [Le Mexique](fiche:mexique)
+- **AOT** : Autorisation d'occupation temporaire du domaine public. → [La street food, cuisine de rue du monde](fiche:street-food)
+- **Aponévrose** : Membrane nacrée qui entoure les muscles. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
+- **Appareil** : Mélange de plusieurs éléments prêt à être utilisé. → [Pâtes à crêpes, à gaufres et à frire](fiche:pate-crepes-frire)
+- **Appertisation** : Conservation par stérilisation dans un récipient étanche, du nom de Nicolas Appert, son inventeur au début du XIXe siècle. → [Les procédés de conservation](fiche:procedes-conservation), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
+- **Appoint** : Degré de cuisson d'une viande ([modes de cuisson](fiche:modes-de-cuisson)). → [Les modes de cuisson](fiche:modes-de-cuisson)
+- **Apprêt** : Fermentation après façonnage. → [Pâte à brioche](fiche:pate-brioche)
+- **Aquafaba** : Jus de cuisson des pois chiches, qui se monte comme un blanc d'œuf. → [La cuisine végétale](fiche:cuisine-vegetale)
+- **Araignée** : Écumoire en fils métalliques. → [Frire](fiche:frire)
+- **Ardoise** : Carte courte, changée souvent, écrite à la craie. → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
+- **Arille** : Enveloppe charnue qui entoure certaines graines. → [Le clou de girofle, la noix de muscade et le macis](fiche:girofle-muscade)
+- **Aroi** : Délicieux. → [La Thaïlande](fiche:thailande)
+- **Arroser** : Verser la graisse de cuisson sur la pièce. → [Rôtir](fiche:rotir)
+- **Arrow-root** : Amidon de racine tropicale, très fin. → [Crème anglaise](fiche:creme-anglaise)
+- **Assaisonner** : Ajouter sel, poivre et condiments pour relever le goût ; on goûte et on rectifie en fin de cuisson. → [Sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
+- **Atelier** : Formule de restaurant de Robuchon, au comptoir, cuisine ouverte. → [Joël Robuchon](fiche:joel-robuchon)
+- **Au bleu** : Truite vivante plongée dans un court-bouillon vinaigré. → [Cuire les poissons](fiche:cuire-poissons)
+- **Autocontrôle** : Contrôle fait par le professionnel lui-même. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
+- **Axoa** : Plat basque de veau taillé menu, aux piments. → [Le piment d'Espelette](fiche:piment-espelette)
+
+## Sources {.sources}
+
+- Sections Vocabulaire des fiches du manuel (chaque terme renvoie à sa fiche, où figurent les sources).
+- Fiche [Vocabulaire professionnel de cuisine](fiche:vocabulaire-professionnel) et définitions de base du manuel.
