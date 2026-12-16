@@ -1,6 +1,14 @@
 {
- "version": "6599edc707",
+ "version": "6309f7fe18",
  "nouveautes": [
+  {
+   "date": "2026-12-16",
+   "titre": "Les grands pâtissiers",
+   "details": [
+    "Antonin Carême, Gaston Lenôtre, Pierre Hermé, Philippe Conticini, Cédric Grolet",
+    "Recette fidèle : le Paris-Brest de Philippe Conticini, au cœur de praliné coulant"
+   ]
+  },
   {
    "date": "2026-12-16",
    "titre": "Les chefs contemporains",
@@ -924,5 +932,5 @@
    ]
   }
  ],
- "fiches": 398
+ "fiches": 404
 }

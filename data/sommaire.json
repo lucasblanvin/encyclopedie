@@ -4744,7 +4744,68 @@
     {
      "id": "patissiers",
      "titre": "Grands pâtissiers",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "antonin-careme",
+       "titre": "Antonin Carême",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Le « roi des cuisiniers et cuisinier des rois » (1783 ou 1784 – 1833) : enfant abandonné devenu pâtissier, célèbre pour ses pièces montées inspirées de l'architecture, chef de Talleyrand et des souverains d'Europe, premier grand théoricien de la cuisine et de la pâtisserie françaises.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "gaston-lenotre",
+       "titre": "Gaston Lenôtre",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Le pâtissier normand qui a modernisé la pâtisserie française au XXe siècle : des desserts plus légers (mousses, bavarois), moins sucrés, une maison devenue une grande entreprise, et l'École Lenôtre (1971), qui a formé Pierre Hermé et des générations de pâtissiers.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "pierre-herme",
+       "titre": "Pierre Hermé",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Le « Picasso de la pâtisserie », pâtissier alsacien formé chez Lenôtre, chef pâtissier de Fauchon, fondateur de la Maison Pierre Hermé Paris (1997) ; il a remis le macaron à la mode et inventé l'Ispahan (rose, litchi, framboise). Meilleur pâtissier du monde en 2016.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "philippe-conticini",
+       "titre": "Philippe Conticini",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Pâtissier autodidacte venu de la cuisine, inventeur des verrines (1994), cofondateur de La Pâtisserie des Rêves (2009) où il a revisité les grands classiques ; son Paris-Brest au cœur de praliné coulant a inspiré toute la pâtisserie moderne.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "paris-brest-conticini",
+       "titre": "Paris-Brest (Philippe Conticini)",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Recette fidèle de Philippe Conticini, publiée par sa maison : une couronne de huit choux recouverts de craquelin, garnie de crème au praliné et d'un cœur de praliné coulant congelé. La version qui a inspiré tous les Paris-Brest modernes.",
+       "saisons": [
+        "toute-annee"
+       ]
+      },
+      {
+       "id": "cedric-grolet",
+       "titre": "Cédric Grolet",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Le chef pâtissier du Meurice, à Paris, célèbre pour ses fruits sculptés en trompe-l'œil ; meilleur pâtissier du monde en 2018, il a ouvert ses boutiques à Paris, Londres et ailleurs, et a fait de la pâtisserie un phénomène des réseaux sociaux.",
+       "saisons": [
+        "toute-annee"
+       ]
+      }
+     ]
     }
    ]
   },

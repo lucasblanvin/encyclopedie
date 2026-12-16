@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-16
+  titre: "Les grands pâtissiers"
+  details:
+    - "Antonin Carême, Gaston Lenôtre, Pierre Hermé, Philippe Conticini, Cédric Grolet"
+    - "Recette fidèle : le Paris-Brest de Philippe Conticini, au cœur de praliné coulant"
+- date: 2026-12-16
   titre: "Les chefs contemporains"
   details:
     - "Joël Robuchon, Alain Ducasse, Pierre Gagnaire, Alain Passard, Anne-Sophie Pic"

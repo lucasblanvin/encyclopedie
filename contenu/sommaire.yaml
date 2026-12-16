@@ -309,7 +309,7 @@ livres:
         titre: "Les grands pâtissiers"
         description: "Les maîtres de la pâtisserie."
         chapitres:
-          - {id: patissiers, titre: "Grands pâtissiers", fiches: []}
+          - {id: patissiers, titre: "Grands pâtissiers", fiches: [antonin-careme, gaston-lenotre, pierre-herme, philippe-conticini, paris-brest-conticini, cedric-grolet]}
 
   - id: la-cave
     numero: 7
