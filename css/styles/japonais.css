@@ -1,51 +1,224 @@
-/* Style « Japonais épuré » : papier washi, encre sumi, beaucoup d'espace, une seule couleur.
-   Sombre : fond d'encre, texte couleur papier. Pas d'ombres, des filets fins. */
+/* Style « Japonais » — trois variantes, choisies sur les maquettes du 16/12/2026 :
+   - washi (par défaut) : papier washi, encre sumi, titre vertical, cercle à l'encre, sceau rouge ;
+   - noren : le rideau indigo fendu et les vagues seigaiha ;
+   - izakaya : la lanterne rouge, les lattes de bois d'hinoki au mur, le fond laqué.
+   Clair et sombre pour chaque variante. Le texte des fiches reste en EB Garamond ;
+   --f-deco ne sert qu'aux grands titres. Les idéogrammes 料理 (« cuisine ») viennent de la police du téléphone. */
+
+@font-face { font-family: "Shippori Mincho"; src: url(../../assets/fonts/shippori-mincho-600-normal.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Zen Antique"; src: url(../../assets/fonts/zen-antique-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Kaisei Decol"; src: url(../../assets/fonts/kaisei-decol-700-normal.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+
 [data-style="japonais"] {
   --f-titre: "EB Garamond", Georgia, serif; --f-texte: "EB Garamond", Georgia, serif;
-  --titre-poids: 400; --titre-taille: 1.04; --titre-espace: .02em; --rayon: 0px;
+  --titre-poids: 600; --titre-taille: 1.02; --titre-espace: .01em; --rayon: 0px;
   --ombre: none; --filet: 1px solid var(--ligne);
 }
-[data-style="japonais"][data-mode="clair"] {
-  --bg: #f6f3ec; --surface: #fbf9f4; --surface2: #eeeae0; --ink: #1b1b1b; --ink2: #5c5a55;
-  --ligne: #dcd7cc; --accent: #c23b22; --accent2: #1b1b1b; --sur-accent: #fbf9f4; --barre: #f6f3ec; --sur-barre: #1b1b1b;
-}
-[data-style="japonais"][data-mode="sombre"] {
-  --bg: #141414; --surface: #1b1b1a; --surface2: #232321; --ink: #ece8df; --ink2: #a9a59c;
-  --ligne: #33322f; --accent: #e0644b; --accent2: #ece8df; --sur-accent: #141414; --barre: #141414; --sur-barre: #ece8df;
-}
-[data-style="japonais"][data-variante="indigo"][data-mode="clair"] { --accent: #264a73; }
-[data-style="japonais"][data-variante="indigo"][data-mode="sombre"] { --accent: #8fb3dc; }
-[data-style="japonais"][data-variante="matcha"][data-mode="clair"] { --accent: #4f6e30; }
-[data-style="japonais"][data-variante="matcha"][data-mode="sombre"] { --accent: #a9c57f; }
-
-/* ── Décor ── */
-/* De l'espace, des filets très fins, un seul point de couleur */
-[data-style="japonais"] .barre-haut { border-bottom: 1px solid var(--ligne); }
-[data-style="japonais"] .barre-haut h1 { font-weight: 400; letter-spacing: .12em; }
-[data-style="japonais"] .sur-titre, [data-style="japonais"] .cf-type { letter-spacing: .3em; }
+[data-style="japonais"] :is(.grand-titre, .barre-haut h1, .cu-num, .ouv-titre) { font-family: var(--f-deco); }
 [data-style="japonais"] .ornement { display: none; }
-[data-style="japonais"] .accueil-tete .etiquette { padding: 18px 0 10px; }
-[data-style="japonais"] .grand-titre { font-weight: 400; letter-spacing: .02em; }
-/* Le point rouge (ou indigo, ou matcha) devant chaque titre de bloc */
-[data-style="japonais"] .bloc-titre { display: flex; align-items: center; justify-content: flex-start; gap: 12px; border: 0; font-weight: 400; letter-spacing: .06em; margin-top: 30px; }
-[data-style="japonais"] .bloc-titre::after { display: none; }
-[data-style="japonais"] .bloc-titre::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); flex: none; }
-[data-style="japonais"] .bloc { margin-bottom: 34px; }
-[data-style="japonais"] .carte-fiche, [data-style="japonais"] .carte-jour { border: 0; border-top: 1px solid var(--ink); border-radius: 0; background: none; box-shadow: none; padding-left: 0; padding-right: 0; }
-[data-style="japonais"] .carte-jour .cj-planche { background: var(--surface2); }
-[data-style="japonais"] .ch-num { border: 1px solid var(--ink); color: var(--ink); }
-[data-style="japonais"] .s-num { color: var(--ink2); font-weight: 400; }
-/* Fiche : un trait vertical à la couleur de la variante, comme un sceau */
-[data-style="japonais"] .fiche-tete { position: relative; }
-[data-style="japonais"] .fiche-tete .grand-titre::after { content: ""; display: block; width: 40px; height: 3px; margin: 14px auto 0; background: var(--accent); }
-[data-style="japonais"] .sec { margin: 34px 0; }
-[data-style="japonais"] .sec:is(.sec-science, .sec-hygiene, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-examen, .sec-jury) {
-  border: 0; border-left: 1px solid var(--ink); border-radius: 0; background: none; padding: 2px 0 2px 16px; }
-[data-style="japonais"] .sec h3 { font-weight: 400; letter-spacing: .04em; }
-[data-style="japonais"] .onglets { background: none; border-bottom: 1px solid var(--ligne); border-radius: 0; }
-[data-style="japonais"] .onglets button { border-radius: 0; letter-spacing: .06em; }
-[data-style="japonais"] .onglets button[aria-selected="true"] { background: none; box-shadow: inset 0 -2px 0 var(--accent); color: var(--ink); }
-[data-style="japonais"] .stats { border-top: 1px solid var(--ligne); border-bottom: 1px solid var(--ligne); }
-[data-style="japonais"] .fab { border-radius: 0; background: var(--ink); color: var(--bg); letter-spacing: .08em; }
-[data-style="japonais"] .barre-bas { border-top: 1px solid var(--ligne); }
-[data-style="japonais"] .barre-bas a.actif { color: var(--accent); }
+
+/* ═════════════ ① Washi et encre ═════════════ */
+[data-style="japonais"][data-variante="washi"] {
+  --f-deco: "Shippori Mincho", "EB Garamond", serif; --titre-poids: 600;
+  --vermillon: #c23a2b;
+  --fibres: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cg stroke='%23c9bfa6' stroke-opacity='.35' stroke-width='.6' fill='none'%3E%3Cpath d='M10 20c30 4 50-6 80 2M40 70c20-8 60 6 90-4M5 120c40 6 70-10 120 0M60 150c15-4 40 2 70-3M100 40c10 10 30 12 50 6'/%3E%3C/g%3E%3C/svg%3E");
+}
+[data-style="japonais"][data-variante="washi"][data-mode="clair"] {
+  --bg: #f5f0e4; --surface: #faf7ef; --surface2: #ece6d6; --ink: #1c1b19; --ink2: #6b665c;
+  --ligne: #d9d2c1; --accent: #c23a2b; --accent2: #1c1b19; --sur-accent: #faf7ef; --barre: #f5f0e4; --sur-barre: #1c1b19;
+  --texture: var(--fibres);
+}
+[data-style="japonais"][data-variante="washi"][data-mode="sombre"] {
+  --bg: #161514; --surface: #1d1c1a; --surface2: #262422; --ink: #ece6d8; --ink2: #a9a395; --vermillon: #e0644b;
+  --ligne: #3a3733; --accent: #e0644b; --accent2: #ece6d8; --sur-accent: #161514; --barre: #161514; --sur-barre: #ece6d8;
+}
+[data-style="japonais"][data-variante="washi"] .barre-haut { border-bottom: 1px solid var(--ink); }
+[data-style="japonais"][data-variante="washi"] .barre-haut h1 { letter-spacing: .1em; font-size: 1.05rem; }
+[data-style="japonais"][data-variante="washi"] .barre-bas { background: var(--bg); border-top: 1px solid var(--ink); -webkit-backdrop-filter: none; backdrop-filter: none; }
+[data-style="japonais"][data-variante="washi"] .barre-bas a.actif { color: var(--ink); font-weight: 600; }
+/* Le titre écrit de haut en bas, à droite ; le cercle à l'encre et le sceau dessous */
+[data-style="japonais"][data-variante="washi"] .accueil-tete { position: relative; display: grid; grid-template-columns: 1fr auto; gap: 0 18px; text-align: left; padding: 14px 0 10px; min-height: 420px; align-content: start; }
+[data-style="japonais"][data-variante="washi"] .accueil-tete .etiquette { grid-column: 2; grid-row: 1 / span 3; position: relative; writing-mode: vertical-rl; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding-bottom: 70px; }
+[data-style="japonais"][data-variante="washi"] .accueil-tete .grand-titre { font-size: calc(2.6rem * var(--titre-taille)); letter-spacing: .1em; margin: 0; line-height: 1.1; }
+[data-style="japonais"][data-variante="washi"] .accueil-tete .sur-titre { margin: 0; text-transform: none; letter-spacing: .3em; font-size: .85rem; color: var(--ink2); }
+/* Le sceau rouge, entouré du cercle tracé d'un seul geste (ensō) */
+[data-style="japonais"][data-variante="washi"] .accueil-tete .etiquette::after { content: "料理"; writing-mode: horizontal-tb; position: absolute; bottom: 12px; left: 50%; margin-left: -19px; display: grid; place-items: center; width: 38px; height: 38px;
+  background: var(--vermillon); color: #f7e9e2; border-radius: 4px; font: 700 15px/1 sans-serif; box-shadow: inset 0 0 0 2px var(--vermillon), inset 0 0 0 3.5px #f7e9e2; }
+[data-style="japonais"][data-variante="washi"] .accueil-tete .etiquette::before { content: ""; position: absolute; bottom: -20px; left: 50%; margin-left: -46px; width: 92px; height: 92px; border-radius: 50%;
+  border: 8px solid var(--ink); border-right-color: transparent; border-top-width: 4px; opacity: .88; transform: rotate(-30deg); pointer-events: none; }
+[data-style="japonais"][data-variante="washi"] .accueil-tete .recherche-grande { grid-column: 1; grid-row: 1; align-self: start; height: 44px; padding: 0; background: transparent; border: 0; border-bottom: 1px solid var(--ink); border-radius: 0; box-shadow: none; }
+[data-style="japonais"][data-variante="washi"] .accueil-tete .recherche-grande svg { display: none; }
+[data-style="japonais"][data-variante="washi"] .bloc-titre { border: 0; justify-content: flex-start; font-family: var(--f-texte); font-weight: 400; font-size: .95rem; letter-spacing: .06em; color: var(--accent); margin-bottom: 6px; }
+[data-style="japonais"][data-variante="washi"] .bloc { margin-bottom: 36px; }
+/* La fiche du jour remonte à côté du titre vertical */
+[data-style="japonais"][data-variante="washi"] .bloc-jour { margin-top: -360px; margin-right: 96px; min-height: 390px; position: relative; }
+[data-style="japonais"][data-variante="washi"] :is(.carte-fiche, .carte-jour, .chapitre.plein) { background: none; border: 0; border-top: 1px solid var(--ink); border-radius: 0; box-shadow: none; padding-left: 0; padding-right: 0; }
+[data-style="japonais"][data-variante="washi"] .carte-jour.v2 { border-top: 0; }
+[data-style="japonais"][data-variante="washi"] .carte-jour.v2 .cj-planche { display: none; }
+[data-style="japonais"][data-variante="washi"] .carte-jour.v2 .cj-corps { padding: 0; }
+[data-style="japonais"][data-variante="washi"] .carte-jour .cf-titre { font-family: var(--f-deco); font-size: 1.7rem; }
+[data-style="japonais"][data-variante="washi"] .carte-jour .cf-resume { font-size: .98rem; line-height: 1.55; -webkit-line-clamp: 6; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; }
+[data-style="japonais"][data-variante="washi"] .cf-type { letter-spacing: .2em; color: var(--ink2); }
+[data-style="japonais"][data-variante="washi"] .sommaire a { border-bottom: 1px solid var(--ligne); }
+[data-style="japonais"][data-variante="washi"] .s-num { color: var(--accent); font-family: var(--f-texte); font-size: 1.05rem; text-align: left; }
+[data-style="japonais"][data-variante="washi"] .s-titre { font-weight: 500; }
+[data-style="japonais"][data-variante="washi"] .badge { background: var(--vermillon); color: #f7e9e2; border-radius: 3px; box-shadow: inset 0 0 0 1.5px var(--vermillon), inset 0 0 0 2.5px #f7e9e2; padding: 3px 8px; }
+/* Fiche */
+[data-style="japonais"][data-variante="washi"] .fiche .hero { --hero-fond: transparent; border-bottom: 1px solid var(--ink); }
+[data-style="japonais"][data-variante="washi"] .fiche .fiche-tete { text-align: left; }
+[data-style="japonais"][data-variante="washi"] .fiche .fiche-tete .grand-titre { font-size: calc(2.1rem * var(--titre-taille)); line-height: 1.15; letter-spacing: .02em; }
+[data-style="japonais"][data-variante="washi"] .fiche .fiche-tete .grand-titre::after { content: ""; display: block; width: 40px; height: 3px; margin: 14px 0 0; background: var(--vermillon); }
+[data-style="japonais"][data-variante="washi"] .fiche .fiche-tete .chapeau { margin: 8px 0 0; }
+[data-style="japonais"][data-variante="washi"] .fiche .infos { text-align: left; }
+/* Les chiffres de la recette en lignes, comme un petit tableau */
+[data-style="japonais"][data-variante="washi"] .fiche .stats { flex-direction: column; border: 0; margin-top: 18px; }
+[data-style="japonais"][data-variante="washi"] .fiche .stats div { flex-direction: row-reverse; justify-content: space-between; align-items: baseline; padding: 6px 0; border-bottom: 1px solid var(--ligne); }
+[data-style="japonais"][data-variante="washi"] .fiche .stats div + div { border-left: 0; }
+[data-style="japonais"][data-variante="washi"] .fiche .stats b { font-size: 1.15rem; font-family: var(--f-texte); font-weight: 600; }
+[data-style="japonais"][data-variante="washi"] .fiche .stats span { text-transform: none; letter-spacing: 0; font-size: .95rem; color: var(--ink); }
+[data-style="japonais"][data-variante="washi"] .fiche .stats .toques { height: auto; }
+[data-style="japonais"][data-variante="washi"] .fiche .stats .toques i { border-color: var(--ink); }
+[data-style="japonais"][data-variante="washi"] .fiche .stats .toques i.on { background: var(--ink); }
+[data-style="japonais"][data-variante="washi"] .onglets { background: var(--bg); border-bottom: 1px solid var(--ligne); border-radius: 0; padding: 0; }
+[data-style="japonais"][data-variante="washi"] .onglets button { border-radius: 0; letter-spacing: .04em; }
+[data-style="japonais"][data-variante="washi"] .onglets button[aria-selected="true"] { background: none; box-shadow: inset 0 -2px 0 var(--vermillon); color: var(--ink); font-weight: 600; }
+[data-style="japonais"][data-variante="washi"] .fiche .ingredients h4 { color: var(--accent); text-transform: none; letter-spacing: .04em; font-size: .95rem; font-weight: 400; }
+[data-style="japonais"][data-variante="washi"] .fiche .ingredients .case { display: grid; grid-template-columns: auto 4.2em 1fr; }
+[data-style="japonais"][data-variante="washi"] .fiche .ingredients .q { order: 1; text-align: left; font-weight: 600; }
+[data-style="japonais"][data-variante="washi"] .fiche .ingredients .n { order: 2; }
+[data-style="japonais"][data-variante="washi"] .fiche .ingredients .pts { display: none; }
+[data-style="japonais"][data-variante="washi"] .sec:is(.sec-science, .sec-hygiene, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-jury) { border: 0; border-left: 1px solid var(--ink); border-radius: 0; background: none; padding: 2px 0 2px 16px; }
+[data-style="japonais"][data-variante="washi"] .fab { border-radius: 0; background: var(--ink); color: var(--bg); letter-spacing: .06em; }
+[data-style="japonais"][data-variante="washi"] .ch-num { border: 1px solid var(--ink); color: var(--ink); border-radius: 0; }
+[data-style="japonais"][data-variante="washi"] .chapitre.plein .ch-num { background: var(--vermillon); border-color: var(--vermillon); color: #f7e9e2; }
+
+/* ═════════════ ② Noren indigo ═════════════ */
+[data-style="japonais"][data-variante="noren"] {
+  --f-deco: "Zen Antique", "EB Garamond", serif; --titre-poids: 400;
+  --indigo: #1f2f57; --moutarde: #e2a93b; --vague: #e9e2d0;
+  --seigaiha: radial-gradient(circle at 50% 100%, transparent 9px, var(--vague) 9px 10.5px, transparent 10.5px 14px, var(--vague) 14px 15.5px, transparent 15.5px 19px, var(--vague) 19px 20.5px, transparent 20.5px) 0 0 / 44px 22px,
+    radial-gradient(circle at 50% 100%, transparent 9px, var(--vague) 9px 10.5px, transparent 10.5px 14px, var(--vague) 14px 15.5px, transparent 15.5px 19px, var(--vague) 19px 20.5px, var(--indigo) 20.5px) 22px 11px / 44px 22px, var(--indigo);
+}
+[data-style="japonais"][data-variante="noren"][data-mode="clair"] {
+  --bg: #f1ece0; --surface: #faf7ef; --surface2: #e6e0d0; --ink: #1a2440; --ink2: #55607e;
+  --ligne: #c9cdd8; --accent: #9b3b2a; --accent2: #1f2f57; --sur-accent: #f1ece0; --barre: #1f2f57; --sur-barre: #f1ece0;
+}
+[data-style="japonais"][data-variante="noren"][data-mode="sombre"] {
+  --bg: #131b30; --surface: #1c2643; --surface2: #243055; --ink: #ece6d6; --ink2: #aab3cc;
+  --ligne: #34416a; --accent: #e2a93b; --accent2: #e2a93b; --sur-accent: #131b30; --barre: #0e1426; --sur-barre: #ece6d6;
+  --indigo: #24376a;
+}
+[data-style="japonais"][data-variante="noren"] .barre-haut { border-bottom: 0; }
+[data-style="japonais"][data-variante="noren"] .barre-bas { background: var(--barre); border-top: 0; -webkit-backdrop-filter: none; backdrop-filter: none; }
+[data-style="japonais"][data-variante="noren"] .barre-bas a { color: #b9c1d6; }
+[data-style="japonais"][data-variante="noren"] .barre-bas a.actif { color: #fff; box-shadow: inset 0 -3px 0 var(--moutarde); border-radius: 0; }
+/* Le rideau : indigo, fendu en trois en bas, les vagues dessous */
+[data-style="japonais"][data-variante="noren"] .accueil-tete { margin: -18px -18px 0; padding: 0 18px 0; background: linear-gradient(var(--indigo), var(--indigo)) 0 0 / 100% 230px no-repeat; position: relative; }
+[data-style="japonais"][data-variante="noren"] .accueil-tete::before { content: ""; position: absolute; left: 0; right: 0; top: 150px; height: 80px; pointer-events: none;
+  background: linear-gradient(90deg, transparent calc(33.3% - 1.5px), #f1ece0 calc(33.3% - 1.5px) calc(33.3% + 1.5px), transparent calc(33.3% + 1.5px) calc(66.6% - 1.5px), #f1ece0 calc(66.6% - 1.5px) calc(66.6% + 1.5px), transparent calc(66.6% + 1.5px)); }
+[data-style="japonais"][data-variante="noren"][data-mode="sombre"] .accueil-tete::before { background: linear-gradient(90deg, transparent calc(33.3% - 1.5px), #131b30 calc(33.3% - 1.5px) calc(33.3% + 1.5px), transparent calc(33.3% + 1.5px) calc(66.6% - 1.5px), #131b30 calc(66.6% - 1.5px) calc(66.6% + 1.5px), transparent calc(66.6% + 1.5px)); }
+[data-style="japonais"][data-variante="noren"] .accueil-tete::after { content: ""; display: block; height: 44px; margin: 0 -18px 16px; background: var(--seigaiha); }
+[data-style="japonais"][data-variante="noren"] .accueil-tete .etiquette { height: 230px; padding-top: 40px; color: #f1ece0; }
+[data-style="japonais"][data-variante="noren"] .accueil-tete .sur-titre { color: #f1ece0; letter-spacing: .25em; }
+[data-style="japonais"][data-variante="noren"] .accueil-tete .grand-titre { color: #f1ece0; font-size: calc(2.7rem * var(--titre-taille)); text-shadow: 3px 0 0 var(--indigo), -3px 0 0 var(--indigo); }
+[data-style="japonais"][data-variante="noren"] .accueil-tete .recherche-grande { order: 3; border: 2px solid var(--accent2); border-radius: 26px; box-shadow: none; }
+[data-style="japonais"][data-variante="noren"] .accueil-tete { display: flex; flex-direction: column; }
+[data-style="japonais"][data-variante="noren"] .accueil-tete .etiquette { order: 1; }
+[data-style="japonais"][data-variante="noren"] .accueil-tete::after { order: 2; }
+[data-style="japonais"][data-variante="noren"] .bloc-titre { border: 0; font-family: var(--f-texte); font-weight: 400; font-size: .95rem; letter-spacing: .04em; color: var(--accent); }
+[data-style="japonais"][data-variante="noren"] .bloc-jour .carte-jour { border: 0; border-left: 6px solid var(--accent2); border-radius: 0; box-shadow: none; background: transparent; }
+[data-style="japonais"][data-variante="noren"] .carte-jour.v2 .cj-planche { background: var(--surface2); border: 0; }
+[data-style="japonais"][data-variante="noren"] .carte-jour .cf-titre { font-family: var(--f-deco); font-size: 1.75rem; }
+[data-style="japonais"][data-variante="noren"] .carte-fiche { border: 0; border-bottom: 1px dashed #9aa3bb; border-radius: 0; box-shadow: none; background: transparent; }
+/* Reprendre la lecture : des pans d'indigo */
+[data-style="japonais"][data-variante="noren"] .rangee .carte-fiche { background: var(--indigo); color: #f1ece0; border: 0; border-radius: 4px; }
+[data-style="japonais"][data-variante="noren"] .rangee .carte-fiche :is(.cf-type, .cf-resume) { color: #c9cfe0; }
+[data-style="japonais"][data-variante="noren"] .rangee .carte-fiche .badge { background: var(--moutarde); color: #1a2440; }
+[data-style="japonais"][data-variante="noren"] .sommaire a { border-bottom: 1px dashed #9aa3bb; }
+[data-style="japonais"][data-variante="noren"] .s-num { color: var(--accent2); font-family: var(--f-deco); text-align: left; }
+[data-style="japonais"][data-variante="noren"] .badge { border-radius: 12px; background: var(--moutarde); color: #1a2440; }
+/* Fiche */
+[data-style="japonais"][data-variante="noren"] .fiche .hero { --hero-fond: var(--indigo); color: #f1ece0; border-bottom: 0; }
+[data-style="japonais"][data-variante="noren"] .fiche .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 22px; background: var(--seigaiha); }
+[data-style="japonais"][data-variante="noren"] .fiche .fiche-tete { text-align: left; }
+[data-style="japonais"][data-variante="noren"] .fiche .fiche-tete .grand-titre { font-size: calc(2.1rem * var(--titre-taille)); line-height: 1.12; }
+[data-style="japonais"][data-variante="noren"] .fiche .fiche-tete .chapeau { margin: 8px 0 0; }
+[data-style="japonais"][data-variante="noren"] .fiche .infos { text-align: left; }
+[data-style="japonais"][data-variante="noren"] .fiche .stats { border: 2px solid var(--accent2); border-radius: 6px; }
+[data-style="japonais"][data-variante="noren"] .fiche .stats div + div { border-left: 0; }
+[data-style="japonais"][data-variante="noren"] .onglets { background: var(--bg); border-radius: 0; gap: 4px; }
+[data-style="japonais"][data-variante="noren"] .onglets button { border-radius: 16px; }
+[data-style="japonais"][data-variante="noren"] .onglets button[aria-selected="true"] { background: var(--indigo); color: #f1ece0; box-shadow: none; }
+[data-style="japonais"][data-variante="noren"] .fiche .ingredients h4 { color: var(--accent); text-transform: none; letter-spacing: .02em; font-size: .95rem; font-weight: 400; }
+[data-style="japonais"][data-variante="noren"] .fiche .ingredients li { border-bottom: 1px dashed #9aa3bb; }
+[data-style="japonais"][data-variante="noren"] .fiche .ingredients .pts { display: none; }
+[data-style="japonais"][data-variante="noren"] .fiche .ingredients .n { flex: 1; }
+[data-style="japonais"][data-variante="noren"] .sec:is(.sec-science, .sec-hygiene, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-jury) { border: 0; border-left: 6px solid var(--accent2); border-radius: 0; background: var(--surface); }
+[data-style="japonais"][data-variante="noren"] .fab { border-radius: 26px; background: var(--moutarde); color: #1a2440; font-weight: 600; }
+[data-style="japonais"][data-variante="noren"] .chapitre.plein .ch-num { background: var(--indigo); border-color: var(--indigo); color: #f1ece0; }
+
+/* ═════════════ ③ Izakaya ═════════════ */
+[data-style="japonais"][data-variante="izakaya"] {
+  --f-deco: "Kaisei Decol", "EB Garamond", serif; --titre-poids: 700;
+  --lanterne: #d8432a; --hinoki: repeating-linear-gradient(90deg, rgb(150 105 55 / .12) 0 2px, transparent 2px 9px, rgb(150 105 55 / .08) 9px 10px, transparent 10px 17px), #e9d3aa;
+}
+[data-style="japonais"][data-variante="izakaya"][data-mode="sombre"] {
+  --bg: #16100d; --surface: #211813; --surface2: #241a14; --ink: #f1e3cc; --ink2: #b9a283;
+  --ligne: #3a2a20; --accent: #f6c77e; --accent2: #ff9a5a; --sur-accent: #16100d; --barre: #0d0907; --sur-barre: #f1e3cc;
+  --texture: radial-gradient(ellipse at 50% 0%, rgb(255 170 90 / .16), transparent 60%);
+}
+/* Clair : le comptoir en hinoki, la laque en haut et en bas */
+[data-style="japonais"][data-variante="izakaya"][data-mode="clair"] {
+  --bg: #efe2c6; --surface: #f7eedb; --surface2: #e5d3ad; --ink: #2a1a10; --ink2: #6b5238;
+  --ligne: #d3bb8e; --accent: #a8321e; --accent2: #a8321e; --sur-accent: #f7eedb; --barre: #16100d; --sur-barre: #f6c77e;
+  --texture: repeating-linear-gradient(90deg, rgb(150 105 55 / .08) 0 2px, transparent 2px 11px, rgb(150 105 55 / .05) 11px 12px, transparent 12px 21px);
+}
+/* Le bois d'hinoki reste clair, encre brune, dans les deux modes */
+[data-style="japonais"][data-variante="izakaya"] :is(.carte-jour, .rangee .carte-fiche, .fiche .fiche-tete) { --ink: #2a1a10; --ink2: #6b5238; --accent: #8e1d14; --ligne: #c9ab78; background: var(--hinoki); color: var(--ink); border: 0; border-radius: 0; box-shadow: 0 6px 12px rgb(0 0 0 / .45); }
+[data-style="japonais"][data-variante="izakaya"] .barre-haut { border-bottom: 1px solid #6a4a33; color: #f6c77e; }
+[data-style="japonais"][data-variante="izakaya"] .barre-bas { background: #0d0907; border-top: 1px solid #6a4a33; -webkit-backdrop-filter: none; backdrop-filter: none; }
+[data-style="japonais"][data-variante="izakaya"] .barre-bas a { color: #a99273; }
+[data-style="japonais"][data-variante="izakaya"] .barre-bas a.actif { color: #f6c77e; font-weight: 600; }
+/* La lanterne */
+[data-style="japonais"][data-variante="izakaya"] .accueil-tete { display: grid; grid-template-columns: 86px 1fr; gap: 6px 16px; align-items: center; text-align: left; padding-top: 10px; }
+[data-style="japonais"][data-variante="izakaya"] .accueil-tete::before { content: "料理"; grid-row: 1; writing-mode: vertical-rl; display: grid; place-items: center; width: 86px; height: 112px; border-radius: 44px / 52px;
+  background: radial-gradient(ellipse at 50% 45%, #ff9a5a, #d8432a 55%, #8e1d14); box-shadow: 0 0 36px rgb(255 120 60 / .55), inset 0 8px 0 -4px #1a0f0a, inset 0 -8px 0 -4px #1a0f0a;
+  color: #2a0c06; font: 700 15px/1.2 sans-serif; }
+[data-style="japonais"][data-variante="izakaya"] .accueil-tete .etiquette { grid-row: 1; }
+[data-style="japonais"][data-variante="izakaya"] .accueil-tete .grand-titre { order: -1; color: var(--accent); font-size: calc(2.1rem * var(--titre-taille)); margin: 0 0 4px; }
+[data-style="japonais"][data-variante="izakaya"][data-mode="clair"] .accueil-tete .grand-titre { color: #2a1a10; }
+[data-style="japonais"][data-variante="izakaya"] .accueil-tete .etiquette { display: flex; flex-direction: column; }
+[data-style="japonais"][data-variante="izakaya"] .accueil-tete .sur-titre { text-transform: none; letter-spacing: .02em; font-style: italic; font-size: 1rem; }
+[data-style="japonais"][data-variante="izakaya"] .accueil-tete .recherche-grande { grid-column: 1 / -1; margin-top: 12px; background: transparent; border: 0; border-bottom: 1px solid #6a4a33; border-radius: 0; box-shadow: none; height: 44px; padding: 0 2px; }
+[data-style="japonais"][data-variante="izakaya"] .bloc-titre { border: 0; font-family: var(--f-texte); font-weight: 500; font-size: .95rem; letter-spacing: .02em; color: var(--accent); }
+[data-style="japonais"][data-variante="izakaya"] .carte-jour.v2 .cj-planche { background: transparent; border-bottom: 1px solid #c9ab78; color: #2a1a10; }
+[data-style="japonais"][data-variante="izakaya"] .carte-jour .cf-titre { font-family: var(--f-deco); font-size: 1.7rem; }
+/* Reprendre la lecture : les lattes de bois accrochées au mur, écrites de haut en bas */
+[data-style="japonais"][data-variante="izakaya"] .rangee { flex-direction: row-reverse; justify-content: flex-end; }
+[data-style="japonais"][data-variante="izakaya"] .rangee > .carte-fiche { flex: 0 0 76px; height: 250px; padding: 12px 0; writing-mode: vertical-rl; align-items: center; gap: 6px; }
+[data-style="japonais"][data-variante="izakaya"] .rangee .carte-fiche :is(.cf-resume, .badge, .cf-illu) { display: none; }
+[data-style="japonais"][data-variante="izakaya"] .rangee .carte-fiche .cf-type { color: #8e1d14; letter-spacing: .04em; text-transform: none; font-size: .78rem; }
+[data-style="japonais"][data-variante="izakaya"] .rangee .carte-fiche .cf-titre { font-family: var(--f-deco); font-size: 1.15rem; padding: 0; line-height: 1.25; max-height: 210px; overflow: hidden; }
+[data-style="japonais"][data-variante="izakaya"] .carte-fiche { border: 0; border-bottom: 1px solid var(--ligne); border-radius: 0; box-shadow: none; background: transparent; }
+[data-style="japonais"][data-variante="izakaya"] .sommaire a { border-bottom: 1px solid var(--ligne); }
+[data-style="japonais"][data-variante="izakaya"] .s-num { color: var(--accent); font-family: var(--f-deco); text-align: left; }
+[data-style="japonais"][data-variante="izakaya"] .badge { border-radius: 0; background: #8e1d14; color: #f6e2c8; }
+/* Fiche */
+[data-style="japonais"][data-variante="izakaya"] .fiche .hero { --hero-fond: transparent; border-bottom: 1px solid #6a4a33; }
+[data-style="japonais"][data-variante="izakaya"] .fiche .fiche-tete { margin-top: 14px; padding: 18px 16px 14px; text-align: left; }
+[data-style="japonais"][data-variante="izakaya"] .fiche .fiche-tete .grand-titre { font-size: calc(1.95rem * var(--titre-taille)); line-height: 1.12; }
+[data-style="japonais"][data-variante="izakaya"] .fiche .fiche-tete .chapeau { margin: 8px 0 0; }
+[data-style="japonais"][data-variante="izakaya"] .fiche .infos { text-align: left; }
+[data-style="japonais"][data-variante="izakaya"] .fiche .stats { border-color: #c9ab78; }
+[data-style="japonais"][data-variante="izakaya"] .fiche .stats div + div { border-left: 0; }
+[data-style="japonais"][data-variante="izakaya"] .onglets { background: var(--bg); border-radius: 0; }
+[data-style="japonais"][data-variante="izakaya"] .onglets button { border-radius: 0; }
+[data-style="japonais"][data-variante="izakaya"] .onglets button[aria-selected="true"] { background: none; box-shadow: inset 0 -2px 0 var(--lanterne); color: var(--accent); font-weight: 600; }
+[data-style="japonais"][data-variante="izakaya"] .fiche .ingredients h4 { color: var(--accent2); text-transform: none; letter-spacing: .02em; font-size: .95rem; font-weight: 500; }
+[data-style="japonais"][data-variante="izakaya"] .fiche .ingredients li { border-bottom: 1px solid var(--ligne); }
+[data-style="japonais"][data-variante="izakaya"] .fiche .ingredients .pts { display: none; }
+[data-style="japonais"][data-variante="izakaya"] .fiche .ingredients .n { flex: 1; }
+[data-style="japonais"][data-variante="izakaya"] .fiche .ingredients .q { color: var(--accent); font-weight: 600; }
+[data-style="japonais"][data-variante="izakaya"] .sec:is(.sec-science, .sec-hygiene, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-jury) { border: 0; border-left: 3px solid var(--lanterne); border-radius: 0; background: var(--surface); }
+[data-style="japonais"][data-variante="izakaya"] .fab { border-radius: 0; background: var(--lanterne); color: #fff3e4; font-weight: 600; box-shadow: 0 0 20px rgb(255 120 60 / .45); }
+[data-style="japonais"][data-variante="izakaya"] .chapitre.plein .ch-num { background: var(--lanterne); border-color: var(--lanterne); color: #fff3e4; }

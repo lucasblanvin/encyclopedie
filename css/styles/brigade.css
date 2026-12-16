@@ -1,46 +1,269 @@
-/* Style « Brigade inox » : net, très contrasté, lisible de loin en plein service.
-   Clair : inox et blanc, texte noir. Sombre : graphite, texte blanc. Une seule couleur de signal. */
+/* Style « Brigade » — trois variantes, choisies sur les maquettes du 16/12/2026 :
+   - inox (par défaut) : inox brossé, plaques rivetées, ruban d'étiqueteuse ;
+   - passe : la passe, les fiches sont des bons accrochés au rail ;
+   - haccp : le code couleur HACCP, couleurs des planches, bandes de sécurité.
+   Net, très contrasté, lisible de loin en plein service. Clair et sombre pour chaque variante.
+   Le texte des fiches reste en EB Garamond ; --f-deco ne sert qu'aux titres et aux étiquettes. */
+
+@font-face { font-family: "Big Shoulders Display"; src: url(../../assets/fonts/big-shoulders-display-800-normal.woff2) format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Courier Prime"; src: url(../../assets/fonts/courier-prime-700-normal.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Barlow Condensed"; src: url(../../assets/fonts/barlow-condensed-700-normal.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+
 [data-style="brigade"] {
   --f-titre: "EB Garamond", Georgia, serif; --f-texte: "EB Garamond", Georgia, serif;
-  --titre-poids: 600; --titre-taille: 1; --titre-casse: none; --rayon: 2px;
+  --titre-poids: 700; --titre-taille: 1; --titre-casse: none; --rayon: 2px;
   --ombre: none; --filet: 2px solid var(--ink);
 }
-[data-style="brigade"][data-mode="clair"] {
-  --bg: #eceff1; --surface: #ffffff; --surface2: #dde2e6; --ink: #111416; --ink2: #3f474e;
-  --ligne: #c3cad0; --accent: #c8461a; --accent2: #111416; --sur-accent: #ffffff; --barre: #1d2125; --sur-barre: #ffffff;
-}
-[data-style="brigade"][data-mode="sombre"] {
-  --bg: #121416; --surface: #1c1f22; --surface2: #262a2e; --ink: #f4f6f7; --ink2: #b7bfc6;
-  --ligne: #3a4046; --accent: #ff7a45; --accent2: #f4f6f7; --sur-accent: #121416; --barre: #000000; --sur-barre: #f4f6f7;
-}
-[data-style="brigade"][data-variante="acier"][data-mode="clair"] { --accent: #1f6fb2; }
-[data-style="brigade"][data-variante="acier"][data-mode="sombre"] { --accent: #6fb4ef; }
+[data-style="brigade"] :is(.grand-titre, .barre-haut h1, .bloc-titre, .cu-num, .ouv-titre, .stats b) { font-family: var(--f-deco); }
+/* Grandes cibles tactiles pour les doigts mouillés */
+[data-style="brigade"] .btn { min-height: 46px; font-weight: 600; }
+[data-style="brigade"] .stepper button { width: 46px; height: 46px; }
+[data-style="brigade"] .fiche .ingredients .case input { width: 22px; height: 22px; border-radius: 3px; border-width: 2px; }
+[data-style="brigade"] .barre-bas a { font-weight: 600; letter-spacing: .03em; }
 
-/* ── Décor ── */
-/* Tout ce qui se lit de loin : étiquettes en capitales espacées, filets épais, angles droits, grandes cibles tactiles */
-[data-style="brigade"] .barre-haut h1 { text-transform: uppercase; letter-spacing: .14em; font-size: 1rem; }
-[data-style="brigade"] .sur-titre, [data-style="brigade"] .cf-type, [data-style="brigade"] .bloc-titre, [data-style="brigade"] .sec-etiquette {
-  text-transform: uppercase; letter-spacing: .14em; }
-[data-style="brigade"] .bloc-titre { font-size: 1rem; font-weight: 700; border-bottom: 3px solid var(--ink); padding-bottom: 6px; }
-[data-style="brigade"] .grand-titre { letter-spacing: -.01em; }
-[data-style="brigade"] .ornement { display: none; }
-[data-style="brigade"] .carte-fiche, [data-style="brigade"] .carte-jour { border: 2px solid var(--ink); border-left: 8px solid var(--accent); border-radius: 0; box-shadow: none; }
-[data-style="brigade"] .carte-jour .cj-planche { border-bottom: 2px solid var(--ink); }
-[data-style="brigade"] .ch-num { border-radius: 0; background: var(--ink); color: var(--bg); border: 0; font-weight: 700; }
-[data-style="brigade"] .s-num { font-weight: 700; color: var(--ink); }
-[data-style="brigade"] .sec:is(.sec-science, .sec-hygiene, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-examen, .sec-jury) {
-  border: 2px solid var(--ink); border-left-width: 8px; border-radius: 0; background: var(--surface); }
-[data-style="brigade"] .sec-hygiene { border-left-color: var(--accent) !important; }
-[data-style="brigade"] .onglets { border: 2px solid var(--ink); border-radius: 0; padding: 0; background: var(--surface); }
-[data-style="brigade"] .onglets button { border-radius: 0; height: 46px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: .78rem; color: var(--ink); }
-[data-style="brigade"] .onglets button[aria-selected="true"] { background: var(--ink); color: var(--bg); box-shadow: none; }
-[data-style="brigade"] .stats { border: 2px solid var(--ink); }
-[data-style="brigade"] .stats div + div { border-left: 2px solid var(--ink); }
-[data-style="brigade"] .fab { border-radius: 0; background: var(--accent); color: #fff; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
-[data-style="brigade"] .ingredients .q, [data-style="brigade"] .qte { font-weight: 700; }
-[data-style="brigade"] .progression .num { font-weight: 700; color: var(--accent); }
-[data-style="brigade"] .barre-bas { border-top: 2px solid var(--ink); }
-[data-style="brigade"] .barre-bas a.actif { color: var(--accent); font-weight: 700; }
-/* Mode cuisine : encore plus gros, pour lire posé sur le plan de travail */
-[data-style="brigade"] .cuisine .cu-texte { font-size: 1.18em; font-weight: 500; }
-[data-style="brigade"] .cuisine .cu-suiv { border-radius: 0; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; }
+/* ═════════════ ① Inox brossé ═════════════ */
+[data-style="brigade"][data-variante="inox"] {
+  --f-deco: "Big Shoulders Display", "EB Garamond", sans-serif; --titre-poids: 800; --titre-espace: .01em;
+  --signal: #e0531f; --plaque: #1d2125;
+  --rivets: radial-gradient(circle at 10px 10px, #f2f4f5 0 1.5px, #9aa1a6 2.5px 4px, transparent 4.5px), radial-gradient(circle at calc(100% - 10px) 10px, #f2f4f5 0 1.5px, #9aa1a6 2.5px 4px, transparent 4.5px),
+    radial-gradient(circle at 10px calc(100% - 10px), #f2f4f5 0 1.5px, #9aa1a6 2.5px 4px, transparent 4.5px), radial-gradient(circle at calc(100% - 10px) calc(100% - 10px), #f2f4f5 0 1.5px, #9aa1a6 2.5px 4px, transparent 4.5px);
+}
+[data-style="brigade"][data-variante="inox"][data-mode="clair"] {
+  --bg: #c3c8cc; --surface: #ffffff; --surface2: #e3e7ea; --ink: #111416; --ink2: #3f474e;
+  --ligne: #9ba3aa; --accent: #c8461a; --accent2: #111416; --sur-accent: #ffffff; --barre: #1d2125; --sur-barre: #ffffff;
+  --texture: linear-gradient(180deg, rgb(255 255 255 / .35), rgb(255 255 255 / 0) 40%, rgb(0 0 0 / .06)), repeating-linear-gradient(90deg, #c3c8cc 0 1px, #b4babf 1px 2px, #cdd2d5 2px 3px, #babfc3 3px 5px);
+}
+[data-style="brigade"][data-variante="inox"][data-mode="sombre"] {
+  --bg: #2a2f33; --surface: #16191c; --surface2: #23282c; --ink: #f4f6f7; --ink2: #b7bfc6;
+  --ligne: #59626a; --accent: #ff7a45; --accent2: #f4f6f7; --sur-accent: #111416; --barre: #0d0f10; --sur-barre: #f4f6f7;
+  --texture: linear-gradient(180deg, rgb(255 255 255 / .06), transparent 40%), repeating-linear-gradient(90deg, #2a2f33 0 1px, #262a2e 1px 2px, #30353a 2px 3px, #282d31 3px 5px);
+}
+[data-style="brigade"][data-variante="inox"] .barre-haut { border-bottom: 4px solid var(--signal); }
+[data-style="brigade"][data-variante="inox"] .barre-haut h1 { text-transform: uppercase; letter-spacing: .06em; }
+[data-style="brigade"][data-variante="inox"] .barre-bas { background: var(--plaque); border-top: 4px solid var(--signal); -webkit-backdrop-filter: none; backdrop-filter: none; }
+[data-style="brigade"][data-variante="inox"] .barre-bas a { color: #cfd5da; border-radius: 0; }
+[data-style="brigade"][data-variante="inox"] .barre-bas a.actif { color: #fff; background: var(--signal); }
+/* La plaque rivetée */
+[data-style="brigade"][data-variante="inox"] .accueil-tete { text-align: left; }
+[data-style="brigade"][data-variante="inox"] .accueil-tete .etiquette { background: var(--rivets), var(--plaque); color: #fff; padding: 22px 20px 20px; border-radius: 4px; margin-bottom: 14px; }
+[data-style="brigade"][data-variante="inox"] .accueil-tete .grand-titre { color: #fff; margin: 10px 0 0; font-size: calc(3rem * var(--titre-taille)); line-height: .95; }
+/* Le ruban d'étiqueteuse : lettres blanches en relief sur ruban noir (orange sur la plaque) */
+[data-style="brigade"][data-variante="inox"] :is(.bloc-titre, .accueil-tete .sur-titre, .ch-groupe) { display: inline-flex; width: auto; padding: 5px 12px 4px; margin-bottom: 12px; border: 0; border-radius: 3px;
+  background: #141414; color: #f4f4f4; font-family: var(--f-deco); font-size: .95rem; font-weight: 800; text-transform: uppercase; letter-spacing: .18em;
+  text-shadow: 0 -1px 0 #000, 0 1px 0 rgb(255 255 255 / .35); box-shadow: 0 2px 3px rgb(0 0 0 / .35); }
+[data-style="brigade"][data-variante="inox"] .accueil-tete .sur-titre { background: var(--signal); transform: rotate(-2deg); font-size: .78rem; }
+[data-style="brigade"][data-variante="inox"][data-mode="sombre"] .bloc-titre { box-shadow: 0 0 0 1px #59626a, 0 2px 3px rgb(0 0 0 / .5); }
+[data-style="brigade"][data-variante="inox"] .ch-groupe::before, [data-style="brigade"][data-variante="inox"] .ch-groupe::after { display: none; }
+[data-style="brigade"][data-variante="inox"] .recherche-grande { border-radius: 2px; border: 2px solid var(--plaque); box-shadow: none; }
+[data-style="brigade"][data-variante="inox"][data-mode="sombre"] .recherche-grande { border-color: #59626a; }
+/* Les plaques blanches, bordées de noir */
+[data-style="brigade"][data-variante="inox"] :is(.carte-fiche, .carte-jour, .chapitre.plein, .sommaire-livres) { background: var(--surface); border: 2px solid var(--ink); border-radius: 2px; box-shadow: none; }
+[data-style="brigade"][data-variante="inox"][data-mode="sombre"] :is(.carte-fiche, .carte-jour, .chapitre.plein, .sommaire-livres) { border-color: #59626a; }
+[data-style="brigade"][data-variante="inox"] .bloc-jour .carte-jour { border-left: 10px solid var(--signal); }
+[data-style="brigade"][data-variante="inox"] .carte-jour.v2 .cj-planche { background: var(--surface2); border-bottom: 2px solid var(--ink); }
+[data-style="brigade"][data-variante="inox"] .carte-jour .cf-titre { font-family: var(--f-deco); font-size: 1.9rem; text-transform: none; }
+[data-style="brigade"][data-variante="inox"] .cf-type { color: var(--accent); font-weight: 700; }
+[data-style="brigade"][data-variante="inox"] .sommaire-livres { padding: 0 12px; }
+[data-style="brigade"][data-variante="inox"] .sommaire a { border-bottom: 2px solid var(--ink); }
+[data-style="brigade"][data-variante="inox"] .sommaire li:last-child a { border-bottom: 0; }
+[data-style="brigade"][data-variante="inox"] .s-num { font-family: var(--f-deco); color: var(--accent); font-weight: 800; }
+[data-style="brigade"][data-variante="inox"] .s-titre { font-weight: 700; }
+[data-style="brigade"][data-variante="inox"] .badge { border-radius: 2px; background: #141414; color: #f4f4f4; letter-spacing: .14em; font-family: var(--f-deco); font-weight: 800; }
+[data-style="brigade"][data-variante="inox"] .badge-CAP { background: var(--signal); color: #fff; }
+/* Fiche */
+[data-style="brigade"][data-variante="inox"] .fiche .hero { --hero-fond: var(--surface2); border-bottom: 4px solid var(--signal); }
+[data-style="brigade"][data-variante="inox"] .fiche .fiche-tete { background: var(--rivets), var(--plaque); color: #fff; margin: 0 -6px; padding: 22px 20px 16px; border-radius: 4px; }
+[data-style="brigade"][data-variante="inox"] .fiche .fiche-tete :is(.grand-titre, .sur-titre a, .sur-titre, .chapeau, .nom-origine, .infos) { color: #fff; }
+[data-style="brigade"][data-variante="inox"] .fiche .fiche-tete .chapeau, [data-style="brigade"][data-variante="inox"] .fiche .fiche-tete .infos { color: #cfd5da; }
+[data-style="brigade"][data-variante="inox"] .fiche .fiche-tete .infos .niv { color: #ffb38f; }
+[data-style="brigade"][data-variante="inox"] .fiche .fiche-tete .grand-titre { font-size: calc(2.4rem * var(--titre-taille)); line-height: 1; }
+[data-style="brigade"][data-variante="inox"] .fiche .fiche-tete .ornement { color: var(--signal); }
+[data-style="brigade"][data-variante="inox"] .fiche .stats { background: #fff; color: #111416; border: 2px solid #111416; }
+[data-style="brigade"][data-variante="inox"] .fiche .stats span { color: #3f474e; }
+[data-style="brigade"][data-variante="inox"] .fiche .stats div + div { border-left: 2px solid #111416; }
+[data-style="brigade"][data-variante="inox"] .fiche .stats .toques i { border-color: var(--signal); }
+[data-style="brigade"][data-variante="inox"] .fiche .stats .toques i.on { background: var(--signal); }
+[data-style="brigade"][data-variante="inox"] .onglets { background: var(--surface); border: 2px solid var(--ink); border-radius: 2px; padding: 0; box-shadow: 0 0 0 6px var(--bg); }
+[data-style="brigade"][data-variante="inox"] .onglets button { border-radius: 0; height: 44px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; font-size: .85rem; }
+[data-style="brigade"][data-variante="inox"] .onglets button[aria-selected="true"] { background: var(--ink); color: var(--bg); box-shadow: none; }
+[data-style="brigade"][data-variante="inox"] .fiche [data-panel] { background: var(--surface); border: 2px solid var(--ink); border-top: 0; padding: 12px 14px; }
+[data-style="brigade"][data-variante="inox"][data-mode="sombre"] .fiche [data-panel] { border-color: #59626a; }
+[data-style="brigade"][data-variante="inox"] .fiche .ingredients h4 { display: inline-block; padding: 3px 10px 2px; background: #141414; color: #f4f4f4; font-family: var(--f-deco); font-weight: 800; letter-spacing: .16em; border-radius: 3px; }
+[data-style="brigade"][data-variante="inox"] .fiche .ingredients li { border-bottom: 1px solid var(--ligne); }
+[data-style="brigade"][data-variante="inox"] .fiche .ingredients .q { color: var(--accent); font-weight: 700; }
+[data-style="brigade"][data-variante="inox"] .fiche .ingredients .pts { display: none; }
+[data-style="brigade"][data-variante="inox"] .fiche .ingredients .n { flex: 1; }
+[data-style="brigade"][data-variante="inox"] .sec:is(.sec-science, .sec-hygiene, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-jury) { border: 2px solid var(--ink); border-left-width: 8px; border-radius: 2px; background: var(--surface); }
+[data-style="brigade"][data-variante="inox"] .sec-hygiene { border-left-color: #c0392b !important; }
+[data-style="brigade"][data-variante="inox"] .fab { left: 16px; right: 16px; justify-content: center; border-radius: 2px; background: var(--signal); color: #fff; font-family: var(--f-deco); font-weight: 800; font-size: 1.15rem; letter-spacing: .12em; text-transform: uppercase; border: 2px solid #1d2125; }
+[data-style="brigade"][data-variante="inox"] .cu-suiv { border-radius: 2px; background: var(--signal); color: #fff; font-family: var(--f-deco); font-weight: 800; letter-spacing: .1em; text-transform: uppercase; font-size: 1.2rem; }
+[data-style="brigade"][data-variante="inox"] .cu-prec { border-radius: 2px; border: 2px solid var(--ink); }
+[data-style="brigade"][data-variante="inox"] .ch-num { border-radius: 2px; border: 2px solid var(--ink); color: var(--ink); font-family: var(--f-deco); font-weight: 800; }
+[data-style="brigade"][data-variante="inox"] .chapitre.plein .ch-num { background: var(--signal); border-color: var(--signal); color: #fff; }
+
+/* ═════════════ ② La passe ═════════════ */
+[data-style="brigade"][data-variante="passe"] {
+  --f-deco: "Courier Prime", "Courier New", monospace; --titre-poids: 700;
+  --signal: #ff6a33; --tampon: #c0362c; --papier: #fbfaf6;
+  --rail: linear-gradient(180deg, #eef1f3, #9ea6ac 50%, #d7dce0);
+  --dents: linear-gradient(-45deg, transparent 6px, var(--papier) 6px) 0 0 / 12px 8px repeat-x, linear-gradient(45deg, transparent 6px, var(--papier) 6px) 0 0 / 12px 8px repeat-x;
+}
+[data-style="brigade"][data-variante="passe"][data-mode="sombre"] {
+  --bg: #22262a; --surface: #2d3237; --surface2: #353b41; --ink: #f1f1f1; --ink2: #aeb6bc;
+  --ligne: #4a5157; --accent: #ff8a5c; --accent2: #f1f1f1; --sur-accent: #111; --barre: #111315; --sur-barre: #f1f1f1;
+  --texture: linear-gradient(180deg, #2b3035, #1a1d20);
+}
+/* Clair : le mur carrelé blanc de la cuisine */
+[data-style="brigade"][data-variante="passe"][data-mode="clair"] {
+  --bg: #e4e7ea; --surface: #f3f5f6; --surface2: #d6dade; --ink: #151515; --ink2: #4a5056;
+  --ligne: #b9c0c6; --accent: #b8361d; --accent2: #151515; --sur-accent: #fff; --barre: #111315; --sur-barre: #f1f1f1;
+  --texture: linear-gradient(#cfd4d8 1px, transparent 1px) 0 0 / 44px 22px, linear-gradient(90deg, #cfd4d8 1px, transparent 1px) 0 0 / 44px 22px;
+}
+/* Le papier des bons reste blanc, encre noire, dans les deux modes */
+[data-style="brigade"][data-variante="passe"] :is(.carte-fiche, .carte-jour, .fiche .fiche-tete, .chapitre.plein, .fiche [data-panel], .sec:is(.sec-science, .sec-hygiene, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-jury), .tableau) {
+  --ink: #151515; --ink2: #555b60; --ligne: #c9c6bd; --accent: #c0362c; --surface: #fbfaf6; --surface2: #f0eee6;
+  background: var(--papier); color: var(--ink); border: 0; border-radius: 0; box-shadow: 0 8px 16px rgb(0 0 0 / .35); }
+[data-style="brigade"][data-variante="passe"] .barre-haut { border-bottom: 1px solid #3a4046; }
+[data-style="brigade"][data-variante="passe"] .barre-haut h1 { text-transform: uppercase; letter-spacing: .1em; font-size: 1rem; }
+[data-style="brigade"][data-variante="passe"] .barre-bas { background: #111315; border-top: 1px solid #3a4046; -webkit-backdrop-filter: none; backdrop-filter: none; }
+[data-style="brigade"][data-variante="passe"] .barre-bas a { color: #9aa3aa; }
+[data-style="brigade"][data-variante="passe"] .barre-bas a.actif { color: #fff; box-shadow: inset 0 3px 0 var(--signal); border-radius: 0; }
+[data-style="brigade"][data-variante="passe"] .accueil-tete { text-align: left; }
+[data-style="brigade"][data-variante="passe"] .accueil-tete .sur-titre { color: var(--accent); letter-spacing: .2em; }
+[data-style="brigade"][data-variante="passe"] .accueil-tete .sur-titre::before { content: "La passe · "; }
+[data-style="brigade"][data-variante="passe"] .accueil-tete .grand-titre { font-size: calc(2.5rem * var(--titre-taille)); }
+[data-style="brigade"][data-variante="passe"] .recherche-grande { border-radius: 0; border: 2px solid var(--ligne); background: transparent; box-shadow: none; }
+[data-style="brigade"][data-variante="passe"] .bloc-titre { border: 0; font-size: .95rem; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); }
+/* Le rail et les bons qui pendent */
+[data-style="brigade"][data-variante="passe"] .rangee { background: var(--rail) 0 0 / 100% 16px no-repeat; padding-top: 12px; padding-bottom: 26px; }
+[data-style="brigade"][data-variante="passe"] .rangee > .carte-fiche { margin-top: 0; }
+[data-style="brigade"][data-variante="passe"] .rangee > .carte-fiche:nth-child(odd) { transform: rotate(-1.2deg); }
+[data-style="brigade"][data-variante="passe"] .rangee > .carte-fiche:nth-child(even) { transform: rotate(1deg); }
+[data-style="brigade"][data-variante="passe"] :is(.carte-fiche, .carte-jour) { margin-bottom: 10px; }
+[data-style="brigade"][data-variante="passe"] :is(.carte-fiche, .carte-jour, .fiche .fiche-tete)::after { content: ""; position: absolute; left: 0; right: 0; bottom: -8px; height: 8px; background: var(--dents); pointer-events: none; }
+[data-style="brigade"][data-variante="passe"] .carte-jour { position: relative; overflow: visible; }
+[data-style="brigade"][data-variante="passe"] .carte-jour.v2 { overflow: visible; }
+[data-style="brigade"][data-variante="passe"] :is(.carte-fiche, .carte-jour)::before { content: ""; position: absolute; top: -14px; left: 44%; width: 22px; height: 20px; border-radius: 3px; background: linear-gradient(90deg, #8e969b, #e3e7ea, #8e969b); z-index: 1; }
+[data-style="brigade"][data-variante="passe"] .bloc-jour { padding-top: 0; }
+[data-style="brigade"][data-variante="passe"] .bloc-jour .bloc-titre { margin-bottom: 0; }
+[data-style="brigade"][data-variante="passe"] .bloc-jour .carte-jour { margin-top: 18px; transform: rotate(-.6deg); }
+[data-style="brigade"][data-variante="passe"] .bloc-jour::before { content: ""; display: block; height: 16px; margin: 6px -18px 0; background: var(--rail); box-shadow: 0 3px 6px rgb(0 0 0 / .4); }
+[data-style="brigade"][data-variante="passe"] .carte-jour.v2 .cj-planche { background: transparent; border-bottom: 1px dashed #999; color: #151515; }
+[data-style="brigade"][data-variante="passe"] :is(.cf-titre, .carte-jour .cf-titre) { font-family: var(--f-deco); font-style: normal; }
+[data-style="brigade"][data-variante="passe"] .cf-type { color: #555b60; letter-spacing: .15em; border-bottom: 1px dashed #999; padding-bottom: 4px; }
+/* Tampon encreur pour les badges */
+[data-style="brigade"][data-variante="passe"] .badge { background: none; border: 2px solid var(--tampon); color: var(--tampon); border-radius: 2px; transform: rotate(-4deg); letter-spacing: .12em; }
+[data-style="brigade"][data-variante="passe"] .sommaire a { border-bottom: 1px solid var(--ligne); }
+[data-style="brigade"][data-variante="passe"] .s-num { display: grid; place-items: center; min-width: 40px; height: 30px; background: var(--ink); color: var(--bg); font-family: var(--f-deco); font-size: .95rem; }
+[data-style="brigade"][data-variante="passe"] .sommaire a { align-items: center; }
+/* Fiche : un grand bon au-dessus du rail */
+[data-style="brigade"][data-variante="passe"] .fiche .hero { --hero-fond: transparent; border-bottom: 0; height: 240px; }
+[data-style="brigade"][data-variante="passe"] .fiche .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 16px; background: var(--rail); box-shadow: 0 3px 6px rgb(0 0 0 / .4); }
+[data-style="brigade"][data-variante="passe"] .fiche .fiche-tete { margin: -4px -4px 0; padding: 20px 16px 16px; text-align: left; transform: rotate(-.4deg); position: relative; }
+[data-style="brigade"][data-variante="passe"] .fiche .fiche-tete .grand-titre { font-family: var(--f-deco); font-size: calc(1.9rem * var(--titre-taille)); letter-spacing: -.02em; }
+[data-style="brigade"][data-variante="passe"] .fiche .fiche-tete .ornement { display: none; }
+[data-style="brigade"][data-variante="passe"] .fiche .fiche-tete .sur-titre { border-bottom: 1px dashed #999; padding-bottom: 6px; }
+[data-style="brigade"][data-variante="passe"] .fiche .stats { border-top: 1px dashed #999; border-bottom: 1px dashed #999; }
+[data-style="brigade"][data-variante="passe"] .fiche .stats div + div { border-left: 0; }
+[data-style="brigade"][data-variante="passe"] .fiche .infos { text-align: left; }
+[data-style="brigade"][data-variante="passe"] .onglets { background: transparent; border-radius: 0; margin-top: 30px; }
+[data-style="brigade"][data-variante="passe"] .onglets button { font-family: var(--f-deco); text-transform: uppercase; font-size: .82rem; color: var(--ink2); }
+[data-style="brigade"][data-variante="passe"] .onglets button[aria-selected="true"] { background: none; box-shadow: inset 0 -3px 0 var(--signal); color: var(--ink); }
+[data-style="brigade"][data-variante="passe"] .fiche [data-panel] { padding: 14px 14px 18px; box-shadow: 0 8px 16px rgb(0 0 0 / .3); }
+[data-style="brigade"][data-variante="passe"] .fiche .ingredients h4 { color: #555b60; font-family: var(--f-texte); letter-spacing: .15em; }
+[data-style="brigade"][data-variante="passe"] .fiche .ingredients .case { display: grid; grid-template-columns: auto 4.2em 1fr; }
+[data-style="brigade"][data-variante="passe"] .fiche .ingredients .q { order: 1; text-align: left; font-weight: 700; color: #151515; }
+[data-style="brigade"][data-variante="passe"] .fiche .ingredients .n { order: 2; }
+[data-style="brigade"][data-variante="passe"] .fiche .ingredients .pts { display: none; }
+[data-style="brigade"][data-variante="passe"] .fab { left: 16px; right: 16px; justify-content: center; border-radius: 0; background: var(--signal); color: #111; font-family: var(--f-deco); font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+[data-style="brigade"][data-variante="passe"] .cu-suiv { border-radius: 0; background: var(--signal); color: #111; font-family: var(--f-deco); text-transform: uppercase; letter-spacing: .1em; }
+[data-style="brigade"][data-variante="passe"] .chapitre.plein { position: relative; }
+
+/* ═════════════ ③ Code couleur HACCP ═════════════ */
+[data-style="brigade"][data-variante="haccp"] {
+  --f-deco: "Barlow Condensed", "EB Garamond", sans-serif; --titre-poids: 700; --titre-casse: none;
+  --rouge: #c62828; --bleu: #1565c0; --vert: #2e7d32; --jaune: #f2b705; --brun: #6d4c41;
+  --bande: repeating-linear-gradient(-45deg, #f5c400 0 12px, #151515 12px 24px);
+  --planches: linear-gradient(90deg, #c62828 0 16.66%, #1565c0 0 33.33%, #2e7d32 0 50%, #f2b705 0 66.66%, #6d4c41 0 83.33%, #ffffff 0);
+}
+[data-style="brigade"][data-variante="haccp"][data-mode="clair"] {
+  --bg: #f2f4f5; --surface: #ffffff; --surface2: #e4e8ea; --ink: #151515; --ink2: #3f474e;
+  --ligne: #c3cad0; --accent: #c62828; --accent2: #151515; --sur-accent: #fff; --barre: #151515; --sur-barre: #fff; --filet: 3px solid var(--ink);
+}
+[data-style="brigade"][data-variante="haccp"][data-mode="sombre"] {
+  --bg: #111315; --surface: #1c1f22; --surface2: #262a2e; --ink: #f4f6f7; --ink2: #b7bfc6;
+  --ligne: #3a4046; --accent: #ff6b6b; --accent2: #f4f6f7; --sur-accent: #111; --barre: #000; --sur-barre: #f4f6f7; --filet: 3px solid #e6e6e6;
+}
+[data-style="brigade"][data-variante="haccp"] .barre-haut { border-bottom: 0; }
+[data-style="brigade"][data-variante="haccp"] .barre-haut::after { content: ""; position: absolute; left: 0; right: 0; bottom: -8px; height: 8px; background: var(--planches); }
+html.sur-fiche[data-style="brigade"][data-variante="haccp"] .barre-haut:not(.repliee)::after { display: none; }
+[data-style="brigade"][data-variante="haccp"] .barre-haut h1 { text-transform: uppercase; letter-spacing: .04em; }
+[data-style="brigade"][data-variante="haccp"] main { padding-top: 26px; }
+[data-style="brigade"][data-variante="haccp"] .barre-bas { background: #151515; border-top: 0; -webkit-backdrop-filter: none; backdrop-filter: none; }
+[data-style="brigade"][data-variante="haccp"] .barre-bas a { color: #c9c9c9; border-radius: 0; }
+[data-style="brigade"][data-variante="haccp"] .barre-bas a.actif { color: #151515; background: #f5c400; }
+[data-style="brigade"][data-variante="haccp"] .accueil-tete { text-align: left; }
+[data-style="brigade"][data-variante="haccp"] .accueil-tete .etiquette { background: #151515; color: #fff; margin: -26px -18px 16px; padding: 20px 18px 18px; position: relative; }
+[data-style="brigade"][data-variante="haccp"] .accueil-tete .sur-titre { color: #f5c400; }
+[data-style="brigade"][data-variante="haccp"] .accueil-tete .grand-titre { color: #fff; font-size: calc(3rem * var(--titre-taille)); line-height: 1; margin-bottom: 14px; }
+[data-style="brigade"][data-variante="haccp"] .recherche-grande { border: var(--filet); border-radius: 0; box-shadow: none; }
+[data-style="brigade"][data-variante="haccp"] .bloc-titre { border: 0; text-transform: uppercase; letter-spacing: .03em; font-size: 1.35rem; }
+[data-style="brigade"][data-variante="haccp"] :is(.carte-fiche, .carte-jour, .chapitre.plein) { border: var(--filet); border-radius: 0; box-shadow: none; }
+[data-style="brigade"][data-variante="haccp"] .bloc-jour .carte-jour { border-left: 16px solid var(--rouge); }
+[data-style="brigade"][data-variante="haccp"] .carte-jour.v2 .cj-planche { background: var(--surface2); border-bottom: var(--filet); }
+[data-style="brigade"][data-variante="haccp"] .carte-jour .cf-titre { font-family: var(--f-deco); font-size: 2rem; text-transform: uppercase; }
+[data-style="brigade"][data-variante="haccp"] .cf-type { color: var(--accent); font-weight: 700; }
+[data-style="brigade"][data-variante="haccp"] .bloc .rangee .carte-fiche { border-top: 10px solid var(--bleu); }
+[data-style="brigade"][data-variante="haccp"] .bloc .rangee .carte-fiche:nth-child(2) { border-top-color: var(--vert); }
+[data-style="brigade"][data-variante="haccp"] .bloc .rangee .carte-fiche:nth-child(3) { border-top-color: var(--jaune); }
+/* Les livres : une planche de couleur chacun */
+[data-style="brigade"][data-variante="haccp"] .sommaire-livres a { border-bottom: var(--filet); }
+[data-style="brigade"][data-variante="haccp"] .s-num { display: grid; place-items: center; min-width: 44px; height: 34px; padding: 0 4px; font-family: var(--f-deco); font-weight: 700; font-size: 1.1rem; color: #fff; background: var(--rouge); border: 2px solid var(--ink); text-align: center; }
+[data-style="brigade"][data-variante="haccp"] .sommaire a { align-items: center; }
+[data-style="brigade"][data-variante="haccp"] .sommaire li:nth-child(6n+2) .s-num { background: var(--bleu); }
+[data-style="brigade"][data-variante="haccp"] .sommaire li:nth-child(6n+3) .s-num { background: var(--vert); }
+[data-style="brigade"][data-variante="haccp"] .sommaire li:nth-child(6n+4) .s-num { background: var(--jaune); color: #151515; }
+[data-style="brigade"][data-variante="haccp"] .sommaire li:nth-child(6n+5) .s-num { background: var(--brun); }
+[data-style="brigade"][data-variante="haccp"] .sommaire li:nth-child(6n) .s-num { background: #fff; color: #151515; }
+[data-style="brigade"][data-variante="haccp"] .s-titre { font-weight: 700; }
+[data-style="brigade"][data-variante="haccp"] .badge { border-radius: 0; background: #151515; color: #f5c400; font-weight: 700; }
+[data-style="brigade"][data-variante="haccp"][data-mode="sombre"] .badge { background: #f5c400; color: #151515; }
+/* La bande de sécurité au-dessus des encadrés hygiène */
+[data-style="brigade"][data-variante="haccp"] .sec-hygiene { border: 0 !important; border-radius: 0; padding-top: 26px; background: #151515 !important; color: #fff; position: relative; }
+[data-style="brigade"][data-variante="haccp"] .sec-hygiene::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 12px; background: var(--bande); }
+[data-style="brigade"][data-variante="haccp"] .sec-hygiene :is(h3, .sec-etiquette) { color: #f5c400 !important; }
+[data-style="brigade"][data-variante="haccp"] .sec-hygiene a { color: #ffd84d; }
+[data-style="brigade"][data-variante="haccp"] .sec:is(.sec-science, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-jury) { border: var(--filet); border-left-width: 10px; border-radius: 0; }
+[data-style="brigade"][data-variante="haccp"] .sec-science { border-left-color: var(--bleu) !important; }
+[data-style="brigade"][data-variante="haccp"] .sec-astuce { border-left-color: var(--vert) !important; }
+[data-style="brigade"][data-variante="haccp"] .sec-critique { border-left-color: var(--jaune) !important; }
+/* Fiche : bandeau de la couleur de la planche */
+[data-style="brigade"][data-variante="haccp"] .fiche .hero { --hero-fond: var(--surface2); border-bottom: 0; }
+[data-style="brigade"][data-variante="haccp"] .fiche .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 8px; background: var(--planches); }
+[data-style="brigade"][data-variante="haccp"] .fiche .fiche-tete { background: var(--rouge); color: #fff; margin: 0 calc(-1 * var(--marge)); padding: 18px var(--marge) 16px; text-align: left; }
+[data-style="brigade"][data-variante="haccp"] .fiche .fiche-tete :is(.grand-titre, .sur-titre, .sur-titre a, .chapeau, .nom-origine) { color: #fff; }
+[data-style="brigade"][data-variante="haccp"] .fiche .fiche-tete .grand-titre { font-size: calc(2.5rem * var(--titre-taille)); line-height: 1; }
+[data-style="brigade"][data-variante="haccp"] .fiche .fiche-tete .ornement { display: none; }
+[data-style="brigade"][data-variante="haccp"] .fiche .fiche-tete .infos { color: #fff; text-align: left; }
+[data-style="brigade"][data-variante="haccp"] .fiche .fiche-tete .infos .niv { color: #f5c400; }
+[data-style="brigade"][data-variante="haccp"] .fiche .stats { gap: 6px; border: 0; }
+[data-style="brigade"][data-variante="haccp"] .fiche .stats div { background: #fff; color: #151515; border: 3px solid #151515; }
+[data-style="brigade"][data-variante="haccp"] .fiche .stats div + div { border-left: 3px solid #151515; }
+[data-style="brigade"][data-variante="haccp"] .fiche .stats span { color: #3f474e; }
+[data-style="brigade"][data-variante="haccp"] .fiche .stats .toques i { border-color: #151515; }
+[data-style="brigade"][data-variante="haccp"] .fiche .stats .toques i.on { background: #151515; }
+[data-style="brigade"][data-variante="haccp"] .onglets { background: var(--surface); border: var(--filet); border-radius: 0; padding: 0; }
+[data-style="brigade"][data-variante="haccp"] .onglets button { border-radius: 0; height: 44px; font-weight: 700; }
+[data-style="brigade"][data-variante="haccp"] .onglets button[aria-selected="true"] { background: var(--ink); color: var(--bg); box-shadow: none; }
+[data-style="brigade"][data-variante="haccp"] .fiche .ingredients h4 { color: var(--accent); font-family: var(--f-deco); font-size: 1rem; letter-spacing: .06em; }
+[data-style="brigade"][data-variante="haccp"] .fiche .ingredients li { border-bottom: 1px solid var(--ligne); }
+[data-style="brigade"][data-variante="haccp"] .fiche .ingredients .pts { display: none; }
+[data-style="brigade"][data-variante="haccp"] .fiche .ingredients .n { flex: 1; }
+[data-style="brigade"][data-variante="haccp"] .fiche .ingredients .q { font-weight: 700; }
+[data-style="brigade"][data-variante="haccp"] .fab { border-radius: 0; background: #f5c400; color: #151515; border: 3px solid #151515; font-family: var(--f-deco); font-weight: 700; font-size: 1.15rem; text-transform: uppercase; letter-spacing: .04em; }
+[data-style="brigade"][data-variante="haccp"] .cu-suiv { border-radius: 0; background: #f5c400; color: #151515; border: 3px solid #151515; font-family: var(--f-deco); font-weight: 700; font-size: 1.2rem; text-transform: uppercase; }
+[data-style="brigade"][data-variante="haccp"] .cu-prec { border-radius: 0; border: var(--filet); }
+[data-style="brigade"][data-variante="haccp"] .ch-num { border-radius: 0; border: 2px solid var(--ink); color: var(--ink); }
+[data-style="brigade"][data-variante="haccp"] .chapitre.plein .ch-num { background: var(--rouge); border-color: var(--ink); color: #fff; }
+/* Fold déplié : le bouton du mode cuisine reprend sa taille normale */
+@media (min-width: 720px) { [data-style="brigade"] .fab { left: auto; } }

@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-16
+  titre: "Les quatre nouveaux styles refaits"
+  details:
+    - "Bistrot, Brigade, Grimoire et Japonais ont chacun trois variantes de mise en page, dessinées sur maquettes : l'ardoise, la vitrine dorée, le zinc ; l'inox, la passe, le code couleur HACCP ; le Guide 1903, la reliure, l'herbier ; le washi, le noren, l'izakaya"
+    - "Chaque variante a sa police pour les grands titres ; le texte des fiches reste en EB Garamond"
+    - "À choisir dans Réglages, Apparence, Variantes du style"
+- date: 2026-12-16
   titre: "Six styles au choix"
   details:
     - "Nouveaux styles : Bistrot parisien, Brigade inox, Grimoire 1900, Japonais épuré, en plus du Livre illustré et du Carnet de chef"

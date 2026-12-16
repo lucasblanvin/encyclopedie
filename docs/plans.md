@@ -13,7 +13,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | Étape | Contenu | Statut |
 | --- | --- | --- |
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
-| 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | À faire |
+| 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | En cours (2.1 à 2.5 faites) |
 | 3. Fiches modèles | Une vraie fiche par type (recette, technique, produit, famille, épice, fromage, vin, cépage, pays, région, province, chef, histoire, article), validée par Lucas | À faire |
 | 4. Reprise du contenu | Par lots (une partie entière), dans l'ordre du sommaire, Le métier en dernier | À faire |
 
@@ -41,7 +41,7 @@ Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
 | Domaine | Décision |
 | --- | --- |
-| Styles | **6 styles** : Livre illustré, Carnet de chef (gardés), Bistrot parisien, Brigade inox, Grimoire 1900, Japonais épuré (nouveaux) ; Magazine retiré. Chaque style en clair **et** en sombre, avec 2 ou 3 variantes de couleur, chacune vérifiée partout. **EB Garamond partout** pour le texte. Taille et interligne actuels conservés. |
+| Styles | **6 styles** : Livre illustré et Carnet de chef (gardés, 3 variantes de couleur chacun) ; Bistrot, Brigade, Grimoire 1900 et Japonais (nouveaux, **3 variantes de mise en page** chacun, choisies sur maquettes le 16/12/2026). Bistrot : l'ardoise du jour (par défaut), la vitrine dorée, zinc et mosaïque. Brigade : inox brossé (par défaut), la passe, code couleur HACCP. Grimoire : page du Guide 1903 (par défaut), reliure cuir et dorure, l'herbier. Japonais : washi et encre (par défaut), noren indigo, izakaya. Magazine retiré. Chaque variante en clair **et** en sombre, vérifiée partout. **EB Garamond pour tout le texte des fiches** ; chaque variante a sa police pour les grands titres (décision 2-52 assouplie le 16/12/2026). Taille et interligne actuels conservés. |
 | Illustrations | Dessins plus variés ; dessin propre pour les grands plats ; schémas pour gestes clés, découpes, dressages ; numéros de planche et de folio **fixes** |
 | Fold déplié | Recette côte à côte (ingrédients \| étapes) ; sommaire du chapitre à gauche + fiche à droite ; lien ouvert à côté (gardé) ; pas de texte en deux colonnes ; mode cuisine : étape à gauche, ingrédients et minuteurs à droite |
 | Fiche | Table des matières cliquable ; sections repliables (ouvertes par défaut) ; onglets recette : Ingrédients, Progression, Étapes, Savoir, Fiche tech. ; badges Examen CAP, Grand classique, Recette de chef, BP/Chef, Nouveau/Revu ; difficulté 1 à 5 ; pas de date de vérification affichée ; pas de boutons fiche précédente/suivante |
@@ -68,6 +68,8 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 16/12/2026 | Étape 2.5, styles refaits | 12 pistes dessinées en maquettes ; choix de Lucas : l'ardoise, l'inox, le Guide 1903 et le washi ; les 8 autres pistes deviennent des variantes ; une police de titre par variante, texte en EB Garamond |
+| 16/12/2026 | Étapes 2.1 à 2.5 | Tests automatiques dans Firefox ; sommaire en 9 livres + annexes ; contrôle qualité, numéros fixes, liens vers le dictionnaire, mises à jour partielles ; code en modules ; 6 styles en clair et en sombre |
 | 11-16/12/2026 | Première version | 418 fiches publiées, dictionnaire de 671 termes |
 | 16/12/2026 | Analyse et questionnaires | Analyse du code et du contenu ; 198 réponses |
 | 16/12/2026 | Étape 1 | Charte et sommaire cible |

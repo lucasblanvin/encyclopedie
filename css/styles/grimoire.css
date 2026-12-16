@@ -1,45 +1,259 @@
-/* Style « Grimoire 1900 » : l'esprit des grands traités (Guide culinaire, 1903) — sépia, doubles filets,
-   petites capitales, lettrines et rubriques rouges. Sombre : reliure de cuir brun, encre claire. */
+/* Style « Grimoire 1900 » — trois variantes, choisies sur les maquettes du 16/12/2026 :
+   - guide (par défaut) : une page du Guide culinaire de 1903, rubriques rouges, lettrines, points de conduite ;
+   - reliure : reliure de cuir et dorure, filets dorés, dos de livres ;
+   - herbier : l'herbier, étiquettes de spécimen, scotch et sceaux de cire.
+   Clair et sombre pour chaque variante. Le texte des fiches reste en EB Garamond ;
+   --f-deco ne sert qu'aux grands titres. */
+
+@font-face { font-family: "Bodoni Moda"; src: url(../../assets/fonts/bodoni-moda-500-normal.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Cinzel"; src: url(../../assets/fonts/cinzel-600-normal.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "IM Fell English"; src: url(../../assets/fonts/im-fell-english-400-italic.woff2) format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+
 [data-style="grimoire"] {
   --f-titre: "EB Garamond", Georgia, serif; --f-texte: "EB Garamond", Georgia, serif;
-  --titre-poids: 500; --titre-taille: 1.08; --rayon: 0px;
-  --ombre: none; --filet: 3px double var(--ink2);
+  --titre-poids: 500; --titre-taille: 1.04; --rayon: 0px; --ombre: none;
 }
-[data-style="grimoire"][data-mode="clair"] {
-  --bg: #ece0c6; --surface: #f4ead3; --surface2: #e3d4b4; --ink: #2b1f14; --ink2: #6a5640;
-  --ligne: #cdb990; --accent: #9e2a1c; --accent2: #6b4a2b; --sur-accent: #f4ead3; --barre: #3b2a1a; --sur-barre: #f1e3c4;
-  --texture: radial-gradient(1000px 700px at 50% -20%, rgb(255 250 235 / .5), transparent 60%), radial-gradient(800px 600px at 100% 120%, rgb(120 80 30 / .12), transparent 60%);
-}
-[data-style="grimoire"][data-mode="sombre"] {
-  --bg: #1d150f; --surface: #271d15; --surface2: #31251b; --ink: #eadcbf; --ink2: #b8a27f;
-  --ligne: #45362a; --accent: #e07d63; --accent2: #c9a46a; --sur-accent: #1d150f; --barre: #120d09; --sur-barre: #eadcbf;
-}
-[data-style="grimoire"][data-variante="sepia"][data-mode="clair"] { --accent: #6b4a2b; }
-[data-style="grimoire"][data-variante="sepia"][data-mode="sombre"] { --accent: #d2ad7a; }
+[data-style="grimoire"] :is(.grand-titre, .barre-haut h1, .cu-num, .ouv-titre) { font-family: var(--f-deco); }
+[data-style="grimoire"] .sc-petites { font-variant: small-caps; }
 
-/* ── Décor ── */
-/* Petites capitales, doubles filets, rubriques rouges et lettrines, comme les traités de 1900 */
-[data-style="grimoire"] .barre-haut { border-bottom: 3px double var(--accent2); }
-[data-style="grimoire"] .barre-haut h1 { font-variant: small-caps; letter-spacing: .08em; }
-[data-style="grimoire"] .sur-titre, [data-style="grimoire"] .cf-type, [data-style="grimoire"] .sec-etiquette { font-variant: small-caps; text-transform: lowercase; letter-spacing: .1em; font-size: .95em; }
-[data-style="grimoire"] .accueil-tete .etiquette { border-top: 3px double var(--ink); border-bottom: 3px double var(--ink); padding: 12px 0; margin: 0 10px 14px; }
-[data-style="grimoire"] .grand-titre { letter-spacing: .01em; }
-[data-style="grimoire"] .accueil-tete .grand-titre { font-variant: small-caps; letter-spacing: .03em; }
-[data-style="grimoire"] .bloc-titre { text-align: center; font-variant: small-caps; letter-spacing: .08em; border: 0; color: var(--accent); }
-[data-style="grimoire"] .bloc-titre::before, [data-style="grimoire"] .bloc-titre::after { content: " ❧ "; color: var(--ink2); font-variant: normal; }
-[data-style="grimoire"] .bloc-titre::before { content: " ☙ "; }
-[data-style="grimoire"] .carte-fiche, [data-style="grimoire"] .carte-jour { border: 3px double var(--ligne); border-radius: 0; box-shadow: none; }
-[data-style="grimoire"] .fiche-tete { border-top: 3px double var(--ink2); border-bottom: 3px double var(--ink2); padding-bottom: 12px; }
-[data-style="grimoire"] .sec h3 { color: var(--accent); font-variant: small-caps; letter-spacing: .05em; }
-[data-style="grimoire"] .sec:is(.sec-science, .sec-hygiene, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-examen, .sec-jury) {
-  border: 0; border-top: 1px solid var(--ligne); border-bottom: 1px solid var(--ligne); border-radius: 0; background: none; padding-left: 0; padding-right: 0; }
-/* Lettrine rouge sur le premier paragraphe d'une fiche */
-[data-style="grimoire"] .intro > p:first-child::first-letter { float: left; font-size: 3.4em; line-height: .82; padding: 6px 8px 0 0; color: var(--accent); font-weight: 500; }
-[data-style="grimoire"] .ch-num { border-radius: 0; border: 3px double var(--accent2); font-variant: small-caps; }
-[data-style="grimoire"] .s-num { font-variant: small-caps; color: var(--accent); }
-[data-style="grimoire"] .onglets { border-radius: 0; }
-[data-style="grimoire"] .onglets button { border-radius: 0; font-variant: small-caps; letter-spacing: .05em; }
-[data-style="grimoire"] .onglets button[aria-selected="true"] { background: none; color: var(--accent); box-shadow: inset 0 -3px 0 var(--accent); }
-[data-style="grimoire"] .stats { border-top: 3px double var(--ink2); border-bottom: 3px double var(--ink2); }
-[data-style="grimoire"] table th { font-variant: small-caps; letter-spacing: .05em; }
-[data-style="grimoire"] .fab { border-radius: 0; font-variant: small-caps; letter-spacing: .05em; }
+/* ═════════════ ① Page du Guide 1903 ═════════════ */
+[data-style="grimoire"][data-variante="guide"] {
+  --f-deco: "Bodoni Moda", "EB Garamond", serif; --titre-poids: 500;
+  --rubrique: #a3241c;
+}
+[data-style="grimoire"][data-variante="guide"][data-mode="clair"] {
+  --bg: #f1e9d4; --surface: #f6f0df; --surface2: #e9dfc6; --ink: #2a1f14; --ink2: #5e4c38;
+  --ligne: #cdbd9c; --accent: #a3241c; --accent2: #2a1f14; --sur-accent: #f6f0df; --barre: #f1e9d4; --sur-barre: #2a1f14;
+  --texture: radial-gradient(ellipse at 20% 10%, rgb(160 120 60 / .10), transparent 50%), radial-gradient(ellipse at 90% 85%, rgb(140 100 50 / .14), transparent 45%);
+}
+[data-style="grimoire"][data-variante="guide"][data-mode="sombre"] {
+  --bg: #1d1712; --surface: #241d17; --surface2: #2d241c; --ink: #eadfc6; --ink2: #b9a98a;
+  --ligne: #4a3d2f; --accent: #e0645a; --accent2: #eadfc6; --sur-accent: #1d1712; --barre: #1d1712; --sur-barre: #eadfc6;
+  --rubrique: #e0645a;
+  --texture: radial-gradient(ellipse at 20% 10%, rgb(255 230 180 / .04), transparent 50%);
+}
+/* Le titre courant, comme en haut d'une page imprimée */
+[data-style="grimoire"][data-variante="guide"] .barre-haut { border-bottom: 1px solid var(--ink); }
+[data-style="grimoire"][data-variante="guide"] .barre-haut h1 { font-family: var(--f-texte); font-variant: small-caps; letter-spacing: .08em; font-size: 1.1rem; font-weight: 500; }
+[data-style="grimoire"][data-variante="guide"] .barre-bas { background: var(--bg); border-top: 1px solid var(--ink); -webkit-backdrop-filter: none; backdrop-filter: none; }
+[data-style="grimoire"][data-variante="guide"] .barre-bas a { font-variant: small-caps; letter-spacing: .05em; font-size: .85rem; color: var(--ink2); }
+[data-style="grimoire"][data-variante="guide"] .barre-bas a.actif { color: var(--rubrique); font-weight: 600; }
+/* Page de titre */
+[data-style="grimoire"][data-variante="guide"] .accueil-tete .sur-titre { font-variant: small-caps; text-transform: none; letter-spacing: .08em; font-size: 1rem; color: var(--ink); }
+[data-style="grimoire"][data-variante="guide"] .accueil-tete .grand-titre { text-transform: uppercase; letter-spacing: .02em; font-size: calc(clamp(1.9rem, 9.4vw, 2.6rem) * var(--titre-taille)); margin-bottom: 2px; }
+[data-style="grimoire"][data-variante="guide"] .accueil-tete .etiquette::after { content: "aide-mémoire de cuisine pratique"; display: block; color: var(--rubrique); font-style: italic; font-size: 1.05rem; }
+[data-style="grimoire"][data-variante="guide"] .accueil-tete .ornement { display: block; width: 120px; height: 5px; margin: 10px auto 16px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+[data-style="grimoire"][data-variante="guide"] .accueil-tete .ornement svg { display: none; }
+[data-style="grimoire"][data-variante="guide"] .recherche-grande { background: transparent; border: 0; border-bottom: 1px dotted var(--ink); border-radius: 0; box-shadow: none; height: 44px; padding: 0 2px; }
+[data-style="grimoire"][data-variante="guide"] .recherche-grande input { font-style: italic; }
+/* Les rubriques : petites capitales rouges, centrées */
+[data-style="grimoire"][data-variante="guide"] .bloc-titre { justify-content: center; border: 0; color: var(--rubrique); font-family: var(--f-texte); font-variant: small-caps; letter-spacing: .06em; font-weight: 600; font-size: calc(1.3rem * var(--titre-taille)); }
+[data-style="grimoire"][data-variante="guide"] :is(.carte-fiche, .carte-jour, .chapitre.plein) { background: transparent; border: 0; border-radius: 0; box-shadow: none; padding-left: 0; padding-right: 0; }
+[data-style="grimoire"][data-variante="guide"] .carte-fiche { border-bottom: 1px dotted var(--ink2); }
+[data-style="grimoire"][data-variante="guide"] .carte-jour.v2 .cj-planche { background: transparent; border: 1px solid var(--ink); height: 150px; }
+[data-style="grimoire"][data-variante="guide"] .carte-jour .cf-titre { font-size: 1.15rem; font-style: normal; font-weight: 600; }
+[data-style="grimoire"][data-variante="guide"] .carte-jour .cf-titre::after { content: " —"; }
+/* La lettrine rouge */
+[data-style="grimoire"][data-variante="guide"] .carte-jour .cf-resume { font-size: 1rem; color: var(--ink); text-align: justify; hyphens: auto; }
+[data-style="grimoire"][data-variante="guide"] .carte-jour .cf-resume::first-letter { float: left; font-family: var(--f-deco); font-size: 3.2em; line-height: .82; padding: 4px 6px 0 0; color: var(--rubrique); }
+[data-style="grimoire"][data-variante="guide"] .cf-type { font-variant: small-caps; text-transform: none; letter-spacing: .06em; font-size: .9rem; color: var(--rubrique); }
+[data-style="grimoire"][data-variante="guide"] .cf-titre { font-style: normal; }
+/* La table : points de conduite jusqu'au nombre */
+[data-style="grimoire"][data-variante="guide"] .sommaire a { border-bottom: 0; padding: 6px 2px; }
+[data-style="grimoire"][data-variante="guide"] .s-num { color: var(--rubrique); font-family: var(--f-texte); font-size: 1.05rem; text-align: left; min-width: 2.4rem; }
+[data-style="grimoire"][data-variante="guide"] .s-num::after { content: "."; }
+[data-style="grimoire"][data-variante="guide"] .s-texte { flex: 0 1 auto; }
+[data-style="grimoire"][data-variante="guide"] .s-apercu { display: none; }
+[data-style="grimoire"][data-variante="guide"] .s-points { display: block; flex: 1; min-width: 14px; border-bottom: 1px dotted var(--ink); transform: translateY(-5px); }
+[data-style="grimoire"][data-variante="guide"] .s-nb { font-style: italic; }
+[data-style="grimoire"][data-variante="guide"] .badge { background: none; color: var(--rubrique); font-variant: small-caps; letter-spacing: .04em; border: 1px solid var(--rubrique); border-radius: 0; text-transform: lowercase; font-size: .85rem; }
+/* Fiche */
+[data-style="grimoire"][data-variante="guide"] .fiche .hero { --hero-fond: transparent; border-bottom: 1px solid var(--ink); }
+[data-style="grimoire"][data-variante="guide"] .fiche .fiche-tete .sur-titre { font-variant: small-caps; text-transform: none; letter-spacing: .06em; font-size: .95rem; }
+[data-style="grimoire"][data-variante="guide"] .fiche .fiche-tete .grand-titre { font-size: calc(2rem * var(--titre-taille)); line-height: 1.12; }
+[data-style="grimoire"][data-variante="guide"] .fiche .folio { display: block; text-align: center; color: var(--rubrique); font-family: var(--f-deco); margin: 24px 0 0; }
+[data-style="grimoire"][data-variante="guide"] .fiche .stats { border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+[data-style="grimoire"][data-variante="guide"] .fiche .stats div + div { border-left: 0; }
+[data-style="grimoire"][data-variante="guide"] .fiche .stats b { font-family: var(--f-deco); }
+[data-style="grimoire"][data-variante="guide"] .fiche .stats span { font-variant: small-caps; text-transform: none; letter-spacing: .04em; font-size: .85rem; }
+[data-style="grimoire"][data-variante="guide"] .fiche .stats .toques i { border-radius: 0; transform: rotate(45deg); border-color: var(--rubrique); }
+[data-style="grimoire"][data-variante="guide"] .fiche .stats .toques i.on { background: var(--rubrique); }
+[data-style="grimoire"][data-variante="guide"] .onglets { background: var(--bg); border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); border-radius: 0; padding: 0; }
+[data-style="grimoire"][data-variante="guide"] .onglets button { font-variant: small-caps; letter-spacing: .05em; border-radius: 0; font-size: 1rem; }
+[data-style="grimoire"][data-variante="guide"] .onglets button[aria-selected="true"] { background: none; box-shadow: none; color: var(--rubrique); font-weight: 600; }
+[data-style="grimoire"][data-variante="guide"] .fiche .ingredients h4 { color: var(--rubrique); font-family: var(--f-texte); font-variant: small-caps; text-transform: none; letter-spacing: .06em; font-size: 1.05rem; font-weight: 500; }
+[data-style="grimoire"][data-variante="guide"] .fiche .ingredients h4::after { content: "."; }
+[data-style="grimoire"][data-variante="guide"] .fiche .ingredients .pts { border-bottom: 1px dotted var(--ink); opacity: .7; }
+[data-style="grimoire"][data-variante="guide"] .fiche .progression li .num { color: var(--rubrique); font-family: var(--f-deco); }
+[data-style="grimoire"][data-variante="guide"] .fiche h3 { font-family: var(--f-texte); font-variant: small-caps; letter-spacing: .04em; color: var(--rubrique); text-align: center; }
+[data-style="grimoire"][data-variante="guide"] .sec:is(.sec-science, .sec-hygiene, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-jury) { background: transparent; border: 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); border-radius: 0; padding: 14px 2px; }
+[data-style="grimoire"][data-variante="guide"] .fiche .sec > p:first-of-type::first-letter { float: left; font-family: var(--f-deco); font-size: 3.1em; line-height: .82; padding: 4px 6px 0 0; color: var(--rubrique); }
+[data-style="grimoire"][data-variante="guide"] .fab { border-radius: 0; background: var(--rubrique); color: var(--bg); font-variant: small-caps; letter-spacing: .08em; font-size: 1.05rem; }
+[data-style="grimoire"][data-variante="guide"] .ch-num { border-radius: 0; border: 0; color: var(--rubrique); font-family: var(--f-texte); }
+[data-style="grimoire"][data-variante="guide"] .ch-num::after { content: "."; }
+[data-style="grimoire"][data-variante="guide"] .chapitre.plein .ch-num { background: none; color: var(--rubrique); }
+[data-style="grimoire"][data-variante="guide"] .ch-groupe { font-variant: small-caps; text-transform: none; letter-spacing: .08em; color: var(--rubrique); }
+
+/* ═════════════ ② Reliure cuir et dorure ═════════════ */
+[data-style="grimoire"][data-variante="reliure"] {
+  --f-deco: "Cinzel", "EB Garamond", serif; --titre-poids: 600; --titre-espace: .04em;
+  --cuir: radial-gradient(circle at 30% 20%, rgb(255 255 255 / .08), transparent 45%), radial-gradient(rgb(0 0 0 / .25) 1px, transparent 1.6px) 0 0 / 5px 5px, radial-gradient(rgb(255 220 180 / .06) 1px, transparent 1.6px) 2px 3px / 7px 7px, #4a2216;
+  --or: #c9a24a; --dore: #e7cf96; --velin: #f6eedb;
+  --marbre: radial-gradient(ellipse 30px 14px at 20% 30%, #c9773a 40%, transparent 42%) 0 0 / 70px 46px, radial-gradient(ellipse 24px 10px at 70% 60%, #e1c27a 40%, transparent 42%) 0 0 / 70px 46px, radial-gradient(ellipse 34px 16px at 45% 80%, #8e2b2b 40%, transparent 42%) 0 0 / 70px 46px, #2b3c5a;
+}
+[data-style="grimoire"][data-variante="reliure"][data-mode="sombre"] {
+  --bg: #4a2216; --surface: #5a2c1d; --surface2: #3d1b11; --ink: #f1e3c4; --ink2: #d4bf91;
+  --ligne: #7a4a33; --accent: #e7cf96; --accent2: #c9a24a; --sur-accent: #2e140c; --barre: #2e140c; --sur-barre: #f0d58e;
+  --texture: radial-gradient(circle at 30% 20%, rgb(255 255 255 / .08), transparent 45%), radial-gradient(rgb(0 0 0 / .25) 1px, transparent 1.6px) 0 0 / 5px 5px;
+}
+/* Clair : la page de vélin, la reliure en haut et en bas */
+[data-style="grimoire"][data-variante="reliure"][data-mode="clair"] {
+  --bg: #f3ead6; --surface: #f9f3e3; --surface2: #ebdfc4; --ink: #2b1d12; --ink2: #6a5238;
+  --ligne: #cfb27a; --accent: #7a2a1a; --accent2: #a07a2c; --sur-accent: #f6eedb; --barre: #2e140c; --sur-barre: #f0d58e;
+}
+/* Le vélin des cartes reste clair, encre brune, dans les deux modes */
+[data-style="grimoire"][data-variante="reliure"][data-mode="sombre"] :is(.carte-jour, .carte-fiche, .fiche .fiche-tete, .fiche [data-panel], .chapitre.plein, .tableau, .reg-menu, .cu-minuteur, .qr, .sec:is(.sec-science, .sec-hygiene, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-jury)) {
+  --ink: #2b1d12; --ink2: #6a5238; --ligne: #cfb27a; --accent: #7a2a1a; --accent2: #a07a2c; --surface: #fbf6e8; --surface2: #efe4c9;
+  background-color: var(--velin); color: var(--ink); }
+/* Le double filet doré, sur tout le pourtour en sombre */
+[data-style="grimoire"][data-variante="reliure"][data-mode="sombre"] body::after { content: ""; position: fixed; left: 8px; right: 8px; top: calc(62px + env(safe-area-inset-top)); bottom: calc(68px + var(--bas)); z-index: 18; pointer-events: none;
+  border: 1.5px solid var(--or); outline: 1px solid var(--or); outline-offset: -6px; }
+[data-style="grimoire"][data-variante="reliure"][data-mode="sombre"] main { padding-left: 24px; padding-right: 24px; }
+[data-style="grimoire"][data-variante="reliure"] .barre-haut { background: var(--cuir); color: var(--dore); border-bottom: 1px solid var(--or); }
+[data-style="grimoire"][data-variante="reliure"] .barre-haut h1 { letter-spacing: .08em; font-size: 1rem; }
+[data-style="grimoire"][data-variante="reliure"] .barre-bas { background: #2e140c; border-top: 1px solid var(--or); -webkit-backdrop-filter: none; backdrop-filter: none; }
+[data-style="grimoire"][data-variante="reliure"] .barre-bas a { color: #c8ad75; font-style: italic; }
+[data-style="grimoire"][data-variante="reliure"] .barre-bas a.actif { color: #f0d58e; font-weight: 600; }
+/* La couverture */
+[data-style="grimoire"][data-variante="reliure"] .accueil-tete { margin: -18px -24px 0; padding: 30px 24px 22px; background: var(--cuir); color: var(--dore); }
+[data-style="grimoire"][data-variante="reliure"][data-mode="clair"] .accueil-tete { margin: -18px -18px 12px; position: relative; }
+[data-style="grimoire"][data-variante="reliure"][data-mode="clair"] .accueil-tete::after { content: ""; position: absolute; inset: 9px; border: 1.5px solid var(--or); outline: 1px solid var(--or); outline-offset: -6px; pointer-events: none; }
+[data-style="grimoire"][data-variante="reliure"] .accueil-tete .etiquette::before { content: "❦"; display: block; color: var(--dore); font-size: 1.4rem; }
+[data-style="grimoire"][data-variante="reliure"] .accueil-tete .sur-titre { order: 2; color: var(--dore); font-style: italic; text-transform: none; letter-spacing: .04em; font-size: 1.05rem; }
+[data-style="grimoire"][data-variante="reliure"] .accueil-tete .etiquette { display: flex; flex-direction: column; align-items: center; }
+[data-style="grimoire"][data-variante="reliure"] .accueil-tete .grand-titre { order: 1; color: var(--dore); text-transform: uppercase; letter-spacing: .05em; font-size: calc(clamp(1.7rem, 8.4vw, 2.3rem) * var(--titre-taille)); margin: 6px 0 4px;
+  text-shadow: 0 1px 0 #2a1009, 0 -1px 0 rgb(255 230 160 / .3); }
+[data-style="grimoire"][data-variante="reliure"] .accueil-tete .ornement { order: 3; display: block; width: 180px; height: 8px; margin: 10px auto 18px; border-top: 1px solid var(--or); border-bottom: 1px solid var(--or); }
+[data-style="grimoire"][data-variante="reliure"] .accueil-tete .ornement svg { display: none; }
+[data-style="grimoire"][data-variante="reliure"] .accueil-tete .recherche-grande { background: transparent; border: 1px solid var(--or); border-radius: 0; box-shadow: none; color: var(--dore); }
+[data-style="grimoire"][data-variante="reliure"] .accueil-tete .recherche-grande input { color: var(--dore); font-style: italic; }
+[data-style="grimoire"][data-variante="reliure"] .accueil-tete .recherche-grande input::placeholder { color: #c8ad75; }
+[data-style="grimoire"][data-variante="reliure"] .bloc-titre { justify-content: center; border: 0; font-family: var(--f-deco); letter-spacing: .1em; font-size: 1rem; color: var(--accent); }
+[data-style="grimoire"][data-variante="reliure"] .bloc-titre::before { content: "❦ "; white-space: pre; color: var(--accent2); }
+[data-style="grimoire"][data-variante="reliure"] :is(.carte-fiche, .carte-jour) { border: 0; border-radius: 0; box-shadow: 0 0 0 1px var(--or), 0 6px 14px rgb(0 0 0 / .35); }
+[data-style="grimoire"][data-variante="reliure"] .carte-jour { text-align: center; }
+[data-style="grimoire"][data-variante="reliure"] .carte-jour.v2 .cj-planche { background: transparent; border-bottom: 1px solid var(--or); color: #2b1d12; }
+[data-style="grimoire"][data-variante="reliure"] .carte-jour .cf-titre { font-size: 1.7rem; }
+[data-style="grimoire"][data-variante="reliure"] .cf-type { font-variant: small-caps; text-transform: none; letter-spacing: .1em; font-size: .9rem; color: #7a2a1a; }
+/* Reprendre la lecture : cartes de vélin dans un cadre de papier marbré */
+[data-style="grimoire"][data-variante="reliure"] .rangee .carte-fiche { border: 7px solid transparent; background: linear-gradient(var(--velin), var(--velin)) padding-box, var(--marbre) border-box; box-shadow: 0 0 0 1px var(--or), 0 6px 14px rgb(0 0 0 / .35); }
+/* La table des matières : des dos de livres sur l'étagère */
+[data-style="grimoire"][data-variante="reliure"] .sommaire-livres { display: flex; gap: 6px; overflow-x: auto; padding: 4px 2px 14px; scrollbar-width: none; }
+[data-style="grimoire"][data-variante="reliure"] .sommaire-livres li { flex: none; }
+[data-style="grimoire"][data-variante="reliure"] .sommaire-livres a { flex-direction: column; align-items: center; gap: 8px; width: 62px; height: 220px; padding: 10px 0; border: 0; border-radius: 3px;
+  background: linear-gradient(90deg, #3b1a10, #6a3220 40%, #3b1a10); box-shadow: 0 3px 6px rgb(0 0 0 / .5), inset 0 14px 0 -11px var(--or), inset 0 -14px 0 -11px var(--or); color: var(--dore); }
+[data-style="grimoire"][data-variante="reliure"] .sommaire-livres .s-num { min-width: 0; text-align: center; color: var(--dore); font-family: var(--f-deco); font-size: 1.1rem; margin-top: 8px; }
+[data-style="grimoire"][data-variante="reliure"] .sommaire-livres .s-texte { flex: 1; min-height: 0; }
+[data-style="grimoire"][data-variante="reliure"] .sommaire-livres .s-titre { writing-mode: vertical-rl; transform: rotate(180deg); font-family: var(--f-texte); font-style: italic; font-size: .92rem; font-weight: 500; color: var(--dore); text-transform: none; letter-spacing: 0; max-height: 150px; overflow: hidden; }
+[data-style="grimoire"][data-variante="reliure"] .sommaire-livres :is(.s-apercu, .s-nb, .s-icone) { display: none; }
+[data-style="grimoire"][data-variante="reliure"] .s-num { font-family: var(--f-deco); color: var(--accent2); }
+[data-style="grimoire"][data-variante="reliure"] .badge { border-radius: 0; background: #4a2216; color: var(--dore); font-variant: small-caps; letter-spacing: .06em; }
+/* Fiche : une page de vélin dans la reliure */
+[data-style="grimoire"][data-variante="reliure"] .fiche .hero { --hero-fond: transparent; background: var(--cuir); color: var(--dore); border-bottom: 1px solid var(--or); }
+[data-style="grimoire"][data-variante="reliure"] .fiche .fiche-tete { margin-top: 14px; padding: 20px 14px 14px; box-shadow: 0 0 0 1px var(--or), 0 8px 20px rgb(0 0 0 / .4); }
+[data-style="grimoire"][data-variante="reliure"][data-mode="clair"] .fiche .fiche-tete { box-shadow: none; }
+[data-style="grimoire"][data-variante="reliure"] .fiche .fiche-tete .grand-titre { font-size: calc(1.8rem * var(--titre-taille)); line-height: 1.12; }
+[data-style="grimoire"][data-variante="reliure"] .fiche .fiche-tete .ornement { color: #a07a2c; }
+[data-style="grimoire"][data-variante="reliure"] .fiche .stats { border-top: 1px solid #a07a2c; border-bottom: 1px solid #a07a2c; }
+[data-style="grimoire"][data-variante="reliure"] .fiche .stats div + div { border-left: 0; }
+[data-style="grimoire"][data-variante="reliure"] .fiche .stats b { font-family: var(--f-deco); }
+[data-style="grimoire"][data-variante="reliure"] .onglets { background: #2e140c; border-radius: 0; box-shadow: 0 0 0 1px var(--or); }
+[data-style="grimoire"][data-variante="reliure"] .onglets button { color: #c8ad75; border-radius: 0; font-style: italic; }
+[data-style="grimoire"][data-variante="reliure"] .onglets button[aria-selected="true"] { background: none; color: #f0d58e; box-shadow: inset 0 -2px 0 var(--or); }
+[data-style="grimoire"][data-variante="reliure"] .fiche [data-panel] { padding: 14px; margin-top: 10px; box-shadow: 0 0 0 1px var(--or); }
+[data-style="grimoire"][data-variante="reliure"] .fiche .ingredients h4 { color: #7a2a1a; font-family: var(--f-texte); font-variant: small-caps; text-transform: none; letter-spacing: .06em; font-size: 1.05rem; }
+[data-style="grimoire"][data-variante="reliure"] .fiche .ingredients .pts { border-bottom: 1px dotted #a07a2c; opacity: 1; }
+[data-style="grimoire"][data-variante="reliure"] .fiche .ingredients .q { color: #2b1d12; font-weight: 600; }
+[data-style="grimoire"][data-variante="reliure"] .fab { border-radius: 0; background: #4a2216; color: var(--dore); font-style: italic; box-shadow: inset 0 0 0 1px var(--or), 0 6px 18px rgb(0 0 0 / .35); }
+[data-style="grimoire"][data-variante="reliure"] .chapitre.plein .ch-num { background: #4a2216; color: var(--dore); border-color: var(--or); }
+
+/* ═════════════ ③ L'herbier ═════════════ */
+[data-style="grimoire"][data-variante="herbier"] {
+  --f-deco: "IM Fell English", "EB Garamond", serif; --titre-poids: 400; --titre-style: italic;
+  --cire: radial-gradient(circle at 35% 30%, #c4453a, #8d1f17 60%, #6d150f); --etiquette: #fbf7ea; --brun: #6b5a3a;
+  --scotch: rgb(236 226 190 / .78);
+  --brin: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='170' viewBox='0 0 120 170' fill='none' stroke='%233f5a33' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M60 168 C58 120 62 70 60 10'/%3E%3Cg fill='%236f8a55' fill-opacity='.35'%3E%3Cpath d='M60 140 C70 132 94 126 104 134 C94 142 74 144 60 140'/%3E%3Cpath d='M60 122 C50 114 26 108 16 116 C26 124 46 126 60 122'/%3E%3Cpath d='M60 100 C70 92 94 86 104 94 C94 102 74 104 60 100'/%3E%3Cpath d='M60 82 C50 74 26 68 16 76 C26 84 46 86 60 82'/%3E%3Cpath d='M60 62 C70 54 94 48 104 56 C94 64 74 66 60 62'/%3E%3Cpath d='M60 44 C50 36 26 30 16 38 C26 46 46 48 60 44'/%3E%3Cpath d='M60 28 C70 20 94 14 104 22 C94 30 74 32 60 28'/%3E%3C/g%3E%3C/svg%3E");
+}
+[data-style="grimoire"][data-variante="herbier"][data-mode="clair"] {
+  --bg: #ece4cf; --surface: #fbf7ea; --surface2: #e2d8bf; --ink: #26301f; --ink2: #5a5a45;
+  --ligne: #b9a983; --accent: #8d1f17; --accent2: #3f5a33; --sur-accent: #f4efdc; --barre: #dfd5bb; --sur-barre: #26301f;
+  --texture: radial-gradient(rgb(90 70 40 / .12) 1px, transparent 1.4px) 0 0 / 6px 6px;
+}
+[data-style="grimoire"][data-variante="herbier"][data-mode="sombre"] {
+  --bg: #1f2419; --surface: #2a3022; --surface2: #343b2b; --ink: #e9e4d2; --ink2: #b8b39d;
+  --ligne: #4a5340; --accent: #e7836f; --accent2: #a9c08f; --sur-accent: #1f2419; --barre: #171b12; --sur-barre: #e9e4d2;
+  --texture: radial-gradient(rgb(255 255 230 / .05) 1px, transparent 1.4px) 0 0 / 6px 6px;
+}
+/* Les étiquettes restent en papier crème, encre brune, dans les deux modes */
+[data-style="grimoire"][data-variante="herbier"] :is(.carte-jour, .carte-fiche, .fiche .fiche-tete, .chapitre.plein, .fiche .ingredients ul, .sec:is(.sec-science, .sec-hygiene, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-jury), .tableau, .reg-menu, .qr, .cu-minuteur) {
+  --ink: #26301f; --ink2: #5a5a45; --ligne: #b9a983; --accent: #8d1f17; --surface: #fbf7ea; --surface2: #efe8d2;
+  position: relative; background-color: var(--etiquette); color: var(--ink); border: 1px solid var(--brun); border-radius: 0; box-shadow: 0 2px 4px rgb(0 0 0 / .18), inset 0 0 0 3px var(--etiquette), inset 0 0 0 3.5px var(--brun); }
+[data-style="grimoire"][data-variante="herbier"] .barre-haut { border-bottom: 1px solid var(--brun); }
+[data-style="grimoire"][data-variante="herbier"] .barre-haut h1 { font-style: italic; }
+[data-style="grimoire"][data-variante="herbier"] .barre-bas { background: var(--barre); border-top: 1px solid var(--brun); -webkit-backdrop-filter: none; backdrop-filter: none; }
+[data-style="grimoire"][data-variante="herbier"] .barre-bas a { color: var(--ink2); font-style: italic; }
+[data-style="grimoire"][data-variante="herbier"] .barre-bas a.actif { color: var(--accent); font-weight: 600; }
+/* La planche d'herbier : un brin pressé et l'étiquette scotchée */
+[data-style="grimoire"][data-variante="herbier"] .accueil-tete { display: grid; grid-template-columns: 110px 1fr; gap: 8px; align-items: center; text-align: left; padding-top: 4px; }
+[data-style="grimoire"][data-variante="herbier"] .accueil-tete::before { content: ""; grid-row: 1; width: 110px; height: 156px; background: var(--brin) center / contain no-repeat; transform: rotate(-6deg); }
+[data-style="grimoire"][data-variante="herbier"] .accueil-tete .etiquette { grid-row: 1; position: relative; padding: 12px 12px 10px; background: var(--etiquette); color: #26301f; border: 1px solid var(--brun); box-shadow: 0 2px 4px rgb(0 0 0 / .18), inset 0 0 0 3px var(--etiquette), inset 0 0 0 3.5px var(--brun); }
+[data-style="grimoire"][data-variante="herbier"] .accueil-tete .etiquette::before { content: ""; position: absolute; top: -8px; left: 38%; width: 52px; height: 16px; background: var(--scotch); transform: rotate(4deg); }
+[data-style="grimoire"][data-variante="herbier"] .accueil-tete .sur-titre { color: #26301f; font-size: .72rem; letter-spacing: .14em; margin: 0; }
+[data-style="grimoire"][data-variante="herbier"] .accueil-tete .sur-titre::before { content: "Herbier de cuisine · "; }
+[data-style="grimoire"][data-variante="herbier"] .accueil-tete .grand-titre { color: #26301f; font-size: calc(1.95rem * var(--titre-taille)); margin: 4px 0 2px; }
+[data-style="grimoire"][data-variante="herbier"] .accueil-tete .ornement { display: none; }
+[data-style="grimoire"][data-variante="herbier"] .accueil-tete .recherche-grande { grid-column: 1 / -1; background: transparent; border: 0; border-bottom: 1px solid var(--brun); border-radius: 0; box-shadow: none; height: 44px; }
+[data-style="grimoire"][data-variante="herbier"] .accueil-tete .recherche-grande input { font-style: italic; }
+[data-style="grimoire"][data-variante="herbier"] .bloc-titre { border: 0; font-family: var(--f-texte); font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; color: var(--ink); }
+/* Le scotch en haut des étiquettes */
+[data-style="grimoire"][data-variante="herbier"] :is(.carte-jour, .carte-fiche, .fiche .fiche-tete)::before { content: ""; position: absolute; top: -8px; left: 40%; width: 52px; height: 16px; background: var(--scotch); transform: rotate(3deg); box-shadow: 0 1px 1px rgb(0 0 0 / .1); z-index: 1; }
+[data-style="grimoire"][data-variante="herbier"] .carte-jour.v2 { overflow: visible; transform: rotate(.5deg); }
+[data-style="grimoire"][data-variante="herbier"] .carte-jour.v2 .cj-planche { background: transparent; border-bottom: .5px solid var(--brun); }
+[data-style="grimoire"][data-variante="herbier"] .carte-jour .cf-titre { font-family: var(--f-deco); font-size: 1.8rem; }
+[data-style="grimoire"][data-variante="herbier"] .cf-titre { font-style: italic; }
+[data-style="grimoire"][data-variante="herbier"] .cf-type { color: var(--ink); letter-spacing: .14em; }
+[data-style="grimoire"][data-variante="herbier"] .rangee { padding-top: 12px; }
+[data-style="grimoire"][data-variante="herbier"] .rangee > .carte-fiche:nth-child(odd) { transform: rotate(-1deg); }
+[data-style="grimoire"][data-variante="herbier"] .rangee > .carte-fiche:nth-child(even) { transform: rotate(1.2deg); }
+/* Le sceau de cire pour les badges */
+[data-style="grimoire"][data-variante="herbier"] .badge { display: inline-grid; place-items: center; width: 40px; height: 40px; padding: 0; border-radius: 50%; background: var(--cire); color: #f3d3c6; font-size: .68rem; letter-spacing: .04em;
+  box-shadow: 0 2px 3px rgb(0 0 0 / .35), inset 0 0 0 4px rgb(0 0 0 / .12); }
+[data-style="grimoire"][data-variante="herbier"] .carte-fiche .badge { top: 8px; right: 8px; }
+[data-style="grimoire"][data-variante="herbier"] .sommaire-livres { display: flex; flex-wrap: wrap; gap: 8px; }
+[data-style="grimoire"][data-variante="herbier"] .sommaire-livres a { padding: 6px 10px; border: 1px solid var(--brun); background: var(--etiquette); color: #26301f; box-shadow: 0 1px 2px rgb(0 0 0 / .15), inset 0 0 0 2px var(--etiquette), inset 0 0 0 2.5px var(--brun); align-items: baseline; gap: 6px; }
+[data-style="grimoire"][data-variante="herbier"] .sommaire-livres :is(.s-apercu, .s-nb, .s-icone) { display: none; }
+[data-style="grimoire"][data-variante="herbier"] .sommaire-livres .s-num { min-width: 0; color: #8d1f17; font-size: 1rem; font-weight: 700; }
+[data-style="grimoire"][data-variante="herbier"] .sommaire-livres .s-titre { font-family: var(--f-texte); font-size: 1rem; font-style: normal; }
+[data-style="grimoire"][data-variante="herbier"] .s-titre { font-style: italic; }
+/* Fiche */
+[data-style="grimoire"][data-variante="herbier"] .fiche .hero { --hero-fond: transparent; border-bottom: 1px solid var(--brun); }
+[data-style="grimoire"][data-variante="herbier"] .fiche .fiche-tete { margin-top: 16px; padding: 20px 16px 14px; text-align: left; }
+[data-style="grimoire"][data-variante="herbier"] .fiche .fiche-tete .grand-titre { font-size: calc(2rem * var(--titre-taille)); line-height: 1.1; }
+[data-style="grimoire"][data-variante="herbier"] .fiche .fiche-tete .ornement { display: none; }
+[data-style="grimoire"][data-variante="herbier"] .fiche .fiche-tete .chapeau { margin-left: 0; margin-right: 0; }
+[data-style="grimoire"][data-variante="herbier"] .fiche .infos { text-align: left; }
+[data-style="grimoire"][data-variante="herbier"] .fiche .stats { border-top: .5px solid var(--brun); border-bottom: 0; }
+[data-style="grimoire"][data-variante="herbier"] .fiche .stats div { align-items: flex-start; }
+[data-style="grimoire"][data-variante="herbier"] .fiche .stats div + div { border-left: 0; }
+[data-style="grimoire"][data-variante="herbier"] .fiche .stats span { order: -1; text-transform: none; font-style: italic; letter-spacing: 0; font-size: .82rem; }
+[data-style="grimoire"][data-variante="herbier"] .onglets { background: var(--bg); border-radius: 0; }
+[data-style="grimoire"][data-variante="herbier"] .onglets button { font-style: italic; border-radius: 0; }
+[data-style="grimoire"][data-variante="herbier"] .onglets button[aria-selected="true"] { background: none; box-shadow: inset 0 -2px 0 var(--accent); color: var(--accent); font-style: normal; font-weight: 600; }
+[data-style="grimoire"][data-variante="herbier"] .fiche .ingredients ul { padding: 4px 12px 6px; margin-bottom: 10px; }
+[data-style="grimoire"][data-variante="herbier"] .fiche .ingredients h4 { color: var(--accent); font-family: var(--f-texte); letter-spacing: .12em; }
+[data-style="grimoire"][data-variante="herbier"] .fiche .ingredients .pts { display: none; }
+[data-style="grimoire"][data-variante="herbier"] .fiche .ingredients .n { flex: 1; }
+[data-style="grimoire"][data-variante="herbier"] .fiche .ingredients .q { color: #26301f; font-weight: 600; }
+[data-style="grimoire"][data-variante="herbier"] .sec:is(.sec-science, .sec-hygiene, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-jury) { padding: 16px 16px 12px; }
+[data-style="grimoire"][data-variante="herbier"] .fab { border-radius: 3px; background: #3f5a33; color: #f4efdc; font-style: italic; }
+[data-style="grimoire"][data-variante="herbier"] .chapitre.plein .ch-num { background: var(--cire); color: #f3d3c6; border: 0; }

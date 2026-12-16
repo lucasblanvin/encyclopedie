@@ -1,43 +1,225 @@
-/* Style « Bistrot parisien » : ardoise, craie, vert bouteille et laiton.
-   Clair : la carte imprimée du bistrot (papier crème, filets laiton). Sombre : l'ardoise écrite à la craie. */
+/* Style « Bistrot parisien » — trois variantes, choisies sur les maquettes du 16/12/2026 :
+   - ardoise (par défaut) : l'ardoise du jour, craie sur tableau noir, cadre en chêne ;
+   - vitrine : la vitrine dorée, vert bouteille, lettres à la feuille d'or, moleskine rouge ;
+   - zinc : zinc et mosaïque, carrelage noir et blanc, plaques émaillées bleues, vichy.
+   Chaque variante existe en clair et en sombre. Le texte des fiches reste en EB Garamond ;
+   la police de décor (--f-deco) ne sert qu'aux grands titres. */
+
+@font-face { font-family: "Fredericka the Great"; src: url(../../assets/fonts/fredericka-the-great-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Playfair Display"; src: url(../../assets/fonts/playfair-display-700-italic.woff2) format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Oswald"; src: url(../../assets/fonts/oswald-500-normal.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+
 [data-style="bistrot"] {
   --f-titre: "EB Garamond", Georgia, serif; --f-texte: "EB Garamond", Georgia, serif;
-  --titre-poids: 600; --titre-taille: 1.06; --titre-style: italic; --rayon: 3px;
-  --ombre: 0 1px 0 rgb(0 0 0 / .08), 0 6px 18px rgb(0 0 0 / .08);
+  --titre-poids: 600; --titre-taille: 1.04; --titre-style: italic; --rayon: 4px;
+  --ombre: 0 1px 0 rgb(0 0 0 / .08), 0 6px 18px rgb(0 0 0 / .1);
 }
-[data-style="bistrot"][data-mode="clair"] {
-  --bg: #efe9da; --surface: #fbf7ec; --surface2: #e7dfca; --ink: #1d2420; --ink2: #5a5f55;
-  --ligne: #d6ccb2; --accent: #1f4a3b; --accent2: #a8823c; --sur-accent: #f6efdc; --barre: #1f4a3b; --sur-barre: #f3ead2;
+/* Les grands titres prennent la police de la variante */
+[data-style="bistrot"] :is(.grand-titre, .barre-haut h1, .bloc-titre, .cu-num, .ouv-titre) { font-family: var(--f-deco); }
+
+/* ═════════════ ① L'ardoise du jour ═════════════ */
+[data-style="bistrot"][data-variante="ardoise"] {
+  --f-deco: "Fredericka the Great", "EB Garamond", serif; --titre-style: normal; --titre-poids: 400;
+  --bois: #6e4728; --bois-clair: #8a5c36; --or: #e9c56a;
 }
-[data-style="bistrot"][data-mode="sombre"] {
-  --bg: #1e2723; --surface: #26312c; --surface2: #2e3a34; --ink: #efe9da; --ink2: #b9b6a6;
-  --ligne: #3c4a43; --accent: #e6d9a8; --accent2: #c9a45c; --sur-accent: #1e2723; --barre: #161d1a; --sur-barre: #efe9da;
-  --texture: radial-gradient(900px 500px at 20% 0%, rgb(255 255 255 / .05), transparent 60%);
+[data-style="bistrot"][data-variante="ardoise"][data-mode="sombre"] {
+  --bg: #2b302d; --surface: #333935; --surface2: #3a413c; --ink: #efece2; --ink2: #bdbab0;
+  --ligne: #555c56; --accent: #e9c56a; --accent2: #e9c56a; --sur-accent: #2b302d; --barre: #5a3a20; --sur-barre: #f1e4c8;
+  --texture: radial-gradient(circle at 20% 12%, rgb(255 255 255 / .07), transparent 42%), radial-gradient(circle at 82% 68%, rgb(255 255 255 / .05), transparent 45%),
+    repeating-radial-gradient(circle at 37% 61%, rgb(255 255 255 / .022) 0 1px, transparent 1px 3px);
   --ombre: none;
 }
-[data-style="bistrot"][data-variante="bordeaux"][data-mode="clair"] { --accent: #6e1f2a; --barre: #6e1f2a; }
-[data-style="bistrot"][data-variante="bordeaux"][data-mode="sombre"] { --accent: #eab3a6; }
+/* Clair : l'ardoise est accrochée au-dessus, la carte est écrite sur papier crème */
+[data-style="bistrot"][data-variante="ardoise"][data-mode="clair"] {
+  --bg: #f1ebdd; --surface: #fbf7ee; --surface2: #e8e0cc; --ink: #24291f; --ink2: #5b5a4f;
+  --ligne: #d5cab2; --accent: #7a4a1e; --accent2: #a77a2c; --sur-accent: #fbf7ee; --barre: #5a3a20; --sur-barre: #f1e4c8;
+}
+/* Le cadre en chêne, sur les deux bords de l'écran */
+[data-style="bistrot"][data-variante="ardoise"] body::before { content: ""; position: fixed; inset: 0; z-index: 18; pointer-events: none;
+  border: solid transparent; border-width: 0 9px;
+  border-image: repeating-linear-gradient(90deg, #6b4224 0 3px, #86593a 3px 6px, #5d391f 6px 8px, #7f5434 8px 9px) 9; }
+[data-style="bistrot"][data-variante="ardoise"] main { padding-left: 24px; padding-right: 24px; }
+[data-style="bistrot"][data-variante="ardoise"] .barre-haut,
+[data-style="bistrot"][data-variante="ardoise"] .barre-bas { background: repeating-linear-gradient(90deg, #5d3b20 0 5px, #67432a 5px 9px, #553419 9px 14px); color: #f1e4c8; }
+[data-style="bistrot"][data-variante="ardoise"] .barre-haut { border-bottom: 3px solid #b8924a; }
+[data-style="bistrot"][data-variante="ardoise"] .barre-bas { border-top: 3px solid #b8924a; -webkit-backdrop-filter: none; backdrop-filter: none; }
+[data-style="bistrot"][data-variante="ardoise"] .barre-bas a { color: #e3d2b0; font-style: italic; }
+[data-style="bistrot"][data-variante="ardoise"] .barre-bas a.actif { color: #f4c66b; }
+/* L'en-tête d'accueil : une ardoise (dans les deux modes) */
+[data-style="bistrot"][data-variante="ardoise"] .accueil-tete { margin: -18px -24px 0; padding: 26px 22px 22px;
+  background: radial-gradient(circle at 20% 15%, rgb(255 255 255 / .07), transparent 40%), radial-gradient(circle at 80% 70%, rgb(255 255 255 / .05), transparent 45%), #2b302d;
+  color: #efece2; }
+[data-style="bistrot"][data-variante="ardoise"][data-mode="clair"] .accueil-tete { border-bottom: 9px solid var(--bois); box-shadow: 0 6px 14px rgb(0 0 0 / .18); margin-bottom: 8px; }
+[data-style="bistrot"][data-variante="ardoise"] .accueil-tete .sur-titre { color: #d8d4c8; font-style: italic; text-transform: none; letter-spacing: .06em; font-size: .95rem; }
+[data-style="bistrot"][data-variante="ardoise"] .accueil-tete .sur-titre::before { content: "— "; }
+[data-style="bistrot"][data-variante="ardoise"] .accueil-tete .sur-titre::after { content: " —"; }
+[data-style="bistrot"][data-variante="ardoise"] .accueil-tete .grand-titre { color: #efece2; margin-bottom: 4px; text-shadow: 0 0 1px rgb(239 236 226 / .6); }
+/* Le trait de craie sous le titre */
+[data-style="bistrot"][data-variante="ardoise"] .accueil-tete .etiquette::after { content: ""; display: block; width: 62%; height: 6px; margin: 4px auto 18px; border-radius: 6px;
+  background: linear-gradient(90deg, transparent, rgb(239 236 226 / .8) 8%, rgb(239 236 226 / .72) 70%, transparent); transform: rotate(-1deg); }
+[data-style="bistrot"][data-variante="ardoise"] .accueil-tete .recherche-grande { background: transparent; border: 2px solid rgb(239 236 226 / .5); box-shadow: none; color: #d9d5c8; }
+[data-style="bistrot"][data-variante="ardoise"] .accueil-tete .recherche-grande input { color: #efece2; font-style: italic; }
+[data-style="bistrot"][data-variante="ardoise"] .accueil-tete .recherche-grande input::placeholder { color: #c9c5b8; }
+/* Les intitulés en craie dorée, encadrés d'étoiles */
+[data-style="bistrot"][data-variante="ardoise"] .bloc-titre { border: 0; justify-content: center; color: var(--accent); font-size: calc(1.3rem * var(--titre-taille)); }
+[data-style="bistrot"][data-variante="ardoise"] .bloc-titre::before { content: "✦"; margin-right: 10px; font-size: .7em; }
+[data-style="bistrot"][data-variante="ardoise"] .bloc-titre::after { content: "✦"; margin-left: 10px; font-size: .7em; }
+[data-style="bistrot"][data-variante="ardoise"][data-mode="sombre"] :is(.grand-titre, .cf-titre, .s-titre, .fiche p, .fiche li) { text-shadow: 0 0 1px rgb(239 236 226 / .45); }
+/* Les fiches à la carte : pas de cartes, des lignes en pointillés comme sur l'ardoise */
+[data-style="bistrot"][data-variante="ardoise"] :is(.carte-fiche, .carte-jour) { background: transparent; border: 0; border-bottom: 2px dotted color-mix(in srgb, var(--ink) 40%, transparent); border-radius: 0; box-shadow: none; padding-left: 2px; padding-right: 2px; }
+[data-style="bistrot"][data-variante="ardoise"] .carte-jour.v2 { text-align: center; }
+[data-style="bistrot"][data-variante="ardoise"] .carte-jour.v2 .cj-planche { background: transparent; border: 0; height: 140px; color: var(--ink); }
+[data-style="bistrot"][data-variante="ardoise"] .carte-jour.v2 .cf-titre { font-family: var(--f-deco); font-size: 2rem; font-style: normal; }
+[data-style="bistrot"][data-variante="ardoise"] :is(.cf-titre, .s-titre) { font-style: italic; }
+[data-style="bistrot"][data-variante="ardoise"] .cf-type { color: var(--accent); font-style: italic; text-transform: none; letter-spacing: .04em; font-size: .85rem; }
+[data-style="bistrot"][data-variante="ardoise"] .s-num { font-style: italic; color: var(--accent); }
+[data-style="bistrot"][data-variante="ardoise"] .s-points { display: block; flex: 1; min-width: 14px; border-bottom: 2px dotted color-mix(in srgb, var(--ink) 40%, transparent); transform: translateY(-6px); }
+[data-style="bistrot"][data-variante="ardoise"] .sommaire a { border-bottom: 0; }
+[data-style="bistrot"][data-variante="ardoise"] .s-apercu { display: none; }
+[data-style="bistrot"][data-variante="ardoise"] .s-texte { flex: 0 1 auto; }
+[data-style="bistrot"][data-variante="ardoise"] .badge { background: none; border: 2px solid currentColor; border-radius: 4px; transform: rotate(-2deg); }
+/* Fiche */
+[data-style="bistrot"][data-variante="ardoise"] .fiche .hero { --hero-fond: #2b302d; color: #efece2; border-bottom: 9px solid var(--bois); }
+[data-style="bistrot"][data-variante="ardoise"] .fiche .fiche-tete .grand-titre { font-size: calc(2.3rem * var(--titre-taille)); }
+[data-style="bistrot"][data-variante="ardoise"] .fiche .stats { border-top: 1px dashed color-mix(in srgb, var(--ink) 45%, transparent); border-bottom: 1px dashed color-mix(in srgb, var(--ink) 45%, transparent); }
+[data-style="bistrot"][data-variante="ardoise"] .fiche .stats div + div { border-left: 0; }
+[data-style="bistrot"][data-variante="ardoise"] .fiche .stats span { text-transform: none; font-style: italic; letter-spacing: .02em; font-size: .85rem; }
+[data-style="bistrot"][data-variante="ardoise"] .onglets { background: none; box-shadow: 0 0 0 6px var(--bg); border-radius: 0; }
+[data-style="bistrot"][data-variante="ardoise"] .onglets button { font-style: italic; border-radius: 0; }
+[data-style="bistrot"][data-variante="ardoise"] .onglets button[aria-selected="true"] { background: none; box-shadow: inset 0 -3px 0 var(--accent); color: var(--ink); }
+[data-style="bistrot"][data-variante="ardoise"] .fiche .ingredients h4 { font-family: var(--f-texte); font-style: italic; text-transform: none; letter-spacing: .02em; font-size: 1.05rem; font-weight: 500; }
+[data-style="bistrot"][data-variante="ardoise"] .fiche .ingredients .pts { border-bottom: 2px dotted var(--ink); opacity: .45; }
+[data-style="bistrot"][data-variante="ardoise"] .sec:is(.sec-science, .sec-hygiene, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-jury) {
+  background: transparent; border: 1px dashed color-mix(in srgb, var(--ink) 40%, transparent); border-radius: 4px; }
+[data-style="bistrot"][data-variante="ardoise"] .fab { background: var(--or); color: #2b302d; font-weight: 600; }
+[data-style="bistrot"][data-variante="ardoise"] .chapitre.plein { background: transparent; box-shadow: none; border: 1px dashed color-mix(in srgb, var(--ink) 35%, transparent); }
+[data-style="bistrot"][data-variante="ardoise"] .partie-tete .grand-titre { text-align: center; }
 
-/* ── Décor ── */
-[data-style="bistrot"] .barre-haut { border-bottom: 3px solid var(--accent2); }
-[data-style="bistrot"] .barre-haut h1 { font-style: italic; letter-spacing: .02em; }
-/* L'en-tête d'accueil comme l'ardoise ou la carte du jour : cadre laiton aux coins arrondis */
-[data-style="bistrot"] .accueil-tete .etiquette { border: 2px solid var(--accent2); border-radius: 14px; padding: 16px 12px 14px; margin: 0 6px 14px;
-  outline: 1px solid var(--accent2); outline-offset: 4px; }
-[data-style="bistrot"] .grand-titre { font-style: italic; }
-[data-style="bistrot"] .sur-titre { letter-spacing: .22em; color: var(--accent2); }
-/* Titres de blocs façon carte : texte, puis pointillés jusqu'au bord */
-[data-style="bistrot"] .bloc-titre { display: flex; align-items: baseline; gap: 10px; border: 0; font-style: italic; }
-[data-style="bistrot"] .bloc-titre::after { content: ""; flex: 1; border-bottom: 2px dotted var(--accent2); transform: translateY(-4px); }
-[data-style="bistrot"] .carte-fiche, [data-style="bistrot"] .carte-jour { border: 1px solid var(--ligne); border-top: 3px solid var(--accent2); }
-[data-style="bistrot"][data-mode="sombre"] .carte-fiche, [data-style="bistrot"][data-mode="sombre"] .carte-jour { border-style: dashed; border-top-style: solid; }
-[data-style="bistrot"] .cf-titre { font-style: italic; }
-[data-style="bistrot"] .s-num, [data-style="bistrot"] .ch-num { font-style: italic; color: var(--accent2); }
-[data-style="bistrot"] .ch-num { border-color: var(--accent2); }
-/* Encadrés : filet laiton à gauche */
-[data-style="bistrot"] .sec:is(.sec-science, .sec-hygiene, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-examen, .sec-jury) {
-  border: 0; border-left: 3px solid var(--accent2); border-radius: 0; background: var(--surface); }
-[data-style="bistrot"] .onglets button[aria-selected="true"] { background: var(--accent); color: var(--sur-accent); box-shadow: none; }
-[data-style="bistrot"] .stats { border-top: 2px solid var(--accent2); border-bottom: 2px solid var(--accent2); }
-[data-style="bistrot"] .fab { background: var(--accent2); color: #1b1a14; border-radius: 999px; }
-[data-style="bistrot"] .barre-bas a.actif { color: var(--accent2); }
+/* ═════════════ ② La vitrine dorée ═════════════ */
+[data-style="bistrot"][data-variante="vitrine"] {
+  --f-deco: "Playfair Display", "EB Garamond", serif; --titre-poids: 700;
+  --or-feuille: linear-gradient(180deg, #f6dc8a 0%, #d3a443 45%, #a9791f 55%, #e9c665 100%);
+  --moleskine: #7d1d24;
+}
+[data-style="bistrot"][data-variante="vitrine"][data-mode="sombre"] {
+  --bg: #123a2e; --surface: #1a4637; --surface2: #0f3127; --ink: #f1e6c9; --ink2: #cdbf98;
+  --ligne: #3e6253; --accent: #e5c777; --accent2: #c9a44e; --sur-accent: #123a2e; --barre: #0c271f; --sur-barre: #f1e6c9;
+  --texture: linear-gradient(115deg, rgb(255 255 255 / .06) 0 22%, transparent 22% 30%, rgb(255 255 255 / .04) 30% 34%, transparent 34%);
+}
+/* Clair : la carte crème posée dans la vitrine */
+[data-style="bistrot"][data-variante="vitrine"][data-mode="clair"] {
+  --bg: #f4ecd8; --surface: #fbf6e9; --surface2: #ebe0c4; --ink: #1e2a24; --ink2: #5b5a46;
+  --ligne: #d5c08a; --accent: #1b4a39; --accent2: #b0862f; --sur-accent: #f8f1df; --barre: #123a2e; --sur-barre: #f1e6c9;
+}
+/* En sombre, les cartes sont des menus crème : leur texte redevient foncé */
+[data-style="bistrot"][data-variante="vitrine"][data-mode="sombre"] :is(.carte-jour, .carte-fiche:not(.rangee .carte-fiche), .chapitre.plein, .sec:is(.sec-science, .sec-hygiene, .sec-critique, .sec-astuce, .sec-histoire, .sec-bp, .sec-chef, .sec-adaptations, .sec-erreurs, .sec-jury), .tableau, .cu-minuteur, .reg-menu, .qr) {
+  --ink: #1e2a24; --ink2: #5b5a46; --ligne: #c9a44e; --accent: #7d1d24; --surface: #fbf6e9; --surface2: #efe5cc; background-color: #f8f1df; color: var(--ink); }
+[data-style="bistrot"][data-variante="vitrine"] .barre-haut { background: var(--barre); color: #f2d48a; border-bottom: 2px solid #c9a44e; }
+[data-style="bistrot"][data-variante="vitrine"] .barre-bas { background: #0c271f; border-top: 2px solid #c9a44e; }
+[data-style="bistrot"][data-variante="vitrine"] .barre-bas a { color: #cdbf98; }
+[data-style="bistrot"][data-variante="vitrine"] .barre-bas a.actif { color: #f2d48a; }
+/* L'enseigne : arche dorée et lettres à la feuille d'or, sur vert bouteille dans les deux modes */
+[data-style="bistrot"][data-variante="vitrine"] .accueil-tete { margin: -18px -18px 0; padding: 22px 18px 20px; background: linear-gradient(115deg, rgb(255 255 255 / .06) 0 22%, transparent 22% 30%, rgb(255 255 255 / .04) 30% 34%, transparent 34%), #123a2e; }
+[data-style="bistrot"][data-variante="vitrine"] .accueil-tete .etiquette { border: 2px solid #c9a44e; border-radius: 180px 180px 6px 6px; padding: 26px 10px 14px; margin-bottom: 14px; }
+[data-style="bistrot"][data-variante="vitrine"] .accueil-tete .sur-titre { color: #e5c777; letter-spacing: .35em; }
+[data-style="bistrot"][data-variante="vitrine"] :is(.accueil-tete .grand-titre, .fiche-tete .grand-titre, .partie-tete .grand-titre) {
+  background: var(--or-feuille); -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 1px 0 #3a2a08) drop-shadow(0 2px 2px rgb(0 0 0 / .35)); }
+[data-style="bistrot"][data-variante="vitrine"][data-mode="clair"] :is(.fiche-tete .grand-titre, .partie-tete .grand-titre) { background: none; color: #123a2e; filter: none; }
+[data-style="bistrot"][data-variante="vitrine"] .accueil-tete .recherche-grande { background: transparent; border: 0; border-bottom: 2px solid #c9a44e; border-radius: 0; box-shadow: none; color: #efe3c3; }
+[data-style="bistrot"][data-variante="vitrine"] .accueil-tete .recherche-grande input { color: #f1e6c9; font-style: italic; }
+[data-style="bistrot"][data-variante="vitrine"] .accueil-tete .recherche-grande input::placeholder { color: #d9cba4; }
+[data-style="bistrot"][data-variante="vitrine"] .bloc-titre { border: 0; justify-content: center; font-weight: 700; color: var(--accent); }
+[data-style="bistrot"][data-variante="vitrine"] .bloc-titre::before { content: "— "; white-space: pre; }
+[data-style="bistrot"][data-variante="vitrine"] .bloc-titre::after { content: " —"; white-space: pre; }
+/* Le plat du jour : un menu crème à double filet doré */
+[data-style="bistrot"][data-variante="vitrine"] .carte-jour.v2 { background: #f8f1df; text-align: center; border: 0; border-radius: 2px;
+  box-shadow: 0 0 0 1px #c9a44e, 0 0 0 4px #f8f1df, 0 0 0 5px #c9a44e, 0 10px 24px rgb(0 0 0 / .3); margin: 6px; }
+[data-style="bistrot"][data-variante="vitrine"] .carte-jour.v2 .cj-planche { background: transparent; border-bottom: 1px solid #c9a44e; color: #1e2a24; }
+[data-style="bistrot"][data-variante="vitrine"] .carte-jour .cf-titre { font-family: var(--f-deco); font-size: 1.8rem; color: #1e2a24; }
+[data-style="bistrot"][data-variante="vitrine"] .cf-type { letter-spacing: .25em; color: var(--moleskine); }
+/* Reprendre la lecture : des banquettes en moleskine */
+[data-style="bistrot"][data-variante="vitrine"] .rangee .carte-fiche { background: radial-gradient(circle at 25% 25%, rgb(255 255 255 / .12), transparent 40%), radial-gradient(#6a161c 1px, transparent 1.5px) 0 0 / 9px 9px, #7d1d24;
+  color: #f3e6c8; border: 0; border-radius: 10px; box-shadow: inset 0 -3px 0 rgb(0 0 0 / .3), 0 4px 10px rgb(0 0 0 / .25); }
+[data-style="bistrot"][data-variante="vitrine"] .rangee .carte-fiche :is(.cf-type) { color: #e5c777; }
+[data-style="bistrot"][data-variante="vitrine"] .rangee .carte-fiche .cf-titre { color: #f3e6c8; font-style: italic; }
+[data-style="bistrot"][data-variante="vitrine"] .rangee .carte-fiche .cf-resume { color: #ead9b6; }
+[data-style="bistrot"][data-variante="vitrine"] .rangee .carte-fiche .badge { background: #f3e6c8; color: #7d1d24; }
+[data-style="bistrot"][data-variante="vitrine"] .carte-fiche { border: 0; box-shadow: 0 0 0 1px #c9a44e, 0 6px 14px rgb(0 0 0 / .18); }
+[data-style="bistrot"][data-variante="vitrine"] .s-num { font-family: var(--f-deco); color: var(--accent2); }
+[data-style="bistrot"][data-variante="vitrine"] .sommaire a { border-bottom: 1px solid color-mix(in srgb, var(--accent2) 40%, transparent); }
+[data-style="bistrot"][data-variante="vitrine"] .badge { border-radius: 20px; }
+/* Fiche */
+[data-style="bistrot"][data-variante="vitrine"] .fiche .hero { --hero-fond: #0f3127; color: #e5c777; border-bottom: 2px solid #c9a44e; }
+[data-style="bistrot"][data-variante="vitrine"] .fiche .stats { background: #f8f1df; color: #1e2a24; border: 0; box-shadow: 0 0 0 1px #c9a44e, 0 0 0 4px #f8f1df, 0 0 0 5px #c9a44e; margin: 24px 6px 0; }
+[data-style="bistrot"][data-variante="vitrine"] .fiche .stats b { font-family: var(--f-deco); font-style: italic; }
+[data-style="bistrot"][data-variante="vitrine"] .fiche .stats span { color: #5b5a46; }
+[data-style="bistrot"][data-variante="vitrine"] .fiche .stats div + div { border-left: 1px solid #c9a44e; }
+[data-style="bistrot"][data-variante="vitrine"] .onglets { background: transparent; border-bottom: 1px solid #c9a44e; border-radius: 0; }
+[data-style="bistrot"][data-variante="vitrine"] .onglets button[aria-selected="true"] { background: none; box-shadow: inset 0 -2px 0 var(--accent); color: var(--accent); }
+[data-style="bistrot"][data-variante="vitrine"] .fiche .ingredients h4 { text-align: center; font-family: var(--f-texte); font-style: italic; text-transform: none; letter-spacing: .02em; font-size: 1.05rem; }
+[data-style="bistrot"][data-variante="vitrine"] .fiche .ingredients h4::before { content: "~ "; }
+[data-style="bistrot"][data-variante="vitrine"] .fiche .ingredients h4::after { content: " ~"; }
+[data-style="bistrot"][data-variante="vitrine"] .fab { background: var(--moleskine); color: #f3e6c8; box-shadow: 0 0 0 2px #c9a44e, 0 6px 18px rgb(0 0 0 / .3); }
+
+/* ═════════════ ③ Zinc et mosaïque ═════════════ */
+[data-style="bistrot"][data-variante="zinc"] {
+  --f-deco: "Oswald", "EB Garamond", sans-serif; --titre-style: normal; --titre-poids: 500;
+  --email: #1d3f8f; --vichy: #b51d27;
+  --mosaique: radial-gradient(circle at 50% 50%, #1b1b1b 0 3px, transparent 3.5px) 11px 11px / 22px 22px, linear-gradient(#c9c5ba 1px, transparent 1px) 0 0 / 22px 22px, linear-gradient(90deg, #c9c5ba 1px, transparent 1px) 0 0 / 22px 22px, #f4f2ec;
+  --zinc: linear-gradient(180deg, #d9dde0, #a9b0b5 48%, #c4c9cd 52%, #8f979c);
+}
+[data-style="bistrot"][data-variante="zinc"][data-mode="clair"] {
+  --bg: #f4f1e8; --surface: #ffffff; --surface2: #e9e5da; --ink: #1b1b1b; --ink2: #555049;
+  --ligne: #d4cfc2; --accent: #1d3f8f; --accent2: #b51d27; --sur-accent: #ffffff; --barre: #1b1b1b; --sur-barre: #ffffff;
+}
+[data-style="bistrot"][data-variante="zinc"][data-mode="sombre"] {
+  --bg: #1d1f21; --surface: #2a2d30; --surface2: #34383b; --ink: #eceae4; --ink2: #b3b0a8;
+  --ligne: #44494d; --accent: #8fb0f2; --accent2: #f07c83; --sur-accent: #111; --barre: #0f1011; --sur-barre: #eceae4;
+  --mosaique: radial-gradient(circle at 50% 50%, #e9e6dd 0 3px, transparent 3.5px) 11px 11px / 22px 22px, linear-gradient(#3b3f42 1px, transparent 1px) 0 0 / 22px 22px, linear-gradient(90deg, #3b3f42 1px, transparent 1px) 0 0 / 22px 22px, #1b1d1f;
+}
+[data-style="bistrot"][data-variante="zinc"] .barre-haut { background: var(--barre); color: #fff; border-bottom: 0; }
+[data-style="bistrot"][data-variante="zinc"] .barre-bas { background: #1b1b1b; border-top: 0; }
+[data-style="bistrot"][data-variante="zinc"] .barre-bas a { color: #d7d3c8; }
+[data-style="bistrot"][data-variante="zinc"] .barre-bas a.actif { color: #fff; box-shadow: inset 0 -3px 0 var(--vichy); border-radius: 0; }
+/* Le carrelage et la plaque émaillée */
+[data-style="bistrot"][data-variante="zinc"] .accueil-tete { margin: -18px -18px 0; padding: 40px 30px 0; background: var(--mosaique); border-bottom: 8px solid #1b1b1b; }
+[data-style="bistrot"][data-variante="zinc"] .accueil-tete .etiquette { background: var(--email); color: #fff; border: 3px solid #fff; border-radius: 8px; padding: 14px 8px; margin-bottom: 30px;
+  box-shadow: 0 0 0 2px var(--email), 0 3px 6px rgb(0 0 0 / .3); }
+[data-style="bistrot"][data-variante="zinc"] .accueil-tete .sur-titre { color: #fff; letter-spacing: .3em; }
+[data-style="bistrot"][data-variante="zinc"] .accueil-tete .grand-titre { color: #fff; margin: 0; }
+[data-style="bistrot"][data-variante="zinc"] .accueil-tete .recherche-grande { margin: 0 -30px; border-radius: 0; border: 0; background: var(--zinc); color: #1d2226; box-shadow: none; }
+[data-style="bistrot"][data-variante="zinc"] .accueil-tete .recherche-grande input { color: #1d2226; font-style: italic; }
+[data-style="bistrot"][data-variante="zinc"] .accueil-tete .recherche-grande input::placeholder { color: #3e454a; }
+/* Intitulés : un carreau vichy devant */
+[data-style="bistrot"][data-variante="zinc"] .bloc-titre { border: 0; justify-content: flex-start; gap: 10px; text-transform: uppercase; letter-spacing: .04em; }
+[data-style="bistrot"][data-variante="zinc"] .bloc-titre::before { content: ""; flex: none; width: 24px; height: 24px; border-radius: 4px; border: 1px solid var(--vichy);
+  background: linear-gradient(90deg, rgb(196 30 40 / .5) 50%, transparent 50%) 0 0 / 12px 12px, linear-gradient(rgb(196 30 40 / .5) 50%, transparent 50%) 0 0 / 12px 12px, #fff; }
+[data-style="bistrot"][data-variante="zinc"] :is(.carte-fiche, .carte-jour) { border: 2px solid var(--ink); border-radius: 6px; box-shadow: none; }
+[data-style="bistrot"][data-variante="zinc"] .carte-jour.v2 .cj-planche { background: var(--mosaique); border-bottom: 2px solid var(--ink); }
+[data-style="bistrot"][data-variante="zinc"] .carte-jour .cf-titre { font-size: 1.7rem; font-style: normal; }
+[data-style="bistrot"][data-variante="zinc"] .cf-titre { font-style: normal; }
+[data-style="bistrot"][data-variante="zinc"] .cf-type { color: var(--accent2); }
+/* Les livres : chiffres sur petites plaques émaillées */
+[data-style="bistrot"][data-variante="zinc"] .s-num { min-width: 0; padding: 2px 8px; font-family: var(--f-deco); font-size: 1rem; font-style: normal; color: #fff; background: var(--email); border: 2px solid #fff; border-radius: 5px; box-shadow: 0 0 0 1.5px var(--email); text-align: center; }
+[data-style="bistrot"][data-variante="zinc"] .sommaire a { align-items: center; }
+[data-style="bistrot"][data-variante="zinc"] .s-titre { font-style: normal; }
+[data-style="bistrot"][data-variante="zinc"] .badge-CAP { background: var(--email); color: #fff; border-radius: 5px; }
+/* Fiche */
+[data-style="bistrot"][data-variante="zinc"] .fiche .hero { --hero-fond: transparent; background: var(--mosaique); border-bottom: 6px solid #1b1b1b; }
+[data-style="bistrot"][data-variante="zinc"] .fiche .hero-illu { background: var(--surface); border: 2px solid var(--ink); border-radius: 8px; padding: 10px; width: min(260px, 70%); }
+[data-style="bistrot"][data-variante="zinc"] .fiche .fiche-tete .grand-titre { font-size: calc(2.1rem * var(--titre-taille)); }
+[data-style="bistrot"][data-variante="zinc"] .fiche .stats { background: var(--zinc); color: #1d2226; border: 0; border-radius: 6px; }
+[data-style="bistrot"][data-variante="zinc"] .fiche .stats span { color: #2c3236; }
+[data-style="bistrot"][data-variante="zinc"] .fiche .stats div + div { border-left: 1px solid rgb(0 0 0 / .15); }
+[data-style="bistrot"][data-variante="zinc"] .onglets { background: var(--surface); border: 2px solid var(--ink); border-radius: 6px; padding: 0; overflow: hidden; }
+[data-style="bistrot"][data-variante="zinc"] .onglets button { border-radius: 0; height: 40px; }
+[data-style="bistrot"][data-variante="zinc"] .onglets button[aria-selected="true"] { background: var(--ink); color: var(--bg); box-shadow: none; }
+[data-style="bistrot"][data-variante="zinc"] .fiche .ingredients h4 { color: var(--accent); font-family: var(--f-deco); font-weight: 500; letter-spacing: .06em; }
+[data-style="bistrot"][data-variante="zinc"] .fiche .ingredients li { border-bottom: 1px solid var(--ligne); }
+[data-style="bistrot"][data-variante="zinc"] .fiche .ingredients .pts { display: none; }
+[data-style="bistrot"][data-variante="zinc"] .fiche .ingredients .n { flex: 1; }
+[data-style="bistrot"][data-variante="zinc"] .fab { background: var(--vichy); color: #fff; border: 2px solid #1b1b1b; border-radius: 6px; }
+[data-style="bistrot"][data-variante="zinc"] .chapitre.plein { border: 2px solid var(--ink); box-shadow: none; border-radius: 6px; }
+[data-style="bistrot"][data-variante="zinc"] .fiche .stats .toques i { border-color: #1d2226; }
+[data-style="bistrot"][data-variante="zinc"] .fiche .stats .toques i.on { background: #1d2226; }

@@ -54,8 +54,8 @@ async function vueReglages(rub) {
       <section class="bloc"><h3 class="bloc-titre">Style de mise en page</h3>
         <div class="styles-choix">${STYLES.map((x) => `<button class="style-carte ${r.style === x.id ? "actif" : ""}" data-reg="style" data-val='"${x.id}"'>
           <span class="sc-apercu sc-${x.id}" aria-hidden="true" style="--sc-fond:${x.fond};--sc-a:${x.variantes[0].c[0]};--sc-b:${x.variantes[0].c[1]}"><i></i><i></i><i></i></span><span class="sc-nom">${x.nom}</span><span class="sc-desc">${x.desc}</span></button>`).join("")}</div></section>
-      <section class="bloc"><h3 class="bloc-titre">Couleurs du style ${esc(st.nom)}</h3>
-        <div class="choix-couleurs">${st.variantes.map((v) => `<button class="pal ${r.variante === v.id ? "actif" : ""}" data-reg="variante" data-val='"${v.id}"'><span class="pal-nuancier" aria-hidden="true"><i style="background:${v.c[0]}"></i><i style="background:${v.c[1]}"></i></span><span>${v.nom}</span></button>`).join("")}</div></section>
+      <section class="bloc"><h3 class="bloc-titre">Variantes du style ${esc(st.nom)}</h3>
+        <div class="choix-couleurs">${st.variantes.map((v) => `<button class="pal ${r.variante === v.id ? "actif" : ""}" data-reg="variante" data-val='"${v.id}"'><span class="pal-nuancier" aria-hidden="true"><i style="background:${v.c[0]}"></i><i style="background:${v.c[1]}"></i></span><span class="pal-nom">${v.nom}${v.desc ? `<small>${v.desc}</small>` : ""}</span></button>`).join("")}</div></section>
       <section class="bloc"><h3 class="bloc-titre">Clair ou sombre</h3>${seg("mode", [["auto", "Comme le téléphone"], ["clair", "Clair"], ["sombre", "Sombre"]], r.mode)}</section>
       <section class="bloc"><h3 class="bloc-titre">Taille du texte <span class="discret" id="val-taille">${r.taille} %</span></h3>
         <input type="range" min="85" max="140" step="5" value="${r.taille}" id="taille" class="curseur">

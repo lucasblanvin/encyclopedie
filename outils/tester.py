@@ -46,6 +46,17 @@ def styles_de_l_appli():
     return re.findall(r'\{ id: "([a-z]+)", fond:', (RACINE / "js" / "noyau" / "styles.js").read_text(encoding="utf-8"))
 
 
+def variantes_de_l_appli():
+    """Chaque style avec chacune de ses variantes, écrits « style:variante »."""
+    import re
+    texte = (RACINE / "js" / "noyau" / "styles.js").read_text(encoding="utf-8")
+    res = []
+    for bloc in re.split(r'\n  \{ id: ', texte)[1:]:
+        st = re.match(r'"([a-z]+)"', bloc).group(1)
+        res += [f"{st}:{v}" for v in re.findall(r'\{ id: "([a-z]+)", nom:', bloc)]
+    return res
+
+
 def pages_par_defaut():
     """Accueil, un livre, une partie, une fiche de chaque type, recherche, outils, carnet, réglages."""
     som = json.loads((RACINE / "data" / "sommaire.json").read_text(encoding="utf-8"))
@@ -126,8 +137,8 @@ def tester(pages, styles, modes, ecrans, captures):
                     d.execute_script(
                         "localStorage.setItem('encyclopedie.v1', JSON.stringify(Object.assign("
                         "JSON.parse(localStorage.getItem('encyclopedie.v1')||'{}'),"
-                        "{reglages:{style:arguments[0],mode:arguments[1],taille:100,niveau:'chef',animations:false}})));"
-                        "sessionStorage.setItem('ouvert','1');", style, mode)
+                        "{reglages:{style:arguments[0],variante:arguments[2],mode:arguments[1],taille:100,niveau:'chef',animations:false}})));"
+                        "sessionStorage.setItem('ouvert','1');", style.split(":")[0], mode, style.split(":")[1] if ":" in style else None)
                     for p in pages:
                         d.switch_to.default_content()
                         d.switch_to.frame(cadre)
@@ -144,7 +155,7 @@ def tester(pages, styles, modes, ecrans, captures):
                             if mot in texte:
                                 problemes.append(f"{ou} : texte cassé « {mot} »")
                         if captures:
-                            n = f"{nom_ecran}-{style}-{mode}-{p.replace('/', '_').replace('?', '_') or 'accueil'}.png"
+                            n = f"{nom_ecran}-{style.replace(':', '-')}-{mode}-{p.replace('/', '_').replace('?', '_') or 'accueil'}.png"
                             d.switch_to.default_content()
                             cadre.screenshot(f"/tmp/captures/{n}")
     finally:
@@ -226,10 +237,11 @@ def main():
     a.add_argument("--captures", action="store_true")
     a.add_argument("--pages", nargs="*")
     a.add_argument("--styles", nargs="*")
+    a.add_argument("--variantes", action="store_true", help="tester chaque variante de chaque style")
     a.add_argument("--modes", nargs="*")
     a.add_argument("--ecrans", nargs="*")
     x = a.parse_args()
-    styles = x.styles or (styles_de_l_appli()[:1] if x.rapide else styles_de_l_appli())
+    styles = x.styles or (styles_de_l_appli()[:1] if x.rapide else variantes_de_l_appli() if x.variantes else styles_de_l_appli())
     modes = x.modes or (["clair"] if x.rapide else MODES)
     ecrans = x.ecrans or list(ECRANS)
     pages = x.pages if x.pages is not None else pages_par_defaut()
