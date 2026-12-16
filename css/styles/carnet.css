@@ -195,3 +195,6 @@
 [data-style="carnet"] .carte-carnet img { object-fit: cover; }
 [data-style="carnet"] .fiche .sec-examen { border-style: dashed; border-radius: 4px; transform: rotate(-.4deg); }
 [data-style="carnet"] .fiche .sec-examen::before { content: "EXAMEN"; transform: rotate(4deg); border-radius: 3px; }
+/* Sur la couverture, la barre de recherche reste claire : son texte doit rester foncé, même en sombre. */
+[data-style="carnet"] .accueil-tete .recherche-grande, [data-style="carnet"] .accueil-tete .recherche-grande input { color: #3a2e21; }
+[data-style="carnet"] .accueil-tete .recherche-grande input::placeholder { color: #6e5b46; }
