@@ -1,0 +1,82 @@
+// L'Encyclopédie — module noyau/navigation.js (découpé de l'ancien app.js le 16/12/2026).
+import { S } from "./etat.js";
+import { TYPES } from "./libelles.js";
+import { $, $$, cote, esc, fiche, largeEcran, principal, toast } from "./base.js";
+import { ecranAllume } from "./minuteurs.js";
+import { ENC } from "./enc.js";
+
+// ───────────── Navigation ─────────────
+function titre(t) { $("#titre-page").textContent = t; document.title = t === "L'Encyclopédie" ? t : t + " — L'Encyclopédie"; }
+function onglet(nom) { $$(".barre-bas a").forEach((a) => a.classList.toggle("actif", a.dataset.onglet === nom)); }
+$("#btn-retour").onclick = () => (history.length > 1 ? history.back() : (location.hash = "#/"));
+$("#btn-reglages").onclick = () => (location.hash = "#/reglages");
+
+// Transitions entre pages : l'API View Transitions quand le navigateur la connaît.
+function route() {
+  const anim = S.reglages.animations && document.startViewTransition && !matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (anim) document.startViewTransition(() => routeInterne());
+  else routeInterne();
+}
+async function routeInterne() {
+  fermerCote();
+  const cu = $(".cuisine"); if (cu) { cu.remove(); document.body.classList.remove("en-cuisine"); }
+  if (ENC.obsTete) { ENC.obsTete.disconnect(); ENC.obsTete = null; }
+  $(".barre-haut").classList.remove("repliee");
+  const [chemin, qs] = location.hash.replace(/^#\/?/, "").split("?");
+  const [vue, id] = chemin.split("/");
+  $("#btn-retour").style.visibility = vue ? "visible" : "hidden";
+  document.documentElement.classList.toggle("sur-fiche", vue === "fiche");
+  principal.classList.remove("mode-cuisine");
+  ecranAllume(false);
+  try {
+    // Chaque page s'enregistre dans ENC.routes (vues/*.js) : accueil = "".
+    await (ENC.routes[vue || ""] || ENC.routes[""])(id, qs);
+  } catch (e) {
+    console.error(e);
+    (window.__erreurs || []).push("page #/" + (vue || "") + " : " + (e && e.message ? e.message : e));
+    principal.innerHTML = `<div class="vide"><p>Cette page n'est pas disponible.</p><p><a href="#/">Retour à l'accueil</a></p></div>`;
+  }
+  window.scrollTo(0, 0);
+  principal.classList.remove("entre"); void principal.offsetWidth; principal.classList.add("entre");
+}
+window.addEventListener("hashchange", route);
+
+// Liens entre fiches : sur grand écran (Fold déplié), ouverture à côté.
+document.addEventListener("click", (e) => {
+  const a = e.target.closest("a.fl");
+  if (!a || a.classList.contains("dico") || !largeEcran.matches || !a.closest("#principal .fiche")) return;
+  e.preventDefault();
+  ouvrirCote(a.dataset.fiche);
+});
+async function ouvrirCote(id) {
+  let f;
+  try { f = await fiche(id); } catch (e) { toast("Cette fiche n'est pas encore écrite"); return; }
+  cote.hidden = false;
+  $("#ecran").classList.add("deux");
+  cote.innerHTML = `<div class="cote-tete"><span>À côté</span>
+    <a class="btn-texte" href="#/fiche/${id}">Ouvrir en grand</a>
+    <button class="btn-icone" id="fermer-cote" aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>`;
+  const c = document.createElement("div");
+  cote.appendChild(c);
+  ENC.rendreFiche(f, c, { cote: true });
+  $("#fermer-cote").onclick = fermerCote;
+  cote.scrollTop = 0;
+}
+function fermerCote() { cote.hidden = true; cote.innerHTML = ""; $("#ecran").classList.remove("deux"); }
+
+// ───────────── Morceaux d'interface ─────────────
+function carteFiche(f) {
+  return `<a class="carte-fiche" href="#/fiche/${f.id}">
+    <span class="cf-illu">${ILLU.type(f.type)}</span>
+    <span class="cf-type">${TYPES[f.type] || ""}</span>
+    <span class="cf-titre">${esc(f.titre)}</span>
+    ${f.resume ? `<span class="cf-resume">${esc(f.resume)}</span>` : ""}
+    ${f.niveau ? `<span class="badge badge-${f.niveau}">${f.niveau}</span>` : ""}
+  </a>`;
+}
+function saisonActuelle() {
+  const m = new Date().getMonth();
+  return m < 2 || m === 11 ? "hiver" : m < 5 ? "printemps" : m < 8 ? "ete" : "automne";
+}
+
+export { carteFiche, fermerCote, onglet, ouvrirCote, route, routeInterne, saisonActuelle, titre };

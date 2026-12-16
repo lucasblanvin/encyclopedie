@@ -16,13 +16,20 @@ Toujours tout expliquer, étape par étape, en français.
 
 En cas de doute, la charte l'emporte sur ce fichier.
 
-## Architecture (avant la refonte technique)
+## Architecture
 
-- Appli web installable (PWA), sans framework ni étape de compilation (décision maintenue pour la refonte).
+- Appli web installable (PWA), sans framework ni étape de compilation : modules JavaScript natifs.
 - Publiée par GitHub Pages depuis la branche `main`, à la racine.
-- `index.html`, `css/`, `js/md.js` (Markdown), `js/app.js` (l'appli), `js/outils.js`, `js/carnet.js`, `js/illustrations.js`.
+- `index.html` charge `js/md.js` (Markdown) et `js/illustrations.js` (dessins, `window.ILLU`) en scripts
+  classiques, puis `js/main.js` (module de démarrage).
+- `js/noyau/` : `etat.js` (données perso, objet `S` partagé ; `remplacerS` pour une restauration),
+  `libelles.js`, `base.js` (raccourcis, accès aux données), `quantites.js`, `minuteurs.js`, `apparence.js`,
+  `navigation.js` (aiguillage), `maj.js` (mises à jour, nouveautés), `enc.js` (contexte partagé `ENC`).
+- `js/vues/` : une page par module (`sommaire`, `fiche`, `cuisine`, `recherche`, `reglages`, `outils`, `carnet`).
+  Chaque page s'enregistre elle-même : `ENC.routes.<nom> = fonction(id, qs)` (accueil : `ENC.routes[""]`).
+  Une erreur dans une page est attrapée par l'aiguillage et signalée aux tests.
 - Données perso de Lucas (favoris, notes, prix, réglages, carnet, photos) : `localStorage` et IndexedDB du
-  téléphone, **jamais dans le dépôt**.
+  téléphone, **jamais dans le dépôt**. Ne jamais changer la clé `encyclopedie.v1` ni la base `encyclopedie-carnet`.
 
 ## Écrire des fiches (format actuel ; il évoluera avec la refonte, voir la charte)
 
@@ -53,7 +60,8 @@ En cas de doute, la charte l'emporte sur ce fichier.
 ## Tester (obligatoire avant chaque publication)
 
 `python3 outils/tester.py` ouvre l'appli dans **Firefox** (plié 412 px, déplié 884 px, chaque style, clair
-et sombre) et signale erreurs du code, pages cassées, « undefined », « NaN », « [[ ». Options : `--rapide`,
+et sombre) et signale erreurs du code, pages cassées, « undefined », « NaN », « [[ », puis joue un scénario d'utilisation
+(boutons, mode cuisine, minuteurs, réglages, carnet…). Options : `--rapide`,
 `--pages fiche/<id> …`, `--captures` (images dans /tmp/captures, à regarder).
 Firefox n'est pas dans le dépôt : l'installer une fois par session si besoin, depuis conda-forge :
 télécharger micromamba (`conda.anaconda.org/conda-forge/linux-64/micromamba-*.tar.bz2`), puis

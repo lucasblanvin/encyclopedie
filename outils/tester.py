@@ -155,6 +155,73 @@ def tester(pages, styles, modes, ecrans, captures):
     return problemes
 
 
+SCENARIO = [
+    # (description, page à ouvrir ou None, code JavaScript à exécuter dans l'appli)
+    ("ouvrir une recette", "fiche/blanquette-de-veau", ""),
+    ("couverts +1", None, "document.querySelector('[data-pas=\"1\"]').click()"),
+    ("onglet Étapes", None, "document.querySelector('[data-onglet-choix=\"etapes\"]').click()"),
+    ("cocher une étape", None, "document.querySelector('input[data-etape]').click()"),
+    ("lancer un minuteur", None, "document.querySelector('.minut').click()"),
+    ("arrêter le minuteur", None, "document.querySelector('#minuteurs [data-stop]').click()"),
+    ("favori", None, "document.querySelector('[data-act=\"favori\"]').click()"),
+    ("menu ⋯ → courses", None, "document.querySelector('[data-act=\"plus\"]').click(); setTimeout(() => document.querySelector('[data-m=\"courses\"]').click(), 200)"),
+    ("mode cuisine", None, "document.querySelector('[data-act=\"cuisine\"]').click()"),
+    ("étape suivante", None, "document.querySelector('.cuisine [data-c=\"suiv\"]').click()"),
+    ("ingrédients en mode cuisine", None, "document.querySelector('.cuisine [data-c=\"ingredients\"]').click(); setTimeout(() => document.querySelector('dialog').close(), 200)"),
+    ("quitter le mode cuisine", None, "document.querySelector('.cuisine [data-c=\"quitter\"]').click()"),
+    ("fiche technique", None, "document.querySelector('[data-onglet-choix=\"ft\"]').click()"),
+    ("liste de courses", "courses", ""),
+    ("favoris", "favoris", ""),
+    ("réglages : style carnet", "reglages/apparence", "[...document.querySelectorAll('[data-reg=\"style\"]')].find((b) => b.dataset.val.includes('carnet')).click()"),
+    ("réglages : retour au style livre", None, "document.querySelector('[data-reg=\"style\"]').click()"),
+    ("réglages : mode sombre", None, "document.querySelectorAll('[data-reg=\"mode\"]')[2].click()"),
+    ("convertisseur", "convertisseur", ""),
+    ("menus", "menus", ""),
+    ("index", "index", ""),
+    ("saisons", "saisons", ""),
+    ("nouvelle entrée de carnet", "carnet-entree/nouveau?type=essai", ""),
+    ("réglages : mes données", "reglages/donnees", ""),
+    ("réglages : l'appli", "reglages/appli", ""),
+    ("recherche avec filtre", "recherche?q=sauce", "document.querySelectorAll('.filtres button')[1].click()"),
+    ("lien vers le dictionnaire", "dico/ciseler", ""),
+]
+
+
+def scenario():
+    """Clique partout comme Lucas : les boutons doivent marcher sans erreur du code."""
+    srv = serveur()
+    base = f"http://127.0.0.1:{PORT}/"
+    d = navigateur()
+    pb = []
+    try:
+        for nom_ecran in ECRANS:
+            l, h = ECRANS[nom_ecran]
+            d.switch_to.default_content()
+            d.get(f"{base}__cadre?l={l}&h={h}")
+            cadre = d.find_element("id", "app")
+            d.switch_to.frame(cadre)
+            d.execute_script("localStorage.clear(); sessionStorage.setItem('ouvert','1');"
+                             "localStorage.setItem('encyclopedie.v1', JSON.stringify({reglages:{animations:false}}))")
+            for desc, page, js in SCENARIO:
+                if page is not None:
+                    d.execute_script("location.hash = '#/' + arguments[0];", page)
+                    time.sleep(0.8)
+                if js:
+                    try:
+                        d.execute_script(js)
+                    except Exception as e:
+                        pb.append(f"{nom_ecran} · {desc} : impossible ({str(e).splitlines()[0][:120]})")
+                    time.sleep(0.6)
+                for e in d.execute_script("const e = window.__erreurs.slice(); window.__erreurs.length = 0; return e"):
+                    pb.append(f"{nom_ecran} · {desc} : erreur du code : {e}")
+                if "n'est pas disponible" in d.execute_script("return document.body.innerText"):
+                    pb.append(f"{nom_ecran} · {desc} : page « pas disponible »")
+    finally:
+        d.quit()
+        srv.shutdown()
+    return pb
+
+
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("--rapide", action="store_true")
@@ -172,6 +239,9 @@ def main():
     pb = tester(pages, styles, modes, ecrans, x.captures)
     n = len(pages) * len(styles) * len(modes) * len(ecrans)
     print(f"{n} pages testées en {time.time() - t:.0f} s (Firefox)")
+    if x.pages is None:
+        pb += scenario()
+        print(f"Scénario d'utilisation : {len(SCENARIO)} actions, plié et déplié")
     for p in pb:
         print("  PROBLÈME", p)
     print("OK" if not pb else f"{len(pb)} problème(s)")
