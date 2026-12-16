@@ -1,6 +1,14 @@
 {
- "version": "46e9dc86c4",
+ "version": "1913d360c1",
  "nouveautes": [
+  {
+   "date": "2026-12-16",
+   "titre": "Nouveau sommaire : 9 livres et les annexes",
+   "details": [
+    "Nouveaux livres : La pâtisserie et la boulangerie, La cuisine française (provinces), Les cuisines du monde, Histoire et grands chefs",
+    "Toutes les fiches sont rangées à leur nouvelle place ; les chapitres vides se rempliront pendant la reprise"
+   ]
+  },
   {
    "date": "2026-12-16",
    "titre": "Annexes : le dictionnaire",

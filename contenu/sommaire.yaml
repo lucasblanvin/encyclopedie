@@ -1,389 +1,1526 @@
-# Plan de L'Encyclopédie : livres → parties → chapitres → fiches.
+# Plan de L'Encyclopédie : livres → parties → chapitres → fiches (sommaire cible du 16/12/2026, docs/sommaire-cible.md).
 # Chaque chapitre liste les identifiants de ses fiches (le nom du fichier dans contenu/fiches, sans .md).
 # Les parties sont numérotées automatiquement dans l'ordre. « icone » = dessin de la partie (js/illustrations.js).
-# Dans un chapitre, l'appli range automatiquement les recettes par saison.
+# Un chapitre « Groupe — Titre » s'affiche sous l'intertitre « Groupe ». Un id de chapitre ne doit jamais être un id de fiche.
 titre: L'Encyclopédie
 livres:
-  - id: le-metier
-    numero: 1
-    titre: "Le métier"
-    description: "Le cuisinier, l'hygiène, le poste de travail et le métier de chef."
-    parties:
-      - id: mode-emploi
-        icone: mode-emploi
-        titre: "Mode d'emploi"
-        description: "Niveaux, pictogrammes, lecture d'une fiche."
-        chapitres:
-          - {id: lire-le-manuel, titre: "Lire le manuel", fiches: []}
-      - id: le-cuisinier
-        icone: metier
-        titre: "Le cuisinier"
-        description: "Histoire, brigade, vocabulaire, examen."
-        chapitres:
-          - {id: histoire, titre: "Histoire de la cuisine", fiches: [histoire-cuisine-francaise, cuisine-bourgeoise]}
-          - {id: brigade, titre: "La brigade", fiches: [brigade, annonces-service]}
-          - {id: vocabulaire, titre: "Vocabulaire professionnel", fiches: [vocabulaire-professionnel]}
-          - {id: examen-cap, titre: "L'examen du CAP", fiches: [examen-cap-cuisine, preparer-epreuve-pratique]}
-      - id: hygiene-reglementation
-        icone: annexes
-        titre: "Hygiène, sécurité et réglementation"
-        description: "HACCP, allergènes, conservation, sécurité, nutrition."
-        chapitres:
-          - {id: hygiene, titre: "Hygiène et HACCP", fiches: [haccp, dangers-alimentaires, marche-en-avant, hygiene-personnel, nettoyage-desinfection, reception-tracabilite]}
-          - {id: allergenes, titre: "Les 14 allergènes", fiches: [quatorze-allergenes]}
-          - {id: conservation, titre: "Conservation (règles et températures)", fiches: [temperatures-reglementaires, liaisons-froide-chaude, dates-etiquetage, congelation-decongelation, procedes-conservation]}
-          - {id: securite, titre: "Sécurité au travail", fiches: [securite-cuisine]}
-          - {id: reglementation, titre: "Réglementation", fiches: [reglementation-hygiene]}
-          - {id: nutrition, titre: "Nutrition et équilibre alimentaire", fiches: [nutrition-bases]}
-      - id: le-poste
-        icone: techniques
-        titre: "Le poste de travail"
-        description: "Matériel, organisation, sciences appliquées, anti-gaspi."
-        chapitres:
-          - {id: materiel, titre: "Matériel et couteaux", fiches: [affuter-couteaux, materiel-cuisine]}
-          - {id: organisation, titre: "Organisation du poste", fiches: [fiche-technique-economat, organisation-poste]}
-          - {id: sciences, titre: "Sciences appliquées", fiches: [sciences-aliments]}
-          - {id: anti-gaspi, titre: "Anti-gaspi et valorisation", fiches: [anti-gaspillage]}
-      - id: metier-chef
-        icone: metier-chef
-        titre: "Le métier de chef"
-        description: "Coûts, carte, management, concours."
-        chapitres:
-          - {id: gestion, titre: "Coûts, stocks, carte", fiches: [couts-prix-de-vente]}
-          - {id: management, titre: "Management", fiches: []}
-          - {id: concours, titre: "Concours et distinctions", fiches: []}
-
-  - id: les-produits
-    numero: 2
-    titre: "Les produits"
-    description: "Choisir, connaître et conserver chaque produit."
-    parties:
-      - id: vegetaux
-        icone: produits
-        titre: "Les végétaux"
-        description: "Légumes, fruits, champignons, céréales, algues."
-        chapitres:
-          - {id: legumes, titre: "Légumes", fiches: [legumes-racines, legumes-feuilles-tiges, choux, legumes-fruits, alliacees, pomme-de-terre-produit]}
-          - {id: fruits, titre: "Fruits", fiches: [fruits-pepins-agrumes, fruits-rouges-noyau-exotiques, fruits-secs-oleagineux]}
-          - {id: champignons, titre: "Champignons et truffes", fiches: [champignons-produit]}
-          - {id: cereales, titre: "Céréales, légumineuses, féculents", fiches: [farines-cereales, legumineuses]}
-          - {id: algues, titre: "Algues et végétaux marins", fiches: [les-algues]}
-      - id: produits-animaux
-        icone: charcuterie
-        titre: "Les produits animaux"
-        description: "Poissons, crustacés, volailles, viandes, œufs et laitiers."
-        chapitres:
-          - {id: poissons, titre: "Poissons", fiches: [les-poissons]}
-          - {id: crustaces, titre: "Crustacés, coquillages, céphalopodes", fiches: [les-crustaces, les-huitres, moules-saint-jacques-coquillages]}
-          - {id: volailles, titre: "Volailles et foie gras", fiches: [les-volailles]}
-          - {id: boucherie, titre: "Viandes de boucherie", fiches: [viandes-boucherie]}
-          - {id: abats-gibier, titre: "Abats et gibier", fiches: [abats, le-gibier]}
-          - {id: oeufs-laitiers, titre: "Œufs et produits laitiers", fiches: [oeuf, lait-creme, beurre-matieres-grasses]}
-      - id: epices
-        icone: epices
-        titre: "Épices, herbes et aromates"
-        description: "Par origine, puis piments, mélanges, herbes, plantes sauvages."
-        chapitres:
-          - {id: epices-bases, titre: "Les épices de base", fiches: [epices-bases]}
-          - {id: epices-asie-occidentale, titre: "Asie occidentale et Moyen-Orient", fiches: [safran, sumac-fenugrec-nigelle]}
-          - {id: epices-asie, titre: "Asie du Sud et de l'Est", fiches: [poivres, cannelle, cardamome, girofle-muscade, badiane-gingembre-curcuma]}
-          - {id: epices-mediterranee, titre: "Méditerranée et Europe", fiches: [graines-ombelliferes, genievre-moutarde-graines]}
-          - {id: epices-afrique, titre: "Afrique", fiches: [epices-afrique]}
-          - {id: epices-ameriques, titre: "Amériques", fiches: [vanille, piment-jamaique-roucou]}
-          - {id: piments, titre: "Les piments", fiches: [les-piments, piment-espelette, paprikas-pimenton]}
-          - {id: melanges, titre: "Mélanges d'épices", fiches: [melanges-france, melanges-asie, garam-masala-jaffrey, melanges-orient-maghreb]}
-          - {id: herbes, titre: "Herbes fraîches", fiches: [herbes-aromatiques]}
-          - {id: sauvages, titre: "Plantes sauvages et fleurs", fiches: [plantes-sauvages, fleurs-comestibles]}
-      - id: epicerie
-        icone: annexes
-        titre: "L'épicerie"
-        description: "Farines, sucres, conserves, huiles, vinaigres, condiments."
-        chapitres:
-          - {id: epicerie, titre: "Farines, sucres et conserves", fiches: [sucres, produits-semi-elabores]}
-          - {id: huiles-vinaigres, titre: "Huiles, vinaigres et condiments", fiches: [sel-vinaigres-condiments]}
-      - id: fromages
-        icone: fromages
-        titre: "Les fromages"
-        description: "Fabrication, fromages de France et du monde."
-        chapitres:
-          - {id: fromages-bases, titre: "Fabrication, affinage, plateau", fiches: [fromages-bases]}
-          - {id: fromages-france, titre: "Fromages de France", fiches: [comte, beaufort, reblochon, saint-nectaire, ossau-iraty, roquefort, camembert-de-normandie, brie-de-meaux, munster, epoisses, crottin-de-chavignol]}
-          - {id: fromages-monde, titre: "Fromages du monde", fiches: [parmigiano-reggiano, pecorino-romano, gorgonzola, mozzarella-di-bufala, gruyere, manchego, feta, stilton]}
-
-  - id: les-techniques
-    numero: 3
-    titre: "Les techniques"
-    description: "Les gestes, les cuissons, les fonds et les sauces."
-    parties:
-      - id: gestes
-        icone: techniques
-        titre: "Les gestes de base"
-        description: "Taillages, légumes, poissons, viandes."
-        chapitres:
-          - {id: taillages, titre: "Taillages et découpes", fiches: [taillages-legumes, ciseler-hacher-emincer, tourner-legumes]}
-          - {id: gestes-legumes, titre: "Préparation des légumes et des fruits", fiches: [preparer-legumes-fruits]}
-          - {id: gestes-poissons, titre: "Poissons et crustacés (habillage, filets)", fiches: [habiller-poissons, lever-filets, preparer-coquillages, preparer-crustaces, preparer-cephalopodes]}
-          - {id: gestes-viandes, titre: "Viandes et volailles (parage, bridage, désossage)", fiches: [habiller-decouper-volaille, parer-detailler-viandes, ficeler-barder-larder, desosser]}
-      - id: cuissons
-        icone: france
-        titre: "Les cuissons"
-        description: "Modes de cuisson, feu, œufs, féculents, sous vide."
-        chapitres:
-          - {id: cuissons, titre: "Les modes de cuisson", fiches: [modes-de-cuisson, rotir, griller, sauter, poeler, braiser, ragouts, pocher-vapeur, frire, cuissons-legumes, cuire-poissons]}
-          - {id: feu, titre: "Cuisine au feu", fiches: [cuisine-au-feu, praires-feu-cadre, laitue-grillee-pierre]}
-          - {id: cuissons-oeufs, titre: "Cuissons des œufs", fiches: [oeufs-cuissons]}
-          - {id: feculents, titre: "Cuissons du riz, des pâtes et des pommes de terre", fiches: [cuisson-riz, cuisson-pates, pommes-de-terre-cuissons]}
-          - {id: pates-fraiches, titre: "Pâtes fraîches et gnocchis", fiches: [pates-fraiches, tagliatelle-vigano, tagliatelles-gambas-durand, gnocchis-keller]}
-          - {id: sous-vide, titre: "Sous vide et basse température", fiches: [sous-vide-basse-temperature]}
-      - id: sauces
-        icone: france
-        titre: "Fonds et sauces"
-        description: "Fonds, liaisons, sauces mères, émulsionnées, modernes, du monde."
-        chapitres:
-          - {id: fonds, titre: "Fonds, fumets et bouillons", fiches: [fond-blanc-veau, fond-blanc-volaille, fond-brun-veau, fumet-poisson, court-bouillon-nage, bouillon-legumes, glace-demi-glace, jus-de-veau]}
-          - {id: liaisons, titre: "Liaisons", fiches: [roux, liaisons-amidon, liaisons-proteines, monter-au-beurre-reduire]}
-          - {id: sauces-meres, titre: "Sauces mères et dérivées", fiches: [sauce-bechamel, sauce-veloutee, sauces-brunes, sauce-tomate, sauces-poisson]}
-          - {id: sauces-emulsionnees, titre: "Sauces émulsionnées", fiches: [sauce-hollandaise, sauce-bearnaise, beurre-blanc, sauce-mayonnaise]}
-          - {id: sauces-froides-beurres, titre: "Sauces froides et beurres composés", fiches: [vinaigrette-sauces-froides, beurres-composes]}
-          - {id: sauces-modernes, titre: "Sauces modernes", fiches: [sauce-vierge]}
-          - {id: sauces-monde, titre: "Sauces du monde", fiches: [chimichurri-mallmann, romesco-andres, nuoc-cham-nguyen, toum-abood, chermoula-msouli]}
-      - id: farces
-        icone: techniques
-        titre: "Farces et appareils"
-        description: "Farces, appareils, pâtes à frire, panures."
-        chapitres:
-          - {id: farces-appareils, titre: "Farces, appareils, pâtes à frire, panures", fiches: [farces, marinades]}
-
-  - id: les-savoir-faire
-    numero: 4
-    titre: "Les savoir-faire"
-    description: "Pâtisserie, boulangerie, charcuterie, fermentation, cuisine moderne."
-    parties:
-      - id: patisserie
-        icone: patisserie
-        titre: "La pâtisserie"
-        description: "Pâtes, crèmes, biscuits, chocolat, glaces, entremets, desserts."
-        chapitres:
-          - {id: pates, titre: "Pâtes de base", fiches: [pate-brisee, pate-sucree-sablee, pate-feuilletee, pate-a-choux, savarin-baba, pate-crepes-frire]}
-          - {id: cremes, titre: "Crèmes", fiches: [creme-patissiere, creme-anglaise, creme-chantilly, creme-amande-frangipane, creme-au-beurre, appareil-creme-prise]}
-          - {id: biscuits-meringues, titre: "Biscuits et meringues", fiches: [genoise, biscuits, meringues]}
-          - {id: chocolat-sucre, titre: "Chocolat et sucre", fiches: [sirops-caramel, ganache-chocolat, truffes-cacao-rey]}
-          - {id: glaces, titre: "Glaces et sorbets", fiches: [faire-glaces-sorbets, creme-glacee-vanille-gaudin, sorbet-chocolat-herme, sorbet-citron-vert-basilic-herme]}
-          - {id: entremets, titre: "Entremets", fiches: [bavarois-mousses, paris-brest]}
-          - {id: petits-fours, titre: "Petits fours et mignardises", fiches: [eclairs]}
-          - {id: desserts, titre: "Desserts", fiches: [coulis-compotes, tarte-aux-pommes, tarte-citron-meringuee, creme-caramel, iles-flottantes, financier-roquette-gagnaire]}
-      - id: boulangerie
-        icone: patisserie
-        titre: "Boulangerie et viennoiserie"
-        description: "Pains, viennoiseries, brioches."
-        chapitres:
-          - {id: pains, titre: "Boulangerie et pains", fiches: [baguette-kayser, pain-campagne-kayser, tourte-de-meule-kayser, pain-de-seigle-kayser, pain-de-mie-japonais-kayser]}
-          - {id: viennoiserie, titre: "Viennoiseries et brioches", fiches: [pate-brioche, croissant-kayser, pain-au-chocolat-grolet]}
-      - id: charcuterie
-        icone: charcuterie
-        titre: "Charcuterie et garde-manger"
-        description: "Salaisons, terrines, pâtés en croûte, saucisserie, conserves."
-        chapitres:
-          - {id: salaisons, titre: "Salage, séchage, fumage", fiches: [sel-nitrite, magret-seche, fumage, truite-fumee-meder]}
-          - {id: terrines, titre: "Terrines, pâtés, rillettes", fiches: [pate-de-campagne-blanc, pate-grand-mere-verot, rillettes-esprit-nicolas]}
-          - {id: pates-croute, titre: "Pâtés en croûte et pièces de buffet", fiches: [pate-croute-le-guen-geffroy]}
-          - {id: saucisserie, titre: "Saucisses, saucissons, boudins", fiches: [saucisson-sec-etapes, terrine-boudin-kohen]}
-          - {id: conserves, titre: "Conserves et confits", fiches: [confit-canard-martini]}
-      - id: fermentation
-        icone: fermentation
-        titre: "La fermentation"
-        description: "Lactofermentation, koji, boissons fermentées, levains, vinaigres."
-        chapitres:
-          - {id: lactofermentation, titre: "Légumes lactofermentés", fiches: [lactofermenter, kimchi-maangchi, myrtilles-lactofermentees-noma]}
-          - {id: koji, titre: "Koji et dérivés", fiches: [le-koji]}
-          - {id: boissons-fermentees, titre: "Boissons fermentées", fiches: [kombucha-pomme-noma]}
-          - {id: levains-vinaigres, titre: "Levains et vinaigres", fiches: [faire-son-levain, vinaigre-butternut-noma]}
-      - id: moderne
-        icone: moderne
-        titre: "La cuisine moderne"
-        description: "Texturants, dressage, appareils, courants modernes."
-        chapitres:
-          - {id: texturants, titre: "Texturants", fiches: [gelifiants]}
-          - {id: dressage, titre: "Dressage et création", fiches: [petits-pois-le-quellec]}
-          - {id: appareils, titre: "Appareils modernes", fiches: [le-siphon, siphon-chevre-bouttier]}
-          - {id: courants-modernes, titre: "Courants modernes (bistronomie, naturalité)", fiches: [bistronomie-naturalite, salade-asperges-camdeborde]}
-
-  - id: les-cuisines
-    numero: 5
-    titre: "Les cuisines"
-    description: "La France, puis le monde par continent, puis les courants qui traversent tout."
-    parties:
-      - id: france
-        icone: france
-        titre: "La France — cuisine nationale"
-        description: "Les grands styles de la cuisine française."
-        chapitres:
-          - {id: france-garnitures, titre: "Garnitures et appellations classiques", fiches: [garnitures-classiques]}
-          - {id: france-national-traditionnel, titre: "Traditionnel et terroir", fiches: [boeuf-bourguignon]}
-          - {id: france-national-familial, titre: "Familial et populaire", fiches: [hachis-parmentier-etchebest, croque-monsieur-brahimi, parmentier-cochon-miso-bauduret]}
-          - {id: france-national-bourgeoise, titre: "Cuisine bourgeoise", fiches: [blanquette-de-veau, navarin-printanier, fricassee-volaille, saute-veau-marengo, poulet-bonne-femme, pot-au-feu, potage-parmentier]}
-          - {id: france-national-bistrot, titre: "Bistrot et brasserie", fiches: [sole-meuniere, poulet-saute-chasseur, cote-porc-charcutiere, tartare-saint-jacques-davoux]}
-          - {id: france-national-gastronomique, titre: "Gastronomique", fiches: [sole-bonne-femme, poisson-duglere, tartare-langoustines-coutanceau]}
-      - id: france-regions
-        icone: france
-        titre: "La France — les régions"
-        description: "Treize régions, leurs produits et leurs plats."
-        chapitres:
-          - {id: france-lyonnais, titre: "Lyonnais", fiches: [poulet-au-vinaigre]}
-          - {id: france-bourgogne, titre: "Bourgogne", fiches: [oeufs-en-meurette]}
-          - {id: france-alsace-lorraine, titre: "Alsace et Lorraine", fiches: [quiche-lorraine, baeckeoffe-nasti]}
-          - {id: france-nord, titre: "Nord et Picardie", fiches: [carbonnade-watelet]}
-          - {id: france-normandie, titre: "Normandie", fiches: [paleron-cidre-fouchet, saint-jacques-gingembre-perrodin]}
-          - {id: france-bretagne, titre: "Bretagne", fiches: [far-breton-pavoine]}
-          - {id: france-centre-berry, titre: "Centre et Berry", fiches: [tarte-tatin]}
-          - {id: france-sud-ouest, titre: "Sud-Ouest", fiches: [cassoulet-constant]}
-          - {id: france-provence, titre: "Provence et Côte d'Azur", fiches: [bouillabaisse-passedat]}
-          - {id: france-auvergne, titre: "Auvergne et Limousin", fiches: [aligot-attrazic]}
-          - {id: france-savoie, titre: "Savoie et Dauphiné", fiches: [gratin-dauphinois-gras, tartiflette-etchebest, fondue-reblochon-meilleur]}
-          - {id: france-corse, titre: "Corse", fiches: [veau-artichauts-risdonne, chapon-brocciu-andrews]}
-          - {id: france-outre-mer, titre: "Outre-mer", fiches: [rougail-rangama, carre-agneau-fabignon]}
-      - id: europe
-        icone: monde
-        titre: "L'Europe"
-        description: "Pays par pays."
-        chapitres:
-          - {id: europe-italie, titre: "Italie", fiches: [italie, spaghetti-carbonara, spaghetti-amatriciana, ragu-bolognese, pesto-genovese, pizza-margherita, risotto-champignons, costoletta-milanese, tiramisu]}
-          - {id: europe-espagne, titre: "Espagne", fiches: [espagne, paella-valenciana, gazpacho-andaluz, salmorejo-cordobes, tortilla-de-patatas, gambas-al-ajillo, pulpo-a-feira, crema-catalana]}
-          - {id: europe-portugal, titre: "Portugal", fiches: [pasteis-nata-van-der-kroft]}
-          - {id: europe-belgique, titre: "Belgique", fiches: [blanquette-lotte-devreker]}
-      - id: asie
-        icone: monde
-        titre: "L'Asie"
-        description: "Pays par pays."
-        chapitres:
-          - {id: asie-japon, titre: "Japon", fiches: [japon, ichiban-dashi, miso-shiru, onigiri, dashimaki-tamago, buri-teriyaki, tonkatsu]}
-          - {id: asie-chine, titre: "Chine", fiches: [chine, mapo-tofu, poulet-gong-bao, porc-braise-rouge, bar-vapeur-gingembre, riz-saute-yangzhou]}
-          - {id: asie-thailande, titre: "Thaïlande", fiches: [thailande, pad-thai, som-tam, poulet-curry-rouge-basilic]}
-          - {id: asie-inde, titre: "Inde", fiches: [inde, masoor-dal, pois-chiches-nord, poulet-au-beurre, curry-poisson-kerala]}
-      - id: afrique-moyen-orient
-        icone: monde
-        titre: "Afrique et Moyen-Orient"
-        description: "Pays par pays."
-        chapitres:
-          - {id: afrique-maroc, titre: "Maroc", fiches: [maroc, poulet-olives-citrons-confits, couscous-medfoun, citrons-confits]}
-          - {id: moyen-orient-liban, titre: "Liban", fiches: [liban, taboule-libanais, fattouche, moghrabie]}
-      - id: ameriques
-        icone: monde
-        titre: "Les Amériques"
-        description: "Pays par pays."
-        chapitres:
-          - {id: ameriques-mexique, titre: "Mexique", fiches: [mexique, guacamole, salsa-verde-cruda, cochinita-pibil, pozole-rojo]}
-          - {id: ameriques-bresil, titre: "Brésil", fiches: [bresil, dadinho-tapioca-oliveira, moqueca-camarao-paim, baiao-de-dois-oliveira]}
-      - id: courants
-        icone: styles
-        titre: "Courants transversaux"
-        description: "Ce qui traverse toutes les cuisines du monde."
-        chapitres:
-          - {id: vegetal, titre: "Cuisine végétale", fiches: [cuisine-vegetale, saint-jacques-eryngii-vallee, roti-legumes-algues-lhorphelin, carotte-dog-berger]}
-          - {id: fusion, titre: "Cuisine fusion", fiches: [cuisine-fusion, black-cod-miso-nobu, galbi-jjim-pierre-sang]}
-          - {id: street-food, titre: "Street food", fiches: [street-food, falafel-ottolenghi, panisses-antoni]}
-          - {id: traiteur, titre: "Traiteur et buffets", fiches: [traiteur-buffets, gougeres-keller]}
-          - {id: sante, titre: "Santé et diététique", fiches: [cuisine-sante, regimes-particuliers, oeuf-mollet-habit-vert-guerard]}
-
-  - id: les-chefs
-    numero: 6
-    titre: "Les chefs"
-    description: "Les grands chefs et les grands pâtissiers."
-    parties:
-      - id: chefs-francais
-        icone: chefs
-        titre: "Les chefs français"
-        description: "Des fondateurs aux contemporains."
-        chapitres:
-          - {id: chefs-fondateurs, titre: "Les fondateurs", fiches: [auguste-escoffier]}
-          - {id: chefs-nouvelle-cuisine, titre: "La nouvelle cuisine", fiches: [nouvelle-cuisine, paul-bocuse, soupe-vge-bocuse, freres-troisgros, saumon-oseille-troisgros, michel-guerard, alain-chapel]}
-          - {id: chefs-contemporains, titre: "Les contemporains", fiches: [joel-robuchon, puree-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic]}
-      - id: chefs-monde
-        icone: chefs
-        titre: "Les chefs du monde"
-        description: "Les grandes signatures hors de France."
-        chapitres:
-          - {id: chefs-monde, titre: "Grands chefs du monde", fiches: [ferran-adria, rene-redzepi, massimo-bottura, thomas-keller, jiro-ono]}
-      - id: patissiers
-        icone: patisserie
-        titre: "Les grands pâtissiers"
-        description: "Les maîtres de la pâtisserie."
-        chapitres:
-          - {id: patissiers, titre: "Grands pâtissiers", fiches: [antonin-careme, gaston-lenotre, pierre-herme, philippe-conticini, paris-brest-conticini, cedric-grolet]}
-
-  - id: la-cave
-    numero: 7
-    titre: "La cave et les boissons"
-    description: "Vins, accords, bières, spiritueux, cocktails, boissons chaudes et sans alcool."
-    parties:
-      - id: vins
-        icone: boissons
-        titre: "Les vins"
-        description: "Dégustation, vinification, France, monde, cépages."
-        chapitres:
-          - {id: vins-degustation, titre: "Dégustation et vinification", fiches: [degustation-du-vin, vinification, service-du-vin]}
-          - {id: vins-france, titre: "Vins de France", fiches: [vins-bordeaux, vins-bourgogne, vins-champagne, vins-loire, vins-alsace, vins-rhone, vins-beaujolais, vins-languedoc-roussillon, vins-provence-corse, vins-sud-ouest, vins-jura-savoie]}
-          - {id: vins-monde, titre: "Vins du monde", fiches: [vins-italie, vins-espagne, vins-portugal, vins-allemagne, vins-nouveau-monde]}
-          - {id: cepages, titre: "Cépages", fiches: [cepages-rouges, cepages-blancs]}
-      - id: accords
-        icone: boissons
-        titre: "Les accords"
-        description: "Marier un plat et une boisson."
-        chapitres:
-          - {id: accords, titre: "Accords mets et vins", fiches: [accords-mets-vins, accords-guide-rapide]}
-          - {id: accords-autres, titre: "Accords avec bières, thés et sans alcool", fiches: [accords-bieres-thes-sans-alcool]}
-      - id: bieres-cidres
-        icone: boissons
-        titre: "Bières et cidres"
-        description: "Styles, fabrication, service."
-        chapitres:
-          - {id: bieres, titre: "Bières", fiches: [les-bieres]}
-          - {id: cidres, titre: "Cidres et poirés", fiches: [cidres-poires]}
-      - id: spiritueux
-        icone: boissons
-        titre: "Spiritueux et liqueurs"
-        description: "Eaux-de-vie, grands spiritueux, liqueurs, cuisine aux alcools."
-        chapitres:
-          - {id: eaux-de-vie, titre: "Eaux-de-vie, cognacs, armagnacs", fiches: [cognac-armagnac, calvados-eaux-de-vie-fruits]}
-          - {id: spiritueux-monde, titre: "Whiskys, rhums, gins, vodkas", fiches: [les-whiskys, rhums-gins-vodkas]}
-          - {id: liqueurs, titre: "Liqueurs et apéritifs", fiches: [liqueurs-aperitifs]}
-          - {id: cuisine-alcools, titre: "Cuisiner avec les alcools", fiches: [cuisiner-avec-les-alcools]}
-      - id: cocktails
-        icone: boissons
-        titre: "Les cocktails"
-        description: "Les classiques et les techniques du bar."
-        chapitres:
-          - {id: cocktails-classiques, titre: "Cocktails classiques", fiches: [cocktail-negroni, cocktail-dry-martini, cocktail-old-fashioned, cocktail-daiquiri, cocktail-margarita, cocktail-mojito]}
-          - {id: cocktails-techniques, titre: "Techniques du bar", fiches: [techniques-du-bar]}
-      - id: boissons-chaudes
-        icone: boissons
-        titre: "Boissons chaudes"
-        description: "Café, thé, chocolat, infusions."
-        chapitres:
-          - {id: cafe, titre: "Café", fiches: [le-cafe]}
-          - {id: the, titre: "Thé", fiches: [le-the]}
-          - {id: chocolat-boisson, titre: "Chocolat chaud", fiches: [chocolat-chaud]}
-          - {id: infusions, titre: "Infusions et tisanes", fiches: [infusions-tisanes]}
-      - id: sans-alcool
-        icone: boissons
-        titre: "Sans alcool"
-        description: "Jus, sirops, limonades, cocktails sans alcool, eaux."
-        chapitres:
-          - {id: jus-sirops, titre: "Jus, sirops et limonades", fiches: [jus-sirops-limonades, limonade-mcmahon]}
-          - {id: mocktails, titre: "Cocktails sans alcool", fiches: [cocktails-sans-alcool, shirley-temple, virgin-mary]}
-          - {id: eaux, titre: "Eaux", fiches: [les-eaux]}
-
+- id: le-metier
+  titre: Le métier
+  description: Le cuisinier, l'hygiène, la sécurité, le poste de travail, la gestion. Rédigé en dernier.
+  parties:
+  - id: mode-emploi
+    titre: Mode d'emploi
+    icone: mode-emploi
+    description: Comment lire et utiliser le manuel.
+    chapitres:
+    - id: lire-le-manuel
+      titre: Lire le manuel
+      fiches: []
+  - id: le-cuisinier
+    titre: Le cuisinier
+    icone: metier
+    description: Le métier, les métiers voisins, la brigade, le vocabulaire, l'examen.
+    chapitres:
+    - id: metier-cuisinier
+      titre: Le métier de cuisinier
+      fiches: []
+    - id: metiers-voisins
+      titre: Les métiers voisins
+      fiches: []
+    - id: la-brigade
+      titre: La brigade
+      fiches: [brigade, annonces-service]
+    - id: vocabulaire
+      titre: Vocabulaire professionnel
+      fiches: [vocabulaire-professionnel]
+    - id: examen-cap
+      titre: L'examen du CAP
+      fiches: [examen-cap-cuisine, preparer-epreuve-pratique]
+  - id: hygiene-reglementation
+    titre: Hygiène et réglementation
+    icone: annexes
+    description: Dangers, HACCP, températures, traçabilité, allergènes, réglementation.
+    chapitres:
+    - id: dangers-haccp
+      titre: Dangers et HACCP
+      fiches: [haccp, dangers-alimentaires]
+    - id: locaux-nettoyage
+      titre: Locaux, marche en avant, nettoyage
+      fiches: [marche-en-avant, nettoyage-desinfection]
+    - id: hygiene-du-personnel
+      titre: Hygiène du personnel
+      fiches: [hygiene-personnel]
+    - id: temperatures-conservation
+      titre: Températures, conservation, liaisons
+      fiches: [temperatures-reglementaires, liaisons-froide-chaude, congelation-decongelation, procedes-conservation]
+    - id: reception-etiquetage
+      titre: Réception, traçabilité, étiquetage
+      fiches: [reception-tracabilite, dates-etiquetage]
+    - id: allergenes-reglementation
+      titre: Les allergènes (réglementation)
+      fiches: [quatorze-allergenes]
+    - id: reglementation
+      titre: Réglementation et contrôles
+      fiches: [reglementation-hygiene]
+  - id: sante-securite
+    titre: Santé et sécurité au travail
+    icone: metier
+    description: Coupures, brûlures, chutes, gestes et postures, produits dangereux.
+    chapitres:
+    - id: risques-cuisine
+      titre: Risques en cuisine
+      fiches: [securite-cuisine]
+    - id: gestes-postures
+      titre: Gestes et postures
+      fiches: []
+    - id: produits-dangereux
+      titre: Produits et appareils dangereux
+      fiches: []
+  - id: poste-de-travail
+    titre: Le poste de travail
+    icone: techniques
+    description: Matériel, organisation, sciences appliquées.
+    chapitres:
+    - id: materiel
+      titre: Le matériel
+      fiches: [materiel-cuisine, affuter-couteaux]
+    - id: organisation
+      titre: Organisation et mise en place
+      fiches: [organisation-poste, fiche-technique-economat]
+    - id: sciences
+      titre: Sciences appliquées
+      fiches: [sciences-aliments]
+  - id: gestion-management
+    titre: Gestion et management
+    icone: metier-chef
+    description: Coûts, carte, brigade, restaurant.
+    chapitres:
+    - id: couts-stocks
+      titre: Coûts, prix de vente, stocks
+      fiches: [couts-prix-de-vente]
+    - id: carte-menu
+      titre: La carte et le menu
+      fiches: []
+    - id: diriger-brigade
+      titre: Diriger une brigade
+      fiches: []
+    - id: ouvrir-restaurant
+      titre: Ouvrir et faire vivre un restaurant
+      fiches: []
+  numero: 1
+- id: les-produits
+  titre: Les produits
+  description: Choisir, connaître, conserver et préparer chaque produit.
+  parties:
+  - id: legumes
+    titre: Les légumes
+    icone: produits
+    description: Familles, puis chaque légume.
+    chapitres:
+    - id: familles-legumes
+      titre: Les familles de légumes
+      fiches: []
+    - id: racines-tubercules
+      titre: Racines et tubercules
+      fiches: [legumes-racines]
+    - id: la-pomme-de-terre
+      titre: La pomme de terre
+      fiches: [pomme-de-terre-produit]
+    - id: bulbes-alliacees
+      titre: Bulbes et alliacées
+      fiches: [alliacees]
+    - id: feuilles-tiges
+      titre: Feuilles, tiges et salades
+      fiches: [legumes-feuilles-tiges]
+    - id: les-choux
+      titre: Choux
+      fiches: [choux]
+    - id: legumes-fruits-ch
+      titre: Légumes-fruits
+      fiches: [legumes-fruits]
+    - id: courges
+      titre: Courges
+      fiches: []
+    - id: legumineuses-fraiches
+      titre: Légumineuses fraîches
+      fiches: []
+    - id: algues
+      titre: Algues et végétaux marins
+      fiches: [les-algues]
+  - id: fruits
+    titre: Les fruits
+    icone: produits
+    description: Familles, puis chaque fruit.
+    chapitres:
+    - id: agrumes
+      titre: Agrumes
+      fiches: []
+    - id: fruits-pepins
+      titre: Fruits à pépins
+      fiches: [fruits-pepins-agrumes]
+    - id: fruits-noyau
+      titre: Fruits à noyau
+      fiches: []
+    - id: fruits-rouges
+      titre: Fruits rouges
+      fiches: [fruits-rouges-noyau-exotiques]
+    - id: fruits-exotiques
+      titre: Fruits exotiques
+      fiches: []
+    - id: fruits-secs
+      titre: Fruits secs et oléagineux
+      fiches: [fruits-secs-oleagineux]
+  - id: champignons-cueillette
+    titre: Champignons, truffes et cueillette
+    icone: produits
+    description: Champignons cultivés et sauvages, truffes, plantes sauvages, avec la sécurité de la cueillette.
+    chapitres:
+    - id: champignons-cultives
+      titre: Champignons cultivés
+      fiches: [champignons-produit]
+    - id: champignons-sauvages
+      titre: Champignons sauvages
+      fiches: []
+    - id: truffes
+      titre: Truffes
+      fiches: []
+    - id: plantes-sauvages-fleurs
+      titre: Plantes sauvages et fleurs comestibles
+      fiches: [plantes-sauvages, fleurs-comestibles]
+  - id: cereales-feculents
+    titre: Céréales, féculents et légumineuses
+    icone: produits
+    description: Céréales et farines, riz, pâtes sèches, semoules, légumineuses.
+    chapitres:
+    - id: cereales-farines
+      titre: Céréales et farines
+      fiches: [farines-cereales]
+    - id: riz
+      titre: Riz
+      fiches: []
+    - id: pates-seches
+      titre: Pâtes sèches
+      fiches: []
+    - id: semoules
+      titre: Semoules et graines
+      fiches: []
+    - id: legumineuses-seches
+      titre: Légumineuses sèches
+      fiches: [legumineuses]
+  - id: poissons
+    titre: Les poissons
+    icone: produits
+    description: Une fiche par espèce, avec la pêche responsable.
+    chapitres:
+    - id: poissons-ronds
+      titre: Poissons de mer ronds
+      fiches: [les-poissons]
+    - id: poissons-plats
+      titre: Poissons plats
+      fiches: []
+    - id: poissons-gras
+      titre: Poissons gras (bleus)
+      fiches: []
+    - id: eau-douce
+      titre: Poissons d'eau douce et migrateurs
+      fiches: []
+    - id: poissons-transformes
+      titre: Poissons salés, séchés, fumés
+      fiches: []
+    - id: oeufs-de-poisson
+      titre: Œufs de poisson
+      fiches: []
+  - id: fruits-de-mer
+    titre: Crustacés, coquillages et céphalopodes
+    icone: produits
+    description: Une fiche par espèce.
+    chapitres:
+    - id: crustaces
+      titre: Crustacés
+      fiches: [les-crustaces]
+    - id: coquillages
+      titre: Coquillages
+      fiches: [les-huitres, moules-saint-jacques-coquillages]
+    - id: gasteropodes
+      titre: Gastéropodes
+      fiches: []
+    - id: cephalopodes
+      titre: Céphalopodes
+      fiches: []
+  - id: viandes
+    titre: Les viandes de boucherie
+    icone: charcuterie
+    description: Races et labels, puis chaque animal et chaque morceau.
+    chapitres:
+    - id: races-labels
+      titre: Races, labels et maturation
+      fiches: []
+    - id: boeuf
+      titre: Bœuf
+      fiches: [viandes-boucherie]
+    - id: veau
+      titre: Veau
+      fiches: []
+    - id: agneau
+      titre: Agneau et mouton
+      fiches: []
+    - id: porc
+      titre: Porc
+      fiches: []
+    - id: abats-produits
+      titre: Abats
+      fiches: [abats]
+  - id: volailles-gibier
+    titre: Volailles et gibier
+    icone: charcuterie
+    description: Une fiche par espèce.
+    chapitres:
+    - id: volailles
+      titre: Volailles
+      fiches: [les-volailles]
+    - id: foie-gras
+      titre: Foie gras
+      fiches: []
+    - id: gibier-plume
+      titre: Gibier à plume
+      fiches: [le-gibier]
+    - id: gibier-poil
+      titre: Gibier à poil
+      fiches: []
+  - id: oeufs-laitiers
+    titre: Œufs et produits laitiers
+    icone: produits
+    description: Œufs de toutes espèces, laits, crèmes, beurres, laits fermentés.
+    chapitres:
+    - id: les-oeufs
+      titre: Les œufs
+      fiches: [oeuf]
+    - id: laits-cremes
+      titre: Laits et crèmes
+      fiches: [lait-creme]
+    - id: beurres
+      titre: Beurres
+      fiches: [beurre-matieres-grasses]
+    - id: laits-fermentes
+      titre: Laits fermentés et yaourts
+      fiches: []
+  - id: fromages
+    titre: Les fromages
+    icone: fromages
+    description: Tous les fromages sous signe de qualité et les grands fromages du monde.
+    chapitres:
+    - id: fabrication-fromages
+      titre: Fabrication, affinage, service
+      fiches: [fromages-bases]
+    - id: fr-croute-fleurie
+      titre: Fromages de France — Pâtes molles à croûte fleurie
+      fiches: [camembert-de-normandie, brie-de-meaux]
+    - id: fr-croute-lavee
+      titre: Fromages de France — Pâtes molles à croûte lavée
+      fiches: [munster, epoisses]
+    - id: fr-ppnc
+      titre: Fromages de France — Pâtes pressées non cuites
+      fiches: [reblochon, saint-nectaire, ossau-iraty]
+    - id: fr-ppc
+      titre: Fromages de France — Pâtes pressées cuites
+      fiches: [comte, beaufort]
+    - id: fr-persillees
+      titre: Fromages de France — Pâtes persillées
+      fiches: [roquefort]
+    - id: fr-chevres
+      titre: Fromages de France — Fromages de chèvre
+      fiches: [crottin-de-chavignol]
+    - id: fr-frais
+      titre: Fromages de France — Frais, fondus et de lactosérum
+      fiches: []
+    - id: mo-italie
+      titre: Fromages du monde — Italie
+      fiches: [parmigiano-reggiano, pecorino-romano, gorgonzola, mozzarella-di-bufala]
+    - id: mo-espagne-portugal
+      titre: Fromages du monde — Espagne et Portugal
+      fiches: [manchego]
+    - id: mo-suisse
+      titre: Fromages du monde — Suisse
+      fiches: [gruyere]
+    - id: mo-iles-britanniques
+      titre: Fromages du monde — Îles Britanniques
+      fiches: [stilton]
+    - id: mo-pays-bas-belgique
+      titre: Fromages du monde — Pays-Bas et Belgique
+      fiches: []
+    - id: mo-grece-balkans
+      titre: Fromages du monde — Grèce et Balkans
+      fiches: [feta]
+    - id: mo-autres
+      titre: Fromages du monde — Autres pays
+      fiches: []
+  - id: herbes-epices
+    titre: Herbes, épices et aromates
+    icone: epices
+    description: Une fiche par herbe, épice et mélange.
+    chapitres:
+    - id: herbes-fraiches
+      titre: Herbes fraîches
+      fiches: [herbes-aromatiques]
+    - id: epices-principes
+      titre: 'Les épices : principes'
+      fiches: [epices-bases]
+    - id: epices-asie-occidentale
+      titre: Épices d'Asie occidentale et du Moyen-Orient
+      fiches: [safran, sumac-fenugrec-nigelle]
+    - id: epices-asie
+      titre: Épices d'Asie du Sud et de l'Est
+      fiches: [poivres, cannelle, cardamome, girofle-muscade, badiane-gingembre-curcuma]
+    - id: epices-mediterranee
+      titre: Épices de Méditerranée et d'Europe
+      fiches: [graines-ombelliferes, genievre-moutarde-graines]
+    - id: epices-d-afrique
+      titre: Épices d'Afrique
+      fiches: [epices-afrique]
+    - id: epices-ameriques
+      titre: Épices des Amériques
+      fiches: [vanille, piment-jamaique-roucou]
+    - id: piments
+      titre: Les piments
+      fiches: [les-piments, piment-espelette, paprikas-pimenton]
+    - id: melanges
+      titre: Mélanges d'épices
+      fiches: [melanges-france, melanges-asie, garam-masala-jaffrey, melanges-orient-maghreb]
+  - id: epicerie
+    titre: L'épicerie
+    icone: produits
+    description: Sels, sucres, huiles, vinaigres, condiments, cacao, conserves.
+    chapitres:
+    - id: sels
+      titre: Sels
+      fiches: [sel-vinaigres-condiments]
+    - id: sucres-ch
+      titre: Sucres et produits sucrants
+      fiches: [sucres]
+    - id: huiles
+      titre: Huiles et matières grasses végétales
+      fiches: []
+    - id: vinaigres
+      titre: Vinaigres
+      fiches: []
+    - id: moutardes-condiments
+      titre: Moutardes et condiments
+      fiches: []
+    - id: cacao-chocolat
+      titre: Cacao et chocolat
+      fiches: []
+    - id: conserves-epicerie
+      titre: Conserves et produits d'épicerie
+      fiches: [produits-semi-elabores]
+  numero: 2
+- id: les-techniques
+  titre: Les techniques
+  description: Les gestes, les cuissons, les fonds, les sauces et les préparations de base salées.
+  parties:
+  - id: gestes-base
+    titre: Les gestes de base
+    icone: techniques
+    description: Taillages, ciseler, préparer, tourner.
+    chapitres:
+    - id: taillages
+      titre: Taillages et découpes
+      fiches: [taillages-legumes]
+    - id: ciseler
+      titre: Ciseler, hacher, émincer
+      fiches: [ciseler-hacher-emincer]
+    - id: preparer-legumes
+      titre: Préparer les légumes et les fruits
+      fiches: [preparer-legumes-fruits]
+    - id: tourner
+      titre: Tourner
+      fiches: [tourner-legumes]
+  - id: gestes-poissons
+    titre: Poissons et fruits de mer
+    icone: techniques
+    description: Habiller, lever, ouvrir, décortiquer.
+    chapitres:
+    - id: habiller-vider
+      titre: Habiller et vider
+      fiches: [habiller-poissons]
+    - id: lever-detailler
+      titre: Lever et détailler
+      fiches: [lever-filets]
+    - id: t-coquillages
+      titre: Coquillages
+      fiches: [preparer-coquillages]
+    - id: t-crustaces
+      titre: Crustacés
+      fiches: [preparer-crustaces]
+    - id: t-cephalopodes
+      titre: Céphalopodes
+      fiches: [preparer-cephalopodes]
+  - id: gestes-viandes
+    titre: Viandes, volailles et gibier
+    icone: techniques
+    description: Parer, ficeler, brider, découper, désosser.
+    chapitres:
+    - id: parer
+      titre: Parer, dénerver, détailler
+      fiches: [parer-detailler-viandes]
+    - id: ficeler
+      titre: Ficeler, barder, larder
+      fiches: [ficeler-barder-larder]
+    - id: brider-decouper
+      titre: Brider et découper une volaille
+      fiches: [habiller-decouper-volaille]
+    - id: t-desosser
+      titre: Désosser
+      fiches: [desosser]
+    - id: preparer-abats
+      titre: Préparer les abats
+      fiches: []
+  - id: cuissons
+    titre: Les cuissons
+    icone: techniques
+    description: Principes, puis chaque mode de cuisson.
+    chapitres:
+    - id: principes-cuisson
+      titre: Principes
+      fiches: [modes-de-cuisson]
+    - id: eau-vapeur
+      titre: À l'eau et à la vapeur
+      fiches: [pocher-vapeur, cuire-poissons]
+    - id: sauter-poeler
+      titre: Sauter et poêler
+      fiches: [sauter, poeler]
+    - id: rotir-griller
+      titre: Rôtir et griller
+      fiches: [rotir, griller]
+    - id: braiser-ragouts
+      titre: Braiser et ragoûts
+      fiches: [braiser, ragouts]
+    - id: t-frire
+      titre: Frire
+      fiches: [frire]
+    - id: feu
+      titre: Cuisine au feu
+      fiches: [cuisine-au-feu, praires-feu-cadre, laitue-grillee-pierre]
+    - id: sous-vide
+      titre: Sous vide et basse température
+      fiches: [sous-vide-basse-temperature]
+    - id: cuissons-oeufs
+      titre: Cuissons des œufs
+      fiches: [oeufs-cuissons]
+    - id: t-cuissons-legumes
+      titre: Cuissons des légumes
+      fiches: [cuissons-legumes]
+    - id: feculents
+      titre: Riz, pâtes, céréales et pommes de terre
+      fiches: [cuisson-riz, cuisson-pates, pommes-de-terre-cuissons]
+  - id: fonds-sauces
+    titre: Fonds, sauces et potages
+    icone: techniques
+    description: Fonds, liaisons, sauces mères et dérivées, potages.
+    chapitres:
+    - id: fonds
+      titre: Fonds, fumets, bouillons
+      fiches: [fond-blanc-veau, fond-blanc-volaille, fond-brun-veau, fumet-poisson, court-bouillon-nage, bouillon-legumes]
+    - id: glaces-jus
+      titre: Glaces, jus et réductions
+      fiches: [glace-demi-glace, jus-de-veau]
+    - id: liaisons
+      titre: Liaisons
+      fiches: [roux, liaisons-amidon, liaisons-proteines, monter-au-beurre-reduire]
+    - id: sauces-meres
+      titre: Sauces mères et dérivées
+      fiches: [sauce-bechamel, sauce-veloutee, sauces-brunes, sauce-tomate, sauces-poisson]
+    - id: sauces-emulsionnees
+      titre: Sauces émulsionnées
+      fiches: [sauce-hollandaise, sauce-bearnaise, beurre-blanc, sauce-mayonnaise]
+    - id: t-beurres-composes
+      titre: Beurres composés
+      fiches: [beurres-composes]
+    - id: sauces-froides
+      titre: Sauces froides et vinaigrettes
+      fiches: [vinaigrette-sauces-froides]
+    - id: sauces-modernes
+      titre: Sauces modernes
+      fiches: [sauce-vierge]
+    - id: sauces-monde
+      titre: Sauces du monde
+      fiches: [chimichurri-mallmann, romesco-andres, nuoc-cham-nguyen, toum-abood, chermoula-msouli]
+    - id: potages
+      titre: Les potages
+      fiches: []
+  - id: farces-appareils
+    titre: Farces, appareils et pâtes salées
+    icone: techniques
+    description: Farces, appareils, marinades, panures, pâtes fraîches.
+    chapitres:
+    - id: t-farces
+      titre: Farces
+      fiches: [farces]
+    - id: appareils-marinades
+      titre: Appareils et marinades
+      fiches: [appareil-creme-prise, marinades]
+    - id: pates-frire-panures
+      titre: Pâtes à frire et panures
+      fiches: []
+    - id: pates-fraiches-ch
+      titre: Pâtes fraîches, gnocchis, quenelles
+      fiches: [pates-fraiches, tagliatelle-vigano, tagliatelles-gambas-durand, gnocchis-keller]
+    - id: pates-salees
+      titre: Pâtes salées (à pâté, à foncer, levées)
+      fiches: []
+  numero: 3
+- id: la-patisserie
+  titre: La pâtisserie et la boulangerie
+  description: Les bases, le chocolat, le sucre, les glaces, les entremets, les desserts, le pain et la viennoiserie.
+  parties:
+  - id: patisserie-bases
+    titre: Les bases
+    icone: patisserie
+    description: Pâtes, biscuits, crèmes, meringues, sucre cuit, glaçages.
+    chapitres:
+    - id: p-pates
+      titre: Pâtes
+      fiches: [pate-brisee, pate-sucree-sablee, pate-feuilletee, pate-a-choux, savarin-baba, pate-crepes-frire]
+    - id: p-biscuits
+      titre: Biscuits
+      fiches: [genoise, biscuits]
+    - id: p-cremes
+      titre: Crèmes
+      fiches: [creme-patissiere, creme-anglaise, creme-chantilly, creme-amande-frangipane, creme-au-beurre]
+    - id: p-meringues
+      titre: Meringues
+      fiches: [meringues]
+    - id: sucre-cuit
+      titre: Sucre cuit et caramel
+      fiches: [sirops-caramel]
+    - id: glacages
+      titre: Appareils, glaçages et nappages
+      fiches: []
+  - id: chocolat
+    titre: Le chocolat
+    icone: patisserie
+    description: Tempérage, ganaches, bonbons, décors, pièces.
+    chapitres:
+    - id: temperage
+      titre: Le travail du chocolat
+      fiches: [ganache-chocolat]
+    - id: ganaches
+      titre: Ganaches
+      fiches: []
+    - id: bonbons
+      titre: Bonbons et confiserie de chocolat
+      fiches: [truffes-cacao-rey]
+    - id: decors-chocolat
+      titre: Décors
+      fiches: []
+    - id: pieces-chocolat
+      titre: Pièces artistiques
+      fiches: []
+  - id: confiserie
+    titre: Sucre et confiserie
+    icone: patisserie
+    description: Caramels, nougats, pâtes de fruits, sucre artistique.
+    chapitres:
+    - id: confiseries
+      titre: Confiserie
+      fiches: []
+    - id: sucre-artistique
+      titre: Sucre artistique
+      fiches: []
+  - id: glaces
+    titre: Glaces et desserts glacés
+    icone: patisserie
+    description: Équilibrer, turbiner, servir.
+    chapitres:
+    - id: equilibrer-glace
+      titre: Équilibrer une glace
+      fiches: [faire-glaces-sorbets]
+    - id: cremes-glacees
+      titre: Crèmes glacées
+      fiches: [creme-glacee-vanille-gaudin]
+    - id: sorbets
+      titre: Sorbets
+      fiches: [sorbet-chocolat-herme, sorbet-citron-vert-basilic-herme]
+    - id: desserts-glaces
+      titre: Desserts glacés
+      fiches: []
+  - id: entremets
+    titre: Entremets
+    icone: patisserie
+    description: Techniques de montage, entremets classiques et de pâtissiers.
+    chapitres:
+    - id: montage
+      titre: Techniques de montage et de finition
+      fiches: []
+    - id: entremets-classiques
+      titre: Entremets classiques
+      fiches: [bavarois-mousses]
+    - id: entremets-patissiers
+      titre: Entremets de pâtissiers
+      fiches: []
+  - id: tartes-gateaux
+    titre: Tartes, choux et gâteaux
+    icone: patisserie
+    description: Tartes, choux, gâteaux de voyage, petits fours.
+    chapitres:
+    - id: tartes
+      titre: Tartes
+      fiches: [tarte-aux-pommes, tarte-citron-meringuee]
+    - id: choux-eclairs
+      titre: Choux et éclairs
+      fiches: [eclairs, paris-brest, paris-brest-conticini]
+    - id: gateaux-voyage
+      titre: Gâteaux de voyage
+      fiches: [financier-roquette-gagnaire]
+    - id: petits-fours
+      titre: Petits fours et mignardises
+      fiches: []
+    - id: gateaux-menage
+      titre: Gâteaux de ménage
+      fiches: []
+  - id: desserts
+    titre: Desserts
+    icone: patisserie
+    description: Desserts de cuisine et desserts à l'assiette.
+    chapitres:
+    - id: desserts-cuisine
+      titre: Desserts de cuisine
+      fiches: [coulis-compotes, creme-caramel, iles-flottantes]
+    - id: desserts-assiette
+      titre: Desserts à l'assiette
+      fiches: []
+  - id: boulangerie
+    titre: Boulangerie
+    icone: patisserie
+    description: Comprendre le pain et le cuire au four de maison.
+    chapitres:
+    - id: comprendre-pain
+      titre: Comprendre le pain
+      fiches: [faire-son-levain]
+    - id: pains-francais
+      titre: Pains français
+      fiches: [baguette-kayser, pain-campagne-kayser, tourte-de-meule-kayser, pain-de-seigle-kayser]
+    - id: pains-speciaux
+      titre: Pains spéciaux
+      fiches: []
+    - id: pains-monde
+      titre: Pains du monde
+      fiches: [pain-de-mie-japonais-kayser]
+  - id: viennoiserie
+    titre: Viennoiserie
+    icone: patisserie
+    description: Pâtes levées feuilletées et brioches.
+    chapitres:
+    - id: levees-feuilletees
+      titre: Pâtes levées feuilletées
+      fiches: [croissant-kayser, pain-au-chocolat-grolet]
+    - id: brioches
+      titre: Brioches et pâtes levées
+      fiches: [pate-brioche]
+  numero: 4
+- id: les-savoir-faire
+  titre: Les savoir-faire
+  description: Charcuterie, conserves, fermentation, cuisine moderne, végétale, santé, traiteur, anti-gaspillage.
+  parties:
+  - id: charcuterie
+    titre: Charcuterie
+    icone: charcuterie
+    description: Salaisons, terrines, pâtés en croûte, saucisses, confits, fumage, avec la sécurité chiffrée.
+    chapitres:
+    - id: sel-nitrite-securite
+      titre: Sel, nitrite et sécurité
+      fiches: [sel-nitrite]
+    - id: salaisons
+      titre: Salaisons sèches
+      fiches: [magret-seche]
+    - id: terrines
+      titre: Pâtés, terrines, rillettes
+      fiches: [pate-de-campagne-blanc, pate-grand-mere-verot, rillettes-esprit-nicolas, terrine-boudin-kohen]
+    - id: pates-croute
+      titre: Pâtés en croûte, galantines, ballottines
+      fiches: [pate-croute-le-guen-geffroy]
+    - id: saucisses
+      titre: Saucisses et boudins
+      fiches: [saucisson-sec-etapes]
+    - id: confits
+      titre: Confits
+      fiches: [confit-canard-martini]
+    - id: t-fumage
+      titre: Fumage
+      fiches: [fumage, truite-fumee-meder]
+  - id: conserves
+    titre: Conserves
+    icone: charcuterie
+    description: Bocaux, confitures, pickles, avec la sécurité (botulisme).
+    chapitres:
+    - id: bocaux
+      titre: Stériliser et pasteuriser en bocaux
+      fiches: []
+    - id: confitures
+      titre: Confitures, gelées, marmelades
+      fiches: []
+    - id: pickles
+      titre: Pickles et chutneys
+      fiches: []
+  - id: fermentation
+    titre: La fermentation
+    icone: fermentation
+    description: Légumes, koji, vinaigres, boissons, fermentations alcooliques, crèmerie maison.
+    chapitres:
+    - id: principes-fermentation
+      titre: Principes et sécurité
+      fiches: [lactofermenter]
+    - id: legumes-lactofermentes
+      titre: Légumes lacto-fermentés
+      fiches: [kimchi-maangchi, myrtilles-lactofermentees-noma]
+    - id: koji
+      titre: Koji, miso, shoyu, garums
+      fiches: [le-koji]
+    - id: f-vinaigres
+      titre: Vinaigres
+      fiches: [vinaigre-butternut-noma]
+    - id: boissons-fermentees
+      titre: Boissons fermentées
+      fiches: [kombucha-pomme-noma]
+    - id: biere-cidre-hydromel
+      titre: Bière, cidre, hydromel
+      fiches: []
+    - id: cremerie-maison
+      titre: Crèmerie et fromagerie maison
+      fiches: []
+  - id: cuisine-moderne
+    titre: La cuisine moderne
+    icone: moderne
+    description: Texturants, techniques modernistes, appareils, création, courants.
+    chapitres:
+    - id: texturants
+      titre: Texturants
+      fiches: [gelifiants]
+    - id: modernistes
+      titre: Techniques modernistes
+      fiches: [le-siphon, siphon-chevre-bouttier]
+    - id: appareils-modernes
+      titre: Appareils modernes
+      fiches: []
+    - id: dressage-creation
+      titre: Dressage et création d'un plat
+      fiches: [petits-pois-le-quellec]
+    - id: courants-modernes
+      titre: Courants modernes
+      fiches: [cuisine-fusion, black-cod-miso-nobu, galbi-jjim-pierre-sang]
+  - id: cuisine-vegetale
+    titre: La cuisine végétale
+    icone: produits
+    description: Principes, techniques et grandes recettes végétales de chefs.
+    chapitres:
+    - id: principes-vegetal
+      titre: Principes et protéines végétales
+      fiches: [cuisine-vegetale]
+    - id: techniques-vegetales
+      titre: Techniques végétales
+      fiches: []
+    - id: recettes-vegetales
+      titre: Grandes recettes végétales de chefs
+      fiches: [saint-jacques-eryngii-vallee, roti-legumes-algues-lhorphelin, carotte-dog-berger]
+  - id: sante-regimes
+    titre: Cuisine, santé et régimes
+    icone: metier
+    description: Nutrition, allergènes en cuisine, régimes, cuisine santé.
+    chapitres:
+    - id: nutrition
+      titre: Nutrition et équilibre
+      fiches: [nutrition-bases]
+    - id: allergenes-cuisine
+      titre: Les allergènes en cuisine
+      fiches: []
+    - id: regimes
+      titre: Régimes
+      fiches: [regimes-particuliers]
+    - id: cuisine-sante-ch
+      titre: Cuisine santé et minceur
+      fiches: [cuisine-sante, oeuf-mollet-habit-vert-guerard]
+  - id: traiteur
+    titre: Traiteur et réception
+    icone: charcuterie
+    description: Buffets, cocktails, canapés, pièces froides.
+    chapitres:
+    - id: buffets
+      titre: Buffets et cocktails
+      fiches: [traiteur-buffets]
+    - id: canapes
+      titre: Canapés, verrines, bouchées
+      fiches: [gougeres-keller]
+    - id: pieces-froides
+      titre: Pièces froides
+      fiches: []
+  - id: rien-ne-se-perd
+    titre: Rien ne se perd
+    icone: produits
+    description: Parures, épluchures, restes, pertes.
+    chapitres:
+    - id: parures
+      titre: Valoriser les parures et épluchures
+      fiches: [anti-gaspillage]
+    - id: restes
+      titre: Cuisiner les restes
+      fiches: []
+    - id: pertes
+      titre: Gérer les pertes
+      fiches: []
+  numero: 5
+- id: la-cuisine-francaise
+  titre: La cuisine française
+  description: Le répertoire national, puis les provinces culinaires.
+  parties:
+  - id: repertoire
+    titre: Le répertoire national
+    icone: france
+    description: Les grands plats de la cuisine française, par type de plat.
+    chapitres:
+    - id: styles
+      titre: Les styles de la cuisine française
+      fiches: [cuisine-bourgeoise, bistronomie-naturalite]
+    - id: garnitures
+      titre: Garnitures et appellations classiques
+      fiches: [garnitures-classiques]
+    - id: entrees
+      titre: Hors-d'œuvre et entrées
+      fiches: [salade-asperges-camdeborde, tartare-saint-jacques-davoux, tartare-langoustines-coutanceau]
+    - id: r-potages
+      titre: Potages
+      fiches: [potage-parmentier, soupe-vge-bocuse]
+    - id: r-oeufs
+      titre: Œufs
+      fiches: []
+    - id: r-poissons
+      titre: Poissons
+      fiches: [sole-meuniere, sole-bonne-femme, poisson-duglere, saumon-oseille-troisgros]
+    - id: r-crustaces
+      titre: Crustacés et coquillages
+      fiches: []
+    - id: r-viandes
+      titre: Viandes
+      fiches: [boeuf-bourguignon, blanquette-de-veau, navarin-printanier, saute-veau-marengo, pot-au-feu, cote-porc-charcutiere]
+    - id: r-volailles
+      titre: Volailles et gibier
+      fiches: [fricassee-volaille, poulet-bonne-femme, poulet-saute-chasseur]
+    - id: r-abats
+      titre: Abats
+      fiches: []
+    - id: r-legumes
+      titre: Légumes et accompagnements
+      fiches: [puree-robuchon]
+    - id: populaire
+      titre: Plats populaires, bistrot et brasserie
+      fiches: [hachis-parmentier-etchebest, croque-monsieur-brahimi, parmentier-cochon-miso-bauduret]
+  - id: nord-est
+    titre: Le Nord et l'Est
+    icone: france
+    description: Flandre, Picardie, Champagne, Lorraine, Alsace, Franche-Comté.
+    chapitres:
+    - id: flandre-picardie
+      titre: Flandre, Artois et Picardie
+      fiches: [carbonnade-watelet]
+    - id: champagne-ardennes
+      titre: Champagne et Ardennes
+      fiches: []
+    - id: lorraine
+      titre: Lorraine
+      fiches: [quiche-lorraine]
+    - id: alsace
+      titre: Alsace
+      fiches: [baeckeoffe-nasti]
+    - id: franche-comte
+      titre: Franche-Comté
+      fiches: []
+  - id: ouest
+    titre: L'Ouest
+    icone: france
+    description: Normandie, Bretagne, Pays nantais, Val de Loire, Poitou-Charentes.
+    chapitres:
+    - id: normandie
+      titre: Normandie
+      fiches: [paleron-cidre-fouchet, saint-jacques-gingembre-perrodin]
+    - id: bretagne
+      titre: Bretagne
+      fiches: [far-breton-pavoine]
+    - id: pays-nantais
+      titre: Pays nantais et Vendée
+      fiches: []
+    - id: val-de-loire
+      titre: Val de Loire (Anjou, Touraine, Orléanais)
+      fiches: []
+    - id: poitou-charentes
+      titre: Poitou et Charentes
+      fiches: []
+  - id: centre
+    titre: Le Centre
+    icone: france
+    description: Île-de-France, Berry, Bourgogne, Lyonnais, Auvergne, Limousin.
+    chapitres:
+    - id: ile-de-france
+      titre: Île-de-France
+      fiches: []
+    - id: berry-sologne
+      titre: Berry et Sologne
+      fiches: [tarte-tatin]
+    - id: bourgogne
+      titre: Bourgogne
+      fiches: [oeufs-en-meurette]
+    - id: lyonnais
+      titre: Lyonnais, Bresse et Dombes
+      fiches: [poulet-au-vinaigre]
+    - id: auvergne
+      titre: Auvergne
+      fiches: [aligot-attrazic]
+    - id: limousin
+      titre: Limousin
+      fiches: []
+  - id: sud-ouest
+    titre: Le Sud-Ouest
+    icone: france
+    description: Bordelais, Périgord, Gascogne, Pays basque, Toulousain, Rouergue.
+    chapitres:
+    - id: bordelais
+      titre: Bordelais
+      fiches: []
+    - id: perigord-quercy
+      titre: Périgord et Quercy
+      fiches: []
+    - id: gascogne-landes
+      titre: Gascogne et Landes
+      fiches: []
+    - id: pays-basque-bearn
+      titre: Pays basque et Béarn
+      fiches: []
+    - id: toulousain
+      titre: Pays toulousain et Lauragais
+      fiches: [cassoulet-constant]
+    - id: rouergue
+      titre: Rouergue et Aveyron
+      fiches: []
+  - id: sud-est-corse
+    titre: Le Sud-Est et la Corse
+    icone: france
+    description: Provence, Nice, Languedoc, Dauphiné, Savoie, Corse.
+    chapitres:
+    - id: provence
+      titre: Provence
+      fiches: [bouillabaisse-passedat, panisses-antoni]
+    - id: comte-de-nice
+      titre: Comté de Nice
+      fiches: []
+    - id: languedoc-roussillon
+      titre: Languedoc et Roussillon
+      fiches: []
+    - id: dauphine
+      titre: Dauphiné
+      fiches: [gratin-dauphinois-gras]
+    - id: savoie
+      titre: Savoie
+      fiches: [tartiflette-etchebest, fondue-reblochon-meilleur]
+    - id: corse
+      titre: Corse
+      fiches: [veau-artichauts-risdonne, chapon-brocciu-andrews]
+  - id: outre-mer
+    titre: L'Outre-mer
+    icone: france
+    description: Antilles, Guyane, Réunion, Pacifique.
+    chapitres:
+    - id: antilles-guyane
+      titre: Antilles et Guyane
+      fiches: [carre-agneau-fabignon]
+    - id: reunion
+      titre: La Réunion et l'océan Indien
+      fiches: [rougail-rangama]
+    - id: pacifique
+      titre: Le Pacifique
+      fiches: []
+  numero: 6
+- id: les-cuisines-du-monde
+  titre: Les cuisines du monde
+  description: Toutes les grandes cuisines, pays par pays et région par région.
+  parties:
+  - id: panorama
+    titre: Panorama
+    icone: monde
+    description: Les grandes familles culinaires et la street food.
+    chapitres:
+    - id: familles-culinaires
+      titre: Les grandes familles culinaires du monde
+      fiches: []
+    - id: street-food-ch
+      titre: La street food
+      fiches: [street-food]
+  - id: europe
+    titre: L'Europe
+    icone: monde
+    description: Italie, Espagne, Portugal, Grèce, îles Britanniques, Europe du Nord, centrale et orientale.
+    chapitres:
+    - id: italie-ch
+      titre: Italie
+      fiches: [italie, spaghetti-carbonara, spaghetti-amatriciana, ragu-bolognese, pesto-genovese, pizza-margherita, risotto-champignons, costoletta-milanese, tiramisu]
+    - id: espagne-ch
+      titre: Espagne
+      fiches: [espagne, paella-valenciana, gazpacho-andaluz, salmorejo-cordobes, tortilla-de-patatas, gambas-al-ajillo, pulpo-a-feira, crema-catalana]
+    - id: portugal
+      titre: Portugal
+      fiches: [pasteis-nata-van-der-kroft]
+    - id: grece
+      titre: Grèce
+      fiches: []
+    - id: iles-britanniques
+      titre: Îles Britanniques
+      fiches: []
+    - id: allemagne-autriche
+      titre: Allemagne et Autriche
+      fiches: []
+    - id: belgique-pays-bas
+      titre: Belgique et Pays-Bas
+      fiches: [blanquette-lotte-devreker]
+    - id: suisse
+      titre: Suisse
+      fiches: []
+    - id: pays-nordiques
+      titre: Pays nordiques
+      fiches: []
+    - id: europe-centrale
+      titre: Europe centrale et orientale
+      fiches: []
+  - id: moyen-orient
+    titre: Le Moyen-Orient et le Caucase
+    icone: monde
+    description: Turquie, Levant, Israël, Iran, Caucase.
+    chapitres:
+    - id: turquie
+      titre: Turquie
+      fiches: []
+    - id: liban-levant
+      titre: Liban et Levant
+      fiches: [liban, taboule-libanais, fattouche, moghrabie]
+    - id: israel
+      titre: Israël
+      fiches: [falafel-ottolenghi]
+    - id: iran
+      titre: Iran
+      fiches: []
+    - id: caucase
+      titre: Caucase (Géorgie, Arménie)
+      fiches: []
+  - id: afrique
+    titre: L'Afrique
+    icone: monde
+    description: Maghreb, Égypte, Afrique de l'Ouest, Éthiopie, Afrique centrale et australe.
+    chapitres:
+    - id: maroc-ch
+      titre: Maroc
+      fiches: [maroc, poulet-olives-citrons-confits, couscous-medfoun, citrons-confits]
+    - id: algerie
+      titre: Algérie
+      fiches: []
+    - id: tunisie
+      titre: Tunisie
+      fiches: []
+    - id: egypte
+      titre: Égypte
+      fiches: []
+    - id: afrique-ouest
+      titre: Afrique de l'Ouest
+      fiches: []
+    - id: ethiopie
+      titre: Éthiopie
+      fiches: []
+    - id: afrique-centrale-australe
+      titre: Afrique centrale et australe
+      fiches: []
+  - id: asie
+    titre: L'Asie
+    icone: monde
+    description: Japon, Chine, Corée, Asie du Sud-Est, Inde.
+    chapitres:
+    - id: japon-ch
+      titre: Japon
+      fiches: [japon, ichiban-dashi, miso-shiru, onigiri, dashimaki-tamago, buri-teriyaki, tonkatsu]
+    - id: chine-ch
+      titre: Chine
+      fiches: [chine, mapo-tofu, poulet-gong-bao, porc-braise-rouge, bar-vapeur-gingembre, riz-saute-yangzhou]
+    - id: coree
+      titre: Corée
+      fiches: []
+    - id: taiwan
+      titre: Taïwan
+      fiches: []
+    - id: vietnam
+      titre: Vietnam
+      fiches: []
+    - id: thailande-ch
+      titre: Thaïlande
+      fiches: [thailande, pad-thai, som-tam, poulet-curry-rouge-basilic]
+    - id: laos-cambodge
+      titre: Laos et Cambodge
+      fiches: []
+    - id: malaisie-singapour
+      titre: Malaisie et Singapour
+      fiches: []
+    - id: indonesie
+      titre: Indonésie
+      fiches: []
+    - id: philippines
+      titre: Philippines
+      fiches: []
+    - id: inde-ch
+      titre: Inde
+      fiches: [inde, masoor-dal, pois-chiches-nord, poulet-au-beurre, curry-poisson-kerala]
+    - id: sri-lanka
+      titre: Sri Lanka
+      fiches: []
+  - id: ameriques
+    titre: Les Amériques
+    icone: monde
+    description: Amérique du Nord, Mexique, Caraïbes, Amérique du Sud.
+    chapitres:
+    - id: etats-unis
+      titre: États-Unis
+      fiches: []
+    - id: canada-quebec
+      titre: Canada et Québec
+      fiches: []
+    - id: mexique-ch
+      titre: Mexique
+      fiches: [mexique, guacamole, salsa-verde-cruda, cochinita-pibil, pozole-rojo]
+    - id: caraibes
+      titre: Caraïbes
+      fiches: []
+    - id: perou
+      titre: Pérou
+      fiches: []
+    - id: bresil-ch
+      titre: Brésil
+      fiches: [bresil, dadinho-tapioca-oliveira, moqueca-camarao-paim, baiao-de-dois-oliveira]
+    - id: argentine-uruguay
+      titre: Argentine et Uruguay
+      fiches: []
+    - id: colombie-venezuela
+      titre: Colombie et Venezuela
+      fiches: []
+  - id: oceanie
+    titre: L'Océanie
+    icone: monde
+    description: Australie et Nouvelle-Zélande.
+    chapitres:
+    - id: australie-nz
+      titre: Australie et Nouvelle-Zélande
+      fiches: []
+  numero: 7
+- id: histoire-et-chefs
+  titre: Histoire et grands chefs
+  description: L'histoire de la cuisine, les grands chefs, pâtissiers et boulangers, les concours et les guides.
+  parties:
+  - id: histoire-cuisine
+    titre: Histoire de la cuisine
+    icone: chefs
+    description: Des origines à aujourd'hui, période par période.
+    chapitres:
+    - id: h-vue-ensemble
+      titre: Vue d'ensemble
+      fiches: [histoire-cuisine-francaise]
+    - id: h-antiquite
+      titre: De l'Antiquité au Moyen Âge
+      fiches: []
+    - id: h-renaissance
+      titre: Renaissance et Grand Siècle
+      fiches: []
+    - id: h-xviiie
+      titre: Le XVIIIe siècle et la naissance du restaurant
+      fiches: []
+    - id: h-xixe
+      titre: Le XIXe siècle, Carême et la grande cuisine
+      fiches: []
+    - id: h-escoffier
+      titre: Escoffier et la cuisine classique
+      fiches: []
+    - id: h-nouvelle-cuisine
+      titre: Fernand Point et la nouvelle cuisine
+      fiches: [nouvelle-cuisine]
+    - id: h-aujourdhui
+      titre: De la bistronomie à aujourd'hui
+      fiches: []
+  - id: chefs-francais
+    titre: Les chefs français
+    icone: chefs
+    description: Par époque.
+    chapitres:
+    - id: chefs-fondateurs
+      titre: Les fondateurs
+      fiches: [auguste-escoffier]
+    - id: chefs-age-classique
+      titre: L'âge classique
+      fiches: []
+    - id: chefs-nouvelle-cuisine
+      titre: La nouvelle cuisine
+      fiches: [paul-bocuse, freres-troisgros, michel-guerard, alain-chapel]
+    - id: chefs-contemporains
+      titre: Les contemporains
+      fiches: [joel-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic]
+    - id: chefs-nouvelle-generation
+      titre: La nouvelle génération
+      fiches: []
+  - id: chefs-monde
+    titre: Les chefs du monde
+    icone: chefs
+    description: Par continent.
+    chapitres:
+    - id: chefs-europe
+      titre: Europe
+      fiches: [ferran-adria, rene-redzepi, massimo-bottura]
+    - id: chefs-mo-afrique
+      titre: Moyen-Orient et Afrique
+      fiches: []
+    - id: chefs-asie
+      titre: Asie
+      fiches: [jiro-ono]
+    - id: chefs-ameriques
+      titre: Amériques
+      fiches: [thomas-keller]
+    - id: chefs-oceanie
+      titre: Océanie
+      fiches: []
+  - id: patissiers
+    titre: Pâtissiers, boulangers et chocolatiers
+    icone: patisserie
+    description: Par époque.
+    chapitres:
+    - id: patissiers-fondateurs
+      titre: Les fondateurs
+      fiches: [antonin-careme, gaston-lenotre]
+    - id: patissiers-contemporains
+      titre: Les contemporains
+      fiches: [pierre-herme, philippe-conticini, cedric-grolet]
+  - id: concours-guides
+    titre: Concours, guides et distinctions
+    icone: metier-chef
+    description: MOF, Bocuse d'Or, guides.
+    chapitres:
+    - id: mof
+      titre: Le concours des Meilleurs Ouvriers de France
+      fiches: []
+    - id: grands-mof
+      titre: Les grands MOF
+      fiches: []
+    - id: bocuse-dor
+      titre: Le Bocuse d'Or et les autres concours
+      fiches: []
+    - id: guides
+      titre: Les guides (Michelin, Gault&Millau, 50 Best)
+      fiches: []
+  numero: 8
+- id: la-cave
+  titre: La cave et les boissons
+  description: Vins, accords, bières, spiritueux, cocktails, boissons chaudes et sans alcool.
+  parties:
+  - id: le-vin
+    titre: Le vin
+    icone: boissons
+    description: Vinification, dégustation, service, cépages.
+    chapitres:
+    - id: vinification-ch
+      titre: Vinification
+      fiches: [vinification]
+    - id: degustation
+      titre: Dégustation
+      fiches: [degustation-du-vin]
+    - id: service-vin
+      titre: Service du vin
+      fiches: [service-du-vin]
+    - id: cepages-blancs-ch
+      titre: Les grands cépages blancs
+      fiches: [cepages-blancs]
+    - id: cepages-rouges-ch
+      titre: Les grands cépages rouges
+      fiches: [cepages-rouges]
+  - id: vins-france
+    titre: Les vins de France
+    icone: boissons
+    description: Une fiche par région, avec toutes ses appellations.
+    chapitres:
+    - id: v-alsace
+      titre: Alsace
+      fiches: [vins-alsace]
+    - id: v-beaujolais
+      titre: Beaujolais
+      fiches: [vins-beaujolais]
+    - id: v-bordeaux
+      titre: Bordeaux
+      fiches: [vins-bordeaux]
+    - id: v-bourgogne
+      titre: Bourgogne
+      fiches: [vins-bourgogne]
+    - id: v-champagne
+      titre: Champagne
+      fiches: [vins-champagne]
+    - id: v-jura-savoie
+      titre: Jura et Savoie
+      fiches: [vins-jura-savoie]
+    - id: v-languedoc
+      titre: Languedoc et Roussillon
+      fiches: [vins-languedoc-roussillon]
+    - id: v-loire
+      titre: Loire
+      fiches: [vins-loire]
+    - id: v-provence-corse
+      titre: Provence et Corse
+      fiches: [vins-provence-corse]
+    - id: v-rhone
+      titre: Rhône
+      fiches: [vins-rhone]
+    - id: v-sud-ouest
+      titre: Sud-Ouest
+      fiches: [vins-sud-ouest]
+  - id: vins-monde
+    titre: Les vins du monde
+    icone: boissons
+    description: Une fiche par pays viticole.
+    chapitres:
+    - id: vm-europe
+      titre: Europe
+      fiches: [vins-italie, vins-espagne, vins-portugal, vins-allemagne]
+    - id: vm-ameriques
+      titre: Amériques
+      fiches: [vins-nouveau-monde]
+    - id: vm-afrique-sud
+      titre: Afrique du Sud
+      fiches: []
+    - id: vm-oceanie
+      titre: Océanie
+      fiches: []
+  - id: accords
+    titre: Les accords
+    icone: boissons
+    description: Principes, mets et vins, autres boissons.
+    chapitres:
+    - id: principes-accords
+      titre: Principes
+      fiches: [accords-mets-vins]
+    - id: mets-vins
+      titre: Mets et vins
+      fiches: [accords-guide-rapide]
+    - id: accords-autres
+      titre: Autres boissons
+      fiches: [accords-bieres-thes-sans-alcool]
+  - id: bieres-cidres
+    titre: Bières, cidres et autres fermentés
+    icone: boissons
+    description: Bières, cidres, saké.
+    chapitres:
+    - id: bieres
+      titre: Bières
+      fiches: [les-bieres]
+    - id: cidres
+      titre: Cidres et poirés
+      fiches: [cidres-poires]
+    - id: sake
+      titre: Saké et boissons fermentées du monde
+      fiches: []
+  - id: spiritueux
+    titre: Spiritueux et liqueurs
+    icone: boissons
+    description: Eaux-de-vie, whiskys, rhums, gins, liqueurs, cuisine.
+    chapitres:
+    - id: eaux-de-vie
+      titre: Eaux-de-vie de vin et de fruits
+      fiches: [cognac-armagnac, calvados-eaux-de-vie-fruits]
+    - id: whiskys
+      titre: Whiskys
+      fiches: [les-whiskys]
+    - id: rhums
+      titre: Rhums
+      fiches: []
+    - id: gins-vodkas
+      titre: Gins, vodkas et autres
+      fiches: [rhums-gins-vodkas]
+    - id: liqueurs
+      titre: Liqueurs et apéritifs
+      fiches: [liqueurs-aperitifs]
+    - id: cuisine-alcools
+      titre: Cuisiner avec les alcools
+      fiches: [cuisiner-avec-les-alcools]
+  - id: cocktails
+    titre: Les cocktails
+    icone: boissons
+    description: Techniques, classiques, créations.
+    chapitres:
+    - id: cocktails-techniques
+      titre: Techniques du bar
+      fiches: [techniques-du-bar]
+    - id: cocktails-classiques
+      titre: Cocktails classiques
+      fiches: [cocktail-negroni, cocktail-dry-martini, cocktail-old-fashioned, cocktail-daiquiri, cocktail-margarita, cocktail-mojito]
+    - id: cocktails-creations
+      titre: Créations de grands bartenders
+      fiches: []
+  - id: boissons-chaudes
+    titre: Boissons chaudes
+    icone: boissons
+    description: Café, thé, chocolat, infusions.
+    chapitres:
+    - id: cafe
+      titre: Café
+      fiches: [le-cafe]
+    - id: the
+      titre: Thé
+      fiches: [le-the]
+    - id: chocolat-boisson
+      titre: Chocolat chaud
+      fiches: [chocolat-chaud]
+    - id: infusions
+      titre: Infusions et tisanes
+      fiches: [infusions-tisanes]
+  - id: sans-alcool
+    titre: Sans alcool
+    icone: boissons
+    description: Jus, sirops, cocktails sans alcool, eaux.
+    chapitres:
+    - id: jus-sirops
+      titre: Jus, sirops et limonades
+      fiches: [jus-sirops-limonades, limonade-mcmahon]
+    - id: mocktails
+      titre: Cocktails sans alcool
+      fiches: [cocktails-sans-alcool, shirley-temple, virgin-mary]
+    - id: eaux
+      titre: Eaux
+      fiches: [les-eaux]
+  numero: 9
+- id: annexes
+  titre: Annexes
+  description: Outils de référence.
+  parties:
   - id: annexes
-    numero: 8
-    titre: "Annexes"
-    description: "Dictionnaire, tables, calendrier, bibliographie."
-    parties:
-      - id: annexes
-        icone: annexes
-        titre: "Annexes"
-        description: "Outils de référence."
-        chapitres:
-          - {id: dictionnaire, titre: "Dictionnaire", fiches: [dictionnaire-a, dictionnaire-b, dictionnaire-c, dictionnaire-d, dictionnaire-e, dictionnaire-f-g, dictionnaire-h-l, dictionnaire-m, dictionnaire-n-o, dictionnaire-p, dictionnaire-q-r, dictionnaire-s, dictionnaire-t-z]}
-          - {id: tables, titre: "Températures et tables de cuisson", fiches: [tables-conversion, temperatures-a-coeur]}
-          - {id: saisons, titre: "Calendrier des saisons", fiches: [calendrier-saisons]}
-          - {id: bibliographie, titre: "Bibliographie", fiches: [bibliographie]}
+    titre: Annexes
+    icone: annexes
+    description: Dictionnaire, tables, saisons, chronologie, index, bibliographie.
+    chapitres:
+    - id: dictionnaire
+      titre: Dictionnaire
+      fiches: [dictionnaire-a, dictionnaire-b, dictionnaire-c, dictionnaire-d, dictionnaire-e, dictionnaire-f-g, dictionnaire-h-l, dictionnaire-m, dictionnaire-n-o, dictionnaire-p, dictionnaire-q-r, dictionnaire-s,
+        dictionnaire-t-z]
+    - id: tables
+      titre: Températures et tables
+      fiches: [tables-conversion, temperatures-a-coeur]
+    - id: saisons
+      titre: Calendrier des saisons
+      fiches: [calendrier-saisons]
+    - id: chronologie
+      titre: Chronologie
+      fiches: []
+    - id: index-qualite
+      titre: Index des signes de qualité
+      fiches: []
+    - id: index-chefs
+      titre: Index des chefs et des recettes
+      fiches: []
+    - id: index-ingredients
+      titre: Index par ingrédient
+      fiches: []
+    - id: biblio
+      titre: Bibliographie
+      fiches: [bibliographie]
+  numero: 99

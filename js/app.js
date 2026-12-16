@@ -341,7 +341,7 @@
           const n = ps.reduce((a, p) => a + p.chapitres.reduce((b, c) => b + c.fiches.length, 0), 0);
           return `<li style="--c:${ILLU.couleur(l.numero)};--i:${i}"><a href="#/livre/${l.id}">
             <span class="s-icone">${ILLU.partie(ICONES_LIVRES[l.id] || "annexes")}</span>
-            <span class="s-num">${l.numero < 8 ? ILLU.romain(l.numero) : "✦"}</span>
+            <span class="s-num">${l.id !== "annexes" ? ILLU.romain(l.numero) : "✦"}</span>
             <span class="s-texte"><span class="s-titre">${esc(l.titre)}</span><span class="s-apercu">${ps.map((p) => esc(p.titre)).join(" · ")}</span></span><span class="s-points" aria-hidden="true"></span>
             <span class="s-nb">${n ? n + (n > 1 ? " fiches" : " fiche") : ps.length + (ps.length > 1 ? " parties" : " partie")}</span></a></li>`;
         }).join("")}</ol>
@@ -350,8 +350,8 @@
   }
 
   // ───────────── Partie ─────────────
-  const ICONES_LIVRES = { "le-metier": "metier", "les-produits": "produits", "les-techniques": "techniques", "les-savoir-faire": "patisserie", "les-cuisines": "monde", "les-chefs": "chefs", "la-cave": "boissons", annexes: "annexes" };
-  const nomLivre = (l) => (l.numero < 8 ? "Livre " + ILLU.romain(l.numero) : "Annexes");
+  const ICONES_LIVRES = { "le-metier": "metier", "les-produits": "produits", "les-techniques": "techniques", "la-patisserie": "patisserie", "les-savoir-faire": "charcuterie", "la-cuisine-francaise": "france", "les-cuisines-du-monde": "monde", "histoire-et-chefs": "chefs", "la-cave": "boissons", annexes: "annexes" };
+  const nomLivre = (l) => (l.id !== "annexes" ? "Livre " + ILLU.romain(l.numero) : "Annexes");
 
   async function vueLivre(id) {
     const som = await sommaire();
@@ -362,7 +362,7 @@
     principal.innerHTML = `
       <header class="partie-tete livre-tete" style="--c:${ILLU.couleur(l.numero)}">
         <span class="pt-icone">${ILLU.partie(ICONES_LIVRES[l.id] || "annexes")}</span>
-        <span class="pt-num" aria-hidden="true">${l.numero < 8 ? ILLU.romain(l.numero) : "✦"}</span>
+        <span class="pt-num" aria-hidden="true">${l.id !== "annexes" ? ILLU.romain(l.numero) : "✦"}</span>
         <span class="sur-titre">${nomLivre(l)}</span><h2 class="grand-titre">${esc(l.titre)}</h2>
         <div class="ornement">${ILLU.ornement()}</div>
         ${l.description ? `<p class="discret">${esc(l.description)}</p>` : ""}</header>

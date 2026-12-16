@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-16
+  titre: "Nouveau sommaire : 9 livres et les annexes"
+  details:
+    - "Nouveaux livres : La pâtisserie et la boulangerie, La cuisine française (provinces), Les cuisines du monde, Histoire et grands chefs"
+    - "Toutes les fiches sont rangées à leur nouvelle place ; les chapitres vides se rempliront pendant la reprise"
+- date: 2026-12-16
   titre: "Annexes : le dictionnaire"
   details:
     - "671 termes de cuisine de A à Z, en 13 pages, avec un lien vers la fiche qui en parle"
