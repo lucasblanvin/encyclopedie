@@ -52,12 +52,14 @@ def main():
     titres = {}
     entrees = OrderedDict()  # cle -> {terme, defs:[(prio, def)], fiches:[]}
 
-    def ajouter(terme, d, prio, fiche=None):
+    def ajouter(terme, d, prio, fiche=None, en=None):
         terme = terme.strip().strip("*").strip()
         k = cle(terme)
         if not k:
             return
-        e = entrees.setdefault(k, {"terme": terme, "defs": [], "fiches": []})
+        e = entrees.setdefault(k, {"terme": terme, "defs": [], "fiches": [], "en": None})
+        if en and not e["en"]:
+            e["en"] = en.strip().strip("*").strip()
         if d:
             e["defs"].append((prio, terme, d.strip()))
         if fiche and fiche not in e["fiches"]:
@@ -75,7 +77,11 @@ def main():
         if not sec:
             continue
         for l in sec.group(1).splitlines():
-            m = re.match(r"^[-*] \*\*(.+?)\*\*\s*:\s*(.+)$", l)
+            # Format de la charte : « - **Terme** (en : *english*) : définition. » (l'anglais est facultatif)
+            m = re.match(r"^[-*] \*\*(.+?)\*\*\s*(?:\(en\s*:\s*(.+?)\)\s*)?:\s*(.+)$", l)
+            if m:
+                ajouter(m.group(1), m.group(3), 2, fid, m.group(2))
+                continue
             if not m:
                 m = re.match(r"^\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|\s*$", l)
                 if m and (m.group(1).strip("* ") in ("Mot", "Terme") or set(m.group(1)) <= set("-: ")):
@@ -135,7 +141,8 @@ def main():
             if d[-1:] not in ".!?…":
                 d += "."
             liens = [f"[{titres[f]}](fiche:{f})" for f in e["fiches"][:LIEN_MAX]]
-            ligne = f"- **{terme}** : {d.rstrip()}"
+            en = f" (en : *{e['en']}*)" if e.get("en") else ""
+            ligne = f"- **{terme}**{en} : {d.rstrip()}"
             if liens:
                 ligne += " → " + ", ".join(liens)
             lignes.append(ligne)

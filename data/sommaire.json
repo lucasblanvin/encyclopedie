@@ -5325,15 +5325,23 @@
        "titre": "Blanquette de veau à l'ancienne",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Ragoût blanc de veau, velouté lié aux jaunes et à la crème, oignons et champignons cuits à blanc. Recette fidèle d'Escoffier.",
+       "resume": "Veau poché au fond blanc, velouté fait avec la cuisson, liaison aux jaunes et à la crème, petits oignons et champignons cuits à blanc. La recette d'Escoffier (1903).",
        "saisons": [
         "toute-annee"
        ],
        "numero": 31,
-       "difficulte": 2,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-17"
       },
       {
        "id": "navarin-printanier",
@@ -8642,7 +8650,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 73 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

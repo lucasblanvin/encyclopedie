@@ -36,7 +36,7 @@ CLASSES_SECTION = {
     "science", "hygiene", "histoire", "critique", "astuce", "bp", "chef", "examen", "retenir",
     "temperatures", "adaptations", "sources",
     # charte du 16/12/2026
-    "erreurs", "criteres", "jury", "dressage", "variantes", "versions", "conservation", "accords",
+    "erreurs", "criteres", "jury", "dressage", "variantes", "versions", "complements", "conservation", "accords",
     "antigaspi", "application", "videos", "voir", "durabilite",
 }
 

@@ -35,7 +35,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dénaturation** : Changement de forme d'une protéine (chaleur, acide, fouet). → [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Dendê** : Huile de palme rouge. → [Le Brésil](fiche:bresil)
 - **Denrée** : Produit alimentaire. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
-- **Dépouiller** : Retirer la peau d'un poisson ; retirer les impuretés d'une sauce. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Jus de veau corsé et jus lié](fiche:jus-de-veau), [Lever les filets d'un poisson](fiche:lever-filets), [Velouté et sauces blanches dérivées](fiche:sauce-veloutee)
+- **Dépouiller** (en : *to skim a sauce*) : Retirer la peau d'un poisson ; retirer les impuretés d'une sauce. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Jus de veau corsé et jus lié](fiche:jus-de-veau), [Lever les filets d'un poisson](fiche:lever-filets), [Velouté et sauces blanches dérivées](fiche:sauce-veloutee)
 - **Dés** : Cubes réguliers ; selon la taille : brunoise, macédoine, mirepoix. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Désarêter** : Retirer les arêtes. → [Habiller un poisson](fiche:habiller-poissons)
 - **Désosser** : Retirer les os d'une pièce de viande ou de volaille sans abîmer la chair. → [Désosser (épaule, gigot, cuisse de volaille)](fiche:desosser)

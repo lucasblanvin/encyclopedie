@@ -23,7 +23,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Échaudage, étuvage** : Les deux premières étapes de la préparation des gousses. → [La vanille](fiche:vanille)
 - **Échauder** : Plonger dans l'eau très chaude pour retirer poils et peau. → [Les abats](fiche:abats)
 - **Économat** : Le magasin de la cuisine où sont stockées les denrées. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
-- **Écumer** : Retirer l'écume. → [Fond blanc de veau](fiche:fond-blanc-veau)
+- **Écumer** (en : *to skim*) : Retirer l'écume. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Fond blanc de veau](fiche:fond-blanc-veau)
 - **Écumoire** : Grande cuillère plate et percée, pour écumer et égoutter. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Édesnemes** : Paprika hongrois « doux noble ». → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 - **Effilée** : Volaille dont on a retiré les intestins. → [Les volailles](fiche:les-volailles)

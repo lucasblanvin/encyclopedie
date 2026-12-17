@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-17
+  titre: "Première fiche modèle : la blanquette de veau"
+  details:
+    - "La blanquette de veau à l'ancienne est entièrement réécrite selon la nouvelle charte : recette d'Escoffier relue sur le texte de 1903, onglet Progression, tableau des erreurs, hygiène chiffrée avec les textes officiels, questions du jury, versions d'autres chefs, sources"
+    - "Le dictionnaire affiche maintenant le terme anglais quand une fiche le donne"
+- date: 2026-12-17
   titre: "Mes recettes, ma version, le levain et les PDF"
   details:
     - "Nouveau livre « Mes recettes » (en bas de la table des matières) : tes recettes perso s'ouvrent comme des fiches, avec quantités recalculables et mode cuisine"

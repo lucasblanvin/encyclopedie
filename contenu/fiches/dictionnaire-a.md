@@ -14,7 +14,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 ## A
 
-- **À blanc** : Cuit sans coloration. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
+- **À blanc** (en : *without colouring*) : Cuit sans aucune coloration. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - **À cœur** : Affiné jusqu'au centre. → [Le camembert de Normandie (AOP)](fiche:camembert-de-normandie)
 - **À l'anglaise** : Cuisson à l'eau bouillante salée (légumes) ; panure à l'anglaise : farine, œuf battu, chapelure. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
 - **À la grecque** : Légumes cuits dans une nage à l'huile d'olive, citron, coriandre en grains et aromates, servis froids. → [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)

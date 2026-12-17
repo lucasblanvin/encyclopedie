@@ -14,7 +14,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | --- | --- | --- |
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
-| 3. Fiches modèles | Une vraie fiche par type (recette, technique, produit, famille, épice, fromage, vin, cépage, pays, région, province, chef, histoire, article), validée par Lucas | À faire |
+| 3. Fiches modèles | Une vraie fiche par type (recette, technique, produit, famille, épice, fromage, vin, cépage, pays, région, province, chef, histoire, article), validée par Lucas | En cours (recette publiée le 17/12/2026, en attente de validation) |
 | 4. Reprise du contenu | Par lots (une partie entière), dans l'ordre du sommaire, Le métier en dernier | À faire |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
@@ -68,6 +68,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 17/12/2026 | Étape 3, fiche modèle recette | Blanquette de veau à l'ancienne réécrite selon la charte (`charte: 2`, contrôle bloquant passé) : texte d'Escoffier 1903 relu (les quantités de l'ancienne fiche se confirment ; « 1 service » = 10 couverts), repères du manuel signalés, Progression, hygiène chiffrée (arrêté du 21/12/2009), erreurs en tableau, examen et jury, versions (Escoffier 1934, Pierre Négrevergne, lycée hôtelier), sources sans Wikipédia. Dictionnaire : terme anglais pris en charge. En attente de validation de Lucas |
 | 17/12/2026 | Étape 2.7, outils, carnet, PDF | Que cuisiner avec… ; favoris en listes nommées ; index et dictionnaire réunis ; calendrier des saisons dans l'outil ; rétroplanning et cuisson d'un menu en une fois ; outils coût et prix de vente, température à cœur, salaison (suivi du séchage dans le carnet) ; agar-agar ; livre « Mes recettes », « Faire ma version », essai → recette perso ; suivi du levain ; PDF (fiche, menu, mes recettes, carnet). **Étape 2 terminée.** |
 | 17/12/2026 | Étape 2.6, lecture et cuisine | Badges, difficulté sur 5, mention de fidélité, onglet Progression, table des matières, sections repliables, recette côte à côte (déplié) ; filtres et liste compacte dans les parties, fiche à droite (déplié) ; recherche tolérante aux fautes et groupée ; mode cuisine refait (ingrédients de l'étape, toucher gauche/droite, plusieurs recettes, notes par étape) ; minuteurs pour chaque durée, minuteur libre, alerte en arrière-plan ; arrondis de cuisine. Restent pour 2.7 : menu cuisiné en une fois, « Que cuisiner avec… » |
 | 16/12/2026 | Étape 2.5, styles refaits | 12 pistes dessinées en maquettes ; choix de Lucas : l'ardoise, l'inox, le Guide 1903 et le washi ; les 8 autres pistes deviennent des variantes ; une police de titre par variante, texte en EB Garamond |
