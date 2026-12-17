@@ -26,7 +26,7 @@ bar-vapeur-gingembre: {publie: avant-reprise}
 bavarois-mousses: {publie: avant-reprise}
 beaufort: {publie: avant-reprise}
 beurre-blanc: {publie: avant-reprise}
-beurre-matieres-grasses: {publie: avant-reprise}
+beurre-matieres-grasses: {publie: avant-reprise, revu: 2026-12-17}
 beurres-composes: {publie: avant-reprise}
 bibliographie: {publie: avant-reprise}
 biscuits: {publie: avant-reprise}
@@ -205,7 +205,8 @@ jus-sirops-limonades: {publie: avant-reprise}
 kimchi-maangchi: {publie: avant-reprise}
 kombucha-pomme-noma: {publie: avant-reprise}
 lactofermenter: {publie: avant-reprise}
-lait-creme: {publie: avant-reprise}
+lait-creme: {publie: avant-reprise, revu: 2026-12-17}
+laits-fermentes-produit: {publie: 2026-12-17}
 laitue-grillee-pierre: {publie: avant-reprise}
 le-cafe: {publie: avant-reprise}
 le-gibier: {publie: avant-reprise, revu: 2026-12-17}
@@ -263,8 +264,9 @@ nettoyage-desinfection: {publie: avant-reprise}
 nouvelle-cuisine: {publie: avant-reprise}
 nuoc-cham-nguyen: {publie: avant-reprise}
 nutrition-bases: {publie: avant-reprise}
-oeuf: {publie: avant-reprise}
+oeuf: {publie: avant-reprise, revu: 2026-12-17}
 oeuf-mollet-habit-vert-guerard: {publie: avant-reprise}
+oeufs-autres-especes: {publie: 2026-12-17}
 oeufs-cuissons: {publie: avant-reprise}
 oeufs-en-meurette: {publie: avant-reprise}
 oeufs-poisson-produit: {publie: 2026-12-17}

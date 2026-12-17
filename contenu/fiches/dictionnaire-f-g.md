@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 96 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -34,10 +34,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fines herbes** : Persil, cerfeuil, ciboulette, estragon. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [La vinaigrette et les sauces froides](fiche:vinaigrette-sauces-froides)
 - **Flamber** : Brûler le duvet d'une volaille ; ou enflammer un alcool.
 - **Fleur comestible** (en : *edible flower*) : Fleur produite pour être mangée. → [Les fleurs comestibles](fiche:fleurs-comestibles)
+- **Fleurette** (en : *liquid fresh cream*) : Crème fraîche liquide. → [Le lait et les crèmes](fiche:lait-creme)
 - **Fleurines** : Failles naturelles qui ventilent les caves. → [Le roquefort (AOP)](fiche:roquefort)
 - **Flexitarien** : Qui réduit sans supprimer la viande. → [La cuisine végétale](fiche:cuisine-vegetale)
 - **Foin** (en : *choke*) : Partie poilue au centre de l'artichaut. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
-- **Foisonner** : Incorporer de l'air pour augmenter le volume. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
+- **Foisonner** (en : *to aerate, to whip*) : Incorporer de l'air pour augmenter le volume. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly), [Le lait et les crèmes](fiche:lait-creme)
 - **Foncer** : Garnir un moule de pâte. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Fond** : Bouillon de base, blanc ou brun, obtenu en cuisant os, parures et garniture aromatique ; il sert à mouiller et à faire les sauces. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond brun de veau](fiche:fond-brun-veau)
 - **Fond blanc** : Fond cuit sans coloration préalable des os et de la garniture. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond blanc de volaille](fiche:fond-blanc-volaille)

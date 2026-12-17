@@ -297,7 +297,7 @@ livres:
     chapitres:
     - id: les-oeufs
       titre: Les œufs
-      fiches: [oeuf]
+      fiches: [oeuf, oeufs-autres-especes]
     - id: laits-cremes
       titre: Laits et crèmes
       fiches: [lait-creme]
@@ -306,7 +306,7 @@ livres:
       fiches: [beurre-matieres-grasses]
     - id: laits-fermentes
       titre: Laits fermentés et yaourts
-      fiches: []
+      fiches: [laits-fermentes-produit]
   - id: fromages
     titre: Les fromages
     icone: fromages

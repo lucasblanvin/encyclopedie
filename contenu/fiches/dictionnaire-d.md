@@ -54,7 +54,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **DLC** : Date limite de consommation. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage)
 - **DOP, IGP** : Appellation et indication géographique protégées. → [L'Italie](fiche:italie)
 - **Dorer** : Badigeonner de dorure (œuf battu) pour donner une belle couleur à la cuisson ; aussi : colorer en cuisant. → [Pâte feuilletée](fiche:pate-feuilletee)
-- **Dorure** : Œuf battu (parfois avec un peu d'eau ou de lait) passé au pinceau pour faire briller. → [L'œuf de poule](fiche:oeuf)
+- **Dorure** (en : *egg wash*) : Œuf battu passé au pinceau pour faire briller. → [L'œuf de poule](fiche:oeuf)
 - **Dresser** : Disposer sur le plat ou l'assiette. → [Le service, les annonces et la mise en place](fiche:annonces-service)
 - **Drupe** (en : *drupe, stone fruit*) : Fruit à noyau. → [Les familles de fruits](fiche:fruits-familles), [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Dry aged** (en : *dry-aged*) : Maturé à sec, à l'air. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)

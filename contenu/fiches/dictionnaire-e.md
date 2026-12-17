@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 59 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 61 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -28,6 +28,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Échinococcose** (en : *echinococcosis*) : Maladie due à un parasite du renard. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Économat** : Le magasin de la cuisine où sont stockées les denrées. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
 - **Écosser** (en : *to shell, to pod*) : Retirer les graines de leur gousse. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
+- **Écrémer** (en : *to skim*) : Retirer la crème du lait. → [Le lait et les crèmes](fiche:lait-creme)
 - **Écumer** (en : *to skim*) : Retirer l'écume. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Fond blanc de veau](fiche:fond-blanc-veau)
 - **Écumoire** : Grande cuillère plate et percée, pour écumer et égoutter. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Édesnemes** : Paprika hongrois « doux noble ». → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
@@ -44,6 +45,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Émulsion** : Mélange stable de gras et d'eau. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [La sauce hollandaise](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Émulsion instable** : Qui se sépare au repos. → [La vinaigrette et les sauces froides](fiche:vinaigrette-sauces-froides)
 - **Enceinte froide** : Chambre froide, armoire réfrigérée, frigo. → [Les températures réglementaires](fiche:temperatures-reglementaires)
+- **Ensemencer** (en : *to inoculate*) : Ajouter des ferments. → [Les laits fermentés et les yaourts](fiche:laits-fermentes-produit)
 - **Entremétier** : Chef de partie chargé des légumes, des potages, des œufs et des garnitures. → [La brigade de cuisine](fiche:brigade)
 - **Entremets** : Aujourd'hui, gâteau composé de plusieurs couches (biscuit, mousse, insert, glaçage). → [Gaston Lenôtre](fiche:gaston-lenotre)
 - **Envoi** : Le moment où l'assiette part au client (ici au jury). → [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)

@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 80 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -73,6 +73,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tuyau** : Bâton de casse, fait d'une seule écorce épaisse. → [La cannelle](fiche:cannelle)
 ## U
 
+- **Œuf de cent ans** (en : *century egg*) : Œuf de cane conservé plusieurs semaines dans un milieu alcalin, blanc devenu gelée sombre. → [Les œufs des autres espèces : caille, cane, oie, dinde, autruche](fiche:oeufs-autres-especes)
+- **Œuf salé** (en : *salted duck egg*) : Œuf de cane conservé dans la saumure. → [Les œufs des autres espèces : caille, cane, oie, dinde, autruche](fiche:oeufs-autres-especes)
 - **Umami** (en : *umami*) : La cinquième saveur, apportée notamment par le glutamate du kombu. → [Les algues](fiche:les-algues)
 - **Unilatéral** (en : *cooked on one side*) : Cuit seulement côté peau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Usage unique** : Utilisé une seule fois puis jeté. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)

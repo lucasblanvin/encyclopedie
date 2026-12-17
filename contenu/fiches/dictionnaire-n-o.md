@@ -52,7 +52,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ouïes** : Branchies du poisson. → [Fumet de poisson](fiche:fumet-poisson)
 - **Ouïes**, **branchies** (en : *gills*) : Organes de respiration. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Ouverture** : Trou dans la pâte. → [Le comté (AOP)](fiche:comte)
-- **Ovoproduits** : Œufs cassés, pasteurisés, liquides ou en poudre. → [L'œuf de poule](fiche:oeuf)
+- **Ovoproduits** (en : *egg products*) : Œufs cassés, pasteurisés, liquides ou en poudre. → [L'œuf de poule](fiche:oeuf)
 - **Oxydation** : Brunissement des feuilles à l'air, qui fait les thés noirs et oolongs. → [Le thé](fiche:le-the)
 
 ## Sources {.sources}

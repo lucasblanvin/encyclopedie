@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 107 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -40,6 +40,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chaînette** : Muscle long qui longe le filet de bœuf. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Chair farineuse** (en : *floury, mealy*) : Se dit d'une pomme de terre qui s'écrase et absorbe. → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Chair ferme** (en : *waxy*) : Se dit d'une pomme de terre qui se tient à la cuisson. → [La pomme de terre](fiche:pomme-de-terre-produit)
+- **Chalazes** (en : *chalazae*) : Cordons qui tiennent le jaune au centre. → [L'œuf de poule](fiche:oeuf)
 - **Chaleur directe / indirecte** : Au-dessus des braises / à côté. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Chapa** : Plaque de fonte posée sur le feu. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Chasen** : Fouet en bambou du matcha. → [Le thé](fiche:le-the)
@@ -62,7 +63,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Citrouille** (en : *pumpkin*) : Courge ronde de l'espèce *Cucurbita pepo*. → [Les courges](fiche:courges-produit)
 - **Civet** (en : *civet, game stew*) : Ragoût au vin rouge lié au sang. → [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit), [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines)
 - **Claire** (en : *claire, oyster pond*) : Bassin d'affinage peu profond. → [Les huîtres](fiche:les-huitres)
-- **Clarifier** : Rendre limpide (beurre, consommé). → [Les beurres composés et les beurres cuits](fiche:beurres-composes), [L'œuf de poule](fiche:oeuf)
+- **Clarifier** (en : *to separate eggs*) : Rendre limpide (beurre, consommé). → [Les beurres composés et les beurres cuits](fiche:beurres-composes), [L'œuf de poule](fiche:oeuf)
 - **Clouter** : Piquer de clous de girofle. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Coagulation** : Prise des protéines sous l'effet de la chaleur ou d'un acide (œuf qui cuit, lait qui caille). → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise), [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Codex Alimentarius** : Le recueil international de normes alimentaires (FAO et OMS). → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
@@ -102,6 +103,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Crémage** : Mélanger beurre pommade et sucre avant d'ajouter les autres ingrédients. → [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
 - **Crème** : Mousse noisette à la surface de l'espresso. → [Le café](fiche:le-cafe)
 - **Crème anglaise** : Crème cuite de lait, jaunes et sucre, cuite à la nappe, sans ébullition. → [Crème anglaise](fiche:creme-anglaise)
+- **Crème épaisse** (en : *thick cream, crème fraîche*) : Crème maturée par des ferments lactiques. → [Le lait et les crèmes](fiche:lait-creme)
 - **Crème pâtissière** : Crème de lait, jaunes, sucre et amidon (farine ou poudre à crème), cuite jusqu'à ébullition. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Crème prise** : Crème qui se solidifie à la cuisson grâce aux œufs. → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise)
 - **Crémer** : Travailler beurre et sucre jusqu'à obtenir une texture lisse et légère, comme une crème ; aussi : ajouter de la crème. → [Crème au beurre](fiche:creme-au-beurre)

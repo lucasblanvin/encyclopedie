@@ -1927,11 +1927,36 @@
        "titre": "L'œuf de poule",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Lire le marquage, choisir le calibre, juger la fraîcheur, conserver et maîtriser la coagulation.",
+       "resume": "Structure de l'œuf, marquage (code 0 à 3, pays, élevage), catégories A et B, calibres XL à S, dates (extra, DDM), fraîcheur, conservation, rôles en cuisine (lier, émulsionner, faire lever, dorer, clarifier), coagulation, salmonelles et ovoproduits.",
        "saisons": [
         "toute-annee"
        ],
-       "numero": 250
+       "numero": 250,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-17"
+      },
+      {
+       "id": "oeufs-autres-especes",
+       "titre": "Les œufs des autres espèces : caille, cane, oie, dinde, autruche",
+       "type": "produit",
+       "niveau": "BP",
+       "resume": "Œufs de caille, de cane, d'oie, de dinde, de pintade et d'autruche : poids, goût, usages, équivalences avec l'œuf de poule, et pourquoi les œufs de cane se cuisent toujours complètement.",
+       "saisons": [
+        "toute-annee",
+        "printemps"
+       ],
+       "numero": 459,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-17"
       }
      ]
     },
@@ -1941,17 +1966,22 @@
      "fiches": [
       {
        "id": "lait-creme",
-       "titre": "Le lait et la crème",
+       "titre": "Le lait et les crèmes",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Laits (cru, pasteurisé, UHT ; entier, demi-écrémé, écrémé), crèmes (crue, fraîche, liquide, épaisse, légère, UHT), produits fermentés ; teneurs réglementaires, usages, conservation.",
+       "resume": "Laits (cru, pasteurisé, microfiltré, UHT ; entier, demi-écrémé, écrémé ; vache, chèvre, brebis), crèmes (crue, fraîche, fleurette, épaisse, légère, UHT, AOP d'Isigny et de Bresse) : teneurs réglementaires, choisir la crème pour fouetter ou réduire, conservation et hygiène.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 194,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-17"
       }
      ]
     },
@@ -1961,24 +1991,43 @@
      "fiches": [
       {
        "id": "beurre-matieres-grasses",
-       "titre": "Le beurre, les huiles et les matières grasses",
+       "titre": "Le beurre et les matières grasses",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Beurre (doux, demi-sel, salé, AOP), beurre clarifié et de tourage ; huiles (olive, tournesol, colza, arachide, noix…) et leurs usages ; graisses animales ; points de fumée.",
+       "resume": "Beurre (82 % de matière grasse, doux, demi-sel, salé, cru, extra-fin, fin, AOP Charentes-Poitou, Isigny et Bresse, beurre de tourage, concentré), beurre clarifié et beurre noisette ; graisses animales (canard, oie, saindoux, suif) ; repères sur les huiles et le point de fumée.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 25,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-17"
       }
      ]
     },
     {
      "id": "laits-fermentes",
      "titre": "Laits fermentés et yaourts",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "laits-fermentes-produit",
+       "titre": "Les laits fermentés et les yaourts",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Yaourt (deux ferments vivants, 10 millions par gramme), yaourt grec et à la grecque, laits fermentés (lait ribot, babeurre, kéfir, lait caillé), crème aigre, labneh et skyr ; usages en cuisine (marinades, sauces froides, pâtisserie), stabiliser un yaourt à la cuisson, faire son yaourt.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 458,
+       "difficulte": 2,
+       "publie": "2026-12-17"
+      }
+     ]
     }
    ]
   },
@@ -9302,7 +9351,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 55 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9313,7 +9362,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9324,7 +9373,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 107 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9346,7 +9395,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 59 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 61 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9357,7 +9406,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 96 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9401,7 +9450,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9434,7 +9483,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 80 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

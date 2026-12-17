@@ -45,7 +45,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Semoule de blé dur** (en : *durum wheat semolina*) : Farine granuleuse de blé dur, riche en gluten. → [Cuire les pâtes](fiche:cuisson-pates), [Les pâtes sèches](fiche:pates-seches-produit)
 - **Sénevé** : Ancien nom de la graine de moutarde. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines)
 - **Sépia** : Encre de seiche ; aussi le nom latin de la seiche. → [Préparer les céphalopodes (seiche, calamar, poulpe)](fiche:preparer-cephalopodes)
-- **Serrer** : Fouetter vivement des blancs en fin de montage pour les raffermir. → [L'œuf de poule](fiche:oeuf)
+- **Serrer** (en : *to tighten*) : Fouetter vivement des blancs en fin de montage pour les raffermir. → [L'œuf de poule](fiche:oeuf)
 - **Sertão** : L'intérieur semi-aride du Nordeste. → [Le Brésil](fiche:bresil)
 - **Service à la française** : Tous les plats d'un même service posés ensemble sur la table. → [Histoire de la cuisine française](fiche:histoire-cuisine-francaise)
 - **Service à la russe** : Les plats servis l'un après l'autre. → [Auguste Escoffier](fiche:auguste-escoffier), [Histoire de la cuisine française](fiche:histoire-cuisine-francaise)
