@@ -15,6 +15,8 @@ import "./vues/recherche.js";
 import "./vues/reglages.js";
 import "./vues/outils.js";
 import "./vues/carnet.js";
+import "./vues/mesrecettes.js";
+import "./vues/imprimer.js";
 
 // ───────────── Démarrage ─────────────
 // Les modules (outils, carnet) s'enregistrent dans ENC avant le démarrage.

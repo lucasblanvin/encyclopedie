@@ -57,7 +57,9 @@ async function vueAccueil() {
           <span class="s-num">${l.id !== "annexes" ? ILLU.romain(l.numero) : "✦"}</span>
           <span class="s-texte"><span class="s-titre">${esc(l.titre)}</span><span class="s-apercu">${ps.map((p) => esc(p.titre)).join(" · ")}</span></span><span class="s-points" aria-hidden="true"></span>
           <span class="s-nb">${n ? n + (n > 1 ? " fiches" : " fiche") : ps.length + (ps.length > 1 ? " parties" : " partie")}</span></a></li>`;
-      }).join("")}</ol>
+      }).join("")}
+      <li class="livre-perso"><a href="#/mes-recettes"><span class="s-icone">${ILLU.partie("recette")}</span><span class="s-num">✎</span>
+        <span class="s-texte"><span class="s-titre">Mes recettes</span><span class="s-apercu">Mes recettes perso et mes versions des recettes du manuel</span></span><span class="s-points" aria-hidden="true"></span><span class="s-nb">perso</span></a></li></ol>
     </section>`;
   $("#form-recherche").onsubmit = (e) => { e.preventDefault(); location.hash = "#/recherche?q=" + encodeURIComponent(e.target.q.value); };
 }

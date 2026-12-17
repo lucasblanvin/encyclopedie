@@ -41,6 +41,8 @@ E.nouvelleEntreeCarnet = async (champs) => {
   try { const e = normaliserEntree(Object.assign({ id: "c" + Date.now() }, champs)); await ecrire(e); return e.id; }
   catch (x) { toast("Le carnet n'est pas disponible dans ce navigateur"); return null; }
 };
+E.recettesPerso = () => tout().then((l) => l.map(normaliserEntree).filter((e) => e.type === "recette")).catch(() => []);
+E.entreeCarnet = (id) => lire(id).then((e) => (e ? normaliserEntree(e) : null)).catch(() => null);
 E.exporterCarnet = () => tout().catch(() => []);
 E.importerCarnet = async (liste) => { for (const e of liste || []) await ecrire(e); };
 
@@ -85,13 +87,14 @@ const TYPES = {
   cours: { nom: "Note de cours", desc: "Ce que tu apprends au CFA : techno, sciences, gestion", rub: ["matiere", "notes", "points"] },
   revision: { nom: "Révision", desc: "Questions et réponses pour l'examen", rub: ["matiere", "points", "qr", "fiche"] },
   idee: { nom: "Idée", desc: "À noter vite pour ne pas l'oublier", rub: ["notes"] },
+  levain: { nom: "Levain", desc: "Rafraîchis, rappels, journal de ton levain", rub: ["notes", "rafraichis"] },
 };
 const STATUTS = [["", "—"], ["encours", "En cours"], ["reussi", "Réussi"], ["rate", "Raté"], ["refaire", "À refaire"]];
 const MATIERES = ["Technologie culinaire", "Sciences appliquées", "Gestion", "Pratique", "Hygiène", "Prévention santé environnement", "Autre"];
 const RUB = {
   objectif: "Objectif", fiche: "Fiche du manuel liée", ingredients: "Ingrédients", etapes: "Étapes", journal: "Journal de suivi",
   resultat: "Résultat", ameliorer: "À améliorer la prochaine fois", dressage: "Dressage", accords: "Accords", rendement: "Pour combien",
-  astuces: "Astuces", matiere: "Matière", notes: "Notes", points: "Points clés à retenir", qr: "Questions et réponses",
+  astuces: "Astuces", matiere: "Matière", notes: "Notes", points: "Points clés à retenir", qr: "Questions et réponses", rafraichis: "Rafraîchis",
 };
 const AIDE = {
   objectif: "Ce que tu cherches à obtenir (ex. magret séché à 30 % de perte, sauce plus nappante)",
@@ -131,6 +134,7 @@ E.routes.carnet = async function () {
     <div class="filtres" id="cn-types"><button class="chip-btn actif" data-type="">Tout</button>${Object.entries(TYPES).map(([k, t]) => n(k) ? `<button class="chip-btn" data-type="${k}">${t.nom} <small>${n(k)}</small></button>` : "").join("")}</div>
     <div class="filtres" id="cn-statuts">${STATUTS.slice(1).map(([k, l]) => liste.some((e) => e.statut === k) ? `<button class="chip-btn" data-statut="${k}">${l}</button>` : "").join("")}</div>
     <div id="cn-liste"></div>
+    ${liste.length ? `<div class="actions"><button class="btn" id="cn-pdf-tout">PDF du carnet</button></div>` : ""}
     <button class="fab" id="cn-nouveau"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span>Nouvelle entrée</span></button>`;
 
   const carte = (e, i) => {
@@ -156,6 +160,8 @@ E.routes.carnet = async function () {
     $("#cn-liste").innerHTML = l.length ? (f.q || f.type || f.statut ? `<div class="grille-carnet">${l.map(carte).join("")}</div>` : bloc("Épinglées", epingles) + bloc("En cours", enCours) + bloc(epingles.length || enCours.length ? "Toutes les autres" : "", reste))
       : `<div class="vide"><p>${liste.length ? "Aucune entrée ne correspond." : "Ton carnet est vide."}</p><p class="discret">Touche « Nouvelle entrée » : essai, création, recette perso, note de cours, révision ou idée.</p></div>`;
   }
+  const pt = $("#cn-pdf-tout");
+  if (pt) pt.onclick = () => E.pdfCarnet(liste.slice().sort((a, b) => (b.date || "").localeCompare(a.date || "")), "Mon carnet");
   $("#cn-q").oninput = (ev) => { f.q = ev.target.value; dessiner(); };
   $("#cn-tri").onchange = (ev) => { f.tri = ev.target.value; dessiner(); };
   $$("[data-type]", $("#cn-types")).forEach((b) => b.onclick = () => { f.type = b.dataset.type; $$("[data-type]", $("#cn-types")).forEach((x) => x.classList.toggle("actif", x === b)); dessiner(); });
@@ -226,7 +232,10 @@ E.routes["carnet-entree"] = async function (id, qs) {
           <button class="btn btn-plein" id="cn-modifier">Modifier</button>
           <button class="btn" id="cn-epingle">${e.epingle ? "Désépingler" : "Épingler"}</button>
           ${e.ingredients.length ? `<button class="btn" id="cn-courses">Ajouter aux courses</button>` : ""}
+          ${e.type === "recette" && e.ingredients.length ? `<a class="btn btn-plein" href="#/ma-recette/${e.id}">Ouvrir comme une fiche</a>` : ""}
+          ${e.type === "essai" || e.type === "creation" ? `<button class="btn" id="cn-en-recette">En faire une recette perso</button>` : ""}
           <button class="btn" id="cn-claude">Copier pour Claude</button>
+          <button class="btn" id="cn-pdf">PDF</button>
         </div>
         ${a("objectif") ? sec("objectif", e.objectif && `<p>${esc(e.objectif)}</p>`) : ""}
         ${a("rendement") ? sec("rendement", e.rendement && `<p>${esc(e.rendement)}</p>`) : ""}
@@ -235,12 +244,21 @@ E.routes["carnet-entree"] = async function (id, qs) {
         ${a("etapes") ? sec("etapes", lignes(e.etapes).length && `<ol class="cn-etapes">${lignes(e.etapes).map((x) => `<li>${esc(x)}</li>`).join("")}</ol>`) : ""}
         ${a("journal") && e.journal.length ? sec("journal", `${graphe()}<div class="tableau"><table class="cn-journal"><thead><tr><th>Date</th><th>Poids</th><th>Perte</th><th>Notes</th></tr></thead><tbody>
             ${e.journal.map((j) => `<tr><td>${dateCourte(j.date)}</td><td class="num">${j.poids ? esc(j.poids) + "\u00a0g" : "—"}</td><td class="num">${perte(e, j) != null ? E.nombre(perte(e, j), 1) + "\u00a0%" : "—"}</td><td>${esc([j.temp && j.temp + "\u00a0°C", j.hr && j.hr + "\u00a0% HR", j.obs].filter(Boolean).join(" · "))}</td></tr>`).join("")}</tbody></table></div>`) : ""}
+        ${a("rafraichis") && e.journal.length ? sec("rafraichis", `<div class="tableau"><table class="cn-journal"><thead><tr><th>Date</th><th>Levain · farine · eau</th><th>Hydrat.</th><th>Notes</th></tr></thead><tbody>
+            ${e.journal.slice().reverse().map((j) => `<tr><td>${dateCourte(j.date)}</td><td class="num">${[j.levain, j.farine, j.eau].map((x) => (x ? esc(x) : "—")).join(" · ")} g</td><td class="num">${parseFloat(j.farine) && parseFloat(j.eau) ? Math.round(parseFloat(j.eau) / parseFloat(j.farine) * 100) + "\u00a0%" : "—"}</td><td>${esc([j.temp && j.temp + "\u00a0°C", j.obs].filter(Boolean).join(" · "))}</td></tr>`).join("")}</tbody></table></div>`) : ""}
         ${a("notes") ? sec("notes", e.notes && `<div class="cn-texte">${E.md(e.notes)}</div>`) : ""}
         ${a("points") ? sec("points", lignes(e.points).length && `<ul class="cn-points">${lignes(e.points).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`) : ""}
         ${a("qr") ? sec("qr", e.qr.length && `<div class="cn-qr">${e.qr.map((x, i) => `<details class="qr"><summary><span class="qr-n">${i + 1}</span>${esc(x.q)}</summary><p>${esc(x.r)}</p></details>`).join("")}</div><p class="discret">Touche une question pour voir la réponse.</p>`) : ""}
         ${["dressage", "accords", "resultat", "astuces", "ameliorer"].filter(a).map((r) => sec(r, e[r] && `<div class="cn-texte">${E.md(e[r])}</div>`)).join("")}
       </article>`;
     $("#cn-modifier").onclick = () => { edition = true; dessiner(); };
+    $("#cn-pdf").onclick = () => E.pdfCarnet([e], e.titre || "Carnet");
+    const er = $("#cn-en-recette");
+    if (er) er.onclick = async () => {
+      const r = normaliserEntree(Object.assign(structuredClone(e), { id: "c" + Date.now(), type: "recette", titre: e.titre.replace(/,?\s*essai\s*n?°?\s*\d*\s*$/i, ""), date: aujourdhui(), statut: "", journal: [], epingle: false, rappel: "",
+        astuces: [e.astuces, e.ameliorer && "À améliorer : " + e.ameliorer].filter(Boolean).join("\n\n") }));
+      await ecrire(r); toast("Recette perso créée : elle est dans Mes recettes"); location.hash = "#/carnet-entree/" + r.id;
+    };
     $("#cn-epingle").onclick = async () => { e.epingle = !e.epingle; await enregistrer(); toast(e.epingle ? "Épinglée en haut du carnet" : "Désépinglée"); lecture(); };
     const c = $("#cn-courses");
     if (c) c.onclick = () => E.ajouterCourses({ titre: e.titre, recette: { ingredients: [{ items: e.ingredients.map((x) => ({ nom: x.nom, qte: parseFloat(String(x.qte).replace(",", ".")) || null, unite: x.unite || "" })) }] } }, 1);
@@ -294,6 +312,18 @@ E.routes["carnet-entree"] = async function (id, qs) {
             <input id="j-hr" class="champ" inputmode="decimal" placeholder="Humidité (%)" aria-label="Humidité">
             <input id="j-obs" class="champ" placeholder="Observation" aria-label="Observation">
             <button class="btn" id="j-ajout">Ajouter le relevé</button></div></section>` : ""}
+        ${a("rafraichis") ? `<section class="c-bloc"><h3>${RUB.rafraichis}</h3>
+          <label class="cn-obj">Prochain rafraîchi<input type="date" data-champ="rappel" class="champ" value="${e.rappel}"></label>
+          <div class="actions">${[1, 2, 7].map((n) => `<button class="btn btn-discret" data-rappel="${n}">Dans ${n} jour${n > 1 ? "s" : ""}</button>`).join("")}</div>
+          ${e.journal.length ? `<ul class="cn-releves">${e.journal.map((j, i) => `<li><b>${dateCourte(j.date)}</b> ${[j.levain, j.farine, j.eau].map((x) => x || "—").join(" · ")} g ${esc([j.temp && j.temp + " °C", j.obs].filter(Boolean).join(" · "))}<button class="btn-texte" data-suppr-j="${i}">retirer</button></li>`).join("")}</ul>` : ""}
+          <div class="c-journal">
+            <input type="date" id="r-date" class="champ" value="${aujourdhui()}" aria-label="Date du rafraîchi">
+            <input id="r-levain" class="champ" inputmode="decimal" placeholder="Levain (g)" aria-label="Levain gardé">
+            <input id="r-farine" class="champ" inputmode="decimal" placeholder="Farine (g)" aria-label="Farine">
+            <input id="r-eau" class="champ" inputmode="decimal" placeholder="Eau (g)" aria-label="Eau">
+            <input id="r-temp" class="champ" inputmode="decimal" placeholder="T° (°C)" aria-label="Température">
+            <input id="r-obs" class="champ" placeholder="Observation (a doublé en 5 h…)" aria-label="Observation">
+            <button class="btn" id="r-ajout">Ajouter le rafraîchi</button></div></section>` : ""}
         ${a("notes") ? champ("notes", 6) : ""}
         ${a("points") ? champ("points", 4) : ""}
         ${a("qr") ? `<section class="c-bloc"><h3>${RUB.qr}</h3>${e.qr.map((x, i) => `<div class="cn-qr-ed"><input class="champ" data-qr="${i}" data-k="q" value="${esc(x.q)}" placeholder="Question"><textarea class="champ" data-qr="${i}" data-k="r" rows="2" placeholder="Réponse">${esc(x.r)}</textarea><button class="btn-texte" data-suppr-qr="${i}">retirer</button></div>`).join("")}
@@ -334,6 +364,17 @@ E.routes["carnet-entree"] = async function (id, qs) {
       if (!e.statut) e.statut = "encours";
       await enregistrer(); dessiner(); toast("Relevé ajouté");
     };
+    const ra = $("#r-ajout");
+    if (ra) ra.onclick = async () => {
+      const v = (id) => $(id).value.replace(",", ".").trim();
+      e.journal.push({ date: $("#r-date").value, levain: v("#r-levain"), farine: v("#r-farine"), eau: v("#r-eau"), temp: v("#r-temp"), obs: $("#r-obs").value.trim() });
+      e.journal.sort((x, y) => x.date.localeCompare(y.date));
+      await enregistrer(); dessiner(); toast("Rafraîchi noté");
+    };
+    $$("[data-rappel]").forEach((b) => b.onclick = async () => {
+      const d = new Date(); d.setDate(d.getDate() + +b.dataset.rappel); e.rappel = d.toISOString().slice(0, 10);
+      await enregistrer(); dessiner(); toast("Rappel le " + dateFr(e.rappel));
+    });
     $$("[data-suppr-j]").forEach((b) => b.onclick = async () => { e.journal.splice(+b.dataset.supprJ, 1); await enregistrer(); dessiner(); });
     $("#c-fini").onclick = async () => {
       clearTimeout(minuterie); await enregistrer();

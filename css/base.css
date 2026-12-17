@@ -853,3 +853,34 @@ html .chapitres.compacte .carte-fiche .badge { position: static; order: 3; }
 .alerte-sal { margin: 8px 0 0; padding: 10px 12px; border-radius: var(--rayon); background: color-mix(in srgb, #c0392b 14%, transparent); color: color-mix(in srgb, #c0392b 80%, var(--ink)); font-weight: 600; }
 .conv-table.coeur li span { flex: 1; }
 .conv-table.coeur li b { text-align: right; }
+.cc-sans-photo.cc-levain, .cn-pastille.cc-levain { background: #eadfc8; }
+.perso-bandeau { margin: 0 0 10px; font-size: .85rem; color: var(--ink2); }
+/* ── Étape 2.7 : PDF sobre et imprimable (noir et blanc, A4) ── */
+#impression { display: none; }
+@page { size: A4; margin: 15mm 14mm; }
+@media print {
+  html.impression body > *:not(#impression) { display: none !important; }
+  html.impression, html.impression body { background: #fff !important; color: #000 !important; }
+  html.impression body::before, html.impression body::after { display: none !important; }
+  html.impression #impression { display: block; font: 10.5pt/1.4 "EB Garamond", Georgia, serif; color: #000; }
+  #impression * { color: #000 !important; background: none !important; box-shadow: none !important; text-shadow: none !important; }
+  #impression a { text-decoration: none; }
+  #impression .im-fiche { break-after: page; }
+  #impression .im-fiche:last-child { break-after: auto; }
+  #impression h1 { font-size: 20pt; margin: 2pt 0 4pt; font-weight: 600; line-height: 1.15; }
+  #impression h3 { font-size: 12pt; margin: 10pt 0 3pt; border-bottom: .6pt solid #000; padding-bottom: 1pt; break-after: avoid; }
+  #impression h4 { font-size: 9pt; margin: 6pt 0 2pt; text-transform: uppercase; letter-spacing: .08em; }
+  #impression .im-sur { font-size: 8.5pt; text-transform: uppercase; letter-spacing: .1em; margin: 0; }
+  #impression .im-resume, #impression .im-meta { font-style: italic; margin: 2pt 0; }
+  #impression .im-recette { display: grid; grid-template-columns: 38% 1fr; gap: 0 14pt; }
+  #impression ul, #impression ol { margin: 2pt 0; padding-left: 14pt; }
+  #impression .im-ingr ul { list-style: none; padding: 0; }
+  #impression li { margin: 1.5pt 0; break-inside: avoid; }
+  #impression .im-note { margin: 1pt 0 0; font-style: italic; font-size: 9pt; }
+  #impression .im-table { width: 100%; border-collapse: collapse; font-size: 9.5pt; }
+  #impression .im-table td, #impression table td, #impression table th { border-bottom: .4pt solid #888; padding: 2pt 4pt 2pt 0; vertical-align: top; text-align: left; }
+  #impression table { border-collapse: collapse; width: 100%; font-size: 9.5pt; }
+  #impression .im-photos img { max-width: 48%; max-height: 70mm; margin: 4pt 4pt 0 0; filter: grayscale(1); }
+  #impression footer { margin-top: 10pt; font-size: 8pt; border-top: .4pt solid #000; padding-top: 2pt; }
+  #impression .im-notes { border: .6pt solid #000; padding: 4pt 6pt; margin-top: 8pt; }
+}

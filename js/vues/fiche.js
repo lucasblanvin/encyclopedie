@@ -205,8 +205,10 @@ function menuFiche(f) {
   d.className = "feuille";
   d.innerHTML = `<div class="feuille-poignee"></div><p class="feuille-titre">${esc(f.titre)}</p>
     ${r ? `<button data-m="courses"><svg viewBox="0 0 24 24"><path d="M4 5h2l2 11h10l2-8H7"/><circle cx="9.5" cy="19.5" r="1.2"/><circle cx="16.5" cy="19.5" r="1.2"/></svg>Ajouter à la liste de courses</button>
-    <button data-m="menu"><svg viewBox="0 0 24 24"><path d="M6 3.5h12v17H6z"/><path d="M9 8h6M9 11.5h6M9 15h4"/></svg>Ajouter à un menu</button>` : ""}
+    <button data-m="menu"><svg viewBox="0 0 24 24"><path d="M6 3.5h12v17H6z"/><path d="M9 8h6M9 11.5h6M9 15h4"/></svg>Ajouter à un menu</button>
+    ${f.perso ? "" : `<button data-m="version"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg>Faire ma version</button>`}` : ""}
     <button data-m="liste"><svg viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></svg>Ranger dans une liste…</button>
+    <button data-m="pdf"><svg viewBox="0 0 24 24"><path d="M7 3.5h7l4 4v13H7z"/><path d="M14 3.5v4h4M10 13h5M10 16.5h5"/></svg>PDF à imprimer ou partager</button>
     <button data-m="maphoto"><svg viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M9 6l1.5-2h3L15 6"/></svg>Ajouter ma photo</button>
     <a href="${photos}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M20.5 16l-5-5-8 8"/></svg>Voir des photos sur internet</a>
     <button data-m="fermer" class="feuille-fermer">Fermer</button>`;
@@ -218,6 +220,8 @@ function menuFiche(f) {
     d.close();
     if (b.dataset.m === "courses" && ENC.ajouterCourses) ENC.ajouterCourses(f, facteurs[f.id] || 1);
     else if (b.dataset.m === "menu" && ENC.ajouterMenu) setTimeout(() => ENC.ajouterMenu(f), 50);
+    else if (b.dataset.m === "pdf" && ENC.pdfFiche) setTimeout(() => ENC.pdfFiche(f), 50);
+    else if (b.dataset.m === "version" && ENC.faireMaVersion) ENC.faireMaVersion(f);
     else if (b.dataset.m === "liste" && ENC.rangerListe) setTimeout(() => ENC.rangerListe(f), 50);
     else if (b.dataset.m === "maphoto") { const i = $("#mp-fichier"); if (i) { i.closest("section").scrollIntoView({ behavior: "smooth" }); i.click(); } }
   };

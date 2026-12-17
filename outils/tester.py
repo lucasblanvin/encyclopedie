@@ -68,7 +68,7 @@ def pages_par_defaut():
             vus.add(f["type"])
             pages.append("fiche/" + f["id"])
     pages += ["recherche?q=beurre", "outils", "avec", "prix", "coeur", "salaison", "index?vue=mots", "saisons", "menus", "convertisseur", "favoris",
-              "carnet", "reglages", "reglages/apparence"]
+              "mes-recettes", "carnet", "reglages", "reglages/apparence"]
     return pages
 
 
@@ -170,6 +170,7 @@ SCENARIO = [
     ("ouvrir une recette", "fiche/blanquette-de-veau", ""),
     ("couverts +1", None, "document.querySelector('[data-pas=\"1\"]').click()"),
     ("onglet Étapes", None, "document.querySelector('[data-onglet-choix=\"etapes\"]').click()"),
+    ("PDF d'une fiche", None, "document.querySelector('[data-act=\"plus\"]').click(); setTimeout(() => { document.querySelector('[data-m=\"pdf\"]').click(); setTimeout(() => document.querySelector('dialog [value=\"oui\"]').click(), 300); }, 300)"),
     ("onglet Savoir", None, "document.querySelector('[data-onglet-choix=\"savoir\"]').click()"),
     ("replier une section", None, "document.querySelector('.sec-titre').click()"),
     ("table des matières de la fiche", None, "document.querySelector('[data-toc]').click()"),

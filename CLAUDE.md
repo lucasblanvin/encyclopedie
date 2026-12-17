@@ -25,7 +25,8 @@ En cas de doute, la charte l'emporte sur ce fichier.
 - `js/noyau/` : `etat.js` (données perso, objet `S` partagé ; `remplacerS` pour une restauration),
   `libelles.js`, `base.js` (raccourcis, accès aux données), `quantites.js`, `minuteurs.js`, `apparence.js`,
   `navigation.js` (aiguillage), `maj.js` (mises à jour, nouveautés), `enc.js` (contexte partagé `ENC`).
-- `js/vues/` : une page par module (`sommaire`, `fiche`, `cuisine`, `recherche`, `reglages`, `outils`, `carnet`).
+- `js/vues/` : une page par module (`sommaire`, `fiche`, `cuisine`, `recherche`, `reglages`, `outils`, `carnet`,
+  `mesrecettes` (livre « Mes recettes », « Faire ma version »), `imprimer` (PDF)).
   Chaque page s'enregistre elle-même : `ENC.routes.<nom> = fonction(id, qs)` (accueil : `ENC.routes[""]`).
   Une erreur dans une page est attrapée par l'aiguillage et signalée aux tests.
 - Données perso de Lucas (favoris, notes, prix, réglages, carnet, photos) : `localStorage` et IndexedDB du

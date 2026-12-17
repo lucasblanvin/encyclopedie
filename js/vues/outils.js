@@ -185,7 +185,7 @@ E.routes.menus = async function () {
         <label class="prog-debut">Heure de service <input type="time" data-service="${i}" value="${esc(m.service || "12:00")}"></label>
         <div class="retro-liste" id="retro-${i}"></div></details>` : ""}
       <div class="actions"><button class="btn" data-courses="${i}">Tout mettre en liste de courses</button>
-        ${m.fiches.length ? `<button class="btn btn-plein" data-cuisiner="${i}">Cuisiner ce menu</button>` : ""}</div></section>`).join("")
+        ${m.fiches.length ? `<button class="btn btn-plein" data-cuisiner="${i}">Cuisiner ce menu</button><button class="btn" data-pdf="${i}">PDF du menu</button>` : ""}</div></section>`).join("")
       : `<div class="vide"><p>Aucun menu.</p><p class="discret">Sur une recette, touche « Ajouter à un menu » : repas maison, entraînement à l'épreuve du CAP ou menu dégustation.</p></div>`}`;
   $$("[data-suppr]").forEach((b) => b.onclick = () => { S.menus.splice(+b.dataset.suppr, 1); E.sauver(); E.routes.menus(); });
   $$("[data-retirer]").forEach((b) => b.onclick = () => { const [i, j] = b.dataset.retirer.split(":").map(Number); S.menus[i].fiches.splice(j, 1); E.sauver(); E.routes.menus(); });
@@ -199,6 +199,7 @@ E.routes.menus = async function () {
   };
   $$("[data-retro]").forEach((d) => d.addEventListener("toggle", () => { if (d.open) dessinerRetro(+d.dataset.retro); }));
   $$("[data-service]").forEach((c) => c.onchange = () => { S.menus[+c.dataset.service].service = c.value || "12:00"; E.sauver(); dessinerRetro(+c.dataset.service); });
+  $$("[data-pdf]").forEach((b) => b.onclick = () => E.pdfMenu(S.menus[+b.dataset.pdf]));
   $$("[data-cuisiner]").forEach((b) => b.onclick = async () => {
     const m = S.menus[+b.dataset.cuisiner];
     const fs = (await Promise.all(m.fiches.map((id) => E.fiche(id).catch(() => null)))).filter((f) => f && f.recette);

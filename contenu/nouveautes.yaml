@@ -1,5 +1,12 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-17
+  titre: "Mes recettes, ma version, le levain et les PDF"
+  details:
+    - "Nouveau livre « Mes recettes » (en bas de la table des matières) : tes recettes perso s'ouvrent comme des fiches, avec quantités recalculables et mode cuisine"
+    - "« Faire ma version » dans le menu d'une recette : une copie à modifier dans le carnet, l'originale ne change pas"
+    - "Carnet : « En faire une recette perso » sur un essai réussi ; nouveau type « Levain » (rafraîchis, hydratation, rappel du prochain rafraîchi)"
+    - "PDF sobre en noir et blanc, une recette par page A4 : d'une fiche (menu ⋯), d'un menu, de Mes recettes, du carnet ou d'une entrée ; notes perso au choix. Dans Firefox, choisir « Enregistrer au format PDF »"
+- date: 2026-12-17
   titre: "Trois nouveaux outils de calcul"
   details:
     - "Coût et prix de vente : coefficient, TVA (10 %, 5,5 %, 20 %), prix HT et TTC, marge, ratio ; ou du prix visé au coefficient. Accessible aussi depuis la fiche technique d'une recette"
