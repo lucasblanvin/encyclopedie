@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -56,7 +56,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Trancher** : Se séparer en grains. → [Crème anglaise](fiche:creme-anglaise), [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines), [La sauce béarnaise](fiche:sauce-bearnaise), [La sauce hollandaise](fiche:sauce-hollandaise)
 - **Tréfilage** (en : *extrusion*) : Mise en forme de la pâte en la poussant à travers une filière. → [Les pâtes sèches](fiche:pates-seches-produit)
 - **Trempage** (en : *soaking*) : Réhydratation dans l'eau froide. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
-- **Tripier** : Commerçant spécialisé dans les abats. → [Les abats](fiche:abats)
+- **Trichine** (en : *Trichinella*) : Ver parasite. → [Le porc](fiche:porc-produit)
+- **Tripier** (en : *tripe butcher, offal butcher*) : Commerçant spécialisé dans les abats. → [Les abats](fiche:abats)
 - **Triploïde** (en : *triploid oyster*) : Huître stérile d'écloserie. → [Les huîtres](fiche:les-huitres)
 - **Trognon** (en : *core*) : Partie centrale dure du chou. → [Les choux](fiche:choux), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Trompe-l'œil** : Création qui imite parfaitement un autre objet (ici un fruit). → [Cédric Grolet](fiche:cedric-grolet)

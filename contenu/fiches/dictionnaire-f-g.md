@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 96 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -23,7 +23,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ficeler** : Maintenir une pièce avec de la ficelle de cuisine pour qu'elle garde sa forme à la cuisson. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
 - **Fiche de données de sécurité (FDS)** : Document du fabricant qui décrit les dangers d'un produit et les précautions. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
 - **Fiche technique** : Document qui décrit une recette : ingrédients, quantités, étapes, coût et rendement. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
-- **Fiel** : Vésicule biliaire. → [Les abats](fiche:abats)
+- **Fiel** (en : *gall bladder*) : Vésicule biliaire. → [Les abats](fiche:abats)
 - **FIFO** : « Premier entré, premier sorti » : on utilise d'abord les produits les plus anciens. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
 - **Fil** : Le tranchant de la lame. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux)
 - **Filet** : Partie charnue levée le long de l'arête d'un poisson ; en boucherie, muscle tendre situé sous les lombes. → [Lever les filets d'un poisson](fiche:lever-filets)
@@ -46,7 +46,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Food truck** : Camion-cuisine. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Forestière** (en : *forestière, with mushrooms*) : Garniture aux champignons. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Fouler** : Presser dans le chinois (à éviter pour un fond clair). → [Fond blanc de veau](fiche:fond-blanc-veau)
-- **Fraise** : Mésentère (membrane de l'intestin) du veau. → [Les abats](fiche:abats)
+- **Fraise** (en : *caul, mesentery*) : Mésentère (membrane de l'intestin) du veau. → [Les abats](fiche:abats)
 - **Fraiser** : Écraser une pâte avec la paume. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Frasage** : Première phase du pétrissage : mélanger farine et eau à petite vitesse jusqu'à une pâte homogène. → [Pain de seigle d'Éric Kayser](fiche:pain-de-seigle-kayser)
 - **Frémir** : Être au bord de l'ébullition.
@@ -100,6 +100,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Grainer** : Se séparer en grumeaux (blancs trop battus). → [Les meringues (française, italienne, suisse)](fiche:meringues)
 - **Grand cru** / **first flush** : Thé de la première récolte de printemps (Darjeeling). → [Le thé](fiche:le-the)
 - **Grand veneur** : Sauce poivrade à la groseille et à la crème. → [Le gibier](fiche:le-gibier)
+- **Gras de couverture** (en : *fat cover*) : Gras sous la peau. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Gratiner** : Faire dorer la surface d'un plat sous la salamandre ou au four (souvent avec fromage, chapelure ou sauce). → [Les modes de cuisson](fiche:modes-de-cuisson)
 - **Gravlax** (en : *gravlax*) : Saumon cru salé-sucré à l'aneth. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Grelot** (en : *pearl onion, button onion*) : Petit oignon rond. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
@@ -107,6 +108,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Griller** : Cuire par contact avec une source de chaleur vive (gril, plancha, braise), sans liquide. → [Griller](fiche:griller)
 - **Griotte** (en : *morello cherry, sour cherry*) : Cerise acide, pour la cuisson. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Gros boulé** : Stade de cuisson du sucre vers 118 à 121 °C. → [Les meringues (française, italienne, suisse)](fiche:meringues)
+- **Gros bovin** (en : *adult bovine*) : Bovin de 8 mois et plus. → [Le bœuf](fiche:boeuf-produit)
 - **Gruau** (en : *strong flour, high-protein flour*) : Farine riche en gluten. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Gsaa** : Grand plat pour rouler le couscous. → [Le Maroc](fiche:maroc)
 - **Gulyás** : Goulasch, soupe de bœuf au paprika. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)

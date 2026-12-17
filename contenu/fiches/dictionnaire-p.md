@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -51,7 +51,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pépin** (en : *pip, seed*) : Petite graine des fruits à pépins. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Périgueux**, **périgourdine** (en : *Périgueux sauce, à la périgourdine*) : Sauce et apprêts à la truffe. → [Les truffes](fiche:truffes-produit)
 - **Persillade** : Mélange d'ail et de persil hachés. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
-- **Persillé** : Pâte veinée de moisissures, qui rappellent le persil haché. → [Le roquefort (AOP)](fiche:roquefort), [Les viandes de boucherie](fiche:viandes-boucherie)
+- **Persillé** (en : *marbling*) : Pâte veinée de moisissures, qui rappellent le persil haché. → [Le roquefort (AOP)](fiche:roquefort), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Pétale de tomate** (en : *tomato petal*) : Quartier de tomate mondé et épépiné. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
 - **Petisco** : Petite assiette à partager. → [Le Brésil](fiche:bresil)
 - **Petit-lait** : Partie aqueuse et blanche du beurre fondu. → [Les beurres composés et les beurres cuits](fiche:beurres-composes)
@@ -94,6 +94,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Polvilho doce / azedo** : Fécule de manioc non fermentée / fermentée. → [Le Brésil](fiche:bresil)
 - **Pommade** : Consistance d'une crème épaisse, obtenue en ramollissant le beurre. → [Les beurres composés et les beurres cuits](fiche:beurres-composes), [Crème au beurre](fiche:creme-au-beurre), [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
 - **Pommes tournées** (en : *turned potatoes*) : Pommes de terre taillées en forme de petits tonneaux réguliers (cocotte, château, anglaise). → [La pomme de terre](fiche:pomme-de-terre-produit)
+- **Porc charcutier** (en : *pig for slaughter*) : Porc élevé pour sa viande. → [Le porc](fiche:porc-produit)
 - **Pörkölt** : Ragoût hongrois au paprika. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 - **Porte-filtre** : La poignée qui contient le café sur la machine. → [Le café](fiche:le-cafe)
 - **Porteur sain** : Personne qui porte un microbe sans être malade et peut le transmettre. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)

@@ -1638,25 +1638,50 @@
     {
      "id": "races-labels",
      "titre": "Races, labels et maturation",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "viandes-boucherie",
+       "titre": "Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Règles communes au bœuf, au veau, à l'agneau et au porc : catégories de morceaux et cuissons, classement européen des carcasses (catégories, conformation SEUROP, engraissement), signes de qualité, races, qualité de la viande, maturation (rassis, sous vide, dry aged), étiquetage et origine en restaurant, conservation, sécurité.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 410,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "boeuf",
      "titre": "Bœuf",
      "fiches": [
       {
-       "id": "viandes-boucherie",
-       "titre": "Les viandes de boucherie",
+       "id": "boeuf-produit",
+       "titre": "Le bœuf",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Bœuf, veau, agneau, porc ; les catégories et les morceaux selon la cuisson, la qualité, la maturation, l'étiquetage et l'affichage obligatoire de l'origine en restaurant.",
+       "resume": "Bœuf, vache, génisse, taurillon : races, AOP (Charolles, Fin Gras du Mézenc, Maine-Anjou, Taureau de Camargue) et Label Rouge, découpe de l'avant et de l'arrière, morceaux et cuissons par catégorie, morceaux du boucher, grammages, cuissons (bleu à bien cuit), maturation, viande hachée et sécurité.",
        "saisons": [
         "toute-annee"
        ],
-       "numero": 410,
+       "numero": 454,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
        "marques": [
         "examen"
-       ]
+       ],
+       "publie": "2026-12-17"
       }
      ]
     },
@@ -1688,12 +1713,54 @@
     {
      "id": "agneau",
      "titre": "Agneau et mouton",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "agneau-produit",
+       "titre": "L'agneau et le mouton",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Agneau de lait, agneau de boucherie, mouton, brebis : AOP prés-salés du Mont-Saint-Michel et de la baie de Somme, Barèges-Gavarnie, IGP (Sisteron, Quercy, Pyrénées, Pauillac…), découpe (gigot, selle, carré, épaule, collier, poitrine), morceaux et cuissons, saisons, choisir, préparer (manchonner un carré), cuire rosé, goût de suif, sécurité.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ],
+       "numero": 453,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "porc",
      "titre": "Porc",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "porc-produit",
+       "titre": "Le porc",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Porc charcutier, races industrielles et races locales (porc noir gascon, basque, cul noir limousin, nustrale), AOP Porc noir de Bigorre et Kintoa, Label Rouge fermier, IGP ; découpe (longe, filet mignon, échine, épaule, jambon, poitrine, travers, jarret, tête, pieds), cuissons, cuisson à cœur, trichinellose et sanglier, hépatite E et foie cru, charcuterie.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 455,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "abats-produits",
@@ -1704,14 +1771,19 @@
        "titre": "Les abats",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Abats blancs et rouges ; préparer ris de veau, rognons, foie, cœur, langue, tête de veau ; dégorger, blanchir, parer ; règles d'hygiène.",
+       "resume": "Abats blancs et rouges ; préparer ris de veau, rognons, foie, cœur, langue, tête de veau, joues, pieds ; dégorger, blanchir, parer ; matériels à risque spécifiés, foie de porc et hépatite E, conservation, grands plats d'abats.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 1,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-17"
       }
      ]
     }
@@ -9197,7 +9269,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 104 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9208,7 +9280,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 49 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 50 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9230,7 +9302,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 96 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9274,7 +9346,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9307,7 +9379,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

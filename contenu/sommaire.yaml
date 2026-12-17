@@ -257,19 +257,19 @@ livres:
     chapitres:
     - id: races-labels
       titre: Races, labels et maturation
-      fiches: []
+      fiches: [viandes-boucherie]
     - id: boeuf
       titre: Bœuf
-      fiches: [viandes-boucherie]
+      fiches: [boeuf-produit]
     - id: veau
       titre: Veau
       fiches: [veau]
     - id: agneau
       titre: Agneau et mouton
-      fiches: []
+      fiches: [agneau-produit]
     - id: porc
       titre: Porc
-      fiches: []
+      fiches: [porc-produit]
     - id: abats-produits
       titre: Abats
       fiches: [abats]

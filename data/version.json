@@ -1,6 +1,15 @@
 {
- "version": "0c2ebcc7d5",
+ "version": "b14dea774c",
  "nouveautes": [
+  {
+   "date": "2026-12-17",
+   "titre": "Les viandes de boucherie : la partie est complète",
+   "details": [
+    "« Les viandes de boucherie » refaite en fiche commune : catégories de morceaux, classement européen des carcasses (vache R3…), signes de qualité, maturation et dry aged, origine affichée au restaurant",
+    "Nouvelles fiches : le bœuf (découpe de l'avant et de l'arrière, degrés de cuisson, AOP Charolles, Mézenc, Maine-Anjou), l'agneau et le mouton (prés-salés, manchonner un carré), le porc (cuisson à cœur, trichine et sanglier, foie de porc et hépatite E)",
+    "Les abats refaits : histoire, science, foie de porc, erreurs, questions du jury"
+   ]
+  },
   {
    "date": "2026-12-17",
    "titre": "Crustacés, coquillages et céphalopodes : la partie est complète",
@@ -1170,5 +1179,5 @@
    ]
   }
  ],
- "fiches": 452
+ "fiches": 455
 }

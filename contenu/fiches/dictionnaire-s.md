@@ -30,7 +30,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sauce mère** : Sauce de base dont on tire d'autres sauces (les dérivées). → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Saucier** : Chef de partie chargé des sauces et des viandes en sauce. → [La brigade de cuisine](fiche:brigade)
 - **Saumure** : Solution salée. → [Les marinades et les saumures](fiche:marinades)
-- **Saumurer** : Plonger un aliment dans une saumure (eau salée, parfois sucrée et aromatisée) pour le conserver ou l'assaisonner à cœur. → [Les marinades et les saumures](fiche:marinades)
+- **Saumurer** (en : *to brine*) : Plonger un aliment dans une saumure (eau salée, parfois sucrée et aromatisée) pour le conserver ou l'assaisonner à cœur. → [Le porc](fiche:porc-produit), [Les marinades et les saumures](fiche:marinades)
 - **Sauté** : Ragoût de pièces de viande saisies puis cuites dans une sauce (sauté de veau) ; aussi : cuit à feu vif dans une sauteuse. → [Sauter, sauter déglacer](fiche:sauter)
 - **Sauter** : Cuire vivement dans peu de matière grasse.
 - **Sauteuse** : Récipient à bords évasés. → [Sauter, sauter déglacer](fiche:sauter)

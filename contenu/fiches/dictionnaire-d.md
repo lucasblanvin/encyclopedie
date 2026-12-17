@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 49 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 50 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -27,7 +27,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Déconstruction** : Réinterpréter un plat connu en séparant et en transformant ses éléments. → [Ferran Adrià](fiche:ferran-adria)
 - **Décuire** : Arrêter la cuisson d'un caramel en ajoutant un liquide. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Déglacer** : Dissoudre les sucs avec un liquide. → [Fond brun de veau](fiche:fond-brun-veau), [Sauter, sauter déglacer](fiche:sauter)
-- **Dégorger** (en : *to purge*) : Faire tremper pour éliminer le sang ou l'eau. → [Fumet de poisson](fiche:fumet-poisson), [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
+- **Dégorger** (en : *to soak, to purge*) : Faire tremper pour éliminer le sang ou l'eau. → [Les abats](fiche:abats), [Fumet de poisson](fiche:fumet-poisson), [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
 - **Dégraisser** : Retirer la graisse qui remonte en surface. → [Fond blanc de veau](fiche:fond-blanc-veau)
 - **Délayer** : Mélanger une poudre à un liquide froid. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon)
 - **Demi-deuil** : Volaille aux lamelles de truffe glissées sous la peau (noir sur blanc). → [Paul Bocuse](fiche:paul-bocuse)
@@ -57,6 +57,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dorure** : Œuf battu (parfois avec un peu d'eau ou de lait) passé au pinceau pour faire briller. → [L'œuf de poule](fiche:oeuf)
 - **Dresser** : Disposer sur le plat ou l'assiette. → [Le service, les annonces et la mise en place](fiche:annonces-service)
 - **Drupe** (en : *drupe, stone fruit*) : Fruit à noyau. → [Les familles de fruits](fiche:fruits-familles), [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
+- **Dry aged** (en : *dry-aged*) : Maturé à sec, à l'air. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Du Barry** (en : *Du Barry, with cauliflower*) : Appellation des plats au chou-fleur. → [Les choux](fiche:choux)
 - **DUERP** : Document unique d'évaluation des risques professionnels. → [La sécurité au travail en cuisine](fiche:securite-cuisine)
 - **Dukkah** : Mélange égyptien (le nom vient du verbe « piler ») de noisettes, sésame, coriandre et cumin grillés, concassés grossièrement. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)

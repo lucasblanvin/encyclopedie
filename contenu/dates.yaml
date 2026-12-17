@@ -1,10 +1,11 @@
 # Dates de publication et de reprise des fiches, tenues par construire.py (badges Nouveau et Revu).
 # Ne pas modifier à la main. « avant-reprise » = fiche de la première version.
-abats: {publie: avant-reprise}
+abats: {publie: avant-reprise, revu: 2026-12-17}
 accords-bieres-thes-sans-alcool: {publie: avant-reprise}
 accords-guide-rapide: {publie: avant-reprise}
 accords-mets-vins: {publie: avant-reprise}
 affuter-couteaux: {publie: avant-reprise}
+agneau-produit: {publie: 2026-12-17}
 agrumes-produit: {publie: 2026-12-17}
 alain-chapel: {publie: avant-reprise}
 alain-ducasse: {publie: avant-reprise}
@@ -34,6 +35,7 @@ black-cod-miso-nobu: {publie: avant-reprise}
 blanquette-de-veau: {publie: avant-reprise, revu: 2026-12-17}
 blanquette-lotte-devreker: {publie: avant-reprise}
 boeuf-bourguignon: {publie: avant-reprise}
+boeuf-produit: {publie: 2026-12-17}
 bouillabaisse-passedat: {publie: avant-reprise}
 bouillon-legumes: {publie: avant-reprise}
 braiser: {publie: avant-reprise}
@@ -317,6 +319,7 @@ poivres: {publie: avant-reprise}
 pomme-de-terre-produit: {publie: avant-reprise, revu: 2026-12-17}
 pommes-de-terre-cuissons: {publie: avant-reprise}
 porc-braise-rouge: {publie: avant-reprise}
+porc-produit: {publie: 2026-12-17}
 pot-au-feu: {publie: avant-reprise}
 potage-parmentier: {publie: avant-reprise}
 poulet-au-beurre: {publie: avant-reprise}
@@ -430,7 +433,7 @@ truite-fumee-meder: {publie: avant-reprise}
 vanille: {publie: avant-reprise}
 veau: {publie: 2026-12-17}
 veau-artichauts-risdonne: {publie: avant-reprise}
-viandes-boucherie: {publie: avant-reprise}
+viandes-boucherie: {publie: avant-reprise, revu: 2026-12-17}
 vinaigre-butternut-noma: {publie: avant-reprise}
 vinaigrette-sauces-froides: {publie: avant-reprise}
 vinification: {publie: avant-reprise}
