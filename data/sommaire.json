@@ -1938,16 +1938,15 @@
        "titre": "Le piment d'Espelette",
        "type": "epice",
        "niveau": "CAP",
-       "resume": "Le piment du Pays basque, AOP : une seule espèce (Capsicum annuum, variété Gorria), dix communes, trois formes (frais, en corde, en poudre). Piquant fort mais non brûlant, parfum fruité. Le remplaçant du poivre dans la cuisine basque.",
+       "resume": "Le piment du Pays basque, AOP : une seule espèce (Capsicum annuum, type Gorria), dix communes, trois formes (frais, en corde, en poudre). Piquant fort mais non brûlant, arômes fruités et grillés. Le remplaçant du poivre dans la cuisine basque.",
        "saisons": [
         "ete",
         "automne"
        ],
        "nom_origine": "Ezpeletako biperra (basque)",
        "numero": 289,
-       "marques": [
-        "examen"
-       ]
+       "difficulte": 1,
+       "revu": "2026-12-17"
       },
       {
        "id": "paprikas-pimenton",
@@ -8681,7 +8680,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8703,7 +8702,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 48 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 49 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8725,7 +8724,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 48 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 49 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

@@ -14,7 +14,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | --- | --- | --- |
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
-| 3. Fiches modèles | Une vraie fiche par type (recette, technique, produit, famille, épice, fromage, vin, cépage, pays, région, province, chef, histoire, article), validée par Lucas | En cours (recette, technique, produit et famille publiés le 17/12/2026, en attente de validation) |
+| 3. Fiches modèles | Une vraie fiche par type (recette, technique, produit, famille, épice, fromage, vin, cépage, pays, région, province, chef, histoire, article), validée par Lucas | En cours (recette, technique, produit, famille et épice publiés le 17/12/2026, en attente de validation) |
 | 4. Reprise du contenu | Par lots (une partie entière), dans l'ordre du sommaire, Le métier en dernier | À faire |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
@@ -68,6 +68,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 17/12/2026 | Étape 3, fiche modèle épice | « Le piment d'Espelette » refaite d'après le cahier des charges AOP de 2024 : botanique, cycle de production (plantation, récolte au 15 décembre, mûrissement 15 jours, 6,5 kg frais pour 1 kg de poudre), goût et molécules (capsaïcine, caroténoïdes), qualités et fraudes (jugement du 11 mai 2023), formes, usages (quand, combien, comment), plats, accords, conservation, histoire (XVIe siècle, 1650, Larramendi 1745, syndicat 1993, AOC 2000, AOP 2002), erreurs |
 | 17/12/2026 | Étape 3, fiche modèle famille | « Les légumes racines et tubercules » refaite : racine ou tubercule, familles botaniques, tableau des 15 membres (noms scientifiques, saisons, usages), calendrier (Manger Bouger, Bruxelles Environnement), règles communes (choisir ; conserver selon le CTIFL ; préparer ; pertes Betty Bossi ; cuire), science (Hervé This : eau bouillante sauf pomme de terre, fermeté à 45 °C), histoire (carotte, topinambour), nutrition Ciqual, hygiène et allergène céleri, antigaspi, examen et jury |
 | 17/12/2026 | Étape 3, fiche modèle produit | Nouvelle fiche « Le veau » (chapitre Veau) : définition légale (règlements 700/2007 et 1308/2013), types d'élevage, histoire (loi de 1976, boycott de 1980, Label Rouge 1994, IGP 1996, Label Rouge commun 2024), classement des carcasses, signes de qualité, découpe avec étoiles de l'arrêté de 1993 et schéma, pertes et grammages, cuissons, science, nutrition Ciqual, températures de conservation, antigaspi, examen et jury |
 | 17/12/2026 | Étape 3, fiche modèle technique | Les roux réécrits selon la charte : proportions d'Escoffier 1903 (500 g de beurre, 600 g de farine ; velouté, béchamel, potage par litre), repères d'école (*La Cuisine de référence*), gestes pas à pas, science (Hervé This, McGee ; la dextrine d'Escoffier corrigée), erreurs, hygiène, application, vidéo de l'académie de Versailles, histoire (La Varenne 1651). Premier schéma dessiné (chaud sur froid) : les schémas `![Légende](schema:id)` s'affichent désormais, inversés en mode sombre. Blanquette : roux partagé 45 g / 55 g |

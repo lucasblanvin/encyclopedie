@@ -55,7 +55,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pièce montée** : Grande construction décorative en pâtisserie et en sucre (aujourd'hui, surtout la pyramide de choux des mariages). → [Antonin Carême](fiche:antonin-careme)
 - **Pimentón** : Paprika espagnol. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 - **Pincer** : Faire colorer les sucs ou le concentré de tomate. → [Fond brun de veau](fiche:fond-brun-veau), [Rôtir](fiche:rotir)
-- **Piperade** : Plat basque de poivrons, tomates et oignons, relevé de piment d'Espelette. → [Le piment d'Espelette](fiche:piment-espelette)
+- **Piperade** (en : *piperade*) : Spécialité basque de piments et de tomates, souvent liée aux œufs. → [Le piment d'Espelette](fiche:piment-espelette)
 - **Pipérine** : La molécule piquante du poivre. → [Les poivres](fiche:poivres)
 - **Piquage** : Perçage des pains pour aérer la pâte. → [Le roquefort (AOP)](fiche:roquefort)
 - **Pirão** : Bouillie de farine de manioc cuite dans un bouillon de poisson. → [Le Brésil](fiche:bresil)

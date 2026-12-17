@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -17,7 +17,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cacao en poudre** : Cacao dégraissé et moulu, sans sucre. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Calibrer** : Mettre à la même taille. → [Tourner les légumes](fiche:tourner-legumes)
 - **Canneler** : Creuser des sillons sur un légume ou un agrume.
-- **Capsaïcine** : La molécule piquante des piments. → [Les piments](fiche:les-piments)
+- **Capsaïcine** (en : *capsaicin*) : La molécule piquante des piments. → [Les piments](fiche:les-piments), [Le piment d'Espelette](fiche:piment-espelette)
 - **Caraméliser** : Cuire du sucre jusqu'à la couleur caramel ; par extension, colorer en surface un aliment sucré ou glacé. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Carcasse** : Squelette de la volaille après prélèvement des morceaux. → [Fond blanc de volaille](fiche:fond-blanc-volaille)
 - **Casse** : Nom des cannelles autres que celle de Ceylan. → [La cannelle](fiche:cannelle)
@@ -59,6 +59,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Confire** : Cuire lentement et conserver un aliment dans une matière grasse (confit de canard), du sucre (fruits confits) ou du sel (citrons confits). → [Cuisses de canard confites de Magali Martini](fiche:confit-canard-martini), [Citrons confits au sel](fiche:citrons-confits)
 - **Contamination croisée** : Passage de microbes d'un aliment (souvent cru) à un autre (souvent cuit), par les mains, le matériel ou le contact. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Corail** : Glande génitale orangée de la Saint-Jacques. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages), [Préparer et cuire les crustacés](fiche:preparer-crustaces)
+- **Corde de piments** (en : *string of peppers*) : Piments enfilés sur une ficelle et mis à sécher. → [Le piment d'Espelette](fiche:piment-espelette)
 - **Corme** : Le bulbe du crocus. → [Le safran](fiche:safran)
 - **Corser** : Renforcer le goût. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
 - **Côtes de collet** (en : *neck end*) : Morceau du cou du veau, avec os, à chair goûteuse. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)

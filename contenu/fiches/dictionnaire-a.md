@@ -40,6 +40,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Anglaise** : Œuf battu avec un peu d'huile, sel et poivre, pour paner. → [Frire](fiche:frire)
 - **Anisakis** : Ver parasite des poissons de mer. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation)
 - **Antojitos** : « Petites envies » : en-cas à base de maïs (tacos, sopes, quesadillas). → [Le Mexique](fiche:mexique)
+- **AOP** (en : *PDO, protected designation of origin*) : Appellation d'origine protégée, signe européen qui lie un produit à son terroir et à un savoir-faire. → [Le piment d'Espelette](fiche:piment-espelette)
 - **AOT** : Autorisation d'occupation temporaire du domaine public. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Aponévrose** : Membrane nacrée qui entoure les muscles. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Appareil** : Mélange de plusieurs éléments prêt à être utilisé. → [Pâtes à crêpes, à gaufres et à frire](fiche:pate-crepes-frire)
@@ -57,7 +58,6 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Atelier** : Formule de restaurant de Robuchon, au comptoir, cuisine ouverte. → [Joël Robuchon](fiche:joel-robuchon)
 - **Au bleu** : Truite vivante plongée dans un court-bouillon vinaigré. → [Cuire les poissons](fiche:cuire-poissons)
 - **Autocontrôle** : Contrôle fait par le professionnel lui-même. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
-- **Axoa** : Plat basque de veau taillé menu, aux piments. → [Le piment d'Espelette](fiche:piment-espelette)
 
 ## Sources {.sources}
 
