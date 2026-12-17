@@ -40,6 +40,9 @@ En cas de doute, la charte l'emporte sur ce fichier.
    Dans une étape, `[[id]]` affiche la quantité recalculée de l'ingrédient. Mettre entre guillemets
    toute étape ou tout nom qui contient « : » ou une virgule. Les durées (« 15 min », « 1 h 30 ») deviennent
    des minuteurs. Un ingrédient « PM » n'a pas de `qte` et n'est jamais cité par `[[id]]`.
+   Progression (onglet à part) : `progression:` dans `recette:`, liste de `{debut, duree, tache}` (minutes depuis
+   le début du travail, négatif = la veille). Badges : `badges: [examen, classique]`, `fidelite`, `chef` ;
+   « Recette de chef », BP/Chef, Nouveau et Revu sont calculés (dates dans `contenu/dates.yaml`, automatique).
 3. Lien vers une autre fiche : `[texte](fiche:id)`.
 4. Ranger la fiche dans `contenu/sommaire.yaml` (livre → partie → chapitre → liste d'ids), selon
    `docs/sommaire-cible.md`. Une fiche ne vit qu'à un endroit ; ailleurs, un lien.

@@ -77,6 +77,8 @@ Claude la relit au début de chaque session de travail.
 - **Œufs en grammes + nombre** : « 200 g d'œufs entiers (environ 4) ».
 - **Temps détaillés** : actif, cuisson, repos, total ; repère clair « **à commencer la veille** » quand il le faut.
 - **Progression** pour toutes les recettes : l'ordre des tâches et le timing, comme au CAP (onglet à part).
+  Dans l'en-tête, `progression:` = une liste de tâches `{debut: 0, duree: 15, tache: "…"}`, en minutes depuis
+  le début du travail (négatif = la veille ou avant). L'appli affiche l'heure de chaque tâche selon l'heure de début choisie.
 - Étapes par **phases**, numérotées dans chaque phase. Les durées (« 15 min », « 1 h 30 ») deviennent des minuteurs.
 - **Ingrédient introuvable en France** : la recette reste fidèle ; on indique le substitut possible et où trouver l'original.
 - Pain et viennoiserie : recettes pensées pour le **four de maison**.

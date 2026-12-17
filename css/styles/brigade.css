@@ -69,7 +69,7 @@
 [data-style="brigade"][data-variante="inox"] .s-num { font-family: var(--f-deco); color: var(--accent); font-weight: 800; }
 [data-style="brigade"][data-variante="inox"] .s-titre { font-weight: 700; }
 [data-style="brigade"][data-variante="inox"] .badge { border-radius: 2px; background: #141414; color: #f4f4f4; letter-spacing: .14em; font-family: var(--f-deco); font-weight: 800; }
-[data-style="brigade"][data-variante="inox"] .badge-CAP { background: var(--signal); color: #fff; }
+[data-style="brigade"][data-variante="inox"] .badge-examen { background: var(--signal); color: #fff; }
 /* Fiche */
 [data-style="brigade"][data-variante="inox"] .fiche .hero { --hero-fond: var(--surface2); border-bottom: 4px solid var(--signal); }
 [data-style="brigade"][data-variante="inox"] .fiche .fiche-tete { background: var(--rivets), var(--plaque); color: #fff; margin: 0 -6px; padding: 22px 20px 16px; border-radius: 4px; }

@@ -69,13 +69,27 @@ async function ouvrirCote(id) {
 function fermerCote() { cote.hidden = true; cote.innerHTML = ""; $("#ecran").classList.remove("deux"); }
 
 // ───────────── Morceaux d'interface ─────────────
+// Badges (charte, section 5) : Examen CAP, Recette de chef, Grand classique, BP / Chef (calculés par construire.py),
+// Nouveau / Revu pendant 4 semaines après la publication ou la reprise.
+const LIB_BADGES = { examen: "Examen CAP", chefrec: "Recette de chef", classique: "Grand classique", BP: "Niveau BP", Chef: "Niveau chef", nouveau: "Nouveau", revu: "Revu" };
+const COURT_BADGES = { examen: "Examen", chefrec: "Chef", classique: "Classique", BP: "BP", Chef: "Chef", nouveau: "Nouveau", revu: "Revu" };
+function recent(d) { return d && (Date.now() - new Date(d)) / 864e5 < 28; }
+function badgesDe(f) {
+  const b = [...(f.marques || [])];
+  if (recent(f.revu)) b.unshift("revu"); else if (recent(f.publie)) b.unshift("nouveau");
+  return b;
+}
+function badgesHTML(f, court) {
+  return badgesDe(f).map((b) => `<span class="badge badge-${b}">${(court ? COURT_BADGES : LIB_BADGES)[b]}</span>`).join("");
+}
 function carteFiche(f) {
+  const b = badgesDe(f)[0];
   return `<a class="carte-fiche" href="#/fiche/${f.id}">
     <span class="cf-illu">${ILLU.type(f.type)}</span>
     <span class="cf-type">${TYPES[f.type] || ""}</span>
     <span class="cf-titre">${esc(f.titre)}</span>
     ${f.resume ? `<span class="cf-resume">${esc(f.resume)}</span>` : ""}
-    ${f.niveau ? `<span class="badge badge-${f.niveau}">${f.niveau}</span>` : ""}
+    ${b ? `<span class="badge badge-${b}">${COURT_BADGES[b]}</span>` : ""}
   </a>`;
 }
 function saisonActuelle() {
@@ -83,4 +97,4 @@ function saisonActuelle() {
   return m < 2 || m === 11 ? "hiver" : m < 5 ? "printemps" : m < 8 ? "ete" : "automne";
 }
 
-export { carteFiche, fermerCote, onglet, ouvrirCote, route, routeInterne, saisonActuelle, titre };
+export { badgesDe, badgesHTML, carteFiche, fermerCote, onglet, ouvrirCote, route, routeInterne, saisonActuelle, titre };

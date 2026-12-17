@@ -1,4 +1,12 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
+- date: 2026-12-17
+  titre: "Des fiches plus pratiques"
+  details:
+    - "Badges sous le titre : Examen CAP, Recette de chef, Grand classique, Niveau BP ou chef, Nouveau et Revu"
+    - "Difficulté notée de 1 à 5 ; mention de fidélité avec un lien vers le portrait du chef"
+    - "Nouvel onglet Progression (ordre des tâches et horaires, comme au CAP) sur les recettes reprises"
+    - "Table des matières en haut de la partie Savoir ; toucher le titre d'une section la replie"
+    - "Fold déplié : ingrédients et étapes côte à côte dans l'onglet Recette"
 - date: 2026-12-16
   titre: "Les quatre nouveaux styles refaits"
   details:

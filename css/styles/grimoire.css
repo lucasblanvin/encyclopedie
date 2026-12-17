@@ -226,7 +226,7 @@
 [data-style="grimoire"][data-variante="herbier"] .rangee > .carte-fiche:nth-child(odd) { transform: rotate(-1deg); }
 [data-style="grimoire"][data-variante="herbier"] .rangee > .carte-fiche:nth-child(even) { transform: rotate(1.2deg); }
 /* Le sceau de cire pour les badges */
-[data-style="grimoire"][data-variante="herbier"] .badge { display: inline-grid; place-items: center; width: 40px; height: 40px; padding: 0; border-radius: 50%; background: var(--cire); color: #f3d3c6; font-size: .68rem; letter-spacing: .04em;
+[data-style="grimoire"][data-variante="herbier"] .carte-fiche .badge { display: inline-grid; place-items: center; width: 40px; height: 40px; padding: 0; border-radius: 50%; background: var(--cire); color: #f3d3c6; font-size: .68rem; letter-spacing: .04em;
   box-shadow: 0 2px 3px rgb(0 0 0 / .35), inset 0 0 0 4px rgb(0 0 0 / .12); }
 [data-style="grimoire"][data-variante="herbier"] .carte-fiche .badge { top: 8px; right: 8px; }
 [data-style="grimoire"][data-variante="herbier"] .sommaire-livres { display: flex; flex-wrap: wrap; gap: 8px; }

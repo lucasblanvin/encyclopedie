@@ -13,6 +13,7 @@ Résultats (générés, ne pas modifier à la main) :
 
 Usage : python3 outils/construire.py
 """
+import datetime
 import hashlib
 import json
 import re
@@ -199,6 +200,48 @@ def main():
     for fid, f in fiches.items():
         f["numero"] = numeros[fid]
 
+    # Dates de publication et de reprise (badges « Nouveau » et « Revu ») : contenu/dates.yaml, tenu à jour ici.
+    # « avant-reprise » = fiche de la première version : pas de badge Nouveau.
+    fdates = CONTENU / "dates.yaml"
+    premiere_fois = not fdates.exists()
+    dates = (yaml.safe_load(fdates.read_text(encoding="utf-8")) if fdates.exists() else {}) or {}
+    dates = {k: {kk: str(vv) for kk, vv in (v or {}).items()} for k, v in dates.items()}
+    aujourdhui = datetime.date.today().isoformat()
+    change = premiere_fois
+    for fid, f in fiches.items():
+        d = dates.get(fid)
+        if d is None:
+            dates[fid] = d = {"publie": "avant-reprise" if premiere_fois else aujourdhui}
+            change = True
+        if f.get("charte") == 2 and not d.get("revu") and d.get("publie") != aujourdhui:
+            d["revu"] = aujourdhui
+            change = True
+        for k in ("publie", "revu"):
+            if d.get(k) and d[k] != "avant-reprise":
+                f[k] = str(d[k])
+    if change:
+        lignes = ["# Dates de publication et de reprise des fiches, tenues par construire.py (badges Nouveau et Revu).",
+                  "# Ne pas modifier à la main. « avant-reprise » = fiche de la première version."]
+        for k in sorted(dates):
+            d = dates[k]
+            lignes.append(f"{k}: {{publie: {d.get('publie')}" + (f", revu: {d['revu']}" if d.get("revu") else "") + "}")
+        fdates.write_text("\n".join(lignes) + "\n", encoding="utf-8")
+
+    # Badges affichés (charte, section 5), calculés une fois ici pour l'appli.
+    for f in fiches.values():
+        m = []
+        b = f.get("badges") or []
+        if "examen" in b or (f.get("charte") != 2 and "examen" in (f.get("tags") or [])):
+            m.append("examen")
+        if f.get("fidelite") == "fidele":
+            m.append("chefrec")
+        if "classique" in b:
+            m.append("classique")
+        if f.get("niveau") in ("BP", "Chef"):
+            m.append(f["niveau"])
+        if m:
+            f["marques"] = m
+
     # Contrôle qualité (charte, section 10) : bloquant pour les fiches reprises (charte: 2)
     schemas = {x.stem for x in (RACINE / "assets" / "schemas").glob("*.svg")}
     bloquants, anciennes, avert_q = controle.controler(fiches, place, dico, schemas)
@@ -227,7 +270,7 @@ def main():
     def resume(fid):
         f = fiches[fid]
         return {k: f.get(k) for k in ("id", "titre", "type", "niveau", "resume", "saisons", "nom_origine", "numero",
-                                      "badges", "difficulte", "fidelite") if f.get(k)}
+                                      "badges", "difficulte", "fidelite", "marques", "publie", "revu") if f.get(k)}
 
     som = {"titre": sommaire.get("titre", "L'Encyclopédie"), "parties": [],
            "livres": [{"id": l["id"], "numero": l["numero"], "titre": l["titre"], "description": l.get("description", ""),

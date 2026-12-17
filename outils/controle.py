@@ -165,6 +165,10 @@ def problemes(f, place, fiches, dico, schemas, entrants):
             pb.append("recette : temps absents")
         if not rec.get("progression"):
             pb.append("recette : progression absente")
+        for i, tp in enumerate(rec.get("progression") or []):
+            if not (isinstance(tp, dict) and isinstance(tp.get("debut"), int) and isinstance(tp.get("duree"), int)
+                    and tp["duree"] > 0 and isinstance(tp.get("tache"), str) and tp["tache"].strip()):
+                pb.append(f"recette : progression, tâche {i + 1} mal écrite (debut et duree en minutes, tache)")
         for g in rec.get("ingredients", []):
             for it in g.get("items", []):
                 if it.get("qte") is None and it.get("unite") != "PM":

@@ -4,7 +4,7 @@ import { ALLERGENES, META, SAISONS, SECTIONS, TYPES } from "../noyau/libelles.js
 import { $, $$, cache, esc, fiche, index, json, nombre, normaliser, principal, toast } from "../noyau/base.js";
 import { durees, quantite, quantiteFT } from "../noyau/quantites.js";
 import { lancerMinuteur } from "../noyau/minuteurs.js";
-import { onglet, titre } from "../noyau/navigation.js";
+import { badgesHTML, onglet, titre } from "../noyau/navigation.js";
 import { modeCuisine } from "./cuisine.js";
 import { ENC } from "../noyau/enc.js";
 
@@ -33,16 +33,24 @@ function rendreFiche(f, el, opts) {
   const stats = [];
   if (r && r.rendement) stats.push([nombre(r.rendement.valeur), esc(r.rendement.unite)]);
   if (r && r.temps_total) stats.push([duree(r.temps_total).replace(" ", " "), r.temps_actif ? "dont " + duree(r.temps_actif) + " actif" : "au total"]);
-  if (f.difficulte) stats.push([`<span class="toques">${[1, 2, 3].map((i) => `<i class="${i <= f.difficulte ? "on" : ""}"></i>`).join("")}</span>`, "difficulté"]);
+  if (f.difficulte) stats.push([`<span class="toques" role="img" aria-label="Difficulté ${f.difficulte} sur 5">${[1, 2, 3, 4, 5].map((i) => `<i class="${i <= f.difficulte ? "on" : ""}"></i>`).join("")}</span>`, `difficulté ${f.difficulte}/5`]);
   const meta = (META[f.type] || []).filter(([k]) => f[k]);
   const infos = [];
   if (f.niveau) infos.push(`<b class="niv">${f.niveau}</b>`);
   (f.saisons || []).forEach((x) => infos.push(SAISONS[x] || x));
   if (f.allergenes && f.allergenes.length) infos.push("Allergènes : " + f.allergenes.map((a) => (ALLERGENES[a] || a).toLowerCase()).join(", "));
-  const savoir = f.sections.map((s) => `<section class="sec ${s.classe ? "sec-" + s.classe : ""}">
+  // Sections repliables (ouvertes par défaut) : toucher le titre les replie.
+  const savoir = f.sections.map((s, i) => `<section class="sec ${s.classe ? "sec-" + s.classe : ""}" id="sec-${i}">
         ${s.classe && SECTIONS[s.classe] && SECTIONS[s.classe] !== s.titre ? `<span class="sec-etiquette">${SECTIONS[s.classe]}</span>` : ""}
-        <h3>${esc(s.titre)}</h3>${md(s.md)}</section>`).join("");
-  const onglets = r ? [["ingredients", "Ingrédients"], ["etapes", "Étapes"], ["savoir", "Savoir"], ["ft", "Fiche tech."]] : [];
+        <h3 class="sec-titre" role="button" tabindex="0" aria-expanded="true">${esc(s.titre)}</h3><div class="sec-corps">${md(s.md)}</div></section>`).join("");
+  // Table des matières cliquable, dès que la fiche a plusieurs sections
+  const sommaireFiche = f.sections.length >= 4 ? `<nav class="toc" aria-label="Dans cette fiche"><p class="toc-titre">Dans cette fiche</p><ol>${f.sections.map((s, i) => `<li><button data-toc="${i}">${esc(s.titre)}</button></li>`).join("")}</ol></nav>` : "";
+  const prog = r && r.progression && r.progression.length;
+  const onglets = r ? [["ingredients", "Ingrédients"], ...(prog ? [["progression", "Progression"]] : []), ["etapes", "Étapes"], ["savoir", "Savoir"], ["ft", "Fiche tech."]] : [];
+  const chef = f.chef && (cache["data/recherche.json"] || []).find((x) => x.id === f.chef);
+  const FIDELITES = { fidele: "Recette fidèle de", reference: "Recette de référence", traditionnelle: "Recette traditionnelle", esprit: "Dans l'esprit de" };
+  const fidelite = f.fidelite && FIDELITES[f.fidelite] ? `<p class="fidelite">${FIDELITES[f.fidelite]}${["fidele", "esprit"].includes(f.fidelite) ? " " + (chef ? `<a href="#/fiche/${chef.id}">${esc(chef.titre)}</a>` : esc(f.chef || "")) : ""}</p>` : "";
+  const badges = badgesHTML(f);
   const coul = ILLU.couleur(f.partie ? f.partie.numero : 0);
   const planche = f.partie ? `Pl. ${ILLU.romain(f.numero || folio(f.id) || 1)} — ${esc(f.titre)}` : "";
 
@@ -63,6 +71,7 @@ function rendreFiche(f, el, opts) {
         <p class="sur-titre">${f.partie ? `<a href="#/partie/${f.partie.id}">${esc(f.partie.titre)}</a> · ${esc(f.chapitre.titre)}` : TYPES[f.type] || ""}</p>
         <h2 class="grand-titre">${esc(f.titre)}</h2>
         ${f.nom_origine ? `<p class="nom-origine">${esc(f.nom_origine)}</p>` : ""}
+        ${fidelite}${badges ? `<div class="badges">${badges}</div>` : ""}
         <div class="ornement">${ILLU.ornement()}</div>
         ${f.resume ? `<p class="chapeau">${esc(f.resume)}</p>` : ""}
         ${stats.length ? `<div class="stats">${stats.map(([v, l]) => `<div><b>${v}</b><span>${l}</span></div>`).join("")}</div>` : ""}
@@ -71,9 +80,10 @@ function rendreFiche(f, el, opts) {
       </header>
       ${meta.length ? `<dl class="meta">${meta.map(([k, l]) => `<div><dt>${l}</dt><dd>${f.type === "epice" && k === "nom_botanique" ? `<em>${esc(f[k])}</em>` : esc(f[k])}</dd></div>`).join("")}</dl>` : ""}
       ${f.intro && !r ? `<div class="intro">${md(f.intro)}</div>` : ""}
-      ${onglets.length ? `<div class="onglets" role="tablist" aria-label="Sections de la fiche">${onglets.map(([v, l]) => `<button role="tab" data-onglet-choix="${v}" aria-selected="${v === (S.reglages.ongletDefaut || "ingredients")}">${l}</button>`).join("")}</div>` : ""}
+      ${!r ? sommaireFiche : ""}
+      ${onglets.length ? `<div class="onglets" role="tablist" aria-label="Sections de la fiche">${onglets.map(([v, l]) => `<button role="tab" data-onglet-choix="${v}" aria-selected="${v === (S.reglages.ongletDefaut || "ingredients")}">${v === "ingredients" ? `<span class="o-court">${l}</span><span class="o-long">Recette</span>` : l}</button>`).join("")}</div>` : ""}
       ${r ? `<div class="recette" data-id="${f.id}"></div>` : ""}
-      <div data-panel="savoir">${f.intro && r ? `<div class="intro">${md(f.intro)}</div>` : ""}${savoir}</div>
+      <div data-panel="savoir">${f.intro && r ? `<div class="intro">${md(f.intro)}</div>` : ""}${r ? sommaireFiche : ""}${savoir}</div>
       <div class="cul-de-lampe" aria-hidden="true">${ILLU.culDeLampe()}</div>
       ${opts.cote ? "" : `<section class="mes-photos"><h3>Mes photos</h3><div class="mp-grille" id="mp-grille"></div>
         <label class="btn mp-ajout"><input type="file" accept="image/*" id="mp-fichier" hidden multiple><svg viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M9 6l1.5-2h3L15 6"/></svg>Ajouter une photo</label></section>`}
@@ -104,6 +114,18 @@ function rendreFiche(f, el, opts) {
     clearTimeout(ta.t); ta.t = setTimeout(sauver, 400);
   });
   $$("[data-act]", el).forEach((b) => b.addEventListener("click", () => actionFiche(b.dataset.act, f, el, b)));
+  $$(".sec-titre", el).forEach((h) => {
+    const plier = () => { const sec = h.parentElement; const rep = sec.classList.toggle("replie"); h.setAttribute("aria-expanded", String(!rep)); };
+    h.addEventListener("click", plier);
+    h.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); plier(); } });
+  });
+  $$("[data-toc]", el).forEach((b) => b.addEventListener("click", () => {
+    const sec = $("#sec-" + b.dataset.toc, el);
+    sec.classList.remove("replie"); $(".sec-titre", sec).setAttribute("aria-expanded", "true");
+    const haut = (opts.cote ? 60 : 120);
+    if (opts.cote) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+    else window.scrollTo({ top: sec.getBoundingClientRect().top + window.scrollY - haut, behavior: "smooth" });
+  }));
   if (!opts.cote) mesPhotos(f, el);
 }
 
@@ -238,6 +260,7 @@ function rendreRecette(f, el) {
           }).join("")}</ul>`).join("")}
         </section>
       </div>
+      ${r.progression && r.progression.length ? `<div data-panel="progression">${progression(r.progression)}</div>` : ""}
       <div data-panel="etapes">
         <section class="progression">
           ${r.phases.map((ph, pi) => `<h4><span class="ph-num">Phase ${ILLU.romain(pi + 1)}</span> ${esc(ph.titre)}</h4><ol>${ph.etapes.map((e, ei) => {
@@ -271,6 +294,8 @@ function rendreRecette(f, el) {
     $$("input[data-etape]", el).forEach((c) => c.onchange = () => { basculer(cases.e, +c.dataset.etape, c.checked); c.closest("li").classList.toggle("fait", c.checked); });
     $("[data-vider]", el).onclick = () => { cases.i = []; cases.e = []; sauver(); dessiner(); };
     $$(".minut", el).forEach((b) => b.onclick = () => lancerMinuteur(b.dataset.label, +b.dataset.sec));
+    const hd = $(".prog-debut input", el);
+    if (hd) hd.onchange = () => { S.reglages.debutProgression = hd.value || "08:00"; sauver(); dessiner(); };
     $$(".ft input[data-prix]", el).forEach((c) => c.onchange = () => {
       const v = parseFloat(c.value.replace(",", "."));
       if (v >= 0) S.prix[c.dataset.prix] = v; else delete S.prix[c.dataset.prix];
@@ -279,6 +304,26 @@ function rendreRecette(f, el) {
   }
   function basculer(liste, k, on) { const i = liste.indexOf(k); if (on && i < 0) liste.push(k); if (!on && i >= 0) liste.splice(i, 1); sauver(); }
   dessiner();
+}
+
+// Progression (charte, section 4) : l'ordre des tâches et le timing, comme au CAP.
+// Chaque tâche : {debut, duree, tache} en minutes depuis le début du travail (négatif = la veille ou avant).
+function progression(liste) {
+  const debut = S.reglages.debutProgression || "08:00";
+  const [hh, mm] = debut.split(":").map(Number);
+  const zero = hh * 60 + mm;
+  const tri = [...liste].sort((a, b) => a.debut - b.debut);
+  const min = Math.min(0, ...tri.map((t) => t.debut));
+  const max = Math.max(...tri.map((t) => t.debut + t.duree));
+  const span = Math.max(1, max - min);
+  const heure = (m) => { const v = zero + m; const j = Math.floor(v / 1440); const r = ((v % 1440) + 1440) % 1440;
+    return `${Math.floor(r / 60)} h ${String(r % 60).padStart(2, "0")}` + (j < 0 ? " (la veille)" : j > 0 ? " (le lendemain)" : ""); };
+  return `<section class="prog">
+    <label class="prog-debut">Début du travail <input type="time" value="${esc(debut)}"></label>
+    <ol class="prog-liste">${tri.map((t) => `<li style="--g:${((t.debut - min) / span * 100).toFixed(2)}%;--l:${Math.max(1.5, t.duree / span * 100).toFixed(2)}%">
+      <span class="prog-h">${heure(t.debut)}</span><span class="prog-d">${duree(t.duree)}</span>
+      <span class="prog-t">${mdEnLigne(t.tache)}</span><span class="prog-barre" aria-hidden="true"><i></i></span></li>`).join("")}</ol>
+    <p class="discret">Fin prévue : ${heure(max)} · durée totale ${duree(max - min)}.</p></section>`;
 }
 
 function ficheTechnique(f, facteur) {

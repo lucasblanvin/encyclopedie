@@ -55,7 +55,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 39
+       "numero": 39,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "annonces-service",
@@ -83,7 +86,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 431
+       "numero": 431,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -100,7 +106,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 127
+       "numero": 127,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "preparer-epreuve-pratique",
@@ -111,7 +120,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 315
+       "numero": 315,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     }
@@ -142,7 +154,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 176
+       "numero": 176,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "dangers-alimentaires",
@@ -153,7 +168,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 104
+       "numero": 104,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -170,7 +188,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 224
+       "numero": 224,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "nettoyage-desinfection",
@@ -181,7 +202,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 246
+       "numero": 246,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -198,7 +222,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 180
+       "numero": 180,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -215,7 +242,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 395
+       "numero": 395,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "liaisons-froide-chaude",
@@ -226,7 +256,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 216
+       "numero": 216,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "congelation-decongelation",
@@ -237,7 +270,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 74
+       "numero": 74,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "procedes-conservation",
@@ -248,7 +284,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 317
+       "numero": 317,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -265,7 +304,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 326
+       "numero": 326,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "dates-etiquetage",
@@ -276,7 +318,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 106
+       "numero": 106,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -293,7 +338,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 321
+       "numero": 321,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -310,7 +358,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 328
+       "numero": 328,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     }
@@ -341,7 +392,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 362
+       "numero": 362,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -382,7 +436,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 229
+       "numero": 229,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "affuter-couteaux",
@@ -394,7 +451,10 @@
         "toute-annee"
        ],
        "numero": 5,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -411,7 +471,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 255
+       "numero": 255,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "fiche-technique-economat",
@@ -422,7 +485,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 138
+       "numero": 138,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -439,7 +505,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 361
+       "numero": 361,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     }
@@ -470,7 +539,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 80
+       "numero": 80,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -522,7 +594,10 @@
         "automne",
         "hiver"
        ],
-       "numero": 203
+       "numero": 203,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -539,7 +614,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 298
+       "numero": 298,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -573,7 +651,10 @@
        "saisons": [
         "printemps"
        ],
-       "numero": 201
+       "numero": 201,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -608,7 +689,10 @@
        "saisons": [
         "ete"
        ],
-       "numero": 202
+       "numero": 202,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -635,7 +719,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 205
+       "numero": 205,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     }
@@ -777,7 +864,10 @@
         "ete",
         "automne"
        ],
-       "numero": 292
+       "numero": 292,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "fleurs-comestibles",
@@ -790,7 +880,10 @@
         "ete",
         "automne"
        ],
-       "numero": 140
+       "numero": 140,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     }
@@ -821,7 +914,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 133
+       "numero": 133,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -854,7 +950,10 @@
         "automne",
         "hiver"
        ],
-       "numero": 204
+       "numero": 204,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     }
@@ -885,7 +984,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 211
+       "numero": 211,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -942,7 +1044,10 @@
         "toute-annee"
        ],
        "numero": 207,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -961,7 +1066,10 @@
         "hiver"
        ],
        "numero": 209,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "moules-saint-jacques-coquillages",
@@ -974,7 +1082,10 @@
         "hiver"
        ],
        "numero": 241,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -1020,7 +1131,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 410
+       "numero": 410,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -1052,7 +1166,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 1
+       "numero": 1,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     }
@@ -1083,7 +1200,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 212
+       "numero": 212,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -1159,7 +1279,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 194
+       "numero": 194,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -1176,7 +1299,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 25
+       "numero": 25,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -1212,7 +1338,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 148
+       "numero": 148,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -1537,7 +1666,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 178
+       "numero": 178,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -1554,7 +1686,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 124
+       "numero": 124,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -1584,7 +1719,10 @@
         "toute-annee"
        ],
        "nom_origine": "summāq (arabe) ; faenum graecum (latin, « foin grec ») ; nigellus (latin, « noirâtre »)",
-       "numero": 381
+       "numero": 381,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -1602,7 +1740,10 @@
         "toute-annee"
        ],
        "nom_origine": "pippali (sanskrit, le poivre long)",
-       "numero": 297
+       "numero": 297,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "cannelle",
@@ -1626,7 +1767,10 @@
         "toute-annee"
        ],
        "nom_origine": "kardamomon (grec)",
-       "numero": 46
+       "numero": 46,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "girofle-muscade",
@@ -1638,7 +1782,10 @@
         "toute-annee"
        ],
        "nom_origine": "clavus (latin, le clou) ; muscatus (latin, musqué)",
-       "numero": 164
+       "numero": 164,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "badiane-gingembre-curcuma",
@@ -1668,7 +1815,10 @@
         "toute-annee"
        ],
        "nom_origine": "kuminon (grec) ; koriannon (grec) ; foeniculum (latin)",
-       "numero": 169
+       "numero": 169,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "genievre-moutarde-graines",
@@ -1698,7 +1848,10 @@
         "toute-annee"
        ],
        "nom_origine": "malaguetta (portugais, pour la maniguette)",
-       "numero": 123
+       "numero": 123,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -1716,7 +1869,10 @@
         "toute-annee"
        ],
        "nom_origine": "vainilla (espagnol, « petite gaine »)",
-       "numero": 408
+       "numero": 408,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "piment-jamaique-roucou",
@@ -1728,7 +1884,10 @@
         "toute-annee"
        ],
        "nom_origine": "pimienta (espagnol) ; urucu (tupi, pour le roucou)",
-       "numero": 290
+       "numero": 290,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -1760,7 +1919,10 @@
         "automne"
        ],
        "nom_origine": "Ezpeletako biperra (basque)",
-       "numero": 289
+       "numero": 289,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "paprikas-pimenton",
@@ -1789,7 +1951,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 231
+       "numero": 231,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "melanges-asie",
@@ -1800,7 +1965,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 230
+       "numero": 230,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "garam-masala-jaffrey",
@@ -1823,7 +1991,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 232
+       "numero": 232,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     }
@@ -1854,7 +2025,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 364
+       "numero": 364,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -1871,7 +2045,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 380
+       "numero": 380,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -1908,7 +2085,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 318
+       "numero": 318,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     }
@@ -1940,7 +2120,10 @@
         "toute-annee"
        ],
        "numero": 386,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -1958,7 +2141,10 @@
         "toute-annee"
        ],
        "numero": 61,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -1976,7 +2162,10 @@
         "toute-annee"
        ],
        "numero": 316,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -1994,7 +2183,10 @@
         "toute-annee"
        ],
        "numero": 403,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     }
@@ -2026,7 +2218,10 @@
         "toute-annee"
        ],
        "numero": 175,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2044,7 +2239,10 @@
         "toute-annee"
        ],
        "numero": 214,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2062,7 +2260,10 @@
         "toute-annee"
        ],
        "numero": 313,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2080,7 +2281,10 @@
         "toute-annee"
        ],
        "numero": 314,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2130,7 +2334,10 @@
         "toute-annee"
        ],
        "numero": 266,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2148,7 +2355,10 @@
         "toute-annee"
        ],
        "numero": 137,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2166,7 +2376,10 @@
         "toute-annee"
        ],
        "numero": 174,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2220,7 +2433,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 237
+       "numero": 237,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2238,7 +2454,10 @@
         "toute-annee"
        ],
        "numero": 293,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "cuire-poissons",
@@ -2250,7 +2469,10 @@
         "toute-annee"
        ],
        "numero": 92,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2268,7 +2490,10 @@
         "toute-annee"
        ],
        "numero": 359,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "poeler",
@@ -2280,7 +2505,10 @@
         "toute-annee"
        ],
        "numero": 294,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2298,7 +2526,10 @@
         "toute-annee"
        ],
        "numero": 337,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "griller",
@@ -2310,7 +2541,10 @@
         "toute-annee"
        ],
        "numero": 171,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2328,7 +2562,10 @@
         "toute-annee"
        ],
        "numero": 36,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "ragouts",
@@ -2340,7 +2577,10 @@
         "toute-annee"
        ],
        "numero": 323,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2358,7 +2598,10 @@
         "toute-annee"
        ],
        "numero": 147,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2378,7 +2621,10 @@
         "automne"
        ],
        "numero": 93,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "praires-feu-cadre",
@@ -2392,7 +2638,10 @@
         "printemps"
        ],
        "numero": 311,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "laitue-grillee-pierre",
@@ -2405,7 +2654,10 @@
         "ete"
        ],
        "numero": 195,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -2441,7 +2693,10 @@
         "toute-annee"
        ],
        "numero": 252,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2459,7 +2714,10 @@
         "toute-annee"
        ],
        "numero": 101,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2477,7 +2735,10 @@
         "toute-annee"
        ],
        "numero": 100,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "cuisson-pates",
@@ -2489,7 +2750,10 @@
         "toute-annee"
        ],
        "numero": 99,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "pommes-de-terre-cuissons",
@@ -2501,7 +2765,10 @@
         "toute-annee"
        ],
        "numero": 299,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     }
@@ -2533,7 +2800,10 @@
         "toute-annee"
        ],
        "numero": 141,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "fond-blanc-volaille",
@@ -2545,7 +2815,10 @@
         "toute-annee"
        ],
        "numero": 142,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "fond-brun-veau",
@@ -2557,7 +2830,10 @@
         "toute-annee"
        ],
        "numero": 143,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "fumet-poisson",
@@ -2569,7 +2845,10 @@
         "toute-annee"
        ],
        "numero": 153,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "court-bouillon-nage",
@@ -2581,7 +2860,10 @@
         "toute-annee"
        ],
        "numero": 78,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "bouillon-legumes",
@@ -2641,7 +2923,10 @@
         "toute-annee"
        ],
        "numero": 339,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "liaisons-amidon",
@@ -2653,7 +2938,10 @@
         "toute-annee"
        ],
        "numero": 215,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "liaisons-proteines",
@@ -2665,7 +2953,10 @@
         "toute-annee"
        ],
        "numero": 217,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "monter-au-beurre-reduire",
@@ -2677,7 +2968,10 @@
         "toute-annee"
        ],
        "numero": 239,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2695,7 +2989,10 @@
         "toute-annee"
        ],
        "numero": 348,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "sauce-veloutee",
@@ -2707,7 +3004,10 @@
         "toute-annee"
        ],
        "numero": 352,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "sauces-brunes",
@@ -2719,7 +3019,10 @@
         "toute-annee"
        ],
        "numero": 354,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "sauce-tomate",
@@ -2731,7 +3034,10 @@
         "toute-annee"
        ],
        "numero": 351,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "sauces-poisson",
@@ -2743,7 +3049,10 @@
         "toute-annee"
        ],
        "numero": 355,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2761,7 +3070,10 @@
         "toute-annee"
        ],
        "numero": 349,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "sauce-bearnaise",
@@ -2773,7 +3085,10 @@
         "toute-annee"
        ],
        "numero": 347,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "beurre-blanc",
@@ -2785,7 +3100,10 @@
         "toute-annee"
        ],
        "numero": 24,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "sauce-mayonnaise",
@@ -2797,7 +3115,10 @@
         "toute-annee"
        ],
        "numero": 350,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2815,7 +3136,10 @@
         "toute-annee"
        ],
        "numero": 26,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2833,7 +3157,10 @@
         "toute-annee"
        ],
        "numero": 412,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2954,7 +3281,10 @@
         "toute-annee"
        ],
        "numero": 132,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -2972,7 +3302,10 @@
         "toute-annee"
        ],
        "numero": 15,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "marinades",
@@ -2984,7 +3317,10 @@
         "toute-annee"
        ],
        "numero": 225,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -3007,7 +3343,10 @@
         "toute-annee"
        ],
        "numero": 281,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "tagliatelle-vigano",
@@ -3019,7 +3358,10 @@
         "toute-annee"
        ],
        "numero": 384,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "tagliatelles-gambas-durand",
@@ -3043,7 +3385,10 @@
         "toute-annee"
        ],
        "numero": 166,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -3080,7 +3425,10 @@
         "toute-annee"
        ],
        "numero": 274,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "pate-sucree-sablee",
@@ -3092,7 +3440,10 @@
         "toute-annee"
        ],
        "numero": 280,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "pate-feuilletee",
@@ -3104,7 +3455,10 @@
         "toute-annee"
        ],
        "numero": 278,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "pate-a-choux",
@@ -3116,7 +3470,10 @@
         "toute-annee"
        ],
        "numero": 272,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "savarin-baba",
@@ -3158,7 +3515,10 @@
         "toute-annee"
        ],
        "numero": 163,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "biscuits",
@@ -3170,7 +3530,10 @@
         "toute-annee"
        ],
        "numero": 28,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -3188,7 +3551,10 @@
         "toute-annee"
        ],
        "numero": 88,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "creme-anglaise",
@@ -3200,7 +3566,10 @@
         "toute-annee"
        ],
        "numero": 83,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "creme-chantilly",
@@ -3212,7 +3581,10 @@
         "toute-annee"
        ],
        "numero": 86,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "creme-amande-frangipane",
@@ -3224,7 +3596,10 @@
         "toute-annee"
        ],
        "numero": 82,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "creme-au-beurre",
@@ -3254,7 +3629,10 @@
         "toute-annee"
        ],
        "numero": 233,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -3272,7 +3650,10 @@
         "toute-annee"
        ],
        "numero": 368,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -3488,7 +3869,10 @@
         "toute-annee"
        ],
        "numero": 22,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -3526,7 +3910,10 @@
         "hiver"
        ],
        "numero": 389,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "tarte-citron-meringuee",
@@ -3539,7 +3926,10 @@
         "printemps"
        ],
        "numero": 390,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -3557,7 +3947,10 @@
         "toute-annee"
        ],
        "numero": 122,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "paris-brest",
@@ -3581,7 +3974,10 @@
         "toute-annee"
        ],
        "numero": 268,
-       "difficulte": 4
+       "difficulte": 4,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -3600,7 +3996,10 @@
         "ete"
        ],
        "numero": 139,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -3642,7 +4041,10 @@
         "toute-annee"
        ],
        "numero": 77,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "creme-caramel",
@@ -3654,7 +4056,10 @@
         "toute-annee"
        ],
        "numero": 85,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "iles-flottantes",
@@ -3666,7 +4071,10 @@
         "toute-annee"
        ],
        "numero": 182,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -3745,7 +4153,10 @@
         "toute-annee"
        ],
        "numero": 404,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "pain-de-seigle-kayser",
@@ -3874,7 +4285,10 @@
         "toute-annee"
        ],
        "numero": 363,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -3949,7 +4363,10 @@
         "hiver"
        ],
        "numero": 396,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -3969,7 +4386,10 @@
         "toute-annee"
        ],
        "numero": 276,
-       "difficulte": 4
+       "difficulte": 4,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -3988,7 +4408,10 @@
         "hiver"
        ],
        "numero": 356,
-       "difficulte": 4
+       "difficulte": 4,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -4026,7 +4449,10 @@
         "toute-annee"
        ],
        "numero": 152,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "truite-fumee-meder",
@@ -4038,7 +4464,10 @@
         "toute-annee"
        ],
        "numero": 407,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     }
@@ -4099,7 +4528,10 @@
         "toute-annee"
        ],
        "numero": 193,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -4119,7 +4551,10 @@
         "toute-annee"
        ],
        "numero": 191,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "myrtilles-lactofermentees-noma",
@@ -4131,7 +4566,10 @@
         "ete"
        ],
        "numero": 244,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -4149,7 +4587,10 @@
         "toute-annee"
        ],
        "numero": 198,
-       "difficulte": 4
+       "difficulte": 4,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -4168,7 +4609,10 @@
         "hiver"
        ],
        "numero": 411,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -4187,7 +4631,10 @@
         "hiver"
        ],
        "numero": 192,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -4247,7 +4694,10 @@
         "toute-annee"
        ],
        "numero": 199,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "siphon-chevre-bouttier",
@@ -4259,7 +4709,10 @@
         "printemps"
        ],
        "numero": 367,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -4282,7 +4735,10 @@
         "printemps"
        ],
        "numero": 285,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -4299,7 +4755,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 95
+       "numero": 95,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "black-cod-miso-nobu",
@@ -4311,7 +4770,10 @@
         "toute-annee"
        ],
        "numero": 30,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "galbi-jjim-pierre-sang",
@@ -4324,7 +4786,10 @@
         "hiver"
        ],
        "numero": 154,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     }
@@ -4355,7 +4820,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 97
+       "numero": 97,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -4378,7 +4846,10 @@
         "toute-annee"
        ],
        "numero": 341,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "roti-legumes-algues-lhorphelin",
@@ -4390,7 +4861,10 @@
         "printemps"
        ],
        "numero": 336,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "carotte-dog-berger",
@@ -4435,7 +4909,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 249
+       "numero": 249,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -4457,7 +4934,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 327
+       "numero": 327,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -4474,7 +4954,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 96
+       "numero": 96,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "oeuf-mollet-habit-vert-guerard",
@@ -4518,7 +5001,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 405
+       "numero": 405,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -4572,7 +5058,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 13
+       "numero": 13,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -4641,7 +5130,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 158
+       "numero": 158,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -4686,7 +5178,10 @@
         "automne"
        ],
        "numero": 387,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -4705,7 +5200,10 @@
         "hiver"
        ],
        "numero": 302,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "soupe-vge-bocuse",
@@ -4717,7 +5215,10 @@
         "hiver"
        ],
        "numero": 374,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -4740,7 +5241,10 @@
         "toute-annee"
        ],
        "numero": 370,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "sole-bonne-femme",
@@ -4752,7 +5256,10 @@
         "toute-annee"
        ],
        "numero": 369,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "poisson-duglere",
@@ -4764,7 +5271,10 @@
         "toute-annee"
        ],
        "numero": 296,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "saumon-oseille-troisgros",
@@ -4778,7 +5288,10 @@
         "automne"
        ],
        "numero": 357,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -4802,7 +5315,10 @@
         "hiver"
        ],
        "numero": 33,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "blanquette-de-veau",
@@ -4814,7 +5330,10 @@
         "toute-annee"
        ],
        "numero": 31,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "navarin-printanier",
@@ -4826,7 +5345,10 @@
         "printemps"
        ],
        "numero": 245,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "saute-veau-marengo",
@@ -4838,7 +5360,10 @@
         "toute-annee"
        ],
        "numero": 358,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "pot-au-feu",
@@ -4851,7 +5376,10 @@
         "hiver"
        ],
        "numero": 301,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "cote-porc-charcutiere",
@@ -4863,7 +5391,10 @@
         "toute-annee"
        ],
        "numero": 76,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -4881,7 +5412,10 @@
         "toute-annee"
        ],
        "numero": 146,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "poulet-bonne-femme",
@@ -4893,7 +5427,10 @@
         "toute-annee"
        ],
        "numero": 305,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "poulet-saute-chasseur",
@@ -4905,7 +5442,10 @@
         "toute-annee"
        ],
        "numero": 309,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -4928,7 +5468,10 @@
         "toute-annee"
        ],
        "numero": 320,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -4972,7 +5515,10 @@
         "hiver"
        ],
        "numero": 269,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     }
@@ -5028,7 +5574,10 @@
         "toute-annee"
        ],
        "numero": 322,
-       "difficulte": 1
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
@@ -5047,7 +5596,10 @@
         "hiver"
        ],
        "numero": 18,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -5286,7 +5838,10 @@
         "hiver"
        ],
        "numero": 49,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -5324,7 +5879,10 @@
         "automne"
        ],
        "numero": 34,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "panisses-antoni",
@@ -5428,7 +5986,10 @@
         "automne"
        ],
        "numero": 54,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     }
@@ -5478,7 +6039,10 @@
         "toute-annee"
        ],
        "numero": 338,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -5551,7 +6115,10 @@
         "toute-annee"
        ],
        "nom_origine": "Italia",
-       "numero": 185
+       "numero": 185,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "spaghetti-carbonara",
@@ -5612,7 +6179,10 @@
         "toute-annee"
        ],
        "numero": 291,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "risotto-champignons",
@@ -5624,7 +6194,10 @@
         "automne"
        ],
        "numero": 332,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ]
       },
       {
        "id": "costoletta-milanese",
@@ -5666,7 +6239,10 @@
         "toute-annee"
        ],
        "nom_origine": "España",
-       "numero": 126
+       "numero": 126,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "paella-valenciana",
@@ -5768,7 +6344,10 @@
         "toute-annee"
        ],
        "numero": 271,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -5854,7 +6433,10 @@
         "toute-annee"
        ],
        "nom_origine": "لبنان (Lubnān)",
-       "numero": 218
+       "numero": 218,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "taboule-libanais",
@@ -5893,7 +6475,10 @@
         "hiver"
        ],
        "numero": 238,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -5953,7 +6538,10 @@
         "toute-annee"
        ],
        "nom_origine": "المغرب (al-Maghrib)",
-       "numero": 226
+       "numero": 226,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "poulet-olives-citrons-confits",
@@ -5978,7 +6566,10 @@
         "hiver"
        ],
        "numero": 79,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "citrons-confits",
@@ -6065,7 +6656,10 @@
         "toute-annee"
        ],
        "numero": 181,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "miso-shiru",
@@ -6101,7 +6695,10 @@
         "toute-annee"
        ],
        "numero": 105,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "buri-teriyaki",
@@ -6144,7 +6741,10 @@
         "toute-annee"
        ],
        "nom_origine": "中国 (Zhōngguó)",
-       "numero": 57
+       "numero": 57,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "mapo-tofu",
@@ -6156,7 +6756,10 @@
         "toute-annee"
        ],
        "numero": 223,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "poulet-gong-bao",
@@ -6168,7 +6771,10 @@
         "toute-annee"
        ],
        "numero": 307,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "porc-braise-rouge",
@@ -6181,7 +6787,10 @@
         "hiver"
        ],
        "numero": 300,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "bar-vapeur-gingembre",
@@ -6238,7 +6847,10 @@
         "toute-annee"
        ],
        "nom_origine": "ประเทศไทย (Prathet Thai)",
-       "numero": 397
+       "numero": 397,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "pad-thai",
@@ -6274,7 +6886,10 @@
         "toute-annee"
        ],
        "numero": 306,
-       "difficulte": 3
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -6312,7 +6927,10 @@
         "toute-annee"
        ],
        "nom_origine": "भारत (Bhārat)",
-       "numero": 183
+       "numero": 183,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "masoor-dal",
@@ -6407,7 +7025,10 @@
         "toute-annee"
        ],
        "nom_origine": "México",
-       "numero": 234
+       "numero": 234,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "guacamole",
@@ -6443,7 +7064,10 @@
         "toute-annee"
        ],
        "numero": 63,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "pozole-rojo",
@@ -6456,7 +7080,10 @@
         "hiver"
        ],
        "numero": 310,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -6484,7 +7111,10 @@
         "toute-annee"
        ],
        "nom_origine": "Brasil",
-       "numero": 37
+       "numero": 37,
+       "marques": [
+        "BP"
+       ]
       },
       {
        "id": "dadinho-tapioca-oliveira",
@@ -6520,7 +7150,10 @@
         "toute-annee"
        ],
        "numero": 20,
-       "difficulte": 2
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ]
       }
      ]
     },
@@ -8151,7 +8784,10 @@
        "saisons": [
         "toute-annee"
        ],
-       "numero": 394
+       "numero": 394,
+       "marques": [
+        "examen"
+       ]
       }
      ]
     },
