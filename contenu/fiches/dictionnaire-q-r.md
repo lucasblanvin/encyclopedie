@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 35 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 36 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -16,6 +16,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Qahwa** : Café arabe, souvent parfumé à la cardamome. → [La cardamome](fiche:cardamome)
 - **Quadriller** : Marquer de stries croisées. → [Griller](fiche:griller)
+- **Quasi** (en : *rump of veal*) : Morceau tendre du haut du cuisseau, à rôtir ou à poêler. → [Le veau](fiche:veau)
 - **Quatre-épices** : Poivre, muscade, girofle, cannelle ou gingembre. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france)
 - **¡Que aproveche!** : Bon appétit. → [L'Espagne](fiche:espagne)
 - **Quenelle** : Farce moulée à la cuillère et pochée. → [Les farces](fiche:farces)

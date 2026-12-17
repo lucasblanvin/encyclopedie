@@ -32,6 +32,8 @@ Voir [les modes de cuisson](fiche:modes-de-cuisson), [braiser](fiche:braiser), [
 
 ## Le veau
 
+Tout sur le veau (définition, labels, découpe, conservation) : voir [la fiche du veau](fiche:veau).
+
 | Morceaux | Plats |
 | --- | --- |
 | Noix, sous-noix, quasi, filet, longe, carré (côtes) | Escalopes, grenadins, rôtis, côtes de veau |

@@ -271,6 +271,7 @@ Ce qu'Escoffier ne dit pas, et ce que le manuel a ajouté :
 - [Liaisons aux protéines](fiche:liaisons-proteines) · [Cuisson des légumes](fiche:cuissons-legumes)
 - [Fricassée de volaille à l'ancienne](fiche:fricassee-volaille) · [Les ragoûts](fiche:ragouts)
 - [Auguste Escoffier](fiche:auguste-escoffier) · [La cuisine bourgeoise](fiche:cuisine-bourgeoise)
+- [Le veau : morceaux, qualité, conservation](fiche:veau)
 
 ## À retenir {.retenir}
 

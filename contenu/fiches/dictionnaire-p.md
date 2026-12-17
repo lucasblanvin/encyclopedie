@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -51,6 +51,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Piano** : Ensemble de cuisson central (fourneau). → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Picada** : Pilé d'amandes, ail, pain, persil, pour lier une sauce. → [L'Espagne](fiche:espagne)
 - **Picante / no pica** : Piquant / ne pique pas. → [Le Mexique](fiche:mexique)
+- **Piccata** (en : *piccata*) : Petite escalope fine, vite sautée. → [Le veau](fiche:veau)
 - **Pièce montée** : Grande construction décorative en pâtisserie et en sucre (aujourd'hui, surtout la pyramide de choux des mariages). → [Antonin Carême](fiche:antonin-careme)
 - **Pimentón** : Paprika espagnol. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 - **Pincer** : Faire colorer les sucs ou le concentré de tomate. → [Fond brun de veau](fiche:fond-brun-veau), [Rôtir](fiche:rotir)

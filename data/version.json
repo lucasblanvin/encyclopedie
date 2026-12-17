@@ -1,6 +1,14 @@
 {
- "version": "1fa1ace61e",
+ "version": "eea0001b57",
  "nouveautes": [
+  {
+   "date": "2026-12-17",
+   "titre": "Troisième fiche modèle : le veau",
+   "details": [
+    "Nouvelle fiche produit « Le veau » : définition légale (moins de 8 mois), types d'élevage, histoire (boycott de 1980, définition européenne de 2007), classement des carcasses, Label Rouge et IGP, morceaux avec leurs étoiles et leurs cuissons, pertes et grammages, nutrition Ciqual, températures de conservation",
+    "Schéma de la découpe du veau"
+   ]
+  },
   {
    "date": "2026-12-17",
    "titre": "Deuxième fiche modèle : les roux",
@@ -1087,5 +1095,5 @@
    ]
   }
  ],
- "fiches": 431
+ "fiches": 432
 }

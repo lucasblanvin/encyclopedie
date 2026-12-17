@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 53 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 56 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -26,9 +26,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Taquería** : Échoppe de tacos. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Tasser** : Presser la mouture dans le porte-filtre. → [Le café](fiche:le-cafe)
 - **Tatemar** : Griller à sec jusqu'à noircir. → [Le Mexique](fiche:mexique)
+- **Tec** (en : *carcass weight equivalent*) : Tonne équivalent carcasse, unité de mesure de la production de viande. → [Le veau](fiche:veau)
 - **Tempeh** : Soja fermenté en galette (Indonésie). → [La cuisine végétale](fiche:cuisine-vegetale)
 - **Température à cœur** : Température au centre du produit. → [Les températures réglementaires](fiche:temperatures-reglementaires)
 - **Tempérer** (en : *to temper*) : Réchauffer doucement (liaison) ; ou faire cristalliser le chocolat. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines)
+- **Tendron** (en : *veal breast riblets*) : Morceau de la poitrine, avec des cartilages, à braiser ou à pocher. → [Le veau](fiche:veau)
 - **Terroir** : Un lieu, ses produits et ses savoir-faire. → [Alain Chapel](fiche:alain-chapel)
 - **Thali** : Plateau-repas de petits bols. → [L'Inde](fiche:inde)
 - **Timbale** (en : *timbale, deep serving dish*) : Récipient creux et rond de service. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
@@ -60,6 +62,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Vanille Bourbon** : Vanille *planifolia* de l'océan Indien (de l'ancien nom de La Réunion). → [La vanille](fiche:vanille)
 - **Vanilline** : La principale molécule aromatique de la vanille, aussi fabriquée industriellement. → [La vanille](fiche:vanille)
 - **Vanner** : Remuer une sauce qui refroidit. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Velouté et sauces blanches dérivées](fiche:sauce-veloutee)
+- **Veau sous la mère** (en : *suckler-reared veal*) : Veau qui tète le lait au pis de sa mère jusqu'à l'abattage. → [Le veau](fiche:veau)
 - **Velouté** : Sauce mère blanche à base de fond ; aussi un potage lié (velouté de légumes). → [Velouté et sauces blanches dérivées](fiche:sauce-veloutee)
 - **Venaison** : Chair du grand gibier. → [Les marinades et les saumures](fiche:marinades)
 - **Verrine** : Préparation servie en couches dans un verre. → [Philippe Conticini](fiche:philippe-conticini)

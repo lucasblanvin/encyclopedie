@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 44 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 45 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -30,6 +30,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Itamae** : Cuisinier au comptoir, « devant la planche ». → [Jiro Ono](fiche:jiro-ono)
 ## J
 
+- **Jeune bovin** (en : *young cattle meat*) : Bovin de 8 à moins de 12 mois, qui ne peut plus être vendu comme veau. → [Le veau](fiche:veau)
 - **Julienne** : Bâtonnets très fins, de 1 à 2 mm d'épaisseur et 4 à 6 cm de long. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Jus** : Liquide de cuisson concentré d'une viande, dégraissé et réduit ; jus lié : épaissi à la fécule. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
 - **Jutosité** : Capacité d'une viande à rester juteuse. → [Les marinades et les saumures](fiche:marinades)

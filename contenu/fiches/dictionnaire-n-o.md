@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 30 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 31 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -27,6 +27,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Nikkei** : Cuisine des Japonais du Pérou. → [La cuisine fusion](fiche:cuisine-fusion)
 - **Nixtamal** : Maïs cuit à la chaux, prêt à moudre. → [Le Mexique](fiche:mexique)
 - **Noix** : Muscle de la Saint-Jacques. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages)
+- **Noix pâtissière** (en : *knuckle, thick flank*) : Muscle du cuisseau, à rôtir ou à détailler en escalopes. → [Le veau](fiche:veau)
 - **Non-conformité** : Écart à une règle ou à une limite. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
 - **Nouet** : Petit sachet de mousseline où l'on enferme des épices pour les retirer facilement. → [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
 - **Nourrir** : Arroser au beurre moussant en fin de cuisson. → [Sauter, sauter déglacer](fiche:sauter)

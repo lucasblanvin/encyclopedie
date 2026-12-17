@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 20 580 310" font-family="Georgia, serif" fill="#2a2a2a" font-size="18" text-anchor="middle">
+<path d="M80 118 Q78 84 118 78 L480 76 Q505 74 520 60 L548 40 Q560 32 574 38 L612 64 Q626 74 622 90 L614 104 Q606 114 590 112 L566 110 Q552 118 550 140 L544 200 Q540 220 520 226 L500 230 L506 318 L476 318 L466 236 L410 238 L190 238 L172 318 L142 318 L140 236 Q100 228 88 196 Z" fill="#f1e6d6" stroke="#2a2a2a" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M548 42 Q536 22 522 30 Q530 44 546 50" fill="#f1e6d6" stroke="#2a2a2a" stroke-width="2"/>
+<circle cx="582" cy="62" r="3.2"/><path d="M610 96 q6 2 8 -4" fill="none" stroke="#2a2a2a" stroke-width="1.6"/>
+<path d="M210 77 Q198 160 214 238" fill="none" stroke="#2a2a2a" stroke-width="1.4" stroke-dasharray="5 3"/>
+<path d="M318 76 L318 238" fill="none" stroke="#2a2a2a" stroke-width="1.4" stroke-dasharray="5 3"/>
+<path d="M214 170 Q270 180 318 172" fill="none" stroke="#2a2a2a" stroke-width="1.4" stroke-dasharray="5 3"/>
+<path d="M410 76 L410 166" fill="none" stroke="#2a2a2a" stroke-width="1.4" stroke-dasharray="5 3"/>
+<path d="M318 172 Q365 178 410 166" fill="none" stroke="#2a2a2a" stroke-width="1.4" stroke-dasharray="5 3"/>
+<path d="M470 76 L468 160" fill="none" stroke="#2a2a2a" stroke-width="1.4" stroke-dasharray="5 3"/>
+<path d="M410 166 Q440 172 468 160" fill="none" stroke="#2a2a2a" stroke-width="1.4" stroke-dasharray="5 3"/>
+<path d="M468 160 Q510 150 550 136" fill="none" stroke="#2a2a2a" stroke-width="1.4" stroke-dasharray="5 3"/>
+<path d="M410 166 L408 238" fill="none" stroke="#2a2a2a" stroke-width="1.4" stroke-dasharray="5 3"/>
+<path d="M140 270 L174 270" fill="none" stroke="#2a2a2a" stroke-width="1.4" stroke-dasharray="5 3"/>
+<path d="M470 270 L503 270" fill="none" stroke="#2a2a2a" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="146" y="150" font-weight="bold">Cuisseau</text>
+<text x="146" y="168" font-size="15">(rôtis,</text>
+<text x="146" y="184" font-size="15">escalopes)</text>
+<text x="266" y="130" font-weight="bold">Longe</text>
+<text x="266" y="147" font-size="15">(filet)</text>
+<text x="266" y="212" font-weight="bold">Flanchet</text>
+<text x="364" y="130" font-weight="bold">Carré</text>
+<text x="364" y="147" font-size="15">couvert</text>
+<text x="364" y="208" font-weight="bold">Poitrine</text>
+<text x="364" y="225" font-size="15">(tendron)</text>
+<text x="440" y="118" font-weight="bold">Carré</text>
+<text x="440" y="135" font-size="15">décou-</text>
+<text x="440" y="152" font-size="15">vert</text>
+<text x="510" y="118" font-weight="bold">Collier</text>
+<text x="480" y="204" font-weight="bold">Épaule</text>
+<text x="102" y="300" font-weight="bold">Jarret</text>
+<text x="548" y="300" font-weight="bold">Jarret</text>
+</svg>

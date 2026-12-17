@@ -260,7 +260,7 @@ livres:
       fiches: [viandes-boucherie]
     - id: veau
       titre: Veau
-      fiches: []
+      fiches: [veau]
     - id: agneau
       titre: Agneau et mouton
       fiches: []
