@@ -135,7 +135,7 @@ faire-son-levain: {publie: avant-reprise}
 falafel-ottolenghi: {publie: avant-reprise}
 far-breton-pavoine: {publie: avant-reprise}
 farces: {publie: avant-reprise}
-farines-cereales: {publie: avant-reprise}
+farines-cereales: {publie: avant-reprise, revu: 2026-12-17}
 fattouche: {publie: avant-reprise}
 ferran-adria: {publie: avant-reprise}
 feta: {publie: avant-reprise}
@@ -210,7 +210,7 @@ legumes-familles: {publie: 2026-12-17}
 legumes-feuilles-tiges: {publie: avant-reprise, revu: 2026-12-17}
 legumes-fruits: {publie: avant-reprise, revu: 2026-12-17}
 legumes-racines: {publie: avant-reprise, revu: 2026-12-17}
-legumineuses: {publie: avant-reprise}
+legumineuses: {publie: avant-reprise, revu: 2026-12-17}
 legumineuses-fraiches-produit: {publie: 2026-12-17}
 les-algues: {publie: avant-reprise, revu: 2026-12-17}
 les-bieres: {publie: avant-reprise}
@@ -289,6 +289,7 @@ pate-feuilletee: {publie: avant-reprise}
 pate-grand-mere-verot: {publie: avant-reprise}
 pate-sucree-sablee: {publie: avant-reprise}
 pates-fraiches: {publie: avant-reprise}
+pates-seches-produit: {publie: 2026-12-17}
 paul-bocuse: {publie: avant-reprise}
 pecorino-romano: {publie: avant-reprise}
 pesto-genovese: {publie: avant-reprise}
@@ -340,6 +341,7 @@ rene-redzepi: {publie: avant-reprise}
 rhums-gins-vodkas: {publie: avant-reprise}
 rillettes-esprit-nicolas: {publie: avant-reprise}
 risotto-champignons: {publie: avant-reprise}
+riz-produit: {publie: 2026-12-17}
 riz-saute-yangzhou: {publie: avant-reprise}
 romesco-andres: {publie: avant-reprise}
 roquefort: {publie: avant-reprise}
@@ -372,6 +374,7 @@ sciences-aliments: {publie: avant-reprise}
 securite-cuisine: {publie: avant-reprise}
 sel-nitrite: {publie: avant-reprise}
 sel-vinaigres-condiments: {publie: avant-reprise}
+semoules-graines-produit: {publie: 2026-12-17}
 service-du-vin: {publie: avant-reprise}
 shirley-temple: {publie: avant-reprise}
 siphon-chevre-bouttier: {publie: avant-reprise}

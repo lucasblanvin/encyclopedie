@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -39,6 +39,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pâte de coing** (en : *quince paste*) : Pâte de fruits épaisse au coing. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Pâte feuilletée** : Pâte faite de couches alternées de détrempe et de beurre, obtenues par tourage ; elle gonfle en feuillets à la cuisson. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Pâte sablée** : Pâte sucrée, très friable, obtenue en sablant la farine avec le beurre. → [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
+- **Pâtes aux œufs** (en : *egg pasta*) : Pâtes contenant des œufs. → [Les pâtes sèches](fiche:pates-seches-produit)
 - **Pathogène** : Qui peut rendre malade. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires)
 - **Paupiette** : Filet de poisson roulé, souvent farci. → [Lever les filets d'un poisson](fiche:lever-filets)
 - **Pavé** : Morceau épais et rectangulaire taillé dans un filet. → [Les poissons](fiche:les-poissons)
@@ -62,6 +63,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Picante / no pica** : Piquant / ne pique pas. → [Le Mexique](fiche:mexique)
 - **Piccata** (en : *piccata*) : Petite escalope fine, vite sautée. → [Le veau](fiche:veau)
 - **Pièce montée** : Grande construction décorative en pâtisserie et en sucre (aujourd'hui, surtout la pyramide de choux des mariages). → [Antonin Carême](fiche:antonin-careme)
+- **Pilaf** (en : *pilaf, pilau*) : Riz nacré puis cuit à couvert dans un bouillon mesuré. → [Le riz](fiche:riz-produit)
 - **Pimentón** : Paprika espagnol. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 - **Pincer** : Faire colorer les sucs ou le concentré de tomate. → [Fond brun de veau](fiche:fond-brun-veau), [Rôtir](fiche:rotir)
 - **Piperade** (en : *piperade*) : Spécialité basque de piments et de tomates, souvent liée aux œufs. → [Le piment d'Espelette](fiche:piment-espelette)
@@ -84,6 +86,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Point de fumée** : Température à laquelle une matière grasse commence à fumer et à se dégrader. → [Frire](fiche:frire)
 - **Pointage** : Première fermentation en masse. → [Pâte à brioche](fiche:pate-brioche)
 - **Poivrade** : Sauce brune au poivre pour le gibier. → [Les poivres](fiche:poivres)
+- **Polenta** (en : *polenta*) : Semoule de maïs cuite. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Polvilho doce / azedo** : Fécule de manioc non fermentée / fermentée. → [Le Brésil](fiche:bresil)
 - **Pommade** : Consistance d'une crème épaisse, obtenue en ramollissant le beurre. → [Les beurres composés et les beurres cuits](fiche:beurres-composes), [Crème au beurre](fiche:creme-au-beurre), [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
 - **Pommes tournées** (en : *turned potatoes*) : Pommes de terre taillées en forme de petits tonneaux réguliers (cocotte, château, anglaise). → [La pomme de terre](fiche:pomme-de-terre-produit)
@@ -101,6 +104,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Primeur** (en : *early vegetable*) : Légume récolté jeune, en début de saison. → [Les familles de légumes](fiche:legumes-familles), [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Primo, secondo, contorno** : Premier plat, plat principal, garniture. → [L'Italie](fiche:italie)
 - **Pruine** (en : *bloom*) : Voile cireux blanc sur certaines prunes et le raisin. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
+- **Pseudo-céréale** (en : *pseudocereal*) : Graine utilisée comme une céréale mais d'une autre famille (quinoa, sarrasin, amarante). → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Puncher** : Imbiber de sirop.
 
 ## Sources {.sources}

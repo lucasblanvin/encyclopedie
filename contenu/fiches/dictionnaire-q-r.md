@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 41 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 44 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -47,6 +47,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rhizome** : Tige souterraine, gonflée de réserves (gingembre, curcuma, galanga). → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma)
 - **Rhodoïd** : Feuille plastique transparente pour chemiser les cercles. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses)
 - **Rissoler** : Colorer dans un corps gras chaud. → [Jus de veau corsé et jus lié](fiche:jus-de-veau), [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons)
+- **Riz créole** (en : *boiled rice*) : Riz cuit à grande eau puis égoutté. → [Le riz](fiche:riz-produit)
+- **Riz étuvé** (en : *parboiled rice*) : Riz précuit à la vapeur avant décorticage. → [Le riz](fiche:riz-produit)
+- **Riz gluant** (en : *glutinous rice, sticky rice*) : Riz très collant, sans gluten malgré son nom. → [Le riz](fiche:riz-produit)
 - **Rodízio** : Service à volonté. → [Le Brésil](fiche:bresil)
 - **Rognures** : Chutes de feuilletage. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Rondeau** : Grande casserole basse à deux anses, pour braiser et cuire en sauce. → [Le matériel de cuisine](fiche:materiel-cuisine)

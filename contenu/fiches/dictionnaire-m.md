@@ -25,7 +25,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mandoline à truffe** (en : *truffle slicer*) : Petit outil pour tailler la truffe en lamelles. → [Les truffes](fiche:truffes-produit)
 - **Mange-tout** (en : *mangetout, snow pea*) : Pois ou haricot dont on mange la gousse entière. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Maniguette** : Graine de paradis, *Aframomum melegueta*. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
-- **Mantecare** : Lier un risotto au beurre et au parmesan, hors du feu. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz), [L'Italie](fiche:italie)
+- **Mantecare** (en : *to toss, to finish in the sauce*) : Lier un risotto au beurre et au parmesan, hors du feu. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz), [L'Italie](fiche:italie), [Les pâtes sèches](fiche:pates-seches-produit)
 - **Marche en avant** (en : *forward flow principle*) : Principe d'organisation : les produits avancent du sale vers le propre, sans retour en arrière ni croisement. → [Les familles de légumes](fiche:legumes-familles), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant)
 - **Marge brute** : Ce qui reste du prix de vente HT après le coût matière. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
 - **Mariner** : Faire tremper dans une marinade. → [Les marinades et les saumures](fiche:marinades)

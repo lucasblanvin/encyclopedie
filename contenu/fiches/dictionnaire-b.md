@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 65 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -58,6 +58,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bordelaise** (en : *à la bordelaise*) : Cèpes sautés à l'échalote ou à l'ail et au persil. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Botteler** (en : *to bundle*) : Lier en botte (asperges, herbes). → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Botulisme** : Intoxication grave due à une toxine produite sans air (conserves mal faites). → [Les procédés de conservation](fiche:procedes-conservation)
+- **Boulgour** (en : *bulgur*) : Blé dur précuit concassé. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Bouquet garni** : Thym, laurier, queues de persil ficelés, souvent dans du vert de poireau. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france)
 - **Bouquet**, **sommité** (en : *floret*) : Petite partie de la tête d'un chou-fleur ou d'un brocoli. → [Les choux](fiche:choux)
 - **Bourrache** (en : *borage*) : Fleur bleue au goût d'huître et de concombre. → [Les fleurs comestibles](fiche:fleurs-comestibles)

@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 50 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 52 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -17,6 +17,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **À blanc** (en : *without colouring*) : Cuit sans aucune coloration. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - **À cœur** : Affiné jusqu'au centre. → [Le camembert de Normandie (AOP)](fiche:camembert-de-normandie)
 - **À l'anglaise** : Cuisson à l'eau bouillante salée (légumes) ; panure à l'anglaise : farine, œuf battu, chapelure. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
+- **À la bretonne** (en : *à la bretonne, with white beans*) : Garniture de haricots blancs. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **À la grecque** : Légumes cuits dans une nage à l'huile d'olive, citron, coriandre en grains et aromates, servis froids. → [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
 - **À la nappe** : Cuite jusqu'à napper la spatule. → [Crème anglaise](fiche:creme-anglaise)
 - **A la plancha** : Cuit sur plaque très chaude. → [L'Espagne](fiche:espagne)
@@ -32,13 +33,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Agrément sanitaire** : Autorisation spéciale pour certaines activités (cuisines centrales, ateliers de transformation). → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Ail des ours** (en : *wild garlic, ramsons*) : *Allium ursinum*, ail sauvage des sous-bois. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Al ajillo** : À l'ail (dans l'huile chaude). → [L'Espagne](fiche:espagne)
-- **Al dente** : « à la dent », cuit mais encore ferme. → [Cuire les pâtes](fiche:cuisson-pates), [L'Italie](fiche:italie)
+- **Al dente** (en : *al dente*) : « à la dent », cuit mais encore ferme. → [Cuire les pâtes](fiche:cuisson-pates), [L'Italie](fiche:italie), [Les pâtes sèches](fiche:pates-seches-produit)
 - **Albédo**, **ziste** (en : *pith*) : Peau blanche amère sous le zeste. → [Les agrumes](fiche:agrumes-produit)
 - **Allergène** : Substance qui déclenche une allergie. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Alliacées** (en : *alliums*) : Plantes du genre *Allium* (oignon, ail, échalote, poireau). → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Allicine** (en : *allicin*) : Composé soufré au goût puissant formé quand on écrase l'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Allspice** : Piment de la Jamaïque (anglais). → [Les épices des Amériques (piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou)
 - **Amchur** : Poudre de mangue verte séchée. → [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
+- **Amylose** (en : *amylose*) : Molécule d'amidon qui rend les grains fermes et séparés. → [Le riz](fiche:riz-produit)
 - **Anaphylaxie** : Réaction allergique grave, généralisée, qui peut être mortelle. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Anardana** : Graines de grenade séchées. → [Sumac, fenugrec, nigelle, mahaleb et citron noir](fiche:sumac-fenugrec-nigelle)
 - **Ancho** : Poblano séché. → [Les piments](fiche:les-piments)
@@ -53,7 +55,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Appertisation** : Conservation par stérilisation dans un récipient étanche, du nom de Nicolas Appert, son inventeur au début du XIXe siècle. → [Les procédés de conservation](fiche:procedes-conservation), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
 - **Appoint** : Degré de cuisson d'une viande ([modes de cuisson](fiche:modes-de-cuisson)). → [Les modes de cuisson](fiche:modes-de-cuisson)
 - **Apprêt** : Fermentation après façonnage. → [Pâte à brioche](fiche:pate-brioche)
-- **Aquafaba** : Jus de cuisson des pois chiches, qui se monte comme un blanc d'œuf. → [La cuisine végétale](fiche:cuisine-vegetale)
+- **Aquafaba** (en : *aquafaba*) : Jus de cuisson des pois chiches, qui se monte comme un blanc d'œuf. → [La cuisine végétale](fiche:cuisine-vegetale), [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Araignée** : Écumoire en fils métalliques. → [Frire](fiche:frire)
 - **Ardoise** : Carte courte, changée souvent, écrite à la craie. → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
 - **Arille** (en : *aril*) : Enveloppe juteuse des graines de grenade. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit), [Le clou de girofle, la noix de muscade et le macis](fiche:girofle-muscade)

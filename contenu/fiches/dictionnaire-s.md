@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -19,12 +19,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sabzi** : Plat de légumes. → [L'Inde](fiche:inde)
 - **Safranière** : Champ de crocus à safran. → [Le safran](fiche:safran)
 - **Sahtein** : « Deux santés » : bon appétit. → [Le Liban](fiche:liban)
+- **Saint-Germain** (en : *Saint-Germain, with peas*) : Appellation des apprêts aux pois. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Saisir** : Colorer rapidement à forte chaleur. → [Les modes de cuisson](fiche:modes-de-cuisson)
 - **Saj** : Dôme métallique pour cuire le pain fin. → [Le Liban](fiche:liban)
 - **Salamandre** : Gril à chaleur venant du haut, pour gratiner et glacer. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Salicorne** (en : *samphire, sea bean*) : Plante comestible des prés salés (pas une algue). → [Les algues](fiche:les-algues)
 - **Salmis** : Ragoût de gibier à plume rôti puis fini en sauce avec la carcasse. → [Le gibier](fiche:le-gibier)
 - **Salsa** : Sauce (souvent pimentée). → [Le Mexique](fiche:mexique)
+- **Saponine** (en : *saponin*) : Substance amère qui enrobe le quinoa. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Sauce mère** : Sauce de base dont on tire d'autres sauces (les dérivées). → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Saucier** : Chef de partie chargé des sauces et des viandes en sauce. → [La brigade de cuisine](fiche:brigade)
 - **Saumure** : Solution salée. → [Les marinades et les saumures](fiche:marinades)
@@ -39,7 +41,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Se relâcher** : Redevenir liquide. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon)
 - **Seitan** : Gluten de blé cuit, à la texture de viande. → [La cuisine végétale](fiche:cuisine-vegetale)
 - **Semola rimacinata** : Semoule de blé dur remoulue, très fine. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
-- **Semoule de blé dur** : Farine granuleuse de blé dur, riche en gluten. → [Cuire les pâtes](fiche:cuisson-pates)
+- **Semoule** (en : *semolina*) : Mouture granuleuse, surtout de blé dur. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
+- **Semoule de blé dur** (en : *durum wheat semolina*) : Farine granuleuse de blé dur, riche en gluten. → [Cuire les pâtes](fiche:cuisson-pates), [Les pâtes sèches](fiche:pates-seches-produit)
 - **Sénevé** : Ancien nom de la graine de moutarde. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines)
 - **Sépia** : Encre de seiche ; aussi le nom latin de la seiche. → [Préparer les céphalopodes (seiche, calamar, poulpe)](fiche:preparer-cephalopodes)
 - **Serrer** : Fouetter vivement des blancs en fin de montage pour les raffermir. → [L'œuf de poule](fiche:oeuf)
@@ -54,11 +57,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Smen** : Beurre salé fermenté et vieilli. → [Le Maroc](fiche:maroc)
 - **Snacker** : Saisir vivement sur plaque très chaude. → [Griller](fiche:griller)
 - **Sobremesa** : Le temps passé à table après le repas. → [L'Espagne](fiche:espagne)
-- **Socarrat** : Riz légèrement grillé au fond de la paella. → [L'Espagne](fiche:espagne)
+- **Socarrat** (en : *socarrat*) : Riz légèrement grillé au fond de la paella. → [L'Espagne](fiche:espagne), [Le riz](fiche:riz-produit)
 - **Soffritto** : Base aromatique d'oignon, carotte, céleri. → [L'Italie](fiche:italie)
 - **Sofrito** : Base d'oignon, ail, poivron, tomate cuits à l'huile. → [L'Espagne](fiche:espagne)
 - **Solanacées** (en : *nightshades*) : Famille de la tomate, de l'aubergine, du poivron, de la pomme de terre. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
 - **Solanine** (en : *solanine*) : Glycoalcaloïde toxique de la pomme de terre, concentré dans la peau, les germes et les parties vertes. → [La pomme de terre](fiche:pomme-de-terre-produit)
+- **Son** (en : *bran*) : Enveloppes du grain. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Sonde** : Thermomètre à pointe pour mesurer la température à cœur. → [Les modes de cuisson](fiche:modes-de-cuisson)
 - **Sot-l'y-laisse** : Petit muscle tendre sur le dos, près de la cuisse. → [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille)
 - **Souci** (en : *pot marigold, calendula*) : Fleur orange, pétales en salade. → [Les fleurs comestibles](fiche:fleurs-comestibles)

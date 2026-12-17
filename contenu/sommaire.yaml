@@ -200,13 +200,13 @@ livres:
       fiches: [farines-cereales]
     - id: riz
       titre: Riz
-      fiches: []
+      fiches: [riz-produit]
     - id: pates-seches
       titre: Pâtes sèches
-      fiches: []
+      fiches: [pates-seches-produit]
     - id: semoules
       titre: Semoules et graines
-      fiches: []
+      fiches: [semoules-graines-produit]
     - id: legumineuses-seches
       titre: Légumineuses sèches
       fiches: [legumineuses]

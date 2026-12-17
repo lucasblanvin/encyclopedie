@@ -15,7 +15,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## N
 
 - **Nacré** : Cuit juste, brillant et légèrement translucide. → [Cuire les poissons](fiche:cuire-poissons), [Les frères Troisgros](fiche:freres-troisgros), [Les modes de cuisson](fiche:modes-de-cuisson)
-- **Nacrer** : Enrober le riz cru de matière grasse chaude. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz)
+- **Nacrer** (en : *to toast the rice in fat*) : Enrober le riz cru de matière grasse chaude. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz), [Le riz](fiche:riz-produit)
 - **Nage** : Court-bouillon servi avec le produit. → [Court-bouillons et nage](fiche:court-bouillon-nage)
 - **Nam pla** : Sauce de poisson. → [La Thaïlande](fiche:thailande)
 - **Œnanthe safranée** (en : *hemlock water dropwort*) : Plante mortelle confondue avec la carotte sauvage. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)

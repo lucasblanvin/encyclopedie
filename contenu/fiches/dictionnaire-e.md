@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 58 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -34,11 +34,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Effilée** : Volaille dont on a retiré les intestins. → [Les volailles](fiche:les-volailles)
 - **Égrainer** : Séparer les grains à la fourchette. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz)
 - **Égrapper** (en : *to destem*) : Détacher les grains de la grappe. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
+- **Égrener** (en : *to fluff, to separate the grains*) : Séparer les grains. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Elaichi** : La cardamome verte en hindi. → [La cardamome](fiche:cardamome)
 - **Émincer** : Couper en tranches fines. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Émondage** : Le geste de séparer les stigmates de la fleur. → [Le safran](fiche:safran)
 - **Émonder** : Retirer la peau d'un fruit ou d'un légume (tomate, amande, pêche) après un court passage à l'eau bouillante puis à l'eau glacée. → [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
-- **Empois** (en : *starch paste*) : Gel épais que forme l'amidon cuit dans un liquide. → [Les roux (blanc, blond, brun)](fiche:roux)
+- **Empois** (en : *starch paste, gel*) : Amidon gonflé par la chaleur dans un liquide. → [Céréales, farines et amidons](fiche:farines-cereales), [Les roux (blanc, blond, brun)](fiche:roux)
 - **Émulsifiant** : Molécule qui stabilise une émulsion (lécithine du jaune). → [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Émulsion** : Mélange stable de gras et d'eau. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [La sauce hollandaise](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Émulsion instable** : Qui se sépare au repos. → [La vinaigrette et les sauces froides](fiche:vinaigrette-sauces-froides)

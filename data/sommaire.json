@@ -1179,34 +1179,99 @@
      "fiches": [
       {
        "id": "farines-cereales",
-       "titre": "Farines, céréales et amidons",
+       "titre": "Céréales, farines et amidons",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Les types de farine de blé (T45 à T150), gluten, farines sans gluten, fécules et amidons, semoules ; riz et céréales ; choisir et conserver.",
+       "resume": "Blé tendre et blé dur, épeautre et petit épeautre, seigle, orge, avoine, maïs, sarrasin, millet, sorgho ; types de farine T45 à T150 (taux de cendres), gruau, farine 00, gluten et force, farines sans gluten, fécule et amidons, Label Rouge, conserver, ergot et farine crue.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 133,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-17"
       }
      ]
     },
     {
      "id": "riz",
      "titre": "Riz",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "riz-produit",
+       "titre": "Le riz",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Riz long (basmati, thaï, long grain), rond (arborio, carnaroli, bomba, riz à sushi), gluant, complet, rouge, noir, étuvé ; riz sauvage ; Riz de Camargue IGP ; choisir selon la cuisson (pilaf, créole, risotto, paella, vapeur, riz au lait), rincer ou non, amylose, Bacillus cereus et refroidissement, arsenic.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 443,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "pates-seches",
      "titre": "Pâtes sèches",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "pates-seches-produit",
+       "titre": "Les pâtes sèches",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Pâtes de semoule de blé dur (loi de 1934), aux œufs, complètes, sans gluten ; formes longues, courtes, à soupe, à farcir, lasagnes ; tréfilées au bronze ; Pâtes d'Alsace et Pasta di Gragnano IGP ; choisir la forme selon la sauce, cuire al dente, eau de cuisson, refroidir les pâtes cuites.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 442,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "semoules",
      "titre": "Semoules et graines",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "semoules-graines-produit",
+       "titre": "Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Semoules de blé dur (fine, moyenne, grosse), couscous, boulgour, blé précuit, freekeh, polenta, gaudes, quinoa, sarrasin (kasha), millet, sorgho, fonio, amarante, avoine, épeautre et orge en grains, tapioca et attiéké : gluten ou non, cuire à la vapeur ou par absorption, rincer le quinoa, refroidir.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 444,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "legumineuses-seches",
@@ -1214,18 +1279,22 @@
      "fiches": [
       {
        "id": "legumineuses",
-       "titre": "Les légumineuses (légumes secs)",
+       "titre": "Les légumineuses sèches (légumes secs)",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Lentilles, haricots secs, pois chiches, pois cassés, fèves, soja ; trempage, cuisson, protéines végétales, plats ; base des plats végétariens.",
+       "resume": "Lentilles (vertes, blondes, corail, beluga), pois cassés, haricots (lingots, cocos, tarbais, rouges, noirs, flageolets), pois chiches, fèves, soja, lupin, arachide : AOP et IGP (Lentille verte du Puy, Lentilles vertes du Berry, Haricot tarbais…), trier, tremper, cuire, sel et acide, lectines des haricots crus, allergènes.",
        "saisons": [
-        "automne",
-        "hiver"
+        "toute-annee"
        ],
        "numero": 204,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-17"
       }
      ]
     }
@@ -8925,7 +8994,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 50 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 52 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8936,7 +9005,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 65 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8947,7 +9016,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 100 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8969,7 +9038,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 58 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8980,7 +9049,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 85 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 89 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8991,7 +9060,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 53 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9024,7 +9093,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9035,7 +9104,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 41 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 44 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9046,7 +9115,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9057,7 +9126,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 73 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 53 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -40,6 +40,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Kala namak** : Sel noir indien, au goût d'œuf (soufré). → [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
 - **Kalonji** : Nigelle (hindi). → [Sumac, fenugrec, nigelle, mahaleb et citron noir](fiche:sumac-fenugrec-nigelle)
+- **Kasha** (en : *kasha, toasted buckwheat*) : Sarrasin grillé. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Kasoori methi** : Feuilles de fenugrec séchées. → [Sumac, fenugrec, nigelle, mahaleb et citron noir](fiche:sumac-fenugrec-nigelle)
 - **Katsuobushi** (en : *bonito flakes*) : Bonite séchée, fumée et fermentée, en copeaux. → [Les algues](fiche:les-algues)
 - **kcal** : Kilocalorie, unité d'énergie. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
@@ -60,10 +61,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Laminer** : Étaler la pâte au laminoir. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
 - **Lardoire** : Grosse aiguille creuse pour larder. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
 - **Lavette** : Chiffon de nettoyage. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
+- **Lectine** (en : *lectin*) : Protéine toxique des haricots crus. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Lectines** (en : *lectins*) : Protéines végétales ; certaines, dans les haricots crus, sont toxiques et détruites par la cuisson. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Légume de garde** (en : *storage vegetable*) : Légume récolté à maturité et conservé plusieurs mois. → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Légume primeur** (en : *early vegetable*) : Légume récolté jeune, en début de saison, vendu avec ses fanes. → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Légumerie** (en : *vegetable preparation room*) : Zone de lavage et d'épluchage des légumes bruts. → [Les familles de légumes](fiche:legumes-familles), [Les légumes racines et tubercules](fiche:legumes-racines), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
+- **Légumes secs** (en : *pulses, dried beans*) : Graines séchées de légumineuses. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
+- **Légumineuse** (en : *legume, pulse*) : Plante à gousse, ou sa graine. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Les mères lyonnaises** : Cuisinières qui ont fait la réputation de Lyon (Eugénie Brazier, la mère Fillioux). → [Paul Bocuse](fiche:paul-bocuse)
 - **Levain** : Petite pâte fermentée à l'avance. → [Pâte à brioche](fiche:pate-brioche)
 - **Lever** : Prélever proprement une partie (lever les filets d'un poisson, les suprêmes d'une volaille) ; pour une pâte, gonfler sous l'effet de la levure. → [Lever les filets d'un poisson](fiche:lever-filets)

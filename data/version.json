@@ -1,6 +1,15 @@
 {
- "version": "516795e624",
+ "version": "636b383570",
  "nouveautes": [
+  {
+   "date": "2026-12-17",
+   "titre": "Céréales, féculents et légumineuses : la partie est complète",
+   "details": [
+    "Céréales et farines refaites : types T45 à T150 d'après le tableau officiel des taux de cendres, gluten, farines sans gluten, Label Rouge",
+    "Nouvelles fiches : le riz (choisir selon la cuisson, Riz de Camargue IGP, refroidir le riz cuit), les pâtes sèches (blé dur et loi de 1934, cuisson al dente, eau de cuisson) et semoules et graines (couscous, boulgour, polenta, quinoa)",
+    "Légumineuses sèches refaites : AOP et IGP, trempage, sel et acidité, haricots crus selon l'EFSA, allergènes soja, lupin, arachide"
+   ]
+  },
   {
    "date": "2026-12-17",
    "titre": "Champignons, truffes et cueillette : la partie est complète",
@@ -1145,5 +1154,5 @@
    ]
   }
  ],
- "fiches": 441
+ "fiches": 444
 }
