@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 31 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 32 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -29,6 +29,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Noix** : Muscle de la Saint-Jacques. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages)
 - **Noix pâtissière** (en : *knuckle, thick flank*) : Muscle du cuisseau, à rôtir ou à détailler en escalopes. → [Le veau](fiche:veau)
 - **Non-conformité** : Écart à une règle ou à une limite. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
+- **Norme de commercialisation** (en : *marketing standard*) : Règle européenne de qualité, de calibre et d'étiquetage des fruits et légumes. → [Les familles de légumes](fiche:legumes-familles)
 - **Nouet** : Petit sachet de mousseline où l'on enferme des épices pour les retirer facilement. → [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
 - **Nourrir** : Arroser au beurre moussant en fin de cuisson. → [Sauter, sauter déglacer](fiche:sauter)
 - **Nouvelle cuisine nordique** : Mouvement scandinave né au début des années 2000, fondé sur les produits locaux et les saisons. → [René Redzepi](fiche:rene-redzepi)

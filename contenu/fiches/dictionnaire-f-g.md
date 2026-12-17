@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -18,6 +18,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fanes** (en : *greens, tops*) : Feuilles qui surmontent la racine (carotte, radis, navet). → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Farcir** : Garnir l'intérieur d'un aliment avec une farce. → [Les farces](fiche:farces)
 - **Farofa** : Farine de manioc grillée et assaisonnée. → [Le Brésil](fiche:bresil)
+- **Favisme** (en : *favism*) : Maladie génétique liée à un déficit en G6PD, aggravée par la consommation de fèves. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Ficeler** : Maintenir une pièce avec de la ficelle de cuisine pour qu'elle garde sa forme à la cuisson. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
 - **Fiche de données de sécurité (FDS)** : Document du fabricant qui décrit les dangers d'un produit et les précautions. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
 - **Fiche technique** : Document qui décrit une recette : ingrédients, quantités, étapes, coût et rendement. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
@@ -58,6 +59,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Gaeng** : Curry, plat en sauce. → [La Thaïlande](fiche:thailande)
 - **Gaiwan** : Tasse chinoise à couvercle pour infuser. → [Le thé](fiche:le-the)
+- **Gamme** (en : *product range by processing level*) : Degré de préparation d'un produit vendu (frais, conserve, surgelé, prêt à l'emploi, cuit). → [Les familles de légumes](fiche:legumes-familles)
 - **Ganache** : Émulsion de chocolat et de crème (parfois de beurre). → [Chocolat, ganache et tempérage](fiche:ganache-chocolat)
 - **Garam masala** : « Mélange chaud » d'épices torréfiées, ajouté en fin de cuisson. → [L'Inde](fiche:inde)
 - **Garde-manger** : Poste de la brigade chargé des préparations froides ; aussi : le local froid où l'on stocke. → [La brigade de cuisine](fiche:brigade)
@@ -78,7 +80,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **GN** : Gastronorme, format normalisé de bacs. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Gorria** (en : *Gorria pepper*) : Type variétal du piment d'Espelette ; le mot veut dire « rouge » en basque. → [Le piment d'Espelette](fiche:piment-espelette)
 - **Goujonnettes** : Lanières de filets de poisson. → [Habiller un poisson](fiche:habiller-poissons)
-- **Gousse** : Le fruit de la vanille. → [La vanille](fiche:vanille)
+- **Gousse** (en : *pod*) : Enveloppe allongée qui contient les graines des légumineuses. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit), [La vanille](fiche:vanille)
 - **Grainer** : Se séparer en grumeaux (blancs trop battus). → [Les meringues (française, italienne, suisse)](fiche:meringues)
 - **Grand cru** / **first flush** : Thé de la première récolte de printemps (Darjeeling). → [Le thé](fiche:le-the)
 - **Grand veneur** : Sauce poivrade à la groseille et à la crème. → [Le gibier](fiche:le-gibier)

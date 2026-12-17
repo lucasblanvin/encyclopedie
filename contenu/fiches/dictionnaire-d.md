@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 42 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 44 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -32,10 +32,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Délayer** : Mélanger une poudre à un liquide froid. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon)
 - **Demi-deuil** : Volaille aux lamelles de truffe glissées sous la peau (noir sur blanc). → [Paul Bocuse](fiche:paul-bocuse)
 - **Demi-glace** : Sauce brune de base, entre fond et glace. → [Sauce espagnole et sauces brunes](fiche:sauces-brunes)
+- **Demi-sec** (en : *semi-dried*) : Se dit d'un haricot récolté quand le grain commence à sécher, encore tendre. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Dénaturation** : Changement de forme d'une protéine (chaleur, acide, fouet). → [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Dendê** : Huile de palme rouge. → [Le Brésil](fiche:bresil)
 - **Denrée** : Produit alimentaire. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
 - **Dépouiller** (en : *to skim a sauce*) : Retirer la peau d'un poisson ; retirer les impuretés d'une sauce. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Jus de veau corsé et jus lié](fiche:jus-de-veau), [Lever les filets d'un poisson](fiche:lever-filets), [Velouté et sauces blanches dérivées](fiche:sauce-veloutee)
+- **Dérober** (en : *to peel broad beans*) : Retirer la peau des fèves après un court blanchiment. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Dés** : Cubes réguliers ; selon la taille : brunoise, macédoine, mirepoix. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Désarêter** : Retirer les arêtes. → [Habiller un poisson](fiche:habiller-poissons)
 - **Désosser** : Retirer les os d'une pièce de viande ou de volaille sans abîmer la chair. → [Désosser (épaule, gigot, cuisse de volaille)](fiche:desosser)

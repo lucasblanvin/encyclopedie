@@ -119,7 +119,7 @@ livres:
     chapitres:
     - id: familles-legumes
       titre: Les familles de légumes
-      fiches: []
+      fiches: [legumes-familles]
     - id: racines-tubercules
       titre: Racines et tubercules
       fiches: [legumes-racines]
@@ -140,10 +140,10 @@ livres:
       fiches: [legumes-fruits]
     - id: courges
       titre: Courges
-      fiches: []
+      fiches: [courges-produit]
     - id: legumineuses-fraiches
       titre: Légumineuses fraîches
-      fiches: []
+      fiches: [legumineuses-fraiches-produit]
     - id: algues
       titre: Algues et végétaux marins
       fiches: [les-algues]

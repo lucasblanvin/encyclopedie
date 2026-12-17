@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 55 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -67,6 +67,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Brunoise** : Petits dés de 1 à 3 mm de côté (souvent 2 mm). → [Les taillages des légumes](fiche:taillages-legumes)
 - **Bssaha** : « À ta santé », bon appétit. → [Le Maroc](fiche:maroc)
 - **¡Buen provecho!** : Bon appétit. → [Le Mexique](fiche:mexique)
+- **Butternut** (en : *butternut squash*) : Courge musquée en forme de poire, à chair dense. → [Les courges](fiche:courges-produit)
 - **Byssus** : Filaments par lesquels la moule s'accroche. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages)
 
 ## Sources {.sources}

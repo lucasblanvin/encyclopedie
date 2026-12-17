@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 58 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -57,6 +57,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Socarrat** : Riz légèrement grillé au fond de la paella. → [L'Espagne](fiche:espagne)
 - **Soffritto** : Base aromatique d'oignon, carotte, céleri. → [L'Italie](fiche:italie)
 - **Sofrito** : Base d'oignon, ail, poivron, tomate cuits à l'huile. → [L'Espagne](fiche:espagne)
+- **Solanine** (en : *solanine*) : Glycoalcaloïde toxique de la pomme de terre, concentré dans la peau, les germes et les parties vertes. → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Sonde** : Thermomètre à pointe pour mesurer la température à cœur. → [Les modes de cuisson](fiche:modes-de-cuisson)
 - **Sot-l'y-laisse** : Petit muscle tendre sur le dos, près de la cuisse. → [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille)
 - **Soumbala** : Graines de néré fermentées. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)

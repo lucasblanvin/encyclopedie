@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -23,6 +23,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Papillote** : Enveloppe de papier dans laquelle cuit un aliment. → [Pocher, cuire à la vapeur, en papillote](fiche:pocher-vapeur)
 - **Paquet hygiène** : Ensemble des règlements européens sur l'hygiène des aliments. → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Parer** : Retirer les parties inutiles. → [Les taillages des légumes](fiche:taillages-legumes)
+- **Parmentier** (en : *Parmentier, with potatoes*) : Se dit d'un apprêt à base de pommes de terre. → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Parrilla** : Gril argentin ; **asado** : le repas de viandes grillées. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Partie** : Poste de travail spécialisé. → [La brigade de cuisine](fiche:brigade)
 - **Parures** : Chutes de parage. → [Lever les filets d'un poisson](fiche:lever-filets), [Les taillages des légumes](fiche:taillages-legumes)
@@ -75,15 +76,18 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Poivrade** : Sauce brune au poivre pour le gibier. → [Les poivres](fiche:poivres)
 - **Polvilho doce / azedo** : Fécule de manioc non fermentée / fermentée. → [Le Brésil](fiche:bresil)
 - **Pommade** : Consistance d'une crème épaisse, obtenue en ramollissant le beurre. → [Les beurres composés et les beurres cuits](fiche:beurres-composes), [Crème au beurre](fiche:creme-au-beurre), [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
+- **Pommes tournées** (en : *turned potatoes*) : Pommes de terre taillées en forme de petits tonneaux réguliers (cocotte, château, anglaise). → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Pörkölt** : Ragoût hongrois au paprika. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 - **Porte-filtre** : La poignée qui contient le café sur la machine. → [Le café](fiche:le-cafe)
 - **Porteur sain** : Personne qui porte un microbe sans être malade et peut le transmettre. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 - **Potager** : Jardin de légumes. → [Alain Passard](fiche:alain-passard)
+- **Potiron** (en : *winter squash, pumpkin*) : Courge aplatie de l'espèce *Cucurbita maxima*. → [Les courges](fiche:courges-produit)
 - **Poudre à crème** : Amidon de maïs aromatisé et coloré. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Poudrer** : Saupoudrer de sucre glace. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits)
 - **Prérequis** : Bonnes pratiques de base, sans lesquelles le plan HACCP ne tient pas. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
 - **Prête à cuire (PAC)** : Vidée, sans tête ni pattes. → [Les volailles](fiche:les-volailles)
 - **Prik** : Piment. → [La Thaïlande](fiche:thailande)
+- **Primeur** (en : *early vegetable*) : Légume récolté jeune, en début de saison. → [Les familles de légumes](fiche:legumes-familles), [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Primo, secondo, contorno** : Premier plat, plat principal, garniture. → [L'Italie](fiche:italie)
 - **Puncher** : Imbiber de sirop.
 

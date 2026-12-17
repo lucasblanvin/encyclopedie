@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 49 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 50 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -57,9 +57,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Laminer** : Étaler la pâte au laminoir. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
 - **Lardoire** : Grosse aiguille creuse pour larder. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
 - **Lavette** : Chiffon de nettoyage. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
+- **Lectines** (en : *lectins*) : Protéines végétales ; certaines, dans les haricots crus, sont toxiques et détruites par la cuisson. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Légume de garde** (en : *storage vegetable*) : Légume récolté à maturité et conservé plusieurs mois. → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Légume primeur** (en : *early vegetable*) : Légume récolté jeune, en début de saison, vendu avec ses fanes. → [Les légumes racines et tubercules](fiche:legumes-racines)
-- **Légumerie** (en : *vegetable preparation room*) : Zone réservée au lavage et à l'épluchage des légumes terreux. → [Les légumes racines et tubercules](fiche:legumes-racines), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
+- **Légumerie** (en : *vegetable preparation room*) : Zone de lavage et d'épluchage des légumes bruts. → [Les familles de légumes](fiche:legumes-familles), [Les légumes racines et tubercules](fiche:legumes-racines), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
 - **Les mères lyonnaises** : Cuisinières qui ont fait la réputation de Lyon (Eugénie Brazier, la mère Fillioux). → [Paul Bocuse](fiche:paul-bocuse)
 - **Levain** : Petite pâte fermentée à l'avance. → [Pâte à brioche](fiche:pate-brioche)
 - **Lever** : Prélever proprement une partie (lever les filets d'un poisson, les suprêmes d'une volaille) ; pour une pâte, gonfler sous l'effet de la levure. → [Lever les filets d'un poisson](fiche:lever-filets)

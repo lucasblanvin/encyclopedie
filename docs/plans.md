@@ -14,10 +14,27 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | --- | --- | --- |
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
-| 3. Fiches modèles | Une vraie fiche par type (recette, technique, produit, famille, épice, fromage, vin, cépage, pays, région, province, chef, histoire, article), validée par Lucas | En cours (recette, technique, produit, famille et épice publiés le 17/12/2026, en attente de validation) |
-| 4. Reprise du contenu | Par lots (une partie entière), dans l'ordre du sommaire, Le métier en dernier | À faire |
+| 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (17/12/2026) : Les produits › Les légumes |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
+
+### Inventaire des parties
+
+**Les produits › 1. Les légumes** (en cours)
+
+| Chapitre | Fiche | État |
+| --- | --- | --- |
+| Les familles de légumes | Les familles de légumes (classification, catégories commerciales, gammes, saisons) | Fait |
+| Racines et tubercules | Les légumes racines et tubercules | Fait |
+| La pomme de terre | La pomme de terre | Fait |
+| Bulbes et alliacées | Ail, oignon, échalote, poireau et alliacées | À réécrire |
+| Feuilles, tiges et salades | Légumes feuilles, tiges et fleurs, salades | À réécrire |
+| Choux | Les choux | À réécrire |
+| Légumes-fruits | Les légumes-fruits | À réécrire |
+| Courges | Les courges | Fait |
+| Légumineuses fraîches | Petits pois, fèves, haricots frais | Fait |
+| Algues et végétaux marins | Les algues | À réécrire |
 
 ## 2. Cahier des charges — le contenu
 

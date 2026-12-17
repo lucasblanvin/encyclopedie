@@ -77,6 +77,7 @@ congelation-decongelation: {publie: avant-reprise}
 costoletta-milanese: {publie: avant-reprise}
 cote-porc-charcutiere: {publie: avant-reprise}
 coulis-compotes: {publie: avant-reprise}
+courges-produit: {publie: 2026-12-17}
 court-bouillon-nage: {publie: avant-reprise}
 couscous-medfoun: {publie: avant-reprise}
 couts-prix-de-vente: {publie: avant-reprise}
@@ -200,10 +201,12 @@ le-gibier: {publie: avant-reprise}
 le-koji: {publie: avant-reprise}
 le-siphon: {publie: avant-reprise}
 le-the: {publie: avant-reprise}
+legumes-familles: {publie: 2026-12-17}
 legumes-feuilles-tiges: {publie: avant-reprise}
 legumes-fruits: {publie: avant-reprise}
 legumes-racines: {publie: avant-reprise, revu: 2026-12-17}
 legumineuses: {publie: avant-reprise}
+legumineuses-fraiches-produit: {publie: 2026-12-17}
 les-algues: {publie: avant-reprise}
 les-bieres: {publie: avant-reprise}
 les-crustaces: {publie: avant-reprise}
@@ -297,7 +300,7 @@ poeler: {publie: avant-reprise}
 pois-chiches-nord: {publie: avant-reprise}
 poisson-duglere: {publie: avant-reprise}
 poivres: {publie: avant-reprise}
-pomme-de-terre-produit: {publie: avant-reprise}
+pomme-de-terre-produit: {publie: avant-reprise, revu: 2026-12-17}
 pommes-de-terre-cuissons: {publie: avant-reprise}
 porc-braise-rouge: {publie: avant-reprise}
 pot-au-feu: {publie: avant-reprise}

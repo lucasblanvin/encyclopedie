@@ -1,6 +1,15 @@
 {
- "version": "2e630aaaeb",
+ "version": "3a8a321202",
  "nouveautes": [
+  {
+   "date": "2026-12-17",
+   "titre": "Les légumes (1) : pomme de terre, familles, courges, légumineuses fraîches",
+   "details": [
+    "Nouvelle fiche « Les familles de légumes » : classement par partie consommée et par famille botanique, catégories Extra, I et II, gammes de la 1re à la 5e",
+    "Nouvelles fiches « Les courges » (trois espèces, potiron ou citrouille, danger des courges amères) et « Les légumineuses fraîches » (petits pois, fèves, haricots, coco de Paimpol AOP, haricots crus et favisme)",
+    "La pomme de terre refaite : variétés, AOP et Label Rouge, conservation au-dessus de 6 °C, solanine, acrylamide, Parmentier"
+   ]
+  },
   {
    "date": "2026-12-17",
    "titre": "Cinquième fiche modèle : le piment d'Espelette",
@@ -1111,5 +1120,5 @@
    ]
   }
  ],
- "fiches": 432
+ "fiches": 435
 }

@@ -578,7 +578,27 @@
     {
      "id": "familles-legumes",
      "titre": "Les familles de légumes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "legumes-familles",
+       "titre": "Les familles de légumes",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Vue d'ensemble des légumes : classement par partie consommée et par famille botanique, catégories commerciales (Extra, I, II), gammes (1re à 5e), saisons, règles communes de choix, de conservation et de préparation.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 434,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "racines-tubercules",
@@ -612,17 +632,22 @@
      "fiches": [
       {
        "id": "pomme-de-terre-produit",
-       "titre": "La pomme de terre (produit)",
+       "titre": "La pomme de terre",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Variétés à chair ferme et farineuses, primeurs, labels, choisir et conserver, solanine ; renvoi vers les cuissons.",
+       "resume": "Le tubercule le plus cuisiné : variétés à chair ferme et farineuses, primeurs, AOP et Label Rouge, choisir, conserver au-dessus de 6 °C et à l'obscurité, solanine, acrylamide, pertes, histoire de Parmentier.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 298,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-17"
       }
      ]
     },
@@ -704,12 +729,56 @@
     {
      "id": "courges",
      "titre": "Courges",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "courges-produit",
+       "titre": "Les courges",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Courges d'été (courgette, pâtisson) et courges d'hiver (potiron, potimarron, butternut, spaghetti) : les trois espèces, tableau des variétés, saisons, choisir, conserver, préparer, cuire, et le danger des courges amères.",
+       "saisons": [
+        "ete",
+        "automne",
+        "hiver"
+       ],
+       "numero": 433,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "legumineuses-fraiches",
      "titre": "Légumineuses fraîches",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "legumineuses-fraiches-produit",
+       "titre": "Les légumineuses fraîches (petits pois, fèves, haricots)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Les légumes à gousse mangés frais : petits pois, pois gourmands, fèves, haricots verts, haricots à écosser (coco de Paimpol AOP). Saisons, choisir, écosser, cuire, et deux dangers : haricots crus et favisme.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ],
+       "numero": 435,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "algues",
@@ -8658,7 +8727,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 44 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 45 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8669,7 +8738,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 55 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8680,7 +8749,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 85 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8691,7 +8760,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 42 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 44 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8702,7 +8771,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 49 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 51 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8713,7 +8782,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8724,7 +8793,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 49 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 50 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8735,7 +8804,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 55 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 56 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8746,7 +8815,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 31 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 32 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8757,7 +8826,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8779,7 +8848,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 58 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
