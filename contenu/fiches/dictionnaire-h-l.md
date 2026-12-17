@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -16,10 +16,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Habiller** : Préparer un poisson ou une volaille avant cuisson. → [Habiller un poisson](fiche:habiller-poissons)
 - **HACCP** : Méthode d'analyse des dangers et de maîtrise des points critiques, base du plan de maîtrise sanitaire. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
+- **Haddock** (en : *smoked haddock*) : Églefin fumé. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Hâloir** : Pièce d'affinage des fromages à pâte molle. → [Le camembert de Normandie (AOP)](fiche:camembert-de-normandie)
 - **HAP** : Hydrocarbures aromatiques polycycliques. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
+- **Hareng saur** (en : *kipper-style smoked herring, red herring*) : Hareng salé et fumé. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Hawker** : Vendeur de cuisine de rue (Singapour, Malaisie). → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Hérisson de mangue** (en : *mango hedgehog*) : Joue de mangue quadrillée et retournée. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
+- **Histamine** (en : *histamine*) : Substance toxique des poissons mal conservés. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Historier** : Découper un agrume en dents de loup.
 - **Hollandaise** : Sauce émulsionnée chaude : jaunes d'œufs montés en sabayon puis beurre (clarifié ou non). → [La sauce hollandaise](fiche:sauce-hollandaise)
 - **HT** : Hors taxes. **TTC** : toutes taxes comprises. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
@@ -57,6 +60,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Laboratoire** : Atelier de production d'une pâtisserie. → [Gaston Lenôtre](fiche:gaston-lenotre)
 - **Labourd** (en : *Labourd*) : Province historique du Pays basque français, où se trouve Espelette. → [Le piment d'Espelette](fiche:piment-espelette)
 - **Lait de coco** (en : *coconut milk*) : Extrait de la chair râpée de la noix de coco. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
+- **Laitance** (en : *milt, soft roe*) : Semence des poissons mâles. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Lamelles** (en : *gills*) : Fines lames sous le chapeau. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Laminer** : Étaler la pâte au laminoir. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
 - **Lardoire** : Grosse aiguille creuse pour larder. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
@@ -76,6 +80,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Liaison amylacée** : Liaison à l'amidon. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon)
 - **Lier** (en : *to thicken, to bind*) : Épaissir ([liaisons](fiche:liaisons-amidon)). → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - **Liqueur** : Le thé infusé (la boisson). → [Le thé](fiche:le-the)
+- **Lisette** (en : *small mackerel*) : Petit maquereau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Loomi** : Citron vert séché, noir. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb), [Sumac, fenugrec, nigelle, mahaleb et citron noir](fiche:sumac-fenugrec-nigelle)
 - **Lot** : Numéro qui identifie une série de fabrication. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage), [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Lustrer** : Badigeonner de beurre pour faire briller.

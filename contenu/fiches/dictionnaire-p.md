@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -42,10 +42,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pâtes aux œufs** (en : *egg pasta*) : Pâtes contenant des œufs. → [Les pâtes sèches](fiche:pates-seches-produit)
 - **Pathogène** : Qui peut rendre malade. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires)
 - **Paupiette** : Filet de poisson roulé, souvent farci. → [Lever les filets d'un poisson](fiche:lever-filets)
-- **Pavé** : Morceau épais et rectangulaire taillé dans un filet. → [Les poissons](fiche:les-poissons)
+- **Pavé** (en : *fillet portion*) : Portion épaisse taillée dans un filet. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Paysanne** : Taillage en fines lamelles. Voir [les taillages](fiche:taillages-legumes). → [Bouillon de légumes](fiche:bouillon-legumes)
 - **PCEA** : Préparation culinaire élaborée à l'avance. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
 - **Pectine** (en : *pectin*) : Substance des parois des fruits qui gélifie avec le sucre et l'acide. → [Les familles de fruits](fiche:fruits-familles)
+- **Peler** (en : *to skin*) : Retirer la peau. → [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit)
 - **Peler à vif** (en : *to peel to the flesh*) : Retirer écorce et peau blanche au couteau. → [Les agrumes](fiche:agrumes-produit)
 - **Pépin** (en : *pip, seed*) : Petite graine des fruits à pépins. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Périgueux**, **périgourdine** (en : *Périgueux sauce, à la périgourdine*) : Sauce et apprêts à la truffe. → [Les truffes](fiche:truffes-produit)
@@ -85,6 +86,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Poêler** : Cuire au four à couvert, au beurre, sur matignon. → [Poêler (cuisson en cocotte)](fiche:poeler)
 - **Point de fumée** : Température à laquelle une matière grasse commence à fumer et à se dégrader. → [Frire](fiche:frire)
 - **Pointage** : Première fermentation en masse. → [Pâte à brioche](fiche:pate-brioche)
+- **Poisson bleu** (en : *oily fish*) : Poisson gras de pleine eau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
+- **Poisson plat** (en : *flatfish*) : Poisson à quatre filets. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
+- **Poisson rond** (en : *roundfish*) : Poisson à deux filets. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Poivrade** : Sauce brune au poivre pour le gibier. → [Les poivres](fiche:poivres)
 - **Polenta** (en : *polenta*) : Semoule de maïs cuite. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Polvilho doce / azedo** : Fécule de manioc non fermentée / fermentée. → [Le Brésil](fiche:bresil)
@@ -97,6 +101,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Potiron** (en : *winter squash, pumpkin*) : Courge aplatie de l'espèce *Cucurbita maxima*. → [Les courges](fiche:courges-produit)
 - **Poudre à crème** : Amidon de maïs aromatisé et coloré. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Poudrer** : Saupoudrer de sucre glace. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits)
+- **Poutargue**, **boutargue** (en : *bottarga*) : Œufs de mulet séchés. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Praliné** (en : *praline paste*) : Fruits secs caramélisés puis broyés. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Prérequis** : Bonnes pratiques de base, sans lesquelles le plan HACCP ne tient pas. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
 - **Prête à cuire (PAC)** : Vidée, sans tête ni pattes. → [Les volailles](fiche:les-volailles)

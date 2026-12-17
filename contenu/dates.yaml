@@ -218,7 +218,7 @@ les-crustaces: {publie: avant-reprise}
 les-eaux: {publie: avant-reprise}
 les-huitres: {publie: avant-reprise}
 les-piments: {publie: avant-reprise}
-les-poissons: {publie: avant-reprise}
+les-poissons: {publie: avant-reprise, revu: 2026-12-17}
 les-volailles: {publie: avant-reprise}
 les-whiskys: {publie: avant-reprise}
 lever-filets: {publie: avant-reprise}
@@ -261,6 +261,7 @@ oeuf: {publie: avant-reprise}
 oeuf-mollet-habit-vert-guerard: {publie: avant-reprise}
 oeufs-cuissons: {publie: avant-reprise}
 oeufs-en-meurette: {publie: avant-reprise}
+oeufs-poisson-produit: {publie: 2026-12-17}
 onigiri: {publie: avant-reprise}
 organisation-poste: {publie: avant-reprise}
 ossau-iraty: {publie: avant-reprise}
@@ -305,6 +306,11 @@ pocher-vapeur: {publie: avant-reprise}
 poeler: {publie: avant-reprise}
 pois-chiches-nord: {publie: avant-reprise}
 poisson-duglere: {publie: avant-reprise}
+poissons-eau-douce-produit: {publie: 2026-12-17}
+poissons-gras-produit: {publie: 2026-12-17}
+poissons-plats-produit: {publie: 2026-12-17}
+poissons-ronds-produit: {publie: 2026-12-17}
+poissons-transformes-produit: {publie: 2026-12-17}
 poivres: {publie: avant-reprise}
 pomme-de-terre-produit: {publie: avant-reprise, revu: 2026-12-17}
 pommes-de-terre-cuissons: {publie: avant-reprise}

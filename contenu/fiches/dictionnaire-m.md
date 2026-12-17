@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -20,6 +20,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Macérer** : Laisser tremper un aliment (souvent des fruits) dans un liquide aromatique (alcool, sirop) pour le parfumer. → [Cuisiner avec les alcools](fiche:cuisiner-avec-les-alcools)
 - **Macis** : Arille rouge, puis orangé, qui entoure la noix de muscade. → [Le clou de girofle, la noix de muscade et le macis](fiche:girofle-muscade)
 - **Maladie du froid** (en : *chilling injury*) : Dégâts du froid sur les fruits tropicaux. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
+- **Malossol** (en : *malossol, lightly salted*) : Peu salé. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Manakish** : Galette levantine au za'atar. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
 - **Manchonner** : Dégager l'os du bout d'une côte ou d'une aile. → [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille), [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Mandoline à truffe** (en : *truffle slicer*) : Petit outil pour tailler la truffe en lamelles. → [Les truffes](fiche:truffes-produit)
@@ -27,6 +28,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Maniguette** : Graine de paradis, *Aframomum melegueta*. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Mantecare** (en : *to toss, to finish in the sauce*) : Lier un risotto au beurre et au parmesan, hors du feu. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz), [L'Italie](fiche:italie), [Les pâtes sèches](fiche:pates-seches-produit)
 - **Marche en avant** (en : *forward flow principle*) : Principe d'organisation : les produits avancent du sale vers le propre, sans retour en arrière ni croisement. → [Les familles de légumes](fiche:legumes-familles), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant)
+- **Mareyeur** (en : *fish wholesaler*) : Grossiste qui achète la pêche à la criée et la revend. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Marge brute** : Ce qui reste du prix de vente HT après le coût matière. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
 - **Mariner** : Faire tremper dans une marinade. → [Les marinades et les saumures](fiche:marinades)
 - **Marmelade** (en : *marmalade*) : Confiture d'agrumes avec écorces. → [Les agrumes](fiche:agrumes-produit), [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes)
@@ -37,6 +39,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Masala** : Mélange d'épices (sec ou en pâte). → [L'Inde](fiche:inde), [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
 - **Masquer** : Recouvrir entièrement un aliment ou un gâteau d'une couche de sauce, de crème ou de glaçage. → [Crème au beurre](fiche:creme-au-beurre)
 - **Masser** : Devenir épais et granuleux (au contact de l'eau ou par surchauffe). → [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
+- **Matelote** (en : *matelote, fish stew in wine*) : Poissons de rivière cuits au vin. → [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
 - **Matignon** : Garniture aromatique émincée finement, suée au beurre. → [Poêler (cuisson en cocotte)](fiche:poeler)
 - **Maturation** : Attendrissement naturel de la viande au froid. → [Les viandes de boucherie](fiche:viandes-boucherie)
 - **Mayonnaise** : Sauce émulsionnée froide : huile montée sur jaune d'œuf, moutarde et vinaigre ou citron. → [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
@@ -45,7 +48,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Menu dégustation** : Suite de nombreuses petites portions. → [Thomas Keller](fiche:thomas-keller)
 - **Meringue** : Blancs d'œufs montés et sucrés ; française, italienne ou suisse selon la façon d'ajouter le sucre. → [Les meringues (française, italienne, suisse)](fiche:meringues)
 - **Méthanisation** : Transformation des biodéchets en biogaz. → [Anti-gaspillage, déchets et cuisine durable](fiche:anti-gaspillage)
-- **Meunière** : Fariné, cuit au beurre, servi au beurre noisette, citron et persil. → [Cuire les poissons](fiche:cuire-poissons), [Sole meunière](fiche:sole-meuniere)
+- **Meunière** (en : *à la meunière*) : Fariné, cuit au beurre, servi au beurre noisette, citron et persil. → [Cuire les poissons](fiche:cuire-poissons), [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit), [Sole meunière](fiche:sole-meuniere)
 - **Mezzé** : Assortiment de petits plats partagés. → [Le Liban](fiche:liban)
 - **Mignonnette** : Poivre concassé. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [Les poivres](fiche:poivres), [La sauce béarnaise](fiche:sauce-bearnaise), [La sauce hollandaise](fiche:sauce-hollandaise)
 - **Mijoter** : Cuire doucement et longtemps, à petits frémissements. → [Les ragoûts (bruns et blancs)](fiche:ragouts)
@@ -66,6 +69,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Morceaux du boucher** : Petites pièces très goûteuses (onglet, hampe, araignée). → [Les viandes de boucherie](fiche:viandes-boucherie)
 - **Morfil** : Bavure de métal formée pendant l'affûtage. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux)
 - **Morille** (en : *morel*) : Champignon de printemps à chapeau alvéolé. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
+- **Morue** (en : *salt cod*) : Cabillaud salé. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Mouillement** : Quantité de liquide ajoutée. → [Braiser](fiche:braiser)
 - **Mouiller** (en : *to add liquid*) : Ajouter un liquide. → [Fond blanc de veau](fiche:fond-blanc-veau), [Les roux (blanc, blond, brun)](fiche:roux)
 - **Mouné** : Provisions préparées pour l'hiver. → [Le Liban](fiche:liban)

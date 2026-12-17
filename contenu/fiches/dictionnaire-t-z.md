@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 73 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -24,6 +24,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tamponner** (en : *to dot with butter*) : Passer du beurre sur une sauce pour éviter la peau. → [Les roux (blanc, blond, brun)](fiche:roux), [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Tapa, pintxo, ración** : Petite portion ; bouchée sur pain (Pays basque) ; portion à partager. → [L'Espagne](fiche:espagne)
 - **Taquería** : Échoppe de tacos. → [La street food, cuisine de rue du monde](fiche:street-food)
+- **Tarama** (en : *taramasalata*) : Crème d'œufs de cabillaud. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Tasser** : Presser la mouture dans le porte-filtre. → [Le café](fiche:le-cafe)
 - **Tatemar** : Griller à sec jusqu'à noircir. → [Le Mexique](fiche:mexique)
 - **Taux d'extraction** (en : *extraction rate*) : Quantité de farine obtenue avec 100 kg de blé. → [Céréales, farines et amidons](fiche:farines-cereales)
@@ -59,17 +60,19 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Trognon** (en : *core*) : Partie centrale dure du chou. → [Les choux](fiche:choux), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Trompe-l'œil** : Création qui imite parfaitement un autre objet (ici un fruit). → [Cédric Grolet](fiche:cedric-grolet)
 - **Trompette-de-la-mort** (en : *black trumpet, horn of plenty*) : Champignon noir en entonnoir. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
-- **Tronçon** : Tranche d'un gros poisson plat, avec l'arête. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Les poissons](fiche:les-poissons)
+- **Tronçon** (en : *tronçon, cross-section of flatfish*) : Tranche d'un gros poisson plat, avec l'arête. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Truffé** (en : *truffled*) : Garni ou parfumé de truffe. → [Les truffes](fiche:truffes-produit)
 - **Trufficulture** (en : *truffle farming*) : Culture de la truffe. → [Les truffes](fiche:truffes-produit)
 - **Truffière** (en : *truffle orchard*) : Terrain où poussent des truffes. → [Les truffes](fiche:truffes-produit)
 - **Tubercule** (en : *tuber*) : Tige souterraine renflée de réserves (topinambour, pomme de terre). → [Les légumes racines et tubercules](fiche:legumes-racines), [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Tubes** (en : *tubes, pores*) : Partie spongieuse sous le chapeau des bolets. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
+- **Turbotière** (en : *turbot kettle*) : Poissonnière en losange. → [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit)
 - **Turion** (en : *spear*) : Jeune pousse d'asperge que l'on récolte. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Tuyau** : Bâton de casse, fait d'une seule écorce épaisse. → [La cannelle](fiche:cannelle)
 ## U
 
 - **Umami** (en : *umami*) : La cinquième saveur, apportée notamment par le glutamate du kombu. → [Les algues](fiche:les-algues)
+- **Unilatéral** (en : *cooked on one side*) : Cuit seulement côté peau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Usage unique** : Utilisé une seule fois puis jeté. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 ## V
 

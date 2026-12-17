@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 89 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -77,6 +77,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Genévrier** : L'arbuste qui donne le genièvre. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines)
 - **Génoise** : Biscuit léger d'œufs entiers et de sucre montés au bain-marie, puis de farine. → [Génoise](fiche:genoise)
 - **Germe** (en : *germ*) : Partie du grain qui donnerait la plante. → [Céréales, farines et amidons](fiche:farines-cereales)
+- **Germon**, **thon blanc** (en : *albacore, longfin tuna*) : Thon à chair claire ; attention, l'« albacore » des Anglais est notre germon. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Ghee** : Beurre clarifié cuit. → [L'Inde](fiche:inde)
 - **Gigue** : Cuisse du grand gibier. → [Le gibier](fiche:le-gibier)
 - **Gin khao** : Manger (littéralement « manger du riz »). → [La Thaïlande](fiche:thailande)
@@ -91,12 +92,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **GN** : Gastronorme, format normalisé de bacs. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Goémon** (en : *wrack, seaweed*) : Nom breton des algues récoltées sur l'estran. → [Les algues](fiche:les-algues)
 - **Gorria** (en : *Gorria pepper*) : Type variétal du piment d'Espelette ; le mot veut dire « rouge » en basque. → [Le piment d'Espelette](fiche:piment-espelette)
+- **Goujonnette** (en : *goujon, fish strip*) : Lanière de filet taillée en biais. → [Les poissons de mer ronds : bar, cabillaud, lieu, merlan, dorade, rouget, saint-pierre, lotte…](fiche:poissons-ronds-produit)
 - **Goujonnettes** : Lanières de filets de poisson. → [Habiller un poisson](fiche:habiller-poissons)
 - **Gousse** (en : *pod*) : Enveloppe allongée qui contient les graines des légumineuses. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit), [Les légumineuses sèches (légumes secs)](fiche:legumineuses), [La vanille](fiche:vanille)
 - **Grainer** : Se séparer en grumeaux (blancs trop battus). → [Les meringues (française, italienne, suisse)](fiche:meringues)
 - **Grand cru** / **first flush** : Thé de la première récolte de printemps (Darjeeling). → [Le thé](fiche:le-the)
 - **Grand veneur** : Sauce poivrade à la groseille et à la crème. → [Le gibier](fiche:le-gibier)
 - **Gratiner** : Faire dorer la surface d'un plat sous la salamandre ou au four (souvent avec fromage, chapelure ou sauce). → [Les modes de cuisson](fiche:modes-de-cuisson)
+- **Gravlax** (en : *gravlax*) : Saumon cru salé-sucré à l'aneth. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Grelot** (en : *pearl onion, button onion*) : Petit oignon rond. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Grenadin** (en : *grenadin of veal*) : Petite tranche épaisse de filet de veau. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes), [Le veau](fiche:veau)
 - **Griller** : Cuire par contact avec une source de chaleur vive (gril, plancha, braise), sans liquide. → [Griller](fiche:griller)

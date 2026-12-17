@@ -1318,44 +1318,169 @@
      "fiches": [
       {
        "id": "les-poissons",
-       "titre": "Les poissons",
+       "titre": "Les poissons : familles, fraîcheur, étiquette, durabilité",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Classer les poissons (ronds, plats, mer, eau douce, maigres, gras), juger la fraîcheur, acheter, conserver, grammages, saisons, risque anisakis et congélation.",
+       "resume": "Classer les poissons (ronds, plats, mer, eau douce, migrateurs, maigres, demi-gras, gras, cartilagineux), juger la fraîcheur, lire l'étiquette (nom scientifique, zone FAO, engin, pêché ou élevé), signes de qualité, saisons et durabilité, grammages, conserver, anisakis, histamine, mercure, listeria.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 211,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-17"
+      },
+      {
+       "id": "poissons-ronds-produit",
+       "titre": "Les poissons de mer ronds : bar, cabillaud, lieu, merlan, dorade, rouget, saint-pierre, lotte…",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Bar (loup), dorades, cabillaud et morue fraîche, lieu jaune et noir, merlan, merlu (colin), églefin, rouget-barbet, saint-pierre, lotte (baudroie), grondin, rascasse, vive, congre, mulet, maigre : caractères, saisons, choisir, préparer, cuissons classiques, durabilité, épines et piqûres.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 449,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
       }
      ]
     },
     {
      "id": "poissons-plats",
      "titre": "Poissons plats",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "poissons-plats-produit",
+       "titre": "Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Sole, turbot (sauvage et d'élevage), barbue, limande, limande-sole, plie (carrelet), cardine, flétan, raie (aile) : caractères, saisons, choisir, peler une sole, lever quatre filets, tronçons, cuissons classiques (meunière, bonne femme, Dugléré, turbot poché), raie et ammoniac, durabilité.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 448,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "poissons-gras",
      "titre": "Poissons gras (bleus)",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "poissons-gras-produit",
+       "titre": "Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Sardine, maquereau, hareng, anchois, sprat, chinchard, orphie, thons (rouge, germon, albacore, listao), bonite, espadon, saumon atlantique d'élevage : caractères, saisons, choisir, lever et désarêter, cuissons (grillé, mariné, cru congelé, au four), oméga-3 et rancissement, histamine, mercure, anisakis, durabilité.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ],
+       "numero": 447,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "eau-douce",
      "titre": "Poissons d'eau douce et migrateurs",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "poissons-eau-douce-produit",
+       "titre": "Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Truites (arc-en-ciel, fario, de mer), omble chevalier, féra, sandre, brochet, perche, carpe, tanche, silure ; migrateurs : saumon sauvage, alose, anguille, lamproie, esturgeon : caractères, saisons, goût de vase, arêtes, quenelles de brochet, matelote, protection des espèces, mercure et PCB, parasite du poisson de lac cru.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ],
+       "numero": 446,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "poissons-transformes",
      "titre": "Poissons salés, séchés, fumés",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "poissons-transformes-produit",
+       "titre": "Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Morue salée et stockfisch, haddock, saumon et truite fumés (fumage à froid et à chaud), harengs saurs, bouffis, kippers et marinés, anchois au sel et à l'huile (Anchois de Collioure IGP), gravlax, sauces de poisson fermentées : dessaler, utiliser, conserver, listeria, botulisme, histamine, sel.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 450,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "oeufs-de-poisson",
      "titre": "Œufs de poisson",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "oeufs-poisson-produit",
+       "titre": "Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe",
+       "type": "produit",
+       "niveau": "BP",
+       "resume": "Caviar (œufs d'esturgeon salés : osciètre, baeri, béluga, sévruga), code CITES de la boîte, œufs de saumon, de truite, de lompe, de capelan, poutargue, tarama, laitance : ce que la loi autorise à appeler caviar, choisir, conserver, servir, listeria et femmes enceintes, durabilité des esturgeons.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 445,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     }
    ]
   },
@@ -8994,7 +9119,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 52 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 53 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9005,7 +9130,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9016,7 +9141,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 100 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 101 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9038,7 +9163,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 58 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 59 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9049,7 +9174,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 89 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9060,7 +9185,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9071,7 +9196,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9082,7 +9207,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 36 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 38 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9093,7 +9218,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9104,7 +9229,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 44 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 45 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9115,7 +9240,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 68 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9126,7 +9251,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 73 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

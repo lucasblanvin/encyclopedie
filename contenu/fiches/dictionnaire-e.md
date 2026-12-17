@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 58 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 59 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -18,7 +18,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Eau dure** : Riche en calcaire (calcium et magnésium). → [Les eaux](fiche:les-eaux)
 - **Eau pétillante** : Gazeuse. → [Les eaux](fiche:les-eaux)
 - **Eau plate** : Sans gaz. → [Les eaux](fiche:les-eaux)
-- **Ébarber** : Couper les nageoires ; ou retirer les filaments d'un œuf poché. → [Habiller un poisson](fiche:habiller-poissons), [Les cuissons des œufs](fiche:oeufs-cuissons)
+- **Ébarber** (en : *to trim the fins*) : Couper les nageoires ; ou retirer les filaments d'un œuf poché. → [Habiller un poisson](fiche:habiller-poissons), [Les cuissons des œufs](fiche:oeufs-cuissons), [Les poissons de mer ronds : bar, cabillaud, lieu, merlan, dorade, rouget, saint-pierre, lotte…](fiche:poissons-ronds-produit)
 - **Écaler** : Retirer la coquille. → [Les cuissons des œufs](fiche:oeufs-cuissons)
 - **Échalion** (en : *banana shallot, echalion*) : Oignon allongé vendu à tort comme une échalote. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Échalote grise** : Variété au goût plus fin et plus marqué, traditionnelle du beurre blanc. → [Le beurre blanc](fiche:beurre-blanc)
@@ -56,6 +56,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Épreuve ponctuelle** : Épreuve passée en une fois, le jour de l'examen. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
 - **Équeuter** (en : *to hull*) : Retirer le pédoncule des fraises. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques), [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Ergonomie** : Adaptation du poste au corps du travailleur. → [Organiser son poste de travail](fiche:organisation-poste)
+- **Escabèche** (en : *escabeche*) : Poisson frit ou poêlé puis mariné dans un vinaigre aromatisé. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Escalope de poisson** : Tranche fine, taillée en biais ou dédoublée dans l'épaisseur. → [Les frères Troisgros](fiche:freres-troisgros)
 - **Escaloper** : Couper en tranches fines et larges, en biais (escalopes de viande, de poisson, de champignon). → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Espagnole** : Sauce mère brune liée au roux brun. → [Glaces et demi-glace](fiche:glace-demi-glace)

@@ -1,6 +1,14 @@
 {
- "version": "636b383570",
+ "version": "22cb8ed658",
  "nouveautes": [
+  {
+   "date": "2026-12-17",
+   "titre": "Les poissons : la partie est complète",
+   "details": [
+    "« Les poissons » refaite en fiche famille : fraîcheur, étiquette obligatoire (nom scientifique, zone FAO, engin), durabilité, anisakis, histamine, mercure selon l'ANSES",
+    "Six nouvelles fiches : poissons de mer ronds, poissons plats, poissons gras (thon et histamine), eau douce et migrateurs (anguille protégée), salés, séchés et fumés (dessaler la morue, fumage), œufs de poisson (ce qui peut s'appeler caviar, code CITES)"
+   ]
+  },
   {
    "date": "2026-12-17",
    "titre": "Céréales, féculents et légumineuses : la partie est complète",
@@ -1154,5 +1162,5 @@
    ]
   }
  ],
- "fiches": 444
+ "fiches": 450
 }

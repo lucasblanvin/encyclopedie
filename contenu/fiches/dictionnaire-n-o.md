@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 36 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 38 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -43,12 +43,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Oléagineux** (en : *oilseed, nut*) : Riche en huile. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Omakase** : « je vous fais confiance » : le chef choisit le menu. → [Jiro Ono](fiche:jiro-ono)
 - **Ombellifères** : Ancien nom des Apiacées. → [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
+- **Oméga-3** (en : *omega-3 fatty acids*) : Acides gras polyinsaturés. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Ordonnancement** : Organisation des tâches dans le temps. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine), [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat), [Organiser son poste de travail](fiche:organisation-poste), [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
 - **Ortie** (en : *nettle*) : Plante piquante comestible cuite. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Os du quasi** : Os du bassin dans le gigot. → [Désosser (épaule, gigot, cuisse de volaille)](fiche:desosser)
 - **Oseille** : Herbe potagère au goût acide, qui noircit à la cuisson. → [Les frères Troisgros](fiche:freres-troisgros)
 - **Osteria** : En Italie, à l'origine, auberge simple où l'on boit et mange. → [Massimo Bottura](fiche:massimo-bottura)
-- **Ouïes** : Branchies du poisson. → [Fumet de poisson](fiche:fumet-poisson), [Les poissons](fiche:les-poissons)
+- **Ouïes** : Branchies du poisson. → [Fumet de poisson](fiche:fumet-poisson)
+- **Ouïes**, **branchies** (en : *gills*) : Organes de respiration. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Ouverture** : Trou dans la pâte. → [Le comté (AOP)](fiche:comte)
 - **Ovoproduits** : Œufs cassés, pasteurisés, liquides ou en poudre. → [L'œuf de poule](fiche:oeuf)
 - **Oxydation** : Brunissement des feuilles à l'air, qui fait les thés noirs et oolongs. → [Le thé](fiche:le-the)

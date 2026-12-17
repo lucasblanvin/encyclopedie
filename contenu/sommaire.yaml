@@ -217,22 +217,22 @@ livres:
     chapitres:
     - id: poissons-ronds
       titre: Poissons de mer ronds
-      fiches: [les-poissons]
+      fiches: [les-poissons, poissons-ronds-produit]
     - id: poissons-plats
       titre: Poissons plats
-      fiches: []
+      fiches: [poissons-plats-produit]
     - id: poissons-gras
       titre: Poissons gras (bleus)
-      fiches: []
+      fiches: [poissons-gras-produit]
     - id: eau-douce
       titre: Poissons d'eau douce et migrateurs
-      fiches: []
+      fiches: [poissons-eau-douce-produit]
     - id: poissons-transformes
       titre: Poissons salés, séchés, fumés
-      fiches: []
+      fiches: [poissons-transformes-produit]
     - id: oeufs-de-poisson
       titre: Œufs de poisson
-      fiches: []
+      fiches: [oeufs-poisson-produit]
   - id: fruits-de-mer
     titre: Crustacés, coquillages et céphalopodes
     icone: produits
