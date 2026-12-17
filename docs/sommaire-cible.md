@@ -48,7 +48,7 @@ chaque produit liste ses recettes, chaque pays et chaque province liste ses plat
 
 ### Livre II — Les produits
 1. **Les légumes** : Les familles de légumes · Racines et tubercules · La pomme de terre · Bulbes et alliacées · Feuilles, tiges et salades · Choux · Légumes-fruits · Courges · Légumineuses fraîches · Algues et végétaux marins
-2. **Les fruits** : Agrumes · Fruits à pépins · Fruits à noyau · Fruits rouges · Fruits exotiques · Fruits secs et oléagineux
+2. **Les fruits** : Les familles de fruits · Agrumes · Fruits à pépins · Fruits à noyau · Fruits rouges · Fruits exotiques · Fruits secs et oléagineux
 3. **Champignons, truffes et cueillette** : Champignons cultivés · Champignons sauvages · Truffes · Plantes sauvages et fleurs comestibles
 4. **Céréales, féculents et légumineuses** : Céréales et farines · Riz · Pâtes sèches · Semoules et graines · Légumineuses sèches
 5. **Les poissons** : Poissons de mer ronds · Poissons plats · Poissons gras (bleus) · Poissons d'eau douce et migrateurs · Poissons salés, séchés, fumés · Œufs de poisson

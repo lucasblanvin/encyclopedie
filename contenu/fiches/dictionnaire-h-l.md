@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 50 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 52 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -19,6 +19,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Hâloir** : Pièce d'affinage des fromages à pâte molle. → [Le camembert de Normandie (AOP)](fiche:camembert-de-normandie)
 - **HAP** : Hydrocarbures aromatiques polycycliques. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Hawker** : Vendeur de cuisine de rue (Singapour, Malaisie). → [La street food, cuisine de rue du monde](fiche:street-food)
+- **Hérisson de mangue** (en : *mango hedgehog*) : Joue de mangue quadrillée et retournée. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Historier** : Découper un agrume en dents de loup.
 - **Hollandaise** : Sauce émulsionnée chaude : jaunes d'œufs montés en sabayon puis beurre (clarifié ou non). → [La sauce hollandaise](fiche:sauce-hollandaise)
 - **HT** : Hors taxes. **TTC** : toutes taxes comprises. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
@@ -54,6 +55,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Labneh** : Yaourt égoutté épais. → [Le Liban](fiche:liban)
 - **Laboratoire** : Atelier de production d'une pâtisserie. → [Gaston Lenôtre](fiche:gaston-lenotre)
 - **Labourd** (en : *Labourd*) : Province historique du Pays basque français, où se trouve Espelette. → [Le piment d'Espelette](fiche:piment-espelette)
+- **Lait de coco** (en : *coconut milk*) : Extrait de la chair râpée de la noix de coco. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Laminer** : Étaler la pâte au laminoir. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
 - **Lardoire** : Grosse aiguille creuse pour larder. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
 - **Lavette** : Chiffon de nettoyage. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)

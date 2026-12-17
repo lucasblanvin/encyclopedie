@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 47 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 49 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -28,9 +28,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Acides gras essentiels** : Graisses que le corps ne sait pas fabriquer (oméga-3, oméga-6). → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
 - **Acrylamide** (en : *acrylamide*) : Substance qui se forme dans les aliments riches en amidon cuits à haute température et à sec. → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Affineur** : Celui qui fait vieillir les meules en cave. → [Le comté (AOP)](fiche:comte)
+- **Aflatoxine** (en : *aflatoxin*) : Toxine de moisissure. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Agrément sanitaire** : Autorisation spéciale pour certaines activités (cuisines centrales, ateliers de transformation). → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Al ajillo** : À l'ail (dans l'huile chaude). → [L'Espagne](fiche:espagne)
 - **Al dente** : « à la dent », cuit mais encore ferme. → [Cuire les pâtes](fiche:cuisson-pates), [L'Italie](fiche:italie)
+- **Albédo**, **ziste** (en : *pith*) : Peau blanche amère sous le zeste. → [Les agrumes](fiche:agrumes-produit)
 - **Allergène** : Substance qui déclenche une allergie. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Alliacées** (en : *alliums*) : Plantes du genre *Allium* (oignon, ail, échalote, poireau). → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Allicine** (en : *allicin*) : Composé soufré au goût puissant formé quand on écrase l'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
@@ -53,7 +55,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Aquafaba** : Jus de cuisson des pois chiches, qui se monte comme un blanc d'œuf. → [La cuisine végétale](fiche:cuisine-vegetale)
 - **Araignée** : Écumoire en fils métalliques. → [Frire](fiche:frire)
 - **Ardoise** : Carte courte, changée souvent, écrite à la craie. → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
-- **Arille** : Enveloppe charnue qui entoure certaines graines. → [Le clou de girofle, la noix de muscade et le macis](fiche:girofle-muscade)
+- **Arille** (en : *aril*) : Enveloppe juteuse des graines de grenade. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit), [Le clou de girofle, la noix de muscade et le macis](fiche:girofle-muscade)
 - **Aroi** : Délicieux. → [La Thaïlande](fiche:thailande)
 - **Arroser** : Verser la graisse de cuisson sur la pièce. → [Rôtir](fiche:rotir)
 - **Arrow-root** : Amidon de racine tropicale, très fin. → [Crème anglaise](fiche:creme-anglaise)

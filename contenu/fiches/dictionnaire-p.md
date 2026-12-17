@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -20,6 +20,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Palace** : Distinction officielle des plus grands hôtels de luxe en France. → [Cédric Grolet](fiche:cedric-grolet)
 - **Panade** : Liant à base de pain, farine ou pâte à choux. → [Les farces](fiche:farces), [Pâte à choux](fiche:pate-a-choux)
 - **Paner** : Enrober de farine, d'œuf battu (anglaise) puis de chapelure avant de cuire. → [Costoletta alla milanese](fiche:costoletta-milanese)
+- **Papaïne** (en : *papain*) : Enzyme de la papaye. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Papillote** : Enveloppe de papier dans laquelle cuit un aliment. → [Pocher, cuire à la vapeur, en papillote](fiche:pocher-vapeur)
 - **Paquet hygiène** : Ensemble des règlements européens sur l'hygiène des aliments. → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Parer** : Retirer les parties inutiles. → [Les taillages des légumes](fiche:taillages-legumes)
@@ -35,6 +36,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pâte à bombe** : Jaunes fouettés avec un sirop cuit. → [Crème au beurre](fiche:creme-au-beurre)
 - **Pâte à choux** : Panade d'eau ou de lait, de beurre et de farine, desséchée puis additionnée d'œufs ; elle gonfle et se creuse à la cuisson. → [Pâte à choux](fiche:pate-a-choux)
 - **Pâte brisée** : Pâte friable de farine, beurre, eau et sel, peu travaillée, pour tartes et quiches. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
+- **Pâte de coing** (en : *quince paste*) : Pâte de fruits épaisse au coing. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Pâte feuilletée** : Pâte faite de couches alternées de détrempe et de beurre, obtenues par tourage ; elle gonfle en feuillets à la cuisson. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Pâte sablée** : Pâte sucrée, très friable, obtenue en sablant la farine avec le beurre. → [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
 - **Pathogène** : Qui peut rendre malade. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires)
@@ -42,11 +44,15 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pavé** : Morceau épais et rectangulaire taillé dans un filet. → [Les poissons](fiche:les-poissons)
 - **Paysanne** : Taillage en fines lamelles. Voir [les taillages](fiche:taillages-legumes). → [Bouillon de légumes](fiche:bouillon-legumes)
 - **PCEA** : Préparation culinaire élaborée à l'avance. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
+- **Pectine** (en : *pectin*) : Substance des parois des fruits qui gélifie avec le sucre et l'acide. → [Les familles de fruits](fiche:fruits-familles)
+- **Peler à vif** (en : *to peel to the flesh*) : Retirer écorce et peau blanche au couteau. → [Les agrumes](fiche:agrumes-produit)
+- **Pépin** (en : *pip, seed*) : Petite graine des fruits à pépins. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Persillade** : Mélange d'ail et de persil hachés. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Persillé** : Pâte veinée de moisissures, qui rappellent le persil haché. → [Le roquefort (AOP)](fiche:roquefort), [Les viandes de boucherie](fiche:viandes-boucherie)
 - **Pétale de tomate** (en : *tomato petal*) : Quartier de tomate mondé et épépiné. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
 - **Petisco** : Petite assiette à partager. → [Le Brésil](fiche:bresil)
 - **Petit-lait** : Partie aqueuse et blanche du beurre fondu. → [Les beurres composés et les beurres cuits](fiche:beurres-composes)
+- **Petits fruits** (en : *soft fruits, berries*) : Fruits rouges. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Pets-de-nonne** : Beignets de pâte à choux. → [Pâtes à crêpes, à gaufres et à frire](fiche:pate-crepes-frire)
 - **PFMP** : Période de formation en milieu professionnel (le stage). → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
 - **Phet / mai phet** : Piquant / pas piquant. → [La Thaïlande](fiche:thailande)
@@ -64,12 +70,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pistoles** : Pastilles de chocolat. → [Chocolat, ganache et tempérage](fiche:ganache-chocolat)
 - **Pithiviers** : Gâteau feuilleté rond à la crème d'amande, du nom de la ville du Loiret. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
 - **Placenta** : Membrane blanche intérieure du piment, la plus piquante. → [Les piments](fiche:les-piments)
+- **Plantain** (en : *plantain*) : Banane à cuire. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Plat signature** : Plat emblématique d'un chef. → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
 - **Plonge** : Zone de lavage de la vaisselle et des ustensiles. → [La marche en avant et l'organisation des locaux](fiche:marche-en-avant)
 - **Pluches** : Sommités de feuilles d'herbes. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Plume** : Lame transparente interne du calamar. → [Préparer les céphalopodes (seiche, calamar, poulpe)](fiche:preparer-cephalopodes)
 - **PNNS** : Programme national nutrition santé. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
-- **Pocher** : Cuire dans un liquide frémissant. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Pocher, cuire à la vapeur, en papillote](fiche:pocher-vapeur)
+- **Pocher** (en : *to poach*) : Cuire dans un liquide frémissant. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Les familles de fruits](fiche:fruits-familles), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes), [Pocher, cuire à la vapeur, en papillote](fiche:pocher-vapeur)
 - **Pocher à court mouillement** : Cuire dans un peu de liquide, à couvert, au four. → [Les sauces de poisson](fiche:sauces-poisson)
 - **Poêler** : Cuire au four à couvert, au beurre, sur matignon. → [Poêler (cuisson en cocotte)](fiche:poeler)
 - **Point de fumée** : Température à laquelle une matière grasse commence à fumer et à se dégrader. → [Frire](fiche:frire)
@@ -85,11 +92,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Potiron** (en : *winter squash, pumpkin*) : Courge aplatie de l'espèce *Cucurbita maxima*. → [Les courges](fiche:courges-produit)
 - **Poudre à crème** : Amidon de maïs aromatisé et coloré. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Poudrer** : Saupoudrer de sucre glace. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits)
+- **Praliné** (en : *praline paste*) : Fruits secs caramélisés puis broyés. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Prérequis** : Bonnes pratiques de base, sans lesquelles le plan HACCP ne tient pas. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
 - **Prête à cuire (PAC)** : Vidée, sans tête ni pattes. → [Les volailles](fiche:les-volailles)
 - **Prik** : Piment. → [La Thaïlande](fiche:thailande)
 - **Primeur** (en : *early vegetable*) : Légume récolté jeune, en début de saison. → [Les familles de légumes](fiche:legumes-familles), [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Primo, secondo, contorno** : Premier plat, plat principal, garniture. → [L'Italie](fiche:italie)
+- **Pruine** (en : *bloom*) : Voile cireux blanc sur certaines prunes et le raisin. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Puncher** : Imbiber de sirop.
 
 ## Sources {.sources}

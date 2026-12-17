@@ -71,7 +71,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Suer** (en : *to sweat*) : Cuire doucement sans coloration pour faire rendre l'eau. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [Bouillon de légumes](fiche:bouillon-legumes), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Sugo, ragù** : Sauce ; sauce à la viande longuement mijotée. → [L'Italie](fiche:italie)
 - **Sumac** : Baie rouge acidulée, moulue. → [Le Liban](fiche:liban), [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
-- **Suprême** : Filet de volaille avec le manchon de l'aile. → [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
+- **Suprême** (en : *segment, supreme*) : Quartier d'agrume sans peau ni membrane. → [Les agrumes](fiche:agrumes-produit), [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
 - **Sushi-ya** : Restaurant de sushis. → [Jiro Ono](fiche:jiro-ono)
 
 ## Sources {.sources}

@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 32 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 34 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -33,11 +33,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Nouet** : Petit sachet de mousseline où l'on enferme des épices pour les retirer facilement. → [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
 - **Nourrir** : Arroser au beurre moussant en fin de cuisson. → [Sauter, sauter déglacer](fiche:sauter)
 - **Nouvelle cuisine nordique** : Mouvement scandinave né au début des années 2000, fondé sur les produits locaux et les saisons. → [René Redzepi](fiche:rene-redzepi)
+- **Noyau libre**, **adhérent** (en : *freestone, clingstone*) : Chair qui se détache ou non du noyau. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Nutriment** : Substance de l'aliment utilisée par le corps. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
 - **Nœud de boucher** : Nœud coulant qui se bloque. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
 ## O
 
 - **Oignon clouté** : Oignon piqué de clous de girofle (et parfois d'une feuille de laurier). → [Le clou de girofle, la noix de muscade et le macis](fiche:girofle-muscade)
+- **Oléagineux** (en : *oilseed, nut*) : Riche en huile. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Omakase** : « je vous fais confiance » : le chef choisit le menu. → [Jiro Ono](fiche:jiro-ono)
 - **Ombellifères** : Ancien nom des Apiacées. → [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
 - **Ordonnancement** : Organisation des tâches dans le temps. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine), [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat), [Organiser son poste de travail](fiche:organisation-poste), [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)

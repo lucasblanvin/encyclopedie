@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 56 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -24,6 +24,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Échaudage, étuvage** : Les deux premières étapes de la préparation des gousses. → [La vanille](fiche:vanille)
 - **Échauder** : Plonger dans l'eau très chaude pour retirer poils et peau. → [Les abats](fiche:abats)
 - **Échelle de Scoville** (en : *Scoville scale*) : Mesure de la force du piquant des piments. → [Le piment d'Espelette](fiche:piment-espelette)
+- **Échinococcose** (en : *echinococcosis*) : Maladie due à un parasite du renard. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Économat** : Le magasin de la cuisine où sont stockées les denrées. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
 - **Écosser** (en : *to shell, to pod*) : Retirer les graines de leur gousse. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Écumer** (en : *to skim*) : Retirer l'écume. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Fond blanc de veau](fiche:fond-blanc-veau)
@@ -31,6 +32,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Édesnemes** : Paprika hongrois « doux noble ». → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 - **Effilée** : Volaille dont on a retiré les intestins. → [Les volailles](fiche:les-volailles)
 - **Égrainer** : Séparer les grains à la fourchette. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz)
+- **Égrapper** (en : *to destem*) : Détacher les grains de la grappe. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Elaichi** : La cardamome verte en hindi. → [La cardamome](fiche:cardamome)
 - **Émincer** : Couper en tranches fines. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Émondage** : Le geste de séparer les stigmates de la fleur. → [Le safran](fiche:safran)
@@ -50,7 +52,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Épinette** : Cage de finition des volailles de Bresse. → [Les volailles](fiche:les-volailles)
 - **Épreuve blanche** : Entraînement dans les conditions de l'examen. → [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
 - **Épreuve ponctuelle** : Épreuve passée en une fois, le jour de l'examen. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
-- **Équeuter** (en : *to stem*) : Retirer la queue ou la tige. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
+- **Équeuter** (en : *to hull*) : Retirer le pédoncule des fraises. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques), [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Ergonomie** : Adaptation du poste au corps du travailleur. → [Organiser son poste de travail](fiche:organisation-poste)
 - **Escalope de poisson** : Tranche fine, taillée en biais ou dédoublée dans l'épaisseur. → [Les frères Troisgros](fiche:freres-troisgros)
 - **Escaloper** : Couper en tranches fines et larges, en biais (escalopes de viande, de poisson, de champignon). → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
@@ -60,12 +62,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Estampille sanitaire** : Marque ovale qui identifie l'établissement agréé ayant produit une denrée animale. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Estouffade** : Nom ancien du fond brun. → [Fond brun de veau](fiche:fond-brun-veau)
 - **Étamine** : Tissu fin (ou chinois très fin) pour passer une sauce. → [La sauce hollandaise](fiche:sauce-hollandaise)
-- **Éthylène** (en : *ethylene*) : Gaz dégagé par certains fruits qui accélère le mûrissement et rend la carotte amère. → [Les légumes racines et tubercules](fiche:legumes-racines)
+- **Éthylène** (en : *ethylene*) : Gaz produit par les fruits, qui déclenche leur maturation. → [Les familles de fruits](fiche:fruits-familles), [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Étoile verte** : Distinction du guide Michelin pour les restaurants engagés dans une gastronomie durable. → [Massimo Bottura](fiche:massimo-bottura)
 - **Étouffée** : Cuisson à l'étouffée : à couvert, à feu doux, presque sans liquide, l'aliment cuisant dans sa propre vapeur. → [Les modes de cuisson](fiche:modes-de-cuisson)
 - **Étuver** : Cuire à couvert dans sa propre eau. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
 - **Eugénol** : Molécule aromatique du girofle. → [Le clou de girofle, la noix de muscade et le macis](fiche:girofle-muscade)
-- **Évider** : Retirer le cœur ou l'intérieur d'un fruit ou d'un légume (pomme, tomate) pour le garnir ou le cuire. → [Tarte Tatin](fiche:tarte-tatin)
+- **Évider** (en : *to core*) : Retirer le cœur ou l'intérieur d'un fruit ou d'un légume (pomme, tomate) pour le garnir ou le cuire. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes), [Tarte Tatin](fiche:tarte-tatin)
 - **Exsudat** : Liquide rendu par un produit qui décongèle. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation), [Les viandes de boucherie](fiche:viandes-boucherie)
 - **Extraction** : Passage des arômes et des matières du café dans l'eau. → [Le café](fiche:le-cafe)
 

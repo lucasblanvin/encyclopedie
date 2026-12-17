@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 90 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -28,6 +28,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cellule de refroidissement** : Appareil qui fait descendre très vite la température des préparations chaudes. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude)
 - **Cellule de surgélation** : Appareil qui fait descendre très vite à −18 °C à cœur. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation)
 - **Céphalopode** : « tête-pied », mollusque dont les bras partent de la tête. → [Préparer les céphalopodes (seiche, calamar, poulpe)](fiche:preparer-cephalopodes)
+- **Cerneau** (en : *walnut kernel*) : Moitié d'amande de noix. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Chablonner** : Étaler une fine couche de chocolat fondu sur un biscuit ou une pâte pour l'imperméabiliser ou faciliter le démoulage.
 - **Chai** : Thé au lait et aux épices. → [L'Inde](fiche:inde)
 - **Chaîne du froid** : Maintien continu d'un produit à sa température, de la fabrication à la consommation. → [Les températures réglementaires](fiche:temperatures-reglementaires)
@@ -51,6 +52,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chou de Milan** (en : *savoy cabbage*) : Chou pommé à feuilles cloquées. → [Les choux](fiche:choux)
 - **Ciseler** : Tailler finement oignon, échalote ou herbes ([ciseler](fiche:ciseler-hacher-emincer)).
 - **Ciseler un poisson** : Faire des entailles sur les flancs. → [Griller](fiche:griller)
+- **Citronner** (en : *to brush with lemon juice*) : Enduire de jus de citron pour éviter le brunissement. → [Les familles de fruits](fiche:fruits-familles)
 - **Citrouille** (en : *pumpkin*) : Courge ronde de l'espèce *Cucurbita pepo*. → [Les courges](fiche:courges-produit)
 - **Civet** : Ragoût au vin lié au sang. → [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines)
 - **Clarifier** : Rendre limpide (beurre, consommé). → [Les beurres composés et les beurres cuits](fiche:beurres-composes), [L'œuf de poule](fiche:oeuf)
@@ -75,7 +77,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Corser** : Renforcer le goût. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
 - **Côtes de collet** (en : *neck end*) : Morceau du cou du veau, avec os, à chair goûteuse. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - **Coucher** : Déposer à la poche. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits), [Pâte à choux](fiche:pate-a-choux)
-- **Coulis** : Purée de fruits fluide et passée. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes), [Sauce tomate](fiche:sauce-tomate)
+- **Coulis** (en : *coulis*) : Purée de fruits fluide et passée. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes), [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques), [Sauce tomate](fiche:sauce-tomate)
 - **Coumarine** : Molécule odorante de la casse, à limiter. → [La cannelle](fiche:cannelle)
 - **Coup de feu** : Pointe du service. → [Le service, les annonces et la mise en place](fiche:annonces-service), [La sécurité au travail en cuisine](fiche:securite-cuisine)
 - **Courge d'été** (en : *summer squash*) : Courge cueillie jeune, à peau tendre (courgette, pâtisson). → [Les courges](fiche:courges-produit)

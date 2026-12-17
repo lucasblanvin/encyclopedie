@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 79 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -53,6 +53,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Frire** : Cuire en plongeant dans un bain de matière grasse très chaude. → [Frire](fiche:frire)
 - **Fritto misto** : Friture mélangée. → [L'Italie](fiche:italie)
 - **Froid positif** : Au-dessus de 0 °C ; **froid négatif** : en dessous. → [Les températures réglementaires](fiche:temperatures-reglementaires)
+- **Fruit à coque** (en : *tree nut*) : Fruit à enveloppe dure, riche en matières grasses. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
+- **Fruit climactérique** (en : *climacteric fruit*) : Fruit qui mûrit après la récolte. → [Les familles de fruits](fiche:fruits-familles)
 - **Fruitière** : Fromagerie de village où les éleveurs mettent leur lait en commun. → [Le comté (AOP)](fiche:comte)
 - **Fumer** : Exposer un aliment à la fumée d'un bois, à froid ou à chaud, pour le parfumer et aider à sa conservation. → [Fumer à froid et à chaud](fiche:fumage)
 - **Fumet** : Fond court de poisson (ou de champignons, de gibier). → [Fumet de poisson](fiche:fumet-poisson)
@@ -92,6 +94,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Grelot** (en : *pearl onion, button onion*) : Petit oignon rond. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Grenadin** (en : *grenadin of veal*) : Petite tranche épaisse de filet de veau. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes), [Le veau](fiche:veau)
 - **Griller** : Cuire par contact avec une source de chaleur vive (gril, plancha, braise), sans liquide. → [Griller](fiche:griller)
+- **Griotte** (en : *morello cherry, sour cherry*) : Cerise acide, pour la cuisson. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Gros boulé** : Stade de cuisson du sucre vers 118 à 121 °C. → [Les meringues (française, italienne, suisse)](fiche:meringues)
 - **Gsaa** : Grand plat pour rouler le couscous. → [Le Maroc](fiche:maroc)
 - **Gulyás** : Goulasch, soupe de bœuf au paprika. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)

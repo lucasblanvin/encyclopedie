@@ -152,21 +152,24 @@ livres:
     icone: produits
     description: Familles, puis chaque fruit.
     chapitres:
+    - id: familles-fruits
+      titre: Les familles de fruits
+      fiches: [fruits-familles]
     - id: agrumes
       titre: Agrumes
-      fiches: []
+      fiches: [agrumes-produit]
     - id: fruits-pepins
       titre: Fruits à pépins
       fiches: [fruits-pepins-agrumes]
     - id: fruits-noyau
       titre: Fruits à noyau
-      fiches: []
+      fiches: [fruits-noyau-produit]
     - id: fruits-rouges
       titre: Fruits rouges
       fiches: [fruits-rouges-noyau-exotiques]
     - id: fruits-exotiques
       titre: Fruits exotiques
-      fiches: []
+      fiches: [fruits-exotiques-produit]
     - id: fruits-secs
       titre: Fruits secs et oléagineux
       fiches: [fruits-secs-oleagineux]

@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 59 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -17,6 +17,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Babeurre** : Liquide qui reste quand la crème tourne en beurre. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
 - **Badi elaichi** : La grande cardamome, noire. → [La cardamome](fiche:cardamome)
 - **Baharat** : Mot arabe qui signifie « épices » : mélange du Moyen-Orient à dominante de poivre, avec piment de la Jamaïque, cannelle et girofle. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
+- **Baie** (en : *berry*) : Fruit charnu à pépins (raisin, groseille, myrtille). → [Les familles de fruits](fiche:fruits-familles)
 - **Bain-marie** : Cuisson dans un récipient posé dans de l'eau chaude. → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise)
 - **Ballottine** : Cuisse ou volaille désossée, farcie et roulée. → [Désosser (épaule, gigot, cuisse de volaille)](fiche:desosser)
 - **Barde** : Fine tranche de lard gras. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
@@ -39,6 +40,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Beurre manié** : Beurre mélangé à froid avec de la farine, ajouté en fin de cuisson pour lier rapidement une sauce. → [Les roux (blanc, blond, brun)](fiche:roux)
 - **Beurre noisette** : Beurre cuit jusqu'à couleur et odeur de noisette. → [Sole meunière](fiche:sole-meuniere)
 - **Bhuna** : Faire revenir jusqu'à ce que l'huile se sépare. → [L'Inde](fiche:inde)
+- **Bigarade** (en : *bitter orange, Seville orange*) : Orange amère. → [Les agrumes](fiche:agrumes-produit)
 - **Bilig** : Grande crêpière bretonne en fonte. → [Pâtes à crêpes, à gaufres et à frire](fiche:pate-crepes-frire)
 - **Biocide** : Produit qui détruit des organismes vivants (désinfectants). → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
 - **Biodéchets** : Déchets alimentaires et végétaux biodégradables. → [Anti-gaspillage, déchets et cuisine durable](fiche:anti-gaspillage)
@@ -66,7 +68,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Brider** : Ficeler une volaille ([volaille](fiche:habiller-decouper-volaille)). → [Rôtir](fiche:rotir)
 - **Brigade** : L'équipe de cuisine, organisée en postes. → [Auguste Escoffier](fiche:auguste-escoffier)
 - **Brodo** : Bouillon. → [L'Italie](fiche:italie)
+- **Bromélaïne** (en : *bromelain*) : Enzyme de l'ananas qui coupe les protéines. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Brûlure de congélation** : Zones sèches et grisâtres sur un produit mal emballé. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation)
+- **Brunissement enzymatique** (en : *enzymatic browning*) : Brunissement des fruits coupés à l'air. → [Les familles de fruits](fiche:fruits-familles)
 - **Brunoise** : Petits dés de 1 à 3 mm de côté (souvent 2 mm). → [Les taillages des légumes](fiche:taillages-legumes)
 - **Bssaha** : « À ta santé », bon appétit. → [Le Maroc](fiche:maroc)
 - **¡Buen provecho!** : Bon appétit. → [Le Mexique](fiche:mexique)

@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 46 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 49 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -35,6 +35,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Demi-sec** (en : *semi-dried*) : Se dit d'un haricot récolté quand le grain commence à sécher, encore tendre. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Dénaturation** : Changement de forme d'une protéine (chaleur, acide, fouet). → [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Dendê** : Huile de palme rouge. → [Le Brésil](fiche:bresil)
+- **Dénoyauter** (en : *to pit, to stone*) : Retirer le noyau. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
+- **Dénoyauteur** (en : *cherry pitter*) : Ustensile pour dénoyauter les cerises. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Denrée** : Produit alimentaire. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
 - **Dépouiller** (en : *to skim a sauce*) : Retirer la peau d'un poisson ; retirer les impuretés d'une sauce. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Jus de veau corsé et jus lié](fiche:jus-de-veau), [Lever les filets d'un poisson](fiche:lever-filets), [Velouté et sauces blanches dérivées](fiche:sauce-veloutee)
 - **Dérober** (en : *to peel broad beans*) : Retirer la peau des fèves après un court blanchiment. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
@@ -54,6 +56,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dorer** : Badigeonner de dorure (œuf battu) pour donner une belle couleur à la cuisson ; aussi : colorer en cuisant. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Dorure** : Œuf battu (parfois avec un peu d'eau ou de lait) passé au pinceau pour faire briller. → [L'œuf de poule](fiche:oeuf)
 - **Dresser** : Disposer sur le plat ou l'assiette. → [Le service, les annonces et la mise en place](fiche:annonces-service)
+- **Drupe** (en : *drupe, stone fruit*) : Fruit à noyau. → [Les familles de fruits](fiche:fruits-familles), [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Du Barry** (en : *Du Barry, with cauliflower*) : Appellation des plats au chou-fleur. → [Les choux](fiche:choux)
 - **DUERP** : Document unique d'évaluation des risques professionnels. → [La sécurité au travail en cuisine](fiche:securite-cuisine)
 - **Dukkah** : Mélange égyptien (le nom vient du verbe « piler ») de noisettes, sésame, coriandre et cumin grillés, concassés grossièrement. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)

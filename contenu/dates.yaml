@@ -5,6 +5,7 @@ accords-bieres-thes-sans-alcool: {publie: avant-reprise}
 accords-guide-rapide: {publie: avant-reprise}
 accords-mets-vins: {publie: avant-reprise}
 affuter-couteaux: {publie: avant-reprise}
+agrumes-produit: {publie: 2026-12-17}
 alain-chapel: {publie: avant-reprise}
 alain-ducasse: {publie: avant-reprise}
 alain-passard: {publie: avant-reprise}
@@ -149,9 +150,12 @@ freres-troisgros: {publie: avant-reprise}
 fricassee-volaille: {publie: avant-reprise}
 frire: {publie: avant-reprise}
 fromages-bases: {publie: avant-reprise}
-fruits-pepins-agrumes: {publie: avant-reprise}
-fruits-rouges-noyau-exotiques: {publie: avant-reprise}
-fruits-secs-oleagineux: {publie: avant-reprise}
+fruits-exotiques-produit: {publie: 2026-12-17}
+fruits-familles: {publie: 2026-12-17}
+fruits-noyau-produit: {publie: 2026-12-17}
+fruits-pepins-agrumes: {publie: avant-reprise, revu: 2026-12-17}
+fruits-rouges-noyau-exotiques: {publie: avant-reprise, revu: 2026-12-17}
+fruits-secs-oleagineux: {publie: avant-reprise, revu: 2026-12-17}
 fumage: {publie: avant-reprise}
 fumet-poisson: {publie: avant-reprise}
 galbi-jjim-pierre-sang: {publie: avant-reprise}

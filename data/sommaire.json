@@ -846,9 +846,57 @@
    },
    "chapitres": [
     {
+     "id": "familles-fruits",
+     "titre": "Les familles de fruits",
+     "fiches": [
+      {
+       "id": "fruits-familles",
+       "titre": "Les familles de fruits",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Classer les fruits (agrumes, pépins, noyau, rouges, exotiques, secs et oléagineux), fruits climactériques ou non et éthylène, normes et catégories, signes de qualité français, saisons, conservation, préparer, brunissement, règles d'hygiène communes.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+       ],
+       "numero": 438,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
+    },
+    {
      "id": "agrumes",
      "titre": "Agrumes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "agrumes-produit",
+       "titre": "Les agrumes",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Citron jaune et vert, orange (de table, à jus, sanguine, amère), mandarine et clémentine, pomelo, pamplemousse, kumquat, yuzu, bergamote, cédrat, combava, citron caviar : IGP corses et de Menton, zestes et traitements après récolte, lever des suprêmes, confire, pomelo et médicaments.",
+       "saisons": [
+        "hiver"
+       ],
+       "numero": 436,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "fruits-pepins",
@@ -856,22 +904,50 @@
      "fiches": [
       {
        "id": "fruits-pepins-agrumes",
-       "titre": "Fruits à pépins et agrumes",
+       "titre": "Les fruits à pépins : pomme, poire, coing",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Pommes, poires, coings, raisins ; citrons, oranges, pamplemousses, mandarines, yuzu, citron vert ; variétés, saisons, choix, utilisations en cuisine et pâtisserie.",
+       "resume": "Pommes (à croquer, à cuire : reinette, Boskoop, Canada grise…), poires (Williams, Conférence, Comice, Passe-Crassane…), coing, nashi : Pomme du Limousin AOP, Pommes et poires de Savoie IGP, choisir, conserver, tailler sans brunir, cuire (compote, Tatin, pochée), pectine, patuline.",
        "saisons": [
         "automne",
         "hiver"
        ],
-       "numero": 149
+       "numero": 149,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-17"
       }
      ]
     },
     {
      "id": "fruits-noyau",
      "titre": "Fruits à noyau",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "fruits-noyau-produit",
+       "titre": "Les fruits à noyau : cerise, abricot, pêche, prune",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Cerises (douces, griottes, bigarreaux), abricots, pêches (blanche, jaune, de vigne, plate), nectarines et brugnons, prunes (reine-claude, mirabelle, quetsche, d'Ente), pruneaux : AOP et IGP, choisir, mûrir, dénoyauter, monder une pêche, cuire, amandes de noyaux et cyanure.",
+       "saisons": [
+        "ete"
+       ],
+       "numero": 439,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "fruits-rouges",
@@ -879,21 +955,52 @@
      "fiches": [
       {
        "id": "fruits-rouges-noyau-exotiques",
-       "titre": "Fruits rouges, fruits à noyau et fruits exotiques",
+       "titre": "Les fruits rouges et le raisin",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Fraises, framboises, myrtilles, groseilles, cassis ; cerises, abricots, pêches, prunes ; ananas, mangue, fruit de la passion, banane, kiwi, litchi ; saisons, choix, usages.",
+       "resume": "Fraises (Gariguette, Ciflorette, Mara des bois, fraise des bois), framboises, mûres, myrtilles, groseilles, cassis, groseilles à maquereau, canneberges, rhubarbe, raisins de table : AOP et IGP, choisir, laver sans abîmer, conserver, coulis, virus des fruits surgelés, baies sauvages et échinococcose.",
        "saisons": [
-        "ete"
+        "printemps",
+        "ete",
+        "automne"
        ],
-       "numero": 150
+       "numero": 150,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-17"
       }
      ]
     },
     {
      "id": "fruits-exotiques",
      "titre": "Fruits exotiques",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "fruits-exotiques-produit",
+       "titre": "Les fruits exotiques, la figue et les melons",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Ananas, mangue, papaye, banane et plantain, fruit de la passion, litchi, kiwi, kaki, grenade, goyave, noix de coco, figue, melon et pastèque : Figue de Solliès AOP, Kiwi de l'Adour IGP et Label Rouge, melons IGP, choisir et faire mûrir, tailler, enzymes qui empêchent la gélatine de prendre, froid et fruits tropicaux.",
+       "saisons": [
+        "hiver",
+        "ete"
+       ],
+       "numero": 437,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "fruits-secs",
@@ -901,15 +1008,23 @@
      "fiches": [
       {
        "id": "fruits-secs-oleagineux",
-       "titre": "Fruits secs et fruits à coque",
+       "titre": "Fruits secs, fruits à coque et fruits séchés",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Amandes, noisettes, noix, pistaches, pignons, noix de cajou, de pécan, de macadamia ; fruits séchés (raisins, pruneaux, abricots, dattes, figues) ; torréfier, praliné, allergènes, conservation.",
+       "resume": "Fruits à coque (amande, noisette, noix, pistache, pignon, cajou, pécan, macadamia, noix du Brésil, châtaigne et marron) et arachide ; fruits séchés (raisins, pruneaux, abricots, dattes, figues) : AOP noix et châtaigne, torréfier, monder, praliné, rancissement, allergènes, aflatoxines, sulfites.",
        "saisons": [
         "automne",
         "hiver"
        ],
-       "numero": 151
+       "numero": 151,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-17"
       }
      ]
     }
@@ -8758,7 +8873,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 47 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 49 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8769,7 +8884,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 59 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8780,7 +8895,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 90 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8791,7 +8906,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 46 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 49 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8802,7 +8917,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 56 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8813,7 +8928,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 79 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8824,7 +8939,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 50 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 52 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8835,7 +8950,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 56 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8846,7 +8961,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 32 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 34 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8857,7 +8972,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8868,7 +8983,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 37 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 41 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8890,7 +9005,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 60 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
