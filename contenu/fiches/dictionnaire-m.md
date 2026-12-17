@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -22,6 +22,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Maladie du froid** (en : *chilling injury*) : Dégâts du froid sur les fruits tropicaux. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Manakish** : Galette levantine au za'atar. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
 - **Manchonner** : Dégager l'os du bout d'une côte ou d'une aile. → [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille), [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
+- **Mandoline à truffe** (en : *truffle slicer*) : Petit outil pour tailler la truffe en lamelles. → [Les truffes](fiche:truffes-produit)
 - **Mange-tout** (en : *mangetout, snow pea*) : Pois ou haricot dont on mange la gousse entière. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Maniguette** : Graine de paradis, *Aframomum melegueta*. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Mantecare** : Lier un risotto au beurre et au parmesan, hors du feu. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz), [L'Italie](fiche:italie)
@@ -64,11 +65,15 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Monter au beurre** : Incorporer du beurre froid en fouettant pour lier une sauce. → [Le beurre blanc](fiche:beurre-blanc)
 - **Morceaux du boucher** : Petites pièces très goûteuses (onglet, hampe, araignée). → [Les viandes de boucherie](fiche:viandes-boucherie)
 - **Morfil** : Bavure de métal formée pendant l'affûtage. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux)
+- **Morille** (en : *morel*) : Champignon de printemps à chapeau alvéolé. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Mouillement** : Quantité de liquide ajoutée. → [Braiser](fiche:braiser)
 - **Mouiller** (en : *to add liquid*) : Ajouter un liquide. → [Fond blanc de veau](fiche:fond-blanc-veau), [Les roux (blanc, blond, brun)](fiche:roux)
 - **Mouné** : Provisions préparées pour l'hiver. → [Le Liban](fiche:liban)
 - **Mousseline** : Farce fine montée à la crème. → [Les farces](fiche:farces), [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons)
 - **Mqualli, mhammer** : Sauce jaune (gingembre, safran) ; sauce rouge (paprika, cumin). → [Le Maroc](fiche:maroc)
+- **Mycélium** (en : *mycelium*) : Réseau de filaments du champignon dans son support. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
+- **Mycologue** (en : *mycologist*) : Spécialiste des champignons. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
+- **Mycorhize** (en : *mycorrhiza*) : Association entre les racines d'un arbre et un champignon. → [Les truffes](fiche:truffes-produit)
 - **Myoglobine** (en : *myoglobin*) : Protéine des muscles qui contient du fer et donne sa couleur rouge à la viande. → [Le veau](fiche:veau)
 - **Myrosinase** : L'enzyme qui fait piquer la moutarde quand on la mouille. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines)
 

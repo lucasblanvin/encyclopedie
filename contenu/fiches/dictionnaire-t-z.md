@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -46,6 +46,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tourage** : Donner les tours. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Tourner** : Tailler en forme régulière ([tourner](fiche:tourner-legumes)). → [Le beurre blanc](fiche:beurre-blanc), [Tourner les légumes](fiche:tourner-legumes)
 - **Tourner un artichaut** (en : *to turn an artichoke*) : Le parer au couteau jusqu'au fond. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
+- **Tourner un champignon** (en : *to flute a mushroom*) : Le décorer de stries en spirale. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Tourner, trancher** : Se séparer. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire)
 - **Toxine** : Poison produit par certaines bactéries ou moisissures. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires)
 - **Traçabilité** : Possibilité de retrouver l'origine d'un produit et son parcours (étiquettes, bons de livraison, registres). → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
@@ -53,8 +54,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tripier** : Commerçant spécialisé dans les abats. → [Les abats](fiche:abats)
 - **Trognon** (en : *core*) : Partie centrale dure du chou. → [Les choux](fiche:choux), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Trompe-l'œil** : Création qui imite parfaitement un autre objet (ici un fruit). → [Cédric Grolet](fiche:cedric-grolet)
+- **Trompette-de-la-mort** (en : *black trumpet, horn of plenty*) : Champignon noir en entonnoir. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Tronçon** : Tranche d'un gros poisson plat, avec l'arête. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Les poissons](fiche:les-poissons)
+- **Truffé** (en : *truffled*) : Garni ou parfumé de truffe. → [Les truffes](fiche:truffes-produit)
+- **Trufficulture** (en : *truffle farming*) : Culture de la truffe. → [Les truffes](fiche:truffes-produit)
+- **Truffière** (en : *truffle orchard*) : Terrain où poussent des truffes. → [Les truffes](fiche:truffes-produit)
 - **Tubercule** (en : *tuber*) : Tige souterraine renflée de réserves (topinambour, pomme de terre). → [Les légumes racines et tubercules](fiche:legumes-racines), [La pomme de terre](fiche:pomme-de-terre-produit)
+- **Tubes** (en : *tubes, pores*) : Partie spongieuse sous le chapeau des bolets. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Turion** (en : *spear*) : Jeune pousse d'asperge que l'on récolte. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Tuyau** : Bâton de casse, fait d'une seule écorce épaisse. → [La cannelle](fiche:cannelle)
 ## U

@@ -1,8 +1,12 @@
 ---
 id: plantes-sauvages
 type: produit
+charte: 2
 titre: Cueillir et cuisiner les plantes sauvages
 niveau: BP
+difficulte: 2
+badges: []
+allergenes: []
 resume: "Les règles de cueillette (ne jamais manger une plante dont on n'est pas certain), les confusions mortelles (ail des ours et colchique, carotte sauvage et œnanthe ou ciguë, sureau noir et hièble), et les grandes plantes sauvages de la cuisine : ail des ours, ortie, pissenlit, sureau, oseille, mauve, pourpier, aspérule."
 saisons: [printemps, ete, automne]
 tags: [plantes sauvages, cueillette, ail des ours, ortie, pissenlit, sureau, oseille, pourpier, colchique, sécurité]
@@ -72,12 +76,58 @@ Ces plantes riches en **acide oxalique** (oseille, pourpier) se mangent avec mod
 - **Reine-des-prés** : fleurs au parfum d'amande et de miel ; crèmes, sirops, glaces.
 - **Berce commune** (*Heracleum sphondylium*) : jeunes pousses et graines au goût d'agrume ; **réservée aux experts**, car proche des ciguës, et sa sève rend la peau sensible au soleil (brûlures). La **berce du Caucase**, géante, est dangereuse.
 
+## Histoire {.histoire}
+
+- **Une cuisine très ancienne** : avant l'agriculture, et longtemps dans les campagnes, on mangeait orties, pissenlits, oseille, mauve et baies sauvages ; les « soupes d'herbes » de printemps en sont l'héritage (repère du manuel).
+- **Le retour en grande cuisine** : Michel Bras, à Laguiole, compose dans les années 1980 son *gargouillou* de jeunes légumes, herbes et fleurs cueillies ; Marc Veyrat fait des herbes de montagne sa signature ; René Redzepi (Noma, Copenhague) fait de la cueillette le cœur de la cuisine néo-nordique dans les années 2000 (repère du manuel ; voir [René Redzepi](fiche:rene-redzepi)).
+
 ## Préparer les plantes sauvages
 
 1. **Trier** une à une, retirer les feuilles abîmées et toute plante étrangère.
-2. **Laver** soigneusement à l'eau froide, en plusieurs bains (terre, insectes, déjections animales) ; le **lavage** est d'autant plus important que les plantes sauvages peuvent porter des parasites, comme l'échinocoque transmis par les renards et les chiens.
+2. **Laver** soigneusement à l'eau froide, en plusieurs bains (terre, insectes, déjections animales). Le lavage **ne suffit pas** contre l'échinocoque, un parasite transmis par les déjections de renards et de chiens : les plantes cueillies **près du sol**, dans les zones à risque (surtout l'Est de la France), se mangent **cuites** (ANSES).
 3. **Sécher** délicatement (essoreuse ou linge).
 4. Utiliser **dans la journée** : les plantes sauvages fanent vite. Garder au frais, dans un linge humide.
+
+
+## Nutrition
+
+Les jeunes pousses sauvages (ortie, pissenlit, ail des ours) sont riches en **vitamines** (C, provitamine A), en **minéraux** et en fibres ; l'ortie est particulièrement riche en protéines pour une feuille. Elles se mangent en petites quantités, comme des herbes ou des légumes-feuilles (table Ciqual pour l'ortie et le pissenlit quand ils y figurent).
+
+## Rien ne se perd {.antigaspi}
+
+- **Ail des ours en surplus** : beurre d'ail des ours congelé ; pesto à garder **au froid** et à utiliser vite (voir le risque de botulisme dans [les alliacées](fiche:alliacees)) ; boutons au vinaigre.
+- **Tiges d'ortie** et feuilles plus dures : bouillon, soupe passée.
+- **Fleurs de sureau** : sirop, cordial, vinaigre parfumé.
+- **Pissenlits montés en fleur** : fleurs en gelée (cramaillotte).
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Intoxication (colchique, œnanthe, ciguë) | Plante mal identifiée, cueillie par brassées | Ne cueillir que ce qu'on connaît, plante par plante | Appeler le 15 ou un centre antipoison |
+| Pissenlit très amer | Feuilles cueillies après la floraison | Jeunes feuilles de printemps | Blanchir, vinaigrette chaude |
+| Orties qui piquent | Mangées crues | Blanchir, cuire ou sécher | — |
+| Plantes fanées, sans goût | Gardées plusieurs jours | Utiliser dans la journée, linge humide au froid | Soupe |
+| Baies de sureau qui rendent malade | Mangées crues, tiges gardées | Toujours cuites, tiges retirées | — |
+
+## Vocabulaire
+
+- **Cueillette** (en : *foraging*) : ramassage des plantes sauvages.
+- **Ail des ours** (en : *wild garlic, ramsons*) : *Allium ursinum*, ail sauvage des sous-bois.
+- **Ortie** (en : *nettle*) : plante piquante comestible cuite.
+- **Pissenlit** (en : *dandelion*) : feuilles amères de printemps.
+- **Sureau** (en : *elder, elderflower*) : arbuste aux fleurs parfumées.
+- **Colchique** (en : *autumn crocus, meadow saffron*) : plante mortelle confondue avec l'ail des ours.
+- **Œnanthe safranée** (en : *hemlock water dropwort*) : plante mortelle confondue avec la carotte sauvage.
+- **Cramaillotte** (en : *dandelion jelly*) : gelée de fleurs de pissenlit.
+
+## Recettes du manuel
+
+- [Infusions et tisanes](fiche:infusions-tisanes) · [Jus, sirops et limonades](fiche:jus-sirops-limonades) (sirop de fleurs de sureau) · [Pesto](fiche:pesto-genovese) (à décliner à l'ail des ours, au froid)
+
+## Voir aussi {.voir}
+
+- [Les fleurs comestibles](fiche:fleurs-comestibles) · [Les champignons sauvages](fiche:champignons-sauvages-produit) · [Herbes aromatiques](fiche:herbes-aromatiques) · [Les alliacées](fiche:alliacees)
 
 ## À retenir {.retenir}
 
@@ -93,6 +143,7 @@ Ces plantes riches en **acide oxalique** (oseille, pourpier) se mangent avec mod
 
 ## Sources {.sources}
 
+- ANSES, fiche de description de danger biologique « Echinococcus multilocularis » : contamination par les végétaux cueillis, lavage et congélation domestique insuffisants, destruction par la cuisson.
 - Anses, « Confusion entre colchique et ail des ours : des intoxications parfois mortelles » (2024, mis à jour en 2025) : 28 cas entre 2020 et 2022, dont deux décès ; colchique confondu avec l'ail des ours et le poireau sauvage ; fleurs du colchique seulement en automne.
 - Anses, « Plante comestible et plante toxique : gare aux confusions » : courges amères, œnanthe safranée confondue avec la carotte sauvage, datura confondu avec la tétragone ; conseils (ne pas cueillir par brassées, photographier la cueillette).
 - Anses, aide-mémoire « Plantes toxiques et plantes comestibles : attention aux confusions » (2020) : environ 250 cas par an ; ne pas consommer en cas de doute, cesser de manger en cas de goût inhabituel.

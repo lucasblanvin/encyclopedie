@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 65 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -55,10 +55,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bon** : Ticket de commande. → [Le service, les annonces et la mise en place](fiche:annonces-service)
 - **Bon de commande** : Document qui passe commande des marchandises au fournisseur ou à l'économat. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
 - **Bon de livraison** : Document qui accompagne la marchandise. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
+- **Bordelaise** (en : *à la bordelaise*) : Cèpes sautés à l'échalote ou à l'ail et au persil. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Botteler** (en : *to bundle*) : Lier en botte (asperges, herbes). → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Botulisme** : Intoxication grave due à une toxine produite sans air (conserves mal faites). → [Les procédés de conservation](fiche:procedes-conservation)
 - **Bouquet garni** : Thym, laurier, queues de persil ficelés, souvent dans du vert de poireau. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france)
 - **Bouquet**, **sommité** (en : *floret*) : Petite partie de la tête d'un chou-fleur ou d'un brocoli. → [Les choux](fiche:choux)
+- **Bourrache** (en : *borage*) : Fleur bleue au goût d'huître et de concombre. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Bractée** : Feuille modifiée à la base des fleurs du tilleul. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **Braise** : Bois ou charbon incandescent, sans flamme. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Braiser** : Cuire longuement, à couvert, avec peu de liquide ([braiser](fiche:braiser)).

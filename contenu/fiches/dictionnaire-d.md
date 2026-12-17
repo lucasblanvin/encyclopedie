@@ -62,7 +62,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dukkah** : Mélange égyptien (le nom vient du verbe « piler ») de noisettes, sésame, coriandre et cumin grillés, concassés grossièrement. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
 - **Dulce, agridulce, picante** : Doux, mi-fort, fort. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 - **Dum** : Cuisson à l'étouffée dans un pot scellé. → [L'Inde](fiche:inde)
-- **Duxelles** : Hachis de champignons étuvés. → [Les farces](fiche:farces)
+- **Duxelles** (en : *duxelles*) : Hachis de champignons et d'échalote cuit à sec. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit), [Les farces](fiche:farces)
 
 ## Sources {.sources}
 

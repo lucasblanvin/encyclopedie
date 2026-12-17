@@ -1,6 +1,14 @@
 {
- "version": "d269f47ca2",
+ "version": "516795e624",
  "nouveautes": [
+  {
+   "date": "2026-12-17",
+   "titre": "Champignons, truffes et cueillette : la partie est complète",
+   "details": [
+    "Les champignons cultivés refaits (nettoyer, cuire à blanc, duxelles, shiitake toujours bien cuit) et deux nouvelles fiches : les champignons sauvages (cèpes, girolles, morilles, règles de cuisson et de sécurité de l'ANSES) et les truffes (espèces, ce que dit la loi, conserver, parfumer les œufs)",
+    "Plantes sauvages et fleurs comestibles mises au nouveau format"
+   ]
+  },
   {
    "date": "2026-12-17",
    "titre": "Les fruits : la partie est complète",
@@ -1137,5 +1145,5 @@
    ]
   }
  ],
- "fiches": 439
+ "fiches": 441
 }

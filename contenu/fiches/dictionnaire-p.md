@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -47,6 +47,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pectine** (en : *pectin*) : Substance des parois des fruits qui gélifie avec le sucre et l'acide. → [Les familles de fruits](fiche:fruits-familles)
 - **Peler à vif** (en : *to peel to the flesh*) : Retirer écorce et peau blanche au couteau. → [Les agrumes](fiche:agrumes-produit)
 - **Pépin** (en : *pip, seed*) : Petite graine des fruits à pépins. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
+- **Périgueux**, **périgourdine** (en : *Périgueux sauce, à la périgourdine*) : Sauce et apprêts à la truffe. → [Les truffes](fiche:truffes-produit)
 - **Persillade** : Mélange d'ail et de persil hachés. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Persillé** : Pâte veinée de moisissures, qui rappellent le persil haché. → [Le roquefort (AOP)](fiche:roquefort), [Les viandes de boucherie](fiche:viandes-boucherie)
 - **Pétale de tomate** (en : *tomato petal*) : Quartier de tomate mondé et épépiné. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
@@ -67,6 +68,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pipérine** : La molécule piquante du poivre. → [Les poivres](fiche:poivres)
 - **Piquage** : Perçage des pains pour aérer la pâte. → [Le roquefort (AOP)](fiche:roquefort)
 - **Pirão** : Bouillie de farine de manioc cuite dans un bouillon de poisson. → [Le Brésil](fiche:bresil)
+- **Pissenlit** (en : *dandelion*) : Feuilles amères de printemps. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Pistoles** : Pastilles de chocolat. → [Chocolat, ganache et tempérage](fiche:ganache-chocolat)
 - **Pithiviers** : Gâteau feuilleté rond à la crème d'amande, du nom de la ville du Loiret. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
 - **Placenta** : Membrane blanche intérieure du piment, la plus piquante. → [Les piments](fiche:les-piments)

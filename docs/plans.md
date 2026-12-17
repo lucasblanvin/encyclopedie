@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (17/12/2026) : Les produits › Champignons, truffes et cueillette (Les légumes, Les fruits : complètes) |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (17/12/2026) : Les produits › Céréales, féculents et légumineuses (Légumes, Fruits, Champignons : complètes) |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -47,6 +47,26 @@ Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 | Fruits rouges | Les fruits rouges et le raisin ; l'ancienne fiche « fruits rouges, à noyau, exotiques » garde son identifiant | Fait |
 | Fruits exotiques | Les fruits exotiques | Fait |
 | Fruits secs et oléagineux | Les fruits secs et oléagineux | Fait |
+
+**Les produits › 3. Champignons, truffes et cueillette** (partie complète le 17/12/2026)
+
+| Chapitre | Fiche | État |
+| --- | --- | --- |
+| Champignons cultivés | Les champignons cultivés (et les règles communes) | Fait |
+| Champignons sauvages | Les champignons sauvages et la sécurité | Fait |
+| Truffes | Les truffes | Fait |
+| Plantes sauvages et fleurs comestibles | Cueillir et cuisiner les plantes sauvages | Fait |
+| Plantes sauvages et fleurs comestibles | Les fleurs comestibles | Fait |
+
+**Les produits › 4. Céréales, féculents et légumineuses** (en cours)
+
+| Chapitre | Fiche | État |
+| --- | --- | --- |
+| Céréales et farines | Céréales et farines | À réécrire |
+| Riz | Le riz | À créer |
+| Pâtes sèches | Les pâtes sèches | À créer |
+| Semoules et graines | Semoules et graines (couscous, boulgour, polenta, quinoa, sarrasin…) | À créer |
+| Légumineuses sèches | Les légumineuses sèches | À réécrire |
 
 ## 2. Cahier des charges — le contenu
 
@@ -97,6 +117,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 17/12/2026 | Étape 4, Champignons, truffes et cueillette : partie complète | Champignons cultivés réécrits (shiitake et dermatite selon l'ANSES et la DGCCRF). Créées : champignons sauvages (règles de l'ANSES : cuisson 20 à 30 min à la poêle ou 15 min à l'eau, 156 intoxications par les morilles en 2024-2025, plus de 1 300 intoxications en 2025) et truffes (décret 2012-129, arrêté du 19 mars 2015, mentions « truffé » et « au jus de truffe »). Plantes sauvages (échinococcose : cuire) et fleurs comestibles mises au format |
 | 17/12/2026 | Étape 4, Les fruits : partie complète | Chapitre ajouté « Les familles de fruits » (climactériques ou non d'après le CTIFL, normes 2023/2429, signes de qualité, saisons, brunissement, virus des fruits rouges surgelés). Créées : agrumes (IGP corses et Menton, agents conservateurs après récolte, pomelo et médicaments), fruits à noyau (Abricots rouges du Roussillon AOP 2016, Mirabelle de Lorraine IGP 1995, amandes d'abricot et cyanure selon l'EFSA, 20 mg/kg), fruits exotiques, figue et melons (Figue de Solliès AOP 2010, enzymes et gélatine). Réécrites : fruits à pépins (Pomme du Limousin AOP, patuline), fruits rouges et raisin (Chasselas de Moissac AOC 1971, échinococcose), fruits secs (AOP noix et châtaignes, aflatoxines, allergènes). Les anciennes fiches gardent leur identifiant (favoris et notes conservés) |
 | 17/12/2026 | Étape 4, Les légumes : partie complète | Réécrites selon la charte : alliacées (oignons, échalote traditionnelle ou de semis et arrêté de 2007, échalion, ail et ses AOP et IGP, poireau, ail dans l'huile et botulisme), légumes feuilles, tiges et fleurs (mâche nantaise IGP, asperges des Landes IGP et Label Rouge 2024, artichaut du Roussillon IGP, nitrates selon l'EFSA), choux (choucroute d'Alsace IGP 2018, odeur soufrée, chou rouge et acidité), légumes-fruits (tomate de bouche Label Rouge 2023, tomate jamais au froid, monder, cucurbitacines selon l'ANSES), algues (iode, cadmium, arsenic selon l'Anses). Les 10 chapitres de la partie sont faits |
 | 17/12/2026 | Étape 3, fiche modèle épice | « Le piment d'Espelette » refaite d'après le cahier des charges AOP de 2024 : botanique, cycle de production (plantation, récolte au 15 décembre, mûrissement 15 jours, 6,5 kg frais pour 1 kg de poudre), goût et molécules (capsaïcine, caroténoïdes), qualités et fraudes (jugement du 11 mai 2023), formes, usages (quand, combien, comment), plats, accords, conservation, histoire (XVIe siècle, 1650, Larramendi 1745, syndicat 1993, AOC 2000, AOP 2002), erreurs |

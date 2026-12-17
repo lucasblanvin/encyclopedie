@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -20,13 +20,16 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Calibrer** : Mettre à la même taille. → [Tourner les légumes](fiche:tourner-legumes)
 - **Canneler** : Creuser des sillons sur un légume ou un agrume.
 - **Capsaïcine** (en : *capsaicin*) : Molécule qui donne le piquant aux piments. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Les piments](fiche:les-piments), [Le piment d'Espelette](fiche:piment-espelette)
+- **Capucine** (en : *nasturtium*) : Fleur au goût poivré. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Caraméliser** : Cuire du sucre jusqu'à la couleur caramel ; par extension, colorer en surface un aliment sucré ou glacé. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Carcasse** : Squelette de la volaille après prélèvement des morceaux. → [Fond blanc de volaille](fiche:fond-blanc-volaille)
 - **Casse** : Nom des cannelles autres que celle de Ceylan. → [La cannelle](fiche:cannelle)
 - **Catégorie Extra** (en : *Extra class*) : La meilleure catégorie commerciale des fruits et légumes frais. → [Les familles de légumes](fiche:legumes-familles)
+- **Cavage** (en : *truffle hunting*) : Recherche des truffes avec un chien ou un cochon. → [Les truffes](fiche:truffes-produit)
 - **CCF** : Contrôle en cours de formation. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
 - **Cellule de refroidissement** : Appareil qui fait descendre très vite la température des préparations chaudes. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude)
 - **Cellule de surgélation** : Appareil qui fait descendre très vite à −18 °C à cœur. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation)
+- **Cèpe**, **bolet** (en : *porcini, cep, bolete*) : Champignons à tubes sous le chapeau. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Céphalopode** : « tête-pied », mollusque dont les bras partent de la tête. → [Préparer les céphalopodes (seiche, calamar, poulpe)](fiche:preparer-cephalopodes)
 - **Cerneau** (en : *walnut kernel*) : Moitié d'amande de noix. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Chablonner** : Étaler une fine couche de chocolat fondu sur un biscuit ou une pâte pour l'imperméabiliser ou faciliter le démoulage.
@@ -60,6 +63,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Coagulation** : Prise des protéines sous l'effet de la chaleur ou d'un acide (œuf qui cuit, lait qui caille). → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise), [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Codex Alimentarius** : Le recueil international de normes alimentaires (FAO et OMS). → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
 - **Coefficient** : Nombre par lequel on multiplie le coût matière pour obtenir le prix de vente. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
+- **Colchique** (en : *autumn crocus, meadow saffron*) : Plante mortelle confondue avec l'ail des ours. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Collagène** (en : *collagen*) : Protéine du tissu qui entoure et tient les fibres de la viande ; une cuisson longue et humide la transforme en gélatine. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - **Collection** : Série de créations autour d'un thème ou d'un goût, renouvelée selon les saisons. → [Pierre Hermé](fiche:pierre-herme)
 - **Coloquinte** (en : *ornamental gourd*) : Petite courge décorative, toxique. → [Les courges](fiche:courges-produit)
@@ -86,6 +90,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Couteau à tourner** : Petit couteau à lame courbe. → [Tourner les légumes](fiche:tourner-legumes)
 - **Couvert** : Un client servi (on compte les couverts). → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
 - **Couverture** : Chocolat riche en beurre de cacao, pour enrober et mouler. → [Chocolat, ganache et tempérage](fiche:ganache-chocolat)
+- **Cramaillotte** (en : *dandelion jelly*) : Gelée de fleurs de pissenlit. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Crapaudine** : Volaille ouverte par le dos et aplatie pour être grillée. → [Griller](fiche:griller)
 - **Craquelin** : Fine pâte sucrée posée sur les choux avant cuisson. → [Pâte à choux](fiche:pate-a-choux), [Philippe Conticini](fiche:philippe-conticini)
 - **Crémage** : Mélanger beurre pommade et sucre avant d'ajouter les autres ingrédients. → [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
@@ -94,11 +99,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Crème pâtissière** : Crème de lait, jaunes, sucre et amidon (farine ou poudre à crème), cuite jusqu'à ébullition. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Crème prise** : Crème qui se solidifie à la cuisson grâce aux œufs. → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise)
 - **Crémer** : Travailler beurre et sucre jusqu'à obtenir une texture lisse et légère, comme une crème ; aussi : ajouter de la crème. → [Crème au beurre](fiche:creme-au-beurre)
+- **Cristalliser** (en : *to crystallize, to candy*) : Enrober une fleur de blanc d'œuf et de sucre. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Croûte fleurie** : Croûte couverte d'un duvet de moisissure blanche. → [Le camembert de Normandie (AOP)](fiche:camembert-de-normandie)
 - **Croûtons** : Petits morceaux de pain dorés au beurre ou à l'huile, servis avec potages ou garnitures. → [Les garnitures et appellations classiques](fiche:garnitures-classiques)
 - **Cucurbitacées** (en : *cucurbits, gourd family*) : Famille des courges, concombres, melons et pastèques. → [Les courges](fiche:courges-produit), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
 - **Cucurbitacines** (en : *cucurbitacins*) : Substances amères et toxiques de certaines courges. → [Les courges](fiche:courges-produit)
-- **Cuire à blanc** : Cuire un fond de tarte vide, lesté. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
+- **Cueillette** (en : *foraging*) : Ramassage des plantes sauvages. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
+- **Cuire à blanc** (en : *to cook à blanc, without colour*) : Cuire sans coloration (beurre, citron, eau). → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit), [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Cuisine d'auteur** : Cuisine très personnelle, signée par son chef. → [Pierre Gagnaire](fiche:pierre-gagnaire)
 - **Cuisine gourmande** : Sa cuisine généreuse, pour le plaisir. → [Michel Guérard](fiche:michel-guerard)
 - **Cuisine minceur** : Cuisine pauvre en graisses et en sucres, inventée par Guérard. → [Michel Guérard](fiche:michel-guerard)

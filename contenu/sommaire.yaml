@@ -183,10 +183,10 @@ livres:
       fiches: [champignons-produit]
     - id: champignons-sauvages
       titre: Champignons sauvages
-      fiches: []
+      fiches: [champignons-sauvages-produit]
     - id: truffes
       titre: Truffes
-      fiches: []
+      fiches: [truffes-produit]
     - id: plantes-sauvages-fleurs
       titre: Plantes sauvages et fleurs comestibles
       fiches: [plantes-sauvages, fleurs-comestibles]

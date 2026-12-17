@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 59 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -61,10 +61,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Solanine** (en : *solanine*) : Glycoalcaloïde toxique de la pomme de terre, concentré dans la peau, les germes et les parties vertes. → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Sonde** : Thermomètre à pointe pour mesurer la température à cœur. → [Les modes de cuisson](fiche:modes-de-cuisson)
 - **Sot-l'y-laisse** : Petit muscle tendre sur le dos, près de la cuisse. → [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille)
+- **Souci** (en : *pot marigold, calendula*) : Fleur orange, pétales en salade. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Soumbala** : Graines de néré fermentées. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Sous vide** : Cuisson en sachet étanche, à basse température précise. → [Thomas Keller](fiche:thomas-keller)
 - **Sphérification** : Technique qui enferme un liquide dans une fine membrane gélifiée (alginate et calcium). → [Ferran Adrià](fiche:ferran-adria)
 - **Spore** : Forme de résistance de certaines bactéries, qui supporte la cuisson. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [Les procédés de conservation](fiche:procedes-conservation)
+- **Sporophore** (en : *fruiting body*) : La partie visible du champignon, que l'on mange. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Stigmate** : Partie femelle de la fleur, qui reçoit le pollen ; ce sont les filaments rouges. → [Le safran](fiche:safran)
 - **Street food** : Cuisine de rue. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Style** : La tige pâle qui relie les stigmates à la fleur. → [Le safran](fiche:safran)
@@ -72,6 +74,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sugo, ragù** : Sauce ; sauce à la viande longuement mijotée. → [L'Italie](fiche:italie)
 - **Sumac** : Baie rouge acidulée, moulue. → [Le Liban](fiche:liban), [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
 - **Suprême** (en : *segment, supreme*) : Quartier d'agrume sans peau ni membrane. → [Les agrumes](fiche:agrumes-produit), [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
+- **Sureau** (en : *elder, elderflower*) : Arbuste aux fleurs parfumées. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Sushi-ya** : Restaurant de sushis. → [Jiro Ono](fiche:jiro-ono)
 
 ## Sources {.sources}

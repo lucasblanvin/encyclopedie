@@ -1,8 +1,12 @@
 ---
 id: fleurs-comestibles
 type: produit
+charte: 2
 titre: Les fleurs comestibles
 niveau: BP
+difficulte: 1
+badges: []
+allergenes: []
 resume: "Les fleurs que l'on mange (capucine, bourrache, souci, pensée, violette, rose, fleur de courgette, sureau, lavande, fleurs d'herbes et de légumes), d'où les acheter, comment les conserver et les utiliser, et les fleurs toxiques à ne jamais servir."
 saisons: [printemps, ete, automne]
 tags: [fleurs comestibles, capucine, bourrache, fleur de courgette, rose, violette, lavande, décor, sécurité]
@@ -62,12 +66,48 @@ Les fleurs portent du **pollen** : elles peuvent gêner les personnes allergique
 - **Peu de fleurs**, bien choisies : une fleur doit apporter un goût, pas seulement une couleur.
 - Associer la fleur au plat : bourrache avec l'huître, capucine avec une salade de crudités, rose avec la framboise et le litchi, lavande avec l'abricot.
 
-## Erreurs à éviter
+## Histoire {.histoire}
 
-- Acheter des fleurs chez le fleuriste.
-- Poser une fleur non comestible en décor.
-- Mettre les fleurs trop tôt sur un plat chaud.
-- Mettre trop de lavande : goût de savon.
+- **Une tradition ancienne** : violettes confites de Toulouse, eau de fleur d'oranger, fleurs de courgette farcies de Provence et d'Italie, roses de la cuisine perse et ottomane (loukoums, eau de rose) (repère du manuel ; Larousse gastronomique pour la violette et la fleur d'oranger).
+- **Le retour en grande cuisine** : le *gargouillou* de Michel Bras (années 1980) a fait des fleurs et des herbes cueillies un ingrédient à part entière ; la cuisine néo-nordique les a généralisées (repère du manuel).
+- **La filière** : la production de fleurs comestibles s'organise en Europe avec des guides de bonnes pratiques d'hygiène, car une fleur mangée crue est une **denrée alimentaire** (programme Interreg).
+
+## Nutrition
+
+Les fleurs sont mangées en quantités trop faibles pour compter dans l'alimentation : elles apportent surtout **goût**, **couleur** et **parfum**.
+
+## Rien ne se perd {.antigaspi}
+
+- **Fleurs un peu fanées** : infusion, sirop, vinaigre ou huile parfumés, sucre aromatisé.
+- **Pétales tombés** : séchés, en poudre colorée ou en décor de pâtisserie.
+- **Fleurs de courgette** non farcies : beignets, omelette, risotto.
+- **Fleurs d'herbes et de légumes montés** (ciboulette, roquette, basilic, pois) : décor et goût, plutôt que de les jeter.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Fleur traitée servie | Achetée chez le fleuriste | Producteur de fleurs comestibles uniquement | Retirer du plat |
+| Fleur toxique en décor | Fleur choisie pour sa couleur | Ne poser que des fleurs comestibles identifiées | Retirer et refaire l'assiette |
+| Fleurs flétries sur l'assiette | Posées trop tôt sur un plat chaud | Dresser au dernier moment | Remplacer |
+| Goût de savon | Trop de lavande ou de rose | Doser très peu | Diluer la préparation |
+
+## Vocabulaire
+
+- **Fleur comestible** (en : *edible flower*) : fleur produite pour être mangée.
+- **Capucine** (en : *nasturtium*) : fleur au goût poivré.
+- **Bourrache** (en : *borage*) : fleur bleue au goût d'huître et de concombre.
+- **Souci** (en : *pot marigold, calendula*) : fleur orange, pétales en salade.
+- **Cristalliser** (en : *to crystallize, to candy*) : enrober une fleur de blanc d'œuf et de sucre.
+- **Eau de fleur d'oranger** (en : *orange blossom water*) : eau aromatique distillée des fleurs de bigaradier.
+
+## Recettes du manuel
+
+- [Infusions et tisanes](fiche:infusions-tisanes) · [Jus, sirops et limonades](fiche:jus-sirops-limonades)
+
+## Voir aussi {.voir}
+
+- [Plantes sauvages](fiche:plantes-sauvages) · [Herbes aromatiques](fiche:herbes-aromatiques) · [Les courges (fleurs de courgette)](fiche:courges-produit)
 
 ## À retenir {.retenir}
 

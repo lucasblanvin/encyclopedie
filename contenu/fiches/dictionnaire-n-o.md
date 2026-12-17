@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 34 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 36 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -18,6 +18,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Nacrer** : Enrober le riz cru de matière grasse chaude. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz)
 - **Nage** : Court-bouillon servi avec le produit. → [Court-bouillons et nage](fiche:court-bouillon-nage)
 - **Nam pla** : Sauce de poisson. → [La Thaïlande](fiche:thailande)
+- **Œnanthe safranée** (en : *hemlock water dropwort*) : Plante mortelle confondue avec la carotte sauvage. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Nappant** (en : *coating*) : Se dit d'une sauce assez épaisse pour couvrir le dos d'une cuillère. → [Les roux (blanc, blond, brun)](fiche:roux)
 - **Nappe** : Consistance d'une sauce ou d'une crème qui recouvre le dos d'une cuillère (crème anglaise « à la nappe »). → [Crème anglaise](fiche:creme-anglaise)
 - **Napper** : Recouvrir d'une sauce. → [Glaces et demi-glace](fiche:glace-demi-glace), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Les sauces de poisson](fiche:sauces-poisson)
@@ -43,6 +44,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Omakase** : « je vous fais confiance » : le chef choisit le menu. → [Jiro Ono](fiche:jiro-ono)
 - **Ombellifères** : Ancien nom des Apiacées. → [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
 - **Ordonnancement** : Organisation des tâches dans le temps. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine), [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat), [Organiser son poste de travail](fiche:organisation-poste), [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
+- **Ortie** (en : *nettle*) : Plante piquante comestible cuite. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Os du quasi** : Os du bassin dans le gigot. → [Désosser (épaule, gigot, cuisse de volaille)](fiche:desosser)
 - **Oseille** : Herbe potagère au goût acide, qui noircit à la cuisson. → [Les frères Troisgros](fiche:freres-troisgros)
 - **Osteria** : En Italie, à l'origine, auberge simple où l'on boit et mange. → [Massimo Bottura](fiche:massimo-bottura)

@@ -1048,26 +1048,74 @@
      "fiches": [
       {
        "id": "champignons-produit",
-       "titre": "Les champignons",
+       "titre": "Les champignons cultivés (et les règles communes à tous les champignons)",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Champignons de culture (Paris, pleurotes, shiitakés) et sauvages (cèpes, girolles, morilles, trompettes) ; choisir, nettoyer, cuire, truffes ; sécurité.",
+       "resume": "Ce qu'est un champignon, champignon de Paris (blanc, blond, rosé), pleurote, shiitake, pied-bleu, shimeji, enoki, eryngii, champignon noir : choisir, conserver, nettoyer sans faire tremper, tourner, cuire à blanc, sauter, duxelles, umami, shiitake cru et dermatite.",
        "saisons": [
-        "automne"
+        "toute-annee"
        ],
-       "numero": 53
+       "numero": 53,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-17"
       }
      ]
     },
     {
      "id": "champignons-sauvages",
      "titre": "Champignons sauvages",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "champignons-sauvages-produit",
+       "titre": "Les champignons sauvages : cèpes, girolles, morilles… et la sécurité",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Cèpes et bolets, girolles et chanterelles, trompettes-de-la-mort, pieds-de-mouton, morilles, mousserons, coulemelles, lactaires, oronge : saisons, choisir, nettoyer, cuire (20 à 30 minutes, jamais crus), morilles séchées, champignons mortels et confusions, règles de l'ANSES.",
+       "saisons": [
+        "printemps",
+        "automne"
+       ],
+       "numero": 440,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "truffes",
      "titre": "Truffes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "truffes-produit",
+       "titre": "Les truffes",
+       "type": "produit",
+       "niveau": "BP",
+       "resume": "Truffe noire du Périgord (Tuber melanosporum), brumale, blanche d'Alba, truffe d'été et de Bourgogne, truffes de Chine : ce que dit le décret de 2012 (nom latin obligatoire, « truffé », « au jus de truffe »), saisons, choisir, brosser, conserver, parfumer les œufs, cuire ou pas, huiles « à la truffe », fraudes.",
+       "saisons": [
+        "hiver",
+        "ete",
+        "automne"
+       ],
+       "numero": 441,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "plantes-sauvages-fleurs",
@@ -1085,9 +1133,11 @@
         "automne"
        ],
        "numero": 292,
+       "difficulte": 2,
        "marques": [
         "BP"
-       ]
+       ],
+       "revu": "2026-12-17"
       },
       {
        "id": "fleurs-comestibles",
@@ -1101,9 +1151,11 @@
         "automne"
        ],
        "numero": 140,
+       "difficulte": 1,
        "marques": [
         "BP"
-       ]
+       ],
+       "revu": "2026-12-17"
       }
      ]
     }
@@ -8873,7 +8925,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 49 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 50 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8884,7 +8936,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 65 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8895,7 +8947,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8917,7 +8969,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 56 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8928,7 +8980,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 85 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8939,7 +8991,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 52 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 53 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8950,7 +9002,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8961,7 +9013,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 34 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 36 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8972,7 +9024,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8994,7 +9046,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 59 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9005,7 +9057,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
