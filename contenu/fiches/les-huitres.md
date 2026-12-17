@@ -1,8 +1,11 @@
 ---
 id: les-huitres
 type: produit
+charte: 2
 titre: Les huîtres
 niveau: CAP
+difficulte: 2
+badges: [examen]
 difficulte: 1
 resume: "Tout sur l'huître : creuse et plate (belon), élevage (ostréiculture), calibres (n° 0 à 5 et 000 à 6), fines et spéciales (indice de remplissage), affinage en claires (fines de claires, spéciales de claires, pousse en claire, vertes), IGP et Label Rouge, régions, étiquette sanitaire, conservation, service et plateau, huîtres chaudes."
 saisons: [automne, hiver]
@@ -21,7 +24,7 @@ L'**ostréiculture** (élevage) dure environ **trois ans** : captage du naissain
 Le calibre est indiqué par un **numéro** qui correspond au **poids** : **plus le chiffre est petit, plus l'huître est grosse**.
 
 - **Huîtres creuses** : de **n° 0** (les plus grosses) à **n° 5** (les plus petites). Le **n° 3** est le plus consommé.
-- **Huîtres plates** : de **000** (les plus grosses) à **n° 6** selon les sources (de 000 à 5 selon d'autres).
+- **Huîtres plates** : de **000** (les plus grosses) à **n° 5** (les plus petites).
 
 ## Fines et spéciales : l'indice de remplissage
 
@@ -65,13 +68,66 @@ Les **claires** sont d'anciens marais salants peu profonds, surtout dans le bass
 - **Huîtres chaudes** : grosses spéciales, juste **raidies** (pochées dans leur eau), gratinées au sabayon de champagne, au beurre d'herbes, en velouté. Ne pas les cuire trop : elles durcissent.
 - **Accords** : muscadet sur lie, chablis, picpoul de Pinet, entre-deux-mers, champagne brut ; une stout ; un thé vert japonais.
 
+## Histoire {.histoire}
+
+- **Mangées depuis l'Antiquité** : les Romains élevaient déjà des huîtres ; au XVIIIe et au XIXe siècle, les huîtres plates sauvages (*Ostrea edulis*) des côtes françaises sont surexploitées, et l'ostréiculture moderne naît sous le Second Empire (repère du manuel).
+- **Trois huîtres creuses successives** : l'**huître portugaise** (*Crassostrea angulata*), qui avait remplacé la plate, a été décimée par des maladies à la fin des années 1960 ; l'**huître japonaise** ou du Pacifique (*Crassostrea gigas*) a été introduite volontairement depuis le Japon et le Canada au début des années 1970 pour sauver la production française (Ifremer). C'est l'huître creuse d'aujourd'hui.
+- **L'huître plate** (la « belon ») a elle-même été très réduite par deux parasites dans les années 1970-1980 ; elle reste rare et chère (repère du manuel).
+
+## Nutrition
+
+Les huîtres sont peu caloriques, riches en **protéines**, en **zinc**, en **fer**, en **iode**, en vitamine B12 et en oméga-3 (table Ciqual) ; elles sont aussi riches en **sel** (eau de mer).
+
 ## Hygiène et sécurité {.hygiene}
 
-- Les huîtres **crues** sont une cause fréquente d'**intoxications** (norovirus, gastro-entérites) : chaîne du froid, ouverture au dernier moment, ne jamais servir une huître **sans eau**, **sèche** ou qui sent mauvais.
+- **Norovirus** : la majorité des toxi-infections alimentaires collectives à norovirus en France est liée aux **coquillages crus, surtout les huîtres** ; le virus ne se multiplie pas dans l'huître, mais celle-ci le **concentre** en filtrant l'eau, surtout en hiver lors des épidémies de gastro-entérite (ANSES). En cas de contamination d'une zone, le préfet en interdit la récolte et les lots sont retirés.
+- Les huîtres **crues** sont donc une cause fréquente d'**intoxications** : chaîne du froid, ouverture au dernier moment, ne jamais servir une huître **sans eau**, **sèche** ou qui sent mauvais.
 - Respecter les **fermetures sanitaires** (zones contaminées) signalées par les autorités.
 - Personnes fragiles (femmes enceintes, personnes âgées ou immunodéprimées) : préférer les huîtres **cuites**.
 - **Allergène** : mollusques.
 - Ouvrir avec un **couteau à huîtres** et un **gant de protection** ou un torchon épais.
+
+## Durabilité {.durabilite}
+
+- **L'ostréiculture** ne prélève rien dans le milieu (les huîtres se nourrissent du plancton) ; elle dépend en revanche de la **qualité de l'eau** : les rejets d'eaux usées et les fortes pluies contaminent les zones (norovirus) (repère du manuel ; ministère de l'Agriculture pour la gestion des zones).
+- **Les huîtres triploïdes** (stériles, qui ne font pas de laitance en été et se vendent toute l'année) sont issues d'écloseries ; les huîtres **nées en mer** (captage naturel) sont signalées par certaines démarches (repère du manuel).
+- **Les zones de production** sont classées et surveillées (Ifremer et services de l'État) ; en cas d'alerte, elles sont fermées.
+
+## Rien ne se perd {.antigaspi}
+
+- **Eau des huîtres** (filtrée) : sauces, beurres, gelées, bouillons.
+- **Huîtres un peu laiteuses** (été) : cuites (gratinées, pochées, en velouté).
+- **Coquilles** : support de dressage après nettoyage et désinfection (repère du manuel), ou amendement calcaire.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Huîtres mortes, sèches | Retournées, stockées au froid trop sec ou trop longtemps | À plat, entre + 5 et + 15 °C, bourriche fermée, 4 à 5 jours | Jeter les huîtres ouvertes ou sans eau |
+| Coupure à l'ouverture | Huître tenue à main nue | Gant ou torchon épais, couteau à huître | Désinfecter, pansement |
+| Huître pleine d'éclats | Ouverture brutale | Couteau par la charnière ou le côté, sans forcer | Rincer à l'eau de mer |
+| Huîtres « laiteuses » servies crues | Saison de reproduction (été) | Triploïdes ou huîtres cuisinées en été | Les cuire |
+
+## Questions possibles du jury {.jury}
+
+- **Que signifie un calibre n° 3 ?** Un poids moyen d'huître creuse (le plus consommé) ; plus le numéro est petit, plus l'huître est grosse.
+- **Quelle différence entre fine et spéciale ?** L'indice de remplissage (quantité de chair) : de 6,5 à 10,5 pour les fines, 10,5 et plus pour les spéciales.
+- **Comment conserver des huîtres ?** À plat, sans les retourner, entre + 5 et + 15 °C, bourriche fermée.
+- **Pourquoi les huîtres peuvent-elles transmettre le norovirus ?** En filtrant l'eau, elles concentrent les virus rejetés par les eaux usées.
+
+## Vocabulaire
+
+- **Huître creuse** (en : *Pacific oyster, cupped oyster*) ; **huître plate** (en : *European flat oyster*).
+- **Bourriche** (en : *oyster basket*) : panier de transport des huîtres.
+- **Claire** (en : *claire, oyster pond*) : bassin d'affinage peu profond.
+- **Indice de remplissage** (en : *meat index*) : rapport entre le poids de chair et le poids total.
+- **Laitance** (en : *milky oyster, spawning*) : produits de reproduction, en été.
+- **Triploïde** (en : *triploid oyster*) : huître stérile d'écloserie.
+- **Couteau à huître** (en : *oyster knife*).
+
+## Voir aussi {.voir}
+
+- [Moules, Saint-Jacques et autres coquillages](fiche:moules-saint-jacques-coquillages) · [Préparer les coquillages](fiche:preparer-coquillages) · [Les crustacés](fiche:les-crustaces) · [Les gastéropodes](fiche:gasteropodes-produit)
 
 ## À retenir {.retenir}
 
@@ -92,6 +148,9 @@ Savoir lire une étiquette d'huîtres (calibre, fine ou spéciale, claire), dire
 
 ## Sources {.sources}
 
+- ANSES, « Comment éviter les intoxications alimentaires liées aux norovirus ? » : majorité des TIAC à norovirus liées aux coquillages crus, surtout les huîtres, qui concentrent le virus.
+- Ministère de l'Agriculture, instruction technique 2024-673 : gestion des zones de production en cas de norovirus, fermeture par arrêté préfectoral, retrait-rappel.
+- Ifremer (Lapègue, Boudry, Huvet, Renault), « *Crassostrea angulata* et *Crassostrea gigas*, deux espèces d'huîtres introduites en Europe » : introduction de l'huître du Pacifique depuis le Japon et le Canada au début des années 1970 pour remplacer l'huître portugaise.
 - DGCCRF, « Les huîtres : comment les choisir et les conserver » : IGP Huîtres de Normandie et Marennes-Oléron, révision des dénominations et calibres en 2000, indices des fines (6,5 à 10,5) et des spéciales (10,5 et plus), fines et spéciales de claires, deux Label Rouge, conservation entre +5 et +15 °C sans les retourner, 4 à 5 jours bien à plat, ouverture juste avant dégustation, étiquette « ces coquillages doivent être vivants au moment de l'achat ».
 - Santé.fr, « Les huîtres : comment les choisir et les conserver » : spéciales au-dessus de 10,5, l'huître doit contenir de l'eau de mer et en sécréter de nouveau.
 - UFC-Que Choisir, « Huîtres : ce qu'il y a sous la coquille » : calibres de 0 à 5 pour les creuses et de 000 à 5 pour les plates, n° 3 le plus consommé, spéciales plus charnues et sucrées.
@@ -104,4 +163,4 @@ Savoir lire une étiquette d'huîtres (calibre, fine ou spéciale, claire), dire
 
 ## Compléments du manuel {.critique}
 
-Les noms scientifiques, la durée d'élevage (environ trois ans), la navicule bleue, les calibres des huîtres plates jusqu'au n° 6 (les sources consultées disent de 000 à 5), les huîtres triploïdes, la règle des mois en « r », les quantités par personne, les huîtres chaudes et les accords sont des repères du manuel, non vérifiés dans les sources ci-dessus.
+Les noms scientifiques, la durée d'élevage (environ trois ans), la navicule bleue, les huîtres triploïdes, la règle des mois en « r », les quantités par personne, les huîtres chaudes et les accords sont des repères du manuel (pratique professionnelle), sans source officielle citée.

@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -73,6 +73,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gari** : Gingembre mariné au vinaigre, servi avec les sushis. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma)
 - **Garniture aromatique** (en : *aromatic garnish, mirepoix*) : Légumes (oignon, carotte, céleri, poireau) qui parfument un fond ou une cuisson. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Garum** : Sauce fermentée (à l'origine romaine, à base de poisson) ; Noma en fait avec toutes sortes de produits. → [René Redzepi](fiche:rene-redzepi)
+- **Gastéropode** (en : *gastropod*) : Mollusque à une coquille. → [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit)
 - **Gastronomie moléculaire** : Étude scientifique des transformations des aliments en cuisine (Hervé This). → [Pierre Gagnaire](fiche:pierre-gagnaire)
 - **Genévrier** : L'arbuste qui donne le genièvre. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines)
 - **Génoise** : Biscuit léger d'œufs entiers et de sucre montés au bain-marie, puis de farine. → [Génoise](fiche:genoise)
@@ -95,6 +96,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Goujonnette** (en : *goujon, fish strip*) : Lanière de filet taillée en biais. → [Les poissons de mer ronds : bar, cabillaud, lieu, merlan, dorade, rouget, saint-pierre, lotte…](fiche:poissons-ronds-produit)
 - **Goujonnettes** : Lanières de filets de poisson. → [Habiller un poisson](fiche:habiller-poissons)
 - **Gousse** (en : *pod*) : Enveloppe allongée qui contient les graines des légumineuses. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit), [Les légumineuses sèches (légumes secs)](fiche:legumineuses), [La vanille](fiche:vanille)
+- **Grainée** (en : *berried*) : Femelle portant ses œufs. → [Les crustacés (le produit)](fiche:les-crustaces)
 - **Grainer** : Se séparer en grumeaux (blancs trop battus). → [Les meringues (française, italienne, suisse)](fiche:meringues)
 - **Grand cru** / **first flush** : Thé de la première récolte de printemps (Darjeeling). → [Le thé](fiche:le-the)
 - **Grand veneur** : Sauce poivrade à la groseille et à la crème. → [Le gibier](fiche:le-gibier)

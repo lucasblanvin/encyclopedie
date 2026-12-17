@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -29,6 +29,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## I
 
 - **Imbiber** : Humecter de sirop. → [Génoise](fiche:genoise), [Pâte à savarin et baba au rhum](fiche:savarin-baba)
+- **Indice de remplissage** (en : *meat index*) : Rapport entre le poids de chair et le poids total. → [Les huîtres](fiche:les-huitres)
 - **Insert** : Élément placé au cœur d'un entremets. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses), [Philippe Conticini](fiche:philippe-conticini)
 - **Inuline** (en : *inulin*) : Sucre de réserve du topinambour et du salsifis, que l'intestin ne digère pas. → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Inventaire** : Comptage des stocks. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
@@ -60,7 +61,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Laboratoire** : Atelier de production d'une pâtisserie. → [Gaston Lenôtre](fiche:gaston-lenotre)
 - **Labourd** (en : *Labourd*) : Province historique du Pays basque français, où se trouve Espelette. → [Le piment d'Espelette](fiche:piment-espelette)
 - **Lait de coco** (en : *coconut milk*) : Extrait de la chair râpée de la noix de coco. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
-- **Laitance** (en : *milt, soft roe*) : Semence des poissons mâles. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
+- **Laitance** (en : *milky oyster, spawning*) : Produits de reproduction, en été. → [Les huîtres](fiche:les-huitres), [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Lamelles** (en : *gills*) : Fines lames sous le chapeau. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Laminer** : Étaler la pâte au laminoir. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
 - **Lardoire** : Grosse aiguille creuse pour larder. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)

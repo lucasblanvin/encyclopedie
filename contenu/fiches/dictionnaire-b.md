@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -30,6 +30,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bavarois** : Entremets à base de crème anglaise ou de purée de fruits, gélatine et crème fouettée. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses)
 - **Baveuse** : Omelette encore crémeuse au centre. → [Les cuissons des œufs](fiche:oeufs-cuissons)
 - **Béarnaise** : Sauce émulsionnée chaude au beurre et aux jaunes, parfumée d'une réduction d'échalote, d'estragon et de vinaigre. → [La sauce béarnaise](fiche:sauce-bearnaise)
+- **Bec** (en : *beak*) : Bouche dure au centre des bras. → [Les céphalopodes : seiche, calmar, encornet, poulpe](fiche:cephalopodes-produit)
 - **Bec d'oiseau** : Pointe recourbée d'une meringue bien montée. → [Les meringues (française, italienne, suisse)](fiche:meringues)
 - **Béchamel** : Sauce mère blanche : roux blanc mouillé au lait. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Beldi** : « Du pays », traditionnel, fermier. → [Le Maroc](fiche:maroc)
@@ -45,7 +46,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Biocide** : Produit qui détruit des organismes vivants (désinfectants). → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
 - **Biodéchets** : Déchets alimentaires et végétaux biodégradables. → [Anti-gaspillage, déchets et cuisine durable](fiche:anti-gaspillage)
 - **Bismillah** : « Au nom de Dieu », dit avant de manger. → [Le Maroc](fiche:maroc)
-- **Bisque** : Potage de crustacés, lié et crémé. → [Préparer et cuire les crustacés](fiche:preparer-crustaces)
+- **Bisque** (en : *bisque*) : Potage de crustacés. → [Les crustacés (le produit)](fiche:les-crustaces), [Préparer et cuire les crustacés](fiche:preparer-crustaces)
 - **Bistronomie** : Contraction de bistrot et gastronomie. → [Histoire de la cuisine française](fiche:histoire-cuisine-francaise)
 - **Bivalve** : Mollusque à deux coquilles. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages)
 - **Blanc** (en : *blanc, flour and lemon cooking liquid*) : Eau, farine et citron pour cuire sans noircir. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Les légumes racines et tubercules](fiche:legumes-racines)
@@ -62,6 +63,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bouquet garni** : Thym, laurier, queues de persil ficelés, souvent dans du vert de poireau. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france)
 - **Bouquet**, **sommité** (en : *floret*) : Petite partie de la tête d'un chou-fleur ou d'un brocoli. → [Les choux](fiche:choux)
 - **Bourrache** (en : *borage*) : Fleur bleue au goût d'huître et de concombre. → [Les fleurs comestibles](fiche:fleurs-comestibles)
+- **Bourriche** (en : *oyster basket*) : Panier de transport des huîtres. → [Les huîtres](fiche:les-huitres)
 - **Bractée** : Feuille modifiée à la base des fleurs du tilleul. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **Braise** : Bois ou charbon incandescent, sans flamme. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Braiser** : Cuire longuement, à couvert, avec peu de liquide ([braiser](fiche:braiser)).

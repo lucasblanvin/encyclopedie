@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 101 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 104 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -32,6 +32,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cellule de surgélation** : Appareil qui fait descendre très vite à −18 °C à cœur. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation)
 - **Cèpe**, **bolet** (en : *porcini, cep, bolete*) : Champignons à tubes sous le chapeau. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Céphalopode** : « tête-pied », mollusque dont les bras partent de la tête. → [Préparer les céphalopodes (seiche, calamar, poulpe)](fiche:preparer-cephalopodes)
+- **Céphalothorax** (en : *cephalothorax*) : Tête et thorax soudés. → [Les crustacés (le produit)](fiche:les-crustaces)
 - **Cerneau** (en : *walnut kernel*) : Moitié d'amande de noix. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Chablonner** : Étaler une fine couche de chocolat fondu sur un biscuit ou une pâte pour l'imperméabiliser ou faciliter le démoulage.
 - **Chai** : Thé au lait et aux épices. → [L'Inde](fiche:inde)
@@ -50,6 +51,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chiffonnade** (en : *chiffonade*) : Feuilles (salade, oseille, basilic) roulées puis taillées en fines lanières. → [Les choux](fiche:choux), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Chinois** : Passoire conique à maille fine, pour filtrer fonds et sauces. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Chinoiser** : Passer au chinois.
+- **Chipiron**, **supion** (en : *baby squid, baby cuttlefish*) : Noms régionaux des petits calmars et seiches. → [Les céphalopodes : seiche, calmar, encornet, poulpe](fiche:cephalopodes-produit)
 - **Chipotle** : Jalapeño mûr séché et fumé. → [Les piments](fiche:les-piments)
 - **Chocolat de couverture** : Chocolat riche en beurre de cacao, pour la pâtisserie. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Chou cabus** (en : *white cabbage*) : Chou pommé lisse et serré. → [Les choux](fiche:choux)
@@ -59,6 +61,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Citronner** (en : *to brush with lemon juice*) : Enduire de jus de citron pour éviter le brunissement. → [Les familles de fruits](fiche:fruits-familles)
 - **Citrouille** (en : *pumpkin*) : Courge ronde de l'espèce *Cucurbita pepo*. → [Les courges](fiche:courges-produit)
 - **Civet** : Ragoût au vin lié au sang. → [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines)
+- **Claire** (en : *claire, oyster pond*) : Bassin d'affinage peu profond. → [Les huîtres](fiche:les-huitres)
 - **Clarifier** : Rendre limpide (beurre, consommé). → [Les beurres composés et les beurres cuits](fiche:beurres-composes), [L'œuf de poule](fiche:oeuf)
 - **Clouter** : Piquer de clous de girofle. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Coagulation** : Prise des protéines sous l'effet de la chaleur ou d'un acide (œuf qui cuit, lait qui caille). → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise), [Sciences appliquées aux aliments](fiche:sciences-aliments)

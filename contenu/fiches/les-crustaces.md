@@ -1,8 +1,11 @@
 ---
 id: les-crustaces
 type: produit
+charte: 2
 titre: Les crustacés (le produit)
 niveau: CAP
+difficulte: 2
+badges: [examen]
 difficulte: 1
 resume: "Connaître les crustacés du marché : homard, langouste, langoustine, crevettes (grise, bouquet, tropicales), tourteau, araignée, étrille, écrevisses. Reconnaître chaque espèce, ses saisons et ses origines, juger la fraîcheur, les tailles minimales de pêche, les grammages et rendements, la conservation et l'allergène."
 saisons: [toute-annee]
@@ -84,11 +87,71 @@ Le **rendement** en chair est **faible** : environ 30 à 40 % pour un homard et 
 - [Tartare de langoustines de Christopher Coutanceau](fiche:tartare-langoustines-coutanceau)
 - Le homard à l'américaine d'Escoffier, dans [préparer et cuire les crustacés](fiche:preparer-crustaces)
 
+## Histoire {.histoire}
+
+- **Le homard à l'américaine** (ou « à l'armoricaine ») est un grand classique du XIXe siècle : homard tronçonné vivant, flambé, cuit avec tomate, vin blanc et cognac ; son nom fait toujours débat (repère du manuel ; Escoffier l'appelle « à l'américaine »).
+- **Les écrevisses** étaient si abondantes dans les rivières françaises qu'on les servait en buisson et en sauce Nantua (Ain) ; l'écrevisse indigène a presque disparu au XXe siècle (maladies, pollution, espèces américaines introduites) (repère du manuel).
+- **Le plateau de fruits de mer** devient un symbole des brasseries parisiennes à la fin du XIXe siècle (repère du manuel).
+
+## Pourquoi ça marche {.science}
+
+- **Pourquoi ils rougissent** : la carapace contient un pigment rouge (l'astaxanthine) lié à une protéine qui le rend bleu-vert ou brun ; la chaleur détruit la protéine et libère le rouge.
+- **Pourquoi ils s'abîment si vite** : leurs enzymes digestives, très puissantes, attaquent la chair dès la mort ; un crustacé mort ramollit et devient pâteux en quelques heures. D'où l'achat **vivant** et la cuisson rapide.
+- **La carapace parfume** : elle contient des graisses et des pigments solubles dans le gras ; rôtie, elle donne le goût des bisques et des beurres de crustacés.
+
+## Nutrition
+
+Les crustacés sont **maigres**, riches en **protéines**, en **iode**, en zinc et en sélénium ; ils contiennent du cholestérol, mais peu de graisses saturées (table Ciqual).
+
 ## Hygiène et sécurité {.hygiene}
 
 - **Allergène majeur** : les **crustacés** font partie des 14 allergènes à déclarer ; les réactions peuvent être graves. Prévenir les **contaminations croisées** (ustensiles, plans de travail, huile de friture, fumets et bisques qui contiennent des crustacés).
 - Ne jamais cuire un crustacé **mort depuis longtemps** ou à l'odeur douteuse : sa chair se dégrade très vite.
 - Respecter la chaîne du froid des crustacés cuits (plateaux de fruits de mer : servir sur glace, ne pas laisser à température ambiante).
+
+## Durabilité {.durabilite}
+
+- **Tailles minimales** : chaque espèce a une taille minimale de capture (tableau plus haut) ; un crustacé plus petit doit être relâché.
+- **Femelles grainées** (portant leurs œufs) : à relâcher ou interdites selon les espèces et les zones (repère du manuel).
+- **Crevettes tropicales d'élevage** : l'élevage intensif a détruit des mangroves dans certains pays ; préférer les crevettes certifiées (ASC, bio, Label Rouge pour certaines crevettes) ou les crevettes sauvages des eaux froides (repère du manuel).
+- **Écrevisses** : l'écrevisse à pattes rouges indigène est protégée ; les écrevisses vendues sont des espèces d'élevage ou américaines (repère du manuel).
+- **Homard et langouste** : pêchés au casier (sélectif) ; le homard européen (*Homarus gammarus*) est plus rare et plus cher que le homard américain.
+
+## Rien ne se perd {.antigaspi}
+
+- **Carapaces et têtes** : bisques, fumets, huiles et beurres de crustacés (rôtir d'abord).
+- **Corail et parties crémeuses** du homard et des crabes : liaison des sauces.
+- **Pattes de crabe** : décortiquées pour une farce, une salade.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Chair pâteuse | Crustacé mort depuis longtemps | Acheter vivant, cuire vite | Jeter s'il sent mauvais |
+| Chair caoutchouteuse | Trop cuite | Temps de cuisson par poids | Utiliser en farce |
+| Langoustines molles | Pas assez fraîches (fragiles) | Vivantes ou très fraîches, cuire le jour même | — |
+| Réaction allergique | Contamination croisée | Matériel dédié, information du client | Appeler le 15 si réaction grave |
+
+## Questions possibles du jury {.jury}
+
+- **Pourquoi acheter les crustacés vivants ?** Leurs enzymes dégradent la chair très vite après la mort.
+- **Pourquoi un homard devient-il rouge à la cuisson ?** La chaleur libère un pigment rouge lié à une protéine dans la carapace.
+- **Que faire des carapaces ?** Une bisque, un fumet, un beurre de crustacés.
+- **Les crustacés sont-ils un allergène ?** Oui, un des 14 allergènes à déclarer.
+
+## Vocabulaire
+
+- **Homard** (en : *lobster*) ; **langouste** (en : *spiny lobster, crawfish*) ; **langoustine** (en : *Dublin Bay prawn, scampi*).
+- **Tourteau** (en : *brown crab*) ; **araignée de mer** (en : *spider crab*) ; **étrille** (en : *velvet crab*).
+- **Crevette grise**, **bouquet** (en : *brown shrimp, prawn*).
+- **Écrevisse** (en : *crayfish*).
+- **Céphalothorax** (en : *cephalothorax*) : tête et thorax soudés.
+- **Grainée** (en : *berried*) : femelle portant ses œufs.
+- **Bisque** (en : *bisque*) : potage de crustacés.
+
+## Voir aussi {.voir}
+
+- [Préparer et cuire les crustacés](fiche:preparer-crustaces) · [Les huîtres](fiche:les-huitres) · [Moules, Saint-Jacques et coquillages](fiche:moules-saint-jacques-coquillages) · [Les céphalopodes](fiche:cephalopodes-produit)
 
 ## À retenir {.retenir}
 
@@ -117,4 +180,4 @@ Savoir reconnaître les principaux crustacés, dire comment juger leur fraîcheu
 
 ## Compléments du manuel {.critique}
 
-Les descriptions des espèces, les saisons et origines, les noms commerciaux trompeurs, les grammages, les rendements (30 à 40 %), les durées de conservation et les femelles grainées protégées sont des repères du manuel et de la profession, non vérifiés dans les sources ci-dessus.
+Les descriptions des espèces, les saisons et origines, les noms commerciaux trompeurs, les grammages, les rendements (30 à 40 %), les durées de conservation et les femelles grainées protégées sont des repères du manuel et de la profession, sans source officielle citée.

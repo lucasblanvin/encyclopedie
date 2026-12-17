@@ -18,7 +18,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Eau dure** : Riche en calcaire (calcium et magnésium). → [Les eaux](fiche:les-eaux)
 - **Eau pétillante** : Gazeuse. → [Les eaux](fiche:les-eaux)
 - **Eau plate** : Sans gaz. → [Les eaux](fiche:les-eaux)
-- **Ébarber** (en : *to trim the fins*) : Couper les nageoires ; ou retirer les filaments d'un œuf poché. → [Habiller un poisson](fiche:habiller-poissons), [Les cuissons des œufs](fiche:oeufs-cuissons), [Les poissons de mer ronds : bar, cabillaud, lieu, merlan, dorade, rouget, saint-pierre, lotte…](fiche:poissons-ronds-produit)
+- **Ébarber** (en : *to debeard*) : Couper les nageoires ; ou retirer les filaments d'un œuf poché. → [Habiller un poisson](fiche:habiller-poissons), [Moules, Saint-Jacques et autres coquillages](fiche:moules-saint-jacques-coquillages), [Les cuissons des œufs](fiche:oeufs-cuissons), [Les poissons de mer ronds : bar, cabillaud, lieu, merlan, dorade, rouget, saint-pierre, lotte…](fiche:poissons-ronds-produit)
 - **Écaler** : Retirer la coquille. → [Les cuissons des œufs](fiche:oeufs-cuissons)
 - **Échalion** (en : *banana shallot, echalion*) : Oignon allongé vendu à tort comme une échalote. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Échalote grise** : Variété au goût plus fin et plus marqué, traditionnelle du beurre blanc. → [Le beurre blanc](fiche:beurre-blanc)

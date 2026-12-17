@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (17/12/2026) : Les produits › Crustacés, coquillages et céphalopodes (Légumes, Fruits, Champignons, Céréales, Poissons : complètes) |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (17/12/2026) : Les produits › Les viandes de boucherie (Légumes, Fruits, Champignons, Céréales, Poissons, Fruits de mer : complètes) |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -80,15 +80,26 @@ Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 | Poissons salés, séchés, fumés | Poissons salés, séchés et fumés (morue, haddock, saumon fumé, anchois au sel, harengs) | Fait |
 | Œufs de poisson | Les œufs de poisson (caviar, œufs de saumon, de truite, poutargue, tarama) | Fait |
 
-**Les produits › 6. Crustacés, coquillages et céphalopodes** (en cours)
+**Les produits › 6. Crustacés, coquillages et céphalopodes** (partie complète le 17/12/2026)
 
 | Chapitre | Fiche | État |
 | --- | --- | --- |
-| Crustacés | Les crustacés (homard, langouste, langoustine, crabes, crevettes, écrevisses) | À réécrire |
-| Coquillages | Les huîtres | À réécrire |
-| Coquillages | Moules, Saint-Jacques et autres coquillages (bivalves) | À réécrire |
-| Gastéropodes | Les gastéropodes (bulots, bigorneaux, ormeaux, escargots, oursins en annexe) | À créer |
-| Céphalopodes | Les céphalopodes (seiche, calmar, encornet, poulpe) | À créer |
+| Crustacés | Les crustacés (homard, langouste, langoustine, crabes, crevettes, écrevisses) | Fait |
+| Coquillages | Les huîtres | Fait |
+| Coquillages | Moules, Saint-Jacques et autres coquillages (bivalves) | Fait |
+| Gastéropodes | Les gastéropodes (bulots, bigorneaux, ormeaux, escargots, oursins en annexe) | Fait |
+| Céphalopodes | Les céphalopodes (seiche, calmar, encornet, poulpe) | Fait |
+
+**Les produits › 7. Les viandes de boucherie** (en cours)
+
+| Chapitre | Fiche | État |
+| --- | --- | --- |
+| Races, labels et maturation | Races, signes de qualité, classement des carcasses, maturation, découpe (fiche famille) | À créer |
+| Bœuf | Le bœuf (actuelle fiche « viandes de boucherie » à reprendre et à recentrer) | À réécrire |
+| Veau | Le veau | Fait (étape 3) |
+| Agneau et mouton | L'agneau et le mouton | À créer |
+| Porc | Le porc | À créer |
+| Abats | Les abats | À réécrire |
 
 ## 2. Cahier des charges — le contenu
 
@@ -139,6 +150,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 17/12/2026 | Étape 4, Crustacés, coquillages et céphalopodes : partie complète | Crustacés, huîtres (norovirus selon l'ANSES, huître du Pacifique introduite au début des années 1970 selon l'Ifremer), moules et Saint-Jacques mis au format. Créées : gastéropodes (Bulot de la Baie de Granville IGP 2019, escargots et arrêté du 24 avril 1979) et céphalopodes |
 | 17/12/2026 | Étape 4, Les poissons : partie complète | « Les poissons » réécrite en fiche famille (étiquetage du règlement 1379/2013, durabilité, anisakis, histamine, mercure selon l'ANSES, listeria). Créées : poissons ronds, plats, gras (histamine), eau douce et migrateurs (anguille CITES 2007, quota zéro 2011), salés, séchés, fumés, œufs de poisson (« caviar » réservé à l'esturgeon selon la DGCCRF, code CITES) |
 | 17/12/2026 | Étape 4, Céréales, féculents et légumineuses : partie complète | Réécrites : céréales et farines (taux de cendres d'après le cahier des charges Label Rouge farine de meule, types depuis 1963), légumineuses sèches (Lentille verte du Puy AOP 1996, lectines selon l'EFSA, sel et acidité selon McGee). Créées : riz (Riz de Camargue IGP, *Bacillus cereus* première cause de TIAC selon l'ANSES), pâtes sèches (loi du 3 juillet 1934, Pasta di Gragnano IGP 2013), semoules et graines (couscous au patrimoine de l'UNESCO 2020) |
 | 17/12/2026 | Étape 4, Champignons, truffes et cueillette : partie complète | Champignons cultivés réécrits (shiitake et dermatite selon l'ANSES et la DGCCRF). Créées : champignons sauvages (règles de l'ANSES : cuisson 20 à 30 min à la poêle ou 15 min à l'eau, 156 intoxications par les morilles en 2024-2025, plus de 1 300 intoxications en 2025) et truffes (décret 2012-129, arrêté du 19 mars 2015, mentions « truffé » et « au jus de truffe »). Plantes sauvages (échinococcose : cuire) et fleurs comestibles mises au format |

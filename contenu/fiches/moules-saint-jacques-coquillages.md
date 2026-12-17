@@ -1,8 +1,11 @@
 ---
 id: moules-saint-jacques-coquillages
 type: produit
+charte: 2
 titre: Moules, Saint-Jacques et autres coquillages
 niveau: CAP
+difficulte: 2
+badges: [examen]
 difficulte: 1
 resume: "Les coquillages du marché hors huîtres : moules (bouchot, STG et AOP Mont-Saint-Michel, corde, Méditerranée, saisons), coquilles Saint-Jacques (saison du 1er octobre au 15 mai, tailles minimales, IGP et Label Rouge, noix et corail), pétoncles, palourdes, coques, praires, couteaux, bulots, bigorneaux, ormeaux, oursins ; choisir, conserver, grammages."
 saisons: [automne, hiver]
@@ -83,11 +86,63 @@ Juste **saisie** (1 min par face, cœur nacré), crue en carpaccio ou en tartare
 - [Tartare de Saint-Jacques d'Olive Davoux](fiche:tartare-saint-jacques-davoux)
 - Les moules marinière, dans [préparer les coquillages](fiche:preparer-coquillages)
 
+## Histoire {.histoire}
+
+- **Le bouchot** aurait été inventé au XIIIe siècle par un Irlandais naufragé dans la baie de l'Aiguillon, Patrick Walton, qui tendit des filets sur des pieux et vit les moules s'y fixer (repère du manuel, tradition locale).
+- **La coquille Saint-Jacques** était l'emblème des pèlerins de Saint-Jacques-de-Compostelle, d'où son nom (repère du manuel).
+- **Les moules de bouchot de la baie du Mont-Saint-Michel** sont les premiers coquillages reconnus en appellation d'origine (INAO).
+
+## Nutrition
+
+Moules et Saint-Jacques sont peu caloriques, riches en **protéines**, en **fer** (moules), en **iode**, en zinc et en vitamine B12 (table Ciqual).
+
 ## Hygiène et sécurité {.hygiene}
 
 - Coquillages **vivants** jusqu'à la préparation ; une moule qui reste **fermée après cuisson** est jetée (elle était probablement morte).
 - Les coquillages filtrent l'eau et peuvent concentrer des **virus** (norovirus), des **bactéries** ou des **toxines d'algues** : n'acheter qu'à des établissements **agréés** (étiquette sanitaire), respecter les fermetures sanitaires, ne pas ramasser dans les zones interdites.
 - **Allergène** : mollusques.
+
+## Durabilité {.durabilite}
+
+- **Saint-Jacques** : la pêche française est très encadrée : saison du 1er octobre à mi-mai, tailles minimales, jours et heures de pêche limités, gisements classés (Saint-Brieuc) ; c'est un exemple de gestion durable (sources ci-dessous ; détails : repère du manuel).
+- **Moules d'élevage** : élevées sur bouchots, cordes ou filières, elles ne reçoivent aucun aliment (elles filtrent le plancton) ; la moule de bouchot est presque toute certifiée (FranceAgriMer).
+- **Pectinidés importés** : vérifier l'espèce et l'origine ; les « noix de Saint-Jacques » importées peuvent être d'autres espèces de pétoncles (repère du manuel).
+
+## Rien ne se perd {.antigaspi}
+
+- **Jus de cuisson des moules** (filtré) : sauces, soupes (mouclade, billy-by), risottos.
+- **Barbes et parures** des Saint-Jacques (sans le sable) : fumet, sauce (repère du manuel).
+- **Corail** : sauce, beurre de corail, mousse.
+- **Coquilles creuses** : plats de cuisson et de dressage (coquilles gratinées).
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Moules pleines de sable | Moules de pêche mal dessablées | Moules de bouchot, ou trempage en eau salée | Filtrer le jus |
+| Moule ouverte crue servie | Moule morte | Jeter les moules ouvertes qui ne se referment pas au toucher | — |
+| Saint-Jacques caoutchouteuses | Trop cuites | Saisir 1 minute par face, cœur nacré | Hacher en tartare cuit, farce |
+| Noix qui rendent de l'eau | Noix trempées (gonflées d'eau) ou décongelées mal | Noix sèches, décongeler au froid sur grille | Bien éponger, poêle très chaude |
+
+## Questions possibles du jury {.jury}
+
+- **Qu'est-ce qu'une moule de bouchot ?** Une moule élevée sur des pieux de bois plantés en mer ; méthode protégée par une STG.
+- **Quelle est la saison de la Saint-Jacques en France ?** Du 1er octobre à mi-mai.
+- **Que faire d'une moule ouverte avant cuisson ?** La jeter si elle ne se referme pas quand on la touche.
+- **Comment cuire une noix de Saint-Jacques ?** Saisie très rapidement à feu vif, le cœur restant nacré.
+
+## Vocabulaire
+
+- **Moule** (en : *mussel*) ; **bouchot** (en : *bouchot, mussel pole*).
+- **Coquille Saint-Jacques** (en : *king scallop, great scallop*) ; **noix** (en : *scallop meat*) ; **corail** (en : *roe, coral*).
+- **Pétoncle** (en : *queen scallop*).
+- **Palourde** (en : *carpet shell clam*) ; **coque** (en : *cockle*) ; **couteau** (en : *razor clam*).
+- **Ébarber** (en : *to debeard*) : retirer le byssus (barbe) des moules.
+- **Marinière** (en : *à la marinière*) : cuites au vin blanc, échalote et persil.
+
+## Voir aussi {.voir}
+
+- [Les huîtres](fiche:les-huitres) · [Préparer les coquillages](fiche:preparer-coquillages) · [Les gastéropodes](fiche:gasteropodes-produit) · [Les céphalopodes](fiche:cephalopodes-produit)
 
 ## À retenir {.retenir}
 
@@ -121,4 +176,4 @@ Savoir reconnaître les principaux coquillages, donner la saison de la coquille 
 
 ## Compléments du manuel {.critique}
 
-Les règles de dénomination de la « noix de Saint-Jacques » et des pectinidés importés, les noix gonflées d'eau, les grammages et rendements, les durées de conservation, la description des autres coquillages et les usages culinaires sont des repères du manuel, à vérifier si besoin auprès de la DGCCRF. Les sources donnent comme fin de saison de la Saint-Jacques le 14 ou le 15 mai selon les années et les zones.
+Les règles de dénomination de la « noix de Saint-Jacques » et des pectinidés importés, les noix gonflées d'eau, les grammages et rendements, les durées de conservation, la description des autres coquillages et les usages culinaires sont des repères du manuel (pratique professionnelle). Les sources donnent comme fin de saison de la Saint-Jacques le 14 ou le 15 mai selon les années et les zones.

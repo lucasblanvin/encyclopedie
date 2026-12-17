@@ -246,10 +246,10 @@ livres:
       fiches: [les-huitres, moules-saint-jacques-coquillages]
     - id: gasteropodes
       titre: Gastéropodes
-      fiches: []
+      fiches: [gasteropodes-produit]
     - id: cephalopodes
       titre: Céphalopodes
-      fiches: []
+      fiches: [cephalopodes-produit]
   - id: viandes
     titre: Les viandes de boucherie
     icone: charcuterie

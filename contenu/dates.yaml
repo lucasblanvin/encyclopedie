@@ -53,6 +53,7 @@ cassoulet-constant: {publie: avant-reprise}
 cedric-grolet: {publie: avant-reprise}
 cepages-blancs: {publie: avant-reprise}
 cepages-rouges: {publie: avant-reprise}
+cephalopodes-produit: {publie: 2026-12-17}
 champignons-produit: {publie: avant-reprise, revu: 2026-12-17}
 champignons-sauvages-produit: {publie: 2026-12-17}
 chapon-brocciu-andrews: {publie: avant-reprise}
@@ -164,6 +165,7 @@ gambas-al-ajillo: {publie: avant-reprise}
 ganache-chocolat: {publie: avant-reprise}
 garam-masala-jaffrey: {publie: avant-reprise}
 garnitures-classiques: {publie: avant-reprise}
+gasteropodes-produit: {publie: 2026-12-17}
 gaston-lenotre: {publie: avant-reprise}
 gazpacho-andaluz: {publie: avant-reprise}
 gelifiants: {publie: avant-reprise}
@@ -214,9 +216,9 @@ legumineuses: {publie: avant-reprise, revu: 2026-12-17}
 legumineuses-fraiches-produit: {publie: 2026-12-17}
 les-algues: {publie: avant-reprise, revu: 2026-12-17}
 les-bieres: {publie: avant-reprise}
-les-crustaces: {publie: avant-reprise}
+les-crustaces: {publie: avant-reprise, revu: 2026-12-17}
 les-eaux: {publie: avant-reprise}
-les-huitres: {publie: avant-reprise}
+les-huitres: {publie: avant-reprise, revu: 2026-12-17}
 les-piments: {publie: avant-reprise}
 les-poissons: {publie: avant-reprise, revu: 2026-12-17}
 les-volailles: {publie: avant-reprise}
@@ -248,7 +250,7 @@ modes-de-cuisson: {publie: avant-reprise}
 moghrabie: {publie: avant-reprise}
 monter-au-beurre-reduire: {publie: avant-reprise}
 moqueca-camarao-paim: {publie: avant-reprise}
-moules-saint-jacques-coquillages: {publie: avant-reprise}
+moules-saint-jacques-coquillages: {publie: avant-reprise, revu: 2026-12-17}
 mozzarella-di-bufala: {publie: avant-reprise}
 munster: {publie: avant-reprise}
 myrtilles-lactofermentees-noma: {publie: avant-reprise}

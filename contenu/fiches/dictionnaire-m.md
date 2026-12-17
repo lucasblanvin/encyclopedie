@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -31,6 +31,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mareyeur** (en : *fish wholesaler*) : Grossiste qui achète la pêche à la criée et la revend. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Marge brute** : Ce qui reste du prix de vente HT après le coût matière. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
 - **Mariner** : Faire tremper dans une marinade. → [Les marinades et les saumures](fiche:marinades)
+- **Marinière** (en : *à la marinière*) : Cuites au vin blanc, échalote et persil. → [Moules, Saint-Jacques et autres coquillages](fiche:moules-saint-jacques-coquillages)
 - **Marmelade** (en : *marmalade*) : Confiture d'agrumes avec écorces. → [Les agrumes](fiche:agrumes-produit), [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes)
 - **Marquer** : Préparer une cuisson (marquer en cuisson) : mettre en place la pièce, la garniture et le liquide dans le récipient. → [Braiser](fiche:braiser)
 - **Marquer en cuisson** : Mettre un produit à cuire. → [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)

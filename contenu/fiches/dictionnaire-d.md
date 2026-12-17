@@ -27,7 +27,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Déconstruction** : Réinterpréter un plat connu en séparant et en transformant ses éléments. → [Ferran Adrià](fiche:ferran-adria)
 - **Décuire** : Arrêter la cuisson d'un caramel en ajoutant un liquide. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Déglacer** : Dissoudre les sucs avec un liquide. → [Fond brun de veau](fiche:fond-brun-veau), [Sauter, sauter déglacer](fiche:sauter)
-- **Dégorger** (en : *to salt, to degorge*) : Faire tremper pour éliminer le sang ou l'eau. → [Fumet de poisson](fiche:fumet-poisson), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
+- **Dégorger** (en : *to purge*) : Faire tremper pour éliminer le sang ou l'eau. → [Fumet de poisson](fiche:fumet-poisson), [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
 - **Dégraisser** : Retirer la graisse qui remonte en surface. → [Fond blanc de veau](fiche:fond-blanc-veau)
 - **Délayer** : Mélanger une poudre à un liquide froid. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon)
 - **Demi-deuil** : Volaille aux lamelles de truffe glissées sous la peau (noir sur blanc). → [Paul Bocuse](fiche:paul-bocuse)

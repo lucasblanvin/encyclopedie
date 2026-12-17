@@ -1510,10 +1510,14 @@
         "toute-annee"
        ],
        "numero": 207,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-17"
       }
      ]
     },
@@ -1532,10 +1536,14 @@
         "hiver"
        ],
        "numero": 209,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-17"
       },
       {
        "id": "moules-saint-jacques-coquillages",
@@ -1548,22 +1556,70 @@
         "hiver"
        ],
        "numero": 241,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-17"
       }
      ]
     },
     {
      "id": "gasteropodes",
      "titre": "Gastéropodes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "gasteropodes-produit",
+       "titre": "Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Bulot (Bulot de la Baie de Granville IGP), bigorneau, ormeau, patelle, murex ; escargots de Bourgogne, petit-gris et gros-gris, escargot turc ; oursin (échinoderme) : choisir, faire dégorger, cuire, décoquiller, beurre d'escargot, saisons et réglementation du ramassage, allergène mollusques.",
+       "saisons": [
+        "automne",
+        "hiver",
+        "printemps"
+       ],
+       "numero": 452,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "cephalopodes",
      "titre": "Céphalopodes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cephalopodes-produit",
+       "titre": "Les céphalopodes : seiche, calmar, encornet, poulpe",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Seiche, calmar et encornet (chipiron, supion), poulpe, élédone : choisir, vider, récupérer l'encre, attendrir le poulpe, cuire très court ou très long, à la plancha, à l'armoricaine, en su tinta, à la galicienne, anisakis, allergène mollusques, durabilité.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ],
+       "numero": 451,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     }
    ]
   },
@@ -9130,7 +9186,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9141,7 +9197,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 101 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 104 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9174,7 +9230,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9185,7 +9241,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9196,7 +9252,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9251,7 +9307,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
