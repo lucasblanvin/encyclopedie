@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 36 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 37 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -24,6 +24,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Rabattre** : Dégazer la pâte en la repliant. → [Pâte à brioche](fiche:pate-brioche)
 - **Râble** : Dos du lièvre et du lapin. → [Le gibier](fiche:le-gibier)
+- **Racine pivotante** (en : *taproot*) : Racine principale qui s'enfonce verticalement et grossit en stockant des réserves. → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Rafraîchir** : Refroidir rapidement dans l'eau glacée. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
 - **Ragoût** : Pièces de viande cuites dans un liquide lié, à couvert ; brun (avec coloration) ou blanc. → [Les ragoûts (bruns et blancs)](fiche:ragouts)
 - **Raidir** : Saisir sans colorer pour raffermir. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)

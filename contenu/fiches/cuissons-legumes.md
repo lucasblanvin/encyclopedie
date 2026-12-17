@@ -10,6 +10,8 @@ tags: [cuisson, légumes, anglaise, blanchir, étuver, glacer, cuire à blanc, e
 ---
 Les légumes ont leurs propres cuissons, qui visent à garder leur **couleur**, leur **goût** et leur **texture**. Le référentiel du CAP cite : blanchir, étuver, glacer, cuire à blanc, cuire à la vapeur, braiser des légumes, griller des légumes, sauter des pommes de terre et des champignons.
 
+Pour les légumes racines (carottes, navets, céleri, salsifis), voir aussi [les légumes racines et tubercules](fiche:legumes-racines).
+
 ## Cuire à l'anglaise
 
 Cuire dans une **grande quantité d'eau bouillante salée** (environ 10 g de sel par litre), **sans couvercle**, puis **rafraîchir** dans l'eau glacée (pour les légumes verts) ou servir aussitôt.

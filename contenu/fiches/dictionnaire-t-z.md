@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 56 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -52,6 +52,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tripier** : Commerçant spécialisé dans les abats. → [Les abats](fiche:abats)
 - **Trompe-l'œil** : Création qui imite parfaitement un autre objet (ici un fruit). → [Cédric Grolet](fiche:cedric-grolet)
 - **Tronçon** : Tranche d'un gros poisson plat, avec l'arête. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Les poissons](fiche:les-poissons)
+- **Tubercule** (en : *tuber*) : Tige souterraine renflée de réserves (topinambour, pomme de terre). → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Tuyau** : Bâton de casse, fait d'une seule écorce épaisse. → [La cannelle](fiche:cannelle)
 ## U
 

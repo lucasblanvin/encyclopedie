@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 47 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 48 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -54,6 +54,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Estampille sanitaire** : Marque ovale qui identifie l'établissement agréé ayant produit une denrée animale. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Estouffade** : Nom ancien du fond brun. → [Fond brun de veau](fiche:fond-brun-veau)
 - **Étamine** : Tissu fin (ou chinois très fin) pour passer une sauce. → [La sauce hollandaise](fiche:sauce-hollandaise)
+- **Éthylène** (en : *ethylene*) : Gaz dégagé par certains fruits qui accélère le mûrissement et rend la carotte amère. → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Étoile verte** : Distinction du guide Michelin pour les restaurants engagés dans une gastronomie durable. → [Massimo Bottura](fiche:massimo-bottura)
 - **Étouffée** : Cuisson à l'étouffée : à couvert, à feu doux, presque sans liquide, l'aliment cuisant dans sa propre vapeur. → [Les modes de cuisson](fiche:modes-de-cuisson)
 - **Étuver** : Cuire à couvert dans sa propre eau. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)

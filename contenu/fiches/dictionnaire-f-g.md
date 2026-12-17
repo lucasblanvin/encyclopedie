@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -15,6 +15,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## F
 
 - **Façonner** : Donner sa forme définitive à une pâte ou à une préparation (pain, boulettes, croquettes). → [Pain de seigle d'Éric Kayser](fiche:pain-de-seigle-kayser)
+- **Fanes** (en : *greens, tops*) : Feuilles qui surmontent la racine (carotte, radis, navet). → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Farcir** : Garnir l'intérieur d'un aliment avec une farce. → [Les farces](fiche:farces)
 - **Farofa** : Farine de manioc grillée et assaisonnée. → [Le Brésil](fiche:bresil)
 - **Ficeler** : Maintenir une pièce avec de la ficelle de cuisine pour qu'elle garde sa forme à la cuisson. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
@@ -71,7 +72,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Givre** : Cristaux de vanilline à la surface d'une gousse. → [La vanille](fiche:vanille)
 - **Glace de viande** : Fond brun réduit jusqu'à une consistance sirupeuse, qui se fige en refroidissant. → [Glaces et demi-glace](fiche:glace-demi-glace)
 - **Glacer** : Rendre brillant (légumes, viande, sauce dorée à la salamandre, glaçage). → [Les sauces de poisson](fiche:sauces-poisson), [Tourner les légumes](fiche:tourner-legumes)
-- **Glacer à blanc** : Cuire des légumes avec un peu d'eau, de beurre et de sucre jusqu'à évaporation, pour les enrober d'une pellicule brillante sans coloration. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
+- **Glacer à blanc** (en : *to glaze without colouring*) : Cuire des légumes avec un peu d'eau, de beurre et de sucre jusqu'à évaporation, pour les enrober d'une pellicule brillante sans coloration. → [Les légumes racines et tubercules](fiche:legumes-racines), [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
 - **Glacer à brun** : Comme glacer à blanc, mais en poursuivant jusqu'à une légère coloration caramélisée. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
 - **Glucides complexes** : Amidon (féculents) ; **glucides simples** : sucres. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
 - **GN** : Gastronorme, format normalisé de bacs. → [Le matériel de cuisine](fiche:materiel-cuisine)

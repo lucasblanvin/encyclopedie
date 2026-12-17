@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 45 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 48 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -26,6 +26,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Imbiber** : Humecter de sirop. → [Génoise](fiche:genoise), [Pâte à savarin et baba au rhum](fiche:savarin-baba)
 - **Insert** : Élément placé au cœur d'un entremets. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses), [Philippe Conticini](fiche:philippe-conticini)
+- **Inuline** (en : *inulin*) : Sucre de réserve du topinambour et du salsifis, que l'intestin ne digère pas. → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Inventaire** : Comptage des stocks. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
 - **Itamae** : Cuisinier au comptoir, « devant la planche ». → [Jiro Ono](fiche:jiro-ono)
 ## J
@@ -55,7 +56,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Laminer** : Étaler la pâte au laminoir. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
 - **Lardoire** : Grosse aiguille creuse pour larder. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
 - **Lavette** : Chiffon de nettoyage. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
-- **Légumerie** : Local de préparation des légumes bruts. → [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
+- **Légume de garde** (en : *storage vegetable*) : Légume récolté à maturité et conservé plusieurs mois. → [Les légumes racines et tubercules](fiche:legumes-racines)
+- **Légume primeur** (en : *early vegetable*) : Légume récolté jeune, en début de saison, vendu avec ses fanes. → [Les légumes racines et tubercules](fiche:legumes-racines)
+- **Légumerie** (en : *vegetable preparation room*) : Zone réservée au lavage et à l'épluchage des légumes terreux. → [Les légumes racines et tubercules](fiche:legumes-racines), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
 - **Les mères lyonnaises** : Cuisinières qui ont fait la réputation de Lyon (Eugénie Brazier, la mère Fillioux). → [Paul Bocuse](fiche:paul-bocuse)
 - **Levain** : Petite pâte fermentée à l'avance. → [Pâte à brioche](fiche:pate-brioche)
 - **Lever** : Prélever proprement une partie (lever les filets d'un poisson, les suprêmes d'une volaille) ; pour une pâte, gonfler sous l'effet de la levure. → [Lever les filets d'un poisson](fiche:lever-filets)

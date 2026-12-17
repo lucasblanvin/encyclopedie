@@ -1,6 +1,14 @@
 {
- "version": "eea0001b57",
+ "version": "8643e01b73",
  "nouveautes": [
+  {
+   "date": "2026-12-17",
+   "titre": "Quatrième fiche modèle : les légumes racines et tubercules",
+   "details": [
+    "La fiche famille est refaite selon la charte : racines et tubercules, familles botaniques, tableau des 15 membres avec noms scientifiques, saisons et usages, calendrier, règles communes (choisir, conserver à 2-7 °C et à l'humidité, éplucher, pertes chiffrées, cuire)",
+    "Pourquoi ça marche : eau froide ou bouillante, pourquoi des carottes restent fermes, pourquoi elles deviennent amères"
+   ]
+  },
   {
    "date": "2026-12-17",
    "titre": "Troisième fiche modèle : le veau",

@@ -10,6 +10,8 @@ tags: [saisons, calendrier, légumes, fruits, poissons, fruits de mer, fromages,
 ---
 Cuisiner de saison, c'est cuisiner des produits **meilleurs** (cueillis à maturité, plus parfumés), **moins chers** (en pleine production) et plus **respectueux de l'environnement** (moins de serres chauffées et de transport). C'est aussi la base d'une carte qui change avec l'année. Les listes ci-dessous reprennent le calendrier publié par **Manger Bouger** (Santé publique France) ; elles donnent les grandes tendances, qui varient selon les régions et la météo de l'année.
 
+Le détail des légumes racines (saisons, conservation, préparation) est dans [les légumes racines et tubercules](fiche:legumes-racines).
+
 ## Printemps (mars, avril, mai)
 
 | Catégorie | Produits |

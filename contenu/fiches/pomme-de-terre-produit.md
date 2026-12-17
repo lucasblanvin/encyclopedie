@@ -9,6 +9,8 @@ tags: [pomme de terre, variétés, féculents, produit, examen]
 ---
 La **pomme de terre** est un **tubercule**, riche en **amidon**. Le choix de la **variété** décide de la réussite d'un apprêt. Pour les cuissons (purée, duchesse, frites, gratin…), voir [les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons).
 
+Les autres légumes qui poussent sous terre sont présentés dans [les légumes racines et tubercules](fiche:legumes-racines).
+
 ## Deux grandes familles
 
 | Famille | Variétés | Comportement | Pour |
