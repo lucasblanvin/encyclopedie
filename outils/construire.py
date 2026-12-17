@@ -291,6 +291,10 @@ def main():
     (DATA / "recherche.json").write_text(json.dumps(rech, default=str, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
     (DATA / "dico.json").write_text(json.dumps(dico, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    # Ingrédients de chaque recette, pour l'outil « Que cuisiner avec… »
+    ingr = {fid: [it["nom"] for g in f["recette"]["ingredients"] for it in g["items"] if it.get("nom")]
+            for fid, f in sorted(fiches.items()) if f.get("recette")}
+    (DATA / "ingredients.json").write_text(json.dumps(ingr, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
     # Fichiers à garder hors ligne
     fichiers = ["./", "index.html", "manifest.webmanifest"]

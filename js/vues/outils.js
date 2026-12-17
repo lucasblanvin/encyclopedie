@@ -52,7 +52,8 @@ E.routes.outils = async function () {
     ["courses", "Liste de courses", reste ? `${reste} article${reste > 1 ? "s" : ""} à acheter` : "Vide pour l'instant", '<path d="M4 5h2l2 11h10l2-8H7"/><circle cx="9.5" cy="19.5" r="1.2"/><circle cx="16.5" cy="19.5" r="1.2"/>'],
     ["menus", "Menus", S.menus.length ? `${S.menus.length} menu${S.menus.length > 1 ? "s" : ""}` : "Composer un repas, un entraînement CAP", '<path d="M6 3.5h12v17H6z"/><path d="M9 8h6M9 11.5h6M9 15h4"/>'],
     ["convertisseur", "Convertisseur", "Volumes, poids, fours, moules", '<path d="M4 8h13l-3-3M20 16H7l3 3"/>'],
-    ["index", "Index de A à Z", "Toutes les fiches par ordre alphabétique", '<path d="M5 19l4-14 4 14M6.2 15h5.6M15 6h5l-5 8h5"/>'],
+    ["avec", "Que cuisiner avec…", "Les recettes faisables avec ce que tu as", '<path d="M5 11h14l-1.5 8.5h-11z"/><path d="M9 11V7a3 3 0 016 0v4"/>'],
+    ["index", "Index et dictionnaire", "Toutes les fiches et tous les mots, de A à Z", '<path d="M5 19l4-14 4 14M6.2 15h5.6M15 6h5l-5 8h5"/>'],
     ["saisons", "Calendrier des saisons", "Ce qui est bon, mois par mois", '<rect x="4" y="5" width="16" height="15" rx="1.5"/><path d="M4 9.5h16M8.5 3v4M15.5 3v4"/>'],
     ["minuteur", "Minuteur libre", S.minuteurs.length ? `${S.minuteurs.length} en cours` : "Sans recette, de 1 min à 48 h", '<circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/>'],
     ["favoris", "Favoris et historique", `${S.favoris.length} favori${S.favoris.length > 1 ? "s" : ""}`, '<path d="M12 4l2.4 5 5.4.6-4 3.7 1.1 5.4L12 16l-4.9 2.7 1.1-5.4-4-3.7 5.4-.6z"/>'],
@@ -315,19 +316,77 @@ E.routes.convertisseur = async function () {
   panneau();
 };
 
-// ───────────── Index de A à Z ─────────────
-E.routes.index = async function () {
+// ───────────── Index et dictionnaire (fusionnés, décision 74) ─────────────
+const sansArticle = (t) => E.normaliser(t.replace(/^(L'|L’|Le |La |Les |Un |Une )/i, ""));
+E.routes.index = async function (id, qs) {
   E.titre("Index"); E.onglet("outils");
-  const idx = (await E.index()).slice().sort((a, b) => E.normaliser(a.titre.replace(/^(L'|Le |La |Les )/, "")).localeCompare(E.normaliser(b.titre.replace(/^(L'|Le |La |Les )/, ""))));
+  const vue = new URLSearchParams(qs || "").get("vue") === "mots" ? "mots" : "fiches";
+  let elems;
+  if (vue === "mots") {
+    const dico = await E.json("data/dico.json");
+    elems = Object.entries(dico).map(([cle, [fid, terme]]) => ({ t: terme, href: `#/dico/${cle}`, info: "" }));
+  } else {
+    elems = (await E.index()).filter((f) => !f.id.startsWith("dictionnaire-")).map((f) => ({ t: f.titre, href: `#/fiche/${f.id}`, info: E.TYPES[f.type] || "" }));
+  }
+  elems.sort((a, b) => sansArticle(a.t).localeCompare(sansArticle(b.t)));
   const groupes = {};
-  idx.forEach((f) => { const l = E.normaliser(f.titre.replace(/^(L'|Le |La |Les )/, "")).charAt(0).toUpperCase(); (groupes[l] = groupes[l] || []).push(f); });
-  const lettres = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
+  elems.forEach((x) => { const l = sansArticle(x.t).charAt(0).toUpperCase(); (groupes[/[A-Z]/.test(l) ? l : "#"] = groupes[/[A-Z]/.test(l) ? l : "#"] || []).push(x); });
+  const lettres = "ABCDEFGHIJKLMNOPQRSTUVWXYZ#".split("");
   E.principal.innerHTML = `
-    <header class="partie-tete"><span class="sur-titre">Outils</span><h2 class="grand-titre">Index de A à Z</h2><p class="discret">${idx.length} fiches</p></header>
+    <header class="partie-tete"><span class="sur-titre">Outils</span><h2 class="grand-titre">Index et dictionnaire</h2><p class="discret">${elems.length} ${vue === "mots" ? "mots" : "fiches"}</p></header>
+    <div class="vue-liste" role="group" aria-label="Afficher"><a class="${vue === "fiches" ? "actif" : ""}" href="#/index">Les fiches</a><a class="${vue === "mots" ? "actif" : ""}" href="#/index?vue=mots">Les mots</a></div>
     <nav class="alphabet" aria-label="Lettres">${lettres.map((l) => groupes[l] ? `<a href="#/index" data-l="${l}">${l}</a>` : `<span>${l}</span>`).join("")}</nav>
     ${lettres.filter((l) => groupes[l]).map((l) => `<section class="bloc" id="lettre-${l}"><h3 class="bloc-titre lettre">${l}</h3>
-      <ul class="index-liste">${groupes[l].map((f) => `<li><a href="#/fiche/${f.id}">${esc(f.titre)}</a><span class="discret">${E.TYPES[f.type] || ""}</span></li>`).join("")}</ul></section>`).join("")}`;
-  $$(".alphabet a").forEach((a) => a.onclick = (e) => { e.preventDefault(); $("#lettre-" + a.dataset.l).scrollIntoView({ behavior: "smooth" }); });
+      <ul class="index-liste">${groupes[l].map((x) => `<li><a href="${x.href}">${esc(x.t)}</a>${x.info ? `<span class="discret">${x.info}</span>` : ""}</li>`).join("")}</ul></section>`).join("")}`;
+  $$(".alphabet a").forEach((a) => a.onclick = (e) => { e.preventDefault(); $("#lettre-" + a.dataset.l.replace("#", "\\#")).scrollIntoView({ behavior: "smooth" }); });
+};
+
+// ───────────── Que cuisiner avec… (décision 67) ─────────────
+// Les recettes classées par ce qui manque : produits de base supposés au placard si la case est cochée.
+const BASES = ["sel", "poivre", "eau", "huile", "beurre", "farine", "sucre", "vinaigre"];
+E.routes.avec = async function () {
+  E.titre("Que cuisiner avec…"); E.onglet("outils");
+  const S = E.S;
+  const ingr = await E.json("data/ingredients.json");
+  const idx = await E.index();
+  const parId = Object.fromEntries(idx.map((f) => [f.id, f]));
+  S.avec = S.avec || { mots: [], bases: true };
+  const racine = (m) => E.normaliser(m).replace(/(x|s)$/, "");
+  const nomCourt = (n) => E.normaliser(n.split(/[(,;]/)[0]);
+  E.principal.innerHTML = `
+    <header class="partie-tete"><span class="sur-titre">Outils</span><h2 class="grand-titre">Que cuisiner avec…</h2></header>
+    <form id="f-avec" class="recherche-grande"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><input name="m" placeholder="Un produit que tu as (ex. poireau)" autocomplete="off"></form>
+    <div class="chips-avec" id="chips-avec"></div>
+    <label class="case"><input type="checkbox" id="bases" ${S.avec.bases ? "checked" : ""}><span>J'ai les produits de base (sel, poivre, eau, huile, beurre, farine, sucre, vinaigre)</span></label>
+    <div id="res-avec"></div>`;
+  function calculer() {
+    $("#chips-avec").innerHTML = S.avec.mots.map((m, i) => `<button class="chip-btn actif" data-x="${i}">${esc(m)} ✕</button>`).join("");
+    $$("[data-x]").forEach((b) => b.onclick = () => { S.avec.mots.splice(+b.dataset.x, 1); E.sauver(); calculer(); });
+    const mots = S.avec.mots.map(racine);
+    if (!mots.length) { $("#res-avec").innerHTML = `<p class="discret">Ajoute un ou plusieurs produits : les recettes qui les utilisent s'affichent, celles où il manque le moins en premier.</p>`; return; }
+    const res = [];
+    for (const [fid, liste] of Object.entries(ingr)) {
+      if (!parId[fid]) continue;
+      const noms = liste.map(nomCourt);
+      const utilises = mots.filter((m) => noms.some((n) => n.includes(m)));
+      if (!utilises.length) continue;
+      const manque = liste.filter((n, i) => !mots.some((m) => noms[i].includes(m)) && !(S.avec.bases && BASES.some((b) => noms[i].split(" ").slice(0, 2).some((w) => w.replace(/s$/, "") === b))));
+      res.push({ f: parId[fid], utilises: utilises.length, manque });
+    }
+    res.sort((a, b) => b.utilises - a.utilises || a.manque.length - b.manque.length);
+    $("#res-avec").innerHTML = res.length ? `<p class="discret">${res.length} recette${res.length > 1 ? "s" : ""}</p>` + res.slice(0, 60).map((x) => `
+      <a class="ligne-avec" href="#/fiche/${x.f.id}"><b>${esc(x.f.titre)}</b>
+        <span>${x.manque.length ? `Il manque ${x.manque.length} produit${x.manque.length > 1 ? "s" : ""} : ${esc(x.manque.slice(0, 5).map((n) => n.split(/[(,;]/)[0].trim().toLowerCase()).join(", "))}${x.manque.length > 5 ? "…" : ""}` : "Tu as tout"}</span></a>`).join("")
+      : `<p class="discret">Aucune recette du manuel n'utilise ces produits pour l'instant.</p>`;
+  }
+  $("#f-avec").onsubmit = (e) => {
+    e.preventDefault();
+    const v = e.target.m.value.trim();
+    if (v && !S.avec.mots.includes(v)) { S.avec.mots.push(v); E.sauver(); }
+    e.target.m.value = ""; calculer();
+  };
+  $("#bases").onchange = (e) => { S.avec.bases = e.target.checked; E.sauver(); calculer(); };
+  calculer();
 };
 
 // ───────────── Calendrier des saisons ─────────────
@@ -341,10 +400,15 @@ E.routes.saisons = async function () {
     <header class="partie-tete"><span class="sur-titre">Outils</span><h2 class="grand-titre">Calendrier des saisons</h2></header>
     <div class="mois">${noms.map((n, i) => `<button class="chip-btn ${i === mois ? "actif" : ""}" data-m="${i}">${n.slice(0, 4)}.</button>`).join("")}</div>
     <div id="saison-liste"></div>
-    <p class="discret">Le calendrier se remplira avec les fiches produits (légumes, fruits, poissons, gibier) : chaque fiche indique ses mois de pleine saison.</p>`;
+    <div id="calendrier-fiche"></div>`;
+  // Le calendrier détaillé (fiche de l'annexe) est affiché ici : un seul endroit pour les saisons (décision 74).
+  E.fiche("calendrier-saisons").then((f) => {
+    $("#calendrier-fiche").innerHTML = `<h3 class="bloc-titre">Le calendrier détaillé</h3>${f.intro ? E.md(f.intro) : ""}` +
+      f.sections.map((x) => `<section class="sec"><h3>${esc(x.titre)}</h3>${E.md(x.md)}</section>`).join("");
+  }).catch(() => {});
   const montrer = (m) => {
     const s = saisonDe(m);
-    const l = idx.filter((f) => (f.saisons || []).includes(s));
+    const l = idx.filter((f) => (f.saisons || []).includes(s) && f.id !== "calendrier-saisons");
     $("#saison-liste").innerHTML = `<h3 class="bloc-titre">${noms[m]} · ${E.SAISONS[s]}</h3>` +
       (l.length ? `<div class="grille-fiches">${l.map(E.carteFiche).join("")}</div>` : `<p class="discret">Pas encore de fiche de saison pour ce mois.</p>`);
   };

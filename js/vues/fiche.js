@@ -188,7 +188,8 @@ function actionFiche(act, f, el, b) {
     if (i >= 0) S.favoris.splice(i, 1); else S.favoris.unshift(f.id);
     sauver();
     b.classList.toggle("actif", i < 0);
-    toast(i < 0 ? "Ajoutée aux favoris" : "Retirée des favoris");
+    if (i < 0) toast("Ajoutée aux favoris", { label: "Ranger dans une liste", fn: () => ENC.rangerListe(f) });
+    else toast("Retirée des favoris");
   } else if (act === "cuisine") {
     modeCuisine(f);
   } else if (act === "plus") {
@@ -205,6 +206,7 @@ function menuFiche(f) {
   d.innerHTML = `<div class="feuille-poignee"></div><p class="feuille-titre">${esc(f.titre)}</p>
     ${r ? `<button data-m="courses"><svg viewBox="0 0 24 24"><path d="M4 5h2l2 11h10l2-8H7"/><circle cx="9.5" cy="19.5" r="1.2"/><circle cx="16.5" cy="19.5" r="1.2"/></svg>Ajouter à la liste de courses</button>
     <button data-m="menu"><svg viewBox="0 0 24 24"><path d="M6 3.5h12v17H6z"/><path d="M9 8h6M9 11.5h6M9 15h4"/></svg>Ajouter à un menu</button>` : ""}
+    <button data-m="liste"><svg viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></svg>Ranger dans une liste…</button>
     <button data-m="maphoto"><svg viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M9 6l1.5-2h3L15 6"/></svg>Ajouter ma photo</button>
     <a href="${photos}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M20.5 16l-5-5-8 8"/></svg>Voir des photos sur internet</a>
     <button data-m="fermer" class="feuille-fermer">Fermer</button>`;
@@ -216,6 +218,7 @@ function menuFiche(f) {
     d.close();
     if (b.dataset.m === "courses" && ENC.ajouterCourses) ENC.ajouterCourses(f, facteurs[f.id] || 1);
     else if (b.dataset.m === "menu" && ENC.ajouterMenu) setTimeout(() => ENC.ajouterMenu(f), 50);
+    else if (b.dataset.m === "liste" && ENC.rangerListe) setTimeout(() => ENC.rangerListe(f), 50);
     else if (b.dataset.m === "maphoto") { const i = $("#mp-fichier"); if (i) { i.closest("section").scrollIntoView({ behavior: "smooth" }); i.click(); } }
   };
   d.addEventListener("close", () => { d.className = ""; d.onclick = null; }, { once: true });
@@ -355,7 +358,8 @@ function ficheTechnique(f, facteur) {
 
 
 // Pages enregistrées auprès de l'aiguillage (noyau/navigation.js)
-ENC.routes.fiche = vueFiche;
+// La fiche « Calendrier des saisons » s'ouvre dans l'outil Saisons, qui l'affiche avec le choix du mois (un seul endroit).
+ENC.routes.fiche = (id, qs) => (id === "calendrier-saisons" ? location.replace("#/saisons") : vueFiche(id, qs));
 ENC.routes.dico = vueDico;
 ENC.rendreFiche = rendreFiche;
 

@@ -67,7 +67,8 @@ def pages_par_defaut():
         if f["type"] not in vus and not f["id"].startswith("dictionnaire-"):
             vus.add(f["type"])
             pages.append("fiche/" + f["id"])
-    pages += ["recherche?q=beurre", "outils", "carnet", "reglages", "reglages/apparence"]
+    pages += ["recherche?q=beurre", "outils", "avec", "index?vue=mots", "saisons", "menus", "convertisseur", "favoris",
+              "carnet", "reglages", "reglages/apparence"]
     return pages
 
 

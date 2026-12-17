@@ -1,7 +1,7 @@
 // L'Encyclopédie — module vues/recherche.js (découpé de l'ancien app.js le 16/12/2026).
-import { S } from "../noyau/etat.js";
+import { S, sauver } from "../noyau/etat.js";
 import { ORDRE_SAISONS, SAISONS, TYPES } from "../noyau/libelles.js";
-import { $, $$, esc, fiche, index, normaliser, principal } from "../noyau/base.js";
+import { $, $$, esc, fiche, index, normaliser, principal, toast } from "../noyau/base.js";
 import { carteFiche, onglet, titre } from "../noyau/navigation.js";
 import { ENC } from "../noyau/enc.js";
 
@@ -96,22 +96,64 @@ async function vueRecherche(q) {
   if (!q) champ.focus();
 }
 
-// ───────────── Favoris ─────────────
+// ───────────── Favoris et listes nommées (décision 80) ─────────────
+// S.listes = [{ nom, ids }] : « À réviser », « À tester »… Une fiche peut être dans plusieurs listes.
+function rangerListe(f) {
+  S.listes = S.listes || [];
+  const d = $("#dialogue");
+  d.className = "";
+  d.innerHTML = `<form method="dialog" class="dlg"><h3>Ranger dans une liste</h3><p class="discret">${esc(f.titre)}</p>
+    ${S.listes.map((l, i) => `<label class="case"><input type="checkbox" name="l" value="${i}" ${l.ids.includes(f.id) ? "checked" : ""}><span>${esc(l.nom)} <small>(${l.ids.length})</small></span></label>`).join("")}
+    <input name="nom" class="champ" placeholder="${S.listes.length ? "Ou une nouvelle liste" : "Nom de la liste (ex. À réviser)"}" style="width:100%;margin-top:8px">
+    <div class="dlg-actions"><button value="non" class="btn btn-discret">Annuler</button><button value="oui" class="btn btn-plein">Enregistrer</button></div></form>`;
+  d.showModal();
+  d.addEventListener("close", () => {
+    if (d.returnValue !== "oui") return;
+    const form = $("form", d);
+    const coches = $$('input[name="l"]', form).map((c) => [+c.value, c.checked]);
+    for (const [k, on] of coches) {
+      const l = S.listes[k]; const pos = l.ids.indexOf(f.id);
+      if (on && pos < 0) l.ids.unshift(f.id); else if (!on && pos >= 0) l.ids.splice(pos, 1);
+    }
+    const nom = form.nom.value.trim();
+    if (nom) S.listes.push({ nom, ids: [f.id] });
+    if (!S.favoris.includes(f.id) && (nom || coches.some(([, on]) => on))) S.favoris.unshift(f.id);
+    sauver(); toast("Listes enregistrées");
+    if (location.hash.startsWith("#/favoris")) vueFavoris();
+  }, { once: true });
+}
+ENC.rangerListe = rangerListe;
+
 async function vueFavoris() {
   titre("Favoris"); onglet("favoris");
   const idx = await index();
   const parId = Object.fromEntries(idx.map((f) => [f.id, f]));
   const favs = S.favoris.map((id) => parId[id]).filter(Boolean);
   const hist = S.historique.map((id) => parId[id]).filter(Boolean).slice(0, 12);
+  const listes = S.listes || [];
   principal.innerHTML = `
+    ${listes.length ? `<nav class="filtres" aria-label="Mes listes">${listes.map((l, i) => `<a class="chip-btn" href="#/favoris" data-aller="${i}">${esc(l.nom)} · ${l.ids.length}</a>`).join("")}</nav>` : ""}
     <section class="bloc"><h3 class="bloc-titre">Mes favoris</h3>
-      ${favs.length ? `<div class="grille-fiches">${favs.map(carteFiche).join("")}</div>` : `<p class="discret">Touche « ☆ Favori » sur une fiche pour la retrouver ici.</p>`}</section>
+      ${favs.length ? `<div class="grille-fiches">${favs.map(carteFiche).join("")}</div>` : `<p class="discret">Touche le marque-page sur une fiche pour la retrouver ici ; tu peux aussi la ranger dans des listes (« À réviser », « À tester »…).</p>`}</section>
+    ${listes.map((l, i) => `<section class="bloc" id="liste-${i}"><h3 class="bloc-titre">${esc(l.nom)}
+        <span class="actions-liste"><button class="btn-texte" data-renommer="${i}">Renommer</button><button class="btn-texte" data-supprimer="${i}">Supprimer</button></span></h3>
+      ${l.ids.length ? `<div class="grille-fiches">${l.ids.map((id) => parId[id]).filter(Boolean).map(carteFiche).join("")}</div>` : `<p class="discret">Liste vide.</p>`}</section>`).join("")}
     <section class="bloc"><h3 class="bloc-titre">Historique</h3>
       ${hist.length ? `<div class="grille-fiches">${hist.map(carteFiche).join("")}</div>` : `<p class="discret">Les fiches que tu ouvres s'afficheront ici.</p>`}</section>`;
+  $$("[data-aller]").forEach((a) => a.onclick = (e) => { e.preventDefault(); $("#liste-" + a.dataset.aller).scrollIntoView({ behavior: "smooth" }); });
+  $$("[data-supprimer]").forEach((b) => b.onclick = () => {
+    const l = listes[+b.dataset.supprimer];
+    if (confirm(`Supprimer la liste « ${l.nom} » ? Les fiches restent dans le manuel.`)) { listes.splice(+b.dataset.supprimer, 1); sauver(); vueFavoris(); }
+  });
+  $$("[data-renommer]").forEach((b) => b.onclick = () => {
+    const l = listes[+b.dataset.renommer];
+    const n = prompt("Nouveau nom de la liste", l.nom);
+    if (n && n.trim()) { l.nom = n.trim(); sauver(); vueFavoris(); }
+  });
 }
 
 // Pages enregistrées auprès de l'aiguillage (noyau/navigation.js)
 ENC.routes.recherche = (id, qs) => vueRecherche(new URLSearchParams(qs || "").get("q") || "");
 ENC.routes.favoris = vueFavoris;
 
-export { vueFavoris, vueRecherche };
+export { rangerListe, vueFavoris, vueRecherche };

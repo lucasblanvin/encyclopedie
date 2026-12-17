@@ -1,6 +1,16 @@
 {
- "version": "33f2a8bbd0",
+ "version": "8a030ec387",
  "nouveautes": [
+  {
+   "date": "2026-12-17",
+   "titre": "Outils : Que cuisiner avec…, listes de favoris",
+   "details": [
+    "Nouvel outil « Que cuisiner avec… » : tape les produits que tu as, les recettes s'affichent avec ce qu'il manque",
+    "Favoris rangés dans des listes nommées (« À réviser », « À tester »…), depuis le marque-page ou le menu d'une fiche",
+    "L'index et le dictionnaire sont réunis (Outils, Index et dictionnaire : les fiches ou les mots)",
+    "Le calendrier des saisons détaillé s'affiche dans l'outil Saisons"
+   ]
+  },
   {
    "date": "2026-12-17",
    "titre": "Le mode cuisine refait",

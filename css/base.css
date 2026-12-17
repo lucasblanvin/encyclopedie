@@ -788,8 +788,8 @@ dialog.feuille [data-nv] small { display: block; font-size: .82rem; color: var(-
 .outils-partie { margin: 14px 0 6px; }
 .outils-partie .filtres { padding: 4px 0; }
 .vue-liste { display: inline-flex; margin: 8px 0 4px; border: var(--filet); border-radius: 99px; overflow: hidden; background: var(--surface); }
-.vue-liste button { padding: 6px 14px; border: 0; background: none; color: var(--ink2); font: inherit; font-size: .85rem; cursor: pointer; }
-.vue-liste button.actif { background: var(--ink); color: var(--bg); }
+.vue-liste :is(button, a) { padding: 6px 14px; border: 0; background: none; color: var(--ink2); font: inherit; font-size: .85rem; cursor: pointer; }
+.vue-liste :is(button, a).actif { background: var(--ink); color: var(--bg); }
 .filtre-compte { margin: 6px 0 0; }
 /* Liste compacte : une ligne par fiche, sans résumé ni décor */
 html .chapitres.compacte .grille-fiches { grid-template-columns: 1fr; gap: 0; }
@@ -837,3 +837,9 @@ html .chapitres.compacte .carte-fiche .badge { position: static; order: 3; }
 .ml-duree input, .ml-nom input { min-height: 44px; padding: 6px 10px; border: var(--filet); border-radius: var(--rayon); background: var(--bg); color: var(--ink); font: inherit; font-size: 1.2rem; width: 6em; }
 .ml-nom input { width: 100%; font-size: 1rem; }
 .ml-vite { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 12px; }
+.chips-avec { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+.ligne-avec { display: block; padding: 10px 2px; border-bottom: var(--filet); color: var(--ink); text-decoration: none; }
+.ligne-avec b { display: block; font-weight: 600; }
+.ligne-avec span { font-size: .88rem; color: var(--ink2); }
+.vue-liste a { text-decoration: none; }
+.actions-liste { margin-left: auto; display: inline-flex; gap: 10px; font-size: .8rem; }
