@@ -1,5 +1,15 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-17
+  titre: "Le mode cuisine refait"
+  details:
+    - "Les ingrédients de l'étape s'affichent sous l'étape, avec leur nom"
+    - "Mains sales : toucher la moitié droite de l'étape pour passer à la suivante, la moitié gauche pour revenir"
+    - "Plusieurs recettes à la fois : bouton « + Recette » (favoris et dernières recettes ouvertes)"
+    - "Une note personnelle par étape, gardée dans le téléphone"
+    - "Fold déplié : l'étape à gauche, tous les ingrédients et les minuteurs à droite"
+    - "Un bouton de minuteur pour chaque durée de l'étape ; minuteur libre dans les Outils ; alerte Firefox quand l'appli est en arrière-plan (Réglages, Mode cuisine)"
+    - "Quantités recalculées arrondies comme en cuisine : grammes ronds, œufs entiers"
+- date: 2026-12-17
   titre: "Des fiches plus pratiques"
   details:
     - "Badges sous le titre : Examen CAP, Recette de chef, Grand classique, Niveau BP ou chef, Nouveau et Revu"

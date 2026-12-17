@@ -2,7 +2,7 @@
 import { S, sauver } from "../noyau/etat.js";
 import { ALLERGENES, META, SAISONS, SECTIONS, TYPES } from "../noyau/libelles.js";
 import { $, $$, cache, esc, fiche, index, json, nombre, normaliser, principal, toast } from "../noyau/base.js";
-import { durees, quantite, quantiteFT } from "../noyau/quantites.js";
+import { durees, nomAjuste, quantite, quantiteFT } from "../noyau/quantites.js";
 import { lancerMinuteur } from "../noyau/minuteurs.js";
 import { badgesHTML, onglet, titre } from "../noyau/navigation.js";
 import { modeCuisine } from "./cuisine.js";
@@ -256,7 +256,7 @@ function rendreRecette(f, el) {
           ${r.ingredients.map((g) => `<h4>${esc(g.groupe)}</h4><ul>${g.items.map((it) => {
             const k = it.id || it.nom;
             return `<li><label class="case"><input type="checkbox" data-ing="${esc(k)}" ${cases.i.includes(k) ? "checked" : ""}>
-              <span class="q">${quantite(it, facteur)}</span><span class="n">${esc(it.nom)}${it.note ? ` <small>(${esc(it.note)})</small>` : ""}</span><span class="pts" aria-hidden="true"></span></label></li>`;
+              <span class="q">${quantite(it, facteur)}</span><span class="n">${esc(nomAjuste(it, facteur))}${it.note ? ` <small>(${esc(it.note)})</small>` : ""}</span><span class="pts" aria-hidden="true"></span></label></li>`;
           }).join("")}</ul>`).join("")}
         </section>
       </div>
@@ -266,9 +266,11 @@ function rendreRecette(f, el) {
           ${r.phases.map((ph, pi) => `<h4><span class="ph-num">Phase ${ILLU.romain(pi + 1)}</span> ${esc(ph.titre)}</h4><ol>${ph.etapes.map((e, ei) => {
             const k = n++;
             const texte = mdEnLigne(e).replace(/\[\[([a-z0-9-]+)\]\]/g, (m, id) => `<b class="qte">${parId[id] ? quantite(parId[id], facteur) : id}</b>`);
-            const d = durees(e)[0];
+            const ds = durees(e);
+            const note = (S.notesEtapes[f.id] || {})[k];
             return `<li class="${cases.e.includes(k) ? "fait" : ""}"><span class="num" aria-hidden="true">${ei + 1}</span><label class="case"><input type="checkbox" data-etape="${k}" ${cases.e.includes(k) ? "checked" : ""}><span>${texte}</span></label>
-              ${d ? `<button class="minut" data-sec="${d.sec}" data-label="${esc(f.titre)} · ${esc(d.label)}">⏱ ${esc(d.label)}</button>` : ""}</li>`;
+              ${ds.length ? `<span class="minuts">${ds.map((d) => `<button class="minut" data-sec="${d.sec}" data-label="${esc(f.titre)} · ${esc(d.label)}">⏱ ${esc(d.label)}</button>`).join("")}</span>` : ""}
+              ${note ? `<p class="note-etape">Ma note : ${esc(note)}</p>` : ""}</li>`;
           }).join("")}</ol>`).join("")}
           <button class="btn-texte" data-vider>Décocher tout</button>
         </section>

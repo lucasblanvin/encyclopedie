@@ -3,7 +3,7 @@ import { S, sauver } from "./noyau/etat.js";
 import { ALLERGENES, ORDRE_SAISONS, SAISONS, TYPES } from "./noyau/libelles.js";
 import { $, $$, esc, fiche, index, json, nombre, normaliser, principal, sommaire, toast } from "./noyau/base.js";
 import { quantite, quantiteFT } from "./noyau/quantites.js";
-import { dessinerMinuteurs } from "./noyau/minuteurs.js";
+import { dessinerMinuteurs, minuteurLibre } from "./noyau/minuteurs.js";
 import { appliquerApparence } from "./noyau/apparence.js";
 import { carteFiche, onglet, route, titre } from "./noyau/navigation.js";
 import { verifierNouveautes } from "./noyau/maj.js";
@@ -20,7 +20,7 @@ import "./vues/carnet.js";
 // Les modules (outils, carnet) s'enregistrent dans ENC avant le démarrage.
 Object.assign(ENC, {
   $, $$, esc, md, toast, json, index, fiche, sommaire, quantite, quantiteFT, normaliser, nombre,
-  titre, onglet, principal, sauver, carteFiche, TYPES, SAISONS, ORDRE_SAISONS, ALLERGENES,
+  titre, onglet, principal, sauver, carteFiche, minuteurLibre, TYPES, SAISONS, ORDRE_SAISONS, ALLERGENES,
 });
 Object.defineProperty(ENC, "S", { get: () => S });
 appliquerApparence();

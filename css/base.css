@@ -803,3 +803,37 @@ html .chapitres.compacte .carte-fiche .badge { position: static; order: 3; }
 .carte-fiche.ouverte { outline: 2px solid var(--accent); outline-offset: 2px; }
 .corrige { margin: 10px 0 0; font-size: .92rem; color: var(--ink2); }
 .groupe-res { margin-top: 8px; }
+/* ── Étape 2.6 : mode cuisine et minuteurs ── */
+.fiche .progression li .minuts { grid-column: 2; display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.fiche .progression li .minuts .minut { margin: 0; }
+.note-etape { grid-column: 2; margin: 6px 0 0; font-size: .9rem; font-style: italic; color: var(--ink2); }
+.cu-recettes { display: flex; gap: 6px; overflow-x: auto; margin-top: 10px; scrollbar-width: none; }
+.cu-recettes small { opacity: .7; }
+.cu-recettes .cu-plus { border-style: dashed; }
+.cu-principal { flex: 1; display: flex; flex-direction: column; }
+.cu-gauche { flex: 1; display: flex; flex-direction: column; }
+.cu-droite { display: none; }
+.cu-corps { cursor: pointer; -webkit-user-select: none; user-select: none; }
+.cu-ingr-etape { list-style: none; margin: 16px 0 0; padding: 12px 0 0; border-top: var(--filet); font-size: 1.15rem; }
+.cu-ingr-etape li { padding: 3px 0; }
+.cu-ingr-etape b, .cu-liste b { color: var(--accent); font-weight: 600; margin-right: 6px; white-space: nowrap; }
+.cu-note { margin: 12px 0 0; font-style: italic; color: var(--ink2); }
+.cu-aide { display: flex; justify-content: space-between; margin: 18px 0 0; font-size: .75rem; letter-spacing: .06em; color: var(--ink2); opacity: .6; }
+.cu-btn-note { align-self: center; margin-bottom: 10px; }
+.cu-liste { list-style: none; margin: 0 0 8px; padding: 0; }
+.cu-liste li { padding: 5px 0; border-bottom: var(--filet); }
+.dlg textarea#note-etape { min-height: 90px; }
+@media (min-width: 720px) {
+  .cuisine > :is(.cu-tete, .cu-recettes) { max-width: 1100px; }
+  .cuisine > .cu-principal { max-width: 1100px; display: grid; grid-template-columns: 1.6fr 1fr; gap: 0 36px; }
+  .cu-droite { display: block; overflow-y: auto; max-height: calc(100vh - 150px); padding: 20px 0 0 24px; border-left: var(--filet); }
+  .cu-droite h3 { font-size: 1.1rem; margin: 0 0 6px; }
+  .cu-droite h3 + h4, .cu-droite h4 { margin: 10px 0 2px; font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-family: var(--f-texte); }
+  .cu-droite h3:not(:first-child) { margin-top: 22px; }
+  .cuisine .cu-btn-ingr { visibility: hidden; }
+}
+.ml-duree { display: flex; gap: 12px; margin: 10px 0; }
+.ml-duree label, .ml-nom { display: flex; flex-direction: column; gap: 4px; font-size: .85rem; color: var(--ink2); }
+.ml-duree input, .ml-nom input { min-height: 44px; padding: 6px 10px; border: var(--filet); border-radius: var(--rayon); background: var(--bg); color: var(--ink); font: inherit; font-size: 1.2rem; width: 6em; }
+.ml-nom input { width: 100%; font-size: 1rem; }
+.ml-vite { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 12px; }

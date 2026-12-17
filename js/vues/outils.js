@@ -54,12 +54,22 @@ E.routes.outils = async function () {
     ["convertisseur", "Convertisseur", "Volumes, poids, fours, moules", '<path d="M4 8h13l-3-3M20 16H7l3 3"/>'],
     ["index", "Index de A à Z", "Toutes les fiches par ordre alphabétique", '<path d="M5 19l4-14 4 14M6.2 15h5.6M15 6h5l-5 8h5"/>'],
     ["saisons", "Calendrier des saisons", "Ce qui est bon, mois par mois", '<rect x="4" y="5" width="16" height="15" rx="1.5"/><path d="M4 9.5h16M8.5 3v4M15.5 3v4"/>'],
+    ["minuteur", "Minuteur libre", S.minuteurs.length ? `${S.minuteurs.length} en cours` : "Sans recette, de 1 min à 48 h", '<circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/>'],
     ["favoris", "Favoris et historique", `${S.favoris.length} favori${S.favoris.length > 1 ? "s" : ""}`, '<path d="M12 4l2.4 5 5.4.6-4 3.7 1.1 5.4L12 16l-4.9 2.7 1.1-5.4-4-3.7 5.4-.6z"/>'],
   ];
   E.principal.innerHTML = `<header class="partie-tete"><span class="sur-titre">La boîte à outils</span><h2 class="grand-titre">Outils</h2></header>
     <div class="grille-outils">${outils.map(([id, t, d, ic], i) => `<a class="carte-outil" href="#/${id}" style="--i:${i}">
       <span class="co-icone"><svg viewBox="0 0 24 24">${ic}</svg></span><span class="co-titre">${t}</span><span class="co-desc">${esc(d)}</span></a>`).join("")}</div>`;
 };
+
+// Minuteur libre : la carte ouvre le dialogue, sans changer de page.
+document.addEventListener("click", (e) => {
+  const a = e.target.closest('a.carte-outil[href="#/minuteur"]');
+  if (!a) return;
+  e.preventDefault();
+  E.minuteurLibre();
+});
+E.routes.minuteur = async function () { location.replace("#/outils"); E.minuteurLibre(); };
 
 // ───────────── Liste de courses ─────────────
 E.routes.courses = async function () {

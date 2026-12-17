@@ -60,3 +60,9 @@ self.addEventListener("fetch", (e) => {
     caches.match(e.request, { ignoreSearch: true }).then((r) => r || fetch(e.request))
   );
 });
+
+// Toucher la notification d'un minuteur : revenir dans l'appli.
+self.addEventListener("notificationclick", (e) => {
+  e.notification.close();
+  e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((l) => (l.length ? l[0].focus() : self.clients.openWindow("./"))));
+});

@@ -179,6 +179,9 @@ SCENARIO = [
     ("menu ⋯ → courses", None, "document.querySelector('[data-act=\"plus\"]').click(); setTimeout(() => document.querySelector('[data-m=\"courses\"]').click(), 200)"),
     ("mode cuisine", None, "document.querySelector('[data-act=\"cuisine\"]').click()"),
     ("étape suivante", None, "document.querySelector('.cuisine [data-c=\"suiv\"]').click()"),
+    ("toucher la moitié droite de l'étape", None, "var z = document.querySelector('.cu-corps'), r = z.getBoundingClientRect(); z.dispatchEvent(new MouseEvent('click', {bubbles: true, clientX: r.right - 10, clientY: r.top + 20}))"),
+    ("toucher la moitié gauche de l'étape", None, "var z = document.querySelector('.cu-corps'), r = z.getBoundingClientRect(); z.dispatchEvent(new MouseEvent('click', {bubbles: true, clientX: r.left + 10, clientY: r.top + 20}))"),
+    ("ajouter une recette en mode cuisine", None, "document.querySelector('.cuisine [data-c=\"ajouter\"]').click(); setTimeout(() => document.querySelector('dialog').close(), 300)"),
     ("ingrédients en mode cuisine", None, "document.querySelector('.cuisine [data-c=\"ingredients\"]').click(); setTimeout(() => document.querySelector('dialog').close(), 200)"),
     ("quitter le mode cuisine", None, "document.querySelector('.cuisine [data-c=\"quitter\"]').click()"),
     ("fiche technique", None, "document.querySelector('[data-onglet-choix=\"ft\"]').click()"),
@@ -196,6 +199,7 @@ SCENARIO = [
     ("réglages : l'appli", "reglages/appli", ""),
     ("recherche avec filtre", "recherche?q=sauce", "document.querySelectorAll('.filtres button')[1].click()"),
     ("lien vers le dictionnaire", "dico/ciseler", ""),
+    ("minuteur libre", "outils", "document.querySelector('a[href=\"#/minuteur\"]').click(); setTimeout(() => document.querySelector('dialog').close(), 300)"),
 ]
 
 

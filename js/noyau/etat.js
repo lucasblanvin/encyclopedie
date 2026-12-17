@@ -6,7 +6,7 @@ const CLE = "encyclopedie.v1";
 const DEFAUT = {
   reglages: { style: "livre", mode: "auto", taille: 100, niveau: "chef", couverts: null, animations: true },
   favoris: [], historique: [], notes: {}, prix: {}, cases: {},
-  signalements: [], minuteurs: [], versionVue: null, courses: [], menus: [], couvertures: {},
+  signalements: [], minuteurs: [], versionVue: null, courses: [], menus: [], couvertures: {}, notesEtapes: {}, cuisine: null,
 };
 const S = charger();
 // Remplacer tout le contenu (restauration d'une sauvegarde) sans changer l'objet partagé par les modules.

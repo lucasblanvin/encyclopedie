@@ -1,7 +1,7 @@
 // L'Encyclopédie — module vues/reglages.js (découpé de l'ancien app.js le 16/12/2026).
 import { DEFAUT, S, remplacerS, sauver } from "../noyau/etat.js";
 import { $, $$, esc, fiche, json, nombre, principal, toast } from "../noyau/base.js";
-import { bip } from "../noyau/minuteurs.js";
+import { bip, demanderNotifications } from "../noyau/minuteurs.js";
 import { STYLES, appliquerApparence } from "../noyau/apparence.js";
 import { onglet, titre } from "../noyau/navigation.js";
 import { ENC } from "../noyau/enc.js";
@@ -33,7 +33,7 @@ async function vueReglages(rub) {
     const resume = {
       apparence: `${(STYLES.find((x) => x.id === r.style) || STYLES[0]).nom} · ${((STYLES.find((x) => x.id === r.style) || STYLES[0]).variantes.find((v) => v.id === r.variante) || {}).nom || ""} · ${{ auto: "comme le téléphone", clair: "clair", sombre: "sombre" }[r.mode]} · texte ${r.taille} %`,
       lecture: `${{ cap: "CAP", bp: "CAP + BP", chef: "Tout" }[r.niveau]} · ${r.couverts ? r.couverts + " couverts" : "couverts de la recette"}`,
-      cuisine: [r.ecran !== false && "écran allumé", r.son !== false && "son", r.vibration !== false && "vibration"].filter(Boolean).join(" · ") || "tout coupé",
+      cuisine: [r.ecran !== false && "écran allumé", r.son !== false && "son", r.vibration !== false && "vibration", r.notifications !== false && "alertes"].filter(Boolean).join(" · ") || "tout coupé",
       donnees: rappelSauvegarde ? (j === null ? "Jamais sauvegardé" : `Dernière sauvegarde il y a ${j} jours`) : (j === 0 ? "Sauvegardé aujourd'hui" : `Sauvegardé il y a ${j} jour${j > 1 ? "s" : ""}`),
       appli: "Version " + (ver.version || "—"),
     };
@@ -74,7 +74,8 @@ async function vueReglages(rub) {
       <section class="bloc reg-groupe">
         ${interrupteur("ecran", "Garder l'écran allumé", "En mode cuisine, l'écran ne s'éteint pas", r.ecran)}
         ${interrupteur("son", "Son à la fin d'un minuteur", "", r.son)}
-        ${interrupteur("vibration", "Vibration à la fin d'un minuteur", "", r.vibration)}</section>
+        ${interrupteur("vibration", "Vibration à la fin d'un minuteur", "", r.vibration)}
+        ${interrupteur("notifications", "Alerte quand l'appli est en arrière-plan", "Une notification de Firefox à la fin d'un minuteur, si l'appli n'est pas à l'écran", r.notifications)}</section>
       <section class="bloc"><h3 class="bloc-titre">Taille du texte en mode cuisine</h3>${seg("tailleCuisine", [["normal", "Normale"], ["grand", "Grande"], ["tresgrand", "Très grande"]], r.tailleCuisine || "normal")}
         <p class="discret">Pour lire l'étape de loin, posé sur le plan de travail.</p></section>
       <section class="bloc"><button class="btn" id="test-son">Tester le son et la vibration</button></section>`;
@@ -121,7 +122,10 @@ async function vueReglages(rub) {
     if (["style", "variante", "mode"].includes(b.dataset.reg)) vueReglages(rub);
     else $$(`[data-reg="${b.dataset.reg}"]`).forEach((x) => x.classList.toggle("actif", x === b));
   });
-  $$("[data-bascule]").forEach((c) => c.onchange = () => { r[c.dataset.bascule] = c.checked; sauver(); appliquerApparence(); });
+  $$("[data-bascule]").forEach((c) => c.onchange = () => {
+    r[c.dataset.bascule] = c.checked; sauver(); appliquerApparence();
+    if (c.dataset.bascule === "notifications" && c.checked) demanderNotifications();
+  });
   const t = $("#taille");
   if (t) { t.oninput = (e) => { r.taille = +e.target.value; $("#val-taille").textContent = r.taille + " %"; appliquerApparence(); }; t.onchange = sauver; }
   const c = $("#couverts");
