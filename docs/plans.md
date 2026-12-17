@@ -13,7 +13,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | Étape | Contenu | Statut |
 | --- | --- | --- |
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
-| 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | En cours (2.1 à 2.5 faites) |
+| 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | En cours (2.1 à 2.6 faites) |
 | 3. Fiches modèles | Une vraie fiche par type (recette, technique, produit, famille, épice, fromage, vin, cépage, pays, région, province, chef, histoire, article), validée par Lucas | À faire |
 | 4. Reprise du contenu | Par lots (une partie entière), dans l'ordre du sommaire, Le métier en dernier | À faire |
 
@@ -68,6 +68,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 17/12/2026 | Étape 2.6, lecture et cuisine | Badges, difficulté sur 5, mention de fidélité, onglet Progression, table des matières, sections repliables, recette côte à côte (déplié) ; filtres et liste compacte dans les parties, fiche à droite (déplié) ; recherche tolérante aux fautes et groupée ; mode cuisine refait (ingrédients de l'étape, toucher gauche/droite, plusieurs recettes, notes par étape) ; minuteurs pour chaque durée, minuteur libre, alerte en arrière-plan ; arrondis de cuisine. Restent pour 2.7 : menu cuisiné en une fois, « Que cuisiner avec… » |
 | 16/12/2026 | Étape 2.5, styles refaits | 12 pistes dessinées en maquettes ; choix de Lucas : l'ardoise, l'inox, le Guide 1903 et le washi ; les 8 autres pistes deviennent des variantes ; une police de titre par variante, texte en EB Garamond |
 | 16/12/2026 | Étapes 2.1 à 2.5 | Tests automatiques dans Firefox ; sommaire en 9 livres + annexes ; contrôle qualité, numéros fixes, liens vers le dictionnaire, mises à jour partielles ; code en modules ; 6 styles en clair et en sombre |
 | 11-16/12/2026 | Première version | 418 fiches publiées, dictionnaire de 671 termes |
