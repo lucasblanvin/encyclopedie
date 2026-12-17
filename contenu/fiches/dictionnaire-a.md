@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 45 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 47 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -32,6 +32,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Al ajillo** : À l'ail (dans l'huile chaude). → [L'Espagne](fiche:espagne)
 - **Al dente** : « à la dent », cuit mais encore ferme. → [Cuire les pâtes](fiche:cuisson-pates), [L'Italie](fiche:italie)
 - **Allergène** : Substance qui déclenche une allergie. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
+- **Alliacées** (en : *alliums*) : Plantes du genre *Allium* (oignon, ail, échalote, poireau). → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
+- **Allicine** (en : *allicin*) : Composé soufré au goût puissant formé quand on écrase l'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Allspice** : Piment de la Jamaïque (anglais). → [Les épices des Amériques (piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou)
 - **Amchur** : Poudre de mangue verte séchée. → [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
 - **Anaphylaxie** : Réaction allergique grave, généralisée, qui peut être mortelle. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)

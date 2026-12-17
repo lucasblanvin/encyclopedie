@@ -40,7 +40,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Kala namak** : Sel noir indien, au goût d'œuf (soufré). → [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
 - **Kalonji** : Nigelle (hindi). → [Sumac, fenugrec, nigelle, mahaleb et citron noir](fiche:sumac-fenugrec-nigelle)
 - **Kasoori methi** : Feuilles de fenugrec séchées. → [Sumac, fenugrec, nigelle, mahaleb et citron noir](fiche:sumac-fenugrec-nigelle)
-- **Katsuobushi** : Bonite séchée, fumée et fermentée, en copeaux. → [Les algues](fiche:les-algues)
+- **Katsuobushi** (en : *bonito flakes*) : Bonite séchée, fumée et fermentée, en copeaux. → [Les algues](fiche:les-algues)
 - **kcal** : Kilocalorie, unité d'énergie. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
 - **Kebbé** : Pâte de boulgour et de viande. → [Le Liban](fiche:liban)
 - **Khao / khao niao** : Riz / riz gluant. → [La Thaïlande](fiche:thailande)

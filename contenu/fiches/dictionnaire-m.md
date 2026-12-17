@@ -58,7 +58,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Molcajete** : Mortier en pierre volcanique. → [Le Mexique](fiche:mexique)
 - **Mole** : Sauce complexe aux piments (du nahuatl *mulli*, sauce). → [Le Mexique](fiche:mexique)
 - **Molinillo** : Moussoir mexicain en bois. → [Le chocolat chaud](fiche:chocolat-chaud)
-- **Monder** : Retirer la peau après un passage dans l'eau bouillante. → [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits), [Sauce tomate](fiche:sauce-tomate)
+- **Monder** (en : *to peel, to skin*) : Retirer la peau après un passage dans l'eau bouillante. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits), [Sauce tomate](fiche:sauce-tomate)
 - **Monter** : Fouetter pour incorporer de l'air ; ou incorporer du beurre. → [La sauce hollandaise](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Monter au beurre** : Incorporer du beurre froid en fouettant pour lier une sauce. → [Le beurre blanc](fiche:beurre-blanc)
 - **Morceaux du boucher** : Petites pièces très goûteuses (onglet, hampe, araignée). → [Les viandes de boucherie](fiche:viandes-boucherie)

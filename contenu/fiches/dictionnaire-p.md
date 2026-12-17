@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -44,6 +44,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **PCEA** : Préparation culinaire élaborée à l'avance. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
 - **Persillade** : Mélange d'ail et de persil hachés. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Persillé** : Pâte veinée de moisissures, qui rappellent le persil haché. → [Le roquefort (AOP)](fiche:roquefort), [Les viandes de boucherie](fiche:viandes-boucherie)
+- **Pétale de tomate** (en : *tomato petal*) : Quartier de tomate mondé et épépiné. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
 - **Petisco** : Petite assiette à partager. → [Le Brésil](fiche:bresil)
 - **Petit-lait** : Partie aqueuse et blanche du beurre fondu. → [Les beurres composés et les beurres cuits](fiche:beurres-composes)
 - **Pets-de-nonne** : Beignets de pâte à choux. → [Pâtes à crêpes, à gaufres et à frire](fiche:pate-crepes-frire)

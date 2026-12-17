@@ -15,26 +15,38 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (17/12/2026) : Les produits › Les légumes |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (17/12/2026) : Les produits › Les fruits (Les légumes : complète) |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
 ### Inventaire des parties
 
-**Les produits › 1. Les légumes** (en cours)
+**Les produits › 1. Les légumes** (partie complète le 17/12/2026)
 
 | Chapitre | Fiche | État |
 | --- | --- | --- |
 | Les familles de légumes | Les familles de légumes (classification, catégories commerciales, gammes, saisons) | Fait |
 | Racines et tubercules | Les légumes racines et tubercules | Fait |
 | La pomme de terre | La pomme de terre | Fait |
-| Bulbes et alliacées | Ail, oignon, échalote, poireau et alliacées | À réécrire |
-| Feuilles, tiges et salades | Légumes feuilles, tiges et fleurs, salades | À réécrire |
-| Choux | Les choux | À réécrire |
-| Légumes-fruits | Les légumes-fruits | À réécrire |
+| Bulbes et alliacées | Ail, oignon, échalote, poireau et alliacées | Fait |
+| Feuilles, tiges et salades | Légumes feuilles, tiges et fleurs, salades | Fait |
+| Choux | Les choux | Fait |
+| Légumes-fruits | Les légumes-fruits | Fait |
 | Courges | Les courges | Fait |
 | Légumineuses fraîches | Petits pois, fèves, haricots frais | Fait |
-| Algues et végétaux marins | Les algues | À réécrire |
+| Algues et végétaux marins | Les algues | Fait |
+
+**Les produits › 2. Les fruits** (en cours)
+
+| Chapitre | Fiche | État |
+| --- | --- | --- |
+| Les familles de fruits (chapitre ajouté) | Les familles de fruits (classification, maturation et éthylène, normes, saisons) | À créer |
+| Agrumes | Les agrumes | À créer |
+| Fruits à pépins | Les fruits à pépins (pommes, poires, coings) ; l'ancienne fiche « fruits à pépins et agrumes » garde son identifiant | À réécrire |
+| Fruits à noyau | Les fruits à noyau | À créer |
+| Fruits rouges | Les fruits rouges et le raisin ; l'ancienne fiche « fruits rouges, à noyau, exotiques » garde son identifiant | À réécrire |
+| Fruits exotiques | Les fruits exotiques | À créer |
+| Fruits secs et oléagineux | Les fruits secs et oléagineux | À réécrire |
 
 ## 2. Cahier des charges — le contenu
 
@@ -85,6 +97,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 17/12/2026 | Étape 4, Les légumes : partie complète | Réécrites selon la charte : alliacées (oignons, échalote traditionnelle ou de semis et arrêté de 2007, échalion, ail et ses AOP et IGP, poireau, ail dans l'huile et botulisme), légumes feuilles, tiges et fleurs (mâche nantaise IGP, asperges des Landes IGP et Label Rouge 2024, artichaut du Roussillon IGP, nitrates selon l'EFSA), choux (choucroute d'Alsace IGP 2018, odeur soufrée, chou rouge et acidité), légumes-fruits (tomate de bouche Label Rouge 2023, tomate jamais au froid, monder, cucurbitacines selon l'ANSES), algues (iode, cadmium, arsenic selon l'Anses). Les 10 chapitres de la partie sont faits |
 | 17/12/2026 | Étape 3, fiche modèle épice | « Le piment d'Espelette » refaite d'après le cahier des charges AOP de 2024 : botanique, cycle de production (plantation, récolte au 15 décembre, mûrissement 15 jours, 6,5 kg frais pour 1 kg de poudre), goût et molécules (capsaïcine, caroténoïdes), qualités et fraudes (jugement du 11 mai 2023), formes, usages (quand, combien, comment), plats, accords, conservation, histoire (XVIe siècle, 1650, Larramendi 1745, syndicat 1993, AOC 2000, AOP 2002), erreurs |
 | 17/12/2026 | Étape 3, fiche modèle famille | « Les légumes racines et tubercules » refaite : racine ou tubercule, familles botaniques, tableau des 15 membres (noms scientifiques, saisons, usages), calendrier (Manger Bouger, Bruxelles Environnement), règles communes (choisir ; conserver selon le CTIFL ; préparer ; pertes Betty Bossi ; cuire), science (Hervé This : eau bouillante sauf pomme de terre, fermeté à 45 °C), histoire (carotte, topinambour), nutrition Ciqual, hygiène et allergène céleri, antigaspi, examen et jury |
 | 17/12/2026 | Étape 3, fiche modèle produit | Nouvelle fiche « Le veau » (chapitre Veau) : définition légale (règlements 700/2007 et 1308/2013), types d'élevage, histoire (loi de 1976, boycott de 1980, Label Rouge 1994, IGP 1996, Label Rouge commun 2024), classement des carcasses, signes de qualité, découpe avec étoiles de l'arrêté de 1993 et schéma, pertes et grammages, cuissons, science, nutrition Ciqual, températures de conservation, antigaspi, examen et jury |

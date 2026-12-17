@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 44 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 46 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -16,7 +16,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Dal** : Légumineuse sèche, et le plat qu'on en fait. → [L'Inde](fiche:inde)
 - **Darne** : Tranche épaisse d'un gros poisson rond, coupée perpendiculairement à l'arête. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Les poissons](fiche:les-poissons)
-- **Dashi** : Bouillon japonais de kombu et de bonite. → [Les algues](fiche:les-algues)
+- **Dashi** (en : *dashi*) : Bouillon japonais de kombu et de bonite. → [Les algues](fiche:les-algues)
 - **DDM** : Date de durabilité minimale. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage)
 - **DDPP** : Direction départementale de la protection des populations, qui contrôle les restaurants. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp), [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Débarrasser** : Transvaser dans un récipient de stockage.
@@ -27,7 +27,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Déconstruction** : Réinterpréter un plat connu en séparant et en transformant ses éléments. → [Ferran Adrià](fiche:ferran-adria)
 - **Décuire** : Arrêter la cuisson d'un caramel en ajoutant un liquide. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Déglacer** : Dissoudre les sucs avec un liquide. → [Fond brun de veau](fiche:fond-brun-veau), [Sauter, sauter déglacer](fiche:sauter)
-- **Dégorger** : Faire tremper pour éliminer le sang ou l'eau. → [Fumet de poisson](fiche:fumet-poisson)
+- **Dégorger** (en : *to salt, to degorge*) : Faire tremper pour éliminer le sang ou l'eau. → [Fumet de poisson](fiche:fumet-poisson), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
 - **Dégraisser** : Retirer la graisse qui remonte en surface. → [Fond blanc de veau](fiche:fond-blanc-veau)
 - **Délayer** : Mélanger une poudre à un liquide froid. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon)
 - **Demi-deuil** : Volaille aux lamelles de truffe glissées sous la peau (noir sur blanc). → [Paul Bocuse](fiche:paul-bocuse)
@@ -42,6 +42,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Désarêter** : Retirer les arêtes. → [Habiller un poisson](fiche:habiller-poissons)
 - **Désosser** : Retirer les os d'une pièce de viande ou de volaille sans abîmer la chair. → [Désosser (épaule, gigot, cuisse de volaille)](fiche:desosser)
 - **Désosseur** : Couteau court et rigide. → [Désosser (épaule, gigot, cuisse de volaille)](fiche:desosser)
+- **Dessaler** (en : *to desalt*) : Retirer l'excès de sel par des bains d'eau froide. → [Les algues](fiche:les-algues)
 - **Dessécher** : Évaporer l'eau sur le feu (panade, purée). → [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons)
 - **Détailler** : Couper en morceaux ou en portions. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Détendre** : Rendre une préparation plus souple ou plus fluide en ajoutant un liquide (lait, fond, crème). → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
@@ -53,6 +54,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dorer** : Badigeonner de dorure (œuf battu) pour donner une belle couleur à la cuisson ; aussi : colorer en cuisant. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Dorure** : Œuf battu (parfois avec un peu d'eau ou de lait) passé au pinceau pour faire briller. → [L'œuf de poule](fiche:oeuf)
 - **Dresser** : Disposer sur le plat ou l'assiette. → [Le service, les annonces et la mise en place](fiche:annonces-service)
+- **Du Barry** (en : *Du Barry, with cauliflower*) : Appellation des plats au chou-fleur. → [Les choux](fiche:choux)
 - **DUERP** : Document unique d'évaluation des risques professionnels. → [La sécurité au travail en cuisine](fiche:securite-cuisine)
 - **Dukkah** : Mélange égyptien (le nom vient du verbe « piler ») de noisettes, sésame, coriandre et cumin grillés, concassés grossièrement. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
 - **Dulce, agridulce, picante** : Doux, mi-fort, fort. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)

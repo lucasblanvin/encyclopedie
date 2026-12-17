@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 85 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 90 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -15,10 +15,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## C
 
 - **Cacao en poudre** : Cacao dégraissé et moulu, sans sucre. → [Le chocolat chaud](fiche:chocolat-chaud)
+- **Caïeu** ou **gousse d'ail** (en : *clove*) : Chacune des parties d'une tête d'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Calibre** (en : *size grade*) : Taille ou poids d'un fruit ou d'un légume, selon une échelle. → [Les familles de légumes](fiche:legumes-familles)
 - **Calibrer** : Mettre à la même taille. → [Tourner les légumes](fiche:tourner-legumes)
 - **Canneler** : Creuser des sillons sur un légume ou un agrume.
-- **Capsaïcine** (en : *capsaicin*) : La molécule piquante des piments. → [Les piments](fiche:les-piments), [Le piment d'Espelette](fiche:piment-espelette)
+- **Capsaïcine** (en : *capsaicin*) : Molécule qui donne le piquant aux piments. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Les piments](fiche:les-piments), [Le piment d'Espelette](fiche:piment-espelette)
 - **Caraméliser** : Cuire du sucre jusqu'à la couleur caramel ; par extension, colorer en surface un aliment sucré ou glacé. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Carcasse** : Squelette de la volaille après prélèvement des morceaux. → [Fond blanc de volaille](fiche:fond-blanc-volaille)
 - **Casse** : Nom des cannelles autres que celle de Ceylan. → [La cannelle](fiche:cannelle)
@@ -39,12 +40,15 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Châtrer** : Retirer l'intestin d'une écrevisse. → [Préparer et cuire les crustacés](fiche:preparer-crustaces)
 - **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier)
 - **Chemiser** : Tapisser un moule (de caramel). → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
+- **Chicon** (en : *Belgian endive*) : Nom de l'endive dans le Nord et en Belgique. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Chifa** : Cuisine sino-péruvienne. → [La cuisine fusion](fiche:cuisine-fusion)
-- **Chiffonnade** : Feuilles (salade, oseille, basilic) roulées puis taillées en fines lanières. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
+- **Chiffonnade** (en : *chiffonade*) : Feuilles (salade, oseille, basilic) roulées puis taillées en fines lanières. → [Les choux](fiche:choux), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Chinois** : Passoire conique à maille fine, pour filtrer fonds et sauces. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Chinoiser** : Passer au chinois.
 - **Chipotle** : Jalapeño mûr séché et fumé. → [Les piments](fiche:les-piments)
 - **Chocolat de couverture** : Chocolat riche en beurre de cacao, pour la pâtisserie. → [Le chocolat chaud](fiche:chocolat-chaud)
+- **Chou cabus** (en : *white cabbage*) : Chou pommé lisse et serré. → [Les choux](fiche:choux)
+- **Chou de Milan** (en : *savoy cabbage*) : Chou pommé à feuilles cloquées. → [Les choux](fiche:choux)
 - **Ciseler** : Tailler finement oignon, échalote ou herbes ([ciseler](fiche:ciseler-hacher-emincer)).
 - **Ciseler un poisson** : Faire des entailles sur les flancs. → [Griller](fiche:griller)
 - **Citrouille** (en : *pumpkin*) : Courge ronde de l'espèce *Cucurbita pepo*. → [Les courges](fiche:courges-produit)
@@ -61,7 +65,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Commis** : Cuisinier débutant de la brigade, qui assiste un chef de partie. → [La brigade de cuisine](fiche:brigade)
 - **Compagnons du Devoir** : Association qui forme des artisans par le voyage (« tour de France ») et le travail en entreprise. → [Joël Robuchon](fiche:joel-robuchon)
 - **Composés polaires** : Produits de dégradation de l'huile. → [Frire](fiche:frire)
-- **Concasser** : Couper grossièrement ou en dés. → [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
+- **Compoter** (en : *to stew down*) : Cuire longuement à feu doux jusqu'à une texture fondante. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
+- **Concasser** (en : *to dice, concassé*) : Couper grossièrement ou en dés. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
 - **Confire** : Cuire lentement et conserver un aliment dans une matière grasse (confit de canard), du sucre (fruits confits) ou du sel (citrons confits). → [Cuisses de canard confites de Magali Martini](fiche:confit-canard-martini), [Citrons confits au sel](fiche:citrons-confits)
 - **Contamination croisée** : Passage de microbes d'un aliment (souvent cru) à un autre (souvent cuit), par les mains, le matériel ou le contact. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Corail** : Glande génitale orangée de la Saint-Jacques. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages), [Préparer et cuire les crustacés](fiche:preparer-crustaces)
@@ -89,7 +94,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Crémer** : Travailler beurre et sucre jusqu'à obtenir une texture lisse et légère, comme une crème ; aussi : ajouter de la crème. → [Crème au beurre](fiche:creme-au-beurre)
 - **Croûte fleurie** : Croûte couverte d'un duvet de moisissure blanche. → [Le camembert de Normandie (AOP)](fiche:camembert-de-normandie)
 - **Croûtons** : Petits morceaux de pain dorés au beurre ou à l'huile, servis avec potages ou garnitures. → [Les garnitures et appellations classiques](fiche:garnitures-classiques)
-- **Cucurbitacées** (en : *cucurbits, gourd family*) : Famille des courges, concombres, melons et pastèques. → [Les courges](fiche:courges-produit)
+- **Cucurbitacées** (en : *cucurbits, gourd family*) : Famille des courges, concombres, melons et pastèques. → [Les courges](fiche:courges-produit), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
 - **Cucurbitacines** (en : *cucurbitacins*) : Substances amères et toxiques de certaines courges. → [Les courges](fiche:courges-produit)
 - **Cuire à blanc** : Cuire un fond de tarte vide, lesté. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Cuisine d'auteur** : Cuisine très personnelle, signée par son chef. → [Pierre Gagnaire](fiche:pierre-gagnaire)

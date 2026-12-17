@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 51 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -19,6 +19,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Eau plate** : Sans gaz. → [Les eaux](fiche:les-eaux)
 - **Ébarber** : Couper les nageoires ; ou retirer les filaments d'un œuf poché. → [Habiller un poisson](fiche:habiller-poissons), [Les cuissons des œufs](fiche:oeufs-cuissons)
 - **Écaler** : Retirer la coquille. → [Les cuissons des œufs](fiche:oeufs-cuissons)
+- **Échalion** (en : *banana shallot, echalion*) : Oignon allongé vendu à tort comme une échalote. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Échalote grise** : Variété au goût plus fin et plus marqué, traditionnelle du beurre blanc. → [Le beurre blanc](fiche:beurre-blanc)
 - **Échaudage, étuvage** : Les deux premières étapes de la préparation des gousses. → [La vanille](fiche:vanille)
 - **Échauder** : Plonger dans l'eau très chaude pour retirer poils et peau. → [Les abats](fiche:abats)
@@ -44,16 +45,18 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Envoi** : Le moment où l'assiette part au client (ici au jury). → [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
 - **Envoyer** : Faire partir un plat de la cuisine vers la salle, à l'annonce du chef (« Envoyez ! »). → [Le service, les annonces et la mise en place](fiche:annonces-service)
 - **Enzyme** : Protéine qui accélère une réaction. → [Sciences appliquées aux aliments](fiche:sciences-aliments)
+- **Épépiner** (en : *to deseed*) : Retirer les pépins. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
 - **EPI** : Équipement de protection individuelle. → [La sécurité au travail en cuisine](fiche:securite-cuisine)
 - **Épinette** : Cage de finition des volailles de Bresse. → [Les volailles](fiche:les-volailles)
 - **Épreuve blanche** : Entraînement dans les conditions de l'examen. → [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
 - **Épreuve ponctuelle** : Épreuve passée en une fois, le jour de l'examen. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
-- **Équeuter** (en : *to top and tail*) : Retirer le bout de la tige d'un haricot vert. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
+- **Équeuter** (en : *to stem*) : Retirer la queue ou la tige. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Ergonomie** : Adaptation du poste au corps du travailleur. → [Organiser son poste de travail](fiche:organisation-poste)
 - **Escalope de poisson** : Tranche fine, taillée en biais ou dédoublée dans l'épaisseur. → [Les frères Troisgros](fiche:freres-troisgros)
 - **Escaloper** : Couper en tranches fines et larges, en biais (escalopes de viande, de poisson, de champignon). → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Espagnole** : Sauce mère brune liée au roux brun. → [Glaces et demi-glace](fiche:glace-demi-glace)
 - **Espuma** : Écume légère obtenue au siphon. → [Ferran Adrià](fiche:ferran-adria)
+- **Essoreuse** (en : *salad spinner*) : Appareil qui chasse l'eau des salades par rotation. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Estampille sanitaire** : Marque ovale qui identifie l'établissement agréé ayant produit une denrée animale. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Estouffade** : Nom ancien du fond brun. → [Fond brun de veau](fiche:fond-brun-veau)
 - **Étamine** : Tissu fin (ou chinois très fin) pour passer une sauce. → [La sauce hollandaise](fiche:sauce-hollandaise)

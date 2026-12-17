@@ -657,14 +657,22 @@
      "fiches": [
       {
        "id": "alliacees",
-       "titre": "Oignon, échalote, ail et alliacées",
+       "titre": "Ail, oignon, échalote, poireau et autres alliacées",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Oignons jaunes, rouges, blancs, grelots ; échalotes ; ail (rose de Lautrec, violet de Cadours), ail des ours, ciboulette, cébette ; choisir, conserver, cuire.",
+       "resume": "La famille de l'ail : oignons, échalotes (traditionnelle ou de semis), ail, poireau, ciboule. Tableau des membres, AOP et IGP, choisir, conserver, ciseler sans pleurer, cuire (suer, compoter, caraméliser), ail dans l'huile et botulisme.",
        "saisons": [
         "toute-annee"
        ],
-       "numero": 10
+       "numero": 10,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-17"
       }
      ]
     },
@@ -674,17 +682,25 @@
      "fiches": [
       {
        "id": "legumes-feuilles-tiges",
-       "titre": "Légumes feuilles, tiges et fleurs",
+       "titre": "Légumes feuilles, tiges et fleurs, salades",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Salades, épinards, blettes, oseille, cresson, poireau, asperge, artichaut, fenouil, céleri branche, endive ; choisir, saisons, préparer, cuire.",
+       "resume": "Salades, épinard, blette, oseille, cresson, asperge, artichaut, fenouil, céleri branche, endive, cardon : tableau des membres, AOP, IGP et Label Rouge, saisons, choisir, laver, préparer (asperges, artichauts), cuire, nitrates et acide oxalique.",
        "saisons": [
-        "printemps"
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
        ],
        "numero": 201,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-17"
       }
      ]
     },
@@ -697,12 +713,20 @@
        "titre": "Les choux",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Chou vert, frisé, blanc, rouge, chou de Bruxelles, chou-fleur, brocoli, chou romanesco, chou kale, chou-rave ; choisir, cuire sans odeur, plats classiques.",
+       "resume": "Chou pommé (vert, frisé de Milan, blanc, rouge), chou de Bruxelles, chou-fleur, brocoli, romanesco, chou kale, chou-rave, chou chinois : tableau des membres, choucroute d'Alsace IGP, choisir, préparer, cuire sans odeur, chou rouge qui bleuit, rien ne se perd.",
        "saisons": [
         "automne",
         "hiver"
        ],
-       "numero": 59
+       "numero": 59,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-17"
       }
      ]
     },
@@ -712,17 +736,22 @@
      "fiches": [
       {
        "id": "legumes-fruits",
-       "titre": "Les légumes-fruits (tomate, courgette, aubergine, poivron, courges)",
+       "titre": "Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Tomates, courgettes, aubergines, poivrons, piments doux, concombres, courges et potirons, maïs, avocat ; saisons, choix, préparations et plats.",
+       "resume": "Tomates (ronde, grappe, cœur-de-bœuf, allongée, cerise, anciennes), aubergine, poivron et piments, courgette, concombre, cornichon, maïs doux, avocat : tableau des membres, Label Rouge et AOP, ne pas mettre la tomate au froid, monder, concasser, griller un poivron, amertume des cucurbitacées.",
        "saisons": [
         "ete"
        ],
        "numero": 202,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-17"
       }
      ]
     },
@@ -794,9 +823,11 @@
         "toute-annee"
        ],
        "numero": 205,
+       "difficulte": 2,
        "marques": [
         "BP"
-       ]
+       ],
+       "revu": "2026-12-17"
       }
      ]
     }
@@ -8727,7 +8758,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 45 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 47 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8738,7 +8769,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 55 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 59 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8749,7 +8780,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 85 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 90 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8760,7 +8791,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 44 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 46 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8771,7 +8802,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 51 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8782,7 +8813,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 79 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8826,7 +8857,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8848,7 +8879,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 58 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 59 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -8859,7 +8890,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 60 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
