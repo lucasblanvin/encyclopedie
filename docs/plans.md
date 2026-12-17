@@ -120,6 +120,31 @@ Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 | Beurres | Le beurre (AOP, catégories, beurre clarifié, noisette) | Fait |
 | Laits fermentés et yaourts | Les laits fermentés et les yaourts (yaourt, fromage blanc, lait ribot, kéfir, crème crue) | Fait |
 
+
+**Les produits › 10. Les fromages** (en cours)
+
+| Chapitre | Fiche | État |
+| --- | --- | --- |
+| Fabrication, affinage, service | Les fromages : fabrication, familles, affinage (fiche commune) | À réécrire (fromages-bases) |
+| Fabrication, affinage, service | Servir le fromage : plateau, découpe, conservation, accords | À créer |
+| Croûte fleurie | Camembert de Normandie ; Brie de Meaux | À réécrire |
+| Croûte fleurie | Brie de Melun ; Chaource ; Neufchâtel ; Brillat-Savarin (IGP) ; Saint-Marcellin (IGP) ; Pérail (IGP) | À créer |
+| Croûte lavée | Munster ; Époisses | À réécrire |
+| Croûte lavée | Langres ; Livarot ; Maroilles ; Mont d'Or ; Pont-l'Évêque ; Soumaintrain (IGP) | À créer |
+| Pâtes pressées non cuites | Reblochon ; Saint-Nectaire ; Ossau-Iraty | À réécrire |
+| Pâtes pressées non cuites | Cantal ; Salers ; Laguiole ; Morbier ; Tome des Bauges ; Tomme de Savoie et Raclette de Savoie (IGP) ; Tomme des Pyrénées (IGP) ; Tome fraîche de l'Aubrac (IGP) | À créer |
+| Pâtes pressées cuites | Comté ; Beaufort | À réécrire |
+| Pâtes pressées cuites | Abondance ; Les emmentals (Emmental de Savoie et Emmental français Est-Central, IGP) | À créer |
+| Pâtes persillées | Roquefort | À réécrire |
+| Pâtes persillées | Bleu d'Auvergne ; Bleu des Causses ; Bleu de Gex ; Bleu du Vercors-Sassenage ; Fourme d'Ambert ; Fourme de Montbrison | À créer |
+| Fromages de chèvre | Crottin de Chavignol | À réécrire |
+| Fromages de chèvre | Banon ; Chabichou du Poitou ; Charolais ; Chevrotin ; Mâconnais ; Mothais sur feuille ; Pélardon ; Picodon ; Pouligny-Saint-Pierre ; Rigotte de Condrieu ; Rocamadour ; Sainte-Maure de Touraine ; Selles-sur-Cher ; Valençay | À créer |
+| Frais, fondus, lactosérum | Fromage blanc, faisselle, petits-suisses ; Brocciu ; Brousse du Rove ; Cancoillotte (IGP) | À créer |
+| Fromages du monde | Parmigiano Reggiano ; Pecorino Romano ; Gorgonzola ; Mozzarella di Bufala ; Manchego ; Gruyère (et Gruyère français IGP) ; Stilton ; Feta | À réécrire |
+| Fromages du monde | Italie : Grana Padano, Taleggio, Fontina, Burrata, ricotta ; Espagne et Portugal : Idiazabal, Cabrales, Torta del Casar, Queijo Serra da Estrela ; Suisse : Emmentaler, Vacherin fribourgeois, Tête de Moine, Raclette du Valais ; Îles Britanniques : Cheddar ; Pays-Bas et Belgique : Gouda, Édam, Herve ; Grèce et Chypre : Halloumi ; Autres pays : paneer et fromages frais du monde | À créer |
+
+Repères : 47 fromages AOP en France (le Mothais sur feuille enregistré le 11 juin 2026 s'ajoute aux 46) et 12 IGP (dont le Pérail, 26 mai 2025). Publication par lots testés.
+
 ## 2. Cahier des charges — le contenu
 
 | Domaine | Décision |
