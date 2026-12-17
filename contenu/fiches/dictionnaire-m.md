@@ -63,7 +63,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Morceaux du boucher** : Petites pièces très goûteuses (onglet, hampe, araignée). → [Les viandes de boucherie](fiche:viandes-boucherie)
 - **Morfil** : Bavure de métal formée pendant l'affûtage. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux)
 - **Mouillement** : Quantité de liquide ajoutée. → [Braiser](fiche:braiser)
-- **Mouiller** : Ajouter un liquide. → [Fond blanc de veau](fiche:fond-blanc-veau), [Les roux (blanc, blond, brun)](fiche:roux)
+- **Mouiller** (en : *to add liquid*) : Ajouter un liquide. → [Fond blanc de veau](fiche:fond-blanc-veau), [Les roux (blanc, blond, brun)](fiche:roux)
 - **Mouné** : Provisions préparées pour l'hiver. → [Le Liban](fiche:liban)
 - **Mousseline** : Farce fine montée à la crème. → [Les farces](fiche:farces), [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons)
 - **Mqualli, mhammer** : Sauce jaune (gingembre, safran) ; sauce rouge (paprika, cumin). → [Le Maroc](fiche:maroc)

@@ -61,7 +61,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Lever en salle** : Découper et servir devant le client. → [Sole meunière](fiche:sole-meuniere)
 - **Liaison** : Passage d'un plat de la production au service. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines)
 - **Liaison amylacée** : Liaison à l'amidon. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon)
-- **Lier** (en : *to thicken, to bind*) : Épaissir ([liaisons](fiche:liaisons-amidon)). → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Les roux (blanc, blond, brun)](fiche:roux)
+- **Lier** (en : *to thicken, to bind*) : Épaissir ([liaisons](fiche:liaisons-amidon)). → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - **Liqueur** : Le thé infusé (la boisson). → [Le thé](fiche:le-the)
 - **Loomi** : Citron vert séché, noir. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb), [Sumac, fenugrec, nigelle, mahaleb et citron noir](fiche:sumac-fenugrec-nigelle)
 - **Lot** : Numéro qui identifie une série de fabrication. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage), [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)

@@ -49,7 +49,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Shokunin** : Artisan qui consacre sa vie à son métier. → [Jiro Ono](fiche:jiro-ono)
 - **SHU** : *Scoville Heat Units*, unités Scoville. → [Les piments](fiche:les-piments)
 - **Sicot** : Reste de plume dans la peau. → [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille)
-- **Singer** : Saupoudrer de farine. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon), [Les ragoûts (bruns et blancs)](fiche:ragouts), [Sauce tomate](fiche:sauce-tomate)
+- **Singer** (en : *to dust with flour*) : Saupoudrer de farine. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon), [Les ragoûts (bruns et blancs)](fiche:ragouts), [Les roux (blanc, blond, brun)](fiche:roux), [Sauce tomate](fiche:sauce-tomate)
 - **Siphon** : Appareil qui foisonne une crème avec du gaz. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
 - **Smen** : Beurre salé fermenté et vieilli. → [Le Maroc](fiche:maroc)
 - **Snacker** : Saisir vivement sur plaque très chaude. → [Griller](fiche:griller)

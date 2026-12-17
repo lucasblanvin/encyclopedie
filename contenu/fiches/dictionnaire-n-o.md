@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 29 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 30 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -18,6 +18,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Nacrer** : Enrober le riz cru de matière grasse chaude. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz)
 - **Nage** : Court-bouillon servi avec le produit. → [Court-bouillons et nage](fiche:court-bouillon-nage)
 - **Nam pla** : Sauce de poisson. → [La Thaïlande](fiche:thailande)
+- **Nappant** (en : *coating*) : Se dit d'une sauce assez épaisse pour couvrir le dos d'une cuillère. → [Les roux (blanc, blond, brun)](fiche:roux)
 - **Nappe** : Consistance d'une sauce ou d'une crème qui recouvre le dos d'une cuillère (crème anglaise « à la nappe »). → [Crème anglaise](fiche:creme-anglaise)
 - **Napper** : Recouvrir d'une sauce. → [Glaces et demi-glace](fiche:glace-demi-glace), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Les sauces de poisson](fiche:sauces-poisson)
 - **Nationale 7** : La route des vacances de Paris à la Méditerranée, bordée de grandes tables (Pic, Point à Vienne). → [Anne-Sophie Pic](fiche:anne-sophie-pic)

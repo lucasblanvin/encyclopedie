@@ -32,7 +32,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Émincer** : Couper en tranches fines. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Émondage** : Le geste de séparer les stigmates de la fleur. → [Le safran](fiche:safran)
 - **Émonder** : Retirer la peau d'un fruit ou d'un légume (tomate, amande, pêche) après un court passage à l'eau bouillante puis à l'eau glacée. → [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
-- **Empois** : Gel formé par l'amidon cuit dans l'eau. → [Les roux (blanc, blond, brun)](fiche:roux)
+- **Empois** (en : *starch paste*) : Gel épais que forme l'amidon cuit dans un liquide. → [Les roux (blanc, blond, brun)](fiche:roux)
 - **Émulsifiant** : Molécule qui stabilise une émulsion (lécithine du jaune). → [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Émulsion** : Mélange stable de gras et d'eau. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [La sauce hollandaise](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Émulsion instable** : Qui se sépare au repos. → [La vinaigrette et les sauces froides](fiche:vinaigrette-sauces-froides)

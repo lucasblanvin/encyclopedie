@@ -884,3 +884,10 @@ html .chapitres.compacte .carte-fiche .badge { position: static; order: 3; }
   #impression footer { margin-top: 10pt; font-size: 8pt; border-top: .4pt solid #000; padding-top: 2pt; }
   #impression .im-notes { border: .6pt solid #000; padding: 4pt 6pt; margin-top: 8pt; }
 }
+
+/* Schémas dessinés (assets/schemas) : traits sombres sur fond transparent, inversés en mode sombre */
+.schema { margin: 18px 0; text-align: center; }
+.schema img { display: block; width: 100%; max-width: 560px; height: auto; margin: 0 auto; }
+.schema figcaption { font-size: .88em; font-style: italic; margin-top: 6px; opacity: .85; }
+[data-mode="sombre"] .schema img { filter: invert(1) hue-rotate(180deg); }
+@media print { .schema img { max-width: 120mm; } [data-mode="sombre"] .schema img { filter: none; } }

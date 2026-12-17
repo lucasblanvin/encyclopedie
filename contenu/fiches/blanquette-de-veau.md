@@ -38,8 +38,8 @@ recette:
         - {id: citron-champignons, nom: Jus de citron (champignons), unite: PM}
     - groupe: Velouté
       items:
-        - {id: beurre-roux, nom: Beurre (roux blanc), qte: 50, unite: g}
-        - {id: farine, nom: Farine T55, qte: 50, unite: g}
+        - {id: beurre-roux, nom: Beurre (roux blanc), qte: 45, unite: g}
+        - {id: farine, nom: Farine T55, qte: 55, unite: g}
         - {id: cuisson, nom: Cuisson de la viande passée, qte: 1.75, unite: L}
         - {id: epluchures, nom: Épluchures de champignons frais, qte: 1, unite: petite poignée}
     - groupe: Liaison et finition
@@ -248,7 +248,7 @@ La liaison aux jaunes est une coagulation contrôlée : les protéines du jaune 
 Ce qu'Escoffier ne dit pas, et ce que le manuel a ajouté :
 
 - **Quantité de fond blanc** : Escoffier demande « assez de fond pour couvrir ». Les 2,5 L sont un repère pour 1,5 kg de viande dans une marmite haute ; il en faut assez pour garder 1,75 L de cuisson après 1 h 30.
-- **Roux** : Escoffier donne « 100 g de roux blanc » ; le partage 50 g de beurre et 50 g de farine est un repère du manuel (voir [les roux](fiche:roux)).
+- **Roux** : Escoffier donne « 100 g de roux blanc » ; le partage 45 g de beurre et 55 g de farine suit ses proportions du roux blanc (500 g de beurre pour 600 g de farine ; voir [les roux](fiche:roux)).
 - **Jaunes** : Escoffier dit 5 jaunes ; le poids (environ 18 g par jaune, soit 90 g) est un repère.
 - **Cuisson à blanc de la garniture** : Escoffier demande des oignons « cuits à blanc » et de petits champignons, sans détailler ; la méthode et le beurre viennent de [la cuisson des légumes](fiche:cuissons-legumes).
 - **Températures** : frémissement, liaison et service sont des repères du manuel et des règles d'hygiène ; Escoffier ne donne que les temps.

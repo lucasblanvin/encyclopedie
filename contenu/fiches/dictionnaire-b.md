@@ -35,7 +35,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bellota** : Gland ; porc engraissé aux glands. → [L'Espagne](fiche:espagne)
 - **Beurrage** : Enfermer le beurre dans la détrempe. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Beurre blanc** : Réduction d'échalote, de vin blanc et de vinaigre, montée au beurre froid. → [Le beurre blanc](fiche:beurre-blanc)
-- **Beurre clarifié** : Beurre fondu débarrassé de son petit-lait. → [Les roux (blanc, blond, brun)](fiche:roux), [La sauce béarnaise](fiche:sauce-bearnaise)
+- **Beurre clarifié** (en : *clarified butter*) : Beurre fondu débarrassé de son petit-lait ; il supporte mieux la chaleur. → [Les roux (blanc, blond, brun)](fiche:roux), [La sauce béarnaise](fiche:sauce-bearnaise)
 - **Beurre manié** : Beurre mélangé à froid avec de la farine, ajouté en fin de cuisson pour lier rapidement une sauce. → [Les roux (blanc, blond, brun)](fiche:roux)
 - **Beurre noisette** : Beurre cuit jusqu'à couleur et odeur de noisette. → [Sole meunière](fiche:sole-meuniere)
 - **Bhuna** : Faire revenir jusqu'à ce que l'huile se sépare. → [L'Inde](fiche:inde)

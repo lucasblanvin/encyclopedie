@@ -1,6 +1,15 @@
 {
- "version": "fdf9f1b08f",
+ "version": "1fa1ace61e",
  "nouveautes": [
+  {
+   "date": "2026-12-17",
+   "titre": "Deuxième fiche modèle : les roux",
+   "details": [
+    "La fiche des roux est réécrite selon la charte : proportions d'Escoffier (500 g de beurre pour 600 g de farine), dosages par litre, chaque geste pas à pas, tableau des erreurs, questions du jury, vidéo de référence",
+    "Premier schéma dessiné : la règle « chaud sur froid » pour mouiller un roux (il s'inverse en mode sombre)",
+    "Blanquette : roux partagé selon les proportions d'Escoffier (45 g de beurre, 55 g de farine)"
+   ]
+  },
   {
    "date": "2026-12-17",
    "titre": "Première fiche modèle : la blanquette de veau",

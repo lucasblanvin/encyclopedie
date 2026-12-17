@@ -2918,15 +2918,21 @@
        "titre": "Les roux (blanc, blond, brun)",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Beurre et farine à poids égal, cuits plus ou moins ; les trois roux, les proportions par litre, la règle du chaud sur froid.",
+       "resume": "Beurre et farine cuits ensemble pour lier une sauce. Les trois roux d'Escoffier, les proportions par litre, le geste et la règle « chaud sur froid ».",
        "saisons": [
         "toute-annee"
        ],
        "numero": 339,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 1,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-17"
       },
       {
        "id": "liaisons-amidon",
@@ -8716,7 +8722,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 29 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 30 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
