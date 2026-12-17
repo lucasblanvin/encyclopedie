@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -19,6 +19,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Macération** : Plante trempée à froid. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **Macérer** : Laisser tremper un aliment (souvent des fruits) dans un liquide aromatique (alcool, sirop) pour le parfumer. → [Cuisiner avec les alcools](fiche:cuisiner-avec-les-alcools)
 - **Macis** : Arille rouge, puis orangé, qui entoure la noix de muscade. → [Le clou de girofle, la noix de muscade et le macis](fiche:girofle-muscade)
+- **Magret** (en : *duck breast*) : Filet de canard gras. → [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles)
 - **Maladie du froid** (en : *chilling injury*) : Dégâts du froid sur les fruits tropicaux. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Malossol** (en : *malossol, lightly salted*) : Peu salé. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Manakish** : Galette levantine au za'atar. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
@@ -51,6 +52,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Méthanisation** : Transformation des biodéchets en biogaz. → [Anti-gaspillage, déchets et cuisine durable](fiche:anti-gaspillage)
 - **Meunière** (en : *à la meunière*) : Fariné, cuit au beurre, servi au beurre noisette, citron et persil. → [Cuire les poissons](fiche:cuire-poissons), [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit), [Sole meunière](fiche:sole-meuniere)
 - **Mezzé** : Assortiment de petits plats partagés. → [Le Liban](fiche:liban)
+- **Mi-cuit** (en : *mi-cuit, half-cooked*) : Cuit à basse température ou pasteurisé. → [Le foie gras](fiche:foie-gras-produit)
 - **Mignonnette** : Poivre concassé. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [Les poivres](fiche:poivres), [La sauce béarnaise](fiche:sauce-bearnaise), [La sauce hollandaise](fiche:sauce-hollandaise)
 - **Mijoter** : Cuire doucement et longtemps, à petits frémissements. → [Les ragoûts (bruns et blancs)](fiche:ragouts)
 - **Mirepoix** : Garniture aromatique en gros dés. → [Fond brun de veau](fiche:fond-brun-veau)
@@ -76,6 +78,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mouné** : Provisions préparées pour l'hiver. → [Le Liban](fiche:liban)
 - **Mousseline** : Farce fine montée à la crème. → [Les farces](fiche:farces), [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons)
 - **Mqualli, mhammer** : Sauce jaune (gingembre, safran) ; sauce rouge (paprika, cumin). → [Le Maroc](fiche:maroc)
+- **Mulard** (en : *mulard duck*) : Canard croisé pour le foie gras. → [Le foie gras](fiche:foie-gras-produit)
 - **Mycélium** (en : *mycelium*) : Réseau de filaments du champignon dans son support. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Mycologue** (en : *mycologist*) : Spécialiste des champignons. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Mycorhize** (en : *mycorrhiza*) : Association entre les racines d'un arbre et un champignon. → [Les truffes](fiche:truffes-produit)

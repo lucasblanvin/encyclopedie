@@ -23,7 +23,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## R
 
 - **Rabattre** : Dégazer la pâte en la repliant. → [Pâte à brioche](fiche:pate-brioche)
-- **Râble** : Dos du lièvre et du lapin. → [Le gibier](fiche:le-gibier)
+- **Râble** (en : *saddle of hare or rabbit*) : Dos du lièvre et du lapin. → [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit)
 - **Racine pivotante** (en : *taproot*) : Racine principale qui s'enfonce verticalement et grossit en stockant des réserves. → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Rafle** (en : *stalk, stem*) : Charpente de la grappe de raisin. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Rafraîchir** : Refroidir rapidement dans l'eau glacée. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)

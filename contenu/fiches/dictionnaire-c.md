@@ -60,7 +60,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ciseler un poisson** : Faire des entailles sur les flancs. → [Griller](fiche:griller)
 - **Citronner** (en : *to brush with lemon juice*) : Enduire de jus de citron pour éviter le brunissement. → [Les familles de fruits](fiche:fruits-familles)
 - **Citrouille** (en : *pumpkin*) : Courge ronde de l'espèce *Cucurbita pepo*. → [Les courges](fiche:courges-produit)
-- **Civet** : Ragoût au vin lié au sang. → [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines)
+- **Civet** (en : *civet, game stew*) : Ragoût au vin rouge lié au sang. → [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit), [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines)
 - **Claire** (en : *claire, oyster pond*) : Bassin d'affinage peu profond. → [Les huîtres](fiche:les-huitres)
 - **Clarifier** : Rendre limpide (beurre, consommé). → [Les beurres composés et les beurres cuits](fiche:beurres-composes), [L'œuf de poule](fiche:oeuf)
 - **Clouter** : Piquer de clous de girofle. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)

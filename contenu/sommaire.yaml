@@ -283,13 +283,13 @@ livres:
       fiches: [les-volailles]
     - id: foie-gras
       titre: Foie gras
-      fiches: []
+      fiches: [foie-gras-produit]
     - id: gibier-plume
       titre: Gibier à plume
       fiches: [le-gibier]
     - id: gibier-poil
       titre: Gibier à poil
-      fiches: []
+      fiches: [gibier-poil-produit]
   - id: oeufs-laitiers
     titre: Œufs et produits laitiers
     icone: produits

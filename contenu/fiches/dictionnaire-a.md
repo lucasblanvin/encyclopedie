@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 53 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -66,6 +66,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Assaisonner** : Ajouter sel, poivre et condiments pour relever le goût ; on goûte et on rectifie en fin de cuisson. → [Sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
 - **Atelier** : Formule de restaurant de Robuchon, au comptoir, cuisine ouverte. → [Joël Robuchon](fiche:joel-robuchon)
 - **Au bleu** (en : *au bleu, blue trout*) : Truite vivante plongée dans un court-bouillon vinaigré. → [Cuire les poissons](fiche:cuire-poissons), [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
+- **Au torchon** (en : *au torchon, cloth-wrapped*) : Roulé dans un linge et poché. → [Le foie gras](fiche:foie-gras-produit)
 - **Autocontrôle** : Contrôle fait par le professionnel lui-même. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 
 ## Sources {.sources}

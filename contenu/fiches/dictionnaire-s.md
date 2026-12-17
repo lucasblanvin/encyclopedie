@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 68 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -24,7 +24,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Saj** : Dôme métallique pour cuire le pain fin. → [Le Liban](fiche:liban)
 - **Salamandre** : Gril à chaleur venant du haut, pour gratiner et glacer. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Salicorne** (en : *samphire, sea bean*) : Plante comestible des prés salés (pas une algue). → [Les algues](fiche:les-algues)
-- **Salmis** : Ragoût de gibier à plume rôti puis fini en sauce avec la carcasse. → [Le gibier](fiche:le-gibier)
+- **Salmis** (en : *salmis*) : Ragoût de gibier à plume rôti puis fini en sauce avec la carcasse. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
 - **Salsa** : Sauce (souvent pimentée). → [Le Mexique](fiche:mexique)
 - **Saponine** (en : *saponin*) : Substance amère qui enrobe le quinoa. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Sauce mère** : Sauce de base dont on tire d'autres sauces (les dérivées). → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
@@ -79,7 +79,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Suer** (en : *to sweat*) : Cuire doucement sans coloration pour faire rendre l'eau. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [Bouillon de légumes](fiche:bouillon-legumes), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Sugo, ragù** : Sauce ; sauce à la viande longuement mijotée. → [L'Italie](fiche:italie)
 - **Sumac** : Baie rouge acidulée, moulue. → [Le Liban](fiche:liban), [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
-- **Suprême** (en : *segment, supreme*) : Quartier d'agrume sans peau ni membrane. → [Les agrumes](fiche:agrumes-produit), [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
+- **Suprême** (en : *segment, supreme*) : Quartier d'agrume sans peau ni membrane. → [Les agrumes](fiche:agrumes-produit), [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille), [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
+- **Sur canapé** (en : *on a crouton*) : Posé sur une tranche de pain frite tartinée d'une farce de foies. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
 - **Sureau** (en : *elder, elderflower*) : Arbuste aux fleurs parfumées. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Sushi-ya** : Restaurant de sushis. → [Jiro Ono](fiche:jiro-ono)
 

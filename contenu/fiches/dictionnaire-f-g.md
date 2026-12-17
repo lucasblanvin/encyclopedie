@@ -15,6 +15,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## F
 
 - **Façonner** : Donner sa forme définitive à une pâte ou à une préparation (pain, boulettes, croquettes). → [Pain de seigle d'Éric Kayser](fiche:pain-de-seigle-kayser)
+- **Faisander** (en : *to hang game*) : Laisser mûrir le gibier pour lui donner du goût. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
 - **Fanes** (en : *greens, tops*) : Feuilles qui surmontent la racine (carotte, radis, navet). → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Farcir** : Garnir l'intérieur d'un aliment avec une farce. → [Les farces](fiche:farces)
 - **Farofa** : Farine de manioc grillée et assaisonnée. → [Le Brésil](fiche:bresil)
@@ -80,7 +81,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Germe** (en : *germ*) : Partie du grain qui donnerait la plante. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Germon**, **thon blanc** (en : *albacore, longfin tuna*) : Thon à chair claire ; attention, l'« albacore » des Anglais est notre germon. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Ghee** : Beurre clarifié cuit. → [L'Inde](fiche:inde)
-- **Gigue** : Cuisse du grand gibier. → [Le gibier](fiche:le-gibier)
+- **Gigue**, **cuissot** (en : *haunch*) : Cuisse du grand gibier. → [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit)
 - **Gin khao** : Manger (littéralement « manger du riz »). → [La Thaïlande](fiche:thailande)
 - **Girolle** (en : *chanterelle, girolle*) : Champignon jaune à plis. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Givre** : Cristaux de vanilline à la surface d'une gousse. → [La vanille](fiche:vanille)
@@ -99,7 +100,6 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Grainée** (en : *berried*) : Femelle portant ses œufs. → [Les crustacés (le produit)](fiche:les-crustaces)
 - **Grainer** : Se séparer en grumeaux (blancs trop battus). → [Les meringues (française, italienne, suisse)](fiche:meringues)
 - **Grand cru** / **first flush** : Thé de la première récolte de printemps (Darjeeling). → [Le thé](fiche:le-the)
-- **Grand veneur** : Sauce poivrade à la groseille et à la crème. → [Le gibier](fiche:le-gibier)
 - **Gras de couverture** (en : *fat cover*) : Gras sous la peau. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Gratiner** : Faire dorer la surface d'un plat sous la salamandre ou au four (souvent avec fromage, chapelure ou sauce). → [Les modes de cuisson](fiche:modes-de-cuisson)
 - **Gravlax** (en : *gravlax*) : Saumon cru salé-sucré à l'aneth. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)

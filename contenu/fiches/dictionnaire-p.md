@@ -105,7 +105,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Poutargue**, **boutargue** (en : *bottarga*) : Œufs de mulet séchés. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Praliné** (en : *praline paste*) : Fruits secs caramélisés puis broyés. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Prérequis** : Bonnes pratiques de base, sans lesquelles le plan HACCP ne tient pas. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
-- **Prête à cuire (PAC)** : Vidée, sans tête ni pattes. → [Les volailles](fiche:les-volailles)
+- **Prête à cuire** (en : *oven-ready*) : Vidée, sans tête ni pattes. → [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles)
 - **Prik** : Piment. → [La Thaïlande](fiche:thailande)
 - **Primeur** (en : *early vegetable*) : Légume récolté jeune, en début de saison. → [Les familles de légumes](fiche:legumes-familles), [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Primo, secondo, contorno** : Premier plat, plat principal, garniture. → [L'Italie](fiche:italie)

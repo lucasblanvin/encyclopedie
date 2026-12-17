@@ -146,6 +146,7 @@ ficeler-barder-larder: {publie: avant-reprise}
 fiche-technique-economat: {publie: avant-reprise}
 financier-roquette-gagnaire: {publie: avant-reprise}
 fleurs-comestibles: {publie: avant-reprise, revu: 2026-12-17}
+foie-gras-produit: {publie: 2026-12-17}
 fond-blanc-veau: {publie: avant-reprise}
 fond-blanc-volaille: {publie: avant-reprise}
 fond-brun-veau: {publie: avant-reprise}
@@ -173,6 +174,7 @@ gazpacho-andaluz: {publie: avant-reprise}
 gelifiants: {publie: avant-reprise}
 genievre-moutarde-graines: {publie: avant-reprise}
 genoise: {publie: avant-reprise}
+gibier-poil-produit: {publie: 2026-12-17}
 girofle-muscade: {publie: avant-reprise}
 glace-demi-glace: {publie: avant-reprise}
 gnocchis-keller: {publie: avant-reprise}
@@ -206,7 +208,7 @@ lactofermenter: {publie: avant-reprise}
 lait-creme: {publie: avant-reprise}
 laitue-grillee-pierre: {publie: avant-reprise}
 le-cafe: {publie: avant-reprise}
-le-gibier: {publie: avant-reprise}
+le-gibier: {publie: avant-reprise, revu: 2026-12-17}
 le-koji: {publie: avant-reprise}
 le-siphon: {publie: avant-reprise}
 le-the: {publie: avant-reprise}
@@ -223,7 +225,7 @@ les-eaux: {publie: avant-reprise}
 les-huitres: {publie: avant-reprise, revu: 2026-12-17}
 les-piments: {publie: avant-reprise}
 les-poissons: {publie: avant-reprise, revu: 2026-12-17}
-les-volailles: {publie: avant-reprise}
+les-volailles: {publie: avant-reprise, revu: 2026-12-17}
 les-whiskys: {publie: avant-reprise}
 lever-filets: {publie: avant-reprise}
 liaisons-amidon: {publie: avant-reprise}

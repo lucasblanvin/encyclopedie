@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (17/12/2026) : Les produits › Volailles et gibier (Légumes, Fruits, Champignons, Céréales, Poissons, Fruits de mer, Viandes : complètes) |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (17/12/2026) : Les produits › Œufs et produits laitiers (Légumes, Fruits, Champignons, Céréales, Poissons, Fruits de mer, Viandes, Volailles et gibier : complètes) |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -101,14 +101,24 @@ Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 | Porc | Le porc | Fait |
 | Abats | Les abats | Fait |
 
-**Les produits › 8. Volailles et gibier** (en cours)
+**Les produits › 8. Volailles et gibier** (partie complète)
 
 | Chapitre | Fiche | État |
 | --- | --- | --- |
-| Volailles | Les volailles (poulet, poularde, chapon, coquelet, pintade, canard, oie, dinde, pigeon, caille, lapin) | À réécrire |
-| Foie gras | Le foie gras (canard et oie, cru, mi-cuit, entier, bloc) | À créer |
-| Gibier à plume | Le gibier à plume (faisan, perdreau, colvert, bécasse, caille, pigeon ramier) | À réécrire (fiche « le gibier » scindée) |
-| Gibier à poil | Le gibier à poil (chevreuil, cerf, sanglier, lièvre, lapin de garenne) | À créer |
+| Volailles | Les volailles (poulet, poularde, chapon, coquelet, pintade, canard, oie, dinde, pigeon, caille, lapin) | Fait |
+| Foie gras | Le foie gras (canard et oie, cru, mi-cuit, entier, bloc) | Fait |
+| Gibier à plume | Le gibier à plume (faisan, perdreau, colvert, bécasse, caille, pigeon ramier) | Fait |
+| Gibier à poil | Le gibier à poil (chevreuil, cerf, sanglier, lièvre, lapin de garenne) | Fait |
+
+**Les produits › 9. Œufs et produits laitiers** (en cours)
+
+| Chapitre | Fiche | État |
+| --- | --- | --- |
+| Les œufs | L'œuf (poule : catégories, codes, calibres, structure, science) | À réécrire |
+| Les œufs | Les œufs des autres espèces (caille, cane, oie, dinde, autruche) | À créer |
+| Laits et crèmes | Le lait et les crèmes | À réécrire |
+| Beurres | Le beurre (AOP, catégories, beurre clarifié, noisette) | À réécrire |
+| Laits fermentés et yaourts | Les laits fermentés et les yaourts (yaourt, fromage blanc, lait ribot, kéfir, crème crue) | À créer |
 
 ## 2. Cahier des charges — le contenu
 
@@ -159,6 +169,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 17/12/2026 | Étape 4, Volailles et gibier : partie complète | « Les volailles » réécrite (Label Rouge 81 jours, Volaille de Bresse AOC 1957, campylobacter). Créées : le foie gras (dénominations du décret 93-999, contrôles DGCCRF 2022), le gibier à poil (trichine du sanglier, 71 °C, plomb selon l'ANSES 2018). « Le gibier » devient « Le gibier à plume » avec les règles communes |
 | 17/12/2026 | Étape 4, Les viandes de boucherie : partie complète | « Les viandes de boucherie » réécrite en fiche commune (classement européen des carcasses selon le règlement 1308/2013 et les guides FranceAgriMer, maturation, origine en restauration). Créées : bœuf (AOP Charolles 2010, Mézenc 2013, Maine-Anjou 2004), agneau et mouton (Prés-salés du Mont-Saint-Michel 2009, Barèges-Gavarnie 2007, Agneau de lait des Pyrénées 2012), porc (trichinellose et hépatite E selon l'ANSES). Abats réécrits |
 | 17/12/2026 | Étape 4, Crustacés, coquillages et céphalopodes : partie complète | Crustacés, huîtres (norovirus selon l'ANSES, huître du Pacifique introduite au début des années 1970 selon l'Ifremer), moules et Saint-Jacques mis au format. Créées : gastéropodes (Bulot de la Baie de Granville IGP 2019, escargots et arrêté du 24 avril 1979) et céphalopodes |
 | 17/12/2026 | Étape 4, Les poissons : partie complète | « Les poissons » réécrite en fiche famille (étiquetage du règlement 1379/2013, durabilité, anisakis, histamine, mercure selon l'ANSES, listeria). Créées : poissons ronds, plats, gras (histamine), eau douce et migrateurs (anguille CITES 2007, quota zéro 2011), salés, séchés, fumés, œufs de poisson (« caviar » réservé à l'esturgeon selon la DGCCRF, code CITES) |

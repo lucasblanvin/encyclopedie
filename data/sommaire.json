@@ -1807,24 +1807,50 @@
      "fiches": [
       {
        "id": "les-volailles",
-       "titre": "Les volailles",
+       "titre": "Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Poulet, poularde, chapon, coquelet, pintade, canard, pigeon, dinde, oie, caille ; modes d'élevage, Label Rouge, bio, AOP Bresse ; choisir, conserver, hygiène.",
+       "resume": "Volailles à chair blanche et à chair brune (et le lapin) : âges et poids, modes d'élevage (standard, certifié, Label Rouge fermier, bio), AOP Volaille de Bresse, choisir, présentations (effilée, prête à cuire), découpe, cuissons (rôtir, pocher, sauter, griller, confire), cuisson à cœur, salmonelles et campylobacter, ne jamais laver une volaille crue.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 212,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-17"
       }
      ]
     },
     {
      "id": "foie-gras",
      "titre": "Foie gras",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "foie-gras-produit",
+       "titre": "Le foie gras",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Foie gras de canard et d'oie : définition, dénominations légales (foie gras entier, foie gras, bloc, parfait, mousse…), cru, frais, mi-cuit, en conserve, IGP Canard à foie gras du Sud-Ouest, choisir un foie cru, éveiner, terrine, torchon, escalopes poêlées, science de la fonte, hygiène et débat sur le gavage.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 456,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     },
     {
      "id": "gibier-plume",
@@ -1832,22 +1858,51 @@
      "fiches": [
       {
        "id": "le-gibier",
-       "titre": "Le gibier",
+       "titre": "Le gibier à plume (et les règles communes du gibier)",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Gibier à poil et à plume, saisons, gibier sauvage ou d'élevage, faisandage, marinade, cuissons, sauces et garnitures classiques, hygiène et traçabilité.",
+       "resume": "Règles communes au gibier (sauvage ou d'élevage, saisons de chasse, atelier agréé, maturation et faisandage, plomb selon l'ANSES) et gibier à plume : faisan, perdreau et perdrix, caille, canard colvert, sarcelle, bécasse, pigeon ramier, grive ; choisir, plumer, barder, rôtir rosé, salmis, chou, sauces et garnitures.",
        "saisons": [
         "automne",
         "hiver"
        ],
-       "numero": 197
+       "numero": 197,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-17"
       }
      ]
     },
     {
      "id": "gibier-poil",
      "titre": "Gibier à poil",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "gibier-poil-produit",
+       "titre": "Le gibier à poil : chevreuil, cerf, sanglier, lièvre",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Grand gibier (chevreuil, cerf, biche, daim, sanglier, marcassin) et petit gibier (lièvre, lapin de garenne) : sauvage ou d'élevage, morceaux et cuissons (selle, filet, cuissot rosés ; épaule et collier en civet), marinade, sauces poivrade et grand veneur, civet lié au sang, trichine et sanglier, plomb selon l'ANSES, atelier agréé.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 457,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-17"
+      }
+     ]
     }
    ]
   },
@@ -9247,7 +9302,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 53 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9324,7 +9379,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9368,7 +9423,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 68 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
