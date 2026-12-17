@@ -84,7 +84,7 @@ function badgesHTML(f, court) {
 }
 function carteFiche(f) {
   const b = badgesDe(f)[0];
-  return `<a class="carte-fiche" href="#/fiche/${f.id}">
+  return `<a class="carte-fiche" href="#/fiche/${f.id}" data-fiche="${f.id}" data-type="${f.type}" data-saisons="${(f.saisons || []).join(" ")}" data-marques="${(f.marques || []).join(" ")}" data-diff="${f.difficulte || ""}">
     <span class="cf-illu">${ILLU.type(f.type)}</span>
     <span class="cf-type">${TYPES[f.type] || ""}</span>
     <span class="cf-titre">${esc(f.titre)}</span>

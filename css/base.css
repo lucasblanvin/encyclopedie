@@ -783,3 +783,23 @@ dialog.feuille [data-nv] small { display: block; font-size: .82rem; color: var(-
   .ecran:not(.deux) .onglets .o-court { display: none; }
   .ecran:not(.deux) .onglets .o-long { display: inline; }
 }
+/* ── Étape 2.6 : listes, filtres, recherche ── */
+[hidden] { display: none !important; }
+.outils-partie { margin: 14px 0 6px; }
+.outils-partie .filtres { padding: 4px 0; }
+.vue-liste { display: inline-flex; margin: 8px 0 4px; border: var(--filet); border-radius: 99px; overflow: hidden; background: var(--surface); }
+.vue-liste button { padding: 6px 14px; border: 0; background: none; color: var(--ink2); font: inherit; font-size: .85rem; cursor: pointer; }
+.vue-liste button.actif { background: var(--ink); color: var(--bg); }
+.filtre-compte { margin: 6px 0 0; }
+/* Liste compacte : une ligne par fiche, sans résumé ni décor */
+html .chapitres.compacte .grille-fiches { grid-template-columns: 1fr; gap: 0; }
+html .chapitres.compacte .grille-fiches .carte-fiche { flex-direction: row; align-items: baseline; flex-wrap: wrap; gap: 2px 10px; padding: 9px 2px; margin: 0;
+  background: none; border: 0; border-bottom: var(--filet); border-radius: 0; box-shadow: none; transform: none; color: var(--ink); }
+html .chapitres.compacte .grille-fiches .carte-fiche::before, html .chapitres.compacte .grille-fiches .carte-fiche::after { display: none; }
+html .chapitres.compacte .carte-fiche :is(.cf-resume, .cf-illu) { display: none; }
+html .chapitres.compacte .carte-fiche .cf-type { order: 2; color: var(--ink2); }
+html .chapitres.compacte .carte-fiche .cf-titre { order: 1; flex: 1 1 60%; padding-right: 0; font-size: 1.05rem; }
+html .chapitres.compacte .carte-fiche .badge { position: static; order: 3; }
+.carte-fiche.ouverte { outline: 2px solid var(--accent); outline-offset: 2px; }
+.corrige { margin: 10px 0 0; font-size: .92rem; color: var(--ink2); }
+.groupe-res { margin-top: 8px; }

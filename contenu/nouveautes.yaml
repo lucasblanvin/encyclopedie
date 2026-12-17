@@ -7,6 +7,9 @@
     - "Nouvel onglet Progression (ordre des tâches et horaires, comme au CAP) sur les recettes reprises"
     - "Table des matières en haut de la partie Savoir ; toucher le titre d'une section la replie"
     - "Fold déplié : ingrédients et étapes côte à côte dans l'onglet Recette"
+    - "Dans une partie : filtres (type, saison, Examen CAP, difficulté) et choix entre cartes et liste compacte ; sur le Fold déplié, la fiche touchée s'ouvre à droite"
+    - "Recherche tolérante aux fautes de frappe, résultats groupés par type, filtre par badge"
+    - "Accueil : la sélection « De saison » change chaque jour"
 - date: 2026-12-16
   titre: "Les quatre nouveaux styles refaits"
   details:

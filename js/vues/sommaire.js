@@ -1,8 +1,8 @@
 // L'Encyclopédie — module vues/sommaire.js (découpé de l'ancien app.js le 16/12/2026).
-import { S } from "../noyau/etat.js";
+import { S, sauver } from "../noyau/etat.js";
 import { ORDRE_SAISONS, SAISONS, TYPES } from "../noyau/libelles.js";
-import { $, esc, fiche, index, principal, sommaire } from "../noyau/base.js";
-import { carteFiche, onglet, saisonActuelle, titre } from "../noyau/navigation.js";
+import { $, $$, esc, fiche, index, largeEcran, principal, sommaire } from "../noyau/base.js";
+import { carteFiche, onglet, ouvrirCote, saisonActuelle, titre } from "../noyau/navigation.js";
 import { ENC } from "../noyau/enc.js";
 
 // ───────────── Accueil ─────────────
@@ -15,7 +15,11 @@ async function vueAccueil() {
   const candidates = idx.filter((f) => !f.id.startsWith("dictionnaire-"));
   const jour = candidates.length ? candidates[Math.floor(Date.now() / 864e5) % candidates.length] : null;
   const saison = saisonActuelle();
-  const deSaison = idx.filter((f) => (f.saisons || []).includes(saison)).slice(0, 6);
+  // De saison : six fiches, tirées différemment chaque jour (même tirage toute la journée)
+  const jourN = Math.floor(Date.now() / 864e5);
+  const melange = (id) => { let h = jourN; for (const c of id) h = (h * 31 + c.charCodeAt(0)) % 2147483647; return h; };
+  const deSaison = idx.filter((f) => (f.saisons || []).includes(saison) && !f.id.startsWith("dictionnaire-"))
+    .sort((a, b) => melange(a.id) - melange(b.id)).slice(0, 6);
   const mois = new Date().toLocaleDateString("fr-FR", { month: "long" });
   const numPartie = (f) => { const p = som.parties.find((x) => x.titre === f.partie); return p ? p.numero : 0; };
   const semaine = Math.ceil(((Date.now() - new Date(new Date().getFullYear(), 0, 1)) / 864e5 + 1) / 7);
@@ -121,9 +125,71 @@ async function vuePartie(id) {
         html += `<section class="chapitre ${nb ? "plein" : "vide"}">
           <header class="ch-tete"><span class="ch-num">${n}</span><h4>${esc(t)}</h4><span class="ch-nb">${nb ? nb + (nb > 1 ? " fiches" : " fiche") : "à venir"}</span></header>${corps}</section>`;
       });
-      return `<div class="chapitres" style="--c:${ILLU.couleur(p.numero)}">${html}</div>`;
+      return `<div class="chapitres ${S.reglages.listes === "compacte" ? "compacte" : ""}" style="--c:${ILLU.couleur(p.numero)}">${html}</div>`;
     })()}`;
+  outilsPartie(p);
 }
+
+// Filtres (type, saison, Examen CAP, difficulté) et choix cartes ou liste compacte, en haut d'une partie.
+function outilsPartie(p) {
+  const fiches = p.chapitres.flatMap((c) => c.fiches);
+  if (fiches.length < 4) return;
+  const types = [...new Set(fiches.map((f) => f.type))];
+  const saisons = ORDRE_SAISONS.filter((s) => fiches.some((f) => (f.saisons || []).includes(s)));
+  const barre = document.createElement("div");
+  barre.className = "outils-partie";
+  barre.innerHTML = `
+    <div class="filtres" data-f="type">${["", ...types].map((t) => `<button class="chip-btn ${t ? "" : "actif"}" data-v="${t}">${t ? TYPES[t] : "Tout"}</button>`).join("")}</div>
+    ${saisons.length > 1 ? `<div class="filtres" data-f="saison">${["", ...saisons].map((t) => `<button class="chip-btn ${t ? "" : "actif"}" data-v="${t}">${t ? SAISONS[t] : "Toutes saisons"}</button>`).join("")}</div>` : ""}
+    <div class="filtres" data-f="autre">
+      <button class="chip-btn actif" data-v="">Toutes</button><button class="chip-btn" data-v="examen">Examen CAP</button>
+      <button class="chip-btn" data-v="d12">Difficulté 1-2</button><button class="chip-btn" data-v="d3">Difficulté 3</button><button class="chip-btn" data-v="d45">Difficulté 4-5</button></div>
+    <div class="vue-liste" role="group" aria-label="Affichage">
+      <button data-liste="cartes" class="${S.reglages.listes !== "compacte" ? "actif" : ""}">Cartes</button><button data-liste="compacte" class="${S.reglages.listes === "compacte" ? "actif" : ""}">Liste compacte</button></div>
+    <p class="discret filtre-compte" hidden></p>`;
+  $(".partie-tete", principal).after(barre);
+  const f = { type: "", saison: "", autre: "" };
+  function appliquer() {
+    const actif = f.type || f.saison || f.autre;
+    let n = 0;
+    $$(".chapitres .carte-fiche", principal).forEach((c) => {
+      const d = +c.dataset.diff || 0;
+      const ok = (!f.type || c.dataset.type === f.type) && (!f.saison || c.dataset.saisons.split(" ").includes(f.saison))
+        && (!f.autre || (f.autre === "examen" ? c.dataset.marques.split(" ").includes("examen")
+          : f.autre === "d12" ? d >= 1 && d <= 2 : f.autre === "d3" ? d === 3 : d >= 4));
+      c.hidden = !ok; if (ok) n++;
+    });
+    $$(".chapitres .saison", principal).forEach((h) => { const g = h.nextElementSibling; h.hidden = g && ![...g.children].some((c) => !c.hidden); });
+    $$(".chapitres .chapitre", principal).forEach((ch) => { ch.hidden = actif && !$$(".carte-fiche", ch).some((c) => !c.hidden); });
+    $$(".chapitres .ch-groupe", principal).forEach((g) => {
+      let x = g.nextElementSibling, vis = false;
+      while (x && !x.classList.contains("ch-groupe")) { if (!x.hidden) vis = true; x = x.nextElementSibling; }
+      g.hidden = !vis;
+    });
+    const cpt = $(".filtre-compte", barre);
+    cpt.hidden = !actif; cpt.textContent = n ? `${n} fiche${n > 1 ? "s" : ""}` : "Aucune fiche avec ces filtres.";
+  }
+  $$(".filtres button", barre).forEach((b) => b.onclick = () => {
+    f[b.parentNode.dataset.f] = b.dataset.v;
+    $$("button", b.parentNode).forEach((x) => x.classList.toggle("actif", x === b));
+    appliquer();
+  });
+  $$("[data-liste]", barre).forEach((b) => b.onclick = () => {
+    S.reglages.listes = b.dataset.liste; sauver();
+    $(".chapitres", principal).classList.toggle("compacte", b.dataset.liste === "compacte");
+    $$("[data-liste]", barre).forEach((x) => x.classList.toggle("actif", x === b));
+  });
+}
+
+// Fold déplié : dans une partie, une fiche touchée s'ouvre à droite ; le sommaire du chapitre reste à gauche.
+document.addEventListener("click", (e) => {
+  const a = e.target.closest(".chapitres .carte-fiche");
+  if (!a || !largeEcran.matches || !a.closest("#principal")) return;
+  e.preventDefault();
+  $$(".chapitres .carte-fiche.ouverte", principal).forEach((x) => x.classList.remove("ouverte"));
+  a.classList.add("ouverte");
+  ouvrirCote(a.dataset.fiche);
+});
 
 // Pages enregistrées auprès de l'aiguillage (noyau/navigation.js)
 ENC.routes[""] = vueAccueil;

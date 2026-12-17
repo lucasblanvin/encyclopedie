@@ -1,5 +1,5 @@
 {
- "version": "1847eb80c8",
+ "version": "4c57180c9b",
  "nouveautes": [
   {
    "date": "2026-12-17",
@@ -9,7 +9,10 @@
     "Difficulté notée de 1 à 5 ; mention de fidélité avec un lien vers le portrait du chef",
     "Nouvel onglet Progression (ordre des tâches et horaires, comme au CAP) sur les recettes reprises",
     "Table des matières en haut de la partie Savoir ; toucher le titre d'une section la replie",
-    "Fold déplié : ingrédients et étapes côte à côte dans l'onglet Recette"
+    "Fold déplié : ingrédients et étapes côte à côte dans l'onglet Recette",
+    "Dans une partie : filtres (type, saison, Examen CAP, difficulté) et choix entre cartes et liste compacte ; sur le Fold déplié, la fiche touchée s'ouvre à droite",
+    "Recherche tolérante aux fautes de frappe, résultats groupés par type, filtre par badge",
+    "Accueil : la sélection « De saison » change chaque jour"
    ]
   },
   {

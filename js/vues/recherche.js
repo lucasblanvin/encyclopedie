@@ -6,40 +6,90 @@ import { carteFiche, onglet, titre } from "../noyau/navigation.js";
 import { ENC } from "../noyau/enc.js";
 
 // ───────────── Recherche ─────────────
+// Tolérante aux fautes : un mot introuvable tel quel est remplacé par les mots proches du vocabulaire du manuel
+// (une lettre de différence jusqu'à 6 lettres, deux au-delà). Résultats groupés par type de fiche.
+let vocabulaire = null;
+function lesMots(idx) {
+  if (!vocabulaire) {
+    const v = new Set();
+    for (const f of idx) for (const m of (normaliser(f.titre) + " " + f.t).split(/[^a-z0-9]+/)) if (m.length > 2) v.add(m);
+    vocabulaire = [...v];
+  }
+  return vocabulaire;
+}
+function distance(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let prec = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const cour = [i]; let mini = i;
+    for (let j = 1; j <= b.length; j++) {
+      cour[j] = Math.min(prec[j] + 1, cour[j - 1] + 1, prec[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) cour[j] = Math.min(cour[j], prec[j - 2] + 1);
+      mini = Math.min(mini, cour[j]);
+    }
+    if (mini > max) return max + 1;
+    prec = cour;
+  }
+  return prec[b.length];
+}
+function proches(mot, idx) {
+  const max = mot.length <= 6 ? 1 : 2;
+  return lesMots(idx).filter((v) => v[0] === mot[0] || mot.length > 6)
+    .map((v) => [v, distance(mot, v, max)]).filter(([, d]) => d <= max).sort((a, b) => a[1] - b[1]).slice(0, 12).map(([v]) => v);
+}
+
 async function vueRecherche(q) {
   titre("Recherche"); onglet("recherche");
   const idx = await index();
-  let filtreType = "", filtreSaison = "", filtreNiveau = "";
+  let filtreType = "", filtreSaison = "", filtreBadge = "";
   principal.innerHTML = `
     <form class="recherche-grande" id="form-r"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
       <input type="search" name="q" value="${esc(q)}" placeholder="Une recette, un produit, un ingrédient…" autocomplete="off"></form>
     <div class="filtres" data-f="type">${["", ...new Set(idx.map((f) => f.type))].map((t) => `<button class="chip-btn ${t === "" ? "actif" : ""}" data-v="${t}">${t ? TYPES[t] : "Tous types"}</button>`).join("")}</div>
     <div class="filtres" data-f="saison">${["", ...ORDRE_SAISONS].map((t) => `<button class="chip-btn ${t === "" ? "actif" : ""}" data-v="${t}">${t ? SAISONS[t] : "Toutes saisons"}</button>`).join("")}</div>
-    <div class="filtres" data-f="niveau">${["", "CAP", "BP", "Chef"].map((t) => `<button class="chip-btn ${t === "" ? "actif" : ""}" data-v="${t}">${t || "Tous niveaux"}</button>`).join("")}</div>
+    <div class="filtres" data-f="badge">${[["", "Tout"], ["examen", "Examen CAP"], ["chefrec", "Recette de chef"], ["classique", "Grand classique"], ["BP", "Niveau BP"], ["Chef", "Niveau chef"]].map(([v, l]) => `<button class="chip-btn ${v === "" ? "actif" : ""}" data-v="${v}">${l}</button>`).join("")}</div>
     <div id="resultats"></div>`;
   const champ = $("#form-r input");
   function chercher() {
     const mots = normaliser(champ.value).split(" ").filter(Boolean);
     const notesDe = (id) => normaliser(S.notes[id] || "");
     let res = idx.filter((f) => (!filtreType || f.type === filtreType)
-      && (!filtreSaison || (f.saisons || []).includes(filtreSaison)) && (!filtreNiveau || f.niveau === filtreNiveau));
+      && (!filtreSaison || (f.saisons || []).includes(filtreSaison)) && (!filtreBadge || (f.marques || []).includes(filtreBadge)));
+    const corriges = [];
     if (mots.length) {
+      // Pour chaque mot : lui-même s'il existe dans le manuel, sinon les mots proches.
+      const variantes = mots.map((m) => {
+        if (m.length < 4 || idx.some((f) => f.t.includes(m) || normaliser(f.titre).includes(m))) return [m];
+        const p = proches(m, idx);
+        if (p.length) corriges.push([m, p[0]]);
+        return p.length ? p : [m];
+      });
       res = res.map((f) => {
         const tt = normaliser(f.titre);
-        const tout = f.t + " " + notesDe(f.id);
-        if (!mots.every((m) => tout.includes(m))) return null;
-        return { f, score: mots.reduce((a, m) => a + (tt.includes(m) ? 10 : 0) + (tt.startsWith(m) ? 5 : 0), 0) };
+        const tout = tt + " " + f.t + " " + notesDe(f.id);
+        let score = 0;
+        for (const vs of variantes) {
+          const v = vs.find((x) => tout.includes(x));
+          if (!v) return null;
+          score += (tt.includes(v) ? 10 : 0) + (tt.startsWith(v) ? 5 : 0) + (vs[0] === v ? 1 : 0);
+        }
+        return { f, score };
       }).filter(Boolean).sort((a, b) => b.score - a.score).map((x) => x.f);
     }
+    // Groupes par type, le groupe le plus pertinent d'abord (ordre d'apparition dans les résultats)
+    const groupes = new Map();
+    for (const f of res) { if (!groupes.has(f.type)) groupes.set(f.type, []); groupes.get(f.type).push(f); }
     $("#resultats").innerHTML = res.length
-      ? `<p class="discret">${res.length} fiche${res.length > 1 ? "s" : ""}</p><div class="grille-fiches">${res.map(carteFiche).join("")}</div>`
+      ? `${corriges.length ? `<p class="corrige">Résultats pour ${corriges.map(([a, b]) => `« <b>${esc(b)}</b> » (au lieu de « ${esc(a)} »)`).join(", ")}</p>` : ""}
+        <p class="discret">${res.length} fiche${res.length > 1 ? "s" : ""}</p>
+        ${[...groupes].map(([t, l]) => `<section class="groupe-res"><h3 class="ch-groupe"><span>${TYPES[t] || t} · ${l.length}</span></h3><div class="grille-fiches">${l.map(carteFiche).join("")}</div></section>`).join("")}`
       : `<div class="vide"><p>Aucune fiche ne correspond.</p><p class="discret">Le manuel grandit au fil des chapitres.</p></div>`;
   }
-  champ.addEventListener("input", chercher);
-  $("#form-r").onsubmit = (e) => { e.preventDefault(); champ.blur(); };
+  champ.addEventListener("input", () => { clearTimeout(chercher.t); chercher.t = setTimeout(chercher, 120); });
+  $("#form-r").onsubmit = (e) => { e.preventDefault(); champ.blur(); chercher(); };
   $$(".filtres button").forEach((b) => b.onclick = () => {
     const g = b.parentNode.dataset.f;
-    if (g === "type") filtreType = b.dataset.v; else if (g === "saison") filtreSaison = b.dataset.v; else filtreNiveau = b.dataset.v;
+    if (g === "type") filtreType = b.dataset.v; else if (g === "saison") filtreSaison = b.dataset.v; else filtreBadge = b.dataset.v;
     $$("button", b.parentNode).forEach((x) => x.classList.toggle("actif", x === b)); chercher();
   });
   chercher();
