@@ -53,6 +53,9 @@ E.routes.outils = async function () {
     ["menus", "Menus", S.menus.length ? `${S.menus.length} menu${S.menus.length > 1 ? "s" : ""}` : "Composer un repas, un entraînement CAP", '<path d="M6 3.5h12v17H6z"/><path d="M9 8h6M9 11.5h6M9 15h4"/>'],
     ["convertisseur", "Convertisseur", "Volumes, poids, fours, moules", '<path d="M4 8h13l-3-3M20 16H7l3 3"/>'],
     ["avec", "Que cuisiner avec…", "Les recettes faisables avec ce que tu as", '<path d="M5 11h14l-1.5 8.5h-11z"/><path d="M9 11V7a3 3 0 016 0v4"/>'],
+    ["prix", "Coût et prix de vente", "Coefficient, TVA, marge, ratio matière", '<path d="M5 19V5M5 19h14"/><path d="M8 15l3-4 3 2 4-6"/>'],
+    ["coeur", "Température à cœur", "Les repères au thermomètre, en un coup d'œil", '<path d="M10 4v10.5a3.5 3.5 0 103 0V4a1.5 1.5 0 00-3 0z"/>'],
+    ["salaison", "Salaison", "Sel, sucre, sel nitrité, perte au séchage", '<path d="M7 9l1-4h8l1 4M6 9h12l-1 11H7z"/>'],
     ["index", "Index et dictionnaire", "Toutes les fiches et tous les mots, de A à Z", '<path d="M5 19l4-14 4 14M6.2 15h5.6M15 6h5l-5 8h5"/>'],
     ["saisons", "Calendrier des saisons", "Ce qui est bon, mois par mois", '<rect x="4" y="5" width="16" height="15" rx="1.5"/><path d="M4 9.5h16M8.5 3v4M15.5 3v4"/>'],
     ["minuteur", "Minuteur libre", S.minuteurs.length ? `${S.minuteurs.length} en cours` : "Sans recette, de 1 min à 48 h", '<circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/>'],
@@ -282,11 +285,15 @@ E.routes.convertisseur = async function () {
       <section class="bloc conv"><h3 class="bloc-titre">Gélatine</h3>
         <div class="conv-ligne">${num("g-f", 4, "Nombre de feuilles")}<span>feuilles de 2 g</span></div>
         <p class="conv-resultat" id="g-r"></p>
-        <p class="discret">Gélatine en poudre et en feuilles : à poids égal, prise comparable (vérifier la force indiquée sur le paquet). L'agar-agar ne remplace pas la gélatine gramme pour gramme : il gélifie beaucoup plus et doit bouillir ; suivre le dosage du fabricant.</p></section>
+        <p class="discret">Gélatine en poudre et en feuilles : à poids égal, prise comparable (vérifier la force indiquée sur le paquet). Les feuilles pèsent en général 2 à 2,5 g.</p></section>
+      <section class="bloc conv"><h3 class="bloc-titre">Gélatine → agar-agar</h3>
+        <div class="conv-ligne">${num("ag-g", 8, "Gélatine en grammes")}<span>g de gélatine</span></div>
+        <p class="conv-resultat" id="ag-r"></p>
+        <p class="discret">Point de départ seulement : environ 1 g d'agar pour 8 g de gélatine. L'agar doit bouillir, prend vers 32 à 45 °C et donne un gel plus ferme et cassant. Tester sur une assiette froide. Voir <a href="#/fiche/gelifiants">les gélifiants</a>.</p></section>
       <section class="bloc conv"><h3 class="bloc-titre">Levure de boulanger</h3>
         <div class="conv-ligne">${num("l-f", 20, "Levure fraîche en grammes")}<span>g de levure fraîche</span></div>
         <p class="conv-resultat" id="l-r"></p>
-        <p class="discret">Repère courant : levure sèche active ≈ moitié du poids de levure fraîche ; levure sèche instantanée ≈ un tiers.</p></section>
+        <p class="discret">Repère courant : levure sèche active ≈ moitié du poids de levure fraîche ; levure sèche instantanée ≈ un tiers. Le levain ne s'échange pas au gramme contre la levure : il change la recette (eau, farine, temps de pousse) ; suivre une recette au levain. Voir <a href="#/fiche/faire-son-levain">faire son levain</a>.</p></section>
       <section class="bloc conv"><h3 class="bloc-titre">Œufs</h3>
         <div class="conv-ligne">${num("o-n", 4, "Nombre d'œufs")}<span>œufs moyens</span></div>
         <p class="conv-resultat" id="o-r"></p>
@@ -335,6 +342,7 @@ E.routes.convertisseur = async function () {
       $("#m-r").innerHTML = `Multiplier toutes les quantités par <b>${nb(r, 2)}</b> <span class="discret">(${nb(surface("m1"), 0)} → ${nb(surface("m2"), 0)} cm²)</span>`;
     } else {
       const fe = g("g-f"); $("#g-r").innerHTML = `= <b>${nb(fe * 2, 0)} g</b> de gélatine`;
+      const ag = g("ag-g"); $("#ag-r").innerHTML = `≈ <b>${nb(ag / 8, 1)} g</b> d'agar-agar, à ajuster après un essai`;
       const lf = g("l-f"); $("#l-r").innerHTML = `Sèche active ≈ <b>${nb(lf / 2, 1)} g</b> · instantanée ≈ <b>${nb(lf / 3, 1)} g</b>`;
       const o = g("o-n"); $("#o-r").innerHTML = `≈ <b>${nb(o * 50, 0)} g</b> · blancs ${nb(o * 30, 0)} g · jaunes ${nb(o * 20, 0)} g`;
     }
@@ -360,6 +368,122 @@ E.routes.convertisseur = async function () {
   }
   $$("[data-conv]").forEach((b) => b.onclick = () => { ongletConv = b.dataset.conv; $$("[data-conv]").forEach((x) => x.setAttribute("aria-selected", x === b)); panneau(); });
   panneau();
+};
+
+// ───────────── Coût et prix de vente (décisions 75 et 2-68) ─────────────
+// Calculateur libre, ou à partir du coût par couvert de la fiche technique (#/prix?cout=…).
+// Taux de TVA vérifiés le 17/12/2026 (economie.gouv.fr, fiche du 11/12/2025) ; voir la fiche couts-prix-de-vente.
+const TVA = [["10", "Sur place, ou à emporter pour manger tout de suite (10 %)"], ["5.5", "À emporter, emballé pour être conservé (5,5 %)"], ["20", "Boissons alcoolisées (20 %)"]];
+E.routes.prix = async function (id, qs) {
+  E.titre("Coût et prix de vente"); E.onglet("outils");
+  const S = E.S;
+  const p = new URLSearchParams(qs || "");
+  const g = (id) => parseFloat(String($("#" + id).value).replace(",", ".")) || 0;
+  const nb = (x) => E.nombre(x, 2);
+  S.calcPrix = S.calcPrix || { coef: 3.5, tva: "10" };
+  E.principal.innerHTML = `
+    <header class="partie-tete"><span class="sur-titre">Outils</span><h2 class="grand-titre">Coût et prix de vente</h2></header>
+    ${p.get("titre") ? `<p class="discret">D'après la fiche technique : <b>${esc(p.get("titre"))}</b></p>` : ""}
+    <section class="bloc conv"><h3 class="bloc-titre">Du coût au prix</h3>
+      <div class="conv-ligne"><span>Coût matière d'une portion</span><input id="px-c" class="champ" type="number" inputmode="decimal" value="${esc(p.get("cout") || "3.5")}" step="0.01"><span>€ HT</span></div>
+      <div class="conv-ligne"><span>Coefficient (sur le HT)</span><input id="px-k" class="champ" type="number" inputmode="decimal" value="${S.calcPrix.coef}" step="0.1"></div>
+      <div class="conv-ligne"><select id="px-t" class="champ" aria-label="Taux de TVA">${TVA.map(([v, l]) => `<option value="${v}" ${v === S.calcPrix.tva ? "selected" : ""}>${l}</option>`).join("")}</select></div>
+      <ul class="conv-table" id="px-r"></ul></section>
+    <section class="bloc conv"><h3 class="bloc-titre">Du prix visé au coefficient</h3>
+      <div class="conv-ligne"><span>Prix de la carte</span><input id="px-v" class="champ" type="number" inputmode="decimal" value="14" step="0.5"><span>€ TTC</span></div>
+      <ul class="conv-table" id="px-r2"></ul></section>
+    <p class="discret">Le coefficient et le ratio visés dépendent de chaque établissement. Un coût matière autour de 25 à 35 % du prix de vente HT est un ordre de grandeur souvent cité. Les taux de TVA peuvent changer avec les lois de finances. Voir <a href="#/fiche/couts-prix-de-vente">coûts et prix de vente</a>.</p>`;
+  function calc() {
+    const c = g("px-c"), k = g("px-k"), t = parseFloat($("#px-t").value) / 100;
+    S.calcPrix = { coef: k, tva: $("#px-t").value }; E.sauver();
+    const ht = c * k, ttc = ht * (1 + t);
+    $("#px-r").innerHTML = `<li><span>Prix de vente HT</span><b>${nb(ht)} €</b></li><li><span>TVA</span><b>${nb(ht * t)} €</b></li>
+      <li><span>Prix de vente TTC</span><b>${nb(ttc)} €</b></li><li><span>Arrondi sur la carte (au 0,50 € supérieur)</span><b>${nb(Math.ceil(ttc * 2) / 2)} €</b></li>
+      <li><span>Marge brute</span><b>${nb(ht - c)} €</b></li><li><span>Ratio matière</span><b>${ht ? E.nombre(c / ht * 100, 1) : "—"} %</b></li>`;
+    const v = g("px-v"), vht = v / (1 + t);
+    $("#px-r2").innerHTML = `<li><span>Prix HT</span><b>${nb(vht)} €</b></li><li><span>Coefficient sur le HT</span><b>${c ? E.nombre(vht / c, 2) : "—"}</b></li>
+      <li><span>Coefficient sur le TTC</span><b>${c ? E.nombre(v / c, 2) : "—"}</b></li><li><span>Ratio matière</span><b>${vht ? E.nombre(c / vht * 100, 1) : "—"} %</b></li>`;
+  }
+  $$(".conv input, .conv select").forEach((x) => x.addEventListener("input", calc));
+  calc();
+};
+
+// ───────────── Température à cœur express (décision 2-72) ─────────────
+// Valeurs de la fiche temperatures-a-coeur (USDA, Santé Canada, repères de cuisiniers) : la fiche donne les sources.
+const COEUR = [
+  ["Bœuf, agneau · bleu", "45 à 50 °C", "goût"], ["Bœuf, agneau · saignant", "50 à 55 °C", "goût"], ["Bœuf, agneau · à point", "55 à 60 °C", "goût"], ["Bœuf, agneau · bien cuit", "65 °C et plus", "goût"],
+  ["Porc rosé (filet, carré)", "60 à 65 °C", "goût"], ["Porc bien cuit", "70 °C et plus", "goût"], ["Veau", "58 à 65 °C", "goût"],
+  ["Volaille · blanc", "68 à 70 °C", "goût"], ["Volaille entière · à la jointure de la cuisse", "72 à 75 °C", "goût"], ["Lapin", "66 à 68 °C", "goût"],
+  ["Saumon", "40 °C mi-cuit · 48 °C rosé · 52 °C à point", "goût"], ["Thon", "42 °C mi-cuit · 48 °C · 52 °C", "goût"],
+  ["Viandes hachées", "71 °C (USDA, Santé Canada)", "sécurité"], ["Volailles", "74 °C (USDA, Santé Canada)", "sécurité"],
+  ["Pièces entières de bœuf, veau, agneau, porc", "63 °C puis 3 min de repos (USDA)", "sécurité"], ["Plats à base d'œufs", "71 °C (USDA) · 74 °C (Santé Canada)", "sécurité"],
+  ["Restes réchauffés, plats mijotés", "74 °C (USDA, Santé Canada)", "sécurité"], ["Maintien au chaud", "+63 °C au moins", "sécurité"],
+];
+E.routes.coeur = async function () {
+  E.titre("Température à cœur"); E.onglet("outils");
+  E.principal.innerHTML = `
+    <header class="partie-tete"><span class="sur-titre">Outils</span><h2 class="grand-titre">Température à cœur</h2></header>
+    <form class="recherche-grande" onsubmit="return false"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="c-q" placeholder="Bœuf, volaille, saumon…" autocomplete="off"></form>
+    <div id="c-r"></div>
+    <p class="discret">Sonde au centre de la partie la plus épaisse, loin de l'os et du gras. Pendant le repos, la température monte encore de quelques degrés. Repères de goût : les sources varient. Détails et sources : <a href="#/fiche/temperatures-a-coeur">températures à cœur</a>.</p>`;
+  const montrer = () => {
+    const q = E.normaliser($("#c-q").value);
+    const l = COEUR.filter(([n]) => !q || E.normaliser(n).includes(q));
+    $("#c-r").innerHTML = ["goût", "sécurité"].map((k) => {
+      const x = l.filter((r) => r[2] === k);
+      return x.length ? `<section class="bloc"><h3 class="bloc-titre">${k === "goût" ? "Degré de cuisson (goût)" : "Sécurité sanitaire"}</h3><ul class="conv-table coeur">${x.map(([n, t]) => `<li><span>${n}</span><b>${t}</b></li>`).join("")}</ul></section>` : "";
+    }).join("") || `<p class="discret">Rien pour cette recherche.</p>`;
+  };
+  $("#c-q").addEventListener("input", montrer);
+  montrer();
+};
+
+// ───────────── Salaison (décisions 75 et 2-70) ─────────────
+// Doses en pourcentage du poids de viande, saisies par Lucas d'après sa recette ; contrôle du nitrite
+// (sel nitrité à 0,6 % de nitrite ; 120 mg/kg au plus, Code des usages ; 150 mg/kg, réglementation européenne).
+E.routes.salaison = async function () {
+  E.titre("Salaison"); E.onglet("outils");
+  const S = E.S;
+  S.calcSal = S.calcSal || { poids: 1000, sel: 2.5, nitrite: 0, sucre: 0, poivre: 0, perte: 30 };
+  const v = S.calcSal;
+  const ch = (id, val, step = "0.1") => `<input id="${id}" class="champ" type="number" inputmode="decimal" value="${val}" step="${step}">`;
+  E.principal.innerHTML = `
+    <header class="partie-tete"><span class="sur-titre">Outils</span><h2 class="grand-titre">Salaison</h2></header>
+    <section class="bloc conv"><h3 class="bloc-titre">Les doses</h3>
+      <div class="conv-ligne"><span>Poids de viande</span>${ch("sa-p", v.poids, "1")}<span>g</span></div>
+      <div class="conv-ligne"><span>Sel total</span>${ch("sa-s", v.sel)}<span>% du poids</span></div>
+      <div class="conv-ligne"><span>dont sel nitrité</span>${ch("sa-n", v.nitrite)}<span>% du poids</span></div>
+      <div class="conv-ligne"><span>Sucre</span>${ch("sa-u", v.sucre)}<span>%</span></div>
+      <div class="conv-ligne"><span>Poivre, épices</span>${ch("sa-e", v.poivre)}<span>%</span></div>
+      <ul class="conv-table" id="sa-r"></ul><p id="sa-alerte" class="alerte-sal" hidden></p></section>
+    <section class="bloc conv"><h3 class="bloc-titre">Le séchage</h3>
+      <div class="conv-ligne"><span>Perte de poids visée</span>${ch("sa-pp", v.perte, "1")}<span>%</span></div>
+      <p class="conv-resultat" id="sa-r2"></p>
+      <button class="btn btn-plein" id="sa-suivi">Suivre le séchage dans mon carnet</button></section>
+    <p class="discret">Les doses viennent de la recette suivie : l'outil calcule, il ne choisit pas. Le sel nitrité remplace une partie du sel, il ne s'ajoute pas. Repères du manuel : voir <a href="#/fiche/sel-nitrite">le sel nitrité</a>, <a href="#/fiche/saucisson-sec-etapes">le saucisson sec</a>, <a href="#/fiche/magret-seche">le magret séché</a>.</p>`;
+  const g = (id) => parseFloat(String($("#" + id).value).replace(",", ".")) || 0;
+  const gr = (x) => E.nombre(x, x < 10 ? 1 : 0) + " g";
+  function calc() {
+    Object.assign(v, { poids: g("sa-p"), sel: g("sa-s"), nitrite: Math.min(g("sa-n"), g("sa-s")), sucre: g("sa-u"), poivre: g("sa-e"), perte: g("sa-pp") });
+    E.sauver();
+    const P = v.poids;
+    const nit = P * v.nitrite / 100, selFin = P * (v.sel - v.nitrite) / 100;
+    const mgkg = v.nitrite * 10 * 0.006 * 1000; // g de sel nitrité par kg × 0,6 % → mg de nitrite par kg
+    $("#sa-r").innerHTML = `<li><span>Sel (non nitrité)</span><b>${gr(selFin)}</b></li>${v.nitrite ? `<li><span>Sel nitrité</span><b>${gr(nit)}</b></li><li><span>Nitrite apporté</span><b>${E.nombre(mgkg, 0)} mg/kg</b></li>` : ""}
+      ${v.sucre ? `<li><span>Sucre</span><b>${gr(P * v.sucre / 100)}</b></li>` : ""}${v.poivre ? `<li><span>Poivre, épices</span><b>${gr(P * v.poivre / 100)}</b></li>` : ""}`;
+    const al = $("#sa-alerte");
+    al.hidden = mgkg <= 120;
+    al.textContent = mgkg > 150 ? "Au-dessus du plafond européen (150 mg/kg) : réduire le sel nitrité." : "Au-dessus de la limite française du Code des usages (120 mg/kg, soit 20 g de sel nitrité par kilo).";
+    $("#sa-r2").innerHTML = `Poids à atteindre : <b>${gr(P * (1 - v.perte / 100))}</b> <span class="discret">(${gr(P * v.perte / 100)} d'eau à perdre)</span>`;
+  }
+  $$(".conv input").forEach((x) => x.addEventListener("input", calc));
+  $("#sa-suivi").onclick = async () => {
+    const id = await E.nouvelleEntreeCarnet({ titre: "Salaison · " + new Date().toLocaleDateString("fr-FR"), type: "essai", statut: "encours",
+      objectif: `Séchage jusqu'à ${v.perte} % de perte (${gr(v.poids * (1 - v.perte / 100))})`, objectifPerte: String(v.perte),
+      journal: [{ date: new Date().toISOString().slice(0, 10), poids: String(v.poids), temp: "", hr: "", obs: "Pesée de départ" }] });
+    if (id) location.hash = "#/carnet-entree/" + id;
+  };
+  calc();
 };
 
 // ───────────── Index et dictionnaire (fusionnés, décision 74) ─────────────

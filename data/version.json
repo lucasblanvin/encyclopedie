@@ -1,6 +1,16 @@
 {
- "version": "b20d0aae77",
+ "version": "78bf3b12e2",
  "nouveautes": [
+  {
+   "date": "2026-12-17",
+   "titre": "Trois nouveaux outils de calcul",
+   "details": [
+    "Coût et prix de vente : coefficient, TVA (10 %, 5,5 %, 20 %), prix HT et TTC, marge, ratio ; ou du prix visé au coefficient. Accessible aussi depuis la fiche technique d'une recette",
+    "Température à cœur : les repères de goût et de sécurité, avec une recherche rapide",
+    "Salaison : sel, sel nitrité (contrôle des 120 mg/kg), sucre, épices, poids à atteindre au séchage, et suivi des pesées dans le carnet",
+    "Convertisseur : gélatine vers agar-agar, et un mot sur le levain"
+   ]
+  },
   {
    "date": "2026-12-17",
    "titre": "Outils : Que cuisiner avec…, listes de favoris",

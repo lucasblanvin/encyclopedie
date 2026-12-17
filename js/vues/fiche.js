@@ -353,7 +353,8 @@ function ficheTechnique(f, facteur) {
     <tbody>${lignes}</tbody>
     <tfoot><tr><td colspan="4">Coût total</td><td class="num">${total ? nombre(total, 2) + " €" : "—"}</td></tr>
     ${nb && total ? `<tr><td colspan="4">Coût par couvert</td><td class="num">${nombre(total / nb, 2)} €</td></tr>` : ""}</tfoot>
-    </table></div><p class="discret">Saisis un prix unitaire (au kg, au litre ou à la pièce) : il est mémorisé pour toutes les fiches.</p>`;
+    </table></div><p class="discret">Saisis un prix unitaire (au kg, au litre ou à la pièce) : il est mémorisé pour toutes les fiches.</p>
+    ${nb && total ? `<p><a class="btn" href="#/prix?cout=${(total / nb).toFixed(2)}&titre=${encodeURIComponent(f.titre)}">Calculer le prix de vente</a></p>` : ""}`;
 }
 
 

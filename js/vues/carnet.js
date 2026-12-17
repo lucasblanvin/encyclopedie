@@ -36,6 +36,11 @@ const lire = (id) => op("readonly", (s) => s.get(id));
 const ecrire = (e) => op("readwrite", (s) => s.put(e));
 const effacer = (id) => op("readwrite", (s) => s.delete(id));
 
+// Créer une entrée depuis un autre module (outil Salaison, « Faire ma version »…) ; renvoie son id.
+E.nouvelleEntreeCarnet = async (champs) => {
+  try { const e = normaliserEntree(Object.assign({ id: "c" + Date.now() }, champs)); await ecrire(e); return e.id; }
+  catch (x) { toast("Le carnet n'est pas disponible dans ce navigateur"); return null; }
+};
 E.exporterCarnet = () => tout().catch(() => []);
 E.importerCarnet = async (liste) => { for (const e of liste || []) await ecrire(e); };
 

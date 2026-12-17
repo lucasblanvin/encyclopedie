@@ -850,3 +850,6 @@ html .chapitres.compacte .carte-fiche .badge { position: static; order: 3; }
 .cu-planning li.en-cours { color: var(--accent); }
 .cu-planning small { color: var(--ink2); }
 @media (min-width: 720px) { .cuisine .cu-btn-planning { display: none; } }
+.alerte-sal { margin: 8px 0 0; padding: 10px 12px; border-radius: var(--rayon); background: color-mix(in srgb, #c0392b 14%, transparent); color: color-mix(in srgb, #c0392b 80%, var(--ink)); font-weight: 600; }
+.conv-table.coeur li span { flex: 1; }
+.conv-table.coeur li b { text-align: right; }
