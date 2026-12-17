@@ -322,7 +322,7 @@ function progression(liste) {
   const max = Math.max(...tri.map((t) => t.debut + t.duree));
   const span = Math.max(1, max - min);
   const heure = (m) => { const v = zero + m; const j = Math.floor(v / 1440); const r = ((v % 1440) + 1440) % 1440;
-    return `${Math.floor(r / 60)} h ${String(r % 60).padStart(2, "0")}` + (j < 0 ? " (la veille)" : j > 0 ? " (le lendemain)" : ""); };
+    return `${Math.floor(r / 60)} h ${String(r % 60).padStart(2, "0")}` + (j === -1 ? " (la veille)" : j < -1 ? ` (J${j})` : j > 0 ? " (le lendemain)" : ""); };
   return `<section class="prog">
     <label class="prog-debut">Début du travail <input type="time" value="${esc(debut)}"></label>
     <ol class="prog-liste">${tri.map((t) => `<li style="--g:${((t.debut - min) / span * 100).toFixed(2)}%;--l:${Math.max(1.5, t.duree / span * 100).toFixed(2)}%">

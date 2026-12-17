@@ -126,6 +126,29 @@ E.ajouterMenu = function (f) {
   };
 };
 
+// Rétroplanning (décision 2-69) : de l'heure de service à l'heure de début de chaque tâche.
+// Chaque recette finit à l'heure de service ; ses tâches suivent sa progression, ou un bloc unique (temps total).
+function retroplanning(fiches, service) {
+  const [hh, mm] = service.split(":").map(Number);
+  const fin = hh * 60 + mm;
+  const lignes = [];
+  for (const f of fiches) {
+    const r = f.recette;
+    const prog = r.progression && r.progression.length ? r.progression : null;
+    if (prog) {
+      const fr = Math.max(...prog.map((t) => t.debut + t.duree));
+      for (const t of prog) lignes.push({ id: f.id, recette: f.titre, tache: t.tache, min: fin - fr + t.debut, d: t.duree });
+    } else {
+      const d = r.temps_total || r.temps_actif || 60;
+      lignes.push({ id: f.id, recette: f.titre, tache: "Toute la recette", min: fin - d, d, approx: true });
+    }
+  }
+  const h = (v) => { const j = Math.floor(v / 1440); const x = ((v % 1440) + 1440) % 1440; return `${Math.floor(x / 60)} h ${String(x % 60).padStart(2, "0")}${j === -1 ? " (veille)" : j < -1 ? ` (J${j})` : ""}`; };
+  const du = (m) => (m >= 2880 ? `${Math.round(m / 1440)} j` : m >= 60 ? `${Math.floor(m / 60)} h${m % 60 ? " " + String(m % 60).padStart(2, "0") : ""}` : `${m} min`);
+  return lignes.sort((a, b) => a.min - b.min).map((x) => ({ ...x, heure: h(x.min), duree: du(x.d) }));
+}
+E.retroplanning = retroplanning;
+
 E.routes.menus = async function () {
   E.titre("Menus"); E.onglet("outils");
   const S = E.S;
@@ -155,10 +178,33 @@ E.routes.menus = async function () {
       ${m.fiches.length ? `<ol class="menu-plats">${m.fiches.map((id, j) => `<li><a href="#/fiche/${id}">${esc(parId[id] ? parId[id].titre : id)}</a>
         <button class="btn-texte" data-retirer="${i}:${j}" aria-label="Retirer">retirer</button></li>`).join("")}</ol>` : `<p class="discret">Aucun plat.</p>`}
       <p class="discret">Coût matière : ${couts[m.nom].total ? E.nombre(couts[m.nom].total, 2) + " €" + (couts[m.nom].complet ? "" : " (prix incomplets)") : "saisis des prix dans les fiches techniques"}</p>
-      <div class="actions"><button class="btn" data-courses="${i}">Tout mettre en liste de courses</button></div></section>`).join("")
+      ${m.fiches.length ? `<details class="retro" data-retro="${i}"><summary>Rétroplanning et cuisson du menu</summary>
+        <label class="prog-debut">Heure de service <input type="time" data-service="${i}" value="${esc(m.service || "12:00")}"></label>
+        <div class="retro-liste" id="retro-${i}"></div></details>` : ""}
+      <div class="actions"><button class="btn" data-courses="${i}">Tout mettre en liste de courses</button>
+        ${m.fiches.length ? `<button class="btn btn-plein" data-cuisiner="${i}">Cuisiner ce menu</button>` : ""}</div></section>`).join("")
       : `<div class="vide"><p>Aucun menu.</p><p class="discret">Sur une recette, touche « Ajouter à un menu » : repas maison, entraînement à l'épreuve du CAP ou menu dégustation.</p></div>`}`;
   $$("[data-suppr]").forEach((b) => b.onclick = () => { S.menus.splice(+b.dataset.suppr, 1); E.sauver(); E.routes.menus(); });
   $$("[data-retirer]").forEach((b) => b.onclick = () => { const [i, j] = b.dataset.retirer.split(":").map(Number); S.menus[i].fiches.splice(j, 1); E.sauver(); E.routes.menus(); });
+  const dessinerRetro = async (i) => {
+    const m = S.menus[i];
+    const fs = (await Promise.all(m.fiches.map((id) => E.fiche(id).catch(() => null)))).filter((f) => f && f.recette);
+    const t = retroplanning(fs, m.service || "12:00");
+    $("#retro-" + i).innerHTML = t.length ? `<ol class="prog-liste">${t.map((x) => `<li><span class="prog-h">${x.heure}</span><span class="prog-d">${x.duree}</span>
+      <span class="prog-t"><b>${esc(x.recette)}</b> · ${mdEnLigne(x.tache)}</span></li>`).join("")}</ol>
+      ${t.some((x) => x.approx) ? `<p class="discret">Les recettes sans progression sont placées d'un seul bloc, d'après leur temps total.</p>` : ""}` : `<p class="discret">Aucune recette dans ce menu.</p>`;
+  };
+  $$("[data-retro]").forEach((d) => d.addEventListener("toggle", () => { if (d.open) dessinerRetro(+d.dataset.retro); }));
+  $$("[data-service]").forEach((c) => c.onchange = () => { S.menus[+c.dataset.service].service = c.value || "12:00"; E.sauver(); dessinerRetro(+c.dataset.service); });
+  $$("[data-cuisiner]").forEach((b) => b.onclick = async () => {
+    const m = S.menus[+b.dataset.cuisiner];
+    const fs = (await Promise.all(m.fiches.map((id) => E.fiche(id).catch(() => null)))).filter((f) => f && f.recette);
+    if (!fs.length) { toast("Ce menu n'a pas encore de recette"); return; }
+    // Les recettes dans l'ordre où il faut les commencer
+    const debut = Object.fromEntries(retroplanning(fs, m.service || "12:00").reverse().map((x) => [x.id, x.min]));
+    fs.sort((a, b) => (debut[a.id] ?? 0) - (debut[b.id] ?? 0));
+    E.modeCuisine(fs, { planning: retroplanning(fs, m.service || "12:00") });
+  });
   $$("[data-courses]").forEach((b) => b.onclick = async () => {
     for (const id of S.menus[+b.dataset.courses].fiches) { const f = await E.fiche(id); if (f.recette) E.ajouterCourses(f, 1); }
   });

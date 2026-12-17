@@ -1,5 +1,5 @@
 {
- "version": "8a030ec387",
+ "version": "b20d0aae77",
  "nouveautes": [
   {
    "date": "2026-12-17",
@@ -8,7 +8,8 @@
     "Nouvel outil « Que cuisiner avec… » : tape les produits que tu as, les recettes s'affichent avec ce qu'il manque",
     "Favoris rangés dans des listes nommées (« À réviser », « À tester »…), depuis le marque-page ou le menu d'une fiche",
     "L'index et le dictionnaire sont réunis (Outils, Index et dictionnaire : les fiches ou les mots)",
-    "Le calendrier des saisons détaillé s'affiche dans l'outil Saisons"
+    "Le calendrier des saisons détaillé s'affiche dans l'outil Saisons",
+    "Menus : rétroplanning (heure de service, puis l'heure de début de chaque tâche) et bouton « Cuisiner ce menu » (toutes les recettes en mode cuisine, avec le planning)"
    ]
   },
   {

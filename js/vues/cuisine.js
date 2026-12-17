@@ -7,6 +7,7 @@ import { $, $$, esc, fiche, index, principal, toast } from "../noyau/base.js";
 import { durees, nomAjuste, quantite } from "../noyau/quantites.js";
 import { dessinerMinuteurs, ecranAllume, lancerMinuteur } from "../noyau/minuteurs.js";
 import { facteurs, rendreFiche } from "./fiche.js";
+import { ENC } from "../noyau/enc.js";
 
 let o = null;          // l'écran du mode cuisine
 let session = [];      // les recettes en cours : { f, pos, etapes, parId, items, facteur, cases }
@@ -25,9 +26,14 @@ function preparer(f) {
   return { f, pos, etapes, parId, items, facteur: facteurs[f.id] || 1, cases };
 }
 
-function modeCuisine(f) {
-  if (o) { ajouter(f); return; }
-  session = [preparer(f)];
+let planning = null;   // rétroplanning d'un menu cuisiné en une fois (outils.js)
+
+// f : une fiche, ou une liste de fiches (un menu) ; opts.planning : l'ordre commun des tâches du menu.
+function modeCuisine(f, opts = {}) {
+  const liste = Array.isArray(f) ? f : [f];
+  if (o) { liste.forEach(ajouter); return; }
+  session = liste.map(preparer);
+  planning = opts.planning || null;
   actif = 0;
   o = document.createElement("div");
   o.className = "cuisine";
@@ -69,6 +75,7 @@ function dessiner() {
       <span class="cu-titre">${esc(f.titre)} · écran allumé</span>
       <button class="rond cu-btn-ingr" data-c="ingredients" aria-label="Ingrédients"><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg></button>
     </header>
+    ${planning ? `<button class="chip-btn cu-btn-planning" data-c="planning">Planning du menu</button>` : ""}
     <nav class="cu-recettes" aria-label="Recettes en cours">${session.map((x, i) => `<button class="chip-btn ${i === actif ? "actif" : ""}" data-c="recette" data-i="${i}">${esc(x.f.titre)}<small> · ${x.pos + 1}/${x.etapes.length}</small></button>`).join("")}
       <button class="chip-btn cu-plus" data-c="ajouter" aria-label="Ajouter une recette">+ Recette</button></nav>
     <div class="cu-principal">
@@ -106,8 +113,13 @@ function panneauDroit() {
   const mins = S.minuteurs;
   return `<h3>Ingrédients</h3>
     ${R.f.recette.ingredients.map((g) => `<h4>${esc(g.groupe)}</h4><ul class="cu-liste">${g.items.map((it) => `<li><b>${quantite(it, R.facteur)}</b> ${esc(nomAjuste(it, R.facteur))}</li>`).join("")}</ul>`).join("")}
+    ${planning ? `<h3>Planning du menu</h3>${planningHTML()}` : ""}
     <h3>Minuteurs</h3>
     ${mins.length ? `<ul class="cu-liste cu-mins">${mins.map((m) => `<li data-fin="${m.fin}"><b class="cu-m-t">—</b> ${esc(m.label)}</li>`).join("")}</ul>` : `<p class="discret">Aucun minuteur en cours.</p>`}`;
+}
+
+function planningHTML() {
+  return `<ol class="cu-liste cu-planning">${planning.map((x) => `<li class="${session[actif] && session[actif].f.id === x.id ? "en-cours" : ""}"><b>${x.heure}</b> ${esc(x.recette)} · ${mdEnLigne(x.tache)} <small>(${x.duree})</small></li>`).join("")}</ol>`;
 }
 
 function format(reste) {
@@ -126,7 +138,7 @@ function majMinuteurs() {
 }
 
 function fermer() {
-  clearInterval(tic); o.remove(); o = null; document.body.classList.remove("en-cuisine"); ecranAllume(false);
+  clearInterval(tic); o.remove(); o = null; planning = null; document.body.classList.remove("en-cuisine"); ecranAllume(false);
   const f = session[0] && session[0].f;
   session = [];
   if (f && $(`.recette[data-id="${f.id}"]`)) rendreFiche(f, principal, {});
@@ -163,6 +175,13 @@ function clic(ev) {
   else if (c === "lancer") { lancerMinuteur(`${R.f.titre} · étape ${R.pos + 1} · ${b.dataset.label}`, +b.dataset.sec); dessiner(); }
   else if (c === "stop") { S.minuteurs = S.minuteurs.filter((x) => String(x.id) !== b.dataset.id); sauver(); dessinerMinuteurs(); dessiner(); }
   else if (c === "note") noterEtape(R);
+  else if (c === "planning") {
+    const d = $("#dialogue");
+    d.className = "feuille";
+    d.innerHTML = `<div class="feuille-poignee"></div><p class="feuille-titre">Planning du menu</p>${planningHTML()}<button class="feuille-fermer" onclick="this.closest('dialog').close()">Fermer</button>`;
+    d.showModal();
+    d.addEventListener("close", () => (d.className = ""), { once: true });
+  }
   else if (c === "ingredients") {
     const d = $("#dialogue");
     d.className = "feuille";
@@ -213,5 +232,7 @@ async function choisirRecette() {
   };
   d.addEventListener("close", () => { d.className = ""; d.onclick = null; }, { once: true });
 }
+
+ENC.modeCuisine = modeCuisine;
 
 export { modeCuisine };
