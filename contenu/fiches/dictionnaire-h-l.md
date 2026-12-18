@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 65 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -61,6 +61,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Laboratoire** : Atelier de production d'une pâtisserie. → [Gaston Lenôtre](fiche:gaston-lenotre)
 - **Labourd** (en : *Labourd*) : Province historique du Pays basque français, où se trouve Espelette. → [Le piment d'Espelette](fiche:piment-espelette)
 - **Lacaune** : Race de brebis laitière du Sud-Ouest, la seule autorisée aussi pour le Roquefort. → [Le pérail (IGP)](fiche:perail)
+- **Laîche** (en : *sedge*) : Plante des marais dont on fait les lanières. → [Le livarot (AOP)](fiche:livarot)
 - **Lait de coco** (en : *coconut milk*) : Extrait de la chair râpée de la noix de coco. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Lait thermisé** (en : *thermised milk*) : Chauffé entre 40 et 72 °C, moins que la pasteurisation. → [Le saint-marcellin (IGP)](fiche:saint-marcellin)
 - **Laitance** (en : *milky oyster, spawning*) : Produits de reproduction, en été. → [Les huîtres](fiche:les-huitres), [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
@@ -68,6 +69,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Laminer** : Étaler la pâte au laminoir. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
 - **Lardoire** : Grosse aiguille creuse pour larder. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
 - **Lavette** : Chiffon de nettoyage. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
+- **Le Colonel** : Surnom du livarot, pour ses cinq galons. → [Le livarot (AOP)](fiche:livarot)
 - **Lectine** (en : *lectin*) : Protéine toxique des haricots crus. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Lectines** (en : *lectins*) : Protéines végétales ; certaines, dans les haricots crus, sont toxiques et détruites par la cuisson. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Légume de garde** (en : *storage vegetable*) : Légume récolté à maturité et conservé plusieurs mois. → [Les légumes racines et tubercules](fiche:legumes-racines)

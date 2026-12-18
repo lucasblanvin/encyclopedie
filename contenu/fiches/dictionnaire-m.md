@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -28,6 +28,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mange-tout** (en : *mangetout, snow pea*) : Pois ou haricot dont on mange la gousse entière. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Maniguette** : Graine de paradis, *Aframomum melegueta*. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Mantecare** (en : *to toss, to finish in the sauce*) : Lier un risotto au beurre et au parmesan, hors du feu. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz), [L'Italie](fiche:italie), [Les pâtes sèches](fiche:pates-seches-produit)
+- **Marc de Bourgogne** (en : *marc de Bourgogne, grape pomace brandy*) : Eau-de-vie de marc de raisin, AOC. → [L'époisses (AOP)](fiche:epoisses)
 - **Marche en avant** (en : *forward flow principle*) : Principe d'organisation : les produits avancent du sale vers le propre, sans retour en arrière ni croisement. → [Les familles de légumes](fiche:legumes-familles), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant)
 - **Mareyeur** (en : *fish wholesaler*) : Grossiste qui achète la pêche à la criée et la revend. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Marge brute** : Ce qui reste du prix de vente HT après le coût matière. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)

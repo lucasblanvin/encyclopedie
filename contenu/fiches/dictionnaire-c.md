@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 110 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -34,6 +34,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cèpe**, **bolet** (en : *porcini, cep, bolete*) : Champignons à tubes sous le chapeau. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Céphalopode** : « tête-pied », mollusque dont les bras partent de la tête. → [Préparer les céphalopodes (seiche, calamar, poulpe)](fiche:preparer-cephalopodes)
 - **Céphalothorax** (en : *cephalothorax*) : Tête et thorax soudés. → [Les crustacés (le produit)](fiche:les-crustaces)
+- **Cerclage** : Pose des lanières autour du fromage. → [Le livarot (AOP)](fiche:livarot)
 - **Cerneau** (en : *walnut kernel*) : Moitié d'amande de noix. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Chablonner** : Étaler une fine couche de chocolat fondu sur un biscuit ou une pâte pour l'imperméabiliser ou faciliter le démoulage.
 - **Chai** : Thé au lait et aux épices. → [L'Inde](fiche:inde)

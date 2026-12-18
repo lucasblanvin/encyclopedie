@@ -1,64 +1,82 @@
 ---
 id: epoisses
-type: produit
-titre: L'époisses (AOP)
+type: fromage
+charte: 2
+titre: "L'époisses (AOP)"
 niveau: CAP
-resume: "Le grand fromage de Bourgogne : pâte molle à caillé lactique, croûte lavée au marc de Bourgogne, ivoire orangé à rouge brique sans aucun colorant. Fabrication, choisir, servir, conserver, cuisiner."
-saisons: [automne, hiver]
+difficulte: 2
+badges: []
+resume: "Pâte molle à croûte lavée au marc de Bourgogne, au lait entier de vache, de l'Auxois. Caillé lactique lent, lavages à l'eau puis au marc, affinage de 4 semaines minimum, croûte ivoire orangé à rouge brique sans colorant. Puissant au nez, onctueux en bouche. AOC 1991."
+saisons: [toute-annee]
 allergenes: [lait]
-tags: [fromage, epoisses, aop, bourgogne, cote-d-or, pate-molle, croute-lavee, marc]
+tags: [fromage, époisses, AOP, Bourgogne, Auxois, pâte molle, croûte lavée, marc de Bourgogne, caillé lactique]
 ---
-## Carte d'identité
+L'**époisses** est la croûte lavée de **Bourgogne** : un fromage au lait entier de vache, lavé à l'eau puis au **marc de Bourgogne** pendant son affinage. Son nez est puissant, sa pâte onctueuse et fondante ; bien fait, il se mange à la cuillère.
+
+## Identité
 
 | | |
 | --- | --- |
 | **Famille** | Pâte molle à croûte lavée |
 | **Lait** | Vache, entier |
-| **Zone** | L'Auxois, à l'ouest de la Côte-d'Or, et ses environs |
-| **Format** | Rond d'environ 10 cm (petit) ou 18 cm (grand) |
-| **Lavage** | À l'eau, puis à l'eau de plus en plus enrichie en **marc de Bourgogne** |
-| **Signe** | AOC 1991 (« Époisses de Bourgogne », devenu « Époisses » en 1995), AOP |
+| **Aire** | Auxois, Châtillonnais et plateau de Langres (Côte-d'Or, Yonne, Haute-Marne) |
+| **Format** | Cylindre à faces planes, en deux formats (environ 10 et 18 cm, repère du manuel) |
+| **Caillé** | Lactique, lent |
+| **Affinage** | 4 semaines minimum, avec lavages à l'eau puis au marc de Bourgogne |
+| **Signe** | AOC en 1991 (« Époisses de Bourgogne », devenu « Époisses »), AOP |
 
-## Une fabrication délicate
+## Histoire {.histoire}
 
-1. **Coagulation lente et lactique** : le lait caille surtout sous l'action des ferments lactiques, en 16 à 24 heures.
-2. **Moulage** du caillé sans le briser, égouttage spontané ; démoulage après au moins 48 heures.
+- **Le fromage** est né dans la région du village d'Époisses ; une tradition l'attribue aux moines cisterciens installés au XVIe siècle (repère du manuel).
+- **Il a failli disparaître** au milieu du XXe siècle ; la famille **Berthaut**, à Époisses, l'a relancé à partir des années 1950 (repère du manuel d'après le témoignage de Jean Berthaut).
+- **L'appellation** est obtenue en **1991**.
+
+## Fabrication et affinage
+
+1. **Coagulation lente et lactique** (16 à 24 heures selon un producteur).
+2. **Moulage** sans briser le caillé, égouttage spontané ; démoulage après au moins 48 heures.
 3. **Salage au sel sec**.
-4. **Affinage avec lavages** une à trois fois par semaine : d'abord à l'eau (salée ou non), puis à l'eau additionnée de marc de Bourgogne, de plus en plus concentrée.
+4. **Affinage** d'au moins **4 semaines**, avec lavages une à trois fois par semaine : à l'eau (salée ou non), puis à l'eau additionnée de **marc de Bourgogne**, de plus en plus concentrée.
 
-La couleur de la croûte vient **uniquement** des bactéries de surface (les « ferments du rouge ») : le **colorant est interdit**. Le fromage a failli disparaître au milieu du XXe siècle avant d'être relancé par la famille Berthaut, à Époisses.
+La couleur de la croûte vient **uniquement** des bactéries de surface : le **colorant est interdit**.
 
-**Durée d'affinage : une incohérence entre les sources.** Une fromagerie productrice indique 4 semaines minimum (jusqu'à 8), Wikipédia en indique au moins six. À vérifier dans le cahier des charges en vigueur ; retenir « au moins 4 semaines ».
+## Saison idéale
 
-## Reconnaître un bon époisses
+Toute l'année (repère du manuel).
+
+## Dégustation
 
 - **Croûte** lisse ou légèrement ridée, brillante, ivoire orangé à rouge brique.
-- **Pâte** beige, souple, onctueuse, parfois encore un peu crayeuse à cœur ; bien fait, il devient presque coulant.
-- **Goût** franc et puissant, aux notes de sous-bois et de fruits secs, plus doux que son odeur.
+- **Pâte** beige, souple, onctueuse, parfois encore un peu crayeuse à cœur ; bien faite, presque coulante.
+- **Goût** franc et puissant, notes de sous-bois et de fruits secs, plus doux que son odeur.
 
-## Servir
+## Achat, conservation, service
 
-On le sert dans sa boîte, à température : bien fait, il se mange à la cuillère.
-
-## En cuisine
-
-Fondu au four dans sa boîte (avec un trait de marc ou de vin blanc), en gougères, en sauce pour une volaille, en tarte ou en croûte.
+- **Conserver** dans sa boîte, elle-même en boîte hermétique (odeur forte), au frais ; sortir 1 heure avant.
+- **Servir** dans sa boîte ; à point, à la cuillère.
+- **Lait cru** : déconseillé aux publics fragiles.
 
 ## Accords
 
-Le **marc de Bourgogne** lui-même, un vin blanc de Bourgogne (meursault, chablis) ou un rouge léger (pinot noir).
+Le **marc de Bourgogne**, un blanc de Bourgogne (meursault, chablis) ou un rouge léger (pinot noir) (repère du manuel).
 
-## Conserver {.hygiene}
+## En cuisine
 
-Dans sa boîte, en boîte hermétique (odeur forte), dans le bas du réfrigérateur ; le sortir 1 h avant de servir. S'il est au lait cru : déconseillé aux femmes enceintes, aux jeunes enfants et aux personnes fragiles.
+Fondu au four dans sa boîte (avec un trait de marc ou de vin blanc), en gougères, en sauce pour une volaille, en tarte.
 
-## Les autres croûtes lavées de Bourgogne et de Champagne
+## Vocabulaire
 
-Le **langres** (avec sa « fontaine », une cuvette sur le dessus), le **soumaintrain** ; et le **chaource** (pâte molle à croûte fleurie).
+- **Marc de Bourgogne** (en : *marc de Bourgogne, grape pomace brandy*) : eau-de-vie de marc de raisin, AOC.
+- **Caillé lactique** (en : *lactic curd*).
+- **Croûte lavée** (en : *washed rind*).
 
-## À savoir pour l'examen {.examen}
+## Recettes du manuel
 
-Savoir ce qu'est un caillé lactique et une croûte lavée, et citer l'époisses comme exemple de croûte lavée à l'eau-de-vie.
+- Les recettes à l'époisses seront rattachées au fil de la reprise de la cuisine de Bourgogne.
+
+## Voir aussi {.voir}
+
+- [Le langres](fiche:langres) · [Le soumaintrain](fiche:soumaintrain) · [Le munster](fiche:munster) · [Le chaource](fiche:chaource)
 
 ## À retenir {.retenir}
 
@@ -66,17 +84,15 @@ Savoir ce qu'est un caillé lactique et une croûte lavée, et citer l'époisses
 | --- | --- |
 | Famille | Pâte molle à croûte lavée |
 | Lait | Vache, entier |
-| Caillé | Lactique, 16 à 24 h |
-| Lavage | Eau puis marc de Bourgogne, 1 à 3 fois par semaine |
+| Caillé | Lactique, lent |
+| Lavage | Eau puis marc de Bourgogne |
+| Affinage | 4 semaines minimum |
 | Couleur | Bactéries de surface ; colorant interdit |
-| Signe | AOC 1991 |
+| AOC | 1991 |
 
 ## Sources {.sources}
 
-- INAO, fiche produit « Époisses » : lait de vache entier, pâte molle, croûte lavée au marc de Bourgogne, zone historique de l'Auxois.
-- Cahier des charges de l'AOP « Époisses » (registre européen des indications géographiques) : croûte ivoire orangé à rouge brique due exclusivement aux bactéries de surface, colorant interdit.
-- Fromagerie Lincet, « Époisses AOP » : coagulation lactique de 16 à 24 heures, démoulage après au moins 48 heures, salage au sel sec, lavages 1 à 3 fois par semaine au marc.
-- Fromagerie Hamel, fiche « Époisses AOP Berthaut » : affinage de 4 à 8 semaines, AOC « Époisses de Bourgogne » en 1991 devenue « Époisses » en 1995.
-- Wikipédia, « Époisses » : formats d'environ 10 et 18 cm, affinage d'au moins six semaines.
-- Lait'Change (podcast), « La renaissance de l'Époisses AOP avec Jean Berthaut » : la relance du fromage.
-- INAO, fiches produits « Langres » et « Soumaintrain ».
+- INAO, fiche produit « Époisses » : lait de vache entier, pâte molle, croûte lavée au marc de Bourgogne, couleur sans colorant, deux formats, aire de l'Auxois, du Châtillonnais et du plateau de Langres, appellation en 1991.
+- Cahier des charges de l'AOP « Époisses » (document eAmbrosia) : emprésurage, affinage d'au moins 4 semaines avec lavages à l'eau salée ou non puis au marc.
+- Fromagerie Lincet, documentation « Époisses AOP » : coagulation lactique de 16 à 24 heures, démoulage après 48 heures, salage au sel sec, lavages, affinage de 4 à 8 semaines.
+- Lait'Change (podcast), « La renaissance de l'Époisses AOP avec Jean Berthaut ».

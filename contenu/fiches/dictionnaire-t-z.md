@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 81 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -81,6 +81,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Usage unique** : Utilisé une seule fois puis jeté. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 ## V
 
+- **Vacherin** : Nom de plusieurs fromages de vache de l'arc jurassien. → [Le mont d'or ou vacherin du Haut-Doubs (AOP)](fiche:mont-d-or)
 - **Vanille Bourbon** : Vanille *planifolia* de l'océan Indien (de l'ancien nom de La Réunion). → [La vanille](fiche:vanille)
 - **Vanilline** : La principale molécule aromatique de la vanille, aussi fabriquée industriellement. → [La vanille](fiche:vanille)
 - **Vanner** : Remuer une sauce qui refroidit. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Velouté et sauces blanches dérivées](fiche:sauce-veloutee)

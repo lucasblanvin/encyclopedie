@@ -129,8 +129,8 @@ Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 | Fabrication, affinage, service | Servir le fromage : plateau, découpe, conservation, accords | Fait |
 | Croûte fleurie | Camembert de Normandie ; Brie de Meaux | Fait |
 | Croûte fleurie | Brie de Melun ; Chaource ; Neufchâtel ; Brillat-Savarin (IGP) ; Saint-Marcellin (IGP) ; Pérail (IGP) | Fait |
-| Croûte lavée | Munster ; Époisses | À réécrire |
-| Croûte lavée | Langres ; Livarot ; Maroilles ; Mont d'Or ; Pont-l'Évêque ; Soumaintrain (IGP) | À créer |
+| Croûte lavée | Munster ; Époisses | Fait |
+| Croûte lavée | Langres ; Livarot ; Maroilles ; Mont d'Or ; Pont-l'Évêque ; Soumaintrain (IGP) | Fait |
 | Pâtes pressées non cuites | Reblochon ; Saint-Nectaire ; Ossau-Iraty | À réécrire |
 | Pâtes pressées non cuites | Cantal ; Salers ; Laguiole ; Morbier ; Tome des Bauges ; Tomme de Savoie et Raclette de Savoie (IGP) ; Tomme des Pyrénées (IGP) ; Tome fraîche de l'Aubrac (IGP) | À créer |
 | Pâtes pressées cuites | Comté ; Beaufort | À réécrire |
@@ -194,6 +194,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 18/12/2026 | Étape 4, Fromages, lot 2 : croûtes lavées | Munster et Époisses réécrits (affinage de l'époisses fixé à 4 semaines d'après le cahier des charges). Créés : Langres (fontaine, AOC 1991), Livarot (race normande 100 % depuis 2017), Maroilles (quatre formats, 21 à 35 jours), Mont d'Or (vente du 10 septembre au 10 mai), Pont-l'Évêque (AOC 1972), Soumaintrain (IGP 2016) |
 | 18/12/2026 | Étape 4, Fromages, lot 1 : bases et croûtes fleuries | « Les fromages » réécrite (47 AOP dont le Mothais sur feuille en juin 2026, 12 IGP dont le Pérail en mai 2025). Créée : Servir le fromage. Camembert de Normandie et Brie de Meaux réécrits. Créés : Brie de Melun (5 semaines d'affinage), Chaource (AOC 19 août 1970), Neufchâtel (AOC 1969), Brillat-Savarin (IGP 2017), Saint-Marcellin (IGP 2013), Pérail (IGP 2025) |
 | 17/12/2026 | Étape 4, Œufs et produits laitiers : partie complète | L'œuf réécrit (règlement délégué 2023/2465, catégories A et B, extra 9 jours, DDM 28 jours), le lait et les crèmes (décret 80-313, pasteurisation 72 °C 15 s, AOP Isigny 1986 et Bresse), le beurre et les matières grasses (décret 88-1204, AOP Charentes-Poitou, Isigny, Bresse). Créées : les œufs des autres espèces (cane à cuire complètement), les laits fermentés et yaourts (décret 88-1203, 10 millions de ferments par gramme) |
 | 17/12/2026 | Étape 4, Volailles et gibier : partie complète | « Les volailles » réécrite (Label Rouge 81 jours, Volaille de Bresse AOC 1957, campylobacter). Créées : le foie gras (dénominations du décret 93-999, contrôles DGCCRF 2022), le gibier à poil (trichine du sanglier, 71 °C, plomb selon l'ANSES 2018). « Le gibier » devient « Le gibier à plume » avec les règles communes |

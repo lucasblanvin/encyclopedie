@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -22,6 +22,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Farofa** : Farine de manioc grillée et assaisonnée. → [Le Brésil](fiche:bresil)
 - **Favisme** (en : *favism*) : Maladie génétique liée à un déficit en G6PD, aggravée par la consommation de fèves. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Fermentation lactique** (en : *lactic fermentation*) : Transformation des sucres en acide lactique par des bactéries. → [Les choux](fiche:choux)
+- **Ferments du rouge** (en : *red smear bacteria*) : Bactéries qui colorent les croûtes lavées. → [Le munster ou munster-géromé (AOP)](fiche:munster)
 - **Ficeler** : Maintenir une pièce avec de la ficelle de cuisine pour qu'elle garde sa forme à la cuisson. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
 - **Fiche de données de sécurité (FDS)** : Document du fabricant qui décrit les dangers d'un produit et les précautions. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
 - **Fiche technique** : Document qui décrit une recette : ingrédients, quantités, étapes, coût et rendement. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
@@ -34,6 +35,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Filmer au contact** : Poser le film directement sur la crème. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Fines herbes** : Persil, cerfeuil, ciboulette, estragon. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [La vinaigrette et les sauces froides](fiche:vinaigrette-sauces-froides)
 - **Flamber** : Brûler le duvet d'une volaille ; ou enflammer un alcool.
+- **Flamiche** : Tarte du Nord, aux poireaux ou au maroilles. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
 - **Fleur comestible** (en : *edible flower*) : Fleur produite pour être mangée. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Fleurette** (en : *liquid fresh cream*) : Crème fraîche liquide. → [Le lait et les crèmes](fiche:lait-creme)
 - **Fleurines** : Failles naturelles qui ventilent les caves. → [Le roquefort (AOP)](fiche:roquefort)
@@ -45,7 +47,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fond blanc** : Fond cuit sans coloration préalable des os et de la garniture. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond blanc de volaille](fiche:fond-blanc-volaille)
 - **Fond brun** : Fond dont les os et la garniture sont d'abord colorés au four ou au sautoir. → [Fond brun de veau](fiche:fond-brun-veau)
 - **Fond de poêlage** : Sauce faite avec les sucs et la matignon. → [Poêler (cuisson en cocotte)](fiche:poeler)
-- **Fontaine** : Farine disposée en cercle, avec un creux au centre où l'on verse les liquides avant de mélanger. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
+- **Fontaine** : Farine disposée en cercle, avec un creux au centre où l'on verse les liquides avant de mélanger. → [Le langres (AOP)](fiche:langres), [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Food truck** : Camion-cuisine. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Forestière** (en : *forestière, with mushrooms*) : Garniture aux champignons. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Fouler** : Presser dans le chinois (à éviter pour un fond clair). → [Fond blanc de veau](fiche:fond-blanc-veau)
@@ -100,6 +102,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Goujonnette** (en : *goujon, fish strip*) : Lanière de filet taillée en biais. → [Les poissons de mer ronds : bar, cabillaud, lieu, merlan, dorade, rouget, saint-pierre, lotte…](fiche:poissons-ronds-produit)
 - **Goujonnettes** : Lanières de filets de poisson. → [Habiller un poisson](fiche:habiller-poissons)
 - **Gousse** (en : *pod*) : Enveloppe allongée qui contient les graines des légumineuses. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit), [Les légumineuses sèches (légumes secs)](fiche:legumineuses), [La vanille](fiche:vanille)
+- **Goyère** : Tarte au maroilles et au fromage blanc. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
 - **Grainée** (en : *berried*) : Femelle portant ses œufs. → [Les crustacés (le produit)](fiche:les-crustaces)
 - **Grainer** : Se séparer en grumeaux (blancs trop battus). → [Les meringues (française, italienne, suisse)](fiche:meringues)
 - **Grand cru** / **first flush** : Thé de la première récolte de printemps (Darjeeling). → [Le thé](fiche:le-the)
@@ -110,6 +113,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Grenadin** (en : *grenadin of veal*) : Petite tranche épaisse de filet de veau. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes), [Le veau](fiche:veau)
 - **Griller** : Cuire par contact avec une source de chaleur vive (gril, plancha, braise), sans liquide. → [Griller](fiche:griller)
 - **Griotte** (en : *morello cherry, sour cherry*) : Cerise acide, pour la cuisson. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
+- **Gris de Lille** : Maroilles affiné très longtemps en saumure. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
 - **Gros boulé** : Stade de cuisson du sucre vers 118 à 121 °C. → [Les meringues (française, italienne, suisse)](fiche:meringues)
 - **Gros bovin** (en : *adult bovine*) : Bovin de 8 mois et plus. → [Le bœuf](fiche:boeuf-produit)
 - **Gruau** (en : *strong flour, high-protein flour*) : Farine riche en gluten. → [Céréales, farines et amidons](fiche:farines-cereales)

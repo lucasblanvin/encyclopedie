@@ -1,6 +1,14 @@
 {
- "version": "ec993b76ff",
+ "version": "943841a937",
  "nouveautes": [
+  {
+   "date": "2026-12-18",
+   "titre": "Les fromages (2) : les croûtes lavées",
+   "details": [
+    "Munster et époisses refaits",
+    "Nouvelles fiches : langres (la fontaine), livarot (le Colonel), maroilles (quatre formats, flamiche), mont d'or (la boîte chaude), pont-l'évêque et soumaintrain"
+   ]
+  },
   {
    "date": "2026-12-18",
    "titre": "Les fromages (1) : les bases et les croûtes fleuries",
@@ -1207,5 +1215,5 @@
    ]
   }
  ],
- "fiches": 466
+ "fiches": 472
 }

@@ -2270,27 +2270,125 @@
      "fiches": [
       {
        "id": "munster",
-       "titre": "Le munster (AOP)",
-       "type": "produit",
+       "titre": "Le munster ou munster-géromé (AOP)",
+       "type": "fromage",
        "niveau": "CAP",
-       "resume": "Le grand fromage des Vosges : pâte molle à croûte lavée orangée, au lait de vache, lavée régulièrement pendant l'affinage (2 à 3 semaines minimum). Munster côté alsacien, géromé côté lorrain. Fabrication, choisir, conserver, cuisiner.",
+       "resume": "Pâte molle à croûte lavée au lait de vache, des deux versants des Vosges (munster côté alsacien, géromé côté lorrain). Lavé à l'eau salée en cave humide, affiné 2 ou 3 semaines minimum, croûte orangée, odeur puissante, goût doux. Variante au cumin. AOC 1969, AOP 1996.",
        "saisons": [
         "ete",
         "automne"
        ],
-       "numero": 243
+       "numero": 243,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-18"
       },
       {
        "id": "epoisses",
        "titre": "L'époisses (AOP)",
-       "type": "produit",
+       "type": "fromage",
        "niveau": "CAP",
-       "resume": "Le grand fromage de Bourgogne : pâte molle à caillé lactique, croûte lavée au marc de Bourgogne, ivoire orangé à rouge brique sans aucun colorant. Fabrication, choisir, servir, conserver, cuisiner.",
+       "resume": "Pâte molle à croûte lavée au marc de Bourgogne, au lait entier de vache, de l'Auxois. Caillé lactique lent, lavages à l'eau puis au marc, affinage de 4 semaines minimum, croûte ivoire orangé à rouge brique sans colorant. Puissant au nez, onctueux en bouche. AOC 1991.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 125,
+       "difficulte": 2,
+       "revu": "2026-12-18"
+      },
+      {
+       "id": "langres",
+       "titre": "Le langres (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Pâte molle à croûte lavée au lait de vache du plateau de Langres (Haute-Marne), reconnaissable à sa « fontaine », cuvette creusée sur le dessus. Trois formats, affinage de 21 jours (15 pour le petit), croûte jaune doré à brun-rouge. AOC 1991.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 467,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "livarot",
+       "titre": "Le livarot (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Pâte molle à croûte lavée du Pays d'Auge, au lait de vaches exclusivement normandes depuis 2017, cerclée de trois à cinq lanières de laîche : « le Colonel ». Lavé au moins trois fois (rocou au dernier lavage), affiné 3 semaines minimum, quatre formats. AOC 1975, AOP 1996.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 468,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "maroilles",
+       "titre": "Le maroilles ou marolles (AOP)",
+       "type": "fromage",
+       "niveau": "CAP",
+       "resume": "Pâte molle à croûte lavée rouge-orangé, au lait de vache, de la Thiérache (Nord et Aisne). Carré de 12,5 à 13 cm affiné 35 jours, et trois formats réduits (sorbais, mignon, quart). Odeur forte, pâte douce. Créé par les moines de l'abbaye de Maroilles. AOC 1976, AOP 1996.",
+       "saisons": [
+        "printemps",
+        "ete"
+       ],
+       "numero": 469,
+       "difficulte": 1,
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "mont-d-or",
+       "titre": "Le mont d'or ou vacherin du Haut-Doubs (AOP)",
+       "type": "fromage",
+       "niveau": "CAP",
+       "resume": "Fromage saisonnier au lait cru de vache du Haut-Doubs, cerclé d'une sangle d'épicéa et affiné dans une boîte d'épicéa : pâte onctueuse à la cuillère, goût boisé. Fabriqué du 15 août au 15 mars, vendu du 10 septembre au 10 mai, affinage de 21 jours minimum. Se sert aussi chaud, en boîte chaude.",
        "saisons": [
         "automne",
         "hiver"
        ],
-       "numero": 125
+       "numero": 470,
+       "difficulte": 1,
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "pont-l-eveque",
+       "titre": "Le pont-l'évêque (AOP)",
+       "type": "fromage",
+       "niveau": "CAP",
+       "resume": "Pâte molle normande au lait de vache, de forme carrée ou rectangulaire, à croûte fleurie brossée ou lavée, blanchâtre à rougeâtre. Quatre formats, saveur douce aux arômes lactiques, végétaux, crémeux. Carré depuis le XVIIIe siècle. AOC 1972, AOP 1996.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 471,
+       "difficulte": 1,
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "soumaintrain",
+       "titre": "Le soumaintrain (IGP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Pâte molle à croûte lavée, à prédominance lactique, au lait de vache entier, des confins de la Bourgogne et de la Champagne (Aube, Yonne, Côte-d'Or). Cylindre plat de 9 à 13 cm, affiné au moins 21 jours ; pâte restée fraîche à cœur. IGP en juin 2016.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 472,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
       }
      ]
     },
@@ -9535,7 +9633,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9546,7 +9644,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 110 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9579,7 +9677,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9590,7 +9688,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 65 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9601,7 +9699,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9623,7 +9721,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 102 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 104 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9634,7 +9732,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 45 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 46 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9645,7 +9743,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9656,7 +9754,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 81 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

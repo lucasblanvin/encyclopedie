@@ -133,7 +133,7 @@ dictionnaire-t-z: {publie: avant-reprise}
 eclairs: {publie: avant-reprise}
 epices-afrique: {publie: avant-reprise}
 epices-bases: {publie: avant-reprise}
-epoisses: {publie: avant-reprise}
+epoisses: {publie: avant-reprise, revu: 2026-12-18}
 espagne: {publie: avant-reprise}
 examen-cap-cuisine: {publie: avant-reprise}
 faire-glaces-sorbets: {publie: avant-reprise}
@@ -211,6 +211,7 @@ lactofermenter: {publie: avant-reprise}
 lait-creme: {publie: avant-reprise, revu: 2026-12-17}
 laits-fermentes-produit: {publie: 2026-12-17, revu: 2026-12-18}
 laitue-grillee-pierre: {publie: avant-reprise}
+langres: {publie: 2026-12-18}
 le-cafe: {publie: avant-reprise}
 le-gibier: {publie: avant-reprise, revu: 2026-12-17}
 le-koji: {publie: avant-reprise}
@@ -238,12 +239,14 @@ liaisons-proteines: {publie: avant-reprise}
 liban: {publie: avant-reprise}
 limonade-mcmahon: {publie: avant-reprise}
 liqueurs-aperitifs: {publie: avant-reprise}
+livarot: {publie: 2026-12-18}
 magret-seche: {publie: avant-reprise}
 manchego: {publie: avant-reprise}
 mapo-tofu: {publie: avant-reprise}
 marche-en-avant: {publie: avant-reprise}
 marinades: {publie: avant-reprise}
 maroc: {publie: avant-reprise}
+maroilles: {publie: 2026-12-18}
 masoor-dal: {publie: avant-reprise}
 massimo-bottura: {publie: avant-reprise}
 materiel-cuisine: {publie: avant-reprise}
@@ -256,11 +259,12 @@ michel-guerard: {publie: avant-reprise}
 miso-shiru: {publie: avant-reprise}
 modes-de-cuisson: {publie: avant-reprise}
 moghrabie: {publie: avant-reprise}
+mont-d-or: {publie: 2026-12-18}
 monter-au-beurre-reduire: {publie: avant-reprise}
 moqueca-camarao-paim: {publie: avant-reprise}
 moules-saint-jacques-coquillages: {publie: avant-reprise, revu: 2026-12-17}
 mozzarella-di-bufala: {publie: avant-reprise}
-munster: {publie: avant-reprise}
+munster: {publie: avant-reprise, revu: 2026-12-18}
 myrtilles-lactofermentees-noma: {publie: avant-reprise}
 navarin-printanier: {publie: avant-reprise}
 nettoyage-desinfection: {publie: avant-reprise}
@@ -327,6 +331,7 @@ poissons-transformes-produit: {publie: 2026-12-17, revu: 2026-12-18}
 poivres: {publie: avant-reprise}
 pomme-de-terre-produit: {publie: avant-reprise, revu: 2026-12-17}
 pommes-de-terre-cuissons: {publie: avant-reprise}
+pont-l-eveque: {publie: 2026-12-18}
 porc-braise-rouge: {publie: avant-reprise}
 porc-produit: {publie: 2026-12-17, revu: 2026-12-18}
 pot-au-feu: {publie: avant-reprise}
@@ -406,6 +411,7 @@ sole-meuniere: {publie: avant-reprise}
 som-tam: {publie: avant-reprise}
 sorbet-chocolat-herme: {publie: avant-reprise}
 sorbet-citron-vert-basilic-herme: {publie: avant-reprise}
+soumaintrain: {publie: 2026-12-18}
 soupe-vge-bocuse: {publie: avant-reprise}
 sous-vide-basse-temperature: {publie: avant-reprise}
 spaghetti-amatriciana: {publie: avant-reprise}

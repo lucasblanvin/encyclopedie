@@ -320,7 +320,7 @@ livres:
       fiches: [camembert-de-normandie, brie-de-meaux, brie-de-melun, chaource, neufchatel, brillat-savarin, saint-marcellin, perail]
     - id: fr-croute-lavee
       titre: Fromages de France — Pâtes molles à croûte lavée
-      fiches: [munster, epoisses]
+      fiches: [munster, epoisses, langres, livarot, maroilles, mont-d-or, pont-l-eveque, soumaintrain]
     - id: fr-ppnc
       titre: Fromages de France — Pâtes pressées non cuites
       fiches: [reblochon, saint-nectaire, ossau-iraty]
