@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -26,7 +26,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Carcasse** (en : *carcass*) : Squelette de la volaille après prélèvement des morceaux. → [Fond blanc de volaille](fiche:fond-blanc-volaille), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Casse** : Nom des cannelles autres que celle de Ceylan. → [La cannelle](fiche:cannelle)
 - **Catégorie Extra** (en : *Extra class*) : La meilleure catégorie commerciale des fruits et légumes frais. → [Les familles de légumes](fiche:legumes-familles)
+- **Causses** : Plateaux calcaires du sud du Massif central. → [Le bleu des Causses (AOP)](fiche:bleu-des-causses)
 - **Cavage** (en : *truffle hunting*) : Recherche des truffes avec un chien ou un cochon. → [Les truffes](fiche:truffes-produit)
+- **Cave chaude** : Cave d'affinage vers 20 °C où se forment les trous (repère du manuel pour la température). → [Les emmentals : emmental de Savoie et emmental français est-central (IGP)](fiche:emmentals)
 - **Caviar** (en : *caviar*) : Œufs d'esturgeon salés. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **CCF** : Contrôle en cours de formation. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
 - **Cellule de refroidissement** : Appareil qui fait descendre très vite la température des préparations chaudes. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude)
@@ -43,6 +45,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chair farineuse** (en : *floury, mealy*) : Se dit d'une pomme de terre qui s'écrase et absorbe. → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Chair ferme** (en : *waxy*) : Se dit d'une pomme de terre qui se tient à la cuisson. → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Chalazes** (en : *chalazae*) : Cordons qui tiennent le jaune au centre. → [L'œuf de poule](fiche:oeuf)
+- **Chalet d'alpage** : Beaufort fabriqué en altitude, deux fois par jour, avec le lait d'un seul troupeau. → [Le beaufort (AOP)](fiche:beaufort)
 - **Chaleur directe / indirecte** : Au-dessus des braises / à côté. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Champagne humide** : Région naturelle argileuse du sud de la Champagne. → [Le chaource (AOP)](fiche:chaource)
 - **Chapa** : Plaque de fonte posée sur le feu. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
@@ -50,6 +53,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Châtrer** : Retirer l'intestin d'une écrevisse. → [Préparer et cuire les crustacés](fiche:preparer-crustaces)
 - **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier)
 - **Chemiser** : Tapisser un moule (de caramel). → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
+- **Chéneau** : Gouttière, ici en bois d'épicéa, où s'égouttent les fourmes. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
 - **Chicon** (en : *Belgian endive*) : Nom de l'endive dans le Nord et en Belgique. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Chifa** : Cuisine sino-péruvienne. → [La cuisine fusion](fiche:cuisine-fusion)
 - **Chiffonnade** (en : *chiffonade*) : Feuilles (salade, oseille, basilic) roulées puis taillées en fines lanières. → [Les choux](fiche:choux), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)

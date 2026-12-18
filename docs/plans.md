@@ -133,10 +133,10 @@ Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 | Croûte lavée | Langres ; Livarot ; Maroilles ; Mont d'Or ; Pont-l'Évêque ; Soumaintrain (IGP) | Fait |
 | Pâtes pressées non cuites | Reblochon ; Saint-Nectaire ; Ossau-Iraty | Fait |
 | Pâtes pressées non cuites | Cantal ; Salers ; Laguiole ; Morbier ; Tome des Bauges ; Tomme de Savoie et Raclette de Savoie (IGP) ; Tomme des Pyrénées (IGP) ; Tome fraîche de l'Aubrac (IGP) | Fait |
-| Pâtes pressées cuites | Comté ; Beaufort | À réécrire |
-| Pâtes pressées cuites | Abondance ; Les emmentals (Emmental de Savoie et Emmental français Est-Central, IGP) | À créer |
-| Pâtes persillées | Roquefort | À réécrire |
-| Pâtes persillées | Bleu d'Auvergne ; Bleu des Causses ; Bleu de Gex ; Bleu du Vercors-Sassenage ; Fourme d'Ambert ; Fourme de Montbrison | À créer |
+| Pâtes pressées cuites | Comté ; Beaufort | Fait |
+| Pâtes pressées cuites | Abondance ; Les emmentals (Emmental de Savoie et Emmental français Est-Central, IGP) | Fait |
+| Pâtes persillées | Roquefort | Fait |
+| Pâtes persillées | Bleu d'Auvergne ; Bleu des Causses ; Bleu de Gex ; Bleu du Vercors-Sassenage ; Fourme d'Ambert ; Fourme de Montbrison | Fait |
 | Fromages de chèvre | Crottin de Chavignol | À réécrire |
 | Fromages de chèvre | Banon ; Chabichou du Poitou ; Charolais ; Chevrotin ; Mâconnais ; Mothais sur feuille ; Pélardon ; Picodon ; Pouligny-Saint-Pierre ; Rigotte de Condrieu ; Rocamadour ; Sainte-Maure de Touraine ; Selles-sur-Cher ; Valençay | À créer |
 | Frais, fondus, lactosérum | Fromage blanc, faisselle, petits-suisses ; Brocciu ; Brousse du Rove ; Cancoillotte (IGP) | À créer |
@@ -194,6 +194,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 18/12/2026 | Étape 4, Fromages, lots 4 et 5 : pâtes pressées cuites et persillés | Comté, Beaufort et Roquefort réécrits. Créés : Abondance (pâte mi-cuite, 100 jours), Les emmentals (Savoie 75 jours, est-central 12 semaines), Bleu d'Auvergne (1975), Bleu des Causses (caves à fleurines, 70 jours), Bleu de Gex, Bleu du Vercors-Sassenage (AOC 1998), Fourme d'Ambert (AOC 1972), Fourme de Montbrison (chéneaux, salage dans la masse) |
 | 18/12/2026 | Étape 4, Fromages, lot 3 : pâtes pressées non cuites | Reblochon, Saint-Nectaire (source Wikipédia remplacée par le décret : plaque verte ovale fermier, carrée laitier ; appellation 1955) et Ossau-Iraty réécrits. Créés : Cantal (jeune, entre-deux, vieux), Salers (100 % fermier, 15 avril au 15 novembre, gerle), Laguiole (AOC 1961), Morbier (raie de charbon végétal, 45 jours), Tome des Bauges, Tomme de Savoie (IGP 1996), Raclette de Savoie (IGP 2017), Tomme des Pyrénées (IGP), Tome fraîche de l'Aubrac (IGP 2023) |
 | 18/12/2026 | Étape 4, Fromages, lot 2 : croûtes lavées | Munster et Époisses réécrits (affinage de l'époisses fixé à 4 semaines d'après le cahier des charges). Créés : Langres (fontaine, AOC 1991), Livarot (race normande 100 % depuis 2017), Maroilles (quatre formats, 21 à 35 jours), Mont d'Or (vente du 10 septembre au 10 mai), Pont-l'Évêque (AOC 1972), Soumaintrain (IGP 2016) |
 | 18/12/2026 | Étape 4, Fromages, lot 1 : bases et croûtes fleuries | « Les fromages » réécrite (47 AOP dont le Mothais sur feuille en juin 2026, 12 IGP dont le Pérail en mai 2025). Créée : Servir le fromage. Camembert de Normandie et Brie de Meaux réécrits. Créés : Brie de Melun (5 semaines d'affinage), Chaource (AOC 19 août 1970), Neufchâtel (AOC 1969), Brillat-Savarin (IGP 2017), Saint-Marcellin (IGP 2013), Pérail (IGP 2025) |

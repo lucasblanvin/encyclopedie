@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 90 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -20,6 +20,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tailler** : Couper des légumes ou des fruits en formes et dimensions régulières (brunoise, julienne…). → [Les taillages des légumes](fiche:taillages-legumes)
 - **Tajine** : Plat en terre à couvercle conique, et le mets qu'on y cuit. → [Le Maroc](fiche:maroc)
 - **Talon** (en : *rind end, heel*) : Partie de la lame la plus proche du manche. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux), [Le brie de Meaux (AOP)](fiche:brie-de-meaux), [Le brie de Melun (AOP)](fiche:brie-de-melun), [Le comté (AOP)](fiche:comte)
+- **Talon concave** : Bord creusé de la meule. → [Le beaufort (AOP)](fiche:beaufort)
 - **Tamiser** (en : *to sift*) : Passer au tamis. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Tamponner** (en : *to dot with butter*) : Passer du beurre sur une sauce pour éviter la peau. → [Les roux (blanc, blond, brun)](fiche:roux), [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Tapa, pintxo, ración** : Petite portion ; bouchée sur pain (Pays basque) ; portion à partager. → [L'Espagne](fiche:espagne)
@@ -96,9 +97,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Veau sous la mère** (en : *suckler-reared veal*) : Veau qui tète le lait au pis de sa mère jusqu'à l'abattage. → [Le veau](fiche:veau)
 - **Velouté** : Sauce mère blanche à base de fond ; aussi un potage lié (velouté de légumes). → [Velouté et sauces blanches dérivées](fiche:sauce-veloutee)
 - **Venaison** : Chair du grand gibier. → [Les marinades et les saumures](fiche:marinades)
+- **Vercors** : Massif des Préalpes entre Isère et Drôme. → [Le bleu du Vercors-Sassenage (AOP)](fiche:bleu-du-vercors-sassenage)
 - **Verrine** : Préparation servie en couches dans un verre. → [Philippe Conticini](fiche:philippe-conticini)
 - **Vestiaire** : Local où l'on se change, séparé de la cuisine. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 - **Vide-pomme** (en : *apple corer*) : Ustensile pour évider une pomme entière. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
+- **Villarde** : Race bovine du Vercors. → [Le bleu du Vercors-Sassenage (AOP)](fiche:bleu-du-vercors-sassenage)
 - **Vinaigrette** : Sauce froide instable : vinaigre, sel, poivre et huile (souvent 1 volume de vinaigre pour 3 d'huile). → [La vinaigrette et les sauces froides](fiche:vinaigrette-sauces-froides)
 ## W
 
@@ -106,6 +109,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## Y
 
 - **Yam** : Salade acidulée et piquante. → [La Thaïlande](fiche:thailande)
+- **Yeux** (en : *eyes*) : Trous de l'emmental. → [Les emmentals : emmental de Savoie et emmental français est-central (IGP)](fiche:emmentals)
 - **Yōshoku** : Plats japonais d'inspiration occidentale. → [La cuisine fusion](fiche:cuisine-fusion)
 ## Z
 

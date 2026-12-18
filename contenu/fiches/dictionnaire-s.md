@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -22,6 +22,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Saint-Germain** (en : *Saint-Germain, with peas*) : Appellation des apprêts aux pois. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Saisir** : Colorer rapidement à forte chaleur. → [Les modes de cuisson](fiche:modes-de-cuisson)
 - **Saj** : Dôme métallique pour cuire le pain fin. → [Le Liban](fiche:liban)
+- **Salage dans la masse** : Sel mélangé au caillé avant moulage. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
 - **Salamandre** : Gril à chaleur venant du haut, pour gratiner et glacer. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Salicorne** (en : *samphire, sea bean*) : Plante comestible des prés salés (pas une algue). → [Les algues](fiche:les-algues)
 - **Salmis** (en : *salmis*) : Ragoût de gibier à plume rôti puis fini en sauce avec la carcasse. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
@@ -45,6 +46,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Semoule de blé dur** (en : *durum wheat semolina*) : Farine granuleuse de blé dur, riche en gluten. → [Cuire les pâtes](fiche:cuisson-pates), [Les pâtes sèches](fiche:pates-seches-produit)
 - **Sénevé** : Ancien nom de la graine de moutarde. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines)
 - **Sépia** : Encre de seiche ; aussi le nom latin de la seiche. → [Préparer les céphalopodes (seiche, calamar, poulpe)](fiche:preparer-cephalopodes)
+- **Septmoncel** : Village du Haut-Jura. → [Le bleu de Gex Haut-Jura ou bleu de Septmoncel (AOP)](fiche:bleu-de-gex)
 - **Serrer** (en : *to tighten*) : Fouetter vivement des blancs en fin de montage pour les raffermir. → [L'œuf de poule](fiche:oeuf)
 - **Sertão** : L'intérieur semi-aride du Nordeste. → [Le Brésil](fiche:bresil)
 - **Service à la française** : Tous les plats d'un même service posés ensemble sur la table. → [Histoire de la cuisine française](fiche:histoire-cuisine-francaise)
@@ -70,6 +72,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Souci** (en : *pot marigold, calendula*) : Fleur orange, pétales en salade. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Soumbala** : Graines de néré fermentées. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Sous vide** : Cuisson en sachet étanche, à basse température précise. → [Thomas Keller](fiche:thomas-keller)
+- **Soutirage à la toile** : Sortie du caillé de la cuve dans une toile. → [L'abondance (AOP)](fiche:abondance)
 - **Sphérification** : Technique qui enferme un liquide dans une fine membrane gélifiée (alginate et calcium). → [Ferran Adrià](fiche:ferran-adria)
 - **Spore** : Forme de résistance de certaines bactéries, qui supporte la cuisson. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [Les procédés de conservation](fiche:procedes-conservation)
 - **Sporophore** (en : *fruiting body*) : La partie visible du champignon, que l'on mange. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)

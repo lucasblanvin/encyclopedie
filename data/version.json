@@ -1,6 +1,14 @@
 {
- "version": "f998a09a15",
+ "version": "18d3931a2e",
  "nouveautes": [
+  {
+   "date": "2026-12-18",
+   "titre": "Les fromages (4) : pâtes pressées cuites et bleus",
+   "details": [
+    "Comté, beaufort et roquefort refaits",
+    "Nouvelles fiches : abondance, les emmentals (Savoie et est-central), bleu d'Auvergne, bleu des Causses, bleu de Gex, bleu du Vercors-Sassenage, fourme d'Ambert et fourme de Montbrison"
+   ]
+  },
   {
    "date": "2026-12-18",
    "titre": "Les fromages (3) : les pâtes pressées non cuites",
@@ -1223,5 +1231,5 @@
    ]
   }
  ],
- "fiches": 481
+ "fiches": 489
 }

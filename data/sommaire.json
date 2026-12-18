@@ -2597,24 +2597,69 @@
       {
        "id": "comte",
        "titre": "Le comté (AOP)",
-       "type": "produit",
+       "type": "fromage",
        "niveau": "CAP",
        "resume": "Le grand fromage du massif du Jura : pâte pressée cuite au lait cru de vaches montbéliardes ou simmentales, meules de 32 à 45 kg, affinage de 4 mois minimum et souvent bien plus. Fabrication, affinage, choisir, conserver, cuisiner, accords.",
        "saisons": [
         "toute-annee"
        ],
-       "numero": 72
+       "numero": 72,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-18"
       },
       {
        "id": "beaufort",
        "titre": "Le beaufort (AOP)",
-       "type": "produit",
+       "type": "fromage",
        "niveau": "CAP",
        "resume": "Le grand fromage de garde savoyard : pâte pressée cuite au lait cru et entier de vaches tarines et abondances, meules de 20 à 70 kg au talon concave, affinage de 5 mois minimum. Beaufort, beaufort d'été et beaufort chalet d'alpage. Fabrication, choisir, conserver, cuisiner.",
        "saisons": [
         "toute-annee"
        ],
-       "numero": 23
+       "numero": 23,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-18"
+      },
+      {
+       "id": "abondance",
+       "titre": "L'abondance (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Pâte pressée mi-cuite au lait cru et entier de vache, des montagnes de Haute-Savoie. Meule de 6 à 12 kg à talon concave, croûte emmorgée d'aspect toilé, affinage de 100 jours minimum. Pâte souple, fruitée (abricot, ananas), une pointe d'amertume. AOC 1990, AOP 1996.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 482,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "emmentals",
+       "titre": "Les emmentals : emmental de Savoie et emmental français est-central (IGP)",
+       "type": "fromage",
+       "niveau": "CAP",
+       "resume": "Pâtes pressées cuites au lait cru de vache, aux grands trous, en très grosses meules. Emmental de Savoie (IGP) : 72 à 80 cm, au moins 60 kg, affinage de 75 jours. Emmental français est-central (IGP, aussi Label Rouge « Grand Cru ») : 60 à 130 kg, affinage de 12 semaines. L'emmental courant n'a pas de signe.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 483,
+       "difficulte": 1,
+       "publie": "2026-12-18"
       }
      ]
     },
@@ -2625,13 +2670,111 @@
       {
        "id": "roquefort",
        "titre": "Le roquefort (AOP)",
-       "type": "produit",
+       "type": "fromage",
        "niveau": "CAP",
        "resume": "Le premier fromage reconnu en appellation d'origine (1925) : pâte persillée au lait cru et entier de brebis lacaunes, ensemencée de Penicillium roqueforti, affinée au moins 90 jours dans les caves du Combalou à Roquefort-sur-Soulzon. Fabrication, caves, choisir, conserver, cuisiner, accords.",
        "saisons": [
         "toute-annee"
        ],
-       "numero": 335
+       "numero": 335,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-18"
+      },
+      {
+       "id": "bleu-d-auvergne",
+       "titre": "Le bleu d'Auvergne (AOP)",
+       "type": "fromage",
+       "niveau": "CAP",
+       "resume": "Pâte persillée non pressée, non cuite, au lait de vache, d'Auvergne. Cylindre plat de 19 à 23 cm, 2 à 3 kg, vendu après 28 jours minimum, emballé dans l'aluminium. Plus de 150 ans de tradition, appellation en 1975. Goût franc, moins salé que le roquefort.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 484,
+       "difficulte": 1,
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "bleu-des-causses",
+       "titre": "Le bleu des Causses (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Pâte persillée au lait de vache entier, du sud du Massif central (Aveyron, Lot, Lozère, Gard, Hérault), affinée dans des caves naturelles des Causses ventilées par les fleurines, comme le roquefort. Vente après 70 jours minimum. Le « roquefort de vache ».",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 486,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "bleu-de-gex",
+       "titre": "Le bleu de Gex Haut-Jura ou bleu de Septmoncel (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Pâte persillée non cuite, non pressée, au lait cru de vache du Haut-Jura (Ain et Jura). Petite meule haute à croûte blanchâtre, salage à sec, au moins 3 semaines de cave. Plus doux que les autres bleus, avec une pointe d'amertume.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 485,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "bleu-du-vercors-sassenage",
+       "titre": "Le bleu du Vercors-Sassenage (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Pâte persillée non pressée, non cuite, au lait de vache du massif du Vercors (Isère, Drôme). Le lait de la veille est mêlé au lait cru du matin : bleu doux et onctueux. Affinage de 21 jours minimum, environ 40 litres de lait par fromage. Fabriqué depuis le XIVe siècle, AOC 1998, AOP 2001.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 487,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "fourme-d-ambert",
+       "titre": "La fourme d'Ambert (AOP)",
+       "type": "fromage",
+       "niveau": "CAP",
+       "resume": "Pâte persillée au lait de vache, en haut cylindre (19 cm de haut, 13 cm de diamètre, environ 2,2 kg), croûte sèche grise, des monts du Forez et du Livradois (Auvergne). Affinage de 28 jours minimum. Le plus doux des bleus. AOC 1972 (avec Montbrison), distincte en 2002.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 488,
+       "difficulte": 1,
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "fourme-de-montbrison",
+       "titre": "La fourme de Montbrison (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Pâte persillée au lait de vache des monts du Forez (Loire, quelques communes du Puy-de-Dôme), à belle croûte orangée. Salage dans la masse, égouttage sur des chéneaux d'épicéa. Goût doux. Reconnue avec la fourme d'Ambert en 1972, appellation distincte en 2002.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 489,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
       }
      ]
     },
@@ -9792,7 +9935,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9803,7 +9946,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9847,7 +9990,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9880,7 +10023,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 107 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9902,7 +10045,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9913,7 +10056,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 90 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

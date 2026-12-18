@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -16,6 +16,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Babeurre** (en : *buttermilk*) : Liquide qui reste après le barattage. → [Le beurre et les matières grasses](fiche:beurre-matieres-grasses), [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
 - **Babeurre** (en : *buttermilk*) ; **lait ribot** : Babeurre fermenté breton. → [Les laits fermentés et les yaourts](fiche:laits-fermentes-produit)
+- **Bactéries propioniques** : Bactéries qui forment les trous et le goût de noisette. → [Les emmentals : emmental de Savoie et emmental français est-central (IGP)](fiche:emmentals)
 - **Badi elaichi** : La grande cardamome, noire. → [La cardamome](fiche:cardamome)
 - **Baharat** : Mot arabe qui signifie « épices » : mélange du Moyen-Orient à dominante de poivre, avec piment de la Jamaïque, cannelle et girofle. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
 - **Baie** (en : *berry*) : Fruit charnu à pépins (raisin, groseille, myrtille). → [Les familles de fruits](fiche:fruits-familles)
@@ -37,6 +38,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Béchamel** : Sauce mère blanche : roux blanc mouillé au lait. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Beldi** : « Du pays », traditionnel, fermier. → [Le Maroc](fiche:maroc)
 - **Bellota** : Gland ; porc engraissé aux glands. → [L'Espagne](fiche:espagne)
+- **Berthoud** : Plat chablaisien d'abondance fondu. → [L'abondance (AOP)](fiche:abondance)
 - **Beurrage** : Enfermer le beurre dans la détrempe. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Beurre blanc** : Réduction d'échalote, de vin blanc et de vinaigre, montée au beurre froid. → [Le beurre blanc](fiche:beurre-blanc)
 - **Beurre clarifié** (en : *clarified butter*) : Beurre fondu débarrassé de son petit-lait ; il supporte mieux la chaleur. → [Les roux (blanc, blond, brun)](fiche:roux), [La sauce béarnaise](fiche:sauce-bearnaise)

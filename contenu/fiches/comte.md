@@ -1,14 +1,17 @@
 ---
 id: comte
-type: produit
-titre: Le comté (AOP)
+type: fromage
+charte: 2
+titre: "Le comté (AOP)"
 niveau: CAP
+difficulte: 1
+badges: [examen]
 resume: "Le grand fromage du massif du Jura : pâte pressée cuite au lait cru de vaches montbéliardes ou simmentales, meules de 32 à 45 kg, affinage de 4 mois minimum et souvent bien plus. Fabrication, affinage, choisir, conserver, cuisiner, accords."
 saisons: [toute-annee]
 allergenes: [lait]
 tags: [fromage, comte, aop, jura, pate-pressee-cuite, lait-cru, franche-comte]
 ---
-## Carte d'identité
+## Identité
 
 | | |
 | --- | --- |
@@ -20,11 +23,11 @@ tags: [fromage, comte, aop, jura, pate-pressee-cuite, lait-cru, franche-comte]
 | **Affinage** | 120 jours (4 mois) minimum, souvent 8 mois en moyenne, jusqu'à 18 ou 24 mois |
 | **Signe** | AOC depuis 1958, AOP |
 
-## Une histoire de montagne
+## Histoire {.histoire}
 
 La grande taille des meules s'explique par l'histoire : en montagne, il fallait transformer en hiver le lait de tout un village en un fromage qui se garde longtemps. Les éleveurs ont donc mis leur lait en commun dans des fromageries de village, les **fruitières**. Il en existe encore environ 150, où le comté est fabriqué chaque jour. Il faut environ **400 litres de lait**, soit la traite d'une journée d'une vingtaine de vaches, pour une meule de 40 kg.
 
-## La fabrication
+## Fabrication et affinage
 
 1. **Le lait cru** est livré chaque jour à la fruitière ; le cahier des charges impose qu'il soit travaillé cru, pour garder la flore lactique naturelle qui fait le goût.
 2. **Emprésurage** en cuve de cuivre : le lait caille.
@@ -35,7 +38,11 @@ La grande taille des meules s'explique par l'histoire : en montagne, il fallait 
 7. **Salage** en surface ou en saumure.
 8. **Affinage** en cave, sur planches d'épicéa, par des affineurs : les meules sont retournées et frottées régulièrement.
 
-## Reconnaître un bon comté
+## Saison idéale
+
+Toute l'année ; les comtés d'été (lait d'herbe) ont une pâte plus jaune et des arômes plus floraux que ceux d'hiver (repère du manuel).
+
+## Dégustation
 
 - **Croûte** brun doré, sèche et grenue.
 - **Pâte** ivoire à jaune, souple, parfois avec quelques « ouvertures » (trous de la taille d'une noisette) ; avec l'âge, des petits cristaux croquants apparaissent (ce sont des cristaux de tyrosine, un acide aminé).
@@ -50,7 +57,7 @@ Il fond bien sans filer à l'excès : gratins, soufflés, gougères, croque-mons
 
 Vin jaune et vins blancs du Jura (savagnin, chardonnay), vin de paille ; noix, pain de campagne, raisins.
 
-## Conserver {.hygiene}
+## Achat, conservation, service
 
 Dans le bas du réfrigérateur (+4 à +8 °C), emballé dans un papier alimentaire ou un film, pas sous vide une fois entamé. Le sortir **1 h avant** de le servir. Un comté se garde plusieurs semaines ; gratter une éventuelle moisissure de surface. Au lait cru : déconseillé aux femmes enceintes (sauf cuit), aux jeunes enfants et aux personnes fragiles.
 
@@ -63,7 +70,23 @@ Dans le bas du réfrigérateur (+4 à +8 °C), emballé dans un papier alimentai
 
 ## À savoir pour l'examen {.examen}
 
-Savoir classer le comté (pâte pressée cuite, lait cru de vache), citer sa région et sa durée minimale d'affinage, et l'utiliser en cuisine (gratin, soufflé, gougères, Mornay).
+- Classer le comté : pâte pressée cuite, lait cru de vache.
+- Citer sa région (massif du Jura) et sa durée minimale d'affinage (4 mois).
+- L'utiliser en cuisine : gratin, soufflé, gougères, sauce Mornay.
+
+## Questions possibles du jury {.jury}
+
+- **Qu'est-ce qu'une fruitière ?** Une fromagerie de village où les éleveurs mettent leur lait en commun.
+- **Pourquoi des cristaux croquants dans un vieux comté ?** Ce sont des cristaux de tyrosine, un acide aminé libéré par l'affinage.
+- **Pourquoi l'utiliser dans une sauce Mornay ?** Il fond bien sans filer à l'excès et apporte du goût.
+
+## Recettes du manuel
+
+- Les recettes au comté seront rattachées au fil de la reprise de la cuisine de Franche-Comté.
+
+## Voir aussi {.voir}
+
+- [Le beaufort](fiche:beaufort) · [L'abondance](fiche:abondance) · [Les emmentals](fiche:emmentals) · [Le morbier](fiche:morbier) · [Le mont d'or](fiche:mont-d-or)
 
 ## À retenir {.retenir}
 

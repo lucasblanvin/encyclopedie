@@ -1,6 +1,7 @@
 # Dates de publication et de reprise des fiches, tenues par construire.py (badges Nouveau et Revu).
 # Ne pas modifier à la main. « avant-reprise » = fiche de la première version.
 abats: {publie: avant-reprise, revu: 2026-12-17}
+abondance: {publie: 2026-12-18}
 accords-bieres-thes-sans-alcool: {publie: avant-reprise}
 accords-guide-rapide: {publie: avant-reprise}
 accords-mets-vins: {publie: avant-reprise}
@@ -24,7 +25,7 @@ baguette-kayser: {publie: avant-reprise}
 baiao-de-dois-oliveira: {publie: avant-reprise}
 bar-vapeur-gingembre: {publie: avant-reprise}
 bavarois-mousses: {publie: avant-reprise}
-beaufort: {publie: avant-reprise}
+beaufort: {publie: avant-reprise, revu: 2026-12-18}
 beurre-blanc: {publie: avant-reprise}
 beurre-matieres-grasses: {publie: avant-reprise, revu: 2026-12-17}
 beurres-composes: {publie: avant-reprise}
@@ -34,6 +35,10 @@ bistronomie-naturalite: {publie: avant-reprise}
 black-cod-miso-nobu: {publie: avant-reprise}
 blanquette-de-veau: {publie: avant-reprise, revu: 2026-12-17}
 blanquette-lotte-devreker: {publie: avant-reprise}
+bleu-d-auvergne: {publie: 2026-12-18}
+bleu-de-gex: {publie: 2026-12-18}
+bleu-des-causses: {publie: 2026-12-18}
+bleu-du-vercors-sassenage: {publie: 2026-12-18}
 boeuf-bourguignon: {publie: avant-reprise}
 boeuf-produit: {publie: 2026-12-17, revu: 2026-12-18}
 bouillabaisse-passedat: {publie: avant-reprise}
@@ -80,7 +85,7 @@ cocktail-negroni: {publie: avant-reprise}
 cocktail-old-fashioned: {publie: avant-reprise}
 cocktails-sans-alcool: {publie: avant-reprise}
 cognac-armagnac: {publie: avant-reprise}
-comte: {publie: avant-reprise}
+comte: {publie: avant-reprise, revu: 2026-12-18}
 confit-canard-martini: {publie: avant-reprise}
 congelation-decongelation: {publie: avant-reprise}
 costoletta-milanese: {publie: avant-reprise}
@@ -132,6 +137,7 @@ dictionnaire-q-r: {publie: avant-reprise}
 dictionnaire-s: {publie: avant-reprise}
 dictionnaire-t-z: {publie: avant-reprise}
 eclairs: {publie: avant-reprise}
+emmentals: {publie: 2026-12-18}
 epices-afrique: {publie: avant-reprise}
 epices-bases: {publie: avant-reprise}
 epoisses: {publie: avant-reprise, revu: 2026-12-18}
@@ -155,6 +161,8 @@ fond-blanc-veau: {publie: avant-reprise}
 fond-blanc-volaille: {publie: avant-reprise}
 fond-brun-veau: {publie: avant-reprise}
 fondue-reblochon-meilleur: {publie: avant-reprise}
+fourme-d-ambert: {publie: 2026-12-18}
+fourme-de-montbrison: {publie: 2026-12-18}
 freres-troisgros: {publie: avant-reprise}
 fricassee-volaille: {publie: avant-reprise}
 frire: {publie: avant-reprise}
@@ -373,7 +381,7 @@ risotto-champignons: {publie: avant-reprise}
 riz-produit: {publie: 2026-12-17, revu: 2026-12-18}
 riz-saute-yangzhou: {publie: avant-reprise}
 romesco-andres: {publie: avant-reprise}
-roquefort: {publie: avant-reprise}
+roquefort: {publie: avant-reprise, revu: 2026-12-18}
 roti-legumes-algues-lhorphelin: {publie: avant-reprise}
 rotir: {publie: avant-reprise}
 rougail-rangama: {publie: avant-reprise}
