@@ -1,6 +1,14 @@
 {
- "version": "6304ab7f96",
+ "version": "53ac1cbd8c",
  "nouveautes": [
+  {
+   "date": "2026-12-18",
+   "titre": "Les fromages (6) : frais, fondus et de lactosérum",
+   "details": [
+    "Les fromages frais : fromage blanc, faisselle, petits-suisses (et ce que veut dire « frais » sur l'étiquette)",
+    "Le brocciu corse, la brousse du Rove et la cancoillotte"
+   ]
+  },
   {
    "date": "2026-12-18",
    "titre": "Les fromages (5) : les quinze chèvres AOP",
@@ -1240,5 +1248,5 @@
    ]
   }
  ],
- "fiches": 503
+ "fiches": 507
 }

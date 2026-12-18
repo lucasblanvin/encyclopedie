@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -54,6 +54,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Meringue** : Blancs d'œufs montés et sucrés ; française, italienne ou suisse selon la façon d'ajouter le sucre. → [Les meringues (française, italienne, suisse)](fiche:meringues)
 - **Méthanisation** : Transformation des biodéchets en biogaz. → [Anti-gaspillage, déchets et cuisine durable](fiche:anti-gaspillage)
 - **Méthode Dieulefit** : Affinage lavé et prolongé. → [Le picodon (AOP)](fiche:picodon)
+- **Metton** : Petit fromage de lait écrémé en grains, base de la cancoillotte. → [La cancoillotte (IGP)](fiche:cancoillotte)
 - **Meunière** (en : *à la meunière*) : Fariné, cuit au beurre, servi au beurre noisette, citron et persil. → [Cuire les poissons](fiche:cuire-poissons), [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit), [Sole meunière](fiche:sole-meuniere)
 - **Mezzé** : Assortiment de petits plats partagés. → [Le Liban](fiche:liban)
 - **Mi-cuit** (en : *mi-cuit, half-cooked*) : Cuit à basse température ou pasteurisé. → [Le foie gras](fiche:foie-gras-produit)

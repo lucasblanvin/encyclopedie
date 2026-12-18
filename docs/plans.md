@@ -139,7 +139,7 @@ Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 | Pâtes persillées | Bleu d'Auvergne ; Bleu des Causses ; Bleu de Gex ; Bleu du Vercors-Sassenage ; Fourme d'Ambert ; Fourme de Montbrison | Fait |
 | Fromages de chèvre | Crottin de Chavignol | Fait |
 | Fromages de chèvre | Banon ; Chabichou du Poitou ; Charolais ; Chevrotin ; Mâconnais ; Mothais sur feuille ; Pélardon ; Picodon ; Pouligny-Saint-Pierre ; Rigotte de Condrieu ; Rocamadour ; Sainte-Maure de Touraine ; Selles-sur-Cher ; Valençay | Fait |
-| Frais, fondus, lactosérum | Fromage blanc, faisselle, petits-suisses ; Brocciu ; Brousse du Rove ; Cancoillotte (IGP) | À créer |
+| Frais, fondus, lactosérum | Fromage blanc, faisselle, petits-suisses ; Brocciu ; Brousse du Rove ; Cancoillotte (IGP) | Fait |
 | Fromages du monde | Parmigiano Reggiano ; Pecorino Romano ; Gorgonzola ; Mozzarella di Bufala ; Manchego ; Gruyère (et Gruyère français IGP) ; Stilton ; Feta | À réécrire |
 | Fromages du monde | Italie : Grana Padano, Taleggio, Fontina, Burrata, ricotta ; Espagne et Portugal : Idiazabal, Cabrales, Torta del Casar, Queijo Serra da Estrela ; Suisse : Emmentaler, Vacherin fribourgeois, Tête de Moine, Raclette du Valais ; Îles Britanniques : Cheddar ; Pays-Bas et Belgique : Gouda, Édam, Herve ; Grèce et Chypre : Halloumi ; Autres pays : paneer et fromages frais du monde | À créer |
 
@@ -194,6 +194,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 18/12/2026 | Étape 4, Fromages, lot 7 : frais, fondus, lactosérum | Créés : Les fromages frais (fromage blanc, faisselle, petits-suisses ; décret 2007-628), Brocciu (lactosérum, AO 1983, AOC 1998, passu), Brousse du Rove (floculation au vinaigre, cornet, AOC 2018, AOP 2020), Cancoillotte (metton, IGP 2022) |
 | 18/12/2026 | Étape 4, Fromages, lot 6 : fromages de chèvre | Crottin de Chavignol réécrit. Créés : Valençay (AOC 1998, 11 jours), Pouligny-Saint-Pierre (1972), Selles-sur-Cher, Sainte-Maure de Touraine (paille gravée, 1990), Chabichou du Poitou (AOP 1996), Mothais sur feuille (AOP du 11 juin 2026), Banon (caillé présure, feuilles de châtaignier), Pélardon (AOP 2001), Picodon (méthode Dieulefit), Rocamadour (35 g), Charolais (fiche « charolais-fromage », AOC 2010), Mâconnais (AOC 2006), Chevrotin (pâte pressée, croûte lavée), Rigotte de Condrieu (AOC 2009) |
 | 18/12/2026 | Étape 4, Fromages, lots 4 et 5 : pâtes pressées cuites et persillés | Comté, Beaufort et Roquefort réécrits. Créés : Abondance (pâte mi-cuite, 100 jours), Les emmentals (Savoie 75 jours, est-central 12 semaines), Bleu d'Auvergne (1975), Bleu des Causses (caves à fleurines, 70 jours), Bleu de Gex, Bleu du Vercors-Sassenage (AOC 1998), Fourme d'Ambert (AOC 1972), Fourme de Montbrison (chéneaux, salage dans la masse) |
 | 18/12/2026 | Étape 4, Fromages, lot 3 : pâtes pressées non cuites | Reblochon, Saint-Nectaire (source Wikipédia remplacée par le décret : plaque verte ovale fermier, carrée laitier ; appellation 1955) et Ossau-Iraty réécrits. Créés : Cantal (jeune, entre-deux, vieux), Salers (100 % fermier, 15 avril au 15 novembre, gerle), Laguiole (AOC 1961), Morbier (raie de charbon végétal, 45 jours), Tome des Bauges, Tomme de Savoie (IGP 1996), Raclette de Savoie (IGP 2017), Tomme des Pyrénées (IGP), Tome fraîche de l'Aubrac (IGP 2023) |

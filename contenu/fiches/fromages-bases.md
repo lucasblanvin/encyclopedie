@@ -17,14 +17,14 @@ La France compte plusieurs centaines de fromages, dont **47 en AOP** et **12 en 
 
 | Famille | Fabrication | Exemples (signe de qualité) |
 | --- | --- | --- |
-| **Pâtes fraîches** | Caillé égoutté, non affiné | Fromage blanc, faisselle, Brocciu (AOP) |
+| **Pâtes fraîches** | Caillé égoutté, non affiné | [Fromage blanc, faisselle](fiche:fromages-frais), [Brocciu](fiche:brocciu) (AOP) |
 | **Pâtes molles à croûte fleurie** | Croûte blanche duveteuse de moisissures (*Penicillium*) | [Camembert de Normandie](fiche:camembert-de-normandie), [Brie de Meaux](fiche:brie-de-meaux), [Brie de Melun](fiche:brie-de-melun), [Chaource](fiche:chaource), [Neufchâtel](fiche:neufchatel) (AOP) ; [Brillat-Savarin](fiche:brillat-savarin), [Saint-Marcellin](fiche:saint-marcellin), [Pérail](fiche:perail) (IGP) |
 | **Pâtes molles à croûte lavée** | Croûte lavée ou brossée, orangée, goût puissant | [Munster](fiche:munster), [Époisses](fiche:epoisses), Maroilles, Livarot, Pont-l'Évêque, Langres, Mont d'Or (AOP) |
 | **Pâtes persillées** (bleus) | Moisissures bleues dans la pâte | [Roquefort](fiche:roquefort) (brebis), Bleu d'Auvergne, Fourme d'Ambert, Bleu de Gex, Bleu des Causses (AOP) |
 | **Pâtes pressées non cuites** | Caillé pressé, non chauffé au-delà de 40 °C environ | Cantal, Salers, Laguiole, [Reblochon](fiche:reblochon), [Saint-Nectaire](fiche:saint-nectaire), Morbier, [Ossau-Iraty](fiche:ossau-iraty) (AOP) |
 | **Pâtes pressées cuites** | Caillé chauffé (vers 50 °C et plus), pressé, affinage long | [Comté](fiche:comte), [Beaufort](fiche:beaufort), Abondance (AOP) ; emmentals (IGP) |
 | **Fromages de chèvre** | Souvent caillé lactique, croûte naturelle, fleurie ou cendrée | [Crottin de Chavignol](fiche:crottin-de-chavignol), [Valençay](fiche:valencay), [Pouligny-Saint-Pierre](fiche:pouligny-saint-pierre), [Selles-sur-Cher](fiche:selles-sur-cher), [Sainte-Maure de Touraine](fiche:sainte-maure-de-touraine), [Chabichou du Poitou](fiche:chabichou-du-poitou), [Banon](fiche:banon), [Chevrotin](fiche:chevrotin) (AOP) |
-| **Fondus** et **de lactosérum** | Fromages refondus ; fromages faits du petit-lait | Cancoillotte (IGP) ; Brocciu, Brousse du Rove (AOP) |
+| **Fondus** et **de lactosérum** | Fromages refondus ; fromages faits du petit-lait | [Cancoillotte](fiche:cancoillotte) (IGP) ; [Brocciu](fiche:brocciu), [Brousse du Rove](fiche:brousse-du-rove) (AOP) |
 
 Le **Berry** et la **Touraine**, autour de Châteauroux, sont une grande région de fromages de **chèvre** AOP : Valençay, Pouligny-Saint-Pierre, Selles-sur-Cher, Sainte-Maure de Touraine, Crottin de Chavignol.
 

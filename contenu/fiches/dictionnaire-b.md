@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 83 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -86,6 +86,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Brionnais** : Pays voisin du Charolais. → [Le charolais (AOP)](fiche:charolais-fromage)
 - **Brodo** : Bouillon. → [L'Italie](fiche:italie)
 - **Bromélaïne** (en : *bromelain*) : Enzyme de l'ananas qui coupe les protéines. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
+- **Brousse** : Fromage frais provençal obtenu par floculation. → [La brousse du Rove (AOP)](fiche:brousse-du-rove)
 - **Brûlure de congélation** : Zones sèches et grisâtres sur un produit mal emballé. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation)
 - **Brunissement enzymatique** (en : *enzymatic browning*) : Brunissement des fruits coupés à l'air. → [Les familles de fruits](fiche:fruits-familles)
 - **Brunoise** : Petits dés de 1 à 3 mm de côté (souvent 2 mm). → [Les taillages des légumes](fiche:taillages-legumes)

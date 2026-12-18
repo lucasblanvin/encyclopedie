@@ -335,7 +335,7 @@ livres:
       fiches: [crottin-de-chavignol, valencay, pouligny-saint-pierre, selles-sur-cher, sainte-maure-de-touraine, chabichou-du-poitou, mothais-sur-feuille, banon, pelardon, picodon, rocamadour, charolais-fromage, maconnais, chevrotin, rigotte-de-condrieu]
     - id: fr-frais
       titre: Fromages de France — Frais, fondus et de lactosérum
-      fiches: []
+      fiches: [fromages-frais, brocciu, brousse-du-rove, cancoillotte]
     - id: mo-italie
       titre: Fromages du monde — Italie
       fiches: [parmigiano-reggiano, pecorino-romano, gorgonzola, mozzarella-di-bufala]

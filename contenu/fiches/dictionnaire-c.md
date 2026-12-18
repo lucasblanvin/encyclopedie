@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 124 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -42,6 +42,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Céphalothorax** (en : *cephalothorax*) : Tête et thorax soudés. → [Les crustacés (le produit)](fiche:les-crustaces)
 - **Cerclage** : Pose des lanières autour du fromage. → [Le livarot (AOP)](fiche:livarot)
 - **Cerneau** (en : *walnut kernel*) : Moitié d'amande de noix. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
+- **Cervelle de canut** : Fromage blanc aux herbes lyonnais. → [Les fromages frais : fromage blanc, faisselle, petits-suisses](fiche:fromages-frais)
 - **Cévennes** : Massif du sud-est du Massif central. → [Le pélardon (AOP)](fiche:pelardon)
 - **Chabi** : Ancien nom du fromage de chèvre poitevin. → [Le chabichou du Poitou (AOP)](fiche:chabichou-du-poitou)
 - **Chablonner** : Étaler une fine couche de chocolat fondu sur un biscuit ou une pâte pour l'imperméabiliser ou faciliter le démoulage.
@@ -97,6 +98,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Corail** : Glande génitale orangée de la Saint-Jacques. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages), [Préparer et cuire les crustacés](fiche:preparer-crustaces)
 - **Corde de piments** (en : *string of peppers*) : Piments enfilés sur une ficelle et mis à sécher. → [Le piment d'Espelette](fiche:piment-espelette)
 - **Corme** : Le bulbe du crocus. → [Le safran](fiche:safran)
+- **Cornet** : Petit moule conique percé. → [La brousse du Rove (AOP)](fiche:brousse-du-rove)
 - **Corser** : Renforcer le goût. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
 - **Côtes de collet** (en : *neck end*) : Morceau du cou du veau, avec os, à chair goûteuse. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - **Coucher** : Déposer à la poche. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits), [Pâte à choux](fiche:pate-a-choux)

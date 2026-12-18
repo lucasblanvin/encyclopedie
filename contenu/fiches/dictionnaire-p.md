@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 116 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -30,6 +30,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Partie** : Poste de travail spécialisé. → [La brigade de cuisine](fiche:brigade)
 - **Parures** : Chutes de parage. → [Lever les filets d'un poisson](fiche:lever-filets), [Les taillages des légumes](fiche:taillages-legumes)
 - **Passe** : Poste où les plats sont contrôlés avant d'aller en salle. → [Le service, les annonces et la mise en place](fiche:annonces-service), [Auguste Escoffier](fiche:auguste-escoffier), [La brigade de cuisine](fiche:brigade)
+- **Passu** : Brocciu affiné. → [Le brocciu ou brocciu corse (AOP)](fiche:brocciu)
 - **Pasta all'uovo** : Pâte aux œufs. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
 - **Pasteurisation** : Traitement thermique modéré qui réduit fortement le nombre de microbes. → [Cuisson sous vide et à basse température](fiche:sous-vide-basse-temperature)
 - **Pasteuriser** (en : *to pasteurize*) : Chauffer modérément pour détruire les germes pathogènes. → [Le lait et les crèmes](fiche:lait-creme)

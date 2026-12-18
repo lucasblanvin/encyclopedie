@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -17,7 +17,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Façonner** : Donner sa forme définitive à une pâte ou à une préparation (pain, boulettes, croquettes). → [Pain de seigle d'Éric Kayser](fiche:pain-de-seigle-kayser)
 - **Faire la langue** : Pâte qui s'avance légèrement à la coupe sans couler. → [Le brie de Meaux (AOP)](fiche:brie-de-meaux)
 - **Faisander** (en : *to hang game*) : Laisser mûrir le gibier pour lui donner du goût. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
-- **Faisselle** : Moule percé où s'égoutte le caillé. → [Le mâconnais (AOP)](fiche:maconnais)
+- **Faisselle** : Moule percé ; fromage frais vendu dedans. → [Les fromages frais : fromage blanc, faisselle, petits-suisses](fiche:fromages-frais), [Le mâconnais (AOP)](fiche:maconnais)
 - **Fanes** (en : *greens, tops*) : Feuilles qui surmontent la racine (carotte, radis, navet). → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Farcir** : Garnir l'intérieur d'un aliment avec une farce. → [Les farces](fiche:farces)
 - **Farofa** : Farine de manioc grillée et assaisonnée. → [Le Brésil](fiche:bresil)
@@ -25,6 +25,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Favisme** (en : *favism*) : Maladie génétique liée à un déficit en G6PD, aggravée par la consommation de fèves. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Fermentation lactique** (en : *lactic fermentation*) : Transformation des sucres en acide lactique par des bactéries. → [Les choux](fiche:choux)
 - **Ferments du rouge** (en : *red smear bacteria*) : Bactéries qui colorent les croûtes lavées. → [Le munster ou munster-géromé (AOP)](fiche:munster)
+- **Fiadone** : Gâteau corse au brocciu. → [Le brocciu ou brocciu corse (AOP)](fiche:brocciu)
 - **Ficeler** : Maintenir une pièce avec de la ficelle de cuisine pour qu'elle garde sa forme à la cuisson. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
 - **Fiche de données de sécurité (FDS)** : Document du fabricant qui décrit les dangers d'un produit et les précautions. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
 - **Fiche technique** : Document qui décrit une recette : ingrédients, quantités, étapes, coût et rendement. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
@@ -43,6 +44,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fleurette** (en : *liquid fresh cream*) : Crème fraîche liquide. → [Le lait et les crèmes](fiche:lait-creme)
 - **Fleurines** : Fissures naturelles qui ventilent les caves. → [Le bleu des Causses (AOP)](fiche:bleu-des-causses), [Le roquefort (AOP)](fiche:roquefort)
 - **Flexitarien** : Qui réduit sans supprimer la viande. → [La cuisine végétale](fiche:cuisine-vegetale)
+- **Floculation** : Formation de flocons de protéines par la chaleur et l'acide. → [La brousse du Rove (AOP)](fiche:brousse-du-rove)
 - **Foin** (en : *choke*) : Partie poilue au centre de l'artichaut. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Foisonner** (en : *to aerate, to whip*) : Incorporer de l'air pour augmenter le volume. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly), [Le lait et les crèmes](fiche:lait-creme)
 - **Foncer** : Garnir un moule de pâte. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)

@@ -3054,7 +3054,74 @@
     {
      "id": "fr-frais",
      "titre": "Fromages de France — Frais, fondus et de lactosérum",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "fromages-frais",
+       "titre": "Les fromages frais : fromage blanc, faisselle, petits-suisses",
+       "type": "fromage",
+       "niveau": "CAP",
+       "resume": "Fromages non affinés : fromage blanc (fermentation principalement lactique), faisselle (égouttée dans son moule percé), petits-suisses, fromages frais à tartiner, ricotta et fromages de lactosérum. La mention « frais » oblige à une flore vivante à la vente. Usages en cuisine et en pâtisserie.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 507,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "brocciu",
+       "titre": "Le brocciu ou brocciu corse (AOP)",
+       "type": "fromage",
+       "niveau": "CAP",
+       "resume": "Fromage de lactosérum corse : petit-lait frais de brebis ou de chèvre, additionné de lait cru et entier, chauffé et salé. Tronconique, 250 g à 3 kg, frais ou affiné (passu). Base du fiadone, des beignets, des cannelloni. Appellation d'origine en 1983, AOC 1998, AOP.",
+       "saisons": [
+        "hiver",
+        "printemps"
+       ],
+       "numero": 504,
+       "difficulte": 1,
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "brousse-du-rove",
+       "titre": "La brousse du Rove (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Fromage de chèvre frais fermier, au lait entier de chèvres de race du Rove, obtenu par floculation du lait chauffé au vinaigre blanc, présenté dans son cornet conique. Arômes de lait frais et d'amande douce. AOC 2018, AOP 2020. Une des plus petites aires AOP.",
+       "saisons": [
+        "printemps",
+        "ete"
+       ],
+       "numero": 505,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "cancoillotte",
+       "titre": "La cancoillotte (IGP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Spécialité fromagère fondue de Franche-Comté : lait de vache écrémé, caillé en metton, affiné puis fondu avec eau ou lait, sel et beurre. Texture semi-liquide à filante, moins de 15 % de matière grasse, nature ou aromatisée (ail, vin jaune…). Froide sur du pain ou chaude en fondue. IGP 2022.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 506,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      }
+     ]
     },
     {
      "id": "mo-italie",
@@ -10189,7 +10256,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 83 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10200,7 +10267,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 124 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10233,7 +10300,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10255,7 +10322,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10277,7 +10344,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 116 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10299,7 +10366,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
