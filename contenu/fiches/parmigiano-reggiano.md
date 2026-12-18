@@ -1,8 +1,11 @@
 ---
 id: parmigiano-reggiano
-type: produit
+type: fromage
+charte: 2
 titre: Le parmigiano reggiano (AOP)
 niveau: CAP
+difficulte: 1
+badges: []
 resume: "Le roi des fromages italiens : pâte dure cuite à lente maturation, au lait de vache cru partiellement écrémé par affleurement, avec seulement du lait, du sel et de la présure de veau ; affinage de 12 mois minimum, idéal vers 24 mois. Fabrication, âges, choisir, cuisiner, et la différence avec le « parmesan »."
 saisons: [toute-annee]
 allergenes: [lait]
@@ -18,6 +21,14 @@ tags: [fromage, parmigiano-reggiano, parmesan, aop, dop, italie, emilie-romagne,
 | **Zone** | Provinces de Parme, Reggio d'Émilie, Modène, Bologne (rive gauche du Reno) et Mantoue (rive droite du Pô) |
 | **Affinage** | 12 mois minimum, dans la zone ; souvent 24 mois, jusqu'à 36 ou 48 mois |
 | **Signe** | AOP (DOP en italien) depuis 1996 |
+
+
+## Histoire {.histoire}
+
+- **Au Moyen Âge**, selon la filière, les premières fromageries naissent dans les monastères bénédictins et cisterciens de Parme et de Reggio d'Émilie, aux XIIe et XIIIe siècles ; le sel de Salsomaggiore permet de saler de grosses meules qui se conservent.
+- **Boccace**, dans le *Décaméron* (milieu du XIVe siècle), imagine le pays de Bengodi avec une montagne de parmesan râpé : le fromage était déjà connu bien au-delà de sa région.
+- **Le 27 juillet 1934**, les laiteries de Parme, Reggio, Modène et Mantoue (rive droite du Pô) fondent le Consorzio Interprovinciale Volontario Grana Tipico et adoptent une marque ovale ; Bologne (rive gauche du Reno) les rejoint en 1937.
+- **1996** : enregistrement européen en AOP.
 
 ## Parmigiano reggiano ou « parmesan » ?
 
@@ -56,6 +67,22 @@ En morceau, dans un papier alimentaire ou un film, dans le bas du réfrigérateu
 
 Savoir classer le parmigiano reggiano (pâte dure cuite, lait cru de vache), citer sa durée minimale d'affinage et l'utiliser en cuisine (pâtes, risotto).
 
+## Vocabulaire
+
+- **Grana** : nom des fromages italiens à pâte granuleuse (Parmigiano Reggiano, [Grana Padano](fiche:grana-padano)).
+- **Affleurement** : la crème remonte d'elle-même à la surface du lait au repos.
+- **Meules jumelles** : les deux fromages issus d'une même cuve.
+- **Battitura** : l'expertise des meules au petit marteau.
+- **Parmesan** (en : *Parmesan*) : traduction protégée dans l'Union européenne.
+
+## Recettes du manuel
+
+- [Le risotto aux champignons](fiche:risotto-champignons)
+
+## Voir aussi {.voir}
+
+- [Le grana padano](fiche:grana-padano) · [Le pecorino romano](fiche:pecorino-romano) · [Le comté](fiche:comte) · [Les fromages](fiche:fromages-bases)
+
 ## À retenir {.retenir}
 
 | Point | Repère |
@@ -72,3 +99,5 @@ Savoir classer le parmigiano reggiano (pâte dure cuite, lait cru de vache), cit
 - Consorzio del Parmigiano Reggiano, lignes directrices : maturation la plus typique vers 24 mois, jusqu'à 36 ou 48 mois ; mention « produit de montagne ».
 - ONAF (Organisation nationale des dégustateurs de fromage, Italie), fiche « Parmigiano Reggiano » : la plus longue maturation minimale des fromages AOP.
 - Règlement (CE) n° 1107/96 : enregistrement de la DOP en 1996.
+- Consorzio del Formaggio Parmigiano Reggiano, « Histoire du produit » et « Le Consortium et son histoire » : monastères bénédictins et cisterciens, Boccace et Bengodi, consortium du 27 juillet 1934, marque ovale, arrivée de Bologne en 1937 (archives historiques du Consortium).
+- *Avvenire*, « Grana, la disputa millenaria » : consortiums du Parmigiano Reggiano (1934) et du Grana Padano (1954), le Pô comme frontière.

@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 51 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -50,7 +50,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Résidu sec** : Minéraux restant après évaporation de l'eau, en mg/L. → [Les eaux](fiche:les-eaux)
 - **Rhizome** : Tige souterraine, gonflée de réserves (gingembre, curcuma, galanga). → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma)
 - **Rhodoïd** : Feuille plastique transparente pour chemiser les cercles. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses)
+- **Ricotta** : « recuite ». → [La ricotta (et la ricotta romana AOP)](fiche:ricotta)
+- **Ricotta salata** : Ricotta salée et séchée, à râper. → [La ricotta (et la ricotta romana AOP)](fiche:ricotta)
 - **Rigotte** : Petit fromage rond du Lyonnais et du Pilat. → [La rigotte de Condrieu (AOP)](fiche:rigotte-de-condrieu)
+- **Riserva** : Réserve, affinage long. → [Le grana padano (AOP)](fiche:grana-padano)
 - **Rissoler** : Colorer dans un corps gras chaud. → [Jus de veau corsé et jus lié](fiche:jus-de-veau), [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons)
 - **Riz créole** (en : *boiled rice*) : Riz cuit à grande eau puis égoutté. → [Le riz](fiche:riz-produit)
 - **Riz étuvé** (en : *parboiled rice*) : Riz précuit à la vapeur avant décorticage. → [Le riz](fiche:riz-produit)

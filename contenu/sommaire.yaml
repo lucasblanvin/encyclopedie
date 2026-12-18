@@ -338,7 +338,7 @@ livres:
       fiches: [fromages-frais, brocciu, brousse-du-rove, cancoillotte]
     - id: mo-italie
       titre: Fromages du monde — Italie
-      fiches: [parmigiano-reggiano, pecorino-romano, gorgonzola, mozzarella-di-bufala]
+      fiches: [parmigiano-reggiano, grana-padano, pecorino-romano, ricotta, gorgonzola, taleggio, fontina, mozzarella-di-bufala, burrata]
     - id: mo-espagne-portugal
       titre: Fromages du monde — Espagne et Portugal
       fiches: [manchego]

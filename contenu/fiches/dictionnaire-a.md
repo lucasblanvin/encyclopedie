@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 58 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 60 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -29,6 +29,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Acides gras essentiels** : Graisses que le corps ne sait pas fabriquer (oméga-3, oméga-6). → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
 - **Acrylamide** (en : *acrylamide*) : Substance qui se forme dans les aliments riches en amidon cuits à haute température et à sec. → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Affineur** : Celui qui fait vieillir les meules en cave. → [Le comté (AOP)](fiche:comte)
+- **Affleurement** : La crème remonte d'elle-même à la surface du lait au repos. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Aflatoxine** (en : *aflatoxin*) : Toxine de moisissure. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Agrément sanitaire** : Autorisation spéciale pour certaines activités (cuisines centrales, ateliers de transformation). → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Ail des ours** (en : *wild garlic, ramsons*) : *Allium ursinum*, ail sauvage des sous-bois. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
@@ -42,6 +43,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Alliacées** (en : *alliums*) : Plantes du genre *Allium* (oignon, ail, échalote, poireau). → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Allicine** (en : *allicin*) : Composé soufré au goût puissant formé quand on écrase l'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Allspice** : Piment de la Jamaïque (anglais). → [Les épices des Amériques (piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou)
+- **Alpeggio** : Alpage. → [La fontina (AOP)](fiche:fontina)
 - **Alpine** : Race de chèvre laitière des Alpes. → [Le chevrotin (AOP)](fiche:chevrotin)
 - **Amchur** : Poudre de mangue verte séchée. → [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
 - **Amylose** (en : *amylose*) : Molécule d'amidon qui rend les grains fermes et séparés. → [Le riz](fiche:riz-produit)

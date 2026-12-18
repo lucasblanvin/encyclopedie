@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 81 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -41,6 +41,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Scarpetta** : Le pain qu'on passe dans l'assiette pour saucer. → [L'Italie](fiche:italie)
 - **Se relâcher** : Redevenir liquide. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon)
 - **Seitan** : Gluten de blé cuit, à la texture de viande. → [La cuisine végétale](fiche:cuisine-vegetale)
+- **Semicotta** : Mi-cuite. → [La fontina (AOP)](fiche:fontina)
 - **Semola rimacinata** : Semoule de blé dur remoulue, très fine. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
 - **Semoule** (en : *semolina*) : Mouture granuleuse, surtout de blé dur. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Semoule de blé dur** (en : *durum wheat semolina*) : Farine granuleuse de blé dur, riche en gluten. → [Cuire les pâtes](fiche:cuisson-pates), [Les pâtes sèches](fiche:pates-seches-produit)
@@ -54,6 +55,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Shokunin** : Artisan qui consacre sa vie à son métier. → [Jiro Ono](fiche:jiro-ono)
 - **SHU** : *Scoville Heat Units*, unités Scoville. → [Les piments](fiche:les-piments)
 - **Sicot** : Reste de plume dans la peau. → [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille)
+- **Siero** : Lactosérum, petit-lait. → [La ricotta (et la ricotta romana AOP)](fiche:ricotta)
 - **Simmental française** : Race mixte lait et viande. → [Le laguiole (AOP)](fiche:laguiole)
 - **Singer** (en : *to dust with flour*) : Saupoudrer de farine. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon), [Les ragoûts (bruns et blancs)](fiche:ragouts), [Les roux (blanc, blond, brun)](fiche:roux), [Sauce tomate](fiche:sauce-tomate)
 - **Siphon** : Appareil qui foisonne une crème avec du gaz. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
@@ -77,8 +79,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sphérification** : Technique qui enferme un liquide dans une fine membrane gélifiée (alginate et calcium). → [Ferran Adrià](fiche:ferran-adria)
 - **Spore** : Forme de résistance de certaines bactéries, qui supporte la cuisson. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [Les procédés de conservation](fiche:procedes-conservation)
 - **Sporophore** (en : *fruiting body*) : La partie visible du champignon, que l'on mange. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
+- **Stagionatura** : Affinage. → [Le taleggio (AOP)](fiche:taleggio)
 - **Stigmate** : Partie femelle de la fleur, qui reçoit le pollen ; ce sont les filaments rouges. → [Le safran](fiche:safran)
 - **Stockfisch** (en : *stockfish*) : Cabillaud séché sans sel. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
+- **Stracchino** : Nom lombard de fromages jeunes à pâte molle. → [Le gorgonzola (AOP)](fiche:gorgonzola)
+- **Stracciatella** : Lambeaux de pâte filée dans la crème (de *stracciare*, déchirer). → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Street food** : Cuisine de rue. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Style** : La tige pâle qui relie les stigmates à la fleur. → [Le safran](fiche:safran)
 - **Succédané de caviar** (en : *caviar substitute*) : Œufs d'autres poissons préparés comme du caviar. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)

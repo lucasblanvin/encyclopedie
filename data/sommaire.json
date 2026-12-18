@@ -3130,46 +3130,144 @@
       {
        "id": "parmigiano-reggiano",
        "titre": "Le parmigiano reggiano (AOP)",
-       "type": "produit",
+       "type": "fromage",
        "niveau": "CAP",
        "resume": "Le roi des fromages italiens : pâte dure cuite à lente maturation, au lait de vache cru partiellement écrémé par affleurement, avec seulement du lait, du sel et de la présure de veau ; affinage de 12 mois minimum, idéal vers 24 mois. Fabrication, âges, choisir, cuisiner, et la différence avec le « parmesan ».",
        "saisons": [
         "toute-annee"
        ],
-       "numero": 270
+       "numero": 270,
+       "difficulte": 1,
+       "revu": "2026-12-18"
+      },
+      {
+       "id": "grana-padano",
+       "titre": "Le grana padano (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Le grand fromage à pâte dure cuite de la plaine du Pô : lait de vache cru partiellement écrémé, 32 provinces de cinq régions, 9 mois d'affinage minimum, « oltre 16 mesi » et « Riserva » au-delà de 20 mois. Le lysozyme est permis (sauf Trentingrana) : c'est une des différences avec le parmigiano reggiano.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 510,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
       },
       {
        "id": "pecorino-romano",
        "titre": "Le pecorino romano (AOP)",
-       "type": "produit",
-       "niveau": "CAP",
+       "type": "fromage",
+       "niveau": "BP",
        "resume": "Le fromage de brebis de la cuisine romaine : pâte dure cuite au lait de brebis entier et frais, salée et piquante, affinée au moins 5 mois (table) ou 8 mois (à râper), produite surtout en Sardaigne, mais aussi dans le Latium et la province de Grosseto. Le fromage de la carbonara, de l'amatriciana et du cacio e pepe.",
        "saisons": [
         "toute-annee"
        ],
-       "numero": 283
+       "numero": 283,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "revu": "2026-12-18"
+      },
+      {
+       "id": "ricotta",
+       "titre": "La ricotta (et la ricotta romana AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Fromage de lactosérum italien : le petit-lait est chauffé, les protéines remontent en flocons, on les égoutte. La ricotta romana AOP vient du lactosérum de lait entier de brebis du Latium, avec ajout possible de lait. Farces de pâtes fraîches, gâteaux, cannoli.",
+       "saisons": [
+        "hiver",
+        "printemps"
+       ],
+       "numero": 511,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
       },
       {
        "id": "gorgonzola",
        "titre": "Le gorgonzola (AOP)",
-       "type": "produit",
-       "niveau": "CAP",
+       "type": "fromage",
+       "niveau": "BP",
        "resume": "Le grand bleu italien, de Piémont et de Lombardie : pâte persillée au lait de vache entier pasteurisé, en deux types, dolce (crémeux, 50 à 150 jours) et piccante (ferme et corsé, 80 à 270 jours). Fabrication, choisir, conserver, cuisiner.",
        "saisons": [
         "toute-annee"
        ],
-       "numero": 167
+       "numero": 167,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "revu": "2026-12-18"
+      },
+      {
+       "id": "taleggio",
+       "titre": "Le taleggio (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Fromage lombard carré à croûte lavée rosée, pâte crue molle, lait de vache entier cru ou pasteurisé, 1,5 à 2,5 kg, 35 jours d'affinage minimum. Pâte fondante sous la croûte, parfois plus ferme au centre. Né dans le Val Taleggio (Bergame).",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 512,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "fontina",
+       "titre": "La fontina (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Le fromage de la Vallée d'Aoste : pâte mi-cuite grasse, lait cru entier d'une seule traite de vaches de race valdôtaine, meules d'environ 9 kg, 80 jours d'affinage minimum. Fontina d'alpage de juin à septembre. La base de la fonduta valdôtaine.",
+       "saisons": [
+        "ete",
+        "automne",
+        "hiver"
+       ],
+       "numero": 509,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
       },
       {
        "id": "mozzarella-di-bufala",
        "titre": "La mozzarella di bufala campana (AOP)",
-       "type": "produit",
+       "type": "fromage",
        "niveau": "CAP",
        "resume": "La seule mozzarella AOP : fromage frais à pâte filée au lait de bufflonne entier et frais, de Campanie et de zones voisines (Latium, Pouilles, Molise). À ne pas confondre avec la « mozzarella di latte di bufala ». Fabrication, choisir, conserver, cuisiner.",
        "saisons": [
         "toute-annee"
        ],
-       "numero": 242
+       "numero": 242,
+       "difficulte": 1,
+       "revu": "2026-12-18"
+      },
+      {
+       "id": "burrata",
+       "titre": "La burrata (et la burrata di Andria IGP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Pochette de pâte filée au lait de vache, remplie de stracciatella (pâte filée effilochée à la main et crème). Née à Andria (Pouilles) dans les années 1920. IGP depuis 2016, 100 g à 1 kg. À manger dans les 24 à 48 heures, à température ambiante, juste assaisonnée.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 508,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
       }
      ]
     },
@@ -10245,7 +10343,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 58 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 60 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10256,7 +10354,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 83 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10267,7 +10365,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 124 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 126 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10278,7 +10376,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 52 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10289,7 +10387,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 65 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10300,7 +10398,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 114 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10322,7 +10420,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 84 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10344,7 +10442,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 116 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 119 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10355,7 +10453,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 51 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10366,7 +10464,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 81 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10377,7 +10475,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 96 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

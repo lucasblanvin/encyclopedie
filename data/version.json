@@ -1,6 +1,14 @@
 {
- "version": "53ac1cbd8c",
+ "version": "cab82849b5",
  "nouveautes": [
+  {
+   "date": "2026-12-18",
+   "titre": "Les fromages (7) : l'Italie",
+   "details": [
+    "Parmigiano reggiano, pecorino romano, gorgonzola et mozzarella di bufala refaits (avec leur histoire)",
+    "Nouvelles fiches : grana padano, taleggio, fontina, burrata et ricotta"
+   ]
+  },
   {
    "date": "2026-12-18",
    "titre": "Les fromages (6) : frais, fondus et de lactosérum",
@@ -1248,5 +1256,5 @@
    ]
   }
  ],
- "fiches": 507
+ "fiches": 512
 }

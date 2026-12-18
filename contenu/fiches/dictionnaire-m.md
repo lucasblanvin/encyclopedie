@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 84 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -26,9 +26,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Manakish** : Galette levantine au za'atar. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
 - **Manchonner** (en : *to french the bones*) : Dégager l'os du bout d'une côte ou d'une aile. → [L'agneau et le mouton](fiche:agneau-produit), [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille), [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Mandoline à truffe** (en : *truffle slicer*) : Petit outil pour tailler la truffe en lamelles. → [Les truffes](fiche:truffes-produit)
+- **Mandorla gessata** : Cœur crayeux (comme une « amande de plâtre »). → [Le taleggio (AOP)](fiche:taleggio)
 - **Manech** : Race de brebis laitière basque. → [L'ossau-iraty (AOP)](fiche:ossau-iraty)
 - **Mange-tout** (en : *mangetout, snow pea*) : Pois ou haricot dont on mange la gousse entière. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Maniguette** : Graine de paradis, *Aframomum melegueta*. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
+- **Manteca** : Pâte filée garnie de beurre. → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Mantecare** (en : *to toss, to finish in the sauce*) : Lier un risotto au beurre et au parmesan, hors du feu. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz), [L'Italie](fiche:italie), [Les pâtes sèches](fiche:pates-seches-produit)
 - **Marc de Bourgogne** (en : *marc de Bourgogne, grape pomace brandy*) : Eau-de-vie de marc de raisin, AOC. → [L'époisses (AOP)](fiche:epoisses)
 - **Marche en avant** (en : *forward flow principle*) : Principe d'organisation : les produits avancent du sale vers le propre, sans retour en arrière ni croisement. → [Les familles de légumes](fiche:legumes-familles), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant)
@@ -44,6 +46,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Masala** : Mélange d'épices (sec ou en pâte). → [L'Inde](fiche:inde), [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
 - **Masquer** : Recouvrir entièrement un aliment ou un gâteau d'une couche de sauce, de crème ou de glaçage. → [Crème au beurre](fiche:creme-au-beurre)
 - **Masser** : Devenir épais et granuleux (au contact de l'eau ou par surchauffe). → [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
+- **Masseria** : Grande ferme des Pouilles. → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Matelote** (en : *matelote, fish stew in wine*) : Poissons de rivière cuits au vin. → [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
 - **Matignon** : Garniture aromatique émincée finement, suée au beurre. → [Poêler (cuisson en cocotte)](fiche:poeler)
 - **Maturation**, **rassis** (en : *ageing*) : Attendrissement naturel de la viande au froid. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
@@ -55,6 +58,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Méthanisation** : Transformation des biodéchets en biogaz. → [Anti-gaspillage, déchets et cuisine durable](fiche:anti-gaspillage)
 - **Méthode Dieulefit** : Affinage lavé et prolongé. → [Le picodon (AOP)](fiche:picodon)
 - **Metton** : Petit fromage de lait écrémé en grains, base de la cancoillotte. → [La cancoillotte (IGP)](fiche:cancoillotte)
+- **Meules jumelles** : Les deux fromages issus d'une même cuve. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Meunière** (en : *à la meunière*) : Fariné, cuit au beurre, servi au beurre noisette, citron et persil. → [Cuire les poissons](fiche:cuire-poissons), [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit), [Sole meunière](fiche:sole-meuniere)
 - **Mezzé** : Assortiment de petits plats partagés. → [Le Liban](fiche:liban)
 - **Mi-cuit** (en : *mi-cuit, half-cooked*) : Cuit à basse température ou pasteurisé. → [Le foie gras](fiche:foie-gras-produit)
@@ -85,8 +89,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Moulage à la louche** : Caillé déposé à la louche dans les moules. → [Le pouligny-saint-pierre (AOP)](fiche:pouligny-saint-pierre)
 - **Mouné** : Provisions préparées pour l'hiver. → [Le Liban](fiche:liban)
 - **Mousseline** : Farce fine montée à la crème. → [Les farces](fiche:farces), [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons)
+- **Mozzatura** : Le geste de couper la pâte filée à la main. → [La mozzarella di bufala campana (AOP)](fiche:mozzarella-di-bufala)
 - **Mqualli, mhammer** : Sauce jaune (gingembre, safran) ; sauce rouge (paprika, cumin). → [Le Maroc](fiche:maroc)
 - **Mulard** (en : *mulard duck*) : Canard croisé pour le foie gras. → [Le foie gras](fiche:foie-gras-produit)
+- **Mungitura** : Traite. → [La fontina (AOP)](fiche:fontina)
 - **Mycélium** (en : *mycelium*) : Réseau de filaments du champignon dans son support. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Mycologue** (en : *mycologist*) : Spécialiste des champignons. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Mycorhize** (en : *mycorrhiza*) : Association entre les racines d'un arbre et un champignon. → [Les truffes](fiche:truffes-produit)

@@ -1,8 +1,11 @@
 ---
 id: pecorino-romano
-type: produit
+type: fromage
+charte: 2
 titre: Le pecorino romano (AOP)
-niveau: CAP
+niveau: BP
+difficulte: 1
+badges: []
 resume: "Le fromage de brebis de la cuisine romaine : pâte dure cuite au lait de brebis entier et frais, salée et piquante, affinée au moins 5 mois (table) ou 8 mois (à râper), produite surtout en Sardaigne, mais aussi dans le Latium et la province de Grosseto. Le fromage de la carbonara, de l'amatriciana et du cacio e pepe."
 saisons: [toute-annee]
 allergenes: [lait]
@@ -19,6 +22,13 @@ tags: [fromage, pecorino-romano, pecorino, aop, dop, italie, sardaigne, latium, 
 | **Signe** | AOP |
 
 Malgré son nom, environ **94 %** de la production vient aujourd'hui de **Sardaigne**. C'est le plus important fromage de brebis AOP d'Italie.
+
+
+## Histoire {.histoire}
+
+- **Le nom** signifie « de Rome » : le pecorino romano est le fromage de brebis traditionnel de la campagne romaine.
+- **Aujourd'hui**, l'essentiel de la production (94 %) se fait en **Sardaigne**, qui fait partie de l'aire avec le Latium et la province de Grosseto.
+- **AOP** : cahier des charges modifié en 2009 (*Journal officiel de l'UE*).
 
 ## La fabrication
 
@@ -55,6 +65,21 @@ Pecorino sardo, pecorino toscano, pecorino siciliano (AOP) ; « pecorino » veut
 
 Savoir distinguer pecorino romano (brebis, très salé) et parmigiano reggiano (vache), et citer les recettes romaines qui l'utilisent.
 
+## Vocabulaire
+
+- **Pecorino** : fromage de brebis (de *pecora*, brebis).
+- **Da tavola** / **da grattugia** : de table / à râper.
+- **Cacio e pepe** : pâtes au pecorino et au poivre, plat romain.
+- **Termizzazione** : thermisation du lait.
+
+## Recettes du manuel
+
+- [Les spaghetti carbonara](fiche:spaghetti-carbonara)
+
+## Voir aussi {.voir}
+
+- [Le parmigiano reggiano](fiche:parmigiano-reggiano) · [La ricotta](fiche:ricotta) · [L'ossau-iraty](fiche:ossau-iraty) · [Les fromages](fiche:fromages-bases)
+
 ## À retenir {.retenir}
 
 | Point | Repère |
@@ -72,3 +97,4 @@ Savoir distinguer pecorino romano (brebis, très salé) et parmigiano reggiano (
 - ONAF, fiche « Pecorino Romano » : salage, élevage au pâturage, types « da tavola » et « da grattugia ».
 - *Gambero Rosso*, « Alla scoperta del Pecorino Romano DOP » : 94 % de la production en Sardaigne ; 80 % des fromages de brebis AOP d'Italie.
 - Visit Tuscany, « Il Pecorino Romano DOP » : ferments lactiques thermophiles autochtones.
+- Arsial (agence régionale du Latium), fiche « Pecorino Romano DOP » : zone Latium, Sardaigne, province de Grosseto.

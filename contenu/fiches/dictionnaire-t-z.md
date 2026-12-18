@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 96 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -35,6 +35,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Température à cœur** : Température au centre du produit. → [Les températures réglementaires](fiche:temperatures-reglementaires)
 - **Tempérer** (en : *to temper*) : Réchauffer doucement (liaison) ; ou faire cristalliser le chocolat. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines)
 - **Tendron** (en : *veal breast riblets*) : Morceau de la poitrine, avec des cartilages, à braiser ou à pocher. → [Le veau](fiche:veau)
+- **Termizzazione** : Thermisation du lait. → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Terroir** : Un lieu, ses produits et ses savoir-faire. → [Alain Chapel](fiche:alain-chapel)
 - **Thali** : Plateau-repas de petits bols. → [L'Inde](fiche:inde)
 - **Timbale** (en : *timbale, deep serving dish*) : Récipient creux et rond de service. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
@@ -65,6 +66,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Transhumance** (en : *transhumance*) : Montée des troupeaux en montagne l'été. → [L'ossau-iraty (AOP)](fiche:ossau-iraty)
 - **Tréfilage** (en : *extrusion*) : Mise en forme de la pâte en la poussant à travers une filière. → [Les pâtes sèches](fiche:pates-seches-produit)
 - **Trempage** (en : *soaking*) : Réhydratation dans l'eau froide. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
+- **Trentingrana** : Grana padano du Trentin, sans lysozyme. → [Le grana padano (AOP)](fiche:grana-padano)
 - **Trichine** (en : *Trichinella*) : Ver parasite. → [Le porc](fiche:porc-produit)
 - **Tripier** (en : *tripe butcher, offal butcher*) : Commerçant spécialisé dans les abats. → [Les abats](fiche:abats)
 - **Triple-crème** (en : *triple-cream*) : Fromage enrichi en crème, avec au moins 75 % de matière grasse sur l'extrait sec selon l'usage courant (repère du manuel). → [Le brillat-savarin (IGP)](fiche:brillat-savarin)

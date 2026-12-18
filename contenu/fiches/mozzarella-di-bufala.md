@@ -1,8 +1,11 @@
 ---
 id: mozzarella-di-bufala
-type: produit
+type: fromage
+charte: 2
 titre: La mozzarella di bufala campana (AOP)
 niveau: CAP
+difficulte: 1
+badges: []
 resume: "La seule mozzarella AOP : fromage frais à pâte filée au lait de bufflonne entier et frais, de Campanie et de zones voisines (Latium, Pouilles, Molise). À ne pas confondre avec la « mozzarella di latte di bufala ». Fabrication, choisir, conserver, cuisiner."
 saisons: [toute-annee]
 allergenes: [lait]
@@ -16,6 +19,14 @@ tags: [fromage, mozzarella, bufala, aop, dop, italie, campanie, pate-filee, frai
 | **Lait** | Bufflonne, **entier et frais** (jamais congelé) ; cru, thermisé ou pasteurisé |
 | **Zone** | Campanie (provinces de Caserte et de Salerne entières, une partie de Naples et de Bénévent), une partie du Latium (Frosinone, Latina, Rome), de la province de Foggia (Pouilles) et Venafro (Molise) |
 | **Signe** | AOP depuis 1996 ; seule mozzarella en AOP |
+
+
+## Histoire {.histoire}
+
+- **Le buffle** serait arrivé en Italie du Sud au haut Moyen Âge ; les marais des plaines du Volturno et du Sele, formés vers le XIe siècle, lui conviennent ; les chroniques le mentionnent à partir des XIIe et XIIIe siècles.
+- **XIIe siècle** : les moines du monastère de San Lorenzo, à Capoue, offrent aux pèlerins une « mozza » ou « provatura » (fumée) avec un morceau de pain.
+- **Le nom** vient de *mozzare*, couper : la pâte filée est tranchée entre le pouce et l'index.
+- **1996** : enregistrement en AOP.
 
 ## La vraie mozzarella di bufala
 
@@ -47,6 +58,21 @@ Crue avant tout : salade caprese (tomate, basilic, huile d'olive), avec du jambo
 
 Savoir ce qu'est une pâte filée (mozzarella, burrata, provolone, scamorza) et lire l'étiquette d'une AOP.
 
+## Vocabulaire
+
+- **Pâte filée** (en : *pasta filata, stretched curd*).
+- **Mozzatura** : le geste de couper la pâte filée à la main.
+- **Bufflonne** : femelle du buffle (race méditerranéenne italienne).
+- **Fior di latte** : mozzarella au lait de vache.
+
+## Recettes du manuel
+
+- [La pizza margherita](fiche:pizza-margherita)
+
+## Voir aussi {.voir}
+
+- [La burrata](fiche:burrata) · [La ricotta](fiche:ricotta) · [Les fromages frais](fiche:fromages-frais) · [Les fromages](fiche:fromages-bases)
+
 ## À retenir {.retenir}
 
 | Point | Repère |
@@ -63,3 +89,5 @@ Savoir ce qu'est une pâte filée (mozzarella, burrata, provolone, scamorza) et 
 - *Disciplinare* et document de modification de la DOP (*Journal officiel de l'UE*, 2007) : lait entier et frais pour exclure le lait congelé, acidification par le petit-lait des fabrications précédentes, communes des provinces de Bénévent, Caserte, Naples, Salerne, Frosinone, Latina, Rome, Foggia et Isernia.
 - Commission européenne, fiche « Mozzarella di Bufala Campana PDO » : blanc porcelaine, texture crémeuse, lait frais de bufflonne.
 - Consorzio della Mozzarella di Bufala Campana, « La perla gastronomica del Sud » : reconnaissance européenne en 1996, seule mozzarella en DOP.
+- Consorzio di Tutela della Mozzarella di Bufala Campana, « Le saviez-vous ? » (histoire) et Google Arts & Culture : moines de San Lorenzo à Capoue, mozza ou provatura, étymologie *mozzare*.
+- ONAF, fiche « Mozzarella di bufala campana » (histoire) : arrivée du buffle, marais du Volturno et du Sele, mentions à partir des XIIe-XIIIe siècles.

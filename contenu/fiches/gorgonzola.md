@@ -1,8 +1,11 @@
 ---
 id: gorgonzola
-type: produit
+type: fromage
+charte: 2
 titre: Le gorgonzola (AOP)
-niveau: CAP
+niveau: BP
+difficulte: 1
+badges: []
 resume: "Le grand bleu italien, de Piémont et de Lombardie : pâte persillée au lait de vache entier pasteurisé, en deux types, dolce (crémeux, 50 à 150 jours) et piccante (ferme et corsé, 80 à 270 jours). Fabrication, choisir, conserver, cuisiner."
 saisons: [toute-annee]
 allergenes: [lait]
@@ -17,6 +20,14 @@ tags: [fromage, gorgonzola, aop, dop, italie, piemont, lombardie, pate-persillee
 | **Zone** | Piémont (notamment Novare) et Lombardie |
 | **Types** | **Dolce** (9 à 13,5 kg, 50 à 150 jours) ; **piccante** (80 à 270 jours) ; **piccola piccante** (petit format, 60 à 200 jours) |
 | **Signe** | Appellation d'origine depuis 1955, AOP depuis 1996 |
+
+
+## Histoire {.histoire}
+
+- **Le « stracchino de Gorgonzola »** : le premier nom de ce fromage, aussi appelé « stracchino vert », venait du bourg de Gorgonzola, aux portes de Milan.
+- **1955** : appellation d'origine reconnue en Italie.
+- **14 mai 1970** : naissance à Novare du Consortium de protection du gorgonzola.
+- **12 juin 1996** : enregistrement en AOP.
 
 ## Dolce ou piccante
 
@@ -49,6 +60,17 @@ Bien emballé, en boîte fermée, dans le bas du réfrigérateur ; le **dolce se
 
 Savoir citer des fromages à pâte persillée (roquefort, bleu d'Auvergne, fourme d'Ambert, gorgonzola, stilton) et le rôle du *Penicillium roqueforti* et du perçage.
 
+## Vocabulaire
+
+- **Erborinato** : persillé.
+- **Stracchino** : nom lombard de fromages jeunes à pâte molle.
+- **Dolce** / **piccante** : doux / piquant.
+- **Persillage** (en : *blue veining*).
+
+## Voir aussi {.voir}
+
+- [Le roquefort](fiche:roquefort) · [Le stilton](fiche:stilton) · [Le taleggio](fiche:taleggio) · [Les fromages](fiche:fromages-bases)
+
 ## À retenir {.retenir}
 
 | Point | Repère |
@@ -67,3 +89,5 @@ Savoir citer des fromages à pâte persillée (roquefort, bleu d'Auvergne, fourm
 - Province de Brescia, fiche « Gorgonzola DOP » : salage à sec, affinage à 8-10 °C, perçage des meules, humidité de 90 à 95 %.
 - *National Geographic*, « Gorgonzola : on the trail of Italian cheese » : lait entier pasteurisé, sans additifs ni conservateurs.
 - *Gazzetta del Gusto*, « Gorgonzola DOP » : *Penicillium roqueforti* et levures ajoutés au lait.
+- Consorzio per la Tutela del Formaggio Gorgonzola (Google Arts & Culture et site du consortium) : « stracchino di Gorgonzola » ou « stracchino verde », consortium né le 14 mai 1970 à Novare, AOP du 12 juin 1996.
+- Université de Milan (AIR Unimi) : consortium de Novare en 1970, après la fusion de deux associations créées en 1968.

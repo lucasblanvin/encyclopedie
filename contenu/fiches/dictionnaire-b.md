@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 83 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -29,6 +29,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Barista** : Spécialiste de la préparation du café. → [Le café](fiche:le-cafe)
 - **Bâtonnets** : Taillage en petites baguettes ; la jardinière mesure 4 à 5 mm d'épaisseur et 3,5 à 5 cm de long. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Batterie** : Ensemble des ustensiles de cuisson. → [La brigade de cuisine](fiche:brigade), [Le matériel de cuisine](fiche:materiel-cuisine)
+- **Battitura** : L'expertise des meules au petit marteau. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Battuto** : En Italie, hachis aromatique cru (oignon, carotte, céleri, parfois ail ou pancetta) ; cuit doucement dans la matière grasse, il devient le soffritto. → [L'Italie](fiche:italie)
 - **Bavarois** : Entremets à base de crème anglaise ou de purée de fruits, gélatine et crème fouettée. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses)
 - **Baveuse** : Omelette encore crémeuse au centre. → [Les cuissons des œufs](fiche:oeufs-cuissons)
@@ -93,8 +94,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bssaha** : « À ta santé », bon appétit. → [Le Maroc](fiche:maroc)
 - **Bûche** : Fromage en forme de cylindre allongé. → [Le sainte-maure-de-touraine (AOP)](fiche:sainte-maure-de-touraine)
 - **¡Buen provecho!** : Bon appétit. → [Le Mexique](fiche:mexique)
+- **Bufflonne** : Femelle du buffle (race méditerranéenne italienne). → [La mozzarella di bufala campana (AOP)](fiche:mozzarella-di-bufala)
 - **Bulbe** (en : *bulb*) : Organe souterrain fait de feuilles serrées et gonflées de réserves. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Buron** : Abri d'estive en pierre où l'on fabriquait le fromage. → [Le cantal ou fourme de Cantal (AOP)](fiche:cantal), [Le laguiole (AOP)](fiche:laguiole), [Le salers (AOP)](fiche:salers)
+- **Burrata** : De *burro*, beurre. → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Butternut** (en : *butternut squash*) : Courge musquée en forme de poire, à chair dense. → [Les courges](fiche:courges-produit)
 - **Byssus** : Filaments par lesquels la moule s'accroche. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages)
 

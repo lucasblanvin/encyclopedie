@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 52 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -14,6 +14,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 ## D
 
+- **Da tavola** / **da grattugia** : De table / à râper. → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Dal** : Légumineuse sèche, et le plat qu'on en fait. → [L'Inde](fiche:inde)
 - **Darne** (en : *steak, cross-section cut*) : Tranche épaisse d'un gros poisson rond, coupée perpendiculairement à l'arête. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Dashi** (en : *dashi*) : Bouillon japonais de kombu et de bonite. → [Les algues](fiche:les-algues)
@@ -54,6 +55,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Détrempe** : Pâte de farine, eau et sel, sans beurre. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **DGCCRF** : Direction générale de la concurrence, de la consommation et de la répression des fraudes. → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **DLC** : Date limite de consommation. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage)
+- **Dolce** / **piccante** : Doux / piquant. → [Le gorgonzola (AOP)](fiche:gorgonzola)
 - **DOP, IGP** : Appellation et indication géographique protégées. → [L'Italie](fiche:italie)
 - **Dorer** : Badigeonner de dorure (œuf battu) pour donner une belle couleur à la cuisson ; aussi : colorer en cuisant. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Dorure** (en : *egg wash*) : Œuf battu passé au pinceau pour faire briller. → [L'œuf de poule](fiche:oeuf)
