@@ -3278,13 +3278,87 @@
       {
        "id": "manchego",
        "titre": "Le queso manchego (AOP)",
-       "type": "produit",
-       "niveau": "CAP",
+       "type": "fromage",
+       "niveau": "BP",
        "resume": "Le grand fromage de brebis espagnol, de la Manche : pâte pressée au lait de brebis de race manchega, cru ou pasteurisé, affinage de 30 jours (petits formats) à 60 jours minimum et 2 ans maximum. Fresco, semicurado, curado. Fabrication, choisir, servir.",
        "saisons": [
         "toute-annee"
        ],
-       "numero": 222
+       "numero": 222,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "revu": "2026-12-18"
+      },
+      {
+       "id": "idiazabal",
+       "titre": "L'idiazabal (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Fromage de brebis du Pays basque et de Navarre : lait cru de brebis latxa et carranzana, pâte pressée non cuite, 60 jours d'affinage minimum, 1 à 3,5 kg, nature ou fumé. Arômes de lait de brebis, de présure et parfois de fumée.",
+       "saisons": [
+        "ete",
+        "automne",
+        "hiver"
+       ],
+       "numero": 515,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "cabrales",
+       "titre": "Le cabrales (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Le grand bleu des Asturies : lait cru de vache, de brebis, de chèvre ou leur mélange, persillage naturel, affinage de deux à quatre mois en grottes calcaires du massif des Picos de Europa. Goût piquant, puissant. Autrefois enveloppé de feuilles d'érable sycomore.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 513,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "torta-del-casar",
+       "titre": "La torta del Casar (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Fromage d'Estrémadure à pâte très crémeuse, presque coulante : lait cru de brebis merinas et entrefinas, caillé à la présure végétale de chardon (Cynara cardunculus), 60 jours d'affinage minimum. On ouvre le dessus et on le mange à la cuillère. Goût intense, légèrement amer.",
+       "saisons": [
+        "printemps",
+        "ete"
+       ],
+       "numero": 519,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "serra-da-estrela",
+       "titre": "Le queijo Serra da Estrela (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Le grand fromage de brebis du Portugal : lait cru de brebis bordaleira ou churra mondegueira, caillé à la fleur de chardon, pâte semi-molle beurrée. 30 jours d'affinage minimum ; « velho » (vieux) à partir de 120 jours, plus ferme.",
+       "saisons": [
+        "hiver",
+        "printemps"
+       ],
+       "numero": 517,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
       }
      ]
     },
@@ -3295,13 +3369,81 @@
       {
        "id": "gruyere",
        "titre": "Le gruyère (AOP suisse et IGP française)",
-       "type": "produit",
+       "type": "fromage",
        "niveau": "CAP",
        "resume": "Le grand fromage de la Suisse romande : pâte pressée cuite au lait cru, meules de 25 à 40 kg, affinage de 5 mois minimum sur des planches d'épicéa, jusqu'à 18 mois. Et le gruyère français, IGP, avec ses trous. Fabrication, âges, choisir, cuisiner.",
        "saisons": [
         "toute-annee"
        ],
-       "numero": 172
+       "numero": 172,
+       "difficulte": 1,
+       "revu": "2026-12-18"
+      },
+      {
+       "id": "emmentaler",
+       "titre": "L'emmentaler (AOP suisse)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Le géant aux grands trous : lait de vache cru, cuve en cuivre, caillé chauffé à 52-55 °C, meules de 75 à 120 kg (90 kg en moyenne), affinage de 4 mois minimum. Les trous viennent des bactéries propioniques. Goût doux, noisette.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 514,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "vacherin-fribourgeois",
+       "titre": "Le vacherin fribourgeois (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Fromage du canton de Fribourg à pâte mi-dure, crémeuse et fondante, au lait cru ou thermisé, affiné 9 à 24 semaines sur épicéa. Le fromage de la fondue moitié-moitié (avec le gruyère) et de la fondue fribourgeoise, tiède et 100 % vacherin.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 520,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "tete-de-moine",
+       "titre": "La tête de moine (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Fromage du Jura suisse, né à l'abbaye de Bellelay : lait cru, pâte mi-dure fine, petites meules de 10 à 15 cm, affinage de 75 jours minimum sur épicéa. Il ne se coupe pas : il se racle en rosettes à la girolle.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 518,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "raclette-du-valais",
+       "titre": "La raclette du Valais (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Le fromage à raclette d'origine : lait cru entier de vache, pâte mi-dure grasse, meules de 29 à 31 cm et 4,6 à 5,8 kg, nom gravé sur le talon, 3 mois d'affinage minimum. Le mot « raclette » seul n'est pas protégé ; « Raclette du Valais » l'est.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 516,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
       }
      ]
     },
@@ -10343,7 +10485,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 60 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10354,7 +10496,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 87 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10365,7 +10507,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 126 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 131 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10398,7 +10540,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 114 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 119 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10409,7 +10551,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10420,7 +10562,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 84 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 87 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10442,7 +10584,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 119 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10453,7 +10595,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 59 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10475,7 +10617,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

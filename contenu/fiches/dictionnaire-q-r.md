@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 59 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -19,12 +19,16 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Quasi** (en : *rump of veal*) : Morceau tendre du haut du cuisseau, à rôtir ou à poêler. → [Le veau](fiche:veau)
 - **Quatre-épices** : Poivre, muscade, girofle, cannelle ou gingembre. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france)
 - **¡Que aproveche!** : Bon appétit. → [L'Espagne](fiche:espagne)
+- **Queijo** : Fromage (portugais). → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
 - **Quenelle** (en : *quenelle*) : Farce moulée à la cuillère et pochée. → [Les farces](fiche:farces), [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
+- **Queso azul** : Fromage bleu. → [Le cabrales (AOP)](fiche:cabrales)
 ## R
 
 - **Rabattre** : Dégazer la pâte en la repliant. → [Pâte à brioche](fiche:pate-brioche)
 - **Râble** (en : *saddle of hare or rabbit*) : Dos du lièvre et du lapin. → [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit)
 - **Racine pivotante** (en : *taproot*) : Racine principale qui s'enfonce verticalement et grossit en stockant des réserves. → [Les légumes racines et tubercules](fiche:legumes-racines)
+- **Raclabilité** : Aptitude à faire des rosettes. → [La tête de moine (AOP)](fiche:tete-de-moine)
+- **Racler** : Gratter la pâte fondue avec un couteau. → [La raclette du Valais (AOP)](fiche:raclette-du-valais)
 - **Rafle** (en : *stalk, stem*) : Charpente de la grappe de raisin. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Rafraîchir** : Refroidir rapidement dans l'eau glacée. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
 - **Ragoût** : Pièces de viande cuites dans un liquide lié, à couvert ; brun (avec coloration) ou blanc. → [Les ragoûts (bruns et blancs)](fiche:ragouts)
@@ -64,6 +68,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rogue** (en : *roe*) : Œufs de poisson. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Rondeau** : Grande casserole basse à deux anses, pour braiser et cuire en sauce. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Rooibos** : Arbuste sud-africain dont on infuse les feuilles oxydées. → [Les infusions et tisanes](fiche:infusions-tisanes)
+- **Rosette** : Copeau de fromage raclé en fleur. → [La tête de moine (AOP)](fiche:tete-de-moine)
 - **Rôtir** : Cuire au four ou à la broche, à feu vif, avec de la matière grasse, en arrosant. → [Rôtir](fiche:rotir)
 - **Rôtisseur** : Cuisinier spécialiste des rôtis (dans la brigade, le chef de partie rôtisseur). → [Alain Passard](fiche:alain-passard), [Rôtir](fiche:rotir)
 - **Rouissage** : Trempage des baies mûres pour en retirer la peau et obtenir le poivre blanc. → [Les poivres](fiche:poivres)

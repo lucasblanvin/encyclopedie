@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -14,6 +14,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 ## T
 
+- **Tablard** : Planche d'épicéa de la cave d'affinage. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere)
 - **Tadka** : Graines frites dans l'huile chaude, en Inde. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines), [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes), [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
 - **Tadka (tarka)** : Épices frites dans le ghee versées sur un plat. → [L'Inde](fiche:inde)
 - **Tahini (tahiné)** : Purée de sésame. → [Le Liban](fiche:liban)
@@ -38,6 +39,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Termizzazione** : Thermisation du lait. → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Terroir** : Un lieu, ses produits et ses savoir-faire. → [Alain Chapel](fiche:alain-chapel)
 - **Thali** : Plateau-repas de petits bols. → [L'Inde](fiche:inde)
+- **Thermisé** : Chauffé doucement, moins que pasteurisé. → [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
 - **Timbale** (en : *timbale, deep serving dish*) : Récipient creux et rond de service. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - **Tisane** : Boisson de plantes, préparée par infusion, décoction ou macération. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **TMS** : Troubles musculosquelettiques (douleurs du dos, des épaules, des poignets). → [La sécurité au travail en cuisine](fiche:securite-cuisine)
@@ -54,6 +56,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Toque** : Coiffe du cuisinier, qui fait partie de la tenue et retient les cheveux. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 - **Torréfaction** : Cuisson des grains verts. → [Le café](fiche:le-cafe)
 - **Torréfier** (en : *to toast, to roast*) : Griller à sec. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Les ragoûts (bruns et blancs)](fiche:ragouts)
+- **Torta** : Galette ; fromage de brebis crémeux. → [La torta del Casar (AOP)](fiche:torta-del-casar)
 - **Tourage** : Donner les tours. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Tourner** : Tailler en forme régulière ([tourner](fiche:tourner-legumes)). → [Le beurre blanc](fiche:beurre-blanc), [Tourner les légumes](fiche:tourner-legumes)
 - **Tourner un artichaut** (en : *to turn an artichoke*) : Le parer au couteau jusqu'au fond. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
@@ -98,6 +101,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Vanilline** : La principale molécule aromatique de la vanille, aussi fabriquée industriellement. → [La vanille](fiche:vanille)
 - **Vanner** : Remuer une sauce qui refroidit. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Velouté et sauces blanches dérivées](fiche:sauce-veloutee)
 - **Veau sous la mère** (en : *suckler-reared veal*) : Veau qui tète le lait au pis de sa mère jusqu'à l'abattage. → [Le veau](fiche:veau)
+- **Velho** : Vieux, affiné. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
 - **Velouté** : Sauce mère blanche à base de fond ; aussi un potage lié (velouté de légumes). → [Velouté et sauces blanches dérivées](fiche:sauce-veloutee)
 - **Venaison** : Chair du grand gibier. → [Les marinades et les saumures](fiche:marinades)
 - **Vercors** : Massif des Préalpes entre Isère et Drôme. → [Le bleu du Vercors-Sassenage (AOP)](fiche:bleu-du-vercors-sassenage)
@@ -113,6 +117,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## Y
 
 - **Yam** : Salade acidulée et piquante. → [La Thaïlande](fiche:thailande)
+- **Yerbacuajo** : Nom local des fleurs de chardon qui caillent le lait. → [La torta del Casar (AOP)](fiche:torta-del-casar)
 - **Yeux** (en : *eyes*) : Trous de l'emmental. → [Les emmentals : emmental de Savoie et emmental français est-central (IGP)](fiche:emmentals)
 - **Yōshoku** : Plats japonais d'inspiration occidentale. → [La cuisine fusion](fiche:cuisine-fusion)
 ## Z

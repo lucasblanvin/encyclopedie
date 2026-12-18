@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -70,6 +70,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Lamelles** (en : *gills*) : Fines lames sous le chapeau. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Laminer** : Étaler la pâte au laminoir. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
 - **Lardoire** : Grosse aiguille creuse pour larder. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
+- **Latxa** : Race de brebis basque. → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Lavette** : Chiffon de nettoyage. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
 - **Le Colonel** : Surnom du livarot, pour ses cinq galons. → [Le livarot (AOP)](fiche:livarot)
 - **Lectine** (en : *lectin*) : Protéine toxique des haricots crus. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)

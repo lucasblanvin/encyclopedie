@@ -341,10 +341,10 @@ livres:
       fiches: [parmigiano-reggiano, grana-padano, pecorino-romano, ricotta, gorgonzola, taleggio, fontina, mozzarella-di-bufala, burrata]
     - id: mo-espagne-portugal
       titre: Fromages du monde — Espagne et Portugal
-      fiches: [manchego]
+      fiches: [manchego, idiazabal, cabrales, torta-del-casar, serra-da-estrela]
     - id: mo-suisse
       titre: Fromages du monde — Suisse
-      fiches: [gruyere]
+      fiches: [gruyere, emmentaler, vacherin-fribourgeois, tete-de-moine, raclette-du-valais]
     - id: mo-iles-britanniques
       titre: Fromages du monde — Îles Britanniques
       fiches: [stilton]

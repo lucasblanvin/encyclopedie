@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 119 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -37,6 +37,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pasteurisation** : Traitement thermique modéré qui réduit fortement le nombre de microbes. → [Cuisson sous vide et à basse température](fiche:sous-vide-basse-temperature)
 - **Pasteuriser** (en : *to pasteurize*) : Chauffer modérément pour détruire les germes pathogènes. → [Le lait et les crèmes](fiche:lait-creme)
 - **Pastillage** : Pâte de sucre glace et de gélatine (ou gomme), qui durcit en séchant ; sert aux décors. → [Antonin Carême](fiche:antonin-careme)
+- **Pastoreo** : Pâturage. → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Pastırma** : Bœuf séché enrobé de pâte de fenugrec. → [Sumac, fenugrec, nigelle, mahaleb et citron noir](fiche:sumac-fenugrec-nigelle)
 - **Pâte à bombe** : Jaunes fouettés avec un sirop cuit. → [Crème au beurre](fiche:creme-au-beurre)
 - **Pâte à choux** : Panade d'eau ou de lait, de beurre et de farine, desséchée puis additionnée d'œufs ; elle gonfle et se creuse à la cuisson. → [Pâte à choux](fiche:pate-a-choux)
@@ -91,9 +92,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pistoles** : Pastilles de chocolat. → [Chocolat, ganache et tempérage](fiche:ganache-chocolat)
 - **Pithiviers** : Gâteau feuilleté rond à la crème d'amande, du nom de la ville du Loiret. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
 - **Placenta** : Membrane blanche intérieure du piment, la plus piquante. → [Les piments](fiche:les-piments)
+- **Plágano** : Érable sycomore (*Acer pseudoplatanus*). → [Le cabrales (AOP)](fiche:cabrales)
 - **Plantain** (en : *plantain*) : Banane à cuire. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Plaque de caséine** (en : *casein label*) : Petite plaque comestible qui identifie un fromage. → [Le reblochon ou reblochon de Savoie (AOP)](fiche:reblochon)
 - **Plat signature** : Plat emblématique d'un chef. → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
+- **Pleita** : Bande d'alfa tressé qui servait de moule. → [Le queso manchego (AOP)](fiche:manchego)
 - **Plié** : Enveloppé dans des feuilles. → [Le banon (AOP)](fiche:banon)
 - **Plonge** : Zone de lavage de la vaisselle et des ustensiles. → [La marche en avant et l'organisation des locaux](fiche:marche-en-avant)
 - **Pluches** : Sommités de feuilles d'herbes. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)

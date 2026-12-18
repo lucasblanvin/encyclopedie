@@ -1,8 +1,11 @@
 ---
 id: gruyere
-type: produit
+type: fromage
+charte: 2
 titre: Le gruyère (AOP suisse et IGP française)
 niveau: CAP
+difficulte: 1
+badges: []
 resume: "Le grand fromage de la Suisse romande : pâte pressée cuite au lait cru, meules de 25 à 40 kg, affinage de 5 mois minimum sur des planches d'épicéa, jusqu'à 18 mois. Et le gruyère français, IGP, avec ses trous. Fabrication, âges, choisir, cuisiner."
 saisons: [toute-annee]
 allergenes: [lait]
@@ -20,6 +23,15 @@ tags: [fromage, gruyere, aop, igp, suisse, fribourg, pate-pressee-cuite, lait-cr
 | **Signe** | AOP en Suisse ; « Gruyère d'alpage » pour les fromages d'été en montagne |
 
 Le nom vient de la région de la **Gruyère**, dans le canton de Fribourg.
+
+
+## Histoire {.histoire}
+
+- **1115** : la charte de fondation du prieuré clunisien de **Rougemont**, dans le comté de Gruyère, mentionne la fabrication d'un fromage à pâte pressée cuite.
+- **1221** : la grue apparaît dans les armoiries du comte Rodolphe III de Gruyère ; elle est restée l'emblème de la région.
+- **6 juillet 2001** : AOC en Suisse, après le dépôt du dossier en 1998 par l'Interprofession du Gruyère, créée en 1997.
+- **1er décembre 2011** : la reconnaissance mutuelle entre la Suisse et l'Union européenne assure au Gruyère la protection AOP en Europe.
+- **En France**, le gruyère a obtenu une AOC par décret du 28 mars 2007, abrogée en 2012 au profit d'une IGP.
 
 ## La fabrication
 
@@ -56,6 +68,21 @@ Dans un papier alimentaire, dans le bas du réfrigérateur ; le sortir 1 h avant
 
 Savoir classer le gruyère (pâte pressée cuite, lait cru de vache), le distinguer du comté et de l'emmental, et l'utiliser en gratin et en fondue.
 
+## Vocabulaire
+
+- **Gruyère d'alpage** : fabriqué l'été sur les alpages.
+- **Tablard** : planche d'épicéa de la cave d'affinage.
+- **Marque de caséine** : plaque d'identification posée sur la meule.
+- **Moitié-moitié** : fondue gruyère et vacherin fribourgeois.
+
+## Recettes du manuel
+
+- [La fondue savoyarde au reblochon](fiche:fondue-reblochon-meilleur) (les fondues à base de fromages à pâte pressée cuite sont traitées avec les fondues).
+
+## Voir aussi {.voir}
+
+- [Le vacherin fribourgeois](fiche:vacherin-fribourgeois) · [L'emmentaler](fiche:emmentaler) · [La tête de moine](fiche:tete-de-moine) · [Le comté](fiche:comte) · [Le beaufort](fiche:beaufort) · [Les fromages](fiche:fromages-bases)
+
 ## À retenir {.retenir}
 
 | Point | Repère |
@@ -76,3 +103,6 @@ Savoir classer le gruyère (pâte pressée cuite, lait cru de vache), le disting
 - *Elle* Belgique, « Quel Gruyère AOP choisir ? » : Classic (5 à 9 mois), Réserve (10 mois et plus), 400 litres pour une meule de 35 kg.
 - CNAOL et INAO, « Produits laitiers AOP/AOC : les chiffres clés 2012 » : décret de l'AOC Gruyère abrogé le 30 octobre 2012, enregistrement en IGP.
 - INAO, fiche produit et document unique de l'IGP « Gruyère » : lait cru, meule de 53 à 63 cm, trous de la taille d'un pois à une cerise, affinage de 4 mois minimum.
+- OFAG, résumé de la demande d'enregistrement du Gruyère : nom du comté de Gruyère, charte de Rougemont (1115), armoiries de Rodolphe III (1221).
+- OMPI, présentation de l'Interprofession du Gruyère (2022) : dates clés 1115, 1997, 1998, 6 juillet 2001, 1er décembre 2011.
+- Assemblée nationale, rapport d'information n° 2368 (2010) : AOC suisse en 2001, AOC française par décret du 28 mars 2007.

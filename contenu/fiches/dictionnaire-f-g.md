@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 114 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 119 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -23,6 +23,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Farofa** : Farine de manioc grillée et assaisonnée. → [Le Brésil](fiche:bresil)
 - **Faux fond** : Petite planche de bois posée sous le fromage. → [Le chevrotin (AOP)](fiche:chevrotin)
 - **Favisme** (en : *favism*) : Maladie génétique liée à un déficit en G6PD, aggravée par la consommation de fèves. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
+- **Fendant** : Vin blanc du Valais (chasselas). → [La raclette du Valais (AOP)](fiche:raclette-du-valais)
 - **Fermentation lactique** (en : *lactic fermentation*) : Transformation des sucres en acide lactique par des bactéries. → [Les choux](fiche:choux)
 - **Ferments du rouge** (en : *red smear bacteria*) : Bactéries qui colorent les croûtes lavées. → [Le munster ou munster-géromé (AOP)](fiche:munster)
 - **Fiadone** : Gâteau corse au brocciu. → [Le brocciu ou brocciu corse (AOP)](fiche:brocciu)
@@ -46,6 +47,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fleurines** : Fissures naturelles qui ventilent les caves. → [Le bleu des Causses (AOP)](fiche:bleu-des-causses), [Le roquefort (AOP)](fiche:roquefort)
 - **Flexitarien** : Qui réduit sans supprimer la viande. → [La cuisine végétale](fiche:cuisine-vegetale)
 - **Floculation** : Formation de flocons de protéines par la chaleur et l'acide. → [La brousse du Rove (AOP)](fiche:brousse-du-rove)
+- **Flor de cardo** : Fleur de chardon. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
 - **Foin** (en : *choke*) : Partie poilue au centre de l'artichaut. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Foisonner** (en : *to aerate, to whip*) : Incorporer de l'air pour augmenter le volume. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly), [Le lait et les crèmes](fiche:lait-creme)
 - **Foncer** : Garnir un moule de pâte. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
@@ -58,12 +60,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Food truck** : Camion-cuisine. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Forestière** (en : *forestière, with mushrooms*) : Garniture aux champignons. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Fouler** : Presser dans le chinois (à éviter pour un fond clair). → [Fond blanc de veau](fiche:fond-blanc-veau)
+- **Four à raclette** : Appareil qui chauffe la demi-meule. → [La raclette du Valais (AOP)](fiche:raclette-du-valais)
 - **Fourme** : Nom ancien des grands fromages d'Auvergne (du latin *forma*, moule). → [Le cantal ou fourme de Cantal (AOP)](fiche:cantal), [La fourme d'Ambert (AOP)](fiche:fourme-d-ambert)
 - **Fraise** (en : *caul, mesentery*) : Mésentère (membrane de l'intestin) du veau. → [Les abats](fiche:abats)
 - **Fraiser** : Écraser une pâte avec la paume. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Frasage** : Première phase du pétrissage : mélanger farine et eau à petite vitesse jusqu'à une pâte homogène. → [Pain de seigle d'Éric Kayser](fiche:pain-de-seigle-kayser)
 - **Frémir** : Être au bord de l'ébullition.
 - **Frémissement** : Quelques petites bulles en surface, environ 90 à 95 °C. → [Pocher, cuire à la vapeur, en papillote](fiche:pocher-vapeur)
+- **Fresco**, **semicurado**, **curado**, **viejo** : Frais, mi-affiné, affiné, vieux (repère du manuel pour « viejo »). → [Le queso manchego (AOP)](fiche:manchego)
 - **Fricandeau** : Pièce de veau piquée et braisée. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
 - **Fricassée** : Ragoût à blanc de volaille ou de veau raidi au beurre. → [Les ragoûts (bruns et blancs)](fiche:ragouts)
 - **Frire** : Cuire en plongeant dans un bain de matière grasse très chaude. → [Frire](fiche:frire)
@@ -98,7 +102,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ghee** : Beurre clarifié cuit. → [L'Inde](fiche:inde)
 - **Gigue**, **cuissot** (en : *haunch*) : Cuisse du grand gibier. → [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit)
 - **Gin khao** : Manger (littéralement « manger du riz »). → [La Thaïlande](fiche:thailande)
-- **Girolle** (en : *chanterelle, girolle*) : Champignon jaune à plis. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
+- **Girolle** (en : *chanterelle, girolle*) : Champignon jaune à plis. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit), [La tête de moine (AOP)](fiche:tete-de-moine)
 - **Givre** : Cristaux de vanilline à la surface d'une gousse. → [La vanille](fiche:vanille)
 - **Glace de viande** : Fond brun réduit jusqu'à une consistance sirupeuse, qui se fige en refroidissant. → [Glaces et demi-glace](fiche:glace-demi-glace)
 - **Glacer** : Rendre brillant (légumes, viande, sauce dorée à la salamandre, glaçage). → [Les sauces de poisson](fiche:sauces-poisson), [Tourner les légumes](fiche:tourner-legumes)
@@ -128,6 +132,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gros boulé** : Stade de cuisson du sucre vers 118 à 121 °C. → [Les meringues (française, italienne, suisse)](fiche:meringues)
 - **Gros bovin** (en : *adult bovine*) : Bovin de 8 mois et plus. → [Le bœuf](fiche:boeuf-produit)
 - **Gruau** (en : *strong flour, high-protein flour*) : Farine riche en gluten. → [Céréales, farines et amidons](fiche:farines-cereales)
+- **Gruyère d'alpage** : Fabriqué l'été sur les alpages. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere)
 - **Gsaa** : Grand plat pour rouler le couscous. → [Le Maroc](fiche:maroc)
 - **Gulyás** : Goulasch, soupe de bœuf au paprika. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 

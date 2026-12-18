@@ -1,6 +1,15 @@
 {
- "version": "cab82849b5",
+ "version": "69daf92603",
  "nouveautes": [
+  {
+   "date": "2026-12-18",
+   "titre": "Les fromages (8) : Espagne, Portugal et Suisse",
+   "details": [
+    "Manchego et gruyère refaits (avec leur histoire)",
+    "Nouvelles fiches : idiazabal, cabrales, torta del Casar, serra da Estrela",
+    "Et en Suisse : emmentaler, vacherin fribourgeois, tête de moine, raclette du Valais"
+   ]
+  },
   {
    "date": "2026-12-18",
    "titre": "Les fromages (7) : l'Italie",
@@ -1256,5 +1265,5 @@
    ]
   }
  ],
- "fiches": 512
+ "fiches": 520
 }

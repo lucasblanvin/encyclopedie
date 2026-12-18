@@ -194,6 +194,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 18/12/2026 | Étape 4, Fromages, lot 8b : Espagne, Portugal, Suisse | Réécrits : Manchego, Gruyère (histoire, vocabulaire, liens). Créés : Idiazabal, Cabrales, Torta del Casar, Queijo Serra da Estrela, Emmentaler, Vacherin fribourgeois, Tête de Moine, Raclette du Valais |
 | 18/12/2026 | Étape 4, Fromages, lot 8a : fromages d'Italie | Réécrits : Parmigiano Reggiano, Pecorino Romano, Gorgonzola, Mozzarella di Bufala (histoire, vocabulaire, liens). Créés : Grana Padano, Taleggio, Fontina, Burrata (IGP 2016), Ricotta (ricotta romana AOP 2005) |
 | 18/12/2026 | Étape 4, Fromages, lot 7 : frais, fondus, lactosérum | Créés : Les fromages frais (fromage blanc, faisselle, petits-suisses ; décret 2007-628), Brocciu (lactosérum, AO 1983, AOC 1998, passu), Brousse du Rove (floculation au vinaigre, cornet, AOC 2018, AOP 2020), Cancoillotte (metton, IGP 2022) |
 | 18/12/2026 | Étape 4, Fromages, lot 6 : fromages de chèvre | Crottin de Chavignol réécrit. Créés : Valençay (AOC 1998, 11 jours), Pouligny-Saint-Pierre (1972), Selles-sur-Cher, Sainte-Maure de Touraine (paille gravée, 1990), Chabichou du Poitou (AOP 1996), Mothais sur feuille (AOP du 11 juin 2026), Banon (caillé présure, feuilles de châtaignier), Pélardon (AOP 2001), Picodon (méthode Dieulefit), Rocamadour (35 g), Charolais (fiche « charolais-fromage », AOC 2010), Mâconnais (AOC 2006), Chevrotin (pâte pressée, croûte lavée), Rigotte de Condrieu (AOC 2009) |

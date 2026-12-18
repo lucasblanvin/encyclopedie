@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 87 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -16,7 +16,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Babeurre** (en : *buttermilk*) : Liquide qui reste après le barattage. → [Le beurre et les matières grasses](fiche:beurre-matieres-grasses), [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
 - **Babeurre** (en : *buttermilk*) ; **lait ribot** : Babeurre fermenté breton. → [Les laits fermentés et les yaourts](fiche:laits-fermentes-produit)
-- **Bactéries propioniques** : Bactéries qui forment les trous et le goût de noisette. → [Les emmentals : emmental de Savoie et emmental français est-central (IGP)](fiche:emmentals)
+- **Bactéries propioniques** : Bactéries qui font les trous. → [L'emmentaler (AOP suisse)](fiche:emmentaler), [Les emmentals : emmental de Savoie et emmental français est-central (IGP)](fiche:emmentals)
 - **Badi elaichi** : La grande cardamome, noire. → [La cardamome](fiche:cardamome)
 - **Baharat** : Mot arabe qui signifie « épices » : mélange du Moyen-Orient à dominante de poivre, avec piment de la Jamaïque, cannelle et girofle. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
 - **Baie** (en : *berry*) : Fruit charnu à pépins (raisin, groseille, myrtille). → [Les familles de fruits](fiche:fruits-familles)
@@ -27,6 +27,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Barder** (en : *to bard*) : Envelopper d'une barde de lard ([ficeler, barder](fiche:ficeler-barder-larder)). → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
 - **Barème** : Couple temps et température d'un traitement thermique. → [Les procédés de conservation](fiche:procedes-conservation)
 - **Barista** : Spécialiste de la préparation du café. → [Le café](fiche:le-cafe)
+- **Baserrikoa** : De ferme (basque). → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Bâtonnets** : Taillage en petites baguettes ; la jardinière mesure 4 à 5 mm d'épaisseur et 3,5 à 5 cm de long. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Batterie** : Ensemble des ustensiles de cuisson. → [La brigade de cuisine](fiche:brigade), [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Battitura** : L'expertise des meules au petit marteau. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
