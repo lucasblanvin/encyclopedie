@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 106 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -17,9 +17,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Façonner** : Donner sa forme définitive à une pâte ou à une préparation (pain, boulettes, croquettes). → [Pain de seigle d'Éric Kayser](fiche:pain-de-seigle-kayser)
 - **Faire la langue** : Pâte qui s'avance légèrement à la coupe sans couler. → [Le brie de Meaux (AOP)](fiche:brie-de-meaux)
 - **Faisander** (en : *to hang game*) : Laisser mûrir le gibier pour lui donner du goût. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
+- **Faisselle** : Moule percé où s'égoutte le caillé. → [Le mâconnais (AOP)](fiche:maconnais)
 - **Fanes** (en : *greens, tops*) : Feuilles qui surmontent la racine (carotte, radis, navet). → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Farcir** : Garnir l'intérieur d'un aliment avec une farce. → [Les farces](fiche:farces)
 - **Farofa** : Farine de manioc grillée et assaisonnée. → [Le Brésil](fiche:bresil)
+- **Faux fond** : Petite planche de bois posée sous le fromage. → [Le chevrotin (AOP)](fiche:chevrotin)
 - **Favisme** (en : *favism*) : Maladie génétique liée à un déficit en G6PD, aggravée par la consommation de fèves. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Fermentation lactique** (en : *lactic fermentation*) : Transformation des sucres en acide lactique par des bactéries. → [Les choux](fiche:choux)
 - **Ferments du rouge** (en : *red smear bacteria*) : Bactéries qui colorent les croûtes lavées. → [Le munster ou munster-géromé (AOP)](fiche:munster)
@@ -79,6 +81,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Garde-manger** : Poste de la brigade chargé des préparations froides ; aussi : le local froid où l'on stocke. → [La brigade de cuisine](fiche:brigade)
 - **Gari** : Gingembre mariné au vinaigre, servi avec les sushis. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma)
 - **Garniture aromatique** (en : *aromatic garnish, mirepoix*) : Légumes (oignon, carotte, céleri, poireau) qui parfument un fond ou une cuisson. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
+- **Garrigue** : Végétation basse des collines calcaires méditerranéennes. → [Le pélardon (AOP)](fiche:pelardon)
 - **Garum** : Sauce fermentée (à l'origine romaine, à base de poisson) ; Noma en fait avec toutes sortes de produits. → [René Redzepi](fiche:rene-redzepi)
 - **Gastéropode** (en : *gastropod*) : Mollusque à une coquille. → [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit)
 - **Gastronomie moléculaire** : Étude scientifique des transformations des aliments en cuisine (Hervé This). → [Pierre Gagnaire](fiche:pierre-gagnaire)

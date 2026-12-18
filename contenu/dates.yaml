@@ -23,6 +23,7 @@ badiane-gingembre-curcuma: {publie: avant-reprise}
 baeckeoffe-nasti: {publie: avant-reprise}
 baguette-kayser: {publie: avant-reprise}
 baiao-de-dois-oliveira: {publie: avant-reprise}
+banon: {publie: 2026-12-18}
 bar-vapeur-gingembre: {publie: avant-reprise}
 bavarois-mousses: {publie: avant-reprise}
 beaufort: {publie: avant-reprise, revu: 2026-12-18}
@@ -64,11 +65,14 @@ cedric-grolet: {publie: avant-reprise}
 cepages-blancs: {publie: avant-reprise}
 cepages-rouges: {publie: avant-reprise}
 cephalopodes-produit: {publie: 2026-12-17, revu: 2026-12-18}
+chabichou-du-poitou: {publie: 2026-12-18}
 champignons-produit: {publie: avant-reprise, revu: 2026-12-17}
 champignons-sauvages-produit: {publie: 2026-12-17, revu: 2026-12-18}
 chaource: {publie: 2026-12-18}
 chapon-brocciu-andrews: {publie: avant-reprise}
+charolais-fromage: {publie: 2026-12-18}
 chermoula-msouli: {publie: avant-reprise}
+chevrotin: {publie: 2026-12-18}
 chimichurri-mallmann: {publie: avant-reprise}
 chine: {publie: avant-reprise}
 chocolat-chaud: {publie: avant-reprise}
@@ -105,7 +109,7 @@ creme-glacee-vanille-gaudin: {publie: avant-reprise}
 creme-patissiere: {publie: avant-reprise}
 croissant-kayser: {publie: avant-reprise}
 croque-monsieur-brahimi: {publie: avant-reprise}
-crottin-de-chavignol: {publie: avant-reprise}
+crottin-de-chavignol: {publie: avant-reprise, revu: 2026-12-18}
 cuire-poissons: {publie: avant-reprise}
 cuisine-au-feu: {publie: avant-reprise}
 cuisine-bourgeoise: {publie: avant-reprise}
@@ -250,6 +254,7 @@ liban: {publie: avant-reprise}
 limonade-mcmahon: {publie: avant-reprise}
 liqueurs-aperitifs: {publie: avant-reprise}
 livarot: {publie: 2026-12-18}
+maconnais: {publie: 2026-12-18}
 magret-seche: {publie: avant-reprise}
 manchego: {publie: avant-reprise}
 mapo-tofu: {publie: avant-reprise}
@@ -273,6 +278,7 @@ mont-d-or: {publie: 2026-12-18}
 monter-au-beurre-reduire: {publie: avant-reprise}
 moqueca-camarao-paim: {publie: avant-reprise}
 morbier: {publie: 2026-12-18}
+mothais-sur-feuille: {publie: 2026-12-18}
 moules-saint-jacques-coquillages: {publie: avant-reprise, revu: 2026-12-17}
 mozzarella-di-bufala: {publie: avant-reprise}
 munster: {publie: avant-reprise, revu: 2026-12-18}
@@ -320,10 +326,12 @@ pates-fraiches: {publie: avant-reprise}
 pates-seches-produit: {publie: 2026-12-17, revu: 2026-12-18}
 paul-bocuse: {publie: avant-reprise}
 pecorino-romano: {publie: avant-reprise}
+pelardon: {publie: 2026-12-18}
 perail: {publie: 2026-12-18}
 pesto-genovese: {publie: avant-reprise}
 petits-pois-le-quellec: {publie: avant-reprise}
 philippe-conticini: {publie: avant-reprise}
+picodon: {publie: 2026-12-18}
 pierre-gagnaire: {publie: avant-reprise}
 pierre-herme: {publie: avant-reprise}
 piment-espelette: {publie: avant-reprise, revu: 2026-12-17}
@@ -354,6 +362,7 @@ poulet-curry-rouge-basilic: {publie: avant-reprise}
 poulet-gong-bao: {publie: avant-reprise}
 poulet-olives-citrons-confits: {publie: avant-reprise}
 poulet-saute-chasseur: {publie: avant-reprise}
+pouligny-saint-pierre: {publie: 2026-12-18}
 pozole-rojo: {publie: avant-reprise}
 praires-feu-cadre: {publie: avant-reprise}
 preparer-cephalopodes: {publie: avant-reprise}
@@ -376,10 +385,12 @@ regimes-particuliers: {publie: avant-reprise}
 reglementation-hygiene: {publie: avant-reprise}
 rene-redzepi: {publie: avant-reprise}
 rhums-gins-vodkas: {publie: avant-reprise}
+rigotte-de-condrieu: {publie: 2026-12-18}
 rillettes-esprit-nicolas: {publie: avant-reprise}
 risotto-champignons: {publie: avant-reprise}
 riz-produit: {publie: 2026-12-17, revu: 2026-12-18}
 riz-saute-yangzhou: {publie: avant-reprise}
+rocamadour: {publie: 2026-12-18}
 romesco-andres: {publie: avant-reprise}
 roquefort: {publie: avant-reprise, revu: 2026-12-18}
 roti-legumes-algues-lhorphelin: {publie: avant-reprise}
@@ -391,6 +402,7 @@ saint-jacques-eryngii-vallee: {publie: avant-reprise}
 saint-jacques-gingembre-perrodin: {publie: avant-reprise}
 saint-marcellin: {publie: 2026-12-18}
 saint-nectaire: {publie: avant-reprise, revu: 2026-12-18}
+sainte-maure-de-touraine: {publie: 2026-12-18}
 salade-asperges-camdeborde: {publie: avant-reprise}
 salers: {publie: 2026-12-18}
 salmorejo-cordobes: {publie: avant-reprise}
@@ -413,6 +425,7 @@ sciences-aliments: {publie: avant-reprise}
 securite-cuisine: {publie: avant-reprise}
 sel-nitrite: {publie: avant-reprise}
 sel-vinaigres-condiments: {publie: avant-reprise}
+selles-sur-cher: {publie: 2026-12-18}
 semoules-graines-produit: {publie: 2026-12-17, revu: 2026-12-18}
 service-du-vin: {publie: avant-reprise}
 service-fromages: {publie: 2026-12-18}
@@ -464,6 +477,7 @@ traiteur-buffets: {publie: avant-reprise}
 truffes-cacao-rey: {publie: avant-reprise}
 truffes-produit: {publie: 2026-12-17, revu: 2026-12-18}
 truite-fumee-meder: {publie: avant-reprise}
+valencay: {publie: 2026-12-18}
 vanille: {publie: avant-reprise}
 veau: {publie: 2026-12-17, revu: 2026-12-18}
 veau-artichauts-risdonne: {publie: avant-reprise}

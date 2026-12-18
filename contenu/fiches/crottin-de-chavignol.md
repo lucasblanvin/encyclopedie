@@ -1,86 +1,111 @@
 ---
 id: crottin-de-chavignol
-type: produit
-titre: Le crottin de Chavignol (AOP)
+type: fromage
+charte: 2
+titre: "Le crottin de Chavignol ou chavignol (AOP)"
 niveau: CAP
-resume: "Le petit chèvre du Sancerrois : lait de chèvre cru et entier, caillé lactique, affinage de 10 jours minimum, de frais à repassé. Avec les autres grands chèvres AOP du Centre-Val de Loire (selles-sur-cher, pouligny-saint-pierre, valençay, sainte-maure-de-touraine). Fabrication, affinages, choisir, cuisiner."
+difficulte: 1
+badges: [examen]
+resume: "Le petit chèvre du Sancerrois : lait de chèvre cru et entier, caillé lactique, petit cylindre plat de 60 g minimum, affinage de 10 jours minimum, de frais à repassé. AOC 1976, AOP 1996. Le fromage du chèvre chaud."
 saisons: [printemps, ete, automne]
 allergenes: [lait]
-tags: [fromage, chevre, crottin-de-chavignol, chavignol, aop, sancerre, centre-val-de-loire, lait-cru]
+tags: [fromage, chèvre, crottin de Chavignol, chavignol, AOP, Sancerre, Berry, Centre-Val de Loire, lait cru, examen]
 ---
-## Carte d'identité
+Le **crottin de Chavignol** est le petit chèvre du **Sancerrois**, dans le Berry : un cylindre plat, légèrement bombé, au lait cru et entier, qui se mange frais, mi-sec, bleuté ou très sec (« repassé »). C'est le fromage du **chèvre chaud**.
+
+## Identité
 
 | | |
 | --- | --- |
 | **Noms** | « Crottin de Chavignol » ou « Chavignol » |
 | **Famille** | Fromage de chèvre, pâte molle à caillé lactique |
 | **Lait** | Chèvre, **cru et entier** |
-| **Zone** | Sancerrois : une partie du Cher, de la Nièvre et du Loiret |
+| **Aire** | Sancerrois : une partie du Cher, de la Nièvre et du Loiret |
 | **Format** | Petit cylindre plat, légèrement bombé ; 60 g minimum à la vente |
-| **Affinage** | 10 jours minimum après le démoulage |
-| **Signe** | Appellation d'origine depuis 1976, AOP |
+| **Affinage** | 10 jours minimum ; idéal autour de 20 jours selon la filière |
+| **Signe** | AOC en 1976, AOP en 1996 |
 
-## Un peu d'histoire
+## Histoire {.histoire}
 
-Les fromages de chèvre du Sancerrois sont appelés « crottins de Chavignol » depuis longtemps ; ils sont cités dans une statistique du Cher de 1829. À la fin du XIXe siècle, le phylloxéra, en détruisant une partie des vignes, a libéré des terres pour les chèvres et développé la production. Dans cette région, chaque ferme avait des chèvres, des vignes et des céréales.
+- **Cité dans une statistique du Cher de 1829**, le fromage de chèvre du Sancerrois porte depuis longtemps le nom du village de Chavignol.
+- **Le phylloxéra**, à la fin du XIXe siècle, détruit une partie des vignes : les terres libérées accueillent davantage de chèvres.
+- **Une région de polyculture** : chaque ferme avait des chèvres, des vignes et des céréales.
+- **L'appellation** est reconnue en **1976**, AOP en 1996.
 
-## La fabrication
+## Fabrication et affinage
 
-1. **Le lait cru et entier** est caillé surtout par les **ferments lactiques** (coagulation lactique lente), avec très peu de présure.
-2. **Moulage** du caillé dans de petits moules, **égouttage** (environ 24 h).
-3. **Démoulage, salage**.
-4. **Affinage** de 10 jours minimum : le fromage perd près de la moitié de son poids et sa croûte se forme.
+1. **Lait cru et entier**, caillé surtout par les ferments lactiques (coagulation lente), avec très peu de présure.
+2. **Moulage** dans de petits moules, **égouttage** d'environ 24 heures.
+3. **Démoulage**, **salage**.
+4. **Affinage** en hâloir, 10 jours minimum : le fromage perd près de la moitié de son poids et sa croûte se forme.
 
-## Les degrés d'affinage
+## Saison idéale
 
-Le chavignol se vend à différents âges, chacun avec son goût :
+Du printemps à l'automne, saison du lait de chèvre (repère du manuel).
 
-| Degré | Aspect | Goût |
-| --- | --- | --- |
-| **Frais / jeune** (10 jours et plus) | Croûte fine ivoire, pâte blanche et crémeuse | Lacté, frais, légèrement acide |
-| **Mi-sec** | Croûte qui se couvre de moisissures blanches | Plus marqué, noisette |
-| **Bleuté, bleu** | Croûte couverte de moisissures bleues | Corsé, goût de chèvre affirmé |
-| **Repassé** | Très sec, dur, presque cassant | Puissant, piquant |
+## Dégustation
 
-## Les autres grands chèvres AOP du Centre-Val de Loire
+- **Frais ou jeune** (10 jours et plus) : croûte fine ivoire, pâte blanche et crémeuse, goût lacté et légèrement acide.
+- **Mi-sec** : croûte couverte de moisissures blanches, goût plus marqué, noisette.
+- **Bleuté, bleu** : croûte bleue, goût de chèvre affirmé.
+- **Repassé** : très sec, presque cassant, puissant et piquant ; il se râpe.
 
-- **Selles-sur-cher** : disque aux bords biseautés, croûte cendrée (poudre de charbon de bois et sel), 10 jours d'affinage ; pâte onctueuse, goût salé, acide et amer, notes de champignon.
-- **Pouligny-saint-pierre** : pyramide haute, moulée à la louche, 10 jours d'affinage minimum ; AO depuis 1972.
-- **Valençay** : pyramide tronquée cendrée.
-- **Sainte-maure-de-touraine** : bûche cendrée traversée d'une paille de seigle.
+## Achat, conservation, service
+
+- **Conserver** dans une boîte ou sous cloche, dans le bas du réfrigérateur : un chèvre continue de sécher et de s'affiner. Sortir 30 minutes à 1 heure avant.
+- **Lait cru** : déconseillé aux femmes enceintes (sauf cuit à cœur), aux jeunes enfants et aux personnes fragiles.
+
+## Accords
+
+Le **sancerre blanc** (sauvignon), vin de la même terre ; aussi pouilly-fumé, menetou-salon.
 
 ## En cuisine
 
-Le **chèvre chaud** sur toast et salade (un crottin jeune coupé en deux, passé quelques minutes au four), en tarte, en feuilleté, mariné à l'huile et aux herbes ; le repassé se râpe. Accords : miel, noix, figues, herbes (thym, ciboulette), betterave.
-
-## Accords vins
-
-Le **sancerre blanc** (sauvignon), vin de la même terre, est l'accord classique ; aussi les autres blancs de Loire (pouilly-fumé, menetou-salon).
-
-## Conserver {.hygiene}
-
-Dans une boîte ou une cloche, dans le bas du réfrigérateur ; un chèvre continue de sécher et de s'affiner. Le sortir 30 min avant de servir. Au lait cru : déconseillé aux femmes enceintes (sauf cuit), aux jeunes enfants et aux personnes fragiles.
+Le **chèvre chaud** : un crottin jeune coupé en deux, posé sur une tranche de pain, passé quelques minutes au four, servi sur une salade. Aussi en tarte, en feuilleté, mariné à l'huile et aux herbes ; le repassé se râpe. Il aime le miel, les noix, les figues, le thym, la betterave.
 
 ## À savoir pour l'examen {.examen}
 
-Savoir ce qu'est un caillé lactique, citer quelques fromages de chèvre AOP du Centre et réaliser un chèvre chaud.
+- Définir un **caillé lactique**.
+- Citer les cinq chèvres AOP du Centre-Val de Loire.
+- Réaliser un **chèvre chaud**.
+
+## Questions possibles du jury {.jury}
+
+- **Qu'est-ce qu'un caillé lactique ?** Un caillé obtenu surtout par l'acidification du lait par les ferments, lent et friable.
+- **Quels chèvres AOP du Berry et de la Touraine connaissez-vous ?** Crottin de Chavignol, valençay, pouligny-saint-pierre, selles-sur-cher, sainte-maure-de-touraine.
+- **Quel vin servir ?** Un sancerre blanc.
+
+## Vocabulaire
+
+- **Crottin** : petit fromage de chèvre rond et plat.
+- **Repassé** : crottin très affiné, sec et dur.
+- **Hâloir** (en : *drying room*).
+- **Caillé lactique** (en : *lactic curd*).
+
+## Recettes du manuel
+
+- Les recettes au fromage de chèvre seront rattachées au fil de la reprise du livre des recettes.
+
+## Voir aussi {.voir}
+
+- [Le valençay](fiche:valencay) · [Le pouligny-saint-pierre](fiche:pouligny-saint-pierre) · [Le selles-sur-cher](fiche:selles-sur-cher) · [Le sainte-maure-de-touraine](fiche:sainte-maure-de-touraine) · [Servir le fromage](fiche:service-fromages)
 
 ## À retenir {.retenir}
 
 | Point | Repère |
 | --- | --- |
 | Lait | Chèvre, cru et entier |
-| Caillé | Lactique, très peu de présure |
-| Zone | Sancerrois (Cher, Nièvre, Loiret) |
-| Affinage | 10 jours minimum ; frais, mi-sec, bleuté, repassé |
-| Poids | 60 g minimum à la vente |
-| AO | 1976 |
+| Caillé | Lactique |
+| Poids | 60 g minimum |
+| Affinage | 10 jours minimum |
+| Aire | Sancerrois (Cher, Nièvre, Loiret) |
+| Signe | AOC 1976, AOP 1996 |
+| Accord | Sancerre blanc |
 
 ## Sources {.sources}
 
-- INAO, fiche produit « Chavignol » : lait cru et entier de chèvre, petite taille, appellation d'origine depuis 1976, affinage de 10 jours minimum, fermes à chèvres, vignes et céréales.
-- Cahier des charges de l'AOP « Crottin de Chavignol » ou « Chavignol » : coagulation lactique, faible quantité de présure, croûte fine ivoire avec ou sans moisissures blanches ou bleues ; aire dans le Cher, la Nièvre et le Loiret.
-- Préfecture de la Nièvre, fiche produit AOP Chavignol (2016) : statistique du Cher de 1829, phylloxéra, degrés d'affinage (mi-sec, bleuté, bleu, repassé).
+- INAO, fiche produit « Chavignol » : lait entier et cru de chèvre, petite taille, appellation d'origine depuis 1976, affinage de 10 jours minimum, fermes à chèvres, vignes et céréales.
+- Cahier des charges de l'AOP « Crottin de Chavignol » ou « Chavignol » : coagulation lactique, faible quantité de présure, aire dans le Cher, la Nièvre et le Loiret.
+- Préfecture de la Nièvre, fiche produit AOP Chavignol : statistique du Cher de 1829, phylloxéra, degrés d'affinage (mi-sec, bleuté, bleu, repassé), hâloir.
 - *Réussir Chèvre*, « Région Centre » : 60 g minimum à la vente, perte de près de la moitié du poids à l'affinage.
-- france.fr, « Tout savoir sur les fromages de chèvre du Val de Loire » : égouttage de 24 h, cinq AOP de chèvre.
-- INAO, fiches produits « Selles-sur-Cher » et « Pouligny-Saint-Pierre ».
+- france.fr, « Tout savoir sur les fromages de chèvre du Val de Loire » : AOC 1976 et AOP 1996, idéal autour de 20 jours, égouttage de 24 heures, cinq AOP de chèvre.

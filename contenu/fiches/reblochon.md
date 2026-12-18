@@ -92,7 +92,7 @@ La **tartiflette** (voir [la tartiflette de Philippe Etchebest](fiche:tartiflett
 
 ## Voir aussi {.voir}
 
-- [La tome des Bauges](fiche:tome-des-bauges) · [La tomme de Savoie](fiche:tomme-de-savoie) · [Le beaufort](fiche:beaufort) · [Les fromages](fiche:fromages-bases)
+- [La tome des Bauges](fiche:tome-des-bauges) · [Le chevrotin](fiche:chevrotin) · [La tomme de Savoie](fiche:tomme-de-savoie) · [Le beaufort](fiche:beaufort) · [Les fromages](fiche:fromages-bases)
 
 ## À retenir {.retenir}
 

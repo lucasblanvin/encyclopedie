@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -17,6 +17,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pacific Rim** : Cuisine du Pacifique mêlant Asie, Amériques et Océanie. → [La cuisine fusion](fiche:cuisine-fusion)
 - **Pad** : Sauté. → [La Thaïlande](fiche:thailande)
 - **PAI** : Produit alimentaire intermédiaire. → [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
+- **Paille gravée** : Marque d'authenticité du sainte-maure-de-touraine. → [Le sainte-maure-de-touraine (AOP)](fiche:sainte-maure-de-touraine)
 - **Palace** : Distinction officielle des plus grands hôtels de luxe en France. → [Cédric Grolet](fiche:cedric-grolet)
 - **Panade** : Liant à base de pain, farine ou pâte à choux. → [Les farces](fiche:farces), [Pâte à choux](fiche:pate-a-choux)
 - **Paner** : Enrober de farine, d'œuf battu (anglaise) puis de chapelure avant de cuire. → [Costoletta alla milanese](fiche:costoletta-milanese)
@@ -48,6 +49,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pavé** (en : *fillet portion*) : Portion épaisse taillée dans un filet. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Pays d'Auge** : Région herbagère de Normandie. → [Le pont-l'évêque (AOP)](fiche:pont-l-eveque)
 - **Pays de Bray** (en : *Pays de Bray*) : Région d'élevage de Haute-Normandie. → [Le neufchâtel (AOP)](fiche:neufchatel)
+- **Pays mothais** : Région de La Mothe-Saint-Héray. → [Le mothais sur feuille (AOP)](fiche:mothais-sur-feuille)
 - **Paysanne** : Taillage en fines lamelles. Voir [les taillages](fiche:taillages-legumes). → [Bouillon de légumes](fiche:bouillon-legumes)
 - **PCEA** : Préparation culinaire élaborée à l'avance. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
 - **Pectine** (en : *pectin*) : Substance des parois des fruits qui gélifie avec le sucre et l'acide. → [Les familles de fruits](fiche:fruits-familles)
@@ -68,11 +70,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **PFMP** : Période de formation en milieu professionnel (le stage). → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
 - **Phet / mai phet** : Piquant / pas piquant. → [La Thaïlande](fiche:thailande)
 - **Piano** : Ensemble de cuisson central (fourneau). → [Le matériel de cuisine](fiche:materiel-cuisine)
+- **Piauler** : Se dit d'un rocamadour crémeux sous la peau. → [Le rocamadour (AOP)](fiche:rocamadour)
 - **Picada** : Pilé d'amandes, ail, pain, persil, pour lier une sauce. → [L'Espagne](fiche:espagne)
 - **Picante / no pica** : Piquant / ne pique pas. → [Le Mexique](fiche:mexique)
 - **Piccata** (en : *piccata*) : Petite escalope fine, vite sautée. → [Le veau](fiche:veau)
 - **Pièce montée** : Grande construction décorative en pâtisserie et en sucre (aujourd'hui, surtout la pyramide de choux des mariages). → [Antonin Carême](fiche:antonin-careme)
 - **Pilaf** (en : *pilaf, pilau*) : Riz nacré puis cuit à couvert dans un bouillon mesuré. → [Le riz](fiche:riz-produit)
+- **Pilat** : Massif au sud de Saint-Étienne. → [La rigotte de Condrieu (AOP)](fiche:rigotte-de-condrieu)
 - **Pimentón** : Paprika espagnol. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 - **Pincer** : Faire colorer les sucs ou le concentré de tomate. → [Fond brun de veau](fiche:fond-brun-veau), [Rôtir](fiche:rotir)
 - **Piperade** (en : *piperade*) : Spécialité basque de piments et de tomates, souvent liée aux œufs. → [Le piment d'Espelette](fiche:piment-espelette)
@@ -86,6 +90,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Plantain** (en : *plantain*) : Banane à cuire. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Plaque de caséine** (en : *casein label*) : Petite plaque comestible qui identifie un fromage. → [Le reblochon ou reblochon de Savoie (AOP)](fiche:reblochon)
 - **Plat signature** : Plat emblématique d'un chef. → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
+- **Plié** : Enveloppé dans des feuilles. → [Le banon (AOP)](fiche:banon)
 - **Plonge** : Zone de lavage de la vaisselle et des ustensiles. → [La marche en avant et l'organisation des locaux](fiche:marche-en-avant)
 - **Pluches** : Sommités de feuilles d'herbes. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Plume** : Lame transparente interne du calamar. → [Préparer les céphalopodes (seiche, calamar, poulpe)](fiche:preparer-cephalopodes)
@@ -123,6 +128,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pruine** (en : *bloom*) : Voile cireux blanc sur certaines prunes et le raisin. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Pseudo-céréale** (en : *pseudocereal*) : Graine utilisée comme une céréale mais d'une autre famille (quinoa, sarrasin, amarante). → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Puncher** : Imbiber de sirop.
+- **Pyramide tronquée** : Pyramide dont on a coupé la pointe. → [Le valençay (AOP)](fiche:valencay)
 
 ## Sources {.sources}
 

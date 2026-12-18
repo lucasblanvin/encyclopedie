@@ -2784,16 +2784,270 @@
      "fiches": [
       {
        "id": "crottin-de-chavignol",
-       "titre": "Le crottin de Chavignol (AOP)",
-       "type": "produit",
+       "titre": "Le crottin de Chavignol ou chavignol (AOP)",
+       "type": "fromage",
        "niveau": "CAP",
-       "resume": "Le petit chèvre du Sancerrois : lait de chèvre cru et entier, caillé lactique, affinage de 10 jours minimum, de frais à repassé. Avec les autres grands chèvres AOP du Centre-Val de Loire (selles-sur-cher, pouligny-saint-pierre, valençay, sainte-maure-de-touraine). Fabrication, affinages, choisir, cuisiner.",
+       "resume": "Le petit chèvre du Sancerrois : lait de chèvre cru et entier, caillé lactique, petit cylindre plat de 60 g minimum, affinage de 10 jours minimum, de frais à repassé. AOC 1976, AOP 1996. Le fromage du chèvre chaud.",
        "saisons": [
         "printemps",
         "ete",
         "automne"
        ],
-       "numero": 91
+       "numero": 91,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-18"
+      },
+      {
+       "id": "valencay",
+       "titre": "Le valençay (AOP)",
+       "type": "fromage",
+       "niveau": "CAP",
+       "resume": "Chèvre au lait cru et entier du Berry (nord de l'Indre et environs), en pyramide tronquée cendrée au charbon végétal, environ 220 g. Croûte gris clair à gris bleuté, affinage de 11 jours. La légende de Talleyrand et Napoléon. AOC 1998.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ],
+       "numero": 503,
+       "difficulte": 1,
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "pouligny-saint-pierre",
+       "titre": "Le pouligny-saint-pierre (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Chèvre au lait cru et entier de la Brenne (Indre), en haute pyramide moulée à la louche : la « tour Eiffel ». Affinage de 10 jours minimum. Appellation d'origine depuis 1972, la première d'un fromage de chèvre.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ],
+       "numero": 498,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "selles-sur-cher",
+       "titre": "Le selles-sur-cher (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Chèvre au lait cru et entier, disque de 9 cm à bords biseautés, cendré au charbon de bois, affiné 10 jours minimum, de la Sologne et de la vallée du Cher (Loir-et-Cher, Cher, Indre). Pâte onctueuse, équilibre salé, acide et amer.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ],
+       "numero": 502,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "sainte-maure-de-touraine",
+       "titre": "Le sainte-maure-de-touraine (AOP)",
+       "type": "fromage",
+       "niveau": "CAP",
+       "resume": "Bûche tronconique cendrée au lait cru et entier de chèvre, de Touraine, traversée par une paille de seigle gravée au nom de l'appellation. Affinage de 10 jours minimum. Appellation d'origine depuis 1990.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ],
+       "numero": 501,
+       "difficulte": 1,
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "chabichou-du-poitou",
+       "titre": "Le chabichou du Poitou (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Chèvre au lait cru et entier du Haut-Poitou, en petit tronc de cône appelé « bonde », 140 g minimum, croûte fine à moisissures blanches, jaunes ou bleues. Affinage de 10 jours minimum en hâloir. AOP depuis 1996.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ],
+       "numero": 491,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "mothais-sur-feuille",
+       "titre": "Le mothais sur feuille (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Chèvre à pâte molle au lait cru et entier du Poitou méridional, en cylindre plat, séché et affiné sur une feuille de châtaignier cueillie aux premières gelées. Moulé à la louche, affiné 12 jours minimum. AOP enregistrée le 11 juin 2026, la plus récente AOP fromagère.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ],
+       "numero": 495,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "banon",
+       "titre": "Le banon (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Chèvre au lait cru et entier de Haute-Provence, à caillé présure, plié dans des feuilles de châtaignier brunes liées de raphia (6 à 12 rayons). 90 à 110 g, affinage de 15 jours minimum dont 10 sous feuilles. Pâte crémeuse, arômes boisés des tanins.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ],
+       "numero": 490,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "pelardon",
+       "titre": "Le pélardon (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Petit chèvre au lait cru, cylindrique à bords arrondis, des Cévennes et des garrigues (Aude, Gard, Hérault, Lozère). Affinage de 11 jours minimum, pâte blanc ivoire, arômes de la flore sauvage. AOP 2001.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ],
+       "numero": 496,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "picodon",
+       "titre": "Le picodon (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Petit chèvre au lait cru de Drôme et d'Ardèche (et cantons de Valréas et de Barjac), vendu après 12 jours, ou 30 jours en « affiné lavé » ou « affiné méthode Dieulefit ». Goût franc, caprique, noisette, parfois piquant.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ],
+       "numero": 497,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "rocamadour",
+       "titre": "Le rocamadour (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Tout petit chèvre au lait cru et entier des Causses du Quercy (Lot), cylindre aplati d'environ 35 g, affiné 6 à 7 jours : une fine couche de crème se forme sous la peau, le fromage « piaule ». Goût de crème et de beurre.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ],
+       "numero": 500,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "charolais-fromage",
+       "titre": "Le charolais (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Chèvre au lait cru et entier du Charolais-Brionnais (Saône-et-Loire, Loire, Rhône, Allier), surtout fermier : un tonnelet d'environ 300 g, l'un des plus gros chèvres, croûte ivoire qui se couvre d'un duvet bleu. AOC 2010, AOP 2014.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ],
+       "numero": 492,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "maconnais",
+       "titre": "Le mâconnais (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Petit chèvre au lait de chèvre, en tronc de cône moulé dans une petite faisselle, du sud de la Saône-et-Loire, né au cœur des vignes. Croûte fleurie ivoire, beige ou bleutée. AOC 2006, AOP 2010.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ],
+       "numero": 494,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "chevrotin",
+       "titre": "Le chevrotin (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Seul chèvre à pâte pressée non cuite et croûte lavée : lait cru et entier de chèvres alpines, exclusivement fermier, des massifs de Savoie (Chablais, Mont-Blanc, Aravis, Bauges). Cylindre de 9 à 12 cm, 250 à 350 g, sur faux fond d'épicéa. Appellation en 2002.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ],
+       "numero": 493,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "rigotte-de-condrieu",
+       "titre": "La rigotte de Condrieu (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Petit palet de chèvre au lait cru et entier, caillé lactique, du massif du Pilat (Loire, Rhône), 4,2 à 5 cm, 30 g minimum, vendu dès 8 jours. Flore ivoire, blanche ou bleue ; arômes de noisette et de sous-bois. AOC 2009, AOP 2013.",
+       "saisons": [
+        "printemps",
+        "ete",
+        "automne"
+       ],
+       "numero": 499,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
       }
      ]
     },
@@ -9924,7 +10178,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 58 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9935,7 +10189,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9946,7 +10200,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9979,7 +10233,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 106 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10001,7 +10255,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10023,7 +10277,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10034,7 +10288,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 48 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 51 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10056,7 +10310,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 96 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

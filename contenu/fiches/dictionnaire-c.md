@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -14,12 +14,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 ## C
 
+- **Cabécou** : Petit fromage de chèvre (occitan). → [Le rocamadour (AOP)](fiche:rocamadour)
 - **Cacao en poudre** : Cacao dégraissé et moulu, sans sucre. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Caïeu** ou **gousse d'ail** (en : *clove*) : Chacune des parties d'une tête d'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Caillé lactique** (en : *lactic curd*) : Caillé obtenu surtout par l'acidification du lait, lent et friable. → [Le brie de Melun (AOP)](fiche:brie-de-melun)
 - **Calibre** (en : *size grade*) : Taille ou poids d'un fruit ou d'un légume, selon une échelle. → [Les familles de légumes](fiche:legumes-familles)
 - **Calibrer** : Mettre à la même taille. → [Tourner les légumes](fiche:tourner-legumes)
 - **Canneler** : Creuser des sillons sur un légume ou un agrume.
+- **Caprique** : Qui a le goût du chèvre. → [Le picodon (AOP)](fiche:picodon)
 - **Capsaïcine** (en : *capsaicin*) : Molécule qui donne le piquant aux piments. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Les piments](fiche:les-piments), [Le piment d'Espelette](fiche:piment-espelette)
 - **Capucine** (en : *nasturtium*) : Fleur au goût poivré. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Caraméliser** : Cuire du sucre jusqu'à la couleur caramel ; par extension, colorer en surface un aliment sucré ou glacé. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
@@ -33,11 +35,15 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **CCF** : Contrôle en cours de formation. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
 - **Cellule de refroidissement** : Appareil qui fait descendre très vite la température des préparations chaudes. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude)
 - **Cellule de surgélation** : Appareil qui fait descendre très vite à −18 °C à cœur. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation)
+- **Cendrage** : Saupoudrage de charbon de bois salé. → [Le selles-sur-cher (AOP)](fiche:selles-sur-cher)
+- **Cendré** : Couvert de poudre de charbon végétal salé. → [Le valençay (AOP)](fiche:valencay)
 - **Cèpe**, **bolet** (en : *porcini, cep, bolete*) : Champignons à tubes sous le chapeau. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Céphalopode** : « tête-pied », mollusque dont les bras partent de la tête. → [Préparer les céphalopodes (seiche, calamar, poulpe)](fiche:preparer-cephalopodes)
 - **Céphalothorax** (en : *cephalothorax*) : Tête et thorax soudés. → [Les crustacés (le produit)](fiche:les-crustaces)
 - **Cerclage** : Pose des lanières autour du fromage. → [Le livarot (AOP)](fiche:livarot)
 - **Cerneau** (en : *walnut kernel*) : Moitié d'amande de noix. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
+- **Cévennes** : Massif du sud-est du Massif central. → [Le pélardon (AOP)](fiche:pelardon)
+- **Chabi** : Ancien nom du fromage de chèvre poitevin. → [Le chabichou du Poitou (AOP)](fiche:chabichou-du-poitou)
 - **Chablonner** : Étaler une fine couche de chocolat fondu sur un biscuit ou une pâte pour l'imperméabiliser ou faciliter le démoulage.
 - **Chai** : Thé au lait et aux épices. → [L'Inde](fiche:inde)
 - **Chaîne du froid** : Maintien continu d'un produit à sa température, de la fabrication à la consommation. → [Les températures réglementaires](fiche:temperatures-reglementaires)
@@ -115,6 +121,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Crème prise** : Crème qui se solidifie à la cuisson grâce aux œufs. → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise)
 - **Crémer** : Travailler beurre et sucre jusqu'à obtenir une texture lisse et légère, comme une crème ; aussi : ajouter de la crème. → [Crème au beurre](fiche:creme-au-beurre)
 - **Cristalliser** (en : *to crystallize, to candy*) : Enrober une fleur de blanc d'œuf et de sucre. → [Les fleurs comestibles](fiche:fleurs-comestibles)
+- **Crottin** : Petit fromage de chèvre rond et plat. → [Le crottin de Chavignol ou chavignol (AOP)](fiche:crottin-de-chavignol)
 - **Croûte fleurie** (en : *bloomy rind*) : Croûte couverte d'un duvet de moisissure blanche. → [Le camembert de Normandie (AOP)](fiche:camembert-de-normandie)
 - **Croûte tourmentée** : Croûte irrégulière, pleine de reliefs. → [La tome des Bauges (AOP)](fiche:tome-des-bauges)
 - **Croûtons** : Petits morceaux de pain dorés au beurre ou à l'huile, servis avec potages ou garnitures. → [Les garnitures et appellations classiques](fiche:garnitures-classiques)

@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 96 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -49,6 +49,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tome**, **tomme** : Fromage de montagne, souvent de taille moyenne. → [La tome des Bauges (AOP)](fiche:tome-des-bauges)
 - **Tomme** : Caillé pressé avant le moulage. → [Le saint-nectaire (AOP)](fiche:saint-nectaire), [La tomme de Savoie (IGP)](fiche:tomme-de-savoie)
 - **Tomme noire** : Tomme des Pyrénées enrobée de noir, au lait pasteurisé. → [La tomme des Pyrénées (IGP)](fiche:tomme-des-pyrenees)
+- **Tonnelet** : Petit tonneau ; forme du charolais. → [Le charolais (AOP)](fiche:charolais-fromage)
 - **Toque** : Coiffe du cuisinier, qui fait partie de la tenue et retient les cheveux. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 - **Torréfaction** : Cuisson des grains verts. → [Le café](fiche:le-cafe)
 - **Torréfier** (en : *to toast, to roast*) : Griller à sec. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Les ragoûts (bruns et blancs)](fiche:ragouts)
@@ -98,6 +99,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Velouté** : Sauce mère blanche à base de fond ; aussi un potage lié (velouté de légumes). → [Velouté et sauces blanches dérivées](fiche:sauce-veloutee)
 - **Venaison** : Chair du grand gibier. → [Les marinades et les saumures](fiche:marinades)
 - **Vercors** : Massif des Préalpes entre Isère et Drôme. → [Le bleu du Vercors-Sassenage (AOP)](fiche:bleu-du-vercors-sassenage)
+- **Vermiculé** : Marqué de fines rides sinueuses. → [Le mothais sur feuille (AOP)](fiche:mothais-sur-feuille)
 - **Verrine** : Préparation servie en couches dans un verre. → [Philippe Conticini](fiche:philippe-conticini)
 - **Vestiaire** : Local où l'on se change, séparé de la cuisine. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 - **Vide-pomme** (en : *apple corer*) : Ustensile pour évider une pomme entière. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)

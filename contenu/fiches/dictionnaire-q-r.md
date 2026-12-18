@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 48 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 51 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -31,6 +31,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Raidir** : Saisir sans colorer pour raffermir. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Raie** : Ligne de charbon végétal au cœur du morbier. → [Le morbier (AOP)](fiche:morbier)
 - **Rance** (en : *rancid*) : Goût âcre d'une graisse oxydée. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
+- **Raphia** (en : *raffia*) : Fibre de palmier pour lier. → [Le banon (AOP)](fiche:banon)
 - **Ras el hanout** : « Tête de la boutique », mélange d'épices. → [Le Maroc](fiche:maroc), [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
 - **Re-blocher** : Traire une seconde fois (savoyard). → [Le reblochon ou reblochon de Savoie (AOP)](fiche:reblochon)
 - **Réaction de Maillard** : Réaction entre sucres et protéines, à la chaleur, qui donne aux aliments leur couleur brune et leurs arômes grillés. → [Les modes de cuisson](fiche:modes-de-cuisson), [Sciences appliquées aux aliments](fiche:sciences-aliments)
@@ -42,12 +43,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Reinette** (en : *russet apple, reinette*) : Famille de pommes acidulées, souvent à peau rugueuse. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Remise en température** : Réchauffage d'un plat déjà cuit, sans nouvelle cuisson. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude)
 - **Remontante** (en : *everbearing*) : Variété qui produit plusieurs fois dans la saison. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
+- **Repassé** : Crottin très affiné, sec et dur. → [Le crottin de Chavignol ou chavignol (AOP)](fiche:crottin-de-chavignol)
 - **Rescoldo** : Cuisson dans les cendres chaudes. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Réserver** : Mettre de côté une préparation, au chaud ou au froid selon le cas, en attendant de l'utiliser.
 - **Résidence** : Installation temporaire d'un restaurant dans un autre pays. → [René Redzepi](fiche:rene-redzepi)
 - **Résidu sec** : Minéraux restant après évaporation de l'eau, en mg/L. → [Les eaux](fiche:les-eaux)
 - **Rhizome** : Tige souterraine, gonflée de réserves (gingembre, curcuma, galanga). → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma)
 - **Rhodoïd** : Feuille plastique transparente pour chemiser les cercles. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses)
+- **Rigotte** : Petit fromage rond du Lyonnais et du Pilat. → [La rigotte de Condrieu (AOP)](fiche:rigotte-de-condrieu)
 - **Rissoler** : Colorer dans un corps gras chaud. → [Jus de veau corsé et jus lié](fiche:jus-de-veau), [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons)
 - **Riz créole** (en : *boiled rice*) : Riz cuit à grande eau puis égoutté. → [Le riz](fiche:riz-produit)
 - **Riz étuvé** (en : *parboiled rice*) : Riz précuit à la vapeur avant décorticage. → [Le riz](fiche:riz-produit)

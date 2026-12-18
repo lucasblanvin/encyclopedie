@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -50,6 +50,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bilig** : Grande crêpière bretonne en fonte. → [Pâtes à crêpes, à gaufres et à frire](fiche:pate-crepes-frire)
 - **Biocide** : Produit qui détruit des organismes vivants (désinfectants). → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
 - **Biodéchets** : Déchets alimentaires et végétaux biodégradables. → [Anti-gaspillage, déchets et cuisine durable](fiche:anti-gaspillage)
+- **Biseauté** : Aux bords taillés en pente. → [Le selles-sur-cher (AOP)](fiche:selles-sur-cher)
 - **Bismillah** : « Au nom de Dieu », dit avant de manger. → [Le Maroc](fiche:maroc)
 - **Bisque** (en : *bisque*) : Potage de crustacés. → [Les crustacés (le produit)](fiche:les-crustaces), [Préparer et cuire les crustacés](fiche:preparer-crustaces)
 - **Bistronomie** : Contraction de bistrot et gastronomie. → [Histoire de la cuisine française](fiche:histoire-cuisine-francaise)
@@ -62,7 +63,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bon** : Ticket de commande. → [Le service, les annonces et la mise en place](fiche:annonces-service)
 - **Bon de commande** : Document qui passe commande des marchandises au fournisseur ou à l'économat. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
 - **Bon de livraison** : Document qui accompagne la marchandise. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
-- **Bonde** : Petit cylindre (forme de bouchon de tonneau). → [Le neufchâtel (AOP)](fiche:neufchatel)
+- **Bonde** : Bouchon de tonneau ; forme de petit tronc de cône. → [Le chabichou du Poitou (AOP)](fiche:chabichou-du-poitou), [Le neufchâtel (AOP)](fiche:neufchatel)
 - **Bordelaise** (en : *à la bordelaise*) : Cèpes sautés à l'échalote ou à l'ail et au persil. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Botteler** (en : *to bundle*) : Lier en botte (asperges, herbes). → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Botulisme** : Intoxication grave due à une toxine produite sans air (conserves mal faites). → [Les procédés de conservation](fiche:procedes-conservation)
@@ -78,15 +79,18 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Brandade** (en : *brandade*) : Morue pilée à l'huile d'olive et au lait. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Brassicacées** ou **crucifères** (en : *brassicas, crucifers*) : Famille du chou, du navet, du radis. → [Les choux](fiche:choux)
 - **Bréchet** (en : *keel bone*) : Os en forme de quille du sternum. → [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles)
+- **Brenne** : Région naturelle d'étangs de l'Indre. → [Le pouligny-saint-pierre (AOP)](fiche:pouligny-saint-pierre)
 - **Brider** (en : *to truss*) : Ficeler une volaille ([volaille](fiche:habiller-decouper-volaille)). → [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles), [Rôtir](fiche:rotir)
 - **Brie noir** (en : *black brie*) : Brie affiné très longtemps. → [Le brie de Melun (AOP)](fiche:brie-de-melun)
 - **Brigade** : L'équipe de cuisine, organisée en postes. → [Auguste Escoffier](fiche:auguste-escoffier)
+- **Brionnais** : Pays voisin du Charolais. → [Le charolais (AOP)](fiche:charolais-fromage)
 - **Brodo** : Bouillon. → [L'Italie](fiche:italie)
 - **Bromélaïne** (en : *bromelain*) : Enzyme de l'ananas qui coupe les protéines. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Brûlure de congélation** : Zones sèches et grisâtres sur un produit mal emballé. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation)
 - **Brunissement enzymatique** (en : *enzymatic browning*) : Brunissement des fruits coupés à l'air. → [Les familles de fruits](fiche:fruits-familles)
 - **Brunoise** : Petits dés de 1 à 3 mm de côté (souvent 2 mm). → [Les taillages des légumes](fiche:taillages-legumes)
 - **Bssaha** : « À ta santé », bon appétit. → [Le Maroc](fiche:maroc)
+- **Bûche** : Fromage en forme de cylindre allongé. → [Le sainte-maure-de-touraine (AOP)](fiche:sainte-maure-de-touraine)
 - **¡Buen provecho!** : Bon appétit. → [Le Mexique](fiche:mexique)
 - **Bulbe** (en : *bulb*) : Organe souterrain fait de feuilles serrées et gonflées de réserves. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Buron** : Abri d'estive en pierre où l'on fabriquait le fromage. → [Le cantal ou fourme de Cantal (AOP)](fiche:cantal), [Le laguiole (AOP)](fiche:laguiole), [Le salers (AOP)](fiche:salers)

@@ -332,7 +332,7 @@ livres:
       fiches: [roquefort, bleu-d-auvergne, bleu-des-causses, bleu-de-gex, bleu-du-vercors-sassenage, fourme-d-ambert, fourme-de-montbrison]
     - id: fr-chevres
       titre: Fromages de France — Fromages de chèvre
-      fiches: [crottin-de-chavignol]
+      fiches: [crottin-de-chavignol, valencay, pouligny-saint-pierre, selles-sur-cher, sainte-maure-de-touraine, chabichou-du-poitou, mothais-sur-feuille, banon, pelardon, picodon, rocamadour, charolais-fromage, maconnais, chevrotin, rigotte-de-condrieu]
     - id: fr-frais
       titre: Fromages de France — Frais, fondus et de lactosérum
       fiches: []

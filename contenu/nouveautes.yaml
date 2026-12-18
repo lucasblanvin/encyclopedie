@@ -1,5 +1,11 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-18
+  titre: "Les fromages (5) : les quinze chèvres AOP"
+  details:
+    - "Crottin de Chavignol refait (avec le chèvre chaud)"
+    - "Les chèvres du Berry et de la Touraine : valençay, pouligny-saint-pierre, selles-sur-cher, sainte-maure-de-touraine"
+    - "Et tous les autres : chabichou du Poitou, mothais sur feuille (AOP de juin 2026), banon, pélardon, picodon, rocamadour, charolais, mâconnais, chevrotin, rigotte de Condrieu"
+- date: 2026-12-18
   titre: "Les fromages (4) : pâtes pressées cuites et bleus"
   details:
     - "Comté, beaufort et roquefort refaits"

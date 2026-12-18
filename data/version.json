@@ -1,6 +1,15 @@
 {
- "version": "18d3931a2e",
+ "version": "6304ab7f96",
  "nouveautes": [
+  {
+   "date": "2026-12-18",
+   "titre": "Les fromages (5) : les quinze chèvres AOP",
+   "details": [
+    "Crottin de Chavignol refait (avec le chèvre chaud)",
+    "Les chèvres du Berry et de la Touraine : valençay, pouligny-saint-pierre, selles-sur-cher, sainte-maure-de-touraine",
+    "Et tous les autres : chabichou du Poitou, mothais sur feuille (AOP de juin 2026), banon, pélardon, picodon, rocamadour, charolais, mâconnais, chevrotin, rigotte de Condrieu"
+   ]
+  },
   {
    "date": "2026-12-18",
    "titre": "Les fromages (4) : pâtes pressées cuites et bleus",
@@ -1231,5 +1240,5 @@
    ]
   }
  ],
- "fiches": 489
+ "fiches": 503
 }
