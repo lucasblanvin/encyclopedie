@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 87 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -51,6 +51,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Matelote** (en : *matelote, fish stew in wine*) : Poissons de rivière cuits au vin. → [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
 - **Matignon** : Garniture aromatique émincée finement, suée au beurre. → [Poêler (cuisson en cocotte)](fiche:poeler)
 - **Maturation**, **rassis** (en : *ageing*) : Attendrissement naturel de la viande au froid. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
+- **Mature**, **extra mature**, **vintage** : De plus en plus affiné (repère du manuel). → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Mayonnaise** : Sauce émulsionnée froide : huile montée sur jaune d'œuf, moutarde et vinaigre ou citron. → [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Mazaher** : Eau de fleur d'oranger ; le « café blanc » est de l'eau chaude parfumée à la fleur d'oranger. → [Le Liban](fiche:liban)
 - **Mention « peut contenir des traces »** : Étiquetage de précaution que certains fabricants ajoutent ; il n'est pas réglementé comme la liste des 14. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
@@ -84,7 +85,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Monter au beurre** : Incorporer du beurre froid en fouettant pour lier une sauce. → [Le beurre blanc](fiche:beurre-blanc)
 - **Morceaux du boucher** (en : *butcher's cuts*) : Petites pièces très goûteuses (onglet, hampe, araignée). → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Morfil** : Bavure de métal formée pendant l'affûtage. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux)
-- **Morge** : Saumure et flore frottées sur la croûte. → [L'abondance (AOP)](fiche:abondance), [La raclette de Savoie (IGP)](fiche:raclette-de-savoie), [La tête de moine (AOP)](fiche:tete-de-moine), [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
+- **Morge** : Saumure et flore frottées sur la croûte. → [L'abondance (AOP)](fiche:abondance), [Le fromage de Herve (AOP)](fiche:herve), [La raclette de Savoie (IGP)](fiche:raclette-de-savoie), [La tête de moine (AOP)](fiche:tete-de-moine)
 - **Morille** (en : *morel*) : Champignon de printemps à chapeau alvéolé. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Morue** (en : *salt cod*) : Cabillaud salé. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Mouillement** : Quantité de liquide ajoutée. → [Braiser](fiche:braiser)

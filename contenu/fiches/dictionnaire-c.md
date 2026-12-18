@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 131 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 135 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -18,6 +18,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cacao en poudre** : Cacao dégraissé et moulu, sans sucre. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Cacio e pepe** : Pâtes au pecorino et au poivre, plat romain. → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Caïeu** ou **gousse d'ail** (en : *clove*) : Chacune des parties d'une tête d'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
+- **Caillage acide** : Coagulation par un acide, sans présure. → [Le paneer et les fromages frais du monde](fiche:paneer)
 - **Caillé lactique** (en : *lactic curd*) : Caillé obtenu surtout par l'acidification du lait, lent et friable. → [Le brie de Melun (AOP)](fiche:brie-de-melun)
 - **Calibre** (en : *size grade*) : Taille ou poids d'un fruit ou d'un légume, selon une échelle. → [Les familles de légumes](fiche:legumes-familles)
 - **Calibrer** : Mettre à la même taille. → [Tourner les légumes](fiche:tourner-legumes)
@@ -61,9 +62,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chasen** : Fouet en bambou du matcha. → [Le thé](fiche:le-the)
 - **Châtrer** : Retirer l'intestin d'une écrevisse. → [Préparer et cuire les crustacés](fiche:preparer-crustaces)
 - **Chaudière** : Grande cuve en cuivre. → [L'emmentaler (AOP suisse)](fiche:emmentaler)
+- **Cheddaring** : Empilage et retournement des blocs de caillé. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier)
 - **Chemiser** : Tapisser un moule (de caramel). → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Chéneau** : Gouttière, ici en bois d'épicéa, où s'égouttent les fourmes. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
+- **Chhena** : Caillé frais non pressé. → [Le paneer et les fromages frais du monde](fiche:paneer)
 - **Chicon** (en : *Belgian endive*) : Nom de l'endive dans le Nord et en Belgique. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Chifa** : Cuisine sino-péruvienne. → [La cuisine fusion](fiche:cuisine-fusion)
 - **Chiffonnade** (en : *chiffonade*) : Feuilles (salade, oseille, basilic) roulées puis taillées en fines lanières. → [Les choux](fiche:choux), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
@@ -81,6 +84,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Civet** (en : *civet, game stew*) : Ragoût au vin rouge lié au sang. → [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit), [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines)
 - **Claire** (en : *claire, oyster pond*) : Bassin d'affinage peu profond. → [Les huîtres](fiche:les-huitres)
 - **Clarifier** (en : *to separate eggs*) : Rendre limpide (beurre, consommé). → [Les beurres composés et les beurres cuits](fiche:beurres-composes), [L'œuf de poule](fiche:oeuf)
+- **Cloth-bound** : Bandé de toile. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Clouter** : Piquer de clous de girofle. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Coagulation** : Prise des protéines sous l'effet de la chaleur ou d'un acide (œuf qui cuit, lait qui caille). → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise), [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Codex Alimentarius** : Le recueil international de normes alimentaires (FAO et OMS). → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)

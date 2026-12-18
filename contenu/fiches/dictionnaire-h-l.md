@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -21,6 +21,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **HAP** : Hydrocarbures aromatiques polycycliques. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Hareng saur** (en : *kipper-style smoked herring, red herring*) : Hareng salé et fumé. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Hawker** : Vendeur de cuisine de rue (Singapour, Malaisie). → [La street food, cuisine de rue du monde](fiche:street-food)
+- **Hellim** : Nom turc de l'halloumi. → [L'halloumi (AOP de Chypre)](fiche:halloumi)
 - **Hérisson de mangue** (en : *mango hedgehog*) : Joue de mangue quadrillée et retournée. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Histamine** (en : *histamine*) : Substance toxique des poissons mal conservés. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Historier** : Découper un agrume en dents de loup.
@@ -39,11 +40,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Jasserie** : Ferme d'estive des monts du Forez. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
 - **Jeune bovin** (en : *young cattle meat*) : Bovin de 8 à moins de 12 mois, qui ne peut plus être vendu comme veau. → [Le veau](fiche:veau)
+- **Jong**, **belegen**, **oud** : Jeune, mi-vieux, vieux. → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
 - **Julienne** : Bâtonnets très fins, de 1 à 2 mm d'épaisseur et 4 à 6 cm de long. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Jus** : Liquide de cuisson concentré d'une viande, dégraissé et réduit ; jus lié : épaissi à la fécule. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
 - **Jutosité** : Capacité d'une viande à rester juteuse. → [Les marinades et les saumures](fiche:marinades)
 ## K
 
+- **Kaasmarkt** : Marché au fromage. → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
 - **Kala namak** : Sel noir indien, au goût d'œuf (soufré). → [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
 - **Kalonji** : Nigelle (hindi). → [Sumac, fenugrec, nigelle, mahaleb et citron noir](fiche:sumac-fenugrec-nigelle)
 - **Kasha** (en : *kasha, toasted buckwheat*) : Sarrasin grillé. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
@@ -53,6 +56,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Kebbé** : Pâte de boulgour et de viande. → [Le Liban](fiche:liban)
 - **Khao / khao niao** : Riz / riz gluant. → [La Thaïlande](fiche:thailande)
 - **Khobz** : Pain. → [Le Maroc](fiche:maroc)
+- **Komijnekaas** : Fromage au cumin (Leyde) (repère du manuel). → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
 - **Korarima** : Cardamome d'Éthiopie (*Aframomum corrorima*). → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Krok** : Mortier. → [La Thaïlande](fiche:thailande)
 - **Krueang kaeng** : Pâte de curry thaïe. → [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)

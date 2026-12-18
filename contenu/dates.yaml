@@ -76,6 +76,7 @@ champignons-sauvages-produit: {publie: 2026-12-17, revu: 2026-12-18}
 chaource: {publie: 2026-12-18}
 chapon-brocciu-andrews: {publie: avant-reprise}
 charolais-fromage: {publie: 2026-12-18}
+cheddar: {publie: 2026-12-18}
 chermoula-msouli: {publie: avant-reprise}
 chevrotin: {publie: 2026-12-18}
 chimichurri-mallmann: {publie: avant-reprise}
@@ -146,6 +147,7 @@ dictionnaire-q-r: {publie: avant-reprise}
 dictionnaire-s: {publie: avant-reprise}
 dictionnaire-t-z: {publie: avant-reprise}
 eclairs: {publie: avant-reprise}
+edam: {publie: 2026-12-18}
 emmentaler: {publie: 2026-12-18}
 emmentals: {publie: 2026-12-18}
 epices-afrique: {publie: avant-reprise}
@@ -161,7 +163,7 @@ farces: {publie: avant-reprise}
 farines-cereales: {publie: avant-reprise, revu: 2026-12-17}
 fattouche: {publie: avant-reprise}
 ferran-adria: {publie: avant-reprise}
-feta: {publie: avant-reprise}
+feta: {publie: avant-reprise, revu: 2026-12-18}
 ficeler-barder-larder: {publie: avant-reprise}
 fiche-technique-economat: {publie: avant-reprise}
 financier-roquette-gagnaire: {publie: avant-reprise}
@@ -203,6 +205,7 @@ girofle-muscade: {publie: avant-reprise}
 glace-demi-glace: {publie: avant-reprise}
 gnocchis-keller: {publie: avant-reprise}
 gorgonzola: {publie: avant-reprise, revu: 2026-12-18}
+gouda: {publie: 2026-12-18}
 gougeres-keller: {publie: avant-reprise}
 graines-ombelliferes: {publie: avant-reprise}
 grana-padano: {publie: 2026-12-18}
@@ -214,7 +217,9 @@ habiller-decouper-volaille: {publie: avant-reprise}
 habiller-poissons: {publie: avant-reprise}
 haccp: {publie: avant-reprise}
 hachis-parmentier-etchebest: {publie: avant-reprise}
+halloumi: {publie: 2026-12-18}
 herbes-aromatiques: {publie: avant-reprise}
+herve: {publie: 2026-12-18}
 histoire-cuisine-francaise: {publie: avant-reprise}
 hygiene-personnel: {publie: avant-reprise}
 ichiban-dashi: {publie: avant-reprise}
@@ -315,6 +320,7 @@ pain-campagne-kayser: {publie: avant-reprise}
 pain-de-mie-japonais-kayser: {publie: avant-reprise}
 pain-de-seigle-kayser: {publie: avant-reprise}
 paleron-cidre-fouchet: {publie: avant-reprise}
+paneer: {publie: 2026-12-18}
 panisses-antoni: {publie: avant-reprise}
 paprikas-pimenton: {publie: avant-reprise}
 parer-detailler-viandes: {publie: avant-reprise}
@@ -455,7 +461,7 @@ soupe-vge-bocuse: {publie: avant-reprise}
 sous-vide-basse-temperature: {publie: avant-reprise}
 spaghetti-amatriciana: {publie: avant-reprise}
 spaghetti-carbonara: {publie: avant-reprise}
-stilton: {publie: avant-reprise}
+stilton: {publie: avant-reprise, revu: 2026-12-18}
 street-food: {publie: avant-reprise}
 sucres: {publie: avant-reprise}
 sumac-fenugrec-nigelle: {publie: avant-reprise}

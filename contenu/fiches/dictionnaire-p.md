@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 128 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -21,10 +21,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Paille gravée** : Marque d'authenticité du sainte-maure-de-touraine. → [Le sainte-maure-de-touraine (AOP)](fiche:sainte-maure-de-touraine)
 - **Palace** : Distinction officielle des plus grands hôtels de luxe en France. → [Cédric Grolet](fiche:cedric-grolet)
 - **Panade** : Liant à base de pain, farine ou pâte à choux. → [Les farces](fiche:farces), [Pâte à choux](fiche:pate-a-choux)
+- **Paneer** : Fromage frais indien pressé. → [Le paneer et les fromages frais du monde](fiche:paneer)
 - **Paner** : Enrober de farine, d'œuf battu (anglaise) puis de chapelure avant de cuire. → [Costoletta alla milanese](fiche:costoletta-milanese)
 - **Papaïne** (en : *papain*) : Enzyme de la papaye. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Papillote** : Enveloppe de papier dans laquelle cuit un aliment. → [Pocher, cuire à la vapeur, en papillote](fiche:pocher-vapeur)
 - **Paquet hygiène** : Ensemble des règlements européens sur l'hygiène des aliments. → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
+- **Paraffine** : Cire protectrice. → [L'édam (Edam Holland IGP)](fiche:edam)
 - **Parer** : Retirer les parties inutiles. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Parmentier** (en : *Parmentier, with potatoes*) : Se dit d'un apprêt à base de pommes de terre. → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Parmesan** (en : *Parmesan*) : Traduction protégée dans l'Union européenne. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
@@ -64,6 +66,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Penicillium roqueforti** : Moisissure bleue des fromages persillés. → [Le bleu d'Auvergne (AOP)](fiche:bleu-d-auvergne)
 - **Pépin** (en : *pip, seed*) : Petite graine des fruits à pépins. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Peralhièira** : Évier en pierre (occitan) qui a donné son nom au pérail. → [Le pérail (IGP)](fiche:perail)
+- **Perçage** (en : *piercing*) : Piquer la pâte pour faire entrer l'air. → [Le stilton (AOP)](fiche:stilton)
 - **Périgueux**, **périgourdine** (en : *Périgueux sauce, à la périgourdine*) : Sauce et apprêts à la truffe. → [Les truffes](fiche:truffes-produit)
 - **Persillade** : Mélange d'ail et de persil hachés. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Persillé** (en : *marbling*) : Pâte veinée de moisissures, qui rappellent le persil haché. → [Le roquefort (AOP)](fiche:roquefort), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
@@ -87,12 +90,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Piperade** (en : *piperade*) : Spécialité basque de piments et de tomates, souvent liée aux œufs. → [Le piment d'Espelette](fiche:piment-espelette)
 - **Pipérine** : La molécule piquante du poivre. → [Les poivres](fiche:poivres)
 - **Piquage** : Perçage des fromages pour aérer la pâte. → [Le bleu d'Auvergne (AOP)](fiche:bleu-d-auvergne), [La fourme d'Ambert (AOP)](fiche:fourme-d-ambert), [Le roquefort (AOP)](fiche:roquefort)
+- **Piquant** : Affiné longtemps. → [Le fromage de Herve (AOP)](fiche:herve)
 - **Pirão** : Bouillie de farine de manioc cuite dans un bouillon de poisson. → [Le Brésil](fiche:bresil)
 - **Pissenlit** (en : *dandelion*) : Feuilles amères de printemps. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Pistoles** : Pastilles de chocolat. → [Chocolat, ganache et tempérage](fiche:ganache-chocolat)
 - **Pithiviers** : Gâteau feuilleté rond à la crème d'amande, du nom de la ville du Loiret. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
 - **Placenta** : Membrane blanche intérieure du piment, la plus piquante. → [Les piments](fiche:les-piments)
 - **Plágano** : Érable sycomore (*Acer pseudoplatanus*). → [Le cabrales (AOP)](fiche:cabrales)
+- **Plancha** : Plaque de cuisson. → [L'halloumi (AOP de Chypre)](fiche:halloumi)
 - **Plantain** (en : *plantain*) : Banane à cuire. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Plaque de caséine** (en : *casein label*) : Petite plaque comestible qui identifie un fromage. → [Le reblochon ou reblochon de Savoie (AOP)](fiche:reblochon)
 - **Plat signature** : Plat emblématique d'un chef. → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
@@ -117,6 +122,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pommes tournées** (en : *turned potatoes*) : Pommes de terre taillées en forme de petits tonneaux réguliers (cocotte, château, anglaise). → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Porc charcutier** (en : *pig for slaughter*) : Porc élevé pour sa viande. → [Le porc](fiche:porc-produit)
 - **Pörkölt** : Ragoût hongrois au paprika. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
+- **Port and Stilton** : L'accord de Noël anglais. → [Le stilton (AOP)](fiche:stilton)
 - **Porte-filtre** : La poignée qui contient le café sur la machine. → [Le café](fiche:le-cafe)
 - **Porteur sain** : Personne qui porte un microbe sans être malade et peut le transmettre. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 - **Potager** : Jardin de légumes. → [Alain Passard](fiche:alain-passard)

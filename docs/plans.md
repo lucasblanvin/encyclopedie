@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (17/12/2026) : Les produits › Fromages (Légumes, Fruits, Champignons, Céréales, Poissons, Fruits de mer, Viandes, Volailles et gibier, Œufs et produits laitiers : complètes) |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (18/12/2026) : Les produits › Herbes, épices et aromates (Légumes, Fruits, Champignons, Céréales, Poissons, Fruits de mer, Viandes, Volailles et gibier, Œufs et produits laitiers, Fromages : complètes) |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -121,7 +121,7 @@ Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 | Laits fermentés et yaourts | Les laits fermentés et les yaourts (yaourt, fromage blanc, lait ribot, kéfir, crème crue) | Fait |
 
 
-**Les produits › 10. Les fromages** (en cours)
+**Les produits › 10. Les fromages** (partie complète)
 
 | Chapitre | Fiche | État |
 | --- | --- | --- |
@@ -140,10 +140,34 @@ Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 | Fromages de chèvre | Crottin de Chavignol | Fait |
 | Fromages de chèvre | Banon ; Chabichou du Poitou ; Charolais ; Chevrotin ; Mâconnais ; Mothais sur feuille ; Pélardon ; Picodon ; Pouligny-Saint-Pierre ; Rigotte de Condrieu ; Rocamadour ; Sainte-Maure de Touraine ; Selles-sur-Cher ; Valençay | Fait |
 | Frais, fondus, lactosérum | Fromage blanc, faisselle, petits-suisses ; Brocciu ; Brousse du Rove ; Cancoillotte (IGP) | Fait |
-| Fromages du monde | Parmigiano Reggiano ; Pecorino Romano ; Gorgonzola ; Mozzarella di Bufala ; Manchego ; Gruyère (et Gruyère français IGP) ; Stilton ; Feta | À réécrire |
-| Fromages du monde | Italie : Grana Padano, Taleggio, Fontina, Burrata, ricotta ; Espagne et Portugal : Idiazabal, Cabrales, Torta del Casar, Queijo Serra da Estrela ; Suisse : Emmentaler, Vacherin fribourgeois, Tête de Moine, Raclette du Valais ; Îles Britanniques : Cheddar ; Pays-Bas et Belgique : Gouda, Édam, Herve ; Grèce et Chypre : Halloumi ; Autres pays : paneer et fromages frais du monde | À créer |
+| Fromages du monde | Parmigiano Reggiano ; Pecorino Romano ; Gorgonzola ; Mozzarella di Bufala ; Manchego ; Gruyère (et Gruyère français IGP) ; Stilton ; Feta | Fait |
+| Fromages du monde | Italie : Grana Padano, Taleggio, Fontina, Burrata, ricotta ; Espagne et Portugal : Idiazabal, Cabrales, Torta del Casar, Queijo Serra da Estrela ; Suisse : Emmentaler, Vacherin fribourgeois, Tête de Moine, Raclette du Valais ; Îles Britanniques : Cheddar ; Pays-Bas et Belgique : Gouda, Édam, Herve ; Grèce et Chypre : Halloumi ; Autres pays : paneer et fromages frais du monde | Fait |
 
 Repères : 47 fromages AOP en France (le Mothais sur feuille enregistré le 11 juin 2026 s'ajoute aux 46) et 12 IGP (dont le Pérail, 26 mai 2025). Publication par lots testés.
+
+**Les produits › 11. Herbes, épices et aromates** (en cours)
+
+Principe : les anciennes fiches qui regroupent plusieurs épices deviennent des **fiches famille** (présentation, tableau de tous les membres avec liens, règles communes), et chaque herbe, épice et mélange reçoit **sa propre fiche** (gabarit 9.4).
+
+| Chapitre | Fiche | État |
+| --- | --- | --- |
+| Herbes fraîches | Les herbes aromatiques (fiche famille) | À réécrire |
+| Herbes fraîches | Basilic ; Persil ; Ciboulette ; Cerfeuil ; Estragon ; Coriandre (feuilles) ; Aneth ; Menthe ; Thym ; Romarin ; Laurier ; Sauge ; Origan et marjolaine ; Sarriette ; Livèche ; Hysope ; Verveine citronnelle et mélisse ; Shiso ; Citronnelle ; Feuilles de combava ; Feuilles de curry ; Coriandre longue ; Pandan | À créer |
+| Les épices : principes | Les épices de base (choisir, conserver, torréfier, moudre) | À réécrire |
+| Asie occidentale et Moyen-Orient | Safran ; Sumac, fenugrec, nigelle, mahaleb, citron noir (fiche famille) | À réécrire |
+| Asie occidentale et Moyen-Orient | Sumac ; Fenugrec ; Nigelle ; Mahaleb ; Citron noir | À créer |
+| Asie du Sud et de l'Est | Les poivres (fiche famille) ; Cannelle ; Cardamome ; Girofle et muscade (fiche famille) ; Badiane, gingembre, curcuma, galanga (fiche famille) | À réécrire |
+| Asie du Sud et de l'Est | Poivre de Sichuan et timut ; Poivre long et cubèbe ; Baies roses ; Clou de girofle ; Noix de muscade et macis ; Badiane ; Gingembre ; Curcuma ; Galanga ; Asa-fœtida ; Ajowan ; Amchur | À créer |
+| Méditerranée et Europe | Graines d'ombellifères (fiche famille) ; Genièvre et moutarde (fiche famille) | À réécrire |
+| Méditerranée et Europe | Cumin ; Graines de coriandre ; Graines de fenouil ; Anis vert ; Carvi ; Graines d'aneth ; Genièvre ; Graines de moutarde | À créer |
+| Afrique | Les épices d'Afrique (fiche famille) | À réécrire |
+| Afrique | Maniguette ; Poivre de Selim ; Poivre de Penja (IGP) | À créer |
+| Amériques | Vanille ; Les épices des Amériques (fiche famille) | À réécrire |
+| Amériques | Piment de la Jamaïque ; Roucou ; Fève tonka | À créer |
+| Les piments | Les piments (fiche famille) ; Piment d'Espelette ; Paprikas et pimentón | À réécrire |
+| Les piments | Piment de Cayenne ; Piments mexicains (ancho, chipotle, guajillo…) ; Piments turcs et d'Alep ; Gochugaru ; Piments d'Asie et du Cachemire | À créer |
+| Mélanges d'épices | Mélanges français, d'Asie, du Maghreb et du Moyen-Orient (fiches famille) ; Garam masala de Madhur Jaffrey | À réécrire |
+| Mélanges d'épices | Quatre-épices ; Herbes de Provence ; Bouquet garni et fines herbes ; Curry et colombo ; Cinq-épices ; Shichimi tōgarashi ; Panch phoron ; Ras el hanout ; Za'atar ; Baharat ; Dukkah ; Berbéré | À créer |
 
 ## 2. Cahier des charges — le contenu
 
@@ -194,6 +218,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 18/12/2026 | Étape 4, Fromages, lot 8c ; partie complète | Réécrits : Stilton, Feta (sources Wikipédia remplacées par des textes officiels, histoire). Créés : Cheddar (West Country Farmhouse Cheddar AOP), Gouda, Édam, Herve, Halloumi, Paneer et fromages frais du monde. Partie Fromages complète ; inventaire de la partie Herbes, épices et aromates |
 | 18/12/2026 | Étape 4, Fromages, lot 8b : Espagne, Portugal, Suisse | Réécrits : Manchego, Gruyère (histoire, vocabulaire, liens). Créés : Idiazabal, Cabrales, Torta del Casar, Queijo Serra da Estrela, Emmentaler, Vacherin fribourgeois, Tête de Moine, Raclette du Valais |
 | 18/12/2026 | Étape 4, Fromages, lot 8a : fromages d'Italie | Réécrits : Parmigiano Reggiano, Pecorino Romano, Gorgonzola, Mozzarella di Bufala (histoire, vocabulaire, liens). Créés : Grana Padano, Taleggio, Fontina, Burrata (IGP 2016), Ricotta (ricotta romana AOP 2005) |
 | 18/12/2026 | Étape 4, Fromages, lot 7 : frais, fondus, lactosérum | Créés : Les fromages frais (fromage blanc, faisselle, petits-suisses ; décret 2007-628), Brocciu (lactosérum, AO 1983, AOC 1998, passu), Brousse du Rove (floculation au vinaigre, cornet, AOC 2018, AOP 2020), Cancoillotte (metton, IGP 2022) |

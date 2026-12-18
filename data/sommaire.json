@@ -3454,20 +3454,91 @@
       {
        "id": "stilton",
        "titre": "Le stilton (AOP)",
-       "type": "produit",
-       "niveau": "CAP",
+       "type": "fromage",
+       "niveau": "BP",
        "resume": "Le grand bleu anglais : lait de vache pasteurisé de trois comtés (Derbyshire, Leicestershire, Nottinghamshire), pâte non pressée en cylindre, croûte naturelle, veines bleues rayonnant du centre, affiné environ 9 à 12 semaines. Blue, white, mature et vintage. Fabrication, choisir, servir.",
        "saisons": [
         "hiver"
        ],
-       "numero": 378
+       "numero": 378,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "revu": "2026-12-18"
+      },
+      {
+       "id": "cheddar",
+       "titre": "Le cheddar (et le West Country Farmhouse Cheddar AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Le fromage le plus copié du monde vient du Somerset. Sa technique propre, le cheddaring, empile et retourne les blocs de caillé. L'appellation West Country Farmhouse Cheddar (AOP) exige un cheddar fermier des comtés de Dorset, Somerset, Devon et Cornwall, affiné au moins 9 mois.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 521,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
       }
      ]
     },
     {
      "id": "mo-pays-bas-belgique",
      "titre": "Fromages du monde — Pays-Bas et Belgique",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "gouda",
+       "titre": "Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Le grand fromage des Pays-Bas, nommé d'après la ville de Gouda et son marché. Pâte pressée au lait de vache, affiné naturellement (pas sous film) au moins 28 jours. Gouda Holland IGP (2010), Noord-Hollandse Gouda AOP (1996), boerenkaas fermier au lait cru. Du jeune (jong) au très vieux (oud).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 523,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "edam",
+       "titre": "L'édam (Edam Holland IGP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Fromage néerlandais à pâte pressée, en boule (bol) ou en bloc, plus maigre que le gouda (40 à 44 % de matière grasse sur sec). Edam Holland IGP depuis 2010 : affinage naturel de 28 jours minimum (21 pour le baby), à 12 °C au moins.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 522,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "herve",
+       "titre": "Le fromage de Herve (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Le seul fromage AOP de Belgique : pâte molle à croûte lavée, petit pavé au lait de vache du pays de Herve (province de Liège), croûte orangée et odeur forte. Doux ou piquant selon l'affinage ; le remoudou, au lait plus crémeux. AOP depuis 1996.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 525,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      }
+     ]
     },
     {
      "id": "mo-grece-balkans",
@@ -3476,20 +3547,58 @@
       {
        "id": "feta",
        "titre": "La feta (AOP)",
-       "type": "produit",
-       "niveau": "CAP",
+       "type": "fromage",
+       "niveau": "BP",
        "resume": "Le fromage blanc en saumure de la Grèce : lait de brebis, ou de brebis et de chèvre (30 % de chèvre au plus), des régions délimitées de Grèce continentale et de Lesbos, affiné au moins 2 mois. Ce qu'est la vraie feta, fabrication, choisir, cuisiner.",
        "saisons": [
         "toute-annee"
        ],
-       "numero": 136
+       "numero": 136,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "revu": "2026-12-18"
+      },
+      {
+       "id": "halloumi",
+       "titre": "L'halloumi (AOP de Chypre)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Fromage semi-dur de Chypre, au lait de brebis et de chèvre (avec ou sans lait de vache), dont le caillé est chauffé dans le petit-lait, plié (souvent avec de la menthe) et gardé en saumure. Il ne fond pas : on le grille ou on le poêle. AOP depuis 2021.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 524,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
       }
      ]
     },
     {
      "id": "mo-autres",
      "titre": "Fromages du monde — Autres pays",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "paneer",
+       "titre": "Le paneer et les fromages frais du monde",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Le paneer, fromage frais indien, est caillé à l'acide (citron, vinaigre, acide citrique) dans le lait chaud, puis pressé ; il ne fond pas et se cuit en sauce. Panorama des autres fromages frais du monde : queso fresco, cottage cheese, cream cheese, labneh, quark, chhena.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 526,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      }
+     ]
     }
    ]
   },
@@ -10496,7 +10605,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 87 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 91 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10507,7 +10616,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 131 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 135 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10540,7 +10649,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 119 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 121 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10551,7 +10660,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10562,7 +10671,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 87 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10584,7 +10693,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 128 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10595,7 +10704,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 59 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 60 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10606,7 +10715,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 81 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 85 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

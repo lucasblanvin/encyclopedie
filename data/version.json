@@ -1,6 +1,15 @@
 {
- "version": "69daf92603",
+ "version": "8bb4803f90",
  "nouveautes": [
+  {
+   "date": "2026-12-18",
+   "titre": "Les fromages (9) : le reste du monde ; la partie est complète",
+   "details": [
+    "Stilton et feta refaits (avec leur histoire)",
+    "Nouvelles fiches : cheddar, gouda, édam, herve, halloumi, et le paneer avec les fromages frais du monde",
+    "La partie Fromages est terminée : prochaine étape, les herbes et les épices, une fiche pour chacune"
+   ]
+  },
   {
    "date": "2026-12-18",
    "titre": "Les fromages (8) : Espagne, Portugal et Suisse",
@@ -1265,5 +1274,5 @@
    ]
   }
  ],
- "fiches": 520
+ "fiches": 526
 }

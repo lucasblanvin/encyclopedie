@@ -347,16 +347,16 @@ livres:
       fiches: [gruyere, emmentaler, vacherin-fribourgeois, tete-de-moine, raclette-du-valais]
     - id: mo-iles-britanniques
       titre: Fromages du monde — Îles Britanniques
-      fiches: [stilton]
+      fiches: [stilton, cheddar]
     - id: mo-pays-bas-belgique
       titre: Fromages du monde — Pays-Bas et Belgique
-      fiches: []
+      fiches: [gouda, edam, herve]
     - id: mo-grece-balkans
       titre: Fromages du monde — Grèce et Balkans
-      fiches: [feta]
+      fiches: [feta, halloumi]
     - id: mo-autres
       titre: Fromages du monde — Autres pays
-      fiches: []
+      fiches: [paneer]
   - id: herbes-epices
     titre: Herbes, épices et aromates
     icone: epices
