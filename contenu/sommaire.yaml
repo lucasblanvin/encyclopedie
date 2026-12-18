@@ -314,10 +314,10 @@ livres:
     chapitres:
     - id: fabrication-fromages
       titre: Fabrication, affinage, service
-      fiches: [fromages-bases]
+      fiches: [fromages-bases, service-fromages]
     - id: fr-croute-fleurie
       titre: Fromages de France — Pâtes molles à croûte fleurie
-      fiches: [camembert-de-normandie, brie-de-meaux]
+      fiches: [camembert-de-normandie, brie-de-meaux, brie-de-melun, chaource, neufchatel, brillat-savarin, saint-marcellin, perail]
     - id: fr-croute-lavee
       titre: Fromages de France — Pâtes molles à croûte lavée
       fiches: [munster, epoisses]

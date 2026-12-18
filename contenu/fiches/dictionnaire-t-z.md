@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 80 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 81 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -19,7 +19,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tahini (tahiné)** : Purée de sésame. → [Le Liban](fiche:liban)
 - **Tailler** : Couper des légumes ou des fruits en formes et dimensions régulières (brunoise, julienne…). → [Les taillages des légumes](fiche:taillages-legumes)
 - **Tajine** : Plat en terre à couvercle conique, et le mets qu'on y cuit. → [Le Maroc](fiche:maroc)
-- **Talon** : Partie de la lame la plus proche du manche. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux), [Le comté (AOP)](fiche:comte)
+- **Talon** (en : *rind end, heel*) : Partie de la lame la plus proche du manche. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux), [Le brie de Meaux (AOP)](fiche:brie-de-meaux), [Le brie de Melun (AOP)](fiche:brie-de-melun), [Le comté (AOP)](fiche:comte)
 - **Tamiser** (en : *to sift*) : Passer au tamis. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Tamponner** (en : *to dot with butter*) : Passer du beurre sur une sauce pour éviter la peau. → [Les roux (blanc, blond, brun)](fiche:roux), [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Tapa, pintxo, ración** : Petite portion ; bouchée sur pain (Pays basque) ; portion à partager. → [L'Espagne](fiche:espagne)
@@ -58,6 +58,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Trempage** (en : *soaking*) : Réhydratation dans l'eau froide. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Trichine** (en : *Trichinella*) : Ver parasite. → [Le porc](fiche:porc-produit)
 - **Tripier** (en : *tripe butcher, offal butcher*) : Commerçant spécialisé dans les abats. → [Les abats](fiche:abats)
+- **Triple-crème** (en : *triple-cream*) : Fromage enrichi en crème, avec au moins 75 % de matière grasse sur l'extrait sec selon l'usage courant (repère du manuel). → [Le brillat-savarin (IGP)](fiche:brillat-savarin)
 - **Triploïde** (en : *triploid oyster*) : Huître stérile d'écloserie. → [Les huîtres](fiche:les-huitres)
 - **Trognon** (en : *core*) : Partie centrale dure du chou. → [Les choux](fiche:choux), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Trompe-l'œil** : Création qui imite parfaitement un autre objet (ici un fruit). → [Cédric Grolet](fiche:cedric-grolet)

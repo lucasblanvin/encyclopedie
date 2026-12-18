@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -78,6 +78,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Succédané de caviar** (en : *caviar substitute*) : Œufs d'autres poissons préparés comme du caviar. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Suer** (en : *to sweat*) : Cuire doucement sans coloration pour faire rendre l'eau. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [Bouillon de légumes](fiche:bouillon-legumes), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Sugo, ragù** : Sauce ; sauce à la viande longuement mijotée. → [L'Italie](fiche:italie)
+- **Suint** (en : *suint, wool grease*) : Matières grasses de la peau des brebis mêlées à la laine. → [Le pérail (IGP)](fiche:perail)
 - **Sumac** : Baie rouge acidulée, moulue. → [Le Liban](fiche:liban), [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
 - **Suprême** (en : *segment, supreme*) : Quartier d'agrume sans peau ni membrane. → [Les agrumes](fiche:agrumes-produit), [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille), [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
 - **Sur canapé** (en : *on a crouton*) : Posé sur une tranche de pain frite tartinée d'une farce de foies. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
