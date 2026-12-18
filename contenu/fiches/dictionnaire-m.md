@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -25,6 +25,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Manakish** : Galette levantine au za'atar. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
 - **Manchonner** (en : *to french the bones*) : Dégager l'os du bout d'une côte ou d'une aile. → [L'agneau et le mouton](fiche:agneau-produit), [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille), [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Mandoline à truffe** (en : *truffle slicer*) : Petit outil pour tailler la truffe en lamelles. → [Les truffes](fiche:truffes-produit)
+- **Manech** : Race de brebis laitière basque. → [L'ossau-iraty (AOP)](fiche:ossau-iraty)
 - **Mange-tout** (en : *mangetout, snow pea*) : Pois ou haricot dont on mange la gousse entière. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Maniguette** : Graine de paradis, *Aframomum melegueta*. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Mantecare** (en : *to toss, to finish in the sauce*) : Lier un risotto au beurre et au parmesan, hors du feu. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz), [L'Italie](fiche:italie), [Les pâtes sèches](fiche:pates-seches-produit)
@@ -68,10 +69,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mole** : Sauce complexe aux piments (du nahuatl *mulli*, sauce). → [Le Mexique](fiche:mexique)
 - **Molinillo** : Moussoir mexicain en bois. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Monder** (en : *to peel, to skin*) : Retirer la peau après un passage dans l'eau bouillante. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit), [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
+- **Montbéliarde** : Race laitière de l'Est de la France. → [Le morbier (AOP)](fiche:morbier)
 - **Monter** : Fouetter pour incorporer de l'air ; ou incorporer du beurre. → [La sauce hollandaise](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Monter au beurre** : Incorporer du beurre froid en fouettant pour lier une sauce. → [Le beurre blanc](fiche:beurre-blanc)
 - **Morceaux du boucher** (en : *butcher's cuts*) : Petites pièces très goûteuses (onglet, hampe, araignée). → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Morfil** : Bavure de métal formée pendant l'affûtage. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux)
+- **Morge** : Mélange de saumure et de flore frotté sur la croûte. → [La raclette de Savoie (IGP)](fiche:raclette-de-savoie)
 - **Morille** (en : *morel*) : Champignon de printemps à chapeau alvéolé. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Morue** (en : *salt cod*) : Cabillaud salé. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Mouillement** : Quantité de liquide ajoutée. → [Braiser](fiche:braiser)

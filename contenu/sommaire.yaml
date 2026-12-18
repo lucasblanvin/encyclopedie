@@ -323,7 +323,7 @@ livres:
       fiches: [munster, epoisses, langres, livarot, maroilles, mont-d-or, pont-l-eveque, soumaintrain]
     - id: fr-ppnc
       titre: Fromages de France — Pâtes pressées non cuites
-      fiches: [reblochon, saint-nectaire, ossau-iraty]
+      fiches: [reblochon, saint-nectaire, ossau-iraty, cantal, salers, laguiole, morbier, tome-des-bauges, tomme-de-savoie, raclette-de-savoie, tomme-des-pyrenees, tome-fraiche-aubrac]
     - id: fr-ppc
       titre: Fromages de France — Pâtes pressées cuites
       fiches: [comte, beaufort]

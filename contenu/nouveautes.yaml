@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-18
+  titre: "Les fromages (3) : les pâtes pressées non cuites"
+  details:
+    - "Reblochon, saint-nectaire et ossau-iraty refaits"
+    - "Nouvelles fiches : cantal (jeune, entre-deux, vieux), salers, laguiole, morbier (la raie), tome des Bauges, tomme de Savoie, raclette de Savoie, tomme des Pyrénées et tome fraîche de l'Aubrac (le fromage de l'aligot)"
+- date: 2026-12-18
   titre: "Les fromages (2) : les croûtes lavées"
   details:
     - "Munster et époisses refaits"

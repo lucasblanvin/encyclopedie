@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -87,6 +87,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bssaha** : « À ta santé », bon appétit. → [Le Maroc](fiche:maroc)
 - **¡Buen provecho!** : Bon appétit. → [Le Mexique](fiche:mexique)
 - **Bulbe** (en : *bulb*) : Organe souterrain fait de feuilles serrées et gonflées de réserves. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
+- **Buron** : Abri d'estive en pierre où l'on fabriquait le fromage. → [Le cantal ou fourme de Cantal (AOP)](fiche:cantal), [Le laguiole (AOP)](fiche:laguiole), [Le salers (AOP)](fiche:salers)
 - **Butternut** (en : *butternut squash*) : Courge musquée en forme de poire, à chair dense. → [Les courges](fiche:courges-produit)
 - **Byssus** : Filaments par lesquels la moule s'accroche. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages)
 

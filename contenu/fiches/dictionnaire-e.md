@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 65 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -45,7 +45,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Émulsion** : Mélange stable de gras et d'eau. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [La sauce hollandaise](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Émulsion instable** : Qui se sépare au repos. → [La vinaigrette et les sauces froides](fiche:vinaigrette-sauces-froides)
 - **Enceinte froide** : Chambre froide, armoire réfrigérée, frigo. → [Les températures réglementaires](fiche:temperatures-reglementaires)
+- **Enrobage** : Couche protectrice (cire ou paraffine colorée) qui remplace la croûte. → [La tomme des Pyrénées (IGP)](fiche:tomme-des-pyrenees)
 - **Ensemencer** (en : *to inoculate*) : Ajouter des ferments. → [Les laits fermentés et les yaourts](fiche:laits-fermentes-produit)
+- **Entre-deux** : Cantal d'affinage moyen. → [Le cantal ou fourme de Cantal (AOP)](fiche:cantal)
 - **Entremétier** : Chef de partie chargé des légumes, des potages, des œufs et des garnitures. → [La brigade de cuisine](fiche:brigade)
 - **Entremets** : Aujourd'hui, gâteau composé de plusieurs couches (biscuit, mousse, insert, glaçage). → [Gaston Lenôtre](fiche:gaston-lenotre)
 - **Envoi** : Le moment où l'assiette part au client (ici au jury). → [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
@@ -64,6 +66,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Espuma** : Écume légère obtenue au siphon. → [Ferran Adrià](fiche:ferran-adria)
 - **Essoreuse** (en : *salad spinner*) : Appareil qui chasse l'eau des salades par rotation. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Estampille sanitaire** : Marque ovale qui identifie l'établissement agréé ayant produit une denrée animale. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
+- **Estive** (en : *summer mountain pasture*) : Pâturage d'altitude d'été. → [L'ossau-iraty (AOP)](fiche:ossau-iraty)
 - **Estouffade** : Nom ancien du fond brun. → [Fond brun de veau](fiche:fond-brun-veau)
 - **Étamine** : Tissu fin (ou chinois très fin) pour passer une sauce. → [La sauce hollandaise](fiche:sauce-hollandaise)
 - **Éthylène** (en : *ethylene*) : Gaz produit par les fruits, qui déclenche leur maturation. → [Les familles de fruits](fiche:fruits-familles), [Les légumes racines et tubercules](fiche:legumes-racines)

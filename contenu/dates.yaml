@@ -49,6 +49,7 @@ calendrier-saisons: {publie: avant-reprise}
 calvados-eaux-de-vie-fruits: {publie: avant-reprise}
 camembert-de-normandie: {publie: avant-reprise, revu: 2026-12-18}
 cannelle: {publie: avant-reprise}
+cantal: {publie: 2026-12-18}
 carbonnade-watelet: {publie: avant-reprise}
 cardamome: {publie: avant-reprise}
 carotte-dog-berger: {publie: avant-reprise}
@@ -208,6 +209,7 @@ jus-sirops-limonades: {publie: avant-reprise}
 kimchi-maangchi: {publie: avant-reprise}
 kombucha-pomme-noma: {publie: avant-reprise}
 lactofermenter: {publie: avant-reprise}
+laguiole: {publie: 2026-12-18}
 lait-creme: {publie: avant-reprise, revu: 2026-12-17}
 laits-fermentes-produit: {publie: 2026-12-17, revu: 2026-12-18}
 laitue-grillee-pierre: {publie: avant-reprise}
@@ -262,6 +264,7 @@ moghrabie: {publie: avant-reprise}
 mont-d-or: {publie: 2026-12-18}
 monter-au-beurre-reduire: {publie: avant-reprise}
 moqueca-camarao-paim: {publie: avant-reprise}
+morbier: {publie: 2026-12-18}
 moules-saint-jacques-coquillages: {publie: avant-reprise, revu: 2026-12-17}
 mozzarella-di-bufala: {publie: avant-reprise}
 munster: {publie: avant-reprise, revu: 2026-12-18}
@@ -280,7 +283,7 @@ oeufs-en-meurette: {publie: avant-reprise}
 oeufs-poisson-produit: {publie: 2026-12-17, revu: 2026-12-18}
 onigiri: {publie: avant-reprise}
 organisation-poste: {publie: avant-reprise}
-ossau-iraty: {publie: avant-reprise}
+ossau-iraty: {publie: avant-reprise, revu: 2026-12-18}
 pad-thai: {publie: avant-reprise}
 paella-valenciana: {publie: avant-reprise}
 pain-au-chocolat-grolet: {publie: avant-reprise}
@@ -356,9 +359,10 @@ pulpo-a-feira: {publie: avant-reprise}
 puree-robuchon: {publie: avant-reprise}
 quatorze-allergenes: {publie: avant-reprise}
 quiche-lorraine: {publie: avant-reprise}
+raclette-de-savoie: {publie: 2026-12-18}
 ragouts: {publie: avant-reprise}
 ragu-bolognese: {publie: avant-reprise}
-reblochon: {publie: avant-reprise}
+reblochon: {publie: avant-reprise, revu: 2026-12-18}
 reception-tracabilite: {publie: avant-reprise}
 regimes-particuliers: {publie: avant-reprise}
 reglementation-hygiene: {publie: avant-reprise}
@@ -378,8 +382,9 @@ safran: {publie: avant-reprise}
 saint-jacques-eryngii-vallee: {publie: avant-reprise}
 saint-jacques-gingembre-perrodin: {publie: avant-reprise}
 saint-marcellin: {publie: 2026-12-18}
-saint-nectaire: {publie: avant-reprise}
+saint-nectaire: {publie: avant-reprise, revu: 2026-12-18}
 salade-asperges-camdeborde: {publie: avant-reprise}
+salers: {publie: 2026-12-18}
 salmorejo-cordobes: {publie: avant-reprise}
 salsa-verde-cruda: {publie: avant-reprise}
 sauce-bearnaise: {publie: avant-reprise}
@@ -438,6 +443,10 @@ terrine-boudin-kohen: {publie: avant-reprise}
 thailande: {publie: avant-reprise}
 thomas-keller: {publie: avant-reprise}
 tiramisu: {publie: avant-reprise}
+tome-des-bauges: {publie: 2026-12-18}
+tome-fraiche-aubrac: {publie: 2026-12-18}
+tomme-de-savoie: {publie: 2026-12-18}
+tomme-des-pyrenees: {publie: 2026-12-18}
 tonkatsu: {publie: avant-reprise}
 tortilla-de-patatas: {publie: avant-reprise}
 toum-abood: {publie: avant-reprise}

@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 55 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -37,6 +37,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Albacore**, **thon jaune** (en : *yellowfin tuna*) : Thon à chair rouge. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Albédo**, **ziste** (en : *pith*) : Peau blanche amère sous le zeste. → [Les agrumes](fiche:agrumes-produit)
 - **Albumen** (en : *albumen*) : Le blanc. → [L'œuf de poule](fiche:oeuf)
+- **Aligot** : Purée de pommes de terre filée à la tome fraîche. → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
 - **Allergène** : Substance qui déclenche une allergie. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Alliacées** (en : *alliums*) : Plantes du genre *Allium* (oignon, ail, échalote, poireau). → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Allicine** (en : *allicin*) : Composé soufré au goût puissant formé quand on écrase l'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
@@ -68,6 +69,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Atelier** : Formule de restaurant de Robuchon, au comptoir, cuisine ouverte. → [Joël Robuchon](fiche:joel-robuchon)
 - **Au bleu** (en : *au bleu, blue trout*) : Truite vivante plongée dans un court-bouillon vinaigré. → [Cuire les poissons](fiche:cuire-poissons), [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
 - **Au torchon** (en : *au torchon, cloth-wrapped*) : Roulé dans un linge et poché. → [Le foie gras](fiche:foie-gras-produit)
+- **Aubrac** : Race bovine rustique du plateau, aux yeux maquillés de noir. → [Le laguiole (AOP)](fiche:laguiole)
 - **Autocontrôle** : Contrôle fait par le professionnel lui-même. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 
 ## Sources {.sources}

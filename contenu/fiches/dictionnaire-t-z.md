@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 90 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -43,6 +43,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tom** : Bouillir, soupe. → [La Thaïlande](fiche:thailande)
 - **Tomber** : Faire cuire à couvert, sans coloration, des légumes riches en eau jusqu'à ce qu'ils perdent leur volume (faire tomber des épinards) ; tomber à glace : réduire jusqu'à consistance sirupeuse. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
 - **Tomber à glace** : Réduire jusqu'à ce que le liquide devienne sirupeux et attache. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
+- **Tome** : Caillé pressé une première fois, avant broyage. → [Le cantal ou fourme de Cantal (AOP)](fiche:cantal)
+- **Tome fraîche** : Caillé pressé non salé, non affiné. → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
+- **Tome**, **tomme** : Fromage de montagne, souvent de taille moyenne. → [La tome des Bauges (AOP)](fiche:tome-des-bauges)
+- **Tomme** : Caillé pressé avant le moulage. → [Le saint-nectaire (AOP)](fiche:saint-nectaire), [La tomme de Savoie (IGP)](fiche:tomme-de-savoie)
+- **Tomme noire** : Tomme des Pyrénées enrobée de noir, au lait pasteurisé. → [La tomme des Pyrénées (IGP)](fiche:tomme-des-pyrenees)
 - **Toque** : Coiffe du cuisinier, qui fait partie de la tenue et retient les cheveux. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 - **Torréfaction** : Cuisson des grains verts. → [Le café](fiche:le-cafe)
 - **Torréfier** (en : *to toast, to roast*) : Griller à sec. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Les ragoûts (bruns et blancs)](fiche:ragouts)
@@ -53,7 +58,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tourner, trancher** : Se séparer. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire)
 - **Toxine** : Poison produit par certaines bactéries ou moisissures. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires)
 - **Traçabilité** : Possibilité de retrouver l'origine d'un produit et son parcours (étiquettes, bons de livraison, registres). → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
+- **Tradition Salers** : Mention pour le fromage au lait de vaches de race Salers. → [Le salers (AOP)](fiche:salers)
 - **Trancher** : Se séparer en grains. → [Crème anglaise](fiche:creme-anglaise), [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines), [La sauce béarnaise](fiche:sauce-bearnaise), [La sauce hollandaise](fiche:sauce-hollandaise)
+- **Transhumance** (en : *transhumance*) : Montée des troupeaux en montagne l'été. → [L'ossau-iraty (AOP)](fiche:ossau-iraty)
 - **Tréfilage** (en : *extrusion*) : Mise en forme de la pâte en la poussant à travers une filière. → [Les pâtes sèches](fiche:pates-seches-produit)
 - **Trempage** (en : *soaking*) : Réhydratation dans l'eau froide. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Trichine** (en : *Trichinella*) : Ver parasite. → [Le porc](fiche:porc-produit)
@@ -64,6 +71,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Trompe-l'œil** : Création qui imite parfaitement un autre objet (ici un fruit). → [Cédric Grolet](fiche:cedric-grolet)
 - **Trompette-de-la-mort** (en : *black trumpet, horn of plenty*) : Champignon noir en entonnoir. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Tronçon** (en : *tronçon, cross-section of flatfish*) : Tranche d'un gros poisson plat, avec l'arête. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
+- **Truffade** : Pommes de terre à la tome fondue (Auvergne). → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
 - **Truffé** (en : *truffled*) : Garni ou parfumé de truffe. → [Les truffes](fiche:truffes-produit)
 - **Trufficulture** (en : *truffle farming*) : Culture de la truffe. → [Les truffes](fiche:truffes-produit)
 - **Truffière** (en : *truffle orchard*) : Terrain où poussent des truffes. → [Les truffes](fiche:truffes-produit)

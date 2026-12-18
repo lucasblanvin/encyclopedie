@@ -1,6 +1,14 @@
 {
- "version": "943841a937",
+ "version": "f998a09a15",
  "nouveautes": [
+  {
+   "date": "2026-12-18",
+   "titre": "Les fromages (3) : les pâtes pressées non cuites",
+   "details": [
+    "Reblochon, saint-nectaire et ossau-iraty refaits",
+    "Nouvelles fiches : cantal (jeune, entre-deux, vieux), salers, laguiole, morbier (la raie), tome des Bauges, tomme de Savoie, raclette de Savoie, tomme des Pyrénées et tome fraîche de l'Aubrac (le fromage de l'aligot)"
+   ]
+  },
   {
    "date": "2026-12-18",
    "titre": "Les fromages (2) : les croûtes lavées",
@@ -1215,5 +1223,5 @@
    ]
   }
  ],
- "fiches": 472
+ "fiches": 481
 }

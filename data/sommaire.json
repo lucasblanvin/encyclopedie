@@ -2398,36 +2398,195 @@
      "fiches": [
       {
        "id": "reblochon",
-       "titre": "Le reblochon (AOP)",
-       "type": "produit",
+       "titre": "Le reblochon ou reblochon de Savoie (AOP)",
+       "type": "fromage",
        "niveau": "CAP",
-       "resume": "Le fromage de la tartiflette : pâte pressée non cuite au lait cru et entier de vaches abondance, montbéliarde et tarine, croûte lavée safranée sous une fine mousse blanche, affinage de 15 jours minimum. Fermier (pastille verte) ou laitier (pastille rouge). Fabrication, choisir, conserver, cuisiner.",
+       "resume": "Pâte pressée non cuite à croûte lavée, au lait cru et entier de vache (races abondance, montbéliarde, tarine), de Haute-Savoie. Cylindre plat de 14 cm affiné 15 jours minimum ; plaque de caséine verte (fermier) ou rouge (laitier). Le fromage de la tartiflette.",
        "saisons": [
-        "toute-annee"
+        "toute-annee",
+        "ete",
+        "automne"
        ],
-       "numero": 325
+       "numero": 325,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-18"
       },
       {
        "id": "saint-nectaire",
        "titre": "Le saint-nectaire (AOP)",
-       "type": "produit",
+       "type": "fromage",
        "niveau": "CAP",
-       "resume": "Le fromage des volcans d'Auvergne : pâte pressée non cuite au lait de vache, croûte fleurie à moisissures rases, affinage de 28 jours minimum (21 jours pour le petit). Fermier (plaque verte ovale) ou laitier (plaque carrée). Fabrication, choisir, conserver, cuisiner.",
+       "resume": "Pâte pressée non cuite, demi-ferme, au lait de vache des monts Dore et du Cézallier. Fermier au lait cru (plaque verte ovale) ou laitier (plaque verte carrée). Affinage de 28 jours minimum (21 pour le petit), croûte à moisissures rases, goût de noisette. Appellation depuis 1955.",
        "saisons": [
-        "toute-annee"
+        "toute-annee",
+        "ete",
+        "automne"
        ],
-       "numero": 343
+       "numero": 343,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-18"
       },
       {
        "id": "ossau-iraty",
        "titre": "L'ossau-iraty (AOP)",
-       "type": "produit",
+       "type": "fromage",
        "niveau": "CAP",
-       "resume": "La tomme de brebis du Pays basque et du Béarn : pâte pressée non cuite au lait de brebis manech tête noire, manech tête rousse ou basco-béarnaise, affinée 80 jours (petit format) ou 120 jours (grand format) minimum. Fabrication, choisir, conserver, cuisiner.",
+       "resume": "Pâte légèrement pressée non cuite au lait de brebis des races locales (manech tête noire, tête rousse, basco-béarnaise), du Pays basque et du Béarn. Petit format affiné 80 jours, grand 120 jours ; lait cru pour le fermier. Servi avec la confiture de cerises noires. AOC 1980, AOP 1996.",
        "saisons": [
         "toute-annee"
        ],
-       "numero": 256
+       "numero": 256,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-18"
+      },
+      {
+       "id": "cantal",
+       "titre": "Le cantal ou fourme de Cantal (AOP)",
+       "type": "fromage",
+       "niveau": "CAP",
+       "resume": "Pâte ferme non cuite, deux fois pressée avec broyage du caillé entre les deux pressages, au lait de vache d'Auvergne. Grande fourme de 35 à 45 kg ou format réduit de 8 à 10 kg. Jeune (30 à 60 jours), entre-deux, vieux (8 mois et plus). L'un des plus anciens fromages de France.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 473,
+       "difficulte": 1,
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "salers",
+       "titre": "Le salers (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Pâte pressée non cuite exclusivement fermière, au lait cru et entier de vache, fabriquée du 15 avril au 15 novembre quand les vaches pâturent, dans une gerle en bois (châtaignier). Affinage de 3 mois minimum. Mention « Tradition Salers » pour le lait de vaches de race Salers.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 477,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "laguiole",
+       "titre": "Le laguiole (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Pâte pressée non cuite au lait cru et entier de vaches Simmental française et Aubrac, du plateau de l'Aubrac. Grande fourme marquée du taureau de Laguiole, affinée 4 mois minimum (souvent 6 à 9 mois). Appellation depuis 1961, sauvée par la coopérative Jeune Montagne.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 474,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "morbier",
+       "titre": "Le morbier (AOP)",
+       "type": "fromage",
+       "niveau": "CAP",
+       "resume": "Pâte pressée non cuite au lait cru de vaches montbéliardes ou simmental françaises, du massif du Jura. Sa raie noire horizontale est faite de charbon végétal. Meule de 30 à 40 cm, 5 à 8 kg, affinée 45 jours minimum. AOC 2000, AOP 2002.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 475,
+       "difficulte": 1,
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "tome-des-bauges",
+       "titre": "La tome des Bauges (AOP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Pâte pressée non cuite au lait cru de vache, entier ou partiellement écrémé, du massif des Bauges (Savoie, Haute-Savoie). Croûte grise « tourmentée », cylindre de 18 à 20 cm et 1,1 à 1,4 kg, affinage de 5 semaines minimum. Tome avec un seul « m ». Appellation en 2002.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 478,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "tomme-de-savoie",
+       "titre": "La tomme de Savoie (IGP)",
+       "type": "fromage",
+       "niveau": "CAP",
+       "resume": "Pâte pressée non cuite demi-ferme au lait de vache cru ou thermisé, des deux Savoie. Environ 1,7 kg (petite : 400 à 900 g), croûte grise à gris blanc, affinage de 30 jours minimum. Goût franc, légèrement salé. IGP depuis 1996.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 480,
+       "difficulte": 1,
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "raclette-de-savoie",
+       "titre": "La raclette de Savoie (IGP)",
+       "type": "fromage",
+       "niveau": "CAP",
+       "resume": "Pâte pressée non cuite au lait de vache cru ou thermisé des deux Savoie, en meule ronde de 28 à 34 cm, croûte morgée jaune à brune. Fondante sans coller, ferme à froid. IGP depuis janvier 2017. Le fromage de la raclette.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 476,
+       "difficulte": 1,
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "tomme-des-pyrenees",
+       "titre": "La tomme des Pyrénées (IGP)",
+       "type": "fromage",
+       "niveau": "BP",
+       "resume": "Pâte semi-dure non cuite des Pyrénées, au lait de vache, de brebis, de chèvre ou de mélange, cru ou traité thermiquement. Au lait traité, elle porte souvent un enrobage noir ou doré (la « tomme noire »). Cylindre de 400 g à 5,5 kg. IGP depuis 1996, élargie au lait cru en 2017.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 481,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-18"
+      },
+      {
+       "id": "tome-fraiche-aubrac",
+       "titre": "La tome fraîche de l'Aubrac (IGP)",
+       "type": "fromage",
+       "niveau": "CAP",
+       "resume": "Fromage à pâte pressée non cuite, non salé et non affiné, au lait cru et entier de vaches Simmental française et Aubrac. Il sert d'ingrédient : aligot, truffade. Fondu, il devient élastique, filant et lisse. IGP depuis octobre 2023.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 479,
+       "difficulte": 1,
+       "publie": "2026-12-18"
       }
      ]
     },
@@ -9622,7 +9781,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 55 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9633,7 +9792,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9644,7 +9803,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 110 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9655,7 +9814,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 50 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 52 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9666,7 +9825,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 65 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9677,7 +9836,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 106 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9699,7 +9858,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9721,7 +9880,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 104 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 107 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9732,7 +9891,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 46 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 48 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9743,7 +9902,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -9754,7 +9913,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 90 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

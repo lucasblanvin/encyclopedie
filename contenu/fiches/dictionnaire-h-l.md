@@ -63,7 +63,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Lacaune** : Race de brebis laitière du Sud-Ouest, la seule autorisée aussi pour le Roquefort. → [Le pérail (IGP)](fiche:perail)
 - **Laîche** (en : *sedge*) : Plante des marais dont on fait les lanières. → [Le livarot (AOP)](fiche:livarot)
 - **Lait de coco** (en : *coconut milk*) : Extrait de la chair râpée de la noix de coco. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
-- **Lait thermisé** (en : *thermised milk*) : Chauffé entre 40 et 72 °C, moins que la pasteurisation. → [Le saint-marcellin (IGP)](fiche:saint-marcellin)
+- **Lait thermisé** (en : *thermised milk*) : Chauffé entre 40 et 72 °C, moins que la pasteurisation. → [Le saint-marcellin (IGP)](fiche:saint-marcellin), [La tomme de Savoie (IGP)](fiche:tomme-de-savoie)
 - **Laitance** (en : *milky oyster, spawning*) : Produits de reproduction, en été. → [Les huîtres](fiche:les-huitres), [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Lamelles** (en : *gills*) : Fines lames sous le chapeau. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Laminer** : Étaler la pâte au laminoir. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
