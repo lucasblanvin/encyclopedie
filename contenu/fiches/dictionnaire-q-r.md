@@ -74,7 +74,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rosette** : Copeau de fromage raclé en fleur. → [La tête de moine (AOP)](fiche:tete-de-moine)
 - **Rôtir** : Cuire au four ou à la broche, à feu vif, avec de la matière grasse, en arrosant. → [Rôtir](fiche:rotir)
 - **Rôtisseur** : Cuisinier spécialiste des rôtis (dans la brigade, le chef de partie rôtisseur). → [Alain Passard](fiche:alain-passard), [Rôtir](fiche:rotir)
-- **Rouissage** : Trempage des baies mûres pour en retirer la peau et obtenir le poivre blanc. → [Les poivres](fiche:poivres)
+- **Rouissage** : Trempage qui fait pourrir la peau des baies pour faire le poivre blanc. → [Le poivre de Penja (IGP)](fiche:poivre-penja), [Les poivres](fiche:poivres)
 - **Roulé** : Pièce désossée, roulée et ficelée. → [Désosser (épaule, gigot, cuisse de volaille)](fiche:desosser)
 - **Roux** (en : *roux*) : Mélange de matière grasse et de farine cuit ensemble, blanc, blond ou brun, pour lier un liquide. → [Les roux (blanc, blond, brun)](fiche:roux)
 - **Ruban** : Mélange monté qui tombe du fouet en formant un ruban qui se plie. → [Génoise](fiche:genoise)

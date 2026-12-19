@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -67,6 +67,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Anis étoilé** : Badiane. → [L'anis vert](fiche:anis-vert), [La badiane (anis étoilé)](fiche:badiane)
 - **Anisakis** (en : *anisakis, herring worm*) : Ver parasite des poissons de mer. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Anisette** : Liqueur à l'anis. → [L'anis vert](fiche:anis-vert)
+- **Annonacées** : Famille de l'anone. → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
 - **Antojitos** : « Petites envies » : en-cas à base de maïs (tacos, sopes, quesadillas). → [Le Mexique](fiche:mexique)
 - **Ao-jiso** / **aka-jiso** : Shiso vert / rouge. → [Le shiso](fiche:shiso)
 - **AOP** (en : *PDO, protected designation of origin*) : Appellation d'origine protégée, signe européen qui lie un produit à son terroir et à un savoir-faire. → [Le piment d'Espelette](fiche:piment-espelette)

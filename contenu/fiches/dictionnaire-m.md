@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 96 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -24,6 +24,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Magret** (en : *duck breast*) : Filet de canard gras. → [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles)
 - **Mala** : Engourdissant (*ma*) et piquant (*la*). → [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
 - **Maladie du froid** (en : *chilling injury*) : Dégâts du froid sur les fruits tropicaux. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
+- **Malaguette** : Ancien nom portugais. → [La maniguette (graine de paradis)](fiche:maniguette)
 - **Malossol** (en : *malossol, lightly salted*) : Cornichons peu salés (Russie). → [Les graines d'aneth](fiche:graines-aneth), [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Manakish** : Galette levantine au za'atar. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb), [Le sumac](fiche:sumac)
 - **Manchonner** (en : *to french the bones*) : Dégager l'os du bout d'une côte ou d'une aile. → [L'agneau et le mouton](fiche:agneau-produit), [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille), [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)

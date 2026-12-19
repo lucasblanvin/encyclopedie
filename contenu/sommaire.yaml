@@ -379,7 +379,7 @@ livres:
       fiches: [graines-ombelliferes, cumin, graines-coriandre, graines-fenouil, anis-vert, carvi, graines-aneth, genievre-moutarde-graines, genievre, graines-moutarde]
     - id: epices-d-afrique
       titre: Épices d'Afrique
-      fiches: [epices-afrique]
+      fiches: [epices-afrique, maniguette, poivre-selim, poivre-penja]
     - id: epices-ameriques
       titre: Épices des Amériques
       fiches: [vanille, piment-jamaique-roucou]

@@ -164,8 +164,8 @@ Principe : les anciennes fiches qui regroupent plusieurs épices deviennent des 
 | Asie du Sud et de l'Est | Clou de girofle ; Noix de muscade et macis ; Badiane ; Gingembre ; Curcuma ; Galanga ; Asa-fœtida ; Ajowan ; Amchur | Fait |
 | Méditerranée et Europe | Graines d'ombellifères (fiche famille) ; Genièvre et moutarde (fiche famille) | Fait |
 | Méditerranée et Europe | Cumin ; Graines de coriandre ; Graines de fenouil ; Anis vert ; Carvi ; Graines d'aneth ; Genièvre ; Graines de moutarde | Fait |
-| Afrique | Les épices d'Afrique (fiche famille) | À réécrire |
-| Afrique | Maniguette ; Poivre de Selim ; Poivre de Penja (IGP) | À créer |
+| Afrique | Les épices d'Afrique (fiche famille) | Fait |
+| Afrique | Maniguette ; Poivre de Selim ; Poivre de Penja (IGP) | Fait |
 | Amériques | Vanille ; Les épices des Amériques (fiche famille) | À réécrire |
 | Amériques | Piment de la Jamaïque ; Roucou ; Fève tonka | À créer |
 | Les piments | Les piments (fiche famille) ; Piment d'Espelette ; Paprikas et pimentón | À réécrire |
@@ -222,6 +222,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 19/12/2026 | Étape 4, Herbes et épices, lot 7 : Afrique ; chapitre complet | Réécrit : Les épices d'Afrique (fiche famille, sources Wikipédia remplacées). Créés : Maniguette (monopole portugais de 1469), Poivre de Selim (café Touba), Poivre de Penja IGP (cahier des charges : rouissage, séchage, contrôles) |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 6 : Méditerranée et Europe ; chapitre complet | Réécrits : Cumin, coriandre, fenouil, anis, carvi et aneth (fiche famille), Le genièvre et les graines de moutarde (fiche famille). Créés : Cumin (Inde, cuminaldéhyde), Graines de coriandre (linalol), Graines de fenouil, Anis vert (trans-anéthol), Carvi (carvone), Graines d'aneth, Genièvre (règle du gin), Graines de moutarde (pénurie de 2022, IGP) |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 5b : girofle, muscade, badiane et rhizomes ; chapitre Asie du Sud et de l'Est complet | Réécrits : Le girofle, la muscade et le macis (fiche famille), La badiane, le gingembre, le curcuma et le galanga (fiche famille). Créés : Clou de girofle, Noix de muscade et macis (Grenade, dose toxique), Badiane (badiane du Japon, 2001), Gingembre (gingérols et shogaols), Curcuma (chromate de plomb), Galanga, Asa-fœtida (gluten de la forme composée), Ajowan, Amchur |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 5a : poivres, cannelle, cardamome | Réécrits : Les poivres (fiche famille, source Wikipédia remplacée), Cannelle, Cardamome (source Wikipédia remplacée). Créés : Poivre de Sichuan et timut (étude 50 Hz), Poivre long et cubèbe, Baies roses (allergie croisée noix de cajou et pistache) |

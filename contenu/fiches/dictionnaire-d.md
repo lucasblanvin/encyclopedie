@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 56 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -56,6 +56,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **DGCCRF** : Direction générale de la concurrence, de la consommation et de la répression des fraudes. → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Dhania** : Coriandre (hindi). → [Les graines de coriandre](fiche:graines-coriandre)
 - **Dill** : Aneth (anglais). → [Les graines d'aneth](fiche:graines-aneth)
+- **Djar** : Poivre de Selim (wolof). → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
 - **DLC** : Date limite de consommation. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage)
 - **Dolce** / **piccante** : Doux / piquant. → [Le gorgonzola (AOP)](fiche:gorgonzola)
 - **DOP, IGP** : Appellation et indication géographique protégées. → [L'Italie](fiche:italie)

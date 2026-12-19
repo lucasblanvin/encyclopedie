@@ -47,7 +47,7 @@ Ils portent le nom de poivre mais ne viennent pas d'un poivrier.
 ## Les poivres d'origine protégée
 
 - **Poivre de Kampot** (Cambodge) : premier produit agricole cambodgien protégé par une indication géographique. Il doit venir des provinces de **Kampot et de Kep** ; il existe en noir, rouge, blanc et vert. Il est enregistré comme **IGP dans l'Union européenne** depuis 2016.
-- **Poivre de Penja** (Cameroun) : cultivé dans la région de Penja, surtout connu en **blanc** ; indication géographique de l'OAPI (Organisation africaine de la propriété intellectuelle) depuis 2013, et **IGP européenne** depuis mars 2022.
+- **[Poivre de Penja](fiche:poivre-penja)** (Cameroun) : cultivé dans la région de Penja, surtout connu en **blanc** ; indication géographique de l'OAPI (Organisation africaine de la propriété intellectuelle) depuis 2013, et **IGP européenne** depuis mars 2022.
 
 ## En cuisine
 

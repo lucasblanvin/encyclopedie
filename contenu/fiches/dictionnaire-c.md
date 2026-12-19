@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 147 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 149 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -17,6 +17,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cabécou** : Petit fromage de chèvre (occitan). → [Le rocamadour (AOP)](fiche:rocamadour)
 - **Cacao en poudre** : Cacao dégraissé et moulu, sans sucre. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Cacio e pepe** : Pâtes au pecorino et au poivre, plat romain. → [Le pecorino romano (AOP)](fiche:pecorino-romano)
+- **Café Touba** : Café sénégalais au poivre de Selim. → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
 - **Caïeu** ou **gousse d'ail** (en : *clove*) : Chacune des parties d'une tête d'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Caillage acide** : Coagulation par un acide, sans présure. → [Le paneer et les fromages frais du monde](fiche:paneer)
 - **Caillé lactique** (en : *lactic curd*) : Caillé obtenu surtout par l'acidification du lait, lent et friable. → [Le brie de Melun (AOP)](fiche:brie-de-melun)
@@ -47,6 +48,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Céphalopode** : « tête-pied », mollusque dont les bras partent de la tête. → [Préparer les céphalopodes (seiche, calamar, poulpe)](fiche:preparer-cephalopodes)
 - **Céphalothorax** (en : *cephalothorax*) : Tête et thorax soudés. → [Les crustacés (le produit)](fiche:les-crustaces)
 - **Cerclage** : Pose des lanières autour du fromage. → [Le livarot (AOP)](fiche:livarot)
+- **Cerises** : Baies de poivre fraîches. → [Le poivre de Penja (IGP)](fiche:poivre-penja)
 - **Cerneau** (en : *walnut kernel*) : Moitié d'amande de noix. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Cervelle de canut** : Fromage blanc aux herbes lyonnais. → [Les fromages frais : fromage blanc, faisselle, petits-suisses](fiche:fromages-frais)
 - **Cévennes** : Massif du sud-est du Massif central. → [Le pélardon (AOP)](fiche:pelardon)

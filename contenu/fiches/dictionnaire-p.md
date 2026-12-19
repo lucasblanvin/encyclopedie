@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 143 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -28,6 +28,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Papaïne** (en : *papain*) : Enzyme de la papaye. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Papillote** : Enveloppe de papier dans laquelle cuit un aliment. → [Pocher, cuire à la vapeur, en papillote](fiche:pocher-vapeur)
 - **Paquet hygiène** : Ensemble des règlements européens sur l'hygiène des aliments. → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
+- **Paradol** : Molécule piquante de la maniguette. → [La maniguette (graine de paradis)](fiche:maniguette)
 - **Paraffine** : Cire protectrice. → [L'édam (Edam Holland IGP)](fiche:edam)
 - **Paratha** : Pain feuilleté indien. → [L'ajowan](fiche:ajowan)
 - **Parer** : Retirer les parties inutiles. → [Les taillages des légumes](fiche:taillages-legumes)

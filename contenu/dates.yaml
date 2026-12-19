@@ -168,7 +168,7 @@ eclairs: {publie: avant-reprise}
 edam: {publie: 2026-12-18, revu: 2026-12-19}
 emmentaler: {publie: 2026-12-18, revu: 2026-12-19}
 emmentals: {publie: 2026-12-18, revu: 2026-12-19}
-epices-afrique: {publie: avant-reprise}
+epices-afrique: {publie: avant-reprise, revu: 2026-12-19}
 epices-bases: {publie: avant-reprise, revu: 2026-12-19}
 epoisses: {publie: avant-reprise, revu: 2026-12-18}
 espagne: {publie: avant-reprise}
@@ -305,6 +305,7 @@ maconnais: {publie: 2026-12-18, revu: 2026-12-19}
 magret-seche: {publie: avant-reprise}
 mahaleb: {publie: 2026-12-19}
 manchego: {publie: avant-reprise, revu: 2026-12-18}
+maniguette: {publie: 2026-12-19}
 mapo-tofu: {publie: avant-reprise}
 marche-en-avant: {publie: avant-reprise}
 marinades: {publie: avant-reprise}
@@ -403,6 +404,8 @@ poissons-plats-produit: {publie: 2026-12-17, revu: 2026-12-18}
 poissons-ronds-produit: {publie: 2026-12-17, revu: 2026-12-18}
 poissons-transformes-produit: {publie: 2026-12-17, revu: 2026-12-18}
 poivre-long-cubebe: {publie: 2026-12-19}
+poivre-penja: {publie: 2026-12-19}
+poivre-selim: {publie: 2026-12-19}
 poivre-sichuan: {publie: 2026-12-19}
 poivres: {publie: avant-reprise, revu: 2026-12-19}
 pomme-de-terre-produit: {publie: avant-reprise, revu: 2026-12-17}

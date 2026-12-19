@@ -4568,15 +4568,64 @@
        "titre": "Les épices d'Afrique (maniguette, poivre de Selim et les autres)",
        "type": "epice",
        "niveau": "BP",
-       "resume": "La maniguette (graine de paradis), le poivre de Selim, le poivre de Penja et les grands mélanges du continent (berbéré, ras el hanout, dukkah, suya). Ce que l'Afrique a donné aux épices du monde, et comment les utiliser.",
+       "resume": "Ce que l'Afrique a donné aux épices du monde : la maniguette (graine de paradis), le poivre de Selim fumé du café Touba, le poivre de Penja IGP du Cameroun, le soumbala fermenté, et de grands mélanges (berbéré, ras el hanout, dukkah, suya, harissa). Chaque épice a sa fiche.",
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "malaguetta (portugais, pour la maniguette)",
        "numero": 123,
+       "difficulte": 1,
        "marques": [
         "BP"
-       ]
+       ],
+       "revu": "2026-12-19"
+      },
+      {
+       "id": "maniguette",
+       "titre": "La maniguette (graine de paradis)",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Les petites graines brun-rouge d'une herbe de la famille du gingembre, cousine de la cardamome, des côtes d'Afrique de l'Ouest. Piquant de poivre, avec des notes d'agrume, de gingembre et de cardamome, dû au [6]-paradol. Moulue au moment, en fin de cuisson : poissons, volailles, fruits, chocolat.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 575,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "poivre-selim",
+       "titre": "Le poivre de Selim (kili, djar)",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Les gousses séchées, longues et noires, d'un arbre aromatique d'Afrique de l'Ouest et centrale, de la famille de l'anone. Pas un poivre. Goût piquant, résineux, souvent fumé ; l'arôme est dans l'enveloppe, pas dans la graine. L'épice du café Touba sénégalais, des soupes et des ragoûts.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 577,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "poivre-penja",
+       "titre": "Le poivre de Penja (IGP)",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Un vrai poivre (Piper nigrum) cultivé depuis les années 1950 sur les sols volcaniques du mont Koupé, au Cameroun ; surtout réputé en blanc. Première IGP de l'espace OAPI (2013), IGP européenne en 2022. Récolte manuelle, rouissage de 7 à 10 jours pour le blanc, séchage au soleil obligatoire.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 576,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
       }
      ]
     },
@@ -11358,7 +11407,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11380,7 +11429,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 147 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 149 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11391,7 +11440,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 56 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11413,7 +11462,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 132 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 133 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11424,7 +11473,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11435,7 +11484,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 96 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11446,7 +11495,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 41 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 42 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11457,7 +11506,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 143 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

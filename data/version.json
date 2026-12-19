@@ -1,6 +1,14 @@
 {
- "version": "97a0018521",
+ "version": "10f7086b6d",
  "nouveautes": [
+  {
+   "date": "2026-12-19",
+   "titre": "Les épices (5) : l'Afrique",
+   "details": [
+    "La fiche des épices d'Afrique refaite, avec le tableau des grands mélanges",
+    "Trois nouvelles fiches : la maniguette, le poivre de Selim (café Touba) et le poivre de Penja IGP (comment on fait le poivre blanc)"
+   ]
+  },
   {
    "date": "2026-12-19",
    "titre": "Les épices (4) : Méditerranée et Europe",
@@ -1333,5 +1341,5 @@
    ]
   }
  ],
- "fiches": 574
+ "fiches": 577
 }
