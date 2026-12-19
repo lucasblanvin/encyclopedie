@@ -26,12 +26,12 @@ Les **herbes aromatiques** sont les feuilles (et parfois les tiges, les fleurs o
 | [Coriandre](fiche:coriandre) | Tendre | Apiacées | Citronné, épicé | Asie, Mexique, Maghreb |
 | [Aneth](fiche:aneth) | Tendre | Apiacées | Frais, anisé | Saumon, cornichons |
 | [Menthe](fiche:menthe) | Tendre | Lamiacées | Frais, mentholé | Thé, taboulé, agneau |
-| Thym | Dure | Lamiacées | Chaud, épicé | Bouquet garni, rôtis |
-| Romarin | Dure | Lamiacées | Résineux | Agneau, pommes de terre |
-| Laurier-sauce | Dure | Lauracées | Balsamique | Bouquet garni, marinades |
-| Sauge | Dure | Lamiacées | Camphré | Veau, porc, beurre de sauge |
-| Origan et marjolaine | Dure | Lamiacées | Chaud / doux | Pizza, tomate |
-| Sarriette | Dure | Lamiacées | Poivré | Haricots, lapin |
+| [Thym](fiche:thym) | Dure | Lamiacées | Chaud, épicé | Bouquet garni, rôtis |
+| [Romarin](fiche:romarin) | Dure | Lamiacées | Résineux | Agneau, pommes de terre |
+| [Laurier-sauce](fiche:laurier) | Dure | Lauracées | Balsamique | Bouquet garni, marinades |
+| [Sauge](fiche:sauge) | Dure | Lamiacées | Camphré | Veau, porc, beurre de sauge |
+| [Origan et marjolaine](fiche:origan-marjolaine) | Dure | Lamiacées | Chaud / doux | Pizza, tomate |
+| [Sarriette](fiche:sarriette) | Dure | Lamiacées | Poivré | Haricots, lapin |
 | Livèche, hysope, verveine, mélisse, shiso, citronnelle, feuilles de combava et de curry, coriandre longue, pandan | Variable | Diverses | Variés | Fiches à venir |
 
 ## Usages

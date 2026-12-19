@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 104 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -40,6 +40,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Terroir** : Un lieu, ses produits et ses savoir-faire. → [Alain Chapel](fiche:alain-chapel)
 - **Thali** : Plateau-repas de petits bols. → [L'Inde](fiche:inde)
 - **Thermisé** : Chauffé doucement, moins que pasteurisé. → [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
+- **Thuyone** : Molécule de la sauge, toxique à forte dose. → [La sauge](fiche:sauge)
 - **Timbale** (en : *timbale, deep serving dish*) : Récipient creux et rond de service. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - **Tisane** : Boisson de plantes, préparée par infusion, décoction ou macération. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **TMS** : Troubles musculosquelettiques (douleurs du dos, des épaules, des poignets). → [La sécurité au travail en cuisine](fiche:securite-cuisine)

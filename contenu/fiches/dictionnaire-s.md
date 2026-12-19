@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 85 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -27,6 +27,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Salicorne** (en : *samphire, sea bean*) : Plante comestible des prés salés (pas une algue). → [Les algues](fiche:les-algues)
 - **Salmis** (en : *salmis*) : Ragoût de gibier à plume rôti puis fini en sauce avec la carcasse. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
 - **Salsa** : Sauce (souvent pimentée). → [Le Mexique](fiche:mexique)
+- **Saltimbocca** : « saute en bouche », escalope roulée au jambon et à la sauge. → [La sauge](fiche:sauge)
 - **Saponine** (en : *saponin*) : Substance amère qui enrobe le quinoa. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Sauce mère** : Sauce de base dont on tire d'autres sauces (les dérivées). → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Saucier** : Chef de partie chargé des sauces et des viandes en sauce. → [La brigade de cuisine](fiche:brigade)

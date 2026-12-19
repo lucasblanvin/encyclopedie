@@ -3807,6 +3807,84 @@
        "numero": 533,
        "difficulte": 1,
        "publie": "2026-12-19"
+      },
+      {
+       "id": "thym",
+       "titre": "Le thym",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "L'herbe dure de base : bouquet garni, fonds, braisés, rôtis, grillades, ratatouille. Goût chaud et épicé dû au thymol (et au carvacrol). Supporte bien la cuisson et le séchage. Thym citron et serpolet en variantes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 540,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "romarin",
+       "titre": "Le romarin",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Herbe dure aux feuilles en aiguilles, goût résineux et camphré (α-pinène, 1,8-cinéole, camphre). Agneau, pommes de terre rôties, focaccia, grillades. Puissant : en petite quantité, en début de cuisson, branches retirées. Classé depuis 2017 dans le genre Salvia.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 537,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "laurier",
+       "titre": "Le laurier",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "La feuille du bouquet garni, des court-bouillons, des marinades et des terrines : parfum balsamique qui se développe à la cuisson longue. Une ou deux feuilles suffisent, retirées avant de servir. Danger : ne jamais confondre avec le laurier-rose ni le laurier-palme, toxiques.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 535,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "sauge",
+       "titre": "La sauge",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Feuilles veloutées au goût camphré et un peu amer : saltimbocca, beurre de sauge sur les pâtes et les gnocchis, farces de volaille et de porc. Elle supporte la cuisson et se frit. Son huile essentielle, riche en thuyone, n'a rien à faire en cuisine.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 539,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "origan-marjolaine",
+       "titre": "L'origan et la marjolaine",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Deux cousines : l'origan, au goût chaud et puissant (carvacrol), plus fort séché, herbe de la pizza, de la tomate et de la cuisine grecque ; la marjolaine, plus douce et sucrée, à ajouter en fin de cuisson. L'origan mexicain est une autre plante.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 536,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "sarriette",
+       "titre": "La sarriette",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Petite herbe au goût poivré, proche du thym (carvacrol, γ-terpinène) : l'herbe des haricots, des fèves et des lentilles, du lapin et des fromages de chèvre (banon, poivre d'âne). Supporte la cuisson. Sarriette annuelle des jardins ou vivace des montagnes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 538,
+       "difficulte": 1,
+       "publie": "2026-12-19"
       }
      ]
     },
@@ -10770,7 +10848,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 64 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 65 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10792,7 +10870,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 137 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10825,7 +10903,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 125 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10836,7 +10914,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10847,7 +10925,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 89 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10869,7 +10947,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 131 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 133 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10880,7 +10958,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 60 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 61 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10891,7 +10969,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 85 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10902,7 +10980,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 104 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

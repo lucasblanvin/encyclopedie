@@ -32,7 +32,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Écumer** (en : *to skim*) : Retirer l'écume. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Fond blanc de veau](fiche:fond-blanc-veau)
 - **Écumoire** : Grande cuillère plate et percée, pour écumer et égoutter. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Édesnemes** : Paprika hongrois « doux noble ». → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
-- **Effeuiller** : Détacher les feuilles des tiges. → [Le cerfeuil](fiche:cerfeuil)
+- **Effeuiller** : Détacher les feuilles des tiges. → [Le cerfeuil](fiche:cerfeuil), [Le thym](fiche:thym)
 - **Effilée** (en : *drawn, partially eviscerated*) : Volaille dont on a retiré les intestins. → [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles)
 - **Égrainer** : Séparer les grains à la fourchette. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz)
 - **Égrapper** (en : *to destem*) : Détacher les grains de la grappe. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)

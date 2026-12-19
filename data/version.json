@@ -1,6 +1,14 @@
 {
- "version": "95b83a8982",
+ "version": "03f63569db",
  "nouveautes": [
+  {
+   "date": "2026-12-19",
+   "titre": "Les herbes (2) : les herbes dures",
+   "details": [
+    "Une fiche pour le thym, le romarin, le laurier, la sauge, l'origan et la marjolaine, la sarriette",
+    "Le laurier explique comment ne pas le confondre avec le laurier-rose et le laurier-palme, toxiques"
+   ]
+  },
   {
    "date": "2026-12-19",
    "titre": "Les herbes (1) : les herbes tendres",
@@ -1282,5 +1290,5 @@
    ]
   }
  ],
- "fiches": 534
+ "fiches": 540
 }
