@@ -411,7 +411,7 @@ livres:
       fiches: [les-moutardes, condiments-asie, condiments-du-monde, capres-cornichons-pickles]
     - id: cacao-chocolat
       titre: Cacao et chocolat
-      fiches: []
+      fiches: [le-cacao, le-chocolat, pralines-gianduja]
     - id: conserves-epicerie
       titre: Conserves et produits d'épicerie
       fiches: [produits-semi-elabores]

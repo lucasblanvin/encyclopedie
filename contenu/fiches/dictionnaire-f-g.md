@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 147 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -117,6 +117,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Germon**, **thon blanc** (en : *albacore, longfin tuna*) : Thon à chair claire ; attention, l'« albacore » des Anglais est notre germon. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Ghee** : Beurre clarifié indien. → [Les feuilles de curry](fiche:feuilles-curry), [Les huiles du monde : sésame, moutarde, coco, palme, avocat, beurre de karité](fiche:huiles-du-monde), [L'Inde](fiche:inde)
 - **Ghormeh sabzi** : Ragoût persan aux herbes. → [Le citron noir](fiche:citron-noir)
+- **Gianduiotto** : Bonbon de gianduja turinois. → [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)
+- **Gianduja** : Noisettes, chocolat et sucre. → [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)
 - **Gigue**, **cuissot** (en : *haunch*) : Cuisse du grand gibier. → [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit)
 - **Gin khao** : Manger (littéralement « manger du riz »). → [La Thaïlande](fiche:thailande)
 - **Gingelly** : Huile de sésame clair de l'Inde du Sud. → [Les huiles du monde : sésame, moutarde, coco, palme, avocat, beurre de karité](fiche:huiles-du-monde)
@@ -157,6 +159,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gros boulé** : Stade de cuisson du sucre vers 118 à 121 °C. → [Les meringues (française, italienne, suisse)](fiche:meringues)
 - **Gros bovin** (en : *adult bovine*) : Bovin de 8 mois et plus. → [Le bœuf](fiche:boeuf-produit)
 - **Gruau** (en : *strong flour, high-protein flour*) : Farine riche en gluten. → [Céréales, farines et amidons](fiche:farines-cereales)
+- **Grué** : Éclats de fèves torréfiées. → [Le cacao : de la fève à la poudre](fiche:le-cacao)
 - **Gruyère d'alpage** : Fabriqué l'été sur les alpages. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere)
 - **Gsaa** : Grand plat pour rouler le couscous. → [Le Maroc](fiche:maroc)
 - **Gulyás** : Goulasch ; **pörkölt** : ragoût. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)

@@ -52,7 +52,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Masa** : Pâte de maïs nixtamalisé. → [Le Mexique](fiche:mexique)
 - **Masala** : Mélange d'épices. → [Garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey), [L'Inde](fiche:inde), [Madhur Jaffrey](fiche:madhur-jaffrey), [Les mélanges d'épices d'Asie (garam masala, curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
 - **Masquer** : Recouvrir entièrement un aliment ou un gâteau d'une couche de sauce, de crème ou de glaçage. → [Crème au beurre](fiche:creme-au-beurre)
-- **Masser** : Devenir épais et granuleux (au contact de l'eau ou par surchauffe). → [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel), [Les sucres et produits sucrants](fiche:sucres)
+- **Masser** : Devenir épais et granuleux (au contact de l'eau ou par surchauffe). → [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel), [Les sucres et produits sucrants](fiche:sucres)
 - **Masseria** : Grande ferme des Pouilles. → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Mastic** : Résine du pistachier lentisque de Chios. → [Le mahaleb](fiche:mahaleb)
 - **Matelote** (en : *matelote, fish stew in wine*) : Poissons de rivière cuits au vin. → [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)

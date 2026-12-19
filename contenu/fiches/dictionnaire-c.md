@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 168 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 170 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -16,6 +16,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Cabane à sucre** : Lieu où l'on fait bouillir la sève. → [Le sirop d'érable et les autres sirops (agave, riz, datte)](fiche:sirop-erable)
 - **Cabécou** : Petit fromage de chèvre (occitan). → [Le rocamadour (AOP)](fiche:rocamadour)
+- **Cabosse** : Fruit du cacaoyer. → [Le cacao : de la fève à la poudre](fiche:le-cacao)
 - **Cacao en poudre** : Cacao dégraissé et moulu, sans sucre. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Cacio e pepe** : Pâtes au pecorino et au poivre, plat romain. → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Café Touba** : Café sénégalais au poivre de Selim. → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
@@ -121,6 +122,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Composés polaires** : Produits de dégradation de l'huile. → [Frire](fiche:frire), [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
 - **Compoter** (en : *to stew down*) : Cuire longuement à feu doux jusqu'à une texture fondante. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Concasser** (en : *to dice, concassé*) : Couper grossièrement ou en dés. → [Le dukkah](fiche:dukkah), [Les graines de coriandre](fiche:graines-coriandre), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
+- **Conchage** : Brassage long à chaud qui affine le chocolat. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
 - **Condiment** : Préparation qui relève un plat. → [Les condiments du monde : ketchup, Worcestershire, sauces piquantes, harissa, chutneys](fiche:condiments-du-monde), [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
 - **Cône** : « fruit » des conifères. → [Le genièvre](fiche:genievre)
 - **Confire** : Cuire lentement et conserver un aliment dans une matière grasse (confit de canard), du sucre (fruits confits) ou du sel (citrons confits). → [Cuisses de canard confites de Magali Martini](fiche:confit-canard-martini), [Citrons confits au sel](fiche:citrons-confits)
@@ -145,7 +147,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Couscoussier** (en : *couscoussier, couscous steamer*) : Marmite à deux étages pour cuire la semoule à la vapeur du bouillon. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Couteau à tourner** : Petit couteau à lame courbe. → [Tourner les légumes](fiche:tourner-legumes)
 - **Couvert** : Un client servi (on compte les couverts). → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
-- **Couverture** : Chocolat riche en beurre de cacao, pour enrober et mouler. → [Chocolat, ganache et tempérage](fiche:ganache-chocolat)
+- **Couverture** : Chocolat riche en beurre de cacao, pour enrober et mouler. → [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
 - **Cramaillotte** (en : *dandelion jelly*) : Gelée de fleurs de pissenlit. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Crapaudine** : Volaille ouverte par le dos et aplatie pour être grillée. → [Griller](fiche:griller)
 - **Craquelin** : Fine pâte sucrée posée sur les choux avant cuisson. → [Pâte à choux](fiche:pate-a-choux), [Philippe Conticini](fiche:philippe-conticini)

@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 153 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 154 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -49,6 +49,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pâte à bombe** : Jaunes fouettés avec un sirop cuit. → [Crème au beurre](fiche:creme-au-beurre)
 - **Pâte à choux** : Panade d'eau ou de lait, de beurre et de farine, desséchée puis additionnée d'œufs ; elle gonfle et se creuse à la cuisson. → [Pâte à choux](fiche:pate-a-choux)
 - **Pâte brisée** : Pâte friable de farine, beurre, eau et sel, peu travaillée, pour tartes et quiches. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
+- **Pâte de cacao** : Fèves broyées, 100 % cacao. → [Le cacao : de la fève à la poudre](fiche:le-cacao)
 - **Pâte de coing** (en : *quince paste*) : Pâte de fruits épaisse au coing. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Pâte feuilletée** : Pâte faite de couches alternées de détrempe et de beurre, obtenues par tourage ; elle gonfle en feuillets à la cuisson. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Pâte pressée mi-cuite** : Caillé chauffé moins que pour une pâte cuite. → [L'abondance (AOP)](fiche:abondance)
@@ -153,7 +154,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Poudre à crème** : Amidon de maïs aromatisé et coloré. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Poudrer** : Saupoudrer de sucre glace. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits)
 - **Poutargue**, **boutargue** (en : *bottarga*) : Œufs de mulet séchés. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
-- **Praliné** (en : *praline paste*) : Fruits secs caramélisés puis broyés. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
+- **Praliné** (en : *praline paste*) : Fruits secs caramélisés puis broyés. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)
 - **Prédominance lactique** : Caillé obtenu surtout par l'acidification. → [Le soumaintrain (IGP)](fiche:soumaintrain)
 - **Prérequis** : Bonnes pratiques de base, sans lesquelles le plan HACCP ne tient pas. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
 - **Presse-tome** : Presse pour égoutter la tome. → [Le salers (AOP)](fiche:salers)

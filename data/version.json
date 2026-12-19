@@ -1,6 +1,14 @@
 {
- "version": "616f623387",
+ "version": "2d61541696",
  "nouveautes": [
+  {
+   "date": "2026-12-20",
+   "titre": "L'épicerie (6) : cacao et chocolat",
+   "details": [
+    "Le cacao, de la fève à la poudre ; le chocolat : catégories légales, couverture, tempérage et blanchiment",
+    "Pralinés, gianduja et pâtes de fruits secs, avec le praliné maison"
+   ]
+  },
   {
    "date": "2026-12-20",
    "titre": "L'épicerie (5) : moutardes et condiments",
@@ -1424,5 +1432,5 @@
    ]
   }
  ],
- "fiches": 621
+ "fiches": 624
 }

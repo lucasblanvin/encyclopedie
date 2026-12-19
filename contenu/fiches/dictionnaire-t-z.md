@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 125 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -14,6 +14,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 ## T
 
+- **Tablage** : Tempérage sur marbre. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
 - **Tablard** : Planche d'épicéa de la cave d'affinage. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere)
 - **Tadka** : Épices frites dans le gras, versées sur un plat. → [L'asa-fœtida](fiche:asa-foetida), [Le cumin](fiche:cumin), [Les épices de base du cuisinier](fiche:epices-bases), [Les feuilles de curry](fiche:feuilles-curry)
 - **Tadka (tarka)** : Épices frites dans le ghee versées sur un plat. → [L'Inde](fiche:inde)
@@ -35,6 +36,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Taux de cendres** (en : *ash content*) : Quantité de minéraux restant après combustion de la farine. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Tec** (en : *carcass weight equivalent*) : Tonne équivalent carcasse, unité de mesure de la production de viande. → [Le veau](fiche:veau)
 - **Tempeh** : Soja fermenté en galette (Indonésie). → [La cuisine végétale](fiche:cuisine-vegetale)
+- **Tempérage** : Cristallisation contrôlée du beurre de cacao. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
 - **Température à cœur** : Température au centre du produit. → [Les températures réglementaires](fiche:temperatures-reglementaires)
 - **Tempérer** (en : *to temper*) : Réchauffer doucement (liaison) ; ou faire cristalliser le chocolat. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines)
 - **Tendron** (en : *veal breast riblets*) : Morceau de la poitrine, avec des cartilages, à braiser ou à pocher. → [Le veau](fiche:veau)
@@ -66,13 +68,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tonnelet** : Petit tonneau ; forme du charolais. → [Le charolais (AOP)](fiche:charolais-fromage)
 - **Toque** : Coiffe du cuisinier, qui fait partie de la tenue et retient les cheveux. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 - **Torréfaction** : Cuisson des grains verts. → [Le café](fiche:le-cafe)
-- **Torréfier** (en : *to toast*) : Chauffer à sec pour développer les arômes. → [Les épices de base du cuisinier](fiche:epices-bases), [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Les huiles de noix, de noisette et autres huiles de finition](fiche:huiles-noix-noisette), [Les ragoûts (bruns et blancs)](fiche:ragouts)
+- **Torréfier** (en : *to toast*) : Chauffer à sec pour développer les arômes. → [Les épices de base du cuisinier](fiche:epices-bases), [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Les huiles de noix, de noisette et autres huiles de finition](fiche:huiles-noix-noisette), [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)
 - **Torta** : Galette ; fromage de brebis crémeux. → [La torta del Casar (AOP)](fiche:torta-del-casar)
 - **Tourage** : Donner les tours. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Tourner** : Tailler en forme régulière ([tourner](fiche:tourner-legumes)). → [Le beurre blanc](fiche:beurre-blanc), [Tourner les légumes](fiche:tourner-legumes)
 - **Tourner un artichaut** (en : *to turn an artichoke*) : Le parer au couteau jusqu'au fond. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Tourner un champignon** (en : *to flute a mushroom*) : Le décorer de stries en spirale. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Tourner, trancher** : Se séparer. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire)
+- **Tourteau** : Ce qui reste après pressage du beurre. → [Le cacao : de la fève à la poudre](fiche:le-cacao)
 - **Toxine** : Poison produit par certaines bactéries ou moisissures. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires)
 - **Traçabilité** : Possibilité de retrouver l'origine d'un produit et son parcours (étiquettes, bons de livraison, registres). → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Tradition Salers** : Mention pour le fromage au lait de vaches de race Salers. → [Le salers (AOP)](fiche:salers)

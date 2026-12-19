@@ -5564,7 +5564,56 @@
     {
      "id": "cacao-chocolat",
      "titre": "Cacao et chocolat",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "le-cacao",
+       "titre": "Le cacao : de la fève à la poudre",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Du cacaoyer à la poudre : cabosses, fèves, fermentation, séchage, torréfaction, grué, pâte de cacao, beurre de cacao et poudre (naturelle ou alcalinisée). Variétés (criollo, forastero, trinitario), pays producteurs (Côte d'Ivoire et Ghana en tête), production responsable et règlement européen contre la déforestation. Utiliser la poudre, le grué, le beurre de cacao.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 622,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "le-chocolat",
+       "titre": "Le chocolat : catégories, couverture et tempérage",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Ce que la loi appelle chocolat (directive 2000/36/CE) : chocolat, chocolat noir (dès 43 %), au lait, blanc, de couverture (31 % de beurre de cacao au moins), matières grasses végétales limitées à 5 %. Lire un pourcentage. Fondre, tempérer (courbe 45-50 / 28-29 / 31-32 °C pour le noir), mouler, enrober ; blanchiment gras et sucré ; conservation.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 623,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "pralines-gianduja",
+       "titre": "Pralinés, gianduja et pâtes de fruits secs",
+       "type": "produit",
+       "niveau": "BP",
+       "resume": "Les pâtes de fruits secs de la pâtisserie : praliné (fruits secs et sucre caramélisé broyés), gianduja (noisettes, chocolat et sucre, né à Turin), pâtes pures de noisette, d'amande, de pistache, pâte d'amande crue et confiserie. Faire un praliné maison, choisir, conserver, allergènes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 624,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      }
+     ]
     },
     {
      "id": "conserves-epicerie",
@@ -12140,7 +12189,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 85 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12151,7 +12200,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 95 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12162,7 +12211,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 168 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 170 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12195,7 +12244,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 147 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12228,7 +12277,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 50 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 51 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12239,7 +12288,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 153 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 154 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12272,7 +12321,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 125 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
