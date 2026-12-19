@@ -185,7 +185,7 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Sels | Les sels (gemme, marin, raffiné, iodé) ; Fleur de sel et sel de Guérande (IGP) ; Sels du monde (Maldon, Himalaya, kala namak, sels fumés) | Fait (19/12/2026 ; la fleur de sel couvre aussi Ré et Camargue) |
 | Sucres et produits sucrants | Les sucres et produits sucrants (fiche famille) | Fait (19/12/2026) |
 | Sucres et produits sucrants | Sucres de canne et de betterave (cassonade, vergeoise, muscovado, rapadura) ; Sucres de pâtisserie (glucose, sucre inverti, isomalt, fondant) ; Le miel (AOP, IGP) ; Sirop d'érable et autres sirops ; Mélasse de grenade | Fait (19/12/2026) |
-| Huiles et matières grasses végétales | Les huiles (fiche famille, avec les repères repris de la fiche Beurre et matières grasses) ; L'huile d'olive (AOP de France) ; Huiles de graines (tournesol, colza, arachide, pépins de raisin) ; Huiles de noix et de noisette ; Huiles du monde (sésame grillé, moutarde, coco, palme) ; Margarines et graisses végétales | À créer |
+| Huiles et matières grasses végétales | Les huiles (fiche famille, avec les repères repris de la fiche Beurre et matières grasses) ; L'huile d'olive (AOP de France) ; Huiles de graines (tournesol, colza, arachide, pépins de raisin) ; Huiles de noix et de noisette ; Huiles du monde (sésame grillé, moutarde, coco, palme) ; Margarines et graisses végétales | Fait (20/12/2026) |
 | Vinaigres | Les vinaigres (fiche famille) ; Vinaigre balsamique (IGP et AOP de Modène) ; Vinaigre de Xérès (AOP) ; Vinaigres de vin et de cidre (méthode d'Orléans) ; Vinaigres d'Asie (riz, noir de Chinkiang) | À créer |
 | Moutardes et condiments | Les moutardes (Dijon, IGP Bourgogne, Meaux) ; Sauces et condiments d'Asie (soja, poisson, huître, miso) ; Condiments du monde (ketchup, Worcestershire, sauces piquantes) ; Câpres, cornichons et pickles | À créer |
 | Cacao et chocolat | Le cacao (de la fève à la poudre) ; Le chocolat (catégories, couverture, directive 2000/36/CE) ; Pralinés, gianduja et pâtes de fruits secs | À créer |
@@ -241,6 +241,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 20/12/2026 | 4 | L'épicerie, lot 3 (huiles) : créées : Les huiles (famille), L'huile d'olive et ses 9 AOP, Huiles de graines, Huiles de noix et noisette, Huiles du monde, Margarines |
 | 19/12/2026 | 4 | L'épicerie, lot 2 (sucres) : fiche famille refaite ; créées : Sucres de canne et de betterave, Sucres de pâtisserie, Le miel, Le sirop d'érable, La mélasse de grenade |
 | 19/12/2026 | 4 | L'épicerie, lot 1 (sels) : fiche famille « L'épicerie de base » refaite ; créées : Les sels, La fleur de sel (IGP Guérande, île de Ré, Camargue), Les sels du monde |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 10b ; partie complète | Réécrits : Les mélanges d'Asie (fiche famille), Garam masala de Madhur Jaffrey (gabarit recette : progression, hygiène, erreurs, anti-gaspillage). Créés : Curry et colombo, Cinq-épices, Shichimi tōgarashi, Panch phoron, portrait de Madhur Jaffrey. Partie Herbes, épices et aromates complète ; inventaire de la partie L'épicerie |

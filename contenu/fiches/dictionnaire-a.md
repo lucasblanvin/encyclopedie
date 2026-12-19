@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 80 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 84 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -31,7 +31,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Abricoter** : Napper de nappage ou de confiture d'abricot. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes), [Crème d'amande et frangipane](fiche:creme-amande-frangipane), [Pâte à savarin et baba au rhum](fiche:savarin-baba)
 - **Achar** : Pickle (fruits ou légumes au sel, à l'huile et aux épices). → [L'Inde](fiche:inde)
 - **Achiote** : Roucou. → [Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou), [Le roucou (achiote)](fiche:roucou)
+- **Acide érucique** : Acide gras du colza ancien, réduit par sélection. → [Les huiles de graines : tournesol, colza, arachide, pépins de raisin, maïs](fiche:huiles-graines)
 - **Acides gras essentiels** : Graisses que le corps ne sait pas fabriquer (oméga-3, oméga-6). → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
+- **Acides gras trans** : Formés par hydrogénation partielle, à éviter. → [Les margarines et graisses végétales](fiche:margarines)
 - **Acidifiant** : Ingrédient qui apporte l'acidité. → [L'amchur (poudre de mangue verte)](fiche:amchur)
 - **Acrylamide** (en : *acrylamide*) : Substance qui se forme dans les aliments riches en amidon cuits à haute température et à sec. → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Adobo** : Marinade de piments, vinaigre, ail. → [Les piments mexicains (ancho, chipotle, guajillo…)](fiche:piments-mexicains)
@@ -59,6 +61,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Alpine** : Race de chèvre laitière des Alpes. → [Le chevrotin (AOP)](fiche:chevrotin)
 - **Amanteigado** : Beurré, crémeux. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
 - **Amchur** : Poudre de mangue verte. → [L'amchur (poudre de mangue verte)](fiche:amchur)
+- **Amlou** : Pâte marocaine d'amandes, miel et huile d'argan. → [Les huiles de noix, de noisette et autres huiles de finition](fiche:huiles-noix-noisette)
 - **Amylose** (en : *amylose*) : Molécule d'amidon qui rend les grains fermes et séparés. → [Le riz](fiche:riz-produit)
 - **Anacardiacées** : Famille de la noix de cajou, de la pistache, de la mangue. → [Les baies roses](fiche:baies-roses)
 - **Anaphylaxie** : Réaction allergique grave. → [Les baies roses](fiche:baies-roses), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
@@ -81,6 +84,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Apprêt** : Fermentation après façonnage. → [Pâte à brioche](fiche:pate-brioche)
 - **Aquafaba** (en : *aquafaba*) : Jus de cuisson des pois chiches, qui se monte comme un blanc d'œuf. → [La cuisine végétale](fiche:cuisine-vegetale), [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Araignée** : Écumoire en fils métalliques. → [Frire](fiche:frire)
+- **Ardence** : Sensation de piquant dans la gorge. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
 - **Ardoise** : Carte courte, changée souvent, écrite à la craie. → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
 - **Arille** (en : *aril*) : Enveloppe juteuse des graines de grenade. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit), [Le girofle, la muscade et le macis](fiche:girofle-muscade), [La noix de muscade et le macis](fiche:muscade-macis)
 - **Aroi** : Délicieux. → [La Thaïlande](fiche:thailande)

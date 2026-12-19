@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 138 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 141 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -86,6 +86,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Froid positif** : Au-dessus de 0 °C ; **froid négatif** : en dessous. → [Les températures réglementaires](fiche:temperatures-reglementaires)
 - **Fruit à coque** (en : *tree nut*) : Fruit à enveloppe dure, riche en matières grasses. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Fruit climactérique** (en : *climacteric fruit*) : Fruit qui mûrit après la récolte. → [Les familles de fruits](fiche:fruits-familles)
+- **Fruité** : Arôme d'olive fraîche de l'huile. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
 - **Fruitière** : Fromagerie de village où les éleveurs mettent leur lait en commun. → [Le comté (AOP)](fiche:comte)
 - **Fumer** : Exposer un aliment à la fumée d'un bois, à froid ou à chaud, pour le parfumer et aider à sa conservation. → [Fumer à froid et à chaud](fiche:fumage)
 - **Fumet** : Fond court de poisson (ou de champignons, de gibier). → [Fumet de poisson](fiche:fumet-poisson)
@@ -111,10 +112,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gerle** : Cuve en bois où l'on reçoit et caille le lait. → [Le salers (AOP)](fiche:salers)
 - **Germe** (en : *germ*) : Partie du grain qui donnerait la plante. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Germon**, **thon blanc** (en : *albacore, longfin tuna*) : Thon à chair claire ; attention, l'« albacore » des Anglais est notre germon. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
-- **Ghee** : Beurre clarifié indien. → [Les feuilles de curry](fiche:feuilles-curry), [L'Inde](fiche:inde)
+- **Ghee** : Beurre clarifié indien. → [Les feuilles de curry](fiche:feuilles-curry), [Les huiles du monde : sésame, moutarde, coco, palme, avocat, beurre de karité](fiche:huiles-du-monde), [L'Inde](fiche:inde)
 - **Ghormeh sabzi** : Ragoût persan aux herbes. → [Le citron noir](fiche:citron-noir)
 - **Gigue**, **cuissot** (en : *haunch*) : Cuisse du grand gibier. → [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit)
 - **Gin khao** : Manger (littéralement « manger du riz »). → [La Thaïlande](fiche:thailande)
+- **Gingelly** : Huile de sésame clair de l'Inde du Sud. → [Les huiles du monde : sésame, moutarde, coco, palme, avocat, beurre de karité](fiche:huiles-du-monde)
 - **Gingérol**, **shogaol** : Molécules piquantes du gingembre. → [Le gingembre](fiche:gingembre)
 - **Giraumon** : Potiron des Antilles. → [Le curry en poudre et le colombo](fiche:curry-colombo)
 - **Girolle** (en : *chanterelle, girolle*) : Champignon jaune à plis. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit), [La tête de moine (AOP)](fiche:tete-de-moine)
@@ -145,6 +147,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Grelot** (en : *pearl onion, button onion*) : Petit oignon rond. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Gremolata** : Persil, ail et zeste de citron hachés (Italie). → [Le persil](fiche:persil)
 - **Grenadin** (en : *grenadin of veal*) : Petite tranche épaisse de filet de veau. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes), [Le veau](fiche:veau)
+- **Grignons** : Résidus solides du pressage. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
 - **Griller** : Cuire par contact avec une source de chaleur vive (gril, plancha, braise), sans liquide. → [Griller](fiche:griller)
 - **Griotte** (en : *morello cherry, sour cherry*) : Cerise acide, pour la cuisson. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Gris de Lille** : Maroilles affiné très longtemps en saumure. → [Le maroilles ou marolles (AOP)](fiche:maroilles)

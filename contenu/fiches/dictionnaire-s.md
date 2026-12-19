@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 107 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -34,6 +34,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sanshō** : Poivre japonais. → [Le shichimi tōgarashi](fiche:shichimi)
 - **Sanshool** : Molécule du fourmillement. → [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
 - **Saponine** (en : *saponin*) : Substance amère qui enrobe le quinoa. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
+- **Saturé** : Acide gras stable, solide à froid. → [Les huiles du monde : sésame, moutarde, coco, palme, avocat, beurre de karité](fiche:huiles-du-monde)
 - **Sauce chien** : Sauce antillaise aux herbes, piment, citron vert. → [La coriandre longue](fiche:coriandre-longue)
 - **Sauce mère** : Sauce de base dont on tire d'autres sauces (les dérivées). → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Saucier** : Chef de partie chargé des sauces et des viandes en sauce. → [La brigade de cuisine](fiche:brigade)
@@ -69,6 +70,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Shahi jeera** : Cumin noir (*Bunium persicum*). → [Garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey)
 - **Shichimi** : Sept saveurs. → [Le shichimi tōgarashi](fiche:shichimi)
 - **Shokunin** : Artisan qui consacre sa vie à son métier. → [Jiro Ono](fiche:jiro-ono)
+- **Shortening** : Graisse végétale solide sans eau. → [Les margarines et graisses végétales](fiche:margarines)
 - **SHU** : *Scoville Heat Units*. → [Les piments](fiche:les-piments), [Le piment de Cayenne](fiche:piment-cayenne)
 - **Sicot** : Reste de plume dans la peau. → [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille)
 - **Siero** : Lactosérum, petit-lait. → [La ricotta (et la ricotta romana AOP)](fiche:ricotta)

@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 101 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -31,6 +31,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Hollandaise** : Sauce émulsionnée chaude : jaunes d'œufs montés en sabayon puis beurre (clarifié ou non). → [La sauce hollandaise](fiche:sauce-hollandaise)
 - **HT** : Hors taxes. **TTC** : toutes taxes comprises. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
 - **Huajiao** : Poivre de Sichuan. → [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
+- **Huile de finition** : Huile parfumée ajoutée à cru. → [Les huiles de noix, de noisette et autres huiles de finition](fiche:huiles-noix-noisette)
+- **Huile neutre** : Huile raffinée sans goût. → [Les huiles de graines : tournesol, colza, arachide, pépins de raisin, maïs](fiche:huiles-graines)
 - **Humectant** : Qui retient l'eau et garde le moelleux. → [Les sucres et produits sucrants](fiche:sucres)
 ## I
 

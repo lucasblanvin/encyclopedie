@@ -260,6 +260,10 @@ herbes-aromatiques: {publie: avant-reprise, revu: 2026-12-19}
 herbes-de-provence: {publie: 2026-12-19}
 herve: {publie: 2026-12-18, revu: 2026-12-19}
 histoire-cuisine-francaise: {publie: avant-reprise}
+huile-olive: {publie: 2026-12-19}
+huiles-du-monde: {publie: 2026-12-19}
+huiles-graines: {publie: 2026-12-19}
+huiles-noix-noisette: {publie: 2026-12-19}
 hygiene-personnel: {publie: avant-reprise}
 hysope: {publie: 2026-12-19}
 ichiban-dashi: {publie: avant-reprise}
@@ -298,6 +302,7 @@ les-algues: {publie: avant-reprise, revu: 2026-12-17}
 les-bieres: {publie: avant-reprise}
 les-crustaces: {publie: avant-reprise, revu: 2026-12-17}
 les-eaux: {publie: avant-reprise}
+les-huiles: {publie: 2026-12-19}
 les-huitres: {publie: avant-reprise, revu: 2026-12-17}
 les-piments: {publie: avant-reprise, revu: 2026-12-19}
 les-poissons: {publie: avant-reprise, revu: 2026-12-17}
@@ -321,6 +326,7 @@ manchego: {publie: avant-reprise, revu: 2026-12-18}
 maniguette: {publie: 2026-12-19}
 mapo-tofu: {publie: avant-reprise}
 marche-en-avant: {publie: avant-reprise}
+margarines: {publie: 2026-12-19}
 marinades: {publie: avant-reprise}
 maroc: {publie: avant-reprise}
 maroilles: {publie: 2026-12-18, revu: 2026-12-19}

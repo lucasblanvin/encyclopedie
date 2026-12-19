@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 164 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 165 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -26,6 +26,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Calibre** (en : *size grade*) : Taille ou poids d'un fruit ou d'un légume, selon une échelle. → [Les familles de légumes](fiche:legumes-familles)
 - **Calibrer** : Mettre à la même taille. → [Tourner les légumes](fiche:tourner-legumes)
 - **Calice** : Partie de la fleur qui forme la « tige » du clou. → [Le clou de girofle](fiche:clou-de-girofle)
+- **Campagne** : Saison de récolte et de fabrication. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
 - **Canneler** : Creuser des sillons sur un légume ou un agrume.
 - **Caprique** : Qui a le goût du chèvre. → [Le picodon (AOP)](fiche:picodon)
 - **Capsaïcine** (en : *capsaicin*) : Molécule qui donne le piquant aux piments. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Les piments](fiche:les-piments), [Le piment d'Espelette](fiche:piment-espelette)
@@ -115,7 +116,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Comal** : Plaque de cuisson ronde. → [Le Mexique](fiche:mexique)
 - **Commis** : Cuisinier débutant de la brigade, qui assiste un chef de partie. → [La brigade de cuisine](fiche:brigade)
 - **Compagnons du Devoir** : Association qui forme des artisans par le voyage (« tour de France ») et le travail en entreprise. → [Joël Robuchon](fiche:joel-robuchon)
-- **Composés polaires** : Produits de dégradation de l'huile. → [Frire](fiche:frire)
+- **Composés polaires** : Produits de dégradation de l'huile. → [Frire](fiche:frire), [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
 - **Compoter** (en : *to stew down*) : Cuire longuement à feu doux jusqu'à une texture fondante. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Concasser** (en : *to dice, concassé*) : Couper grossièrement ou en dés. → [Le dukkah](fiche:dukkah), [Les graines de coriandre](fiche:graines-coriandre), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
 - **Condiment** : Produit qui relève un plat (moutarde, câpres, sauces). → [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)

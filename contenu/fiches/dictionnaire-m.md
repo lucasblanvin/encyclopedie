@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 106 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -39,6 +39,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Marc de Bourgogne** (en : *marc de Bourgogne, grape pomace brandy*) : Eau-de-vie de marc de raisin, AOC. → [L'époisses (AOP)](fiche:epoisses)
 - **Marche en avant** (en : *forward flow principle*) : Principe d'organisation : les produits avancent du sale vers le propre, sans retour en arrière ni croisement. → [Les familles de légumes](fiche:legumes-familles), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant)
 - **Mareyeur** (en : *fish wholesaler*) : Grossiste qui achète la pêche à la criée et la revend. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
+- **Margarine de tourage** : Margarine pour le feuilletage. → [Les margarines et graisses végétales](fiche:margarines)
 - **Marge brute** : Ce qui reste du prix de vente HT après le coût matière. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
 - **Marinade** : Liquide aromatique pour parfumer avant cuisson. → [Le romarin](fiche:romarin)
 - **Mariner** : Faire tremper dans une marinade. → [Les marinades et les saumures](fiche:marinades)
@@ -77,6 +78,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Miellat** : Liquide sucré rejeté par les pucerons qui piquent la sève. → [Le miel](fiche:le-miel)
 - **Mignonnette** : Poivre grossièrement concassé. → [Les épices de base du cuisinier](fiche:epices-bases), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [Les poivres](fiche:poivres), [La sauce béarnaise](fiche:sauce-bearnaise)
 - **Mijoter** : Cuire doucement et longtemps, à petits frémissements. → [Les ragoûts (bruns et blancs)](fiche:ragouts)
+- **Minarine** : Demi-margarine (39 à 41 %). → [Les margarines et graisses végétales](fiche:margarines)
 - **Mirepoix** : Garniture aromatique en gros dés. → [Fond brun de veau](fiche:fond-brun-veau), [La livèche](fiche:liveche)
 - **Miroir** : Œuf au plat dont le jaune est voilé de beurre. → [Les cuissons des œufs](fiche:oeufs-cuissons)
 - **Mise en demeure** : Obligation officielle de corriger dans un délai. → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
@@ -102,6 +104,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mouillement** : Quantité de liquide ajoutée. → [Braiser](fiche:braiser)
 - **Mouiller** (en : *to add liquid*) : Ajouter un liquide. → [Fond blanc de veau](fiche:fond-blanc-veau), [Les roux (blanc, blond, brun)](fiche:roux)
 - **Moulage à la louche** : Caillé déposé à la louche dans les moules. → [Le pouligny-saint-pierre (AOP)](fiche:pouligny-saint-pierre)
+- **Moulin** : Lieu où l'on fait l'huile. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
 - **Mouné** : Provisions préparées pour l'hiver. → [Le Liban](fiche:liban)
 - **Mousseline** : Sachet de tissu fin. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Les farces](fiche:farces), [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons)
 - **Moutarde à l'ancienne** : Moutarde à grains entiers. → [Les graines de moutarde](fiche:graines-moutarde)

@@ -63,7 +63,7 @@ Les dénominations « cru », « extra-fin », « fin » et « cuisinier » sont
 | **Noix**, **noisette** | Très parfumées | Crues uniquement | Vinaigrettes, finitions |
 | **Sésame** (grillé) | Puissant | Finition | Cuisines d'Asie |
 
-**Point de fumée** : température à laquelle une matière grasse fume et se dégrade (goût âcre, composés indésirables). Les huiles raffinées et les huiles oléiques supportent mieux la chaleur. Voir [frire](fiche:frire). Les huiles d'olive de Nyons, de Haute-Provence et de Nice ont une AOP.
+**Point de fumée** : température à laquelle une matière grasse fume et se dégrade (goût âcre, composés indésirables). Les huiles raffinées et les huiles oléiques supportent mieux la chaleur. Voir [frire](fiche:frire). Les huiles d'olive de Nyons, de Haute-Provence et de Nice ont une AOP. Le détail : [les huiles](fiche:les-huiles) et [l'huile d'olive](fiche:huile-olive).
 
 ## Histoire {.histoire}
 

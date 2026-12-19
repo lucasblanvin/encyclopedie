@@ -402,7 +402,7 @@ livres:
       fiches: [sucres, sucres-canne-betterave, sucres-patisserie, le-miel, sirop-erable, melasse-grenade]
     - id: huiles
       titre: Huiles et matières grasses végétales
-      fiches: []
+      fiches: [les-huiles, huile-olive, huiles-graines, huiles-noix-noisette, huiles-du-monde, margarines]
     - id: vinaigres
       titre: Vinaigres
       fiches: []

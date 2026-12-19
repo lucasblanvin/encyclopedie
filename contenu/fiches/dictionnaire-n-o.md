@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 46 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 48 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -46,10 +46,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **OAPI** : Organisation africaine de la propriété intellectuelle. → [Le poivre de Penja (IGP)](fiche:poivre-penja)
 - **Oignon clouté** : Oignon piqué de clous de girofle. → [Le clou de girofle](fiche:clou-de-girofle), [Le girofle, la muscade et le macis](fiche:girofle-muscade)
 - **Oléagineux** (en : *oilseed, nut*) : Riche en huile. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
+- **Oléique** : Riche en acide oléique, plus stable à la chaleur. → [Les huiles de graines : tournesol, colza, arachide, pépins de raisin, maïs](fiche:huiles-graines)
 - **Oléo-gomme-résine** : Mélange d'huile, de gomme et de résine. → [L'asa-fœtida](fiche:asa-foetida)
 - **Omakase** : « je vous fais confiance » : le chef choisit le menu. → [Jiro Ono](fiche:jiro-ono)
 - **Ombelle** : Fleurs disposées en parasol, typiques des Apiacées. → [L'aneth](fiche:aneth), [Les graines d'aneth](fiche:graines-aneth), [La livèche](fiche:liveche)
 - **Ombellifères** : Ancien nom des Apiacées. → [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
+- **Oméga 3 / oméga 6** : Familles d'acides gras indispensables. → [Les huiles de graines : tournesol, colza, arachide, pépins de raisin, maïs](fiche:huiles-graines)
 - **Oméga-3** (en : *omega-3 fatty acids*) : Acides gras polyinsaturés. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Ordonnancement** : Organisation des tâches dans le temps. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine), [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat), [Organiser son poste de travail](fiche:organisation-poste), [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
 - **Origanum syriacum** : Herbe za'atar. → [Le za'atar](fiche:zaatar)

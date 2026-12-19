@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 65 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -29,13 +29,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Raclabilité** : Aptitude à faire des rosettes. → [La tête de moine (AOP)](fiche:tete-de-moine)
 - **Racler** : Gratter la pâte fondue avec un couteau. → [La raclette du Valais (AOP)](fiche:raclette-du-valais)
 - **Radhuni** : Céleri sauvage. → [Le panch phoron](fiche:panch-phoron)
-- **Raffinage** : Purification du sucre brut. → [Sucres de canne et de betterave : blancs, roux et complets](fiche:sucres-canne-betterave)
+- **Raffinage** : Traitement qui rend l'huile neutre. → [Les huiles : choisir, cuire, conserver](fiche:les-huiles), [Sucres de canne et de betterave : blancs, roux et complets](fiche:sucres-canne-betterave)
 - **Rafle** (en : *stalk, stem*) : Charpente de la grappe de raisin. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Rafraîchir** : Refroidir rapidement dans l'eau glacée. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
 - **Ragoût** : Pièces de viande cuites dans un liquide lié, à couvert ; brun (avec coloration) ou blanc. → [Les ragoûts (bruns et blancs)](fiche:ragouts)
 - **Raidir** : Saisir sans colorer pour raffermir. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Raie** : Ligne de charbon végétal au cœur du morbier. → [Le morbier (AOP)](fiche:morbier)
 - **Rance** (en : *rancid*) : Goût âcre d'une graisse oxydée. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
+- **Rancir** : S'oxyder et prendre un mauvais goût. → [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
 - **Râpe à muscade** : Petite râpe fine. → [La noix de muscade et le macis](fiche:muscade-macis)
 - **Raphia** (en : *raffia*) : Fibre de palmier pour lier. → [Le banon (AOP)](fiche:banon)
 - **Ras el hanout** : « Tête de la boutique », mélange d'épices. → [Le Maroc](fiche:maroc), [Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (ras el hanout, za'atar, baharat, dukkah, berbéré…)](fiche:melanges-orient-maghreb), [Le ras el hanout](fiche:ras-el-hanout)

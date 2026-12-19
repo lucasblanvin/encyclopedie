@@ -1,6 +1,14 @@
 {
- "version": "7167e6b963",
+ "version": "65d725245f",
  "nouveautes": [
+  {
+   "date": "2026-12-20",
+   "titre": "L'épicerie (3) : les huiles",
+   "details": [
+    "Une fiche d'entrée « Les huiles » : vierge ou raffinée, quelle huile pour quel usage, point de fumée, friture professionnelle",
+    "Cinq nouvelles fiches : l'huile d'olive et ses 9 AOP, les huiles de graines, les huiles de noix et de noisette, les huiles du monde, les margarines"
+   ]
+  },
   {
    "date": "2026-12-19",
    "titre": "L'épicerie (2) : les sucres",
@@ -1392,5 +1400,5 @@
    ]
   }
  ],
- "fiches": 606
+ "fiches": 612
 }

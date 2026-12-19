@@ -5306,7 +5306,101 @@
     {
      "id": "huiles",
      "titre": "Huiles et matières grasses végétales",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "les-huiles",
+       "titre": "Les huiles : choisir, cuire, conserver",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Fiche d'entrée du chapitre Huiles : huiles vierges et raffinées, huiles de cuisson, de friture et d'assaisonnement, point de fumée, oméga 3 et oméga 6, friture en cuisine professionnelle (composés polaires 25 %), conservation, allergènes et élimination des huiles usagées.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 611,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "huile-olive",
+       "titre": "L'huile d'olive et ses AOP françaises",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Jus du fruit de l'olivier. Les catégories officielles (vierge extra, vierge, lampante, raffinée, grignons), les fruités (vert, mûr, noir), les neuf AOP françaises (Nyons, vallée des Baux, Aix, Haute-Provence, Nice, Nîmes, Corse, Provence, Languedoc), lire l'étiquette, cuire et assaisonner.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 607,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "huiles-graines",
+       "titre": "Les huiles de graines : tournesol, colza, arachide, pépins de raisin, maïs",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Les huiles neutres de la cuisine : tournesol (et tournesol oléique pour la friture), colza (oméga 3, assaisonnement et cuisson douce), arachide (friture, allergène), pépins de raisin, maïs, soja. Raffinées le plus souvent ; usages, tenue à la chaleur, nutrition et allergènes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 609,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "huiles-noix-noisette",
+       "titre": "Les huiles de noix, de noisette et autres huiles de finition",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Huiles vierges très parfumées, pressées à partir de noix, noisettes, amandes, pistaches, courge, lin, argan : uniquement à cru ou en toute fin de cuisson. Fragiles (rancissement), à garder au froid. Riches en oméga 3 pour la noix et le lin ; allergènes fruits à coque.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 610,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "huiles-du-monde",
+       "titre": "Les huiles du monde : sésame, moutarde, coco, palme, avocat, beurre de karité",
+       "type": "produit",
+       "niveau": "BP",
+       "resume": "Les huiles des grandes cuisines du monde : sésame grillé (Chine, Corée, Japon) et sésame clair (Inde), huile de moutarde (Bengale, Pendjab), huile de coco (Inde du Sud, Asie du Sud-Est), huile de palme rouge (Afrique de l'Ouest, Brésil), huile d'avocat, ghee et graisses végétales. Usages, goût, allergènes, durabilité.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 608,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "margarines",
+       "titre": "Les margarines et graisses végétales",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "La margarine est une émulsion d'eau dans des matières grasses végétales (ou animales), à 80 % au moins de matières grasses ; les pâtes à tartiner allégées (trois quarts, minarine) en contiennent moins. Margarines de feuilletage et de crème en pâtisserie, graisses végétales (shortening, végétaline). Composition, usages, nutrition.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 612,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      }
+     ]
     },
     {
      "id": "vinaigres",
@@ -11897,7 +11991,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 80 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 84 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11919,7 +12013,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 164 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 165 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11952,7 +12046,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 138 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 141 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11963,7 +12057,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 101 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11974,7 +12068,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 106 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11985,7 +12079,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 46 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 48 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11996,7 +12090,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 148 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12007,7 +12101,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 65 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12018,7 +12112,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 107 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
