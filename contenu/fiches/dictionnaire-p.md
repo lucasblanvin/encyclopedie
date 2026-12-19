@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 133 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 135 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -79,6 +79,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **PFMP** : Période de formation en milieu professionnel (le stage). → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
 - **Phénol** : Famille de molécules aromatiques peu volatiles. → [L'origan et la marjolaine](fiche:origan-marjolaine)
 - **Phet / mai phet** : Piquant / pas piquant. → [La Thaïlande](fiche:thailande)
+- **Phtalides** : Molécules au goût de céleri. → [La livèche](fiche:liveche)
 - **Piano** : Ensemble de cuisson central (fourneau). → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Piauler** : Se dit d'un rocamadour crémeux sous la peau. → [Le rocamadour (AOP)](fiche:rocamadour)
 - **Picada** : Pilé d'amandes, ail, pain, persil, pour lier une sauce. → [L'Espagne](fiche:espagne)
@@ -90,6 +91,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pilat** : Massif au sud de Saint-Étienne. → [La rigotte de Condrieu (AOP)](fiche:rigotte-de-condrieu)
 - **Pimentón** : Paprika espagnol. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 - **Pincer** : Faire colorer les sucs ou le concentré de tomate. → [Fond brun de veau](fiche:fond-brun-veau), [Rôtir](fiche:rotir)
+- **Pinocamphone** : Cétone de l'hysope, toxique à forte dose. → [L'hysope](fiche:hysope)
 - **Piperade** (en : *piperade*) : Spécialité basque de piments et de tomates, souvent liée aux œufs. → [Le piment d'Espelette](fiche:piment-espelette)
 - **Pipérine** : La molécule piquante du poivre. → [Les poivres](fiche:poivres)
 - **Piquage** : Perçage des fromages pour aérer la pâte. → [Le bleu d'Auvergne (AOP)](fiche:bleu-d-auvergne), [La fourme d'Ambert (AOP)](fiche:fourme-d-ambert), [Le roquefort (AOP)](fiche:roquefort)

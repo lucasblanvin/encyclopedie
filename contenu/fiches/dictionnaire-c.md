@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 137 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 140 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -50,6 +50,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cévennes** : Massif du sud-est du Massif central. → [Le pélardon (AOP)](fiche:pelardon)
 - **Chabi** : Ancien nom du fromage de chèvre poitevin. → [Le chabichou du Poitou (AOP)](fiche:chabichou-du-poitou)
 - **Chablonner** : Étaler une fine couche de chocolat fondu sur un biscuit ou une pâte pour l'imperméabiliser ou faciliter le démoulage.
+- **Chadon béni** : Nom antillais. → [La coriandre longue](fiche:coriandre-longue)
 - **Chai** : Thé au lait et aux épices. → [L'Inde](fiche:inde)
 - **Chaîne du froid** : Maintien continu d'un produit à sa température, de la fabrication à la consommation. → [Les températures réglementaires](fiche:temperatures-reglementaires)
 - **Chaînette** : Muscle long qui longe le filet de bœuf. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
@@ -72,7 +73,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chicon** (en : *Belgian endive*) : Nom de l'endive dans le Nord et en Belgique. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Chifa** : Cuisine sino-péruvienne. → [La cuisine fusion](fiche:cuisine-fusion)
 - **Chiffonnade** (en : *chiffonade*) : Feuilles (salade, oseille, basilic) roulées puis taillées en fines lanières. → [Le basilic](fiche:basilic), [Les choux](fiche:choux), [La menthe](fiche:menthe), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
-- **Chinois** : Passoire conique à maille fine, pour filtrer fonds et sauces. → [Le matériel de cuisine](fiche:materiel-cuisine)
+- **Chinois** : Passoire conique à maille fine, pour filtrer fonds et sauces. → [La verveine citronnelle et la mélisse](fiche:verveine-melisse), [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Chinoiser** : Passer au chinois.
 - **Chipiron**, **supion** (en : *baby squid, baby cuttlefish*) : Noms régionaux des petits calmars et seiches. → [Les céphalopodes : seiche, calmar, encornet, poulpe](fiche:cephalopodes-produit)
 - **Chipotle** : Jalapeño mûr séché et fumé. → [Les piments](fiche:les-piments)
@@ -81,6 +82,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chou de Milan** (en : *savoy cabbage*) : Chou pommé à feuilles cloquées. → [Les choux](fiche:choux)
 - **Ciseler** (en : *to finely slice*) : Tailler finement oignon, échalote ou herbes ([ciseler](fiche:ciseler-hacher-emincer)). → [La ciboulette](fiche:ciboulette)
 - **Ciseler un poisson** : Faire des entailles sur les flancs. → [Griller](fiche:griller)
+- **Citral** : Molécule au goût de citron. → [La verveine citronnelle et la mélisse](fiche:verveine-melisse)
+- **Citronellal** : Molécule à l'odeur citronnée et fleurie. → [Les feuilles de combava](fiche:feuilles-combava)
 - **Citronner** (en : *to brush with lemon juice*) : Enduire de jus de citron pour éviter le brunissement. → [Les familles de fruits](fiche:fruits-familles)
 - **Citrouille** (en : *pumpkin*) : Courge ronde de l'espèce *Cucurbita pepo*. → [Les courges](fiche:courges-produit)
 - **Civet** (en : *civet, game stew*) : Ragoût au vin rouge lié au sang. → [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit), [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines)

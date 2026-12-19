@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -52,6 +52,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Kasha** (en : *kasha, toasted buckwheat*) : Sarrasin grillé. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Kasoori methi** : Feuilles de fenugrec séchées. → [Sumac, fenugrec, nigelle, mahaleb et citron noir](fiche:sumac-fenugrec-nigelle)
 - **Katsuobushi** (en : *bonito flakes*) : Bonite séchée, fumée et fermentée, en copeaux. → [Les algues](fiche:les-algues)
+- **Kaya** : Confiture d'œufs, de coco et de pandan. → [Le pandan](fiche:pandan)
 - **kcal** : Kilocalorie, unité d'énergie. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
 - **Kebbé** : Pâte de boulgour et de viande. → [Le Liban](fiche:liban)
 - **Khao / khao niao** : Riz / riz gluant. → [La Thaïlande](fiche:thailande)

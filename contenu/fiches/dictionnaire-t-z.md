@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 104 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 108 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -15,7 +15,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## T
 
 - **Tablard** : Planche d'épicéa de la cave d'affinage. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere)
-- **Tadka** : Graines frites dans l'huile chaude, en Inde. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines), [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes), [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
+- **Tadka** : Épices frites dans l'huile chaude, versées sur un plat. → [Les feuilles de curry](fiche:feuilles-curry), [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines), [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes), [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
 - **Tadka (tarka)** : Épices frites dans le ghee versées sur un plat. → [L'Inde](fiche:inde)
 - **Tahini (tahiné)** : Purée de sésame. → [Le Liban](fiche:liban)
 - **Tailler** : Couper des légumes ou des fruits en formes et dimensions régulières (brunoise, julienne…). → [Les taillages des légumes](fiche:taillages-legumes)
@@ -44,8 +44,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Timbale** (en : *timbale, deep serving dish*) : Récipient creux et rond de service. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - **Tisane** : Boisson de plantes, préparée par infusion, décoction ou macération. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **TMS** : Troubles musculosquelettiques (douleurs du dos, des épaules, des poignets). → [La sécurité au travail en cuisine](fiche:securite-cuisine)
+- **Tod man pla** : Galettes de poisson thaïes. → [Les feuilles de combava](fiche:feuilles-combava)
 - **Tofu** : Lait de soja caillé et pressé. → [La cuisine végétale](fiche:cuisine-vegetale)
 - **Tom** : Bouillir, soupe. → [La Thaïlande](fiche:thailande)
+- **Tom yum** : Soupe aigre et piquante thaïe. → [La citronnelle](fiche:citronnelle)
 - **Tomber** : Faire cuire à couvert, sans coloration, des légumes riches en eau jusqu'à ce qu'ils perdent leur volume (faire tomber des épinards) ; tomber à glace : réduire jusqu'à consistance sirupeuse. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
 - **Tomber à glace** : Réduire jusqu'à ce que le liquide devienne sirupeux et attache. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
 - **Tome** : Caillé pressé une première fois, avant broyage. → [Le cantal ou fourme de Cantal (AOP)](fiche:cantal)
@@ -93,6 +95,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Œuf de cent ans** (en : *century egg*) : Œuf de cane conservé plusieurs semaines dans un milieu alcalin, blanc devenu gelée sombre. → [Les œufs des autres espèces : caille, cane, oie, dinde, autruche](fiche:oeufs-autres-especes)
 - **Œuf salé** (en : *salted duck egg*) : Œuf de cane conservé dans la saumure. → [Les œufs des autres espèces : caille, cane, oie, dinde, autruche](fiche:oeufs-autres-especes)
 - **Umami** (en : *umami*) : La cinquième saveur, apportée notamment par le glutamate du kombu. → [Les algues](fiche:les-algues)
+- **Umeboshi** : Prune japonaise salée. → [Le shiso](fiche:shiso)
 - **Unilatéral** (en : *cooked on one side*) : Cuit seulement côté peau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Usage unique** : Utilisé une seule fois puis jeté. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 ## V
@@ -121,6 +124,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Yerbacuajo** : Nom local des fleurs de chardon qui caillent le lait. → [La torta del Casar (AOP)](fiche:torta-del-casar)
 - **Yeux** (en : *eyes*) : Trous de l'emmental. → [Les emmentals : emmental de Savoie et emmental français est-central (IGP)](fiche:emmentals)
 - **Yōshoku** : Plats japonais d'inspiration occidentale. → [La cuisine fusion](fiche:cuisine-fusion)
+- **Yukari** : Poudre de shiso rouge séché. → [Le shiso](fiche:shiso)
 ## Z
 
 - **Za'atar** : Plante sauvage et mélange (za'atar, sumac, sésame). → [Le Liban](fiche:liban)

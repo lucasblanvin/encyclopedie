@@ -3885,6 +3885,123 @@
        "numero": 538,
        "difficulte": 1,
        "publie": "2026-12-19"
+      },
+      {
+       "id": "liveche",
+       "titre": "La livèche",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Grande plante vivace au goût puissant de céleri, avec une note presque « umami » : on la surnomme l'herbe à Maggi. Feuilles, tiges, graines et racines s'utilisent. Bouillons, soupes, ragoûts, pommes de terre ; très forte, en petite quantité. Oubliée, elle revient chez les chefs.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 546,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "hysope",
+       "titre": "L'hysope",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Petite herbe méditerranéenne au goût puissant, entre menthe, sauge et romarin, un peu amer. En très petite quantité : viandes grasses, gibier, légumes secs, fruits (abricot), liqueurs (Chartreuse, absinthe). Son huile essentielle (pinocamphone) est toxique : jamais en cuisine.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 545,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "verveine-melisse",
+       "titre": "La verveine citronnelle et la mélisse",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Deux herbes au parfum de citron, dû au citral : la verveine citronnelle, très parfumée, star des infusions et de la pâtisserie (crèmes, glaces, sirops) ; la mélisse, plus douce, en salades, desserts, infusions. Toutes deux s'emploient infusées ou crues, jamais cuites longtemps.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 549,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "shiso",
+       "titre": "Le shiso",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "L'herbe japonaise : feuilles vertes (ao-jiso) au goût frais, entre menthe, basilic et cumin, servies avec les sashimis et les tempuras ; feuilles rouges (aka-jiso) qui colorent les umeboshi. Molécule principale : le périllaldéhyde. Crue ou en tempura.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 548,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "citronnelle",
+       "titre": "La citronnelle",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Graminée tropicale dont on utilise la base des tiges : parfum de citron frais, sans acidité (citral). Indispensable en cuisine thaïe, vietnamienne et indonésienne : tom yum, currys, marinades, bouillons. Écrasée et infusée, ou finement hachée crue. Ne pas confondre avec la mélisse.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 541,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "feuilles-combava",
+       "titre": "Les feuilles de combava",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Feuilles doubles en forme de huit d'un petit agrume d'Asie du Sud-Est : parfum d'agrume intense et floral, dû surtout au citronellal. Currys thaïs, tom yum, soupes, riz et marinades. Entières pour infuser (à retirer), ou ciselées très fin. Le fruit (combava) est décrit avec les agrumes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 543,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "feuilles-curry",
+       "titre": "Les feuilles de curry",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Petites feuilles d'un arbuste indien de la famille des agrumes, au parfum unique, grillé et soufré, un peu citronné. Rien à voir avec la poudre de curry. Frites quelques secondes dans l'huile chaude (tadka) au début ou à la fin d'un plat : dals, currys du Sud de l'Inde, chutneys.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 544,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "coriandre-longue",
+       "titre": "La coriandre longue",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Longues feuilles dentelées au goût de coriandre, mais bien plus fort et plus résistant à la cuisson, grâce au (E)-2-dodécénal. Indispensable aux Antilles (chadon béni dans les blaffs, colombos, sauce chien), en Amérique latine (recaíto) et au Vietnam (phở).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 542,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "pandan",
+       "titre": "Le pandan",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Longues feuilles vertes d'Asie du Sud-Est au parfum de riz basmati, de vanille et de foin, dû au 2-acétyl-1-pyrroline, la molécule du riz parfumé. Infusées dans le riz, le lait de coco, les desserts ; extrait vert pour les gâteaux (pandan cake, kaya). Surnommé la vanille de l'Orient.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 547,
+       "difficulte": 1,
+       "publie": "2026-12-19"
       }
      ]
     },
@@ -10848,7 +10965,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 65 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10859,7 +10976,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 91 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10870,7 +10987,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 137 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 140 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10903,7 +11020,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 125 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 127 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10914,7 +11031,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10925,7 +11042,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 89 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 90 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10936,7 +11053,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 39 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 40 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10947,7 +11064,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 133 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 135 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10969,7 +11086,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 89 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10980,7 +11097,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 104 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 108 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 89 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 90 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -55,6 +55,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mature**, **extra mature**, **vintage** : De plus en plus affiné (repère du manuel). → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Mayonnaise** : Sauce émulsionnée froide : huile montée sur jaune d'œuf, moutarde et vinaigre ou citron. → [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Mazaher** : Eau de fleur d'oranger ; le « café blanc » est de l'eau chaude parfumée à la fleur d'oranger. → [Le Liban](fiche:liban)
+- **Mellifère** : Qui attire les abeilles. → [L'hysope](fiche:hysope)
 - **Mention « peut contenir des traces »** : Étiquetage de précaution que certains fabricants ajoutent ; il n'est pas réglementé comme la liste des 14. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Menu dégustation** : Suite de nombreuses petites portions. → [Thomas Keller](fiche:thomas-keller)
 - **Merina** : Race de brebis espagnole. → [La torta del Casar (AOP)](fiche:torta-del-casar)
@@ -68,7 +69,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mi-cuit** (en : *mi-cuit, half-cooked*) : Cuit à basse température ou pasteurisé. → [Le foie gras](fiche:foie-gras-produit)
 - **Mignonnette** : Poivre concassé. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [Les poivres](fiche:poivres), [La sauce béarnaise](fiche:sauce-bearnaise), [La sauce hollandaise](fiche:sauce-hollandaise)
 - **Mijoter** : Cuire doucement et longtemps, à petits frémissements. → [Les ragoûts (bruns et blancs)](fiche:ragouts)
-- **Mirepoix** : Garniture aromatique en gros dés. → [Fond brun de veau](fiche:fond-brun-veau)
+- **Mirepoix** : Garniture aromatique en gros dés. → [Fond brun de veau](fiche:fond-brun-veau), [La livèche](fiche:liveche)
 - **Miroir** : Œuf au plat dont le jaune est voilé de beurre. → [Les cuissons des œufs](fiche:oeufs-cuissons)
 - **Mise en demeure** : Obligation officielle de corriger dans un délai. → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Mise en place** : Préparation de tout ce qui est nécessaire avant de produire. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat), [Organiser son poste de travail](fiche:organisation-poste)

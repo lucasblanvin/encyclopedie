@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 65 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -15,6 +15,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## #
 
 - **1,8-cinéole** ou **eucalyptol** : Molécule fraîche, camphrée. → [Le romarin](fiche:romarin)
+- **2-acétyl-1-pyrroline** : Molécule de l'odeur du riz parfumé. → [Le pandan](fiche:pandan)
 ## A
 
 - **À blanc** (en : *without colouring*) : Cuit sans aucune coloration. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
@@ -60,6 +61,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Anglaise** : Œuf battu avec un peu d'huile, sel et poivre, pour paner. → [Frire](fiche:frire)
 - **Anisakis** (en : *anisakis, herring worm*) : Ver parasite des poissons de mer. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Antojitos** : « Petites envies » : en-cas à base de maïs (tacos, sopes, quesadillas). → [Le Mexique](fiche:mexique)
+- **Ao-jiso** / **aka-jiso** : Shiso vert / rouge. → [Le shiso](fiche:shiso)
 - **AOP** (en : *PDO, protected designation of origin*) : Appellation d'origine protégée, signe européen qui lie un produit à son terroir et à un savoir-faire. → [Le piment d'Espelette](fiche:piment-espelette)
 - **AOT** : Autorisation d'occupation temporaire du domaine public. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Aponévrose** : Membrane nacrée qui entoure les muscles. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)

@@ -32,7 +32,15 @@ Les **herbes aromatiques** sont les feuilles (et parfois les tiges, les fleurs o
 | [Sauge](fiche:sauge) | Dure | Lamiacées | Camphré | Veau, porc, beurre de sauge |
 | [Origan et marjolaine](fiche:origan-marjolaine) | Dure | Lamiacées | Chaud / doux | Pizza, tomate |
 | [Sarriette](fiche:sarriette) | Dure | Lamiacées | Poivré | Haricots, lapin |
-| Livèche, hysope, verveine, mélisse, shiso, citronnelle, feuilles de combava et de curry, coriandre longue, pandan | Variable | Diverses | Variés | Fiches à venir |
+| [Livèche](fiche:liveche) | Tendre | Apiacées | Céleri puissant | Bouillons, soupes |
+| [Hysope](fiche:hysope) | Dure | Lamiacées | Camphré, mentholé | Viandes grasses, liqueurs |
+| [Verveine et mélisse](fiche:verveine-melisse) | Tendre | Verbénacées, Lamiacées | Citronné | Infusions, crèmes, glaces |
+| [Shiso](fiche:shiso) | Tendre | Lamiacées | Frais, épicé | Sashimi, tempura |
+| [Citronnelle](fiche:citronnelle) | Tige | Poacées | Citron sans acidité | Tom yum, currys |
+| [Feuilles de combava](fiche:feuilles-combava) | Feuille d'agrume | Rutacées | Agrume, floral | Currys thaïs |
+| [Feuilles de curry](fiche:feuilles-curry) | Feuille | Rutacées | Grillé, soufré | Tadka, dals |
+| [Coriandre longue](fiche:coriandre-longue) | Tendre | Apiacées | Coriandre très forte | Antilles, Vietnam |
+| [Pandan](fiche:pandan) | Feuille | Pandanacées | Riz parfumé, vanille | Riz, desserts coco |
 
 ## Usages
 

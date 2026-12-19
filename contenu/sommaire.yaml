@@ -364,7 +364,7 @@ livres:
     chapitres:
     - id: herbes-fraiches
       titre: Herbes fraîches
-      fiches: [herbes-aromatiques, persil, cerfeuil, ciboulette, estragon, basilic, coriandre, aneth, menthe, thym, romarin, laurier, sauge, origan-marjolaine, sarriette]
+      fiches: [herbes-aromatiques, persil, cerfeuil, ciboulette, estragon, basilic, coriandre, aneth, menthe, thym, romarin, laurier, sauge, origan-marjolaine, sarriette, liveche, hysope, verveine-melisse, shiso, citronnelle, feuilles-combava, feuilles-curry, coriandre-longue, pandan]
     - id: epices-principes
       titre: 'Les épices : principes'
       fiches: [epices-bases]

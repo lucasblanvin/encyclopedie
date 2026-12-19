@@ -1,6 +1,14 @@
 {
- "version": "03f63569db",
+ "version": "12c92effbd",
  "nouveautes": [
+  {
+   "date": "2026-12-19",
+   "titre": "Les herbes (3) : les herbes du monde ; toutes les herbes ont leur fiche",
+   "details": [
+    "Livèche, hysope, verveine et mélisse",
+    "Herbes d'Asie et des Antilles : shiso, citronnelle, feuilles de combava, feuilles de curry, coriandre longue (chadon béni), pandan"
+   ]
+  },
   {
    "date": "2026-12-19",
    "titre": "Les herbes (2) : les herbes dures",
@@ -1290,5 +1298,5 @@
    ]
   }
  ],
- "fiches": 540
+ "fiches": 549
 }

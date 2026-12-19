@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 89 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -28,7 +28,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Salmis** (en : *salmis*) : Ragoût de gibier à plume rôti puis fini en sauce avec la carcasse. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
 - **Salsa** : Sauce (souvent pimentée). → [Le Mexique](fiche:mexique)
 - **Saltimbocca** : « saute en bouche », escalope roulée au jambon et à la sauge. → [La sauge](fiche:sauge)
+- **Sambar** : Ragoût de lentilles et de légumes au tamarin. → [Les feuilles de curry](fiche:feuilles-curry)
 - **Saponine** (en : *saponin*) : Substance amère qui enrobe le quinoa. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
+- **Sauce chien** : Sauce antillaise aux herbes, piment, citron vert. → [La coriandre longue](fiche:coriandre-longue)
 - **Sauce mère** : Sauce de base dont on tire d'autres sauces (les dérivées). → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Saucier** : Chef de partie chargé des sauces et des viandes en sauce. → [La brigade de cuisine](fiche:brigade)
 - **Saumure** : Solution salée. → [Les marinades et les saumures](fiche:marinades)
@@ -69,6 +71,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sofrito** : Base d'oignon, ail, poivron, tomate cuits à l'huile. → [L'Espagne](fiche:espagne)
 - **Solanacées** (en : *nightshades*) : Famille de la tomate, de l'aubergine, du poivron, de la pomme de terre. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
 - **Solanine** (en : *solanine*) : Glycoalcaloïde toxique de la pomme de terre, concentré dans la peau, les germes et les parties vertes. → [La pomme de terre](fiche:pomme-de-terre-produit)
+- **Sommité fleurie** : Extrémité de la tige avec ses fleurs. → [L'hysope](fiche:hysope)
 - **Son** (en : *bran*) : Enveloppes du grain. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Sonde** : Thermomètre à pointe pour mesurer la température à cœur. → [Les modes de cuisson](fiche:modes-de-cuisson)
 - **Sorbais**, **mignon**, **quart** : Formats réduits du maroilles. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
