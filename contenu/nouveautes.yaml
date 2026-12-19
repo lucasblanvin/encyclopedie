@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-19
+  titre: "L'épicerie (2) : les sucres"
+  details:
+    - "La fiche « Les sucres et produits sucrants » refaite : la famille, les rôles du sucre, la réglementation"
+    - "Cinq nouvelles fiches : sucres de canne et de betterave, sucres de pâtisserie, le miel (AOP et IGP), le sirop d'érable, la mélasse de grenade"
+- date: 2026-12-19
   titre: "L'épicerie (1) : les sels"
   details:
     - "La fiche d'entrée « L'épicerie de base » refaite : chapitres, règles d'assaisonnement, allergènes des condiments"

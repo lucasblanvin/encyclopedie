@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -51,7 +51,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Masa** : Pâte de maïs nixtamalisé. → [Le Mexique](fiche:mexique)
 - **Masala** : Mélange d'épices. → [Garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey), [L'Inde](fiche:inde), [Madhur Jaffrey](fiche:madhur-jaffrey), [Les mélanges d'épices d'Asie (garam masala, curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
 - **Masquer** : Recouvrir entièrement un aliment ou un gâteau d'une couche de sauce, de crème ou de glaçage. → [Crème au beurre](fiche:creme-au-beurre)
-- **Masser** : Devenir épais et granuleux (au contact de l'eau ou par surchauffe). → [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
+- **Masser** : Devenir épais et granuleux (au contact de l'eau ou par surchauffe). → [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel), [Les sucres et produits sucrants](fiche:sucres)
 - **Masseria** : Grande ferme des Pouilles. → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Mastic** : Résine du pistachier lentisque de Chios. → [Le mahaleb](fiche:mahaleb)
 - **Matelote** (en : *matelote, fish stew in wine*) : Poissons de rivière cuits au vin. → [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
@@ -60,6 +60,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mature**, **extra mature**, **vintage** : De plus en plus affiné (repère du manuel). → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Mayonnaise** : Sauce émulsionnée froide : huile montée sur jaune d'œuf, moutarde et vinaigre ou citron. → [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Mazaher** : Eau de fleur d'oranger ; le « café blanc » est de l'eau chaude parfumée à la fleur d'oranger. → [Le Liban](fiche:liban)
+- **Mélasse** : Sirop brun qui reste après la cristallisation. → [Sucres de canne et de betterave : blancs, roux et complets](fiche:sucres-canne-betterave)
 - **Mellifère** : Qui attire les abeilles. → [L'hysope](fiche:hysope)
 - **Mention « peut contenir des traces »** : Étiquetage de précaution que certains fabricants ajoutent ; il n'est pas réglementé comme la liste des 14. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Menu dégustation** : Suite de nombreuses petites portions. → [Thomas Keller](fiche:thomas-keller)
@@ -73,6 +74,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Meunière** (en : *à la meunière*) : Fariné, cuit au beurre, servi au beurre noisette, citron et persil. → [Cuire les poissons](fiche:cuire-poissons), [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit), [Sole meunière](fiche:sole-meuniere)
 - **Mezzé** : Assortiment de petits plats partagés. → [Le Liban](fiche:liban)
 - **Mi-cuit** (en : *mi-cuit, half-cooked*) : Cuit à basse température ou pasteurisé. → [Le foie gras](fiche:foie-gras-produit)
+- **Miellat** : Liquide sucré rejeté par les pucerons qui piquent la sève. → [Le miel](fiche:le-miel)
 - **Mignonnette** : Poivre grossièrement concassé. → [Les épices de base du cuisinier](fiche:epices-bases), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [Les poivres](fiche:poivres), [La sauce béarnaise](fiche:sauce-bearnaise)
 - **Mijoter** : Cuire doucement et longtemps, à petits frémissements. → [Les ragoûts (bruns et blancs)](fiche:ragouts)
 - **Mirepoix** : Garniture aromatique en gros dés. → [Fond brun de veau](fiche:fond-brun-veau), [La livèche](fiche:liveche)
@@ -88,6 +90,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mole** : Sauce complexe aux piments (du nahuatl *mulli*, sauce). → [Le Mexique](fiche:mexique), [Les piments mexicains (ancho, chipotle, guajillo…)](fiche:piments-mexicains)
 - **Molinillo** : Moussoir mexicain en bois. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Monder** (en : *to peel, to skin*) : Retirer la peau après un passage dans l'eau bouillante. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit), [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
+- **Monofloral** : Issu surtout d'une plante. → [Le miel](fiche:le-miel)
 - **Montbéliarde** : Race laitière de l'Est de la France. → [Le morbier (AOP)](fiche:morbier)
 - **Monter** : Fouetter pour incorporer de l'air ; ou incorporer du beurre. → [La sauce hollandaise](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Monter au beurre** : Incorporer du beurre froid en fouettant pour lier une sauce. → [Le beurre blanc](fiche:beurre-blanc)
@@ -105,6 +108,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mozzatura** : Le geste de couper la pâte filée à la main. → [La mozzarella di bufala campana (AOP)](fiche:mozzarella-di-bufala)
 - **Mqualli, mhammer** : Sauce jaune (gingembre, safran) ; sauce rouge (paprika, cumin). → [Le Maroc](fiche:maroc)
 - **Mrouzia** : Tajine d'agneau sucré-salé. → [Le ras el hanout](fiche:ras-el-hanout)
+- **Muhammara** : Purée syrienne de poivrons et de noix. → [La mélasse de grenade](fiche:melasse-grenade)
 - **Mulard** (en : *mulard duck*) : Canard croisé pour le foie gras. → [Le foie gras](fiche:foie-gras-produit)
 - **Mungitura** : Traite. → [La fontina (AOP)](fiche:fontina)
 - **Mycélium** (en : *mycelium*) : Réseau de filaments du champignon dans son support. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)

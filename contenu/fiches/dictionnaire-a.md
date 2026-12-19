@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 80 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -69,6 +69,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Anisette** : Liqueur à l'anis. → [L'anis vert](fiche:anis-vert)
 - **Annonacées** : Famille de l'anone. → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
 - **Antiagglomérant** : Additif qui empêche le sel de prendre en bloc. → [Les sels](fiche:les-sels)
+- **Anticristallisant** : Produit qui empêche de masser. → [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)
 - **Antojitos** : « Petites envies » : en-cas à base de maïs (tacos, sopes, quesadillas). → [Le Mexique](fiche:mexique)
 - **Ao-jiso** / **aka-jiso** : Shiso vert / rouge. → [Le shiso](fiche:shiso)
 - **AOP** (en : *PDO, protected designation of origin*) : Appellation d'origine protégée, signe européen qui lie un produit à son terroir et à un savoir-faire. → [Le piment d'Espelette](fiche:piment-espelette)
@@ -90,6 +91,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Assaisonner** : Ajouter sel, poivre et condiments pour relever le goût ; on goûte et on rectifie en fin de cuisson. → [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
 - **ASTA** : Unité de couleur des piments. → [Les piments d'Asie et du Cachemire](fiche:piments-asie-cachemire)
 - **Atelier** : Formule de restaurant de Robuchon, au comptoir, cuisine ouverte. → [Joël Robuchon](fiche:joel-robuchon)
+- **Atomisé** : Séché en poudre. → [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)
 - **Au bleu** (en : *au bleu, blue trout*) : Truite vivante plongée dans un court-bouillon vinaigré. → [Cuire les poissons](fiche:cuire-poissons), [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
 - **Au torchon** (en : *au torchon, cloth-wrapped*) : Roulé dans un linge et poché. → [Le foie gras](fiche:foie-gras-produit)
 - **Aubrac** : Race bovine rustique du plateau, aux yeux maquillés de noir. → [Le laguiole (AOP)](fiche:laguiole)

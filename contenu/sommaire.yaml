@@ -399,7 +399,7 @@ livres:
       fiches: [sel-vinaigres-condiments, les-sels, fleur-de-sel-guerande, sels-du-monde]
     - id: sucres-ch
       titre: Sucres et produits sucrants
-      fiches: [sucres]
+      fiches: [sucres, sucres-canne-betterave, sucres-patisserie, le-miel, sirop-erable, melasse-grenade]
     - id: huiles
       titre: Huiles et matières grasses végétales
       fiches: []

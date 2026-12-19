@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 59 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -30,6 +30,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Déglacer** : Dissoudre les sucs avec un liquide. → [Fond brun de veau](fiche:fond-brun-veau), [Sauter, sauter déglacer](fiche:sauter)
 - **Dégorger** (en : *to soak, to purge*) : Faire tremper pour éliminer le sang ou l'eau. → [Les abats](fiche:abats), [Fumet de poisson](fiche:fumet-poisson), [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
 - **Dégraisser** : Retirer la graisse qui remonte en surface. → [Fond blanc de veau](fiche:fond-blanc-veau)
+- **Degré Brix** : Pourcentage de sucre d'un liquide. → [Le sirop d'érable et les autres sirops (agave, riz, datte)](fiche:sirop-erable)
 - **Délactosage** : Lavage du caillé pour en retirer une partie du lactose. → [La raclette de Savoie (IGP)](fiche:raclette-de-savoie)
 - **Délayer** : Mélanger une poudre à un liquide froid. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon)
 - **Demi-deuil** : Volaille aux lamelles de truffe glissées sous la peau (noir sur blanc). → [Paul Bocuse](fiche:paul-bocuse)
@@ -55,6 +56,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Détrempe** : Pâte de farine, eau et sel, sans beurre. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **DGCCRF** : Direction générale de la concurrence, de la consommation et de la répression des fraudes. → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Dhania** : Coriandre (hindi). → [Les graines de coriandre](fiche:graines-coriandre)
+- **Dibs rumman** : Nom arabe de la mélasse de grenade. → [La mélasse de grenade](fiche:melasse-grenade)
 - **Dill** : Aneth (anglais). → [Les graines d'aneth](fiche:graines-aneth)
 - **Djar** : Poivre de Selim (wolof). → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
 - **DLC** : Date limite de consommation. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage)

@@ -5201,14 +5201,105 @@
        "titre": "Les sucres et produits sucrants",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Sucre semoule, glace, cassonade, vergeoise, muscovado, sucre inverti, glucose, miel, sirops d'érable et d'agave ; rôles en cuisine et en pâtisserie, conservation.",
+       "resume": "Fiche d'entrée du chapitre Sucres : le saccharose (betterave ou canne), les sucres roux, les sucres de pâtisserie (glucose, inverti, isomalt), le miel, les sirops et la mélasse de grenade. Les sept rôles du sucre en cuisine et en pâtisserie, les dénominations réglementées, la nutrition.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 380,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-19"
+      },
+      {
+       "id": "sucres-canne-betterave",
+       "titre": "Sucres de canne et de betterave : blancs, roux et complets",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Du champ au paquet : extraction du jus, cristallisation, raffinage. Les sucres blancs (semoule, cristal, glace, morceaux, perlé) et les sucres roux (cassonade de canne, vergeoise de betterave, muscovado, rapadura, panela). Choisir selon la texture et le goût ; tous apportent 4 kcal par gramme.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 605,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "sucres-patisserie",
+       "titre": "Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant",
+       "type": "produit",
+       "niveau": "BP",
+       "resume": "Les sucres techniques du pâtissier : sirop de glucose et glucose atomisé (anticristallisant), sucre inverti ou trimoline (humectant, plus sucrant), dextrose (moins sucrant, pour les glaces), isomalt (décors qui craignent peu l'humidité), fondant. À quoi sert chacun, comment doser, pourquoi ça marche.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 606,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "le-miel",
+       "titre": "Le miel",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Le miel est fait par les abeilles à partir du nectar des fleurs ou du miellat. Monofloral ou polyfloral, liquide ou cristallisé ; protégé en France par deux AOP (sapin des Vosges, Corse) et plusieurs IGP (Alsace, Provence, Cévennes). Rien ne doit y être ajouté. Il colore vite au four et ne se donne jamais avant un an.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 602,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "sirop-erable",
+       "titre": "Le sirop d'érable et les autres sirops (agave, riz, datte)",
+       "type": "produit",
+       "niveau": "BP",
+       "resume": "Le sirop d'érable est la sève de l'érable à sucre concentrée par ébullition : environ 40 litres de sève pour 1 litre de sirop. Quatre classes au Canada et aux États-Unis, du doré au goût délicat au très foncé au goût prononcé. Usages en laquage, vinaigrette, pâtisserie. Les autres sirops : agave, riz, datte.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 604,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "melasse-grenade",
+       "titre": "La mélasse de grenade",
+       "type": "produit",
+       "niveau": "BP",
+       "resume": "Jus de grenade (souvent de variétés acides) réduit jusqu'à un sirop brun, aigre-doux. Condiment clé du Proche-Orient, de l'Iran, de la Turquie et du Caucase : muhammara, fattouche, fesenjan, marinades. Choisir une mélasse sans sucre ajouté ; elle se fait aussi maison.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 603,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
       }
      ]
     },
@@ -11806,7 +11897,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 80 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11828,7 +11919,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 162 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 164 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11839,7 +11930,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 59 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11872,7 +11963,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 100 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 101 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11883,7 +11974,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11894,7 +11985,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 45 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 46 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11905,7 +11996,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 147 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 148 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11916,7 +12007,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 65 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11927,7 +12018,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 102 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 107 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11938,7 +12029,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 118 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 120 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

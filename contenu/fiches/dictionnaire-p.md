@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 147 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 148 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -136,6 +136,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Polenta** (en : *polenta*) : Semoule de maïs cuite. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Pollen de fenouil** : Fleurs séchées du fenouil. → [Les graines de fenouil](fiche:graines-fenouil)
 - **Polvilho doce / azedo** : Fécule de manioc non fermentée / fermentée. → [Le Brésil](fiche:bresil)
+- **Polyol** : Sucre-alcool (isomalt, sorbitol). → [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)
 - **Pommade** : Consistance d'une crème épaisse, obtenue en ramollissant le beurre. → [Les beurres composés et les beurres cuits](fiche:beurres-composes), [Crème au beurre](fiche:creme-au-beurre), [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
 - **Pommes tournées** (en : *turned potatoes*) : Pommes de terre taillées en forme de petits tonneaux réguliers (cocotte, château, anglaise). → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Porc charcutier** (en : *pig for slaughter*) : Porc élevé pour sa viande. → [Le porc](fiche:porc-produit)

@@ -1,6 +1,14 @@
 {
- "version": "83e675cc12",
+ "version": "7167e6b963",
  "nouveautes": [
+  {
+   "date": "2026-12-19",
+   "titre": "L'épicerie (2) : les sucres",
+   "details": [
+    "La fiche « Les sucres et produits sucrants » refaite : la famille, les rôles du sucre, la réglementation",
+    "Cinq nouvelles fiches : sucres de canne et de betterave, sucres de pâtisserie, le miel (AOP et IGP), le sirop d'érable, la mélasse de grenade"
+   ]
+  },
   {
    "date": "2026-12-19",
    "titre": "L'épicerie (1) : les sels",
@@ -1384,5 +1392,5 @@
    ]
   }
  ],
- "fiches": 601
+ "fiches": 606
 }

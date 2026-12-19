@@ -285,6 +285,7 @@ laurier: {publie: 2026-12-19}
 le-cafe: {publie: avant-reprise}
 le-gibier: {publie: avant-reprise, revu: 2026-12-17}
 le-koji: {publie: avant-reprise}
+le-miel: {publie: 2026-12-19}
 le-siphon: {publie: avant-reprise}
 le-the: {publie: avant-reprise}
 legumes-familles: {publie: 2026-12-17, revu: 2026-12-18}
@@ -329,6 +330,7 @@ materiel-cuisine: {publie: avant-reprise}
 melanges-asie: {publie: avant-reprise, revu: 2026-12-19}
 melanges-france: {publie: avant-reprise, revu: 2026-12-19}
 melanges-orient-maghreb: {publie: avant-reprise, revu: 2026-12-19}
+melasse-grenade: {publie: 2026-12-19}
 menthe: {publie: 2026-12-19}
 meringues: {publie: avant-reprise}
 mexique: {publie: avant-reprise}
@@ -521,6 +523,7 @@ shichimi: {publie: 2026-12-19}
 shirley-temple: {publie: avant-reprise}
 shiso: {publie: 2026-12-19}
 siphon-chevre-bouttier: {publie: avant-reprise}
+sirop-erable: {publie: 2026-12-19}
 sirops-caramel: {publie: avant-reprise}
 sole-bonne-femme: {publie: avant-reprise}
 sole-meuniere: {publie: avant-reprise}
@@ -534,7 +537,9 @@ spaghetti-amatriciana: {publie: avant-reprise}
 spaghetti-carbonara: {publie: avant-reprise}
 stilton: {publie: avant-reprise, revu: 2026-12-18}
 street-food: {publie: avant-reprise}
-sucres: {publie: avant-reprise}
+sucres: {publie: avant-reprise, revu: 2026-12-19}
+sucres-canne-betterave: {publie: 2026-12-19}
+sucres-patisserie: {publie: 2026-12-19}
 sumac: {publie: 2026-12-19}
 sumac-fenugrec-nigelle: {publie: avant-reprise, revu: 2026-12-19}
 tables-conversion: {publie: avant-reprise}

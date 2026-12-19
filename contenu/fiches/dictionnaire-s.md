@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 102 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 107 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -17,6 +17,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sabayon** : Jaunes fouettés et cuits jusqu'à devenir mousseux et crémeux. → [La sauce béarnaise](fiche:sauce-bearnaise), [La sauce hollandaise](fiche:sauce-hollandaise)
 - **Sablage** : Frotter beurre froid et farine en un sable. → [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
 - **Sabzi** : Plat de légumes. → [L'Inde](fiche:inde)
+- **Saccharose** : Le sucre de table, fait de glucose et de fructose liés. → [Les sucres et produits sucrants](fiche:sucres)
 - **Safranière** : Champ de crocus à safran. → [Le safran](fiche:safran)
 - **Sahtein** : « Deux santés » : bon appétit. → [Le Liban](fiche:liban)
 - **Saint-Germain** (en : *Saint-Germain, with peas*) : Appellation des apprêts aux pois. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
@@ -64,6 +65,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sertão** : L'intérieur semi-aride du Nordeste. → [Le Brésil](fiche:bresil)
 - **Service à la française** : Tous les plats d'un même service posés ensemble sur la table. → [Histoire de la cuisine française](fiche:histoire-cuisine-francaise)
 - **Service à la russe** : Les plats servis l'un après l'autre. → [Auguste Escoffier](fiche:auguste-escoffier), [Histoire de la cuisine française](fiche:histoire-cuisine-francaise)
+- **Sève** : Liquide qui circule dans l'arbre. → [Le sirop d'érable et les autres sirops (agave, riz, datte)](fiche:sirop-erable)
 - **Shahi jeera** : Cumin noir (*Bunium persicum*). → [Garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey)
 - **Shichimi** : Sept saveurs. → [Le shichimi tōgarashi](fiche:shichimi)
 - **Shokunin** : Artisan qui consacre sa vie à son métier. → [Jiro Ono](fiche:jiro-ono)
@@ -108,6 +110,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Street food** : Cuisine de rue. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Style** : Partie pâle qui relie les stigmates à la fleur. → [Le safran](fiche:safran)
 - **Succédané de caviar** (en : *caviar substitute*) : Œufs d'autres poissons préparés comme du caviar. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
+- **Sucre perlé** : Gros grains qui ne fondent pas au four. → [Sucres de canne et de betterave : blancs, roux et complets](fiche:sucres-canne-betterave)
+- **Sucre tiré** : Sucre cuit étiré pour des décors satinés. → [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)
+- **Sucres libres** : Sucres ajoutés, miel, sirops, jus de fruits. → [Les sucres et produits sucrants](fiche:sucres)
 - **Suer** (en : *to sweat*) : Cuire doucement sans coloration pour faire rendre l'eau. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [Bouillon de légumes](fiche:bouillon-legumes), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Sugo, ragù** : Sauce ; sauce à la viande longuement mijotée. → [L'Italie](fiche:italie)
 - **Suint** (en : *suint, wool grease*) : Matières grasses de la peau des brebis mêlées à la laine. → [Le pérail (IGP)](fiche:perail)

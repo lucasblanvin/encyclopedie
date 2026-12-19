@@ -24,7 +24,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Farigoule** : Thym (provençal). → [Le thym](fiche:thym)
 - **Farmhouse** : Fermier. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Farofa** : Farine de manioc grillée et assaisonnée. → [Le Brésil](fiche:bresil)
-- **Fattouche** : Salade libanaise au pain grillé. → [Le sumac](fiche:sumac)
+- **Fattouche** : Salade libanaise au pain frit. → [La mélasse de grenade](fiche:melasse-grenade), [Le sumac](fiche:sumac)
 - **Faux fond** : Petite planche de bois posée sous le fromage. → [Le chevrotin (AOP)](fiche:chevrotin)
 - **Faux poivre** : Épice appelée poivre sans être un *Piper*. → [Les baies roses](fiche:baies-roses)
 - **Favisme** (en : *favism*) : Maladie génétique liée à un déficit en G6PD, aggravée par la consommation de fèves. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
