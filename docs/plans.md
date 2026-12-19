@@ -159,9 +159,9 @@ Principe : les anciennes fiches qui regroupent plusieurs épices deviennent des 
 | Asie occidentale et Moyen-Orient | Safran ; Sumac, fenugrec, nigelle, mahaleb, citron noir (fiche famille) | Fait |
 | Asie occidentale et Moyen-Orient | Sumac ; Fenugrec ; Nigelle ; Mahaleb ; Citron noir | Fait |
 | Asie du Sud et de l'Est | Les poivres (fiche famille) ; Cannelle ; Cardamome | Fait |
-| Asie du Sud et de l'Est | Girofle et muscade (fiche famille) ; Badiane, gingembre, curcuma, galanga (fiche famille) | À réécrire |
+| Asie du Sud et de l'Est | Girofle et muscade (fiche famille) ; Badiane, gingembre, curcuma, galanga (fiche famille) | Fait |
 | Asie du Sud et de l'Est | Poivre de Sichuan et timut ; Poivre long et cubèbe ; Baies roses | Fait |
-| Asie du Sud et de l'Est | Clou de girofle ; Noix de muscade et macis ; Badiane ; Gingembre ; Curcuma ; Galanga ; Asa-fœtida ; Ajowan ; Amchur | À créer |
+| Asie du Sud et de l'Est | Clou de girofle ; Noix de muscade et macis ; Badiane ; Gingembre ; Curcuma ; Galanga ; Asa-fœtida ; Ajowan ; Amchur | Fait |
 | Méditerranée et Europe | Graines d'ombellifères (fiche famille) ; Genièvre et moutarde (fiche famille) | À réécrire |
 | Méditerranée et Europe | Cumin ; Graines de coriandre ; Graines de fenouil ; Anis vert ; Carvi ; Graines d'aneth ; Genièvre ; Graines de moutarde | À créer |
 | Afrique | Les épices d'Afrique (fiche famille) | À réécrire |
@@ -222,6 +222,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 19/12/2026 | Étape 4, Herbes et épices, lot 5b : girofle, muscade, badiane et rhizomes ; chapitre Asie du Sud et de l'Est complet | Réécrits : Le girofle, la muscade et le macis (fiche famille), La badiane, le gingembre, le curcuma et le galanga (fiche famille). Créés : Clou de girofle, Noix de muscade et macis (Grenade, dose toxique), Badiane (badiane du Japon, 2001), Gingembre (gingérols et shogaols), Curcuma (chromate de plomb), Galanga, Asa-fœtida (gluten de la forme composée), Ajowan, Amchur |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 5a : poivres, cannelle, cardamome | Réécrits : Les poivres (fiche famille, source Wikipédia remplacée), Cannelle, Cardamome (source Wikipédia remplacée). Créés : Poivre de Sichuan et timut (étude 50 Hz), Poivre long et cubèbe, Baies roses (allergie croisée noix de cajou et pistache) |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 4 : principes des épices, Moyen-Orient | Réécrits : Les épices de base (principes, tableau des fiches, fraudes : enquête européenne 2021), Safran (gabarit 9.4, AOP La Mancha et Kozani, source Wikipédia remplacée), Les épices du Moyen-Orient (fiche famille). Créés : Sumac, Fenugrec (épidémie de 2011), Nigelle, Mahaleb, Citron noir |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 3 : dernières herbes ; chapitre Herbes fraîches complet | Créés : Livèche, Hysope, Verveine citronnelle et mélisse, Shiso, Citronnelle, Feuilles de combava, Feuilles de curry, Coriandre longue, Pandan ; tous liés depuis la fiche famille |

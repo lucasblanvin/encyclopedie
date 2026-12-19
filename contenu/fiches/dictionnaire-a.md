@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 73 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -14,6 +14,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 ## #
 
+- **1,8-cinéole** : Molécule à odeur d'eucalyptus. → [Le galanga](fiche:galanga)
 - **1,8-cinéole** ou **eucalyptol** : Molécule fraîche, camphrée. → [Le romarin](fiche:romarin)
 - **2-acétyl-1-pyrroline** : Molécule de l'odeur du riz parfumé. → [Le pandan](fiche:pandan)
 ## A
@@ -31,6 +32,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Achar** : Pickle (fruits ou légumes au sel, à l'huile et aux épices). → [L'Inde](fiche:inde)
 - **Achiote** : Roucou (Mexique) ; **annatto** (anglais). → [Les épices des Amériques (piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou)
 - **Acides gras essentiels** : Graisses que le corps ne sait pas fabriquer (oméga-3, oméga-6). → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
+- **Acidifiant** : Ingrédient qui apporte l'acidité. → [L'amchur (poudre de mangue verte)](fiche:amchur)
 - **Acrylamide** (en : *acrylamide*) : Substance qui se forme dans les aliments riches en amidon cuits à haute température et à sec. → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Affineur** : Celui qui fait vieillir les meules en cave. → [Le comté (AOP)](fiche:comte)
 - **Affleurement** : La crème remonte d'elle-même à la surface du lait au repos. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
@@ -38,6 +40,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Agrément sanitaire** : Autorisation spéciale pour certaines activités (cuisines centrales, ateliers de transformation). → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Ahumado** : Fumé. → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Ail des ours** (en : *wild garlic, ramsons*) : *Allium ursinum*, ail sauvage des sous-bois. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
+- **Ajwain** : Ajowan. → [L'ajowan](fiche:ajowan)
 - **Al ajillo** : À l'ail (dans l'huile chaude). → [L'Espagne](fiche:espagne)
 - **Al dente** (en : *al dente*) : « à la dent », cuit mais encore ferme. → [Cuire les pâtes](fiche:cuisson-pates), [L'Italie](fiche:italie), [Les pâtes sèches](fiche:pates-seches-produit)
 - **Albacore**, **thon jaune** (en : *yellowfin tuna*) : Thon à chair rouge. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
@@ -49,16 +52,18 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Alliacées** (en : *alliums*) : Plantes du genre *Allium* (oignon, ail, échalote, poireau). → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [La ciboulette](fiche:ciboulette)
 - **Allicine** (en : *allicin*) : Composé soufré au goût puissant formé quand on écrase l'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Allspice** : Piment de la Jamaïque (anglais). → [Les épices des Amériques (piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou)
+- **Aloo** : Pomme de terre (hindi). → [L'amchur (poudre de mangue verte)](fiche:amchur)
 - **Alpeggio** : Alpage. → [La fontina (AOP)](fiche:fontina)
 - **Alpine** : Race de chèvre laitière des Alpes. → [Le chevrotin (AOP)](fiche:chevrotin)
 - **Amanteigado** : Beurré, crémeux. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
-- **Amchur** : Poudre de mangue verte séchée. → [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
+- **Amchur** : Poudre de mangue verte. → [L'amchur (poudre de mangue verte)](fiche:amchur), [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
 - **Amylose** (en : *amylose*) : Molécule d'amidon qui rend les grains fermes et séparés. → [Le riz](fiche:riz-produit)
 - **Anacardiacées** : Famille de la noix de cajou, de la pistache, de la mangue. → [Les baies roses](fiche:baies-roses)
 - **Anaphylaxie** : Réaction allergique grave. → [Les baies roses](fiche:baies-roses), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Ancho** : Poblano séché. → [Les piments](fiche:les-piments)
-- **Anéthol** : Molécule de l'anis, de la badiane et du fenouil. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma)
+- **Anéthol** : Molécule de l'anis, de la badiane et du fenouil. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma), [La badiane (anis étoilé)](fiche:badiane)
 - **Anglaise** : Œuf battu avec un peu d'huile, sel et poivre, pour paner. → [Frire](fiche:frire)
+- **Anis étoilé** : Autre nom de la badiane. → [La badiane (anis étoilé)](fiche:badiane)
 - **Anisakis** (en : *anisakis, herring worm*) : Ver parasite des poissons de mer. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Antojitos** : « Petites envies » : en-cas à base de maïs (tacos, sopes, quesadillas). → [Le Mexique](fiche:mexique)
 - **Ao-jiso** / **aka-jiso** : Shiso vert / rouge. → [Le shiso](fiche:shiso)
@@ -72,11 +77,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Aquafaba** (en : *aquafaba*) : Jus de cuisson des pois chiches, qui se monte comme un blanc d'œuf. → [La cuisine végétale](fiche:cuisine-vegetale), [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Araignée** : Écumoire en fils métalliques. → [Frire](fiche:frire)
 - **Ardoise** : Carte courte, changée souvent, écrite à la craie. → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
-- **Arille** (en : *aril*) : Enveloppe juteuse des graines de grenade. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit), [Le clou de girofle, la noix de muscade et le macis](fiche:girofle-muscade)
+- **Arille** (en : *aril*) : Enveloppe juteuse des graines de grenade. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit), [Le girofle, la muscade et le macis](fiche:girofle-muscade), [La noix de muscade et le macis](fiche:muscade-macis)
 - **Aroi** : Délicieux. → [La Thaïlande](fiche:thailande)
 - **Arroser** : Verser la graisse de cuisson sur la pièce. → [Rôtir](fiche:rotir)
 - **Arrow-root** : Amidon de racine tropicale, très fin. → [Crème anglaise](fiche:creme-anglaise)
 - **Artesano** : Fabriqué au lait cru. → [Le queso manchego (AOP)](fiche:manchego)
+- **Asa-fœtida composée** : Résine mêlée de gomme et de farine. → [L'asa-fœtida](fiche:asa-foetida)
 - **Assaisonner** : Ajouter sel, poivre et condiments pour relever le goût ; on goûte et on rectifie en fin de cuisson. → [Sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
 - **Atelier** : Formule de restaurant de Robuchon, au comptoir, cuisine ouverte. → [Joël Robuchon](fiche:joel-robuchon)
 - **Au bleu** (en : *au bleu, blue trout*) : Truite vivante plongée dans un court-bouillon vinaigré. → [Cuire les poissons](fiche:cuire-poissons), [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)

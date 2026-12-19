@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 140 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 143 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -22,6 +22,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Caillé lactique** (en : *lactic curd*) : Caillé obtenu surtout par l'acidification du lait, lent et friable. → [Le brie de Melun (AOP)](fiche:brie-de-melun)
 - **Calibre** (en : *size grade*) : Taille ou poids d'un fruit ou d'un légume, selon une échelle. → [Les familles de légumes](fiche:legumes-familles)
 - **Calibrer** : Mettre à la même taille. → [Tourner les légumes](fiche:tourner-legumes)
+- **Calice** : Partie de la fleur qui forme la « tige » du clou. → [Le clou de girofle](fiche:clou-de-girofle)
 - **Canneler** : Creuser des sillons sur un légume ou un agrume.
 - **Caprique** : Qui a le goût du chèvre. → [Le picodon (AOP)](fiche:picodon)
 - **Capsaïcine** (en : *capsaicin*) : Molécule qui donne le piquant aux piments. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Les piments](fiche:les-piments), [Le piment d'Espelette](fiche:piment-espelette)
@@ -48,6 +49,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cerneau** (en : *walnut kernel*) : Moitié d'amande de noix. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Cervelle de canut** : Fromage blanc aux herbes lyonnais. → [Les fromages frais : fromage blanc, faisselle, petits-suisses](fiche:fromages-frais)
 - **Cévennes** : Massif du sud-est du Massif central. → [Le pélardon (AOP)](fiche:pelardon)
+- **Chaat** : En-cas épicés de la rue indienne. → [L'amchur (poudre de mangue verte)](fiche:amchur)
 - **Chabi** : Ancien nom du fromage de chèvre poitevin. → [Le chabichou du Poitou (AOP)](fiche:chabichou-du-poitou)
 - **Chablonner** : Étaler une fine couche de chocolat fondu sur un biscuit ou une pâte pour l'imperméabiliser ou faciliter le démoulage.
 - **Chadon béni** : Nom antillais. → [La coriandre longue](fiche:coriandre-longue)
@@ -152,6 +154,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cuisine minceur** : Cuisine pauvre en graisses et en sucres, inventée par Guérard. → [Michel Guérard](fiche:michel-guerard)
 - **Cuisseau** (en : *leg of veal*) : Cuisse du veau, qui donne la noix, la sous-noix, la noix pâtissière et le quasi. → [Le veau](fiche:veau)
 - **Cul-de-poule** : Bassine ronde à fond arrondi, en inox, pour mélanger et fouetter. → [Le matériel de cuisine](fiche:materiel-cuisine)
+- **Curcumine** : Pigment jaune du curcuma (E100). → [Le curcuma](fiche:curcuma)
 - **Curcumine (E100)** : Le pigment jaune du curcuma. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma)
 - **Curiste** : Personne qui fait une cure dans une station thermale. → [Michel Guérard](fiche:michel-guerard)
 

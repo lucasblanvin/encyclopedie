@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 61 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -35,6 +35,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Raidir** : Saisir sans colorer pour raffermir. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Raie** : Ligne de charbon végétal au cœur du morbier. → [Le morbier (AOP)](fiche:morbier)
 - **Rance** (en : *rancid*) : Goût âcre d'une graisse oxydée. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
+- **Râpe à muscade** : Petite râpe fine. → [La noix de muscade et le macis](fiche:muscade-macis)
 - **Raphia** (en : *raffia*) : Fibre de palmier pour lier. → [Le banon (AOP)](fiche:banon)
 - **Ras el hanout** : « Tête de la boutique », mélange d'épices. → [Le Maroc](fiche:maroc), [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
 - **Re-blocher** : Traire une seconde fois (savoyard). → [Le reblochon ou reblochon de Savoie (AOP)](fiche:reblochon)
@@ -53,7 +54,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Réserver** : Mettre de côté une préparation, au chaud ou au froid selon le cas, en attendant de l'utiliser.
 - **Résidence** : Installation temporaire d'un restaurant dans un autre pays. → [René Redzepi](fiche:rene-redzepi)
 - **Résidu sec** : Minéraux restant après évaporation de l'eau, en mg/L. → [Les eaux](fiche:les-eaux)
-- **Rhizome** : Tige souterraine, gonflée de réserves (gingembre, curcuma, galanga). → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma)
+- **Rhizome** : Tige souterraine gonflée de réserves. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma), [Le curcuma](fiche:curcuma), [Le gingembre](fiche:gingembre)
 - **Rhodoïd** : Feuille plastique transparente pour chemiser les cercles. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses)
 - **Ricotta** : « recuite ». → [La ricotta (et la ricotta romana AOP)](fiche:ricotta)
 - **Ricotta salata** : Ricotta salée et séchée, à râper. → [La ricotta (et la ricotta romana AOP)](fiche:ricotta)

@@ -4247,30 +4247,164 @@
       },
       {
        "id": "girofle-muscade",
-       "titre": "Le clou de girofle, la noix de muscade et le macis",
+       "titre": "Le girofle, la muscade et le macis",
        "type": "epice",
        "niveau": "CAP",
-       "resume": "Les deux épices des îles Moluques. Le clou de girofle est un bouton de fleur séché ; la muscade est la graine d'un autre arbre, et le macis la fine enveloppe rouge qui l'entoure. Puissants, à doser avec soin.",
+       "resume": "Les deux épices des îles Moluques, réunies dans la cuisine classique. Le clou de girofle, bouton de fleur séché, pique l'oignon clouté ; la noix de muscade, graine d'un autre arbre, se râpe dans la béchamel ; le macis est son enveloppe. Puissants : à doser avec soin.",
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "clavus (latin, le clou) ; muscatus (latin, musqué)",
        "numero": 164,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-19"
+      },
+      {
+       "id": "clou-de-girofle",
+       "titre": "Le clou de girofle",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Le bouton de fleur du giroflier, cueilli fermé et séché. Goût chaud, puissant, presque anesthésiant, dû à l'eugénol. L'épice de l'oignon clouté, du pain d'épices et du vin chaud. Indonésie : environ 80 % de la production, surtout pour les cigarettes kretek ; Madagascar et Zanzibar suivent.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 562,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "muscade-macis",
+       "titre": "La noix de muscade et le macis",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Deux épices d'un même fruit : la noix de muscade est la graine du muscadier, le macis la fine enveloppe rouge qui l'entoure. Chaude, boisée et douce, la muscade se râpe au moment dans la béchamel, la purée, le gratin ; le macis, plus fin, parfume terrines et sauces. Toxique à forte dose.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 566,
+       "difficulte": 1,
+       "publie": "2026-12-19"
       },
       {
        "id": "badiane-gingembre-curcuma",
        "titre": "La badiane, le gingembre, le curcuma et le galanga",
        "type": "epice",
        "niveau": "CAP",
-       "resume": "Les épices d'Asie de l'Est et du Sud-Est. La badiane (anis étoilé), fruit en étoile au goût d'anis, à ne jamais confondre avec la badiane du Japon, toxique. Le gingembre, le curcuma et le galanga, trois rhizomes de la même famille, frais ou secs.",
+       "resume": "Les épices d'Asie de l'Est et du Sud-Est : la badiane, fruit en étoile au goût d'anis (attention à la badiane du Japon, toxique), et trois rhizomes de la famille du gingembre : le gingembre piquant, le curcuma qui colore en jaune, le galanga résineux de la cuisine thaïe.",
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "badian (persan, le fenouil) ; zingiber (latin) ; kurkum (arabe)",
-       "numero": 17
+       "numero": 17,
+       "difficulte": 1,
+       "revu": "2026-12-19"
+      },
+      {
+       "id": "badiane",
+       "titre": "La badiane (anis étoilé)",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Le fruit séché d'un arbre de Chine du Sud et du Vietnam, en étoile à huit branches. Goût d'anis doux et réglissé, dû au trans-anéthol. Pho, porc laqué, cinq-épices, poires pochées, vin chaud. À acheter entière : la badiane du Japon, toxique, a déjà contaminé des lots en France (2001).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 561,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "gingembre",
+       "titre": "Le gingembre",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Le rhizome le plus utilisé au monde en cuisine. Frais : piquant, citronné, juteux, grâce aux gingérols ; sec : plus piquant et chaud, car la chaleur les change en shogaols. Râpé dans les sautés, bouillons et marinades ; en poudre dans le pain d'épices ; confit ou mariné (gari).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 565,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "curcuma",
+       "titre": "Le curcuma",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Le rhizome à chair orange de la famille du gingembre. Goût terreux et légèrement amer ; surtout un colorant, la curcumine (E100). Base jaune des currys, du dal, du riz jaune. Peu à la fois, revenu dans la matière grasse ; il tache. Fraudes graves au chromate de plomb au Bangladesh.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 563,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "galanga",
+       "titre": "Le galanga",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Un rhizome cousin du gingembre, à peau rose et chair dure. Moins piquant, plus boisé, mentholé et floral, avec une note de camphre (1,8-cinéole). Indispensable en Thaïlande et en Indonésie : tom kha gai, tom yam, pâtes de curry, rendang. Ne se remplace pas vraiment par le gingembre.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 564,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "asa-foetida",
+       "titre": "L'asa-fœtida",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "La résine séchée qui coule des racines d'une grande ombellifère d'Iran et d'Afghanistan. Odeur fétide et soufrée à cru, mais une fois frite dans l'huile, un goût d'ail et d'oignon doux. Une pincée dans le dal et les légumes indiens. Vendue « composée », souvent avec de la farine de blé : gluten.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 560,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "ajowan",
+       "titre": "L'ajowan",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "De petits fruits striés de la famille du cumin, au goût puissant de thym : leur huile est riche en thymol (35 à 67 % selon les études). Une pincée dans les pains indiens (parathas), les beignets (pakoras), les légumes secs ; frit dans l'huile (tadka). Très fort : à doser avec soin.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 558,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "amchur",
+       "titre": "L'amchur (poudre de mangue verte)",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Une poudre de mangues vertes séchées au soleil, beige, au parfum de miel et à l'acidité vive. Elle acidifie sans mouiller : légumes sautés, pommes de terre, chaat, samoussas, marinades. Une à deux cuillères à café suffisent. Remplace le citron ou le tamarin dans la cuisine du Nord de l'Inde.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 559,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
       }
      ]
     },
@@ -11106,7 +11240,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 73 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11128,7 +11262,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 140 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 143 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11161,7 +11295,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 130 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 131 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11172,7 +11306,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11183,7 +11317,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 95 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11194,7 +11328,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 40 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 41 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11205,7 +11339,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 138 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 141 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11216,7 +11350,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 61 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11238,7 +11372,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 114 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

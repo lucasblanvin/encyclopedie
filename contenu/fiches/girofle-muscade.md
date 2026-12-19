@@ -1,103 +1,132 @@
 ---
 id: girofle-muscade
 type: epice
-titre: Le clou de girofle, la noix de muscade et le macis
-nom_origine: clavus (latin, le clou) ; muscatus (latin, musqué)
+charte: 2
+titre: "Le girofle, la muscade et le macis"
+nom_botanique: "Syzygium aromaticum (girofle) ; Myristica fragrans (muscade, macis)"
+autres_noms: "Clove, nutmeg, mace (anglais)"
+origine: "Îles Moluques (Indonésie)"
+famille_aromatique: "Épices chaudes"
 niveau: CAP
-resume: "Les deux épices des îles Moluques. Le clou de girofle est un bouton de fleur séché ; la muscade est la graine d'un autre arbre, et le macis la fine enveloppe rouge qui l'entoure. Puissants, à doser avec soin."
-nom_botanique: Syzygium aromaticum (girofle) ; Myristica fragrans (muscade, macis)
-autres_noms: clove, nutmeg, mace (anglais) ; clavo, nuez moscada (espagnol) ; chiodo di garofano, noce moscata (italien)
-origine: Îles Moluques (Indonésie)
-famille_aromatique: Épices chaudes
+difficulte: 1
+badges: ['examen']
+resume: "Les deux épices des îles Moluques, réunies dans la cuisine classique. Le clou de girofle, bouton de fleur séché, pique l'oignon clouté ; la noix de muscade, graine d'un autre arbre, se râpe dans la béchamel ; le macis est son enveloppe. Puissants : à doser avec soin."
 saisons: [toute-annee]
-tags: [épice, girofle, muscade, macis, oignon clouté, béchamel, examen]
+allergenes: []
+tags: [épice, girofle, muscade, macis, oignon clouté, béchamel, Moluques, examen]
 ---
-Le **clou de girofle** et la **noix de muscade** sont les deux « épices fines » des **îles Moluques**, en Indonésie. Pendant des siècles, ces îles ont été les seules au monde à les produire, ce qui en a fait l'enjeu de guerres entre Portugais, Hollandais, Anglais et Français.
+Le **clou de girofle** et la **noix de muscade** viennent tous deux des **îles Moluques**, en Indonésie, mais de deux arbres différents. Ce sont des épices **chaudes et puissantes**, au cœur de la cuisine classique française : l'**oignon clouté** des fonds et de la blanquette, la **muscade râpée** de la béchamel et de la purée. Cette fiche les compare ; chacune a sa fiche détaillée.
 
-## Le clou de girofle
+## Les trois épices
 
-- **Ce que c'est** : le **bouton floral** du giroflier, cueilli avant qu'il s'ouvre et séché au soleil. La « tête » ronde est la fleur en bouton ; la « tige » est le calice. Son nom vient du latin *clavus*, « clou », pour sa forme.
-- **Le goût** : chaud, puissant, presque anesthésiant. Il est dû à l'**eugénol**, molécule qui insensibilise (les dentistes en ont longtemps utilisé l'huile).
-- **La production** : l'**Indonésie** est de très loin le premier producteur et consomme l'essentiel de sa récolte dans des cigarettes parfumées au girofle (les *kretek*). Madagascar, la Tanzanie (Zanzibar et Pemba), les Comores et le Sri Lanka sont les autres grands producteurs.
+| Épice | Plante, partie | Goût | Usage classique | Fiche |
+| --- | --- | --- | --- | --- |
+| Clou de girofle | Giroflier, bouton de fleur séché | Chaud, puissant, presque anesthésiant (eugénol) | Oignon clouté, pain d'épices, vin chaud | [Le clou de girofle](fiche:clou-de-girofle) |
+| Noix de muscade | Muscadier, graine | Chaud, boisé, un peu sucré | Béchamel, purée, gratin, farces | [La noix de muscade et le macis](fiche:muscade-macis) |
+| Macis | Muscadier, arille (enveloppe rouge de la graine) | Plus fin, poivré, notes d'agrume | Terrines, pâtés, sauces blanches | [La noix de muscade et le macis](fiche:muscade-macis) |
 
-### En cuisine
+## Nom botanique et autres noms
 
-- **Oignon clouté** : un oignon piqué de un ou deux clous (et souvent d'une feuille de laurier) pour parfumer fonds, béchamels, pot-au-feu, blanquette, court-bouillons. C'est l'usage classique de la cuisine française.
-- **Dosage** : 1 ou 2 clous suffisent pour un plat de 6 à 8 personnes ; en poudre, une pointe de couteau.
-- **Sucré** : pain d'épices, vin chaud, compotes, poires au vin, oranges confites.
-- **Salé** : jambon glacé piqué de girofle, marinades de gibier, choucroute, chutneys, biryani, garam masala.
+- **Girofle** : *Syzygium aromaticum*, famille des Myrtacées ; du latin *clavus*, « clou », pour sa forme (repère du manuel pour l'étymologie).
+- **Muscade et macis** : *Myristica fragrans*, famille des Myristicacées ; un même fruit donne deux épices.
 
-## La noix de muscade et le macis
+## Description et production
 
-- **Ce que c'est** : le fruit du muscadier ressemble à un abricot. À l'intérieur, une **graine** (la noix de muscade) entourée d'un réseau rouge vif, l'**arille** : c'est le **macis**. On les sépare et on les sèche à part ; le macis devient orangé.
-- **Le goût** : la muscade est chaude, boisée, un peu sucrée ; le **macis** est plus fin, plus poivré, avec des notes d'agrume.
+- **Origine commune** : les îles Moluques ; le girofle a ensuite gagné Madagascar et Zanzibar, la muscade la Grenade, aux Antilles.
+- **Producteurs actuels** : l'Indonésie reste en tête pour les deux (environ 80 % du girofle mondial).
 
-### En cuisine
+## Goût et arômes
 
-- **Râper au moment**, avec une râpe fine : la muscade moulue perd vite son parfum.
-- **Dosage** : quelques passages sur la râpe pour un litre de béchamel ; un quart de noix au maximum pour un plat de 6 personnes.
-- **Usages classiques** : **béchamel**, sauce Mornay, purée de pommes de terre, gratin dauphinois, épinards à la crème, quiche, farces, terrines et pâtés, soufflé au fromage, quatre-épices.
-- **Le macis** : terrines et pâtés, saucisses, potted shrimps anglais, béchamel, pâtisseries (donuts, beignets) ; en lame entière dans les infusions.
+- **Girofle** : le plus puissant ; il écrase tout s'il est trop dosé.
+- **Muscade** : douce et chaude, elle « relève » les produits laitiers et les féculents.
+- **Macis** : plus délicat que la noix.
 
-## Santé et sécurité {.hygiene}
+## Choisir : qualités et fraudes
 
-- **Muscade** : à dose culinaire, elle est sans danger. À forte dose, elle est **toxique** : elle contient de la myristicine et de l'élémicine, qui peuvent causer malaises, troubles du rythme du cœur et hallucinations. Les premiers effets toxiques sont décrits à partir d'environ **10 g** (une noix entière pèse environ 7 g). Ne jamais en mettre « à la cuillère ».
-- **Girofle** : l'huile essentielle est irritante ; on n'en met jamais en cuisine sans formation.
-- **Allergènes** : ni le girofle ni la muscade ne font partie des 14 allergènes à déclarer (la muscade n'est pas une noix au sens des fruits à coque).
+- Acheter **entier** : clous charnus, huileux ; noix lourdes, sans trous d'insectes ; le parfum des poudres s'évapore vite.
+
+## Usages
+
+- **Girofle** : piqué dans un oignon (1 ou 2 clous pour 6 à 8 personnes), en infusion, ou moulu en pointe de couteau.
+- **Muscade** : râpée au moment, quelques passages sur la râpe pour 1 litre de béchamel.
+- **Macis** : en lame entière dans une infusion, ou moulu dans les farces.
+
+## Plats emblématiques
+
+- **Blanquette**, **pot-au-feu**, **fonds blancs**, **béchamel** (oignon clouté).
+- **Purée**, **gratin dauphinois**, **épinards à la crème**, **sauce Mornay** (muscade).
+- **Pain d'épices**, **vin chaud**, **quatre-épices**.
 
 ## Accords aromatiques
 
-- **Girofle** : oignon, jambon, porc, gibier, orange, pomme, vin rouge, cannelle, laurier.
-- **Muscade et macis** : lait, crème, fromage, pomme de terre, épinard, potiron, chou-fleur, œuf, veau, porc.
+Girofle : oignon, porc, jambon, gibier, orange, vin rouge, cannelle, laurier. Muscade et macis : lait, crème, fromage, pomme de terre, épinard, potiron, œuf, veau.
 
-## Mélanges où on les trouve
+## Mélanges
 
-[Quatre-épices](fiche:epices-bases) (poivre, muscade, girofle, cannelle ou gingembre), pain d'épices, garam masala, ras el hanout, cinq-épices (girofle), colombo, mélanges pour vin chaud.
+[Quatre-épices](fiche:melanges-france) (poivre, muscade, girofle, cannelle ou gingembre), pain d'épices, garam masala, ras el hanout, cinq-épices (girofle).
 
-## Conservation
+## Conservation {.hygiene}
 
-Clous et noix entières : un à deux ans dans une boîte hermétique, à l'abri de la lumière. Poudres : quelques mois.
+- Entiers : un à deux ans en boîte hermétique, à l'abri de la lumière ; poudres : quelques mois (repère du manuel).
 
-## Conseils de pro
+## Pourquoi ça marche {.science}
 
-- **Compter** les clous mis dans un plat, pour tous les retrouver.
-- Un bon clou de girofle **flotte tête en haut** ou à la verticale dans l'eau et laisse une trace huileuse quand on le presse à l'ongle ; un clou épuisé flotte à plat.
-- Garder une **râpe à muscade** dans sa mallette.
+- **Deux molécules, deux effets.** L'**eugénol** du girofle insensibilise légèrement la bouche ; la **myristicine** et l'**élémicine** de la muscade sont toxiques à forte dose (effets dès environ 10 g, une noix pèse environ 7 g).
 
-## Erreurs à éviter
+## Histoire {.histoire}
 
-- Mettre trop de girofle : goût médicinal et amer qui écrase tout.
-- Laisser les clous dans un plat servi (désagréable sous la dent).
-- Utiliser de la muscade en poudre bon marché dans une béchamel d'examen : râper une noix entière.
+- **Des siècles de monopole** : les Moluques ont longtemps été les seules à produire ces épices, enjeu de rivalités entre Portugais, Hollandais et Anglais (repère du manuel).
+- **Diffusion** : le giroflier gagne Madagascar au XIXe siècle ; la muscade est plantée à la Grenade en 1843 avec des graines venues de Banda.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Goût médicinal, amer | Trop de girofle | 1 ou 2 clous suffisent | Diluer, ajouter du liquide |
+| Clou sous la dent | Clous laissés dans le plat | Compter les clous ; oignon clouté | Retirer avant de servir |
+| Béchamel sans parfum | Muscade en poudre éventée | Râper une noix entière | Râper un peu au dernier moment |
+
+## À savoir pour l'examen {.examen}
+
+- **Oignon clouté** : pour les fonds blancs, la béchamel, la blanquette, le pot-au-feu.
+- **Muscade râpée** : béchamel, purée, sauce Mornay, épinards, gratin dauphinois.
+- Savoir **doser** : une pointe de couteau, quelques passages sur la râpe.
+
+## Questions possibles du jury {.jury}
+
+- **Qu'est-ce qu'un oignon clouté ?** Un oignon piqué de clous de girofle, souvent avec une feuille de laurier, pour parfumer un fond ou une sauce.
+- **Différence entre noix de muscade et macis ?** Même fruit : la noix est la graine, le macis l'enveloppe rouge qui l'entoure.
+- **Pourquoi râper la muscade au moment ?** Le parfum de la poudre s'évapore vite.
 
 ## Vocabulaire
 
 - **Oignon clouté** : oignon piqué de clous de girofle (et parfois d'une feuille de laurier).
-- **Macis** : arille rouge, puis orangé, qui entoure la noix de muscade.
+- **Macis** : arille de la muscade.
 - **Arille** : enveloppe charnue qui entoure certaines graines.
 - **Eugénol** : molécule aromatique du girofle.
 
-## Histoire {.histoire}
+## Recettes du manuel
 
-Le girofle et la muscade étaient transportés des Moluques jusqu'en Chine, en Inde et en Méditerranée bien avant notre ère. Au XVIIe siècle, la Compagnie hollandaise des Indes orientales tenta d'en garder le monopole en détruisant les arbres plantés hors des îles qu'elle contrôlait. Au XVIIIe siècle, l'intendant français Pierre Poivre réussit à en faire passer des plants à l'île de France (l'actuelle île Maurice), d'où ils gagnèrent Madagascar, Zanzibar et les Antilles.
+- Les recettes qui l'emploient seront rattachées au fil de la reprise du livre des recettes.
 
-## À savoir pour l'examen {.examen}
+## Voir aussi {.voir}
 
-- **Oignon clouté** pour les fonds blancs, la béchamel, la blanquette, le pot-au-feu.
-- **Muscade râpée** dans la béchamel, la purée, la sauce Mornay, les épinards.
+- [Le clou de girofle](fiche:clou-de-girofle) · [La noix de muscade et le macis](fiche:muscade-macis) · [La cannelle](fiche:cannelle) · [Les épices de base](fiche:epices-bases)
 
 ## À retenir {.retenir}
 
-| Épice | Partie | Usage classique |
-| --- | --- | --- |
-| Clou de girofle | Bouton floral séché | Oignon clouté, pain d'épices, vin chaud |
-| Noix de muscade | Graine | Béchamel, purée, gratin, farces |
-| Macis | Arille (enveloppe) de la muscade | Terrines, pâtés, béchamel |
-| Sécurité | Muscade toxique à forte dose | Effets dès 10 g environ |
+| Point | À retenir |
+| --- | --- |
+| Girofle | Bouton floral ; oignon clouté |
+| Muscade | Graine ; râpée dans la béchamel |
+| Macis | Arille de la muscade, plus fin |
+| Dosage | Toujours très peu |
+| Sécurité | Muscade toxique à forte dose (≈ 10 g) |
 
 ## Sources {.sources}
 
 - E. Penot et P. Danthu, article sur les filières girofle à Madagascar, aux Comores et à Zanzibar : Indonésie, environ 80 % de la production mondiale ; huile riche en eugénol.
 - Cirad, « Le giroflier de Madagascar : une introduction réussie, un avenir à construire » : origine des Moluques, introduction à Madagascar au XIXe siècle, exportations vers l'Indonésie pour les cigarettes kretek.
 - B. Gavroy, « Intoxication à la noix de muscade, une épice méconnue », *Annales françaises de médecine d'urgence* (2022) : myristicine et élémicine, une noix pèse environ 7 g, premiers effets toxiques après environ 10 g.
+- G. B. Marcelle, *Production, handling and processing of nutmeg and mace and their culinary uses*, FAO, bureau régional Amérique latine et Caraïbes : muscadier originaire des Moluques ; noix = graine, macis = arille ; graines rapportées de Banda à la Grenade en 1843 ; Grenade premier producteur des Antilles, derrière l'Indonésie ; « île aux épices ».
 - Larousse gastronomique : oignon clouté, usages classiques de la muscade et du macis.

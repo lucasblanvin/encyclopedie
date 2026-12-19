@@ -75,7 +75,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Étoile verte** : Distinction du guide Michelin pour les restaurants engagés dans une gastronomie durable. → [Massimo Bottura](fiche:massimo-bottura)
 - **Étouffée** : Cuisson à l'étouffée : à couvert, à feu doux, presque sans liquide, l'aliment cuisant dans sa propre vapeur. → [Les modes de cuisson](fiche:modes-de-cuisson)
 - **Étuver** : Cuire à couvert dans sa propre eau. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
-- **Eugénol** : Molécule aromatique du girofle. → [Le clou de girofle, la noix de muscade et le macis](fiche:girofle-muscade)
+- **Eugénol** : Molécule aromatique du girofle. → [Le clou de girofle](fiche:clou-de-girofle), [Le girofle, la muscade et le macis](fiche:girofle-muscade)
 - **Éveiner** (en : *to devein*) : Retirer les veines du foie. → [Le foie gras](fiche:foie-gras-produit)
 - **Évider** (en : *to core*) : Retirer le cœur ou l'intérieur d'un fruit ou d'un légume (pomme, tomate) pour le garnir ou le cuire. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes), [Tarte Tatin](fiche:tarte-tatin)
 - **Exsudat** (en : *drip loss, purge*) : Liquide rendu par un produit qui décongèle. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)

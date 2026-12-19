@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 114 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -15,7 +15,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## T
 
 - **Tablard** : Planche d'épicéa de la cave d'affinage. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere)
-- **Tadka** : Épices frites dans le gras chaud (Inde). → [Les épices de base du cuisinier](fiche:epices-bases), [Les feuilles de curry](fiche:feuilles-curry), [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines), [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
+- **Tadka** : Épices frites dans le gras, versées sur un plat. → [L'asa-fœtida](fiche:asa-foetida), [Les épices de base du cuisinier](fiche:epices-bases), [Les feuilles de curry](fiche:feuilles-curry), [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines)
 - **Tadka (tarka)** : Épices frites dans le ghee versées sur un plat. → [L'Inde](fiche:inde)
 - **Tahini (tahiné)** : Purée de sésame. → [Le Liban](fiche:liban)
 - **Tailler** : Couper des légumes ou des fruits en formes et dimensions régulières (brunoise, julienne…). → [Les taillages des légumes](fiche:taillages-legumes)
@@ -42,6 +42,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Thali** : Plateau-repas de petits bols. → [L'Inde](fiche:inde)
 - **Thermisé** : Chauffé doucement, moins que pasteurisé. → [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
 - **Thuyone** : Molécule de la sauge, toxique à forte dose. → [La sauge](fiche:sauge)
+- **Thymol** : Molécule du thym et de l'ajowan. → [L'ajowan](fiche:ajowan)
 - **Thymoquinone** : Molécule principale des graines. → [La nigelle](fiche:nigelle)
 - **Timbale** (en : *timbale, deep serving dish*) : Récipient creux et rond de service. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - **Tisane** : Boisson de plantes, préparée par infusion, décoction ou macération. → [Les infusions et tisanes](fiche:infusions-tisanes)
@@ -49,6 +50,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tod man pla** : Galettes de poisson thaïes. → [Les feuilles de combava](fiche:feuilles-combava)
 - **Tofu** : Lait de soja caillé et pressé. → [La cuisine végétale](fiche:cuisine-vegetale)
 - **Tom** : Bouillir, soupe. → [La Thaïlande](fiche:thailande)
+- **Tom kha** : Soupe au galanga. → [Le galanga](fiche:galanga)
 - **Tom yum** : Soupe aigre et piquante thaïe. → [La citronnelle](fiche:citronnelle)
 - **Tomber** : Faire cuire à couvert, sans coloration, des légumes riches en eau jusqu'à ce qu'ils perdent leur volume (faire tomber des épinards) ; tomber à glace : réduire jusqu'à consistance sirupeuse. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
 - **Tomber à glace** : Réduire jusqu'à ce que le liquide devienne sirupeux et attache. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
@@ -134,6 +136,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Zeste** (en : *zest*) : Partie colorée de l'écorce, parfumée. → [Les agrumes](fiche:agrumes-produit)
 - **Zester** : Prélever le zeste d'un agrume.
 - **Zesteur** (en : *zester*) : Ustensile qui prélève le zeste en filaments. → [Les agrumes](fiche:agrumes-produit)
+- **Zingibéracées** : La famille du gingembre. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma)
 - **Ziste** : La peau blanche sous le zeste des agrumes. → [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
 
 ## Sources {.sources}

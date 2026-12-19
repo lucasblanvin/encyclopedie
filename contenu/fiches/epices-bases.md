@@ -26,6 +26,7 @@ Les **épices** sont des parties **séchées** de plantes au goût puissant : gr
 | [Piment d'Espelette](fiche:piment-espelette) | Piment séché (AOP) | Piperade, poissons |
 | [Cumin, coriandre, carvi, fenouil, anis](fiche:graines-ombelliferes) | Graines (fruits) | Couscous, marinades, pains |
 | [Gingembre, curcuma, badiane](fiche:badiane-gingembre-curcuma) | Rhizomes, fruit | Asie, pain d'épices, sirops |
+| [Asa-fœtida](fiche:asa-foetida), [ajowan](fiche:ajowan), [amchur](fiche:amchur) | Résine, petit fruit, mangue verte séchée | Inde : dal, pains, chaat |
 | [Cardamome](fiche:cardamome) | Capsules et graines | Inde, pâtisserie scandinave |
 | [Genièvre et moutarde](fiche:genievre-moutarde-graines) | Baies, graines | Choucroute, gibier, pickles |
 | [Safran](fiche:safran) | Stigmates de crocus | Bouillabaisse, paella, risotto |

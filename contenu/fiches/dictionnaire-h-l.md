@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -17,12 +17,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Habiller** : Préparer un poisson ou une volaille avant cuisson. → [Habiller un poisson](fiche:habiller-poissons)
 - **HACCP** : Méthode d'analyse des dangers et de maîtrise des points critiques, base du plan de maîtrise sanitaire. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
 - **Haddock** (en : *smoked haddock*) : Églefin fumé. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
+- **Haldi** : Curcuma en hindi. → [Le curcuma](fiche:curcuma)
 - **Hâloir** (en : *drying room*) : Pièce d'affinage des pâtes molles. → [Le camembert de Normandie (AOP)](fiche:camembert-de-normandie)
 - **HAP** : Hydrocarbures aromatiques polycycliques. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Hareng saur** (en : *kipper-style smoked herring, red herring*) : Hareng salé et fumé. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Hawker** : Vendeur de cuisine de rue (Singapour, Malaisie). → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Hellim** : Nom turc de l'halloumi. → [L'halloumi (AOP de Chypre)](fiche:halloumi)
 - **Hérisson de mangue** (en : *mango hedgehog*) : Joue de mangue quadrillée et retournée. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
+- **Hing** : Asa-fœtida. → [L'asa-fœtida](fiche:asa-foetida)
 - **Histamine** (en : *histamine*) : Substance toxique des poissons mal conservés. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Historier** : Découper un agrume en dents de loup.
 - **Hollandaise** : Sauce émulsionnée chaude : jaunes d'œufs montés en sabayon puis beurre (clarifié ou non). → [La sauce hollandaise](fiche:sauce-hollandaise)
@@ -56,10 +58,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Kaya** : Confiture d'œufs, de coco et de pandan. → [Le pandan](fiche:pandan)
 - **kcal** : Kilocalorie, unité d'énergie. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
 - **Kebbé** : Pâte de boulgour et de viande. → [Le Liban](fiche:liban)
+- **Kha** : Galanga en thaï. → [Le galanga](fiche:galanga)
 - **Khao / khao niao** : Riz / riz gluant. → [La Thaïlande](fiche:thailande)
 - **Khobz** : Pain. → [Le Maroc](fiche:maroc)
 - **Komijnekaas** : Fromage au cumin (Leyde) (repère du manuel). → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
 - **Korarima** : Cardamome d'Éthiopie (*Aframomum corrorima*). → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
+- **Kretek** : Cigarette indonésienne au girofle. → [Le clou de girofle](fiche:clou-de-girofle)
 - **Krok** : Mortier. → [La Thaïlande](fiche:thailande)
 - **Krueang kaeng** : Pâte de curry thaïe. → [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
 ## L

@@ -1,6 +1,15 @@
 {
- "version": "a09a9db107",
+ "version": "9d87f402b9",
  "nouveautes": [
+  {
+   "date": "2026-12-19",
+   "titre": "Les épices (3) : l'Asie du Sud et de l'Est est complète",
+   "details": [
+    "Le girofle et la muscade, la badiane et les rhizomes : deux fiches qui comparent, refaites",
+    "Une fiche pour le clou de girofle, la noix de muscade et le macis, la badiane, le gingembre, le curcuma et le galanga",
+    "Trois épices indiennes : l'asa-fœtida (attention au gluten de la poudre), l'ajowan, l'amchur"
+   ]
+  },
   {
    "date": "2026-12-19",
    "titre": "Les épices (2) : les poivres, la cannelle, la cardamome",
@@ -1316,5 +1325,5 @@
    ]
   }
  ],
- "fiches": 557
+ "fiches": 566
 }

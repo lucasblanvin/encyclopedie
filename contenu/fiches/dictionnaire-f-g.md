@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 130 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 131 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -95,7 +95,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ganache** : Émulsion de chocolat et de crème (parfois de beurre). → [Chocolat, ganache et tempérage](fiche:ganache-chocolat)
 - **Garam masala** : « Mélange chaud » d'épices torréfiées, ajouté en fin de cuisson. → [L'Inde](fiche:inde)
 - **Garde-manger** : Poste de la brigade chargé des préparations froides ; aussi : le local froid où l'on stocke. → [La brigade de cuisine](fiche:brigade)
-- **Gari** : Gingembre mariné au vinaigre, servi avec les sushis. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma)
+- **Gari** : Gingembre mariné au vinaigre de riz. → [Le gingembre](fiche:gingembre)
 - **Garniture aromatique** (en : *aromatic garnish, mirepoix*) : Légumes (oignon, carotte, céleri, poireau) qui parfument un fond ou une cuisson. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Garrigue** : Végétation basse des collines calcaires méditerranéennes. → [Le pélardon (AOP)](fiche:pelardon)
 - **Garum** : Sauce fermentée (à l'origine romaine, à base de poisson) ; Noma en fait avec toutes sortes de produits. → [René Redzepi](fiche:rene-redzepi)
@@ -111,6 +111,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ghormeh sabzi** : Ragoût persan aux herbes. → [Le citron noir](fiche:citron-noir)
 - **Gigue**, **cuissot** (en : *haunch*) : Cuisse du grand gibier. → [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit)
 - **Gin khao** : Manger (littéralement « manger du riz »). → [La Thaïlande](fiche:thailande)
+- **Gingérol**, **shogaol** : Molécules piquantes du gingembre. → [Le gingembre](fiche:gingembre)
 - **Girolle** (en : *chanterelle, girolle*) : Champignon jaune à plis. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit), [La tête de moine (AOP)](fiche:tete-de-moine)
 - **Givre** : Cristaux de vanilline à la surface d'une gousse. → [La vanille](fiche:vanille)
 - **Glace de viande** : Fond brun réduit jusqu'à une consistance sirupeuse, qui se fige en refroidissant. → [Glaces et demi-glace](fiche:glace-demi-glace)

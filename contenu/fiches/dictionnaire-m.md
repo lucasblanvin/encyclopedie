@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 95 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -19,7 +19,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Macération** : Plante trempée à froid. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **Macérer** : Laisser tremper un aliment (souvent des fruits) dans un liquide aromatique (alcool, sirop) pour le parfumer. → [Cuisiner avec les alcools](fiche:cuisiner-avec-les-alcools)
 - **Machboos**, **kabsa** : Riz épicés du Golfe. → [Le citron noir](fiche:citron-noir)
-- **Macis** : Arille rouge, puis orangé, qui entoure la noix de muscade. → [Le clou de girofle, la noix de muscade et le macis](fiche:girofle-muscade)
+- **Macis** : Arille de la muscade. → [Le girofle, la muscade et le macis](fiche:girofle-muscade), [La noix de muscade et le macis](fiche:muscade-macis)
 - **Mâconnais** : Région viticole du sud de la Bourgogne. → [Le mâconnais (AOP)](fiche:maconnais)
 - **Magret** (en : *duck breast*) : Filet de canard gras. → [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles)
 - **Mala** : Engourdissant (*ma*) et piquant (*la*). → [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
@@ -107,6 +107,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mycologue** (en : *mycologist*) : Spécialiste des champignons. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Mycorhize** (en : *mycorrhiza*) : Association entre les racines d'un arbre et un champignon. → [Les truffes](fiche:truffes-produit)
 - **Myoglobine** (en : *myoglobin*) : Protéine des muscles qui contient du fer et donne sa couleur rouge à la viande. → [Le veau](fiche:veau)
+- **Myristicine** : Molécule de la muscade, toxique à forte dose. → [La noix de muscade et le macis](fiche:muscade-macis)
 - **Myrosinase** : L'enzyme qui fait piquer la moutarde quand on la mouille. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines)
 
 ## Sources {.sources}

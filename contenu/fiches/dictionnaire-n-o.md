@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 40 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 41 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -40,8 +40,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Nœud de boucher** : Nœud coulant qui se bloque. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
 ## O
 
-- **Oignon clouté** : Oignon piqué de clous de girofle (et parfois d'une feuille de laurier). → [Le clou de girofle, la noix de muscade et le macis](fiche:girofle-muscade)
+- **Oignon clouté** : Oignon piqué de clous de girofle. → [Le clou de girofle](fiche:clou-de-girofle), [Le girofle, la muscade et le macis](fiche:girofle-muscade)
 - **Oléagineux** (en : *oilseed, nut*) : Riche en huile. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
+- **Oléo-gomme-résine** : Mélange d'huile, de gomme et de résine. → [L'asa-fœtida](fiche:asa-foetida)
 - **Omakase** : « je vous fais confiance » : le chef choisit le menu. → [Jiro Ono](fiche:jiro-ono)
 - **Ombelle** : Fleurs disposées en parasol, typiques des Apiacées. → [L'aneth](fiche:aneth), [La livèche](fiche:liveche)
 - **Ombellifères** : Ancien nom des Apiacées. → [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
