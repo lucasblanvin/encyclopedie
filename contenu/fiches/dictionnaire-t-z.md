@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 121 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -104,7 +104,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Œuf de cent ans** (en : *century egg*) : Œuf de cane conservé plusieurs semaines dans un milieu alcalin, blanc devenu gelée sombre. → [Les œufs des autres espèces : caille, cane, oie, dinde, autruche](fiche:oeufs-autres-especes)
 - **Œuf salé** (en : *salted duck egg*) : Œuf de cane conservé dans la saumure. → [Les œufs des autres espèces : caille, cane, oie, dinde, autruche](fiche:oeufs-autres-especes)
-- **Umami** (en : *umami*) : La cinquième saveur, apportée notamment par le glutamate du kombu. → [Les algues](fiche:les-algues)
+- **Umami** (en : *umami*) : Goût savoureux du glutamate. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie), [Les algues](fiche:les-algues)
 - **Umeboshi** : Prune japonaise salée. → [Le shiso](fiche:shiso)
 - **Unilatéral** (en : *cooked on one side*) : Cuit seulement côté peau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Usage unique** : Utilisé une seule fois puis jeté. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
@@ -118,6 +118,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Velouté** : Sauce mère blanche à base de fond ; aussi un potage lié (velouté de légumes). → [Velouté et sauces blanches dérivées](fiche:sauce-veloutee)
 - **Venaison** : Chair du grand gibier. → [Les marinades et les saumures](fiche:marinades)
 - **Vercors** : Massif des Préalpes entre Isère et Drôme. → [Le bleu du Vercors-Sassenage (AOP)](fiche:bleu-du-vercors-sassenage)
+- **Verjus** : Jus acide de raisin vert. → [Les moutardes : Dijon, Bourgogne, à l'ancienne, Meaux, violette](fiche:les-moutardes)
 - **Vermiculé** : Marqué de fines rides sinueuses. → [Le mothais sur feuille (AOP)](fiche:mothais-sur-feuille)
 - **Verrine** : Préparation servie en couches dans un verre. → [Philippe Conticini](fiche:philippe-conticini)
 - **Vestiaire** : Local où l'on se change, séparé de la cuisine. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)

@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 48 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 50 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -34,11 +34,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Noix de farce** : Petite boule pochée pour goûter. → [Le quatre-épices](fiche:quatre-epices)
 - **Noix pâtissière** (en : *knuckle, thick flank*) : Muscle du cuisseau, à rôtir ou à détailler en escalopes. → [Le veau](fiche:veau)
 - **Non-conformité** : Écart à une règle ou à une limite. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
+- **Nonpareille** : Le plus petit calibre de câpres. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles)
 - **Norme de commercialisation** (en : *marketing standard*) : Règle européenne de qualité, de calibre et d'étiquetage des fruits et légumes. → [Les familles de légumes](fiche:legumes-familles)
 - **Nouet** : Sachet de mousseline où l'on enferme des épices. → [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
 - **Nourrir** : Arroser au beurre moussant en fin de cuisson. → [Sauter, sauter déglacer](fiche:sauter)
 - **Nouvelle cuisine nordique** : Mouvement scandinave né au début des années 2000, fondé sur les produits locaux et les saisons. → [René Redzepi](fiche:rene-redzepi)
 - **Noyau libre**, **adhérent** (en : *freestone, clingstone*) : Chair qui se détache ou non du noyau. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
+- **Nuoc-mâm** : Sauce de poisson vietnamienne. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie)
 - **Nutriment** : Substance de l'aliment utilisée par le corps. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
 - **Nœud de boucher** : Nœud coulant qui se bloque. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
 ## O

@@ -1,6 +1,14 @@
 {
- "version": "f7cc6e1046",
+ "version": "616f623387",
  "nouveautes": [
+  {
+   "date": "2026-12-20",
+   "titre": "L'épicerie (5) : moutardes et condiments",
+   "details": [
+    "Les moutardes : Dijon (une recette) et Bourgogne (une IGP), à l'ancienne, Meaux, violette ; pourquoi ça pique",
+    "Les sauces et condiments d'Asie (sauces soja, sauce de poisson, miso…), les condiments du monde (Worcestershire, harissa…), câpres, cornichons et pickles"
+   ]
+  },
   {
    "date": "2026-12-20",
    "titre": "Téléphone déplié : les fiches s'ouvrent en plein écran",
@@ -1416,5 +1424,5 @@
    ]
   }
  ],
- "fiches": 617
+ "fiches": 621
 }

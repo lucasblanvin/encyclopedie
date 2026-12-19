@@ -5491,7 +5491,75 @@
     {
      "id": "moutardes-condiments",
      "titre": "Moutardes et condiments",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "les-moutardes",
+       "titre": "Les moutardes : Dijon, Bourgogne, à l'ancienne, Meaux, violette",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "La moutarde de table : graines broyées et liquide acide (verjus, vin, vinaigre). La moutarde de Dijon est une recette définie par décret, pas une origine ; la moutarde de Bourgogne est une IGP (graines et vin blanc bourguignons). À l'ancienne, de Meaux, violette de Brive, aromatisées. Usages, cuisson, allergène majeur.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 621,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "condiments-asie",
+       "titre": "Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées",
+       "type": "produit",
+       "niveau": "BP",
+       "resume": "Les assaisonnements fermentés d'Asie : sauces soja japonaises (koikuchi, usukuchi, tamari, saishikomi, shiro) et chinoises (claire, foncée), sauce de poisson (nuoc-mâm, nam pla, AOP Phú Quốc), sauce d'huître, miso, pâtes de soja et de piment (doubanjiang, gochujang), pâte de crevette, hoisin, mirin. Usages, choix, allergènes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 619,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "condiments-du-monde",
+       "titre": "Les condiments du monde : ketchup, Worcestershire, sauces piquantes, harissa, chutneys",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Les condiments du monde courants en cuisine : ketchup, sauce Worcestershire (Lea & Perrins, Worcester, 1837), sauces piquantes (Tabasco, sriracha, sauces des Antilles), harissa, chermoula, chutneys indiens, sauce HP, raifort, wasabi. Ce qu'ils contiennent, leurs usages et leurs allergènes cachés.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 620,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "capres-cornichons-pickles",
+       "titre": "Câpres, cornichons et pickles",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Les condiments au vinaigre et à la saumure : câpres (boutons floraux du câprier, du nonpareille au capucine), câprons, cornichons (extra-fins, en grande partie cultivés en Inde), pickles au vinaigre et lactofermentés (malossol). Usages dans les sauces classiques (tartare, gribiche, ravigote, charcutière), faire ses pickles, sécurité.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 618,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-19"
+      }
+     ]
     },
     {
      "id": "cacao-chocolat",
@@ -12072,7 +12140,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 84 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 85 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12094,7 +12162,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 166 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 168 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12116,7 +12184,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12138,7 +12206,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 107 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12160,7 +12228,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 48 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 50 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12171,7 +12239,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 152 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 153 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12182,7 +12250,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 68 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12193,7 +12261,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12204,7 +12272,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 121 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

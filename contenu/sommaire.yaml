@@ -408,7 +408,7 @@ livres:
       fiches: [les-vinaigres, vinaigre-balsamique, vinaigre-xeres, vinaigres-vin-cidre, vinaigres-asie]
     - id: moutardes-condiments
       titre: Moutardes et condiments
-      fiches: []
+      fiches: [les-moutardes, condiments-asie, condiments-du-monde, capres-cornichons-pickles]
     - id: cacao-chocolat
       titre: Cacao et chocolat
       fiches: []

@@ -21,7 +21,7 @@ L'**épicerie** réunit les produits secs ou stables qui servent à **assaisonne
 | Sucres et produits sucrants | Sucres de betterave et de canne, sucres de pâtisserie, miel, sirops | [Les sucres](fiche:sucres) |
 | Huiles | Olive, graines, noix, huiles du monde ; point de fumée | [Les huiles](fiche:les-huiles) |
 | Vinaigres | Vin, xérès, cidre, balsamique, alcool, riz | [Les vinaigres](fiche:les-vinaigres) |
-| Moutardes et condiments | Moutardes, sauces d'Asie, condiments du monde, câpres et cornichons | [Les graines de moutarde](fiche:graines-moutarde) |
+| Moutardes et condiments | Moutardes, sauces d'Asie, condiments du monde, câpres et cornichons | [Les moutardes](fiche:les-moutardes) · [Condiments d'Asie](fiche:condiments-asie) · [Condiments du monde](fiche:condiments-du-monde) · [Câpres et cornichons](fiche:capres-cornichons-pickles) |
 | Cacao et chocolat | Fèves, poudre, chocolats | [La ganache](fiche:ganache-chocolat) |
 | Conserves et produits d'épicerie | Gammes de produits, conserves, gélifiants, levures | [Les gammes de produits](fiche:produits-semi-elabores) |
 

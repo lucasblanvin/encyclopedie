@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -71,11 +71,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Shichimi** : Sept saveurs. → [Le shichimi tōgarashi](fiche:shichimi)
 - **Shokunin** : Artisan qui consacre sa vie à son métier. → [Jiro Ono](fiche:jiro-ono)
 - **Shortening** : Graisse végétale solide sans eau. → [Les margarines et graisses végétales](fiche:margarines)
+- **Shōyu** : Sauce soja en japonais. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie)
 - **SHU** : *Scoville Heat Units*. → [Les piments](fiche:les-piments), [Le piment de Cayenne](fiche:piment-cayenne)
 - **Sicot** : Reste de plume dans la peau. → [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille)
 - **Siero** : Lactosérum, petit-lait. → [La ricotta (et la ricotta romana AOP)](fiche:ricotta)
 - **Simmental française** : Race mixte lait et viande. → [Le laguiole (AOP)](fiche:laguiole)
 - **Singer** (en : *to dust with flour*) : Saupoudrer de farine. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon), [Les ragoûts (bruns et blancs)](fiche:ragouts), [Les roux (blanc, blond, brun)](fiche:roux), [Sauce tomate](fiche:sauce-tomate)
+- **Sinigrine** : Molécule de la graine à l'origine du piquant. → [Les moutardes : Dijon, Bourgogne, à l'ancienne, Meaux, violette](fiche:les-moutardes)
 - **Siphon** : Appareil qui foisonne une crème avec du gaz. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
 - **Sirop de Liège** : Sirop de pommes et de poires. → [Le fromage de Herve (AOP)](fiche:herve)
 - **Smen** : Beurre salé fermenté et vieilli. → [Le Maroc](fiche:maroc)

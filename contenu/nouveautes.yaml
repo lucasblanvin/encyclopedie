@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-20
+  titre: "L'épicerie (5) : moutardes et condiments"
+  details:
+    - "Les moutardes : Dijon (une recette) et Bourgogne (une IGP), à l'ancienne, Meaux, violette ; pourquoi ça pique"
+    - "Les sauces et condiments d'Asie (sauces soja, sauce de poisson, miso…), les condiments du monde (Worcestershire, harissa…), câpres, cornichons et pickles"
+- date: 2026-12-20
   titre: "Téléphone déplié : les fiches s'ouvrent en plein écran"
   details:
     - "Le partage de l'écran en deux (« À côté ») est supprimé : une fiche touchée dans une partie ou un lien vers une autre fiche s'ouvre désormais en grand"

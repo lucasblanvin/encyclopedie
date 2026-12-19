@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 152 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 153 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -94,6 +94,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Picada** : Pilé d'amandes, ail, pain, persil, pour lier une sauce. → [L'Espagne](fiche:espagne)
 - **Picante / no pica** : Piquant / ne pique pas. → [Le Mexique](fiche:mexique)
 - **Piccata** (en : *piccata*) : Petite escalope fine, vite sautée. → [Le veau](fiche:veau)
+- **Pickles** : Légumes conservés au vinaigre ou en saumure. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles)
 - **Pico de gallo** : Salsa crue mexicaine. → [La coriandre (feuilles)](fiche:coriandre)
 - **Pièce montée** : Grande construction décorative en pâtisserie et en sucre (aujourd'hui, surtout la pyramide de choux des mariages). → [Antonin Carême](fiche:antonin-careme)
 - **Pilaf** (en : *pilaf, pilau*) : Riz nacré puis cuit à couvert dans un bouillon mesuré. → [Le riz](fiche:riz-produit)

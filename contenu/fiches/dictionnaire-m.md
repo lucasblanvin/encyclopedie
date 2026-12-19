@@ -25,7 +25,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mala** : Engourdissant et piquant (Sichuan). → [Les piments d'Asie et du Cachemire](fiche:piments-asie-cachemire), [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
 - **Maladie du froid** (en : *chilling injury*) : Dégâts du froid sur les fruits tropicaux. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Malaguette** : Ancien nom portugais. → [La maniguette (graine de paradis)](fiche:maniguette)
-- **Malossol** (en : *malossol, lightly salted*) : Cornichons peu salés (Russie). → [Les graines d'aneth](fiche:graines-aneth), [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
+- **Malossol** (en : *malossol, lightly salted*) : Cornichon lactofermenté peu salé (russe). → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles), [Les graines d'aneth](fiche:graines-aneth), [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Manakish** : Galette au za'atar. → [Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (ras el hanout, za'atar, baharat, dukkah, berbéré…)](fiche:melanges-orient-maghreb), [Le sumac](fiche:sumac), [Le za'atar](fiche:zaatar)
 - **Manchonner** (en : *to french the bones*) : Dégager l'os du bout d'une côte ou d'une aile. → [L'agneau et le mouton](fiche:agneau-produit), [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille), [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Mandoline à truffe** (en : *truffle slicer*) : Petit outil pour tailler la truffe en lamelles. → [Les truffes](fiche:truffes-produit)

@@ -49,7 +49,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Désarêter** : Retirer les arêtes. → [Habiller un poisson](fiche:habiller-poissons)
 - **Désosser** : Retirer les os d'une pièce de viande ou de volaille sans abîmer la chair. → [Désosser (épaule, gigot, cuisse de volaille)](fiche:desosser)
 - **Désosseur** : Couteau court et rigide. → [Désosser (épaule, gigot, cuisse de volaille)](fiche:desosser)
-- **Dessaler** (en : *to desalt*) : Retirer l'excès de sel par des bains d'eau froide. → [Les algues](fiche:les-algues), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
+- **Dessaler** (en : *to desalt*) : Faire tremper pour retirer le sel. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles), [Les algues](fiche:les-algues), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Dessécher** : Évaporer l'eau sur le feu (panade, purée). → [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons)
 - **Détailler** : Couper en morceaux ou en portions. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Détalonné** : Aux bords légèrement arrondis. → [Le saint-nectaire (AOP)](fiche:saint-nectaire)
