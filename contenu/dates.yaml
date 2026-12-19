@@ -119,6 +119,7 @@ condiments-asie: {publie: 2026-12-19}
 condiments-du-monde: {publie: 2026-12-19}
 confit-canard-martini: {publie: avant-reprise}
 congelation-decongelation: {publie: avant-reprise}
+conserves-appertisation: {publie: 2026-12-19}
 coriandre: {publie: 2026-12-19}
 coriandre-longue: {publie: 2026-12-19}
 costoletta-milanese: {publie: avant-reprise}
@@ -177,6 +178,7 @@ eclairs: {publie: avant-reprise}
 edam: {publie: 2026-12-18, revu: 2026-12-19}
 emmentaler: {publie: 2026-12-18, revu: 2026-12-19}
 emmentals: {publie: 2026-12-18, revu: 2026-12-19}
+epaississants-gelifiants: {publie: 2026-12-19}
 epices-afrique: {publie: avant-reprise, revu: 2026-12-19}
 epices-bases: {publie: avant-reprise, revu: 2026-12-19}
 epoisses: {publie: avant-reprise, revu: 2026-12-18}
@@ -317,6 +319,7 @@ les-vinaigres: {publie: 2026-12-19}
 les-volailles: {publie: avant-reprise, revu: 2026-12-17}
 les-whiskys: {publie: avant-reprise}
 lever-filets: {publie: avant-reprise}
+levures-poudres-levantes: {publie: 2026-12-19}
 liaisons-amidon: {publie: avant-reprise}
 liaisons-froide-chaude: {publie: avant-reprise}
 liaisons-proteines: {publie: avant-reprise}
@@ -465,7 +468,7 @@ preparer-crustaces: {publie: avant-reprise}
 preparer-epreuve-pratique: {publie: avant-reprise}
 preparer-legumes-fruits: {publie: avant-reprise}
 procedes-conservation: {publie: avant-reprise}
-produits-semi-elabores: {publie: avant-reprise}
+produits-semi-elabores: {publie: avant-reprise, revu: 2026-12-19}
 pulpo-a-feira: {publie: avant-reprise}
 puree-robuchon: {publie: avant-reprise}
 quatorze-allergenes: {publie: avant-reprise}

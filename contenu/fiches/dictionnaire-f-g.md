@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 147 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 148 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -29,6 +29,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Faux poivre** : Épice appelée poivre sans être un *Piper*. → [Les baies roses](fiche:baies-roses)
 - **Favisme** (en : *favism*) : Maladie génétique liée à un déficit en G6PD, aggravée par la consommation de fèves. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Fendant** : Vin blanc du Valais (chasselas). → [La raclette du Valais (AOP)](fiche:raclette-du-valais)
+- **Fermentation** : Transformation des sucres par la levure. → [Les levures et poudres levantes](fiche:levures-poudres-levantes)
 - **Fermentation acétique** : Transformation de l'alcool en acide acétique. → [Les vinaigres](fiche:les-vinaigres)
 - **Fermentation en milieu solide** : Sans liquide libre. → [Les vinaigres d'Asie : riz, Zhenjiang, Shanxi, Sichuan](fiche:vinaigres-asie)
 - **Fermentation lactique** (en : *lactic fermentation*) : Transformation des sucres en acide lactique par des bactéries. → [Les choux](fiche:choux)

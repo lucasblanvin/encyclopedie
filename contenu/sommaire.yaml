@@ -414,7 +414,7 @@ livres:
       fiches: [le-cacao, le-chocolat, pralines-gianduja]
     - id: conserves-epicerie
       titre: Conserves et produits d'épicerie
-      fiches: [produits-semi-elabores]
+      fiches: [produits-semi-elabores, conserves-appertisation, epaississants-gelifiants, levures-poudres-levantes]
   numero: 2
 - id: les-techniques
   titre: Les techniques

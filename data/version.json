@@ -1,6 +1,15 @@
 {
- "version": "2d61541696",
+ "version": "f304973f2b",
  "nouveautes": [
+  {
+   "date": "2026-12-20",
+   "titre": "L'épicerie (7) : conserves, épaississants, levures ; le livre Les produits est terminé",
+   "details": [
+    "La fiche des gammes de produits refaite (avec la mention « fait maison »)",
+    "Trois nouvelles fiches : les conserves et l'appertisation, les épaississants et gélifiants, les levures et poudres levantes",
+    "Les 12 parties du livre Les produits sont maintenant toutes reprises"
+   ]
+  },
   {
    "date": "2026-12-20",
    "titre": "L'épicerie (6) : cacao et chocolat",
@@ -1432,5 +1441,5 @@
    ]
   }
  ],
- "fiches": 624
+ "fiches": 627
 }

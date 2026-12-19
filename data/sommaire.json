@@ -5624,14 +5624,70 @@
        "titre": "Les gammes de produits et les produits semi-élaborés",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Les 6 gammes (frais, conserves, surgelés, 4e et 5e gammes, déshydratés), les PAI et PCEA, les aides culinaires (fonds déshydratés), avantages et limites, utilisation au CAP.",
+       "resume": "Fiche d'entrée du chapitre Conserves et produits d'épicerie : les six gammes (frais, conserves, surgelés, 4e gamme crue, 5e gamme cuite, déshydratés), les degrés d'élaboration (pré-élaborés, PAI, PCEA), les aides culinaires et leur bon usage, la mention « fait maison » (décret de 2015), conservation et allergènes.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 318,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-19"
+      },
+      {
+       "id": "conserves-appertisation",
+       "titre": "Les conserves et l'appertisation",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "La conserve (2e gamme) : aliment en récipient étanche, chauffé pour détruire les microbes et leurs spores. Appert (1810), stérilisation et pasteurisation, rôle du pH (seuil 4,5), valeur stérilisatrice de référence (3 min à 121,1 °C), botulisme, lecture des boîtes, stockage à l'économat, bocaux maison et règles en restaurant.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 625,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "epaississants-gelifiants",
+       "titre": "Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Les produits d'épicerie qui lient, épaississent et gélifient : amidons (maïs, pomme de terre, riz, tapioca, arrow-root), farines, amidons modifiés ; gélatine (feuilles et poudre), agar-agar, pectines, carraghénanes, alginate ; gommes xanthane, guar, caroube. Origine, numéro E, usage et pièges. La technique détaillée des gélifiants a sa propre fiche.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 626,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "levures-poudres-levantes",
+       "titre": "Les levures et poudres levantes",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Faire lever une pâte : levure de boulanger vivante (fraîche, sèche active, instantanée), levain, levure chimique (bicarbonate + acide + amidon), bicarbonate de sodium et d'ammonium, levure de bière et levure maltée (non levantes). Mode d'emploi, dosages repères, conservation, pourquoi ça lève.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 627,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-19"
       }
      ]
     }
@@ -12189,7 +12245,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12200,7 +12256,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 95 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 96 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12222,7 +12278,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12244,7 +12300,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 147 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 148 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12255,7 +12311,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 107 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 108 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12288,7 +12344,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 154 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 156 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12310,7 +12366,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

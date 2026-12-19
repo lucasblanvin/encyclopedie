@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 154 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 156 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -130,7 +130,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pocher à court mouillement** : Cuire dans un peu de liquide, à couvert, au four. → [Les sauces de poisson](fiche:sauces-poisson)
 - **Poêler** : Cuire au four à couvert, au beurre, sur matignon. → [Poêler (cuisson en cocotte)](fiche:poeler)
 - **Point de fumée** : Température à laquelle une matière grasse commence à fumer et à se dégrader. → [Frire](fiche:frire), [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
-- **Pointage** : Première fermentation en masse. → [Pâte à brioche](fiche:pate-brioche)
+- **Pointage** : Première pousse de la pâte. → [Les levures et poudres levantes](fiche:levures-poudres-levantes), [Pâte à brioche](fiche:pate-brioche)
 - **Pointe de couteau** : Très petite quantité de poudre. → [Le piment de Cayenne](fiche:piment-cayenne)
 - **Poisson bleu** (en : *oily fish*) : Poisson gras de pleine eau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Poisson plat** (en : *flatfish*) : Poisson à quatre filets. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
@@ -144,6 +144,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Polyol** : Sucre-alcool (isomalt, sorbitol). → [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)
 - **Pommade** : Consistance d'une crème épaisse, obtenue en ramollissant le beurre. → [Les beurres composés et les beurres cuits](fiche:beurres-composes), [Crème au beurre](fiche:creme-au-beurre), [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
 - **Pommes tournées** (en : *turned potatoes*) : Pommes de terre taillées en forme de petits tonneaux réguliers (cocotte, château, anglaise). → [La pomme de terre](fiche:pomme-de-terre-produit)
+- **Poolish** : Pré-ferment liquide à la levure. → [Les levures et poudres levantes](fiche:levures-poudres-levantes)
 - **Porc charcutier** (en : *pig for slaughter*) : Porc élevé pour sa viande. → [Le porc](fiche:porc-produit)
 - **Port and Stilton** : L'accord de Noël anglais. → [Le stilton (AOP)](fiche:stilton)
 - **Porte-filtre** : La poignée qui contient le café sur la machine. → [Le café](fiche:le-cafe)
@@ -152,6 +153,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Potager** : Jardin de légumes. → [Alain Passard](fiche:alain-passard)
 - **Potiron** (en : *winter squash, pumpkin*) : Courge aplatie de l'espèce *Cucurbita maxima*. → [Les courges](fiche:courges-produit)
 - **Poudre à crème** : Amidon de maïs aromatisé et coloré. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
+- **Poudre à lever** : Autre nom de la levure chimique. → [Les levures et poudres levantes](fiche:levures-poudres-levantes)
 - **Poudrer** : Saupoudrer de sucre glace. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits)
 - **Poutargue**, **boutargue** (en : *bottarga*) : Œufs de mulet séchés. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Praliné** (en : *praline paste*) : Fruits secs caramélisés puis broyés. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)

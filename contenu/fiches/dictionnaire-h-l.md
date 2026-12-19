@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 107 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 108 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -35,6 +35,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Huile de finition** : Huile parfumée ajoutée à cru. → [Les huiles de noix, de noisette et autres huiles de finition](fiche:huiles-noix-noisette)
 - **Huile neutre** : Huile raffinée sans goût. → [Les huiles de graines : tournesol, colza, arachide, pépins de raisin, maïs](fiche:huiles-graines)
 - **Humectant** : Qui retient l'eau et garde le moelleux. → [Les sucres et produits sucrants](fiche:sucres)
+- **Hydrocolloïde** : Produit qui épaissit ou gélifie l'eau. → [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants)
 ## I
 
 - **Ichimi** : Piment seul. → [Le shichimi tōgarashi](fiche:shichimi)
@@ -121,7 +122,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Lever en salle** : Découper et servir devant le client. → [Sole meunière](fiche:sole-meuniere)
 - **Liaison** : Passage d'un plat de la production au service. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines)
 - **Liaison amylacée** : Liaison à l'amidon. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon)
-- **Lier** (en : *to thicken, to bind*) : Épaissir ([liaisons](fiche:liaisons-amidon)). → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
+- **Lier** (en : *to thicken, to bind*) : Épaissir ([liaisons](fiche:liaisons-amidon)). → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants)
 - **Linalol** : Molécule florale. → [Les graines de coriandre](fiche:graines-coriandre)
 - **Liqueur** : Le thé infusé (la boisson). → [Le thé](fiche:le-the)
 - **Lisette** (en : *small mackerel*) : Petit maquereau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)

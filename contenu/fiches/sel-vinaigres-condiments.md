@@ -23,7 +23,7 @@ L'**épicerie** réunit les produits secs ou stables qui servent à **assaisonne
 | Vinaigres | Vin, xérès, cidre, balsamique, alcool, riz | [Les vinaigres](fiche:les-vinaigres) |
 | Moutardes et condiments | Moutardes, sauces d'Asie, condiments du monde, câpres et cornichons | [Les moutardes](fiche:les-moutardes) · [Condiments d'Asie](fiche:condiments-asie) · [Condiments du monde](fiche:condiments-du-monde) · [Câpres et cornichons](fiche:capres-cornichons-pickles) |
 | Cacao et chocolat | Fèves, poudre, chocolats, pralinés | [Le cacao](fiche:le-cacao) · [Le chocolat](fiche:le-chocolat) · [Pralinés et gianduja](fiche:pralines-gianduja) |
-| Conserves et produits d'épicerie | Gammes de produits, conserves, gélifiants, levures | [Les gammes de produits](fiche:produits-semi-elabores) |
+| Conserves et produits d'épicerie | Gammes de produits, conserves, gélifiants, levures | [Les gammes](fiche:produits-semi-elabores) · [Les conserves](fiche:conserves-appertisation) · [Épaississants et gélifiants](fiche:epaississants-gelifiants) · [Levures](fiche:levures-poudres-levantes) |
 
 ## Les vinaigres
 

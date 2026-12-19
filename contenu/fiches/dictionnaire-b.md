@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 95 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 96 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -26,7 +26,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Baratter** (en : *to churn*) : Agiter la crème pour en séparer le beurre. → [Le beurre et les matières grasses](fiche:beurre-matieres-grasses)
 - **Barde** : Fine tranche de lard gras. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
 - **Barder** (en : *to bard*) : Envelopper d'une barde de lard ([ficeler, barder](fiche:ficeler-barder-larder)). → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
-- **Barème** : Couple temps et température d'un traitement thermique. → [Les procédés de conservation](fiche:procedes-conservation)
+- **Barème** : Couple temps-température d'un traitement. → [Les conserves et l'appertisation](fiche:conserves-appertisation), [Les procédés de conservation](fiche:procedes-conservation)
 - **Barista** : Spécialiste de la préparation du café. → [Le café](fiche:le-cafe)
 - **Baserrikoa** : De ferme (basque). → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Bâtonnets** : Taillage en petites baguettes ; la jardinière mesure 4 à 5 mm d'épaisseur et 3,5 à 5 cm de long. → [Les taillages des légumes](fiche:taillages-legumes)
@@ -47,7 +47,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Beurre clarifié** (en : *clarified butter*) : Beurre fondu débarrassé de son petit-lait ; il supporte mieux la chaleur. → [Les roux (blanc, blond, brun)](fiche:roux), [La sauce béarnaise](fiche:sauce-bearnaise)
 - **Beurre clarifié** (en : *clarified butter*) ; **ghee** : Beurre clarifié cuit plus longuement, de la cuisine indienne. → [Le beurre et les matières grasses](fiche:beurre-matieres-grasses)
 - **Beurre de tonka** : Matière grasse de la fève. → [La fève tonka](fiche:feve-tonka)
-- **Beurre manié** : Beurre mélangé à froid avec de la farine, ajouté en fin de cuisson pour lier rapidement une sauce. → [Les roux (blanc, blond, brun)](fiche:roux)
+- **Beurre manié** : Beurre mélangé à froid avec de la farine, ajouté en fin de cuisson pour lier rapidement une sauce. → [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants), [Les roux (blanc, blond, brun)](fiche:roux)
 - **Beurre noisette** : Beurre cuit jusqu'à une couleur et une odeur de noisette. → [La sauge](fiche:sauge), [Sole meunière](fiche:sole-meuniere)
 - **Bhuna** : Faire revenir jusqu'à ce que l'huile se sépare. → [L'Inde](fiche:inde)
 - **Bigarade** (en : *bitter orange, Seville orange*) : Orange amère. → [Les agrumes](fiche:agrumes-produit)
@@ -66,6 +66,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Blanchiment** : Voile blanc gras ou sucré. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
 - **Blanchir** (en : *to whisk until pale*) : Plonger dans l'eau bouillante (ou départ à froid) puis rafraîchir ; ou fouetter jaunes et sucre. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits), [Crème pâtissière et ses dérivées](fiche:creme-patissiere), [Fond blanc de volaille](fiche:fond-blanc-volaille), [L'œuf de poule](fiche:oeuf)
 - **Blanquette** : Ragoût blanc : viande cuite dans un fond blanc, sans coloration, liée à la crème et aux jaunes. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Les ragoûts (bruns et blancs)](fiche:ragouts)
+- **Bloom** : Mesure de la force d'une gélatine. → [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants)
 - **Blue Stilton** / **White Stilton** : Bleu / non persillé. → [Le stilton (AOP)](fiche:stilton)
 - **Boerenkaas** : Fromage de ferme au lait cru. → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
 - **Boîte chaude** : Mont d'or cuit au four dans sa boîte. → [Le mont d'or ou vacherin du Haut-Doubs (AOP)](fiche:mont-d-or)

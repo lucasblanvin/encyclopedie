@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (19/12/2026) : Les produits › L'épicerie (Légumes, Fruits, Champignons, Céréales, Poissons, Fruits de mer, Viandes, Volailles et gibier, Œufs et produits laitiers, Fromages, Herbes, épices et aromates : complètes) |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; prochain : Les techniques, en commençant par l'inventaire de la première partie |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -175,7 +175,7 @@ Principe : les anciennes fiches qui regroupent plusieurs épices deviennent des 
 | Mélanges d'épices | Quatre-épices ; Herbes de Provence ; Bouquet garni et fines herbes ; Ras el hanout ; Za'atar ; Baharat ; Dukkah ; Berbéré | Fait |
 | Mélanges d'épices | Curry et colombo ; Cinq-épices ; Shichimi tōgarashi ; Panch phoron | Fait |
 
-**Les produits › 12. L'épicerie** (inventaire du 19/12/2026)
+**Les produits › 12. L'épicerie** (inventaire du 19/12/2026 ; partie complète le 20/12/2026)
 
 Principe : comme pour les épices, une **fiche famille** par chapitre (présentation, tableau des produits avec liens, règles communes), puis **une fiche par produit** ou petit groupe de produits (gabarit produit : histoire, hygiène, nutrition, anti-gaspillage). Les repères sur les huiles de la fiche Beurre et matières grasses passent dans la fiche des huiles ; le sel nitrité reste dans la charcuterie (lien).
 
@@ -189,8 +189,8 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Vinaigres | Les vinaigres (fiche famille) ; Vinaigre balsamique (IGP et AOP de Modène) ; Vinaigre de Xérès (AOP) ; Vinaigres de vin et de cidre (méthode d'Orléans) ; Vinaigres d'Asie (riz, noir de Chinkiang) | Fait (20/12/2026) |
 | Moutardes et condiments | Les moutardes (Dijon, IGP Bourgogne, Meaux) ; Sauces et condiments d'Asie (soja, poisson, huître, miso) ; Condiments du monde (ketchup, Worcestershire, sauces piquantes) ; Câpres, cornichons et pickles | Fait (20/12/2026) |
 | Cacao et chocolat | Le cacao (de la fève à la poudre) ; Le chocolat (catégories, couverture, directive 2000/36/CE) ; Pralinés, gianduja et pâtes de fruits secs | Fait (20/12/2026) |
-| Conserves et produits d'épicerie | Les gammes de produits et les produits semi-élaborés | À réécrire |
-| Conserves et produits d'épicerie | Conserves et appertisation ; Gélifiants et épaississants (gélatine, agar-agar, pectine, amidons) ; Levures et poudres levantes | À créer |
+| Conserves et produits d'épicerie | Les gammes de produits et les produits semi-élaborés | Fait (20/12/2026) |
+| Conserves et produits d'épicerie | Conserves et appertisation ; Gélifiants et épaississants (gélatine, agar-agar, pectine, amidons) ; Levures et poudres levantes | Fait (20/12/2026) |
 
 ## 2. Cahier des charges — le contenu
 
@@ -241,6 +241,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 20/12/2026 | 4 | L'épicerie, lot 7 (conserves et produits d'épicerie) : fiche des gammes refaite ; créées : Les conserves et l'appertisation, Épaississants et gélifiants, Levures et poudres levantes. Partie L'épicerie complète ; livre Les produits complet |
 | 20/12/2026 | 4 | L'épicerie, lot 6 (cacao et chocolat) : créées : Le cacao, Le chocolat (catégories, couverture, tempérage), Pralinés, gianduja et pâtes de fruits secs |
 | 20/12/2026 | 4 | L'épicerie, lot 5 (moutardes et condiments) : créées : Les moutardes, Sauces et condiments d'Asie, Condiments du monde, Câpres, cornichons et pickles |
 | 20/12/2026 | Appli | Demande de Lucas : sur le Fold déplié, plus de partage d'écran « À côté » ; fiches toujours en plein écran. Italiques des en-têtes corrigés |
