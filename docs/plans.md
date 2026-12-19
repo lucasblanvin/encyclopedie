@@ -181,8 +181,8 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 
 | Chapitre | Fiche | État |
 | --- | --- | --- |
-| Sels | Sel, vinaigres et condiments (fiche famille de l'épicerie de base) | À réécrire |
-| Sels | Les sels (gemme, marin, raffiné, iodé) ; Fleur de sel et sel de Guérande (IGP) ; Sels du monde (Maldon, Himalaya, kala namak, sels fumés) | À créer |
+| Sels | Sel, vinaigres et condiments (fiche famille de l'épicerie de base) | Fait (19/12/2026) |
+| Sels | Les sels (gemme, marin, raffiné, iodé) ; Fleur de sel et sel de Guérande (IGP) ; Sels du monde (Maldon, Himalaya, kala namak, sels fumés) | Fait (19/12/2026 ; la fleur de sel couvre aussi Ré et Camargue) |
 | Sucres et produits sucrants | Les sucres et produits sucrants (fiche famille) | À réécrire |
 | Sucres et produits sucrants | Sucres de canne et de betterave (cassonade, vergeoise, muscovado, rapadura) ; Sucres de pâtisserie (glucose, sucre inverti, isomalt, fondant) ; Le miel (AOP, IGP) ; Sirop d'érable et autres sirops ; Mélasse de grenade | À créer |
 | Huiles et matières grasses végétales | Les huiles (fiche famille, avec les repères repris de la fiche Beurre et matières grasses) ; L'huile d'olive (AOP de France) ; Huiles de graines (tournesol, colza, arachide, pépins de raisin) ; Huiles de noix et de noisette ; Huiles du monde (sésame grillé, moutarde, coco, palme) ; Margarines et graisses végétales | À créer |
@@ -241,6 +241,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 19/12/2026 | 4 | L'épicerie, lot 1 (sels) : fiche famille « L'épicerie de base » refaite ; créées : Les sels, La fleur de sel (IGP Guérande, île de Ré, Camargue), Les sels du monde |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 10b ; partie complète | Réécrits : Les mélanges d'Asie (fiche famille), Garam masala de Madhur Jaffrey (gabarit recette : progression, hygiène, erreurs, anti-gaspillage). Créés : Curry et colombo, Cinq-épices, Shichimi tōgarashi, Panch phoron, portrait de Madhur Jaffrey. Partie Herbes, épices et aromates complète ; inventaire de la partie L'épicerie |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 10a : mélanges français, du Maghreb, du Moyen-Orient et d'Éthiopie | Réécrits : Les mélanges français, Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (fiches famille). Créés : Quatre-épices, Herbes de Provence (Label Rouge), Bouquet garni et fines herbes (examen), Ras el hanout, Za'atar, Baharat, Dukkah, Berbéré |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 9 : les piments ; chapitre complet | Réécrits : Les piments (fiche famille, avec tableau des fiches), Paprikas et pimentón (source Wikipédia remplacée par l'histoire du paprika de Szeged). Piment d'Espelette déjà en charte 2 : liens ajoutés. Créés : Piment de Cayenne, Piments mexicains (frais et secs), Piments turcs et d'Alep, Gochugaru, Piments d'Asie et du Cachemire (couleur ASTA) |

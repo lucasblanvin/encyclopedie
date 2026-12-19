@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -41,6 +41,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Re-blocher** : Traire une seconde fois (savoyard). → [Le reblochon ou reblochon de Savoie (AOP)](fiche:reblochon)
 - **Réaction de Maillard** : Réaction entre sucres et protéines, à la chaleur, qui donne aux aliments leur couleur brune et leurs arômes grillés. → [Les modes de cuisson](fiche:modes-de-cuisson), [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Recado rojo** : Pâte d'achiote du Yucatán. → [Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou), [Le roucou (achiote)](fiche:roucou)
+- **Rectifier** : Corriger l'assaisonnement après avoir goûté. → [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
 - **Réduction** : Liquide évaporé pour concentrer le goût. → [L'estragon](fiche:estragon), [Sauce espagnole et sauces brunes](fiche:sauces-brunes)
 - **Réduire** : Faire évaporer pour concentrer. → [Glaces et demi-glace](fiche:glace-demi-glace)
 - **Référentiel** : Texte officiel qui décrit le diplôme, les compétences et les épreuves. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)

@@ -396,7 +396,7 @@ livres:
     chapitres:
     - id: sels
       titre: Sels
-      fiches: [sel-vinaigres-condiments]
+      fiches: [sel-vinaigres-condiments, les-sels, fleur-de-sel-guerande, sels-du-monde]
     - id: sucres-ch
       titre: Sucres et produits sucrants
       fiches: [sucres]

@@ -5125,17 +5125,70 @@
      "fiches": [
       {
        "id": "sel-vinaigres-condiments",
-       "titre": "Sel, vinaigres, moutardes et condiments",
+       "titre": "L'épicerie de base : sel, vinaigres, moutardes et condiments",
        "type": "produit",
        "niveau": "CAP",
-       "resume": "Sels (fin, gros, fleur de sel, sel de Guérande, nitrité), vinaigres (vin, xérès, cidre, balsamique, alcool), moutardes, sauces et condiments courants ; usages et dosage.",
+       "resume": "La fiche d'entrée de L'épicerie : sels, sucres, huiles, vinaigres, moutardes et condiments, cacao, conserves. Ce qu'on assaisonne avec, les règles communes (saler au bon moment, goûter, rectifier), les allergènes cachés des condiments, et les liens vers chaque fiche.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 364,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-19"
+      },
+      {
+       "id": "les-sels",
+       "titre": "Les sels",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Le sel (chlorure de sodium) vient de la mer (sel marin, récolté par évaporation) ou de la terre (sel gemme, extrait des mines ou par dissolution). Raffiné ou non, fin ou gros, iodé ou non : choisir selon l'usage. Saler au bon moment, doser au poids, moins de 5 g par jour pour un adulte.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 600,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "fleur-de-sel-guerande",
+       "titre": "La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)",
+       "type": "produit",
+       "niveau": "CAP",
+       "resume": "Trois IGP françaises de sel marin : Guérande (2012, la première), île de Ré (2023) et Camargue (2024). Le sel gris cristallise au fond des œillets d'argile ; la fleur de sel, blanche et friable, se forme en surface par temps chaud et venté et se récolte à la main. Non lavés, non raffinés, sans additif. La fleur de sel s'utilise en finition.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 599,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "sels-du-monde",
+       "titre": "Les sels du monde (Maldon, sel rose, kala namak, sels fumés…)",
+       "type": "produit",
+       "niveau": "BP",
+       "resume": "Les sels de finition et de caractère : sel en flocons de Maldon (Angleterre, pyramides), sel rose « de l'Himalaya » (mine de Khewra, Pakistan), kala namak (sel noir indien au goût d'œuf), sels fumés, sels noirs et rouges d'Hawaï, sels aromatisés. Leur intérêt est la texture et le goût, pas la santé : ils contiennent autant de sodium.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 601,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
       }
      ]
     },
@@ -11753,7 +11806,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11775,7 +11828,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 160 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 162 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11808,7 +11861,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 138 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11819,7 +11872,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 100 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11852,7 +11905,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 146 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 147 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11863,7 +11916,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11874,7 +11927,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 102 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

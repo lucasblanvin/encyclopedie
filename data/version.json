@@ -1,6 +1,14 @@
 {
- "version": "1e71cd9515",
+ "version": "83e675cc12",
  "nouveautes": [
+  {
+   "date": "2026-12-19",
+   "titre": "L'épicerie (1) : les sels",
+   "details": [
+    "La fiche d'entrée « L'épicerie de base » refaite : chapitres, règles d'assaisonnement, allergènes des condiments",
+    "Trois nouvelles fiches : les sels, la fleur de sel (IGP Guérande, île de Ré, Camargue), les sels du monde"
+   ]
+  },
   {
    "date": "2026-12-19",
    "titre": "Les épices (9) : les mélanges d'Asie ; la partie Herbes et épices est terminée",
@@ -1376,5 +1384,5 @@
    ]
   }
  ],
- "fiches": 598
+ "fiches": 601
 }

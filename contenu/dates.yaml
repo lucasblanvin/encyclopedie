@@ -196,6 +196,7 @@ feve-tonka: {publie: 2026-12-19}
 ficeler-barder-larder: {publie: avant-reprise}
 fiche-technique-economat: {publie: avant-reprise}
 financier-roquette-gagnaire: {publie: avant-reprise}
+fleur-de-sel-guerande: {publie: 2026-12-19}
 fleurs-comestibles: {publie: avant-reprise, revu: 2026-12-17}
 foie-gras-produit: {publie: 2026-12-17, revu: 2026-12-18}
 fond-blanc-veau: {publie: avant-reprise}
@@ -299,6 +300,7 @@ les-eaux: {publie: avant-reprise}
 les-huitres: {publie: avant-reprise, revu: 2026-12-17}
 les-piments: {publie: avant-reprise, revu: 2026-12-19}
 les-poissons: {publie: avant-reprise, revu: 2026-12-17}
+les-sels: {publie: 2026-12-19}
 les-volailles: {publie: avant-reprise, revu: 2026-12-17}
 les-whiskys: {publie: avant-reprise}
 lever-filets: {publie: avant-reprise}
@@ -508,8 +510,9 @@ savarin-baba: {publie: avant-reprise}
 sciences-aliments: {publie: avant-reprise}
 securite-cuisine: {publie: avant-reprise}
 sel-nitrite: {publie: avant-reprise}
-sel-vinaigres-condiments: {publie: avant-reprise}
+sel-vinaigres-condiments: {publie: avant-reprise, revu: 2026-12-19}
 selles-sur-cher: {publie: 2026-12-18, revu: 2026-12-19}
+sels-du-monde: {publie: 2026-12-19}
 semoules-graines-produit: {publie: 2026-12-17, revu: 2026-12-18}
 serra-da-estrela: {publie: 2026-12-18, revu: 2026-12-19}
 service-du-vin: {publie: avant-reprise}

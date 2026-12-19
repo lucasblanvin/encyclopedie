@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 146 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 147 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -21,6 +21,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Paille gravée** : Marque d'authenticité du sainte-maure-de-touraine. → [Le sainte-maure-de-touraine (AOP)](fiche:sainte-maure-de-touraine)
 - **Pakora** : Beignet indien à la farine de pois chiche. → [L'ajowan](fiche:ajowan)
 - **Palace** : Distinction officielle des plus grands hôtels de luxe en France. → [Cédric Grolet](fiche:cedric-grolet)
+- **Paludier** : Récoltant de sel des marais de l'Atlantique. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
 - **Panade** : Liant à base de pain, farine ou pâte à choux. → [Les farces](fiche:farces), [Pâte à choux](fiche:pate-a-choux)
 - **Panch phoron** : Mélange bengali de cinq graines. → [La nigelle](fiche:nigelle), [Le panch phoron](fiche:panch-phoron)
 - **Paneer** : Fromage frais indien pressé. → [Le paneer et les fromages frais du monde](fiche:paneer)

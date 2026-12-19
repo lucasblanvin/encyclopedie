@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 138 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -51,6 +51,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Flamber** : Brûler le duvet d'une volaille ; ou enflammer un alcool.
 - **Flamiche** : Tarte du Nord, aux poireaux ou au maroilles. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
 - **Fleur comestible** (en : *edible flower*) : Fleur produite pour être mangée. → [Les fleurs comestibles](fiche:fleurs-comestibles)
+- **Fleur de sel** : Cristaux qui se forment à la surface. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
 - **Fleur de thym** : Thym émietté avec ses fleurs. → [Le thym](fiche:thym)
 - **Fleurette** (en : *liquid fresh cream*) : Crème fraîche liquide. → [Le lait et les crèmes](fiche:lait-creme)
 - **Fleurines** : Fissures naturelles qui ventilent les caves. → [Le bleu des Causses (AOP)](fiche:bleu-des-causses), [Le roquefort (AOP)](fiche:roquefort)
@@ -91,6 +92,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fusil** : Tige qui redresse le fil. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux)
 ## G
 
+- **Gabelle** : Ancien impôt sur le sel. → [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
 - **Gaeng** : Curry, plat en sauce. → [La Thaïlande](fiche:thailande)
 - **Gaiwan** : Tasse chinoise à couvercle pour infuser. → [Le thé](fiche:le-the)
 - **Gamme** (en : *product range by processing level*) : Degré de préparation d'un produit vendu (frais, conserve, surgelé, prêt à l'emploi, cuit). → [Les familles de légumes](fiche:legumes-familles)

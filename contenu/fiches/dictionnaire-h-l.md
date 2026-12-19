@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 100 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -36,6 +36,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ichimi** : Piment seul. → [Le shichimi tōgarashi](fiche:shichimi)
 - **IGP** : Indication géographique protégée. → [Les herbes de Provence](fiche:herbes-de-provence), [Le poivre de Penja (IGP)](fiche:poivre-penja)
 - **Œil de perdrix** : Petit trou dans la pâte. → [Le beaufort (AOP)](fiche:beaufort)
+- **Œillet** : Bassin d'argile où le sel cristallise. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
 - **Imbiber** : Humecter de sirop. → [Génoise](fiche:genoise), [Pâte à savarin et baba au rhum](fiche:savarin-baba)
 - **Indice de remplissage** (en : *meat index*) : Rapport entre le poids de chair et le poids total. → [Les huîtres](fiche:les-huitres)
 - **Injera** : Galette de teff fermentée. → [Le berbéré](fiche:berbere)
@@ -59,7 +60,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## K
 
 - **Kaasmarkt** : Marché au fromage. → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
-- **Kala namak** : Sel noir indien, soufré. → [Les mélanges d'épices d'Asie (garam masala, curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
+- **Kala namak** : Sel noir indien, soufré. → [Les mélanges d'épices d'Asie (garam masala, curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie), [Les sels du monde (Maldon, sel rose, kala namak, sels fumés…)](fiche:sels-du-monde)
 - **Kalonji** : Nigelle (hindi, ourdou). → [La nigelle](fiche:nigelle), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Kasha** (en : *kasha, toasted buckwheat*) : Sarrasin grillé. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Kasuri méthi** : Feuilles séchées. → [Le fenugrec](fiche:fenugrec)
@@ -119,6 +120,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Lisette** (en : *small mackerel*) : Petit maquereau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Loomi** : Citron noir (Oman). → [Le citron noir](fiche:citron-noir), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Lot** : Numéro qui identifie une série de fabrication. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage), [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
+- **Lousse** : Outil pour cueillir la fleur de sel. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
 - **Lustrer** : Badigeonner de beurre pour faire briller.
 
 ## Sources {.sources}
