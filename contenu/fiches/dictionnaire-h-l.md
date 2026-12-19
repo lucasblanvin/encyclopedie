@@ -48,9 +48,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Kaasmarkt** : Marché au fromage. → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
 - **Kala namak** : Sel noir indien, au goût d'œuf (soufré). → [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
-- **Kalonji** : Nigelle (hindi). → [Sumac, fenugrec, nigelle, mahaleb et citron noir](fiche:sumac-fenugrec-nigelle)
+- **Kalonji** : Nigelle (hindi, ourdou). → [La nigelle](fiche:nigelle), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Kasha** (en : *kasha, toasted buckwheat*) : Sarrasin grillé. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
-- **Kasoori methi** : Feuilles de fenugrec séchées. → [Sumac, fenugrec, nigelle, mahaleb et citron noir](fiche:sumac-fenugrec-nigelle)
+- **Kasuri méthi** : Feuilles séchées. → [Le fenugrec](fiche:fenugrec)
 - **Katsuobushi** (en : *bonito flakes*) : Bonite séchée, fumée et fermentée, en copeaux. → [Les algues](fiche:les-algues)
 - **Kaya** : Confiture d'œufs, de coco et de pandan. → [Le pandan](fiche:pandan)
 - **kcal** : Kilocalorie, unité d'énergie. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
@@ -96,7 +96,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Lier** (en : *to thicken, to bind*) : Épaissir ([liaisons](fiche:liaisons-amidon)). → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - **Liqueur** : Le thé infusé (la boisson). → [Le thé](fiche:le-the)
 - **Lisette** (en : *small mackerel*) : Petit maquereau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
-- **Loomi** : Citron vert séché, noir. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb), [Sumac, fenugrec, nigelle, mahaleb et citron noir](fiche:sumac-fenugrec-nigelle)
+- **Loomi** : Citron noir (Oman). → [Le citron noir](fiche:citron-noir), [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Lot** : Numéro qui identifie une série de fabrication. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage), [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Lustrer** : Badigeonner de beurre pour faire briller.
 

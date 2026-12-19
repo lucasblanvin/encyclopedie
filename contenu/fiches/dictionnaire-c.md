@@ -110,7 +110,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Contraetiqueta** : Contre-étiquette numérotée du conseil régulateur. → [Le queso manchego (AOP)](fiche:manchego)
 - **Corail** : Glande génitale orangée de la Saint-Jacques. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages), [Préparer et cuire les crustacés](fiche:preparer-crustaces)
 - **Corde de piments** (en : *string of peppers*) : Piments enfilés sur une ficelle et mis à sécher. → [Le piment d'Espelette](fiche:piment-espelette)
-- **Corme** : Le bulbe du crocus. → [Le safran](fiche:safran)
+- **Corme** : Bulbe du crocus. → [Le safran](fiche:safran)
 - **Cornet** : Petit moule conique percé. → [La brousse du Rove (AOP)](fiche:brousse-du-rove)
 - **Corser** : Renforcer le goût. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
 - **Côtes de collet** (en : *neck end*) : Morceau du cou du veau, avec os, à chair goûteuse. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)

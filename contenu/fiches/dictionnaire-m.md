@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 90 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 93 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -18,12 +18,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Macédoine** : Dés de 4 à 5 mm de côté ; aussi le mélange de légumes taillés ainsi. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Macération** : Plante trempée à froid. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **Macérer** : Laisser tremper un aliment (souvent des fruits) dans un liquide aromatique (alcool, sirop) pour le parfumer. → [Cuisiner avec les alcools](fiche:cuisiner-avec-les-alcools)
+- **Machboos**, **kabsa** : Riz épicés du Golfe. → [Le citron noir](fiche:citron-noir)
 - **Macis** : Arille rouge, puis orangé, qui entoure la noix de muscade. → [Le clou de girofle, la noix de muscade et le macis](fiche:girofle-muscade)
 - **Mâconnais** : Région viticole du sud de la Bourgogne. → [Le mâconnais (AOP)](fiche:maconnais)
 - **Magret** (en : *duck breast*) : Filet de canard gras. → [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles)
 - **Maladie du froid** (en : *chilling injury*) : Dégâts du froid sur les fruits tropicaux. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Malossol** (en : *malossol, lightly salted*) : Peu salé. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
-- **Manakish** : Galette levantine au za'atar. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
+- **Manakish** : Galette levantine au za'atar. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb), [Le sumac](fiche:sumac)
 - **Manchonner** (en : *to french the bones*) : Dégager l'os du bout d'une côte ou d'une aile. → [L'agneau et le mouton](fiche:agneau-produit), [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille), [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Mandoline à truffe** (en : *truffle slicer*) : Petit outil pour tailler la truffe en lamelles. → [Les truffes](fiche:truffes-produit)
 - **Mandorla gessata** : Cœur crayeux (comme une « amande de plâtre »). → [Le taleggio (AOP)](fiche:taleggio)
@@ -49,6 +50,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Masquer** : Recouvrir entièrement un aliment ou un gâteau d'une couche de sauce, de crème ou de glaçage. → [Crème au beurre](fiche:creme-au-beurre)
 - **Masser** : Devenir épais et granuleux (au contact de l'eau ou par surchauffe). → [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Masseria** : Grande ferme des Pouilles. → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
+- **Mastic** : Résine du pistachier lentisque de Chios. → [Le mahaleb](fiche:mahaleb)
 - **Matelote** (en : *matelote, fish stew in wine*) : Poissons de rivière cuits au vin. → [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
 - **Matignon** : Garniture aromatique émincée finement, suée au beurre. → [Poêler (cuisson en cocotte)](fiche:poeler)
 - **Maturation**, **rassis** (en : *ageing*) : Attendrissement naturel de la viande au froid. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
@@ -61,13 +63,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Merina** : Race de brebis espagnole. → [La torta del Casar (AOP)](fiche:torta-del-casar)
 - **Meringue** : Blancs d'œufs montés et sucrés ; française, italienne ou suisse selon la façon d'ajouter le sucre. → [Les meringues (française, italienne, suisse)](fiche:meringues)
 - **Méthanisation** : Transformation des biodéchets en biogaz. → [Anti-gaspillage, déchets et cuisine durable](fiche:anti-gaspillage)
+- **Méthi** : Fenugrec (hindi). → [Le fenugrec](fiche:fenugrec), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Méthode Dieulefit** : Affinage lavé et prolongé. → [Le picodon (AOP)](fiche:picodon)
 - **Metton** : Petit fromage de lait écrémé en grains, base de la cancoillotte. → [La cancoillotte (IGP)](fiche:cancoillotte)
 - **Meules jumelles** : Les deux fromages issus d'une même cuve. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Meunière** (en : *à la meunière*) : Fariné, cuit au beurre, servi au beurre noisette, citron et persil. → [Cuire les poissons](fiche:cuire-poissons), [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit), [Sole meunière](fiche:sole-meuniere)
 - **Mezzé** : Assortiment de petits plats partagés. → [Le Liban](fiche:liban)
 - **Mi-cuit** (en : *mi-cuit, half-cooked*) : Cuit à basse température ou pasteurisé. → [Le foie gras](fiche:foie-gras-produit)
-- **Mignonnette** : Poivre concassé. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [Les poivres](fiche:poivres), [La sauce béarnaise](fiche:sauce-bearnaise), [La sauce hollandaise](fiche:sauce-hollandaise)
+- **Mignonnette** : Poivre grossièrement concassé. → [Les épices de base du cuisinier](fiche:epices-bases), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [Les poivres](fiche:poivres), [La sauce béarnaise](fiche:sauce-bearnaise)
 - **Mijoter** : Cuire doucement et longtemps, à petits frémissements. → [Les ragoûts (bruns et blancs)](fiche:ragouts)
 - **Mirepoix** : Garniture aromatique en gros dés. → [Fond brun de veau](fiche:fond-brun-veau), [La livèche](fiche:liveche)
 - **Miroir** : Œuf au plat dont le jaune est voilé de beurre. → [Les cuissons des œufs](fiche:oeufs-cuissons)

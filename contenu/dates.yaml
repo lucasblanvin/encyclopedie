@@ -89,6 +89,7 @@ choux: {publie: avant-reprise, revu: 2026-12-17}
 ciboulette: {publie: 2026-12-19}
 cidres-poires: {publie: avant-reprise}
 ciseler-hacher-emincer: {publie: avant-reprise}
+citron-noir: {publie: 2026-12-19}
 citronnelle: {publie: 2026-12-19}
 citrons-confits: {publie: avant-reprise}
 cochinita-pibil: {publie: avant-reprise}
@@ -158,7 +159,7 @@ edam: {publie: 2026-12-18, revu: 2026-12-19}
 emmentaler: {publie: 2026-12-18, revu: 2026-12-19}
 emmentals: {publie: 2026-12-18, revu: 2026-12-19}
 epices-afrique: {publie: avant-reprise}
-epices-bases: {publie: avant-reprise}
+epices-bases: {publie: avant-reprise, revu: 2026-12-19}
 epoisses: {publie: avant-reprise, revu: 2026-12-18}
 espagne: {publie: avant-reprise}
 estragon: {publie: 2026-12-19}
@@ -170,6 +171,7 @@ far-breton-pavoine: {publie: avant-reprise}
 farces: {publie: avant-reprise}
 farines-cereales: {publie: avant-reprise, revu: 2026-12-17}
 fattouche: {publie: avant-reprise}
+fenugrec: {publie: 2026-12-19}
 ferran-adria: {publie: avant-reprise}
 feta: {publie: avant-reprise, revu: 2026-12-18}
 feuilles-combava: {publie: 2026-12-19}
@@ -284,6 +286,7 @@ livarot: {publie: 2026-12-18, revu: 2026-12-19}
 liveche: {publie: 2026-12-19}
 maconnais: {publie: 2026-12-18, revu: 2026-12-19}
 magret-seche: {publie: avant-reprise}
+mahaleb: {publie: 2026-12-19}
 manchego: {publie: avant-reprise, revu: 2026-12-18}
 mapo-tofu: {publie: avant-reprise}
 marche-en-avant: {publie: avant-reprise}
@@ -315,6 +318,7 @@ myrtilles-lactofermentees-noma: {publie: avant-reprise}
 navarin-printanier: {publie: avant-reprise}
 nettoyage-desinfection: {publie: avant-reprise}
 neufchatel: {publie: 2026-12-18, revu: 2026-12-19}
+nigelle: {publie: 2026-12-19}
 nouvelle-cuisine: {publie: avant-reprise}
 nuoc-cham-nguyen: {publie: avant-reprise}
 nutrition-bases: {publie: avant-reprise}
@@ -433,7 +437,7 @@ roti-legumes-algues-lhorphelin: {publie: avant-reprise}
 rotir: {publie: avant-reprise}
 rougail-rangama: {publie: avant-reprise}
 roux: {publie: avant-reprise, revu: 2026-12-17}
-safran: {publie: avant-reprise}
+safran: {publie: avant-reprise, revu: 2026-12-19}
 saint-jacques-eryngii-vallee: {publie: avant-reprise}
 saint-jacques-gingembre-perrodin: {publie: avant-reprise}
 saint-marcellin: {publie: 2026-12-18, revu: 2026-12-19}
@@ -485,7 +489,8 @@ spaghetti-carbonara: {publie: avant-reprise}
 stilton: {publie: avant-reprise, revu: 2026-12-18}
 street-food: {publie: avant-reprise}
 sucres: {publie: avant-reprise}
-sumac-fenugrec-nigelle: {publie: avant-reprise}
+sumac: {publie: 2026-12-19}
+sumac-fenugrec-nigelle: {publie: avant-reprise, revu: 2026-12-19}
 tables-conversion: {publie: avant-reprise}
 taboule-libanais: {publie: avant-reprise}
 tagliatelle-vigano: {publie: avant-reprise}

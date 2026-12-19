@@ -370,7 +370,7 @@ livres:
       fiches: [epices-bases]
     - id: epices-asie-occidentale
       titre: Épices d'Asie occidentale et du Moyen-Orient
-      fiches: [safran, sumac-fenugrec-nigelle]
+      fiches: [sumac-fenugrec-nigelle, safran, sumac, fenugrec, nigelle, mahaleb, citron-noir]
     - id: epices-asie
       titre: Épices d'Asie du Sud et de l'Est
       fiches: [poivres, cannelle, cardamome, girofle-muscade, badiane-gingembre-curcuma]

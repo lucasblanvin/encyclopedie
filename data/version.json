@@ -1,6 +1,15 @@
 {
- "version": "12c92effbd",
+ "version": "36a02d4961",
  "nouveautes": [
+  {
+   "date": "2026-12-19",
+   "titre": "Les épices (1) : les principes et le Moyen-Orient",
+   "details": [
+    "Les épices de base refaites : choisir, conserver, torréfier, moudre, infuser, et les fraudes les plus courantes",
+    "Le safran refait (AOP, norme ISO, fraudes)",
+    "Une fiche pour le sumac, le fenugrec, la nigelle, le mahaleb et le citron noir"
+   ]
+  },
   {
    "date": "2026-12-19",
    "titre": "Les herbes (3) : les herbes du monde ; toutes les herbes ont leur fiche",
@@ -1298,5 +1307,5 @@
    ]
   }
  ],
- "fiches": 549
+ "fiches": 554
 }

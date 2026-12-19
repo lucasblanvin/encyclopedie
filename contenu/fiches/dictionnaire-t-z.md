@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 108 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -15,7 +15,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## T
 
 - **Tablard** : Planche d'épicéa de la cave d'affinage. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere)
-- **Tadka** : Épices frites dans l'huile chaude, versées sur un plat. → [Les feuilles de curry](fiche:feuilles-curry), [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines), [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes), [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
+- **Tadka** : Épices frites dans le gras chaud (Inde). → [Les épices de base du cuisinier](fiche:epices-bases), [Les feuilles de curry](fiche:feuilles-curry), [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines), [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
 - **Tadka (tarka)** : Épices frites dans le ghee versées sur un plat. → [L'Inde](fiche:inde)
 - **Tahini (tahiné)** : Purée de sésame. → [Le Liban](fiche:liban)
 - **Tailler** : Couper des légumes ou des fruits en formes et dimensions régulières (brunoise, julienne…). → [Les taillages des légumes](fiche:taillages-legumes)
@@ -24,6 +24,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Talon concave** : Bord creusé de la meule. → [Le beaufort (AOP)](fiche:beaufort)
 - **Tamiser** (en : *to sift*) : Passer au tamis. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Tamponner** (en : *to dot with butter*) : Passer du beurre sur une sauce pour éviter la peau. → [Les roux (blanc, blond, brun)](fiche:roux), [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
+- **Tanin** : Molécule astringente qui servait à tanner les cuirs. → [Le sumac](fiche:sumac)
 - **Tapa, pintxo, ración** : Petite portion ; bouchée sur pain (Pays basque) ; portion à partager. → [L'Espagne](fiche:espagne)
 - **Taquería** : Échoppe de tacos. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Tarama** (en : *taramasalata*) : Crème d'œufs de cabillaud. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
@@ -41,6 +42,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Thali** : Plateau-repas de petits bols. → [L'Inde](fiche:inde)
 - **Thermisé** : Chauffé doucement, moins que pasteurisé. → [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
 - **Thuyone** : Molécule de la sauge, toxique à forte dose. → [La sauge](fiche:sauge)
+- **Thymoquinone** : Molécule principale des graines. → [La nigelle](fiche:nigelle)
 - **Timbale** (en : *timbale, deep serving dish*) : Récipient creux et rond de service. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - **Tisane** : Boisson de plantes, préparée par infusion, décoction ou macération. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **TMS** : Troubles musculosquelettiques (douleurs du dos, des épaules, des poignets). → [La sécurité au travail en cuisine](fiche:securite-cuisine)
@@ -58,7 +60,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tonnelet** : Petit tonneau ; forme du charolais. → [Le charolais (AOP)](fiche:charolais-fromage)
 - **Toque** : Coiffe du cuisinier, qui fait partie de la tenue et retient les cheveux. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 - **Torréfaction** : Cuisson des grains verts. → [Le café](fiche:le-cafe)
-- **Torréfier** (en : *to toast, to roast*) : Griller à sec. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Les ragoûts (bruns et blancs)](fiche:ragouts)
+- **Torréfier** (en : *to toast*) : Chauffer à sec pour développer les arômes. → [Les épices de base du cuisinier](fiche:epices-bases), [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Les ragoûts (bruns et blancs)](fiche:ragouts)
 - **Torta** : Galette ; fromage de brebis crémeux. → [La torta del Casar (AOP)](fiche:torta-del-casar)
 - **Tourage** : Donner les tours. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Tourner** : Tailler en forme régulière ([tourner](fiche:tourner-legumes)). → [Le beurre blanc](fiche:beurre-blanc), [Tourner les légumes](fiche:tourner-legumes)
@@ -85,6 +87,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Truffé** (en : *truffled*) : Garni ou parfumé de truffe. → [Les truffes](fiche:truffes-produit)
 - **Trufficulture** (en : *truffle farming*) : Culture de la truffe. → [Les truffes](fiche:truffes-produit)
 - **Truffière** (en : *truffle orchard*) : Terrain où poussent des truffes. → [Les truffes](fiche:truffes-produit)
+- **Tsoureki** : Brioche tressée grecque. → [Le mahaleb](fiche:mahaleb)
 - **Tubercule** (en : *tuber*) : Tige souterraine renflée de réserves (topinambour, pomme de terre). → [Les légumes racines et tubercules](fiche:legumes-racines), [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Tubes** (en : *tubes, pores*) : Partie spongieuse sous le chapeau des bolets. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Turbotière** (en : *turbot kettle*) : Poissonnière en losange. → [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit)
@@ -127,7 +130,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Yukari** : Poudre de shiso rouge séché. → [Le shiso](fiche:shiso)
 ## Z
 
-- **Za'atar** : Plante sauvage et mélange (za'atar, sumac, sésame). → [Le Liban](fiche:liban)
+- **Za'atar** : Plante sauvage et mélange (za'atar, sumac, sésame). → [Le Liban](fiche:liban), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Zeste** (en : *zest*) : Partie colorée de l'écorce, parfumée. → [Les agrumes](fiche:agrumes-produit)
 - **Zester** : Prélever le zeste d'un agrume.
 - **Zesteur** (en : *zester*) : Ustensile qui prélève le zeste en filaments. → [Les agrumes](fiche:agrumes-produit)

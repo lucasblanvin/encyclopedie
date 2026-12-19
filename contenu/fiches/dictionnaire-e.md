@@ -39,7 +39,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Égrener** (en : *to fluff, to separate the grains*) : Séparer les grains. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Elaichi** : La cardamome verte en hindi. → [La cardamome](fiche:cardamome)
 - **Émincer** : Couper en tranches fines. → [Les taillages des légumes](fiche:taillages-legumes)
-- **Émondage** : Le geste de séparer les stigmates de la fleur. → [Le safran](fiche:safran)
+- **Émondage** : Séparer les stigmates de la fleur. → [Le safran](fiche:safran)
 - **Émonder** : Retirer la peau d'un fruit ou d'un légume (tomate, amande, pêche) après un court passage à l'eau bouillante puis à l'eau glacée. → [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
 - **Empois** (en : *starch paste, gel*) : Amidon gonflé par la chaleur dans un liquide. → [Céréales, farines et amidons](fiche:farines-cereales), [Les roux (blanc, blond, brun)](fiche:roux)
 - **Émulsifiant** : Molécule qui stabilise une émulsion (lécithine du jaune). → [Sciences appliquées aux aliments](fiche:sciences-aliments)

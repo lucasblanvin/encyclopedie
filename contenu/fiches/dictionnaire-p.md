@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 135 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -21,6 +21,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Paille gravée** : Marque d'authenticité du sainte-maure-de-touraine. → [Le sainte-maure-de-touraine (AOP)](fiche:sainte-maure-de-touraine)
 - **Palace** : Distinction officielle des plus grands hôtels de luxe en France. → [Cédric Grolet](fiche:cedric-grolet)
 - **Panade** : Liant à base de pain, farine ou pâte à choux. → [Les farces](fiche:farces), [Pâte à choux](fiche:pate-a-choux)
+- **Panch phoron** : Mélange bengali de cinq graines. → [La nigelle](fiche:nigelle)
 - **Paneer** : Fromage frais indien pressé. → [Le paneer et les fromages frais du monde](fiche:paneer)
 - **Paner** : Enrober de farine, d'œuf battu (anglaise) puis de chapelure avant de cuire. → [Costoletta alla milanese](fiche:costoletta-milanese)
 - **Papaïne** (en : *papain*) : Enzyme de la papaye. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
@@ -40,7 +41,6 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pasteuriser** (en : *to pasteurize*) : Chauffer modérément pour détruire les germes pathogènes. → [Le lait et les crèmes](fiche:lait-creme)
 - **Pastillage** : Pâte de sucre glace et de gélatine (ou gomme), qui durcit en séchant ; sert aux décors. → [Antonin Carême](fiche:antonin-careme)
 - **Pastoreo** : Pâturage. → [L'idiazabal (AOP)](fiche:idiazabal)
-- **Pastırma** : Bœuf séché enrobé de pâte de fenugrec. → [Sumac, fenugrec, nigelle, mahaleb et citron noir](fiche:sumac-fenugrec-nigelle)
 - **Pâte à bombe** : Jaunes fouettés avec un sirop cuit. → [Crème au beurre](fiche:creme-au-beurre)
 - **Pâte à choux** : Panade d'eau ou de lait, de beurre et de farine, desséchée puis additionnée d'œufs ; elle gonfle et se creuse à la cuisson. → [Pâte à choux](fiche:pate-a-choux)
 - **Pâte brisée** : Pâte friable de farine, beurre, eau et sel, peu travaillée, pour tartes et quiches. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
@@ -131,6 +131,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pörkölt** : Ragoût hongrois au paprika. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 - **Port and Stilton** : L'accord de Noël anglais. → [Le stilton (AOP)](fiche:stilton)
 - **Porte-filtre** : La poignée qui contient le café sur la machine. → [Le café](fiche:le-cafe)
+- **Porte-greffe** : Arbre sur lequel on greffe une variété. → [Le mahaleb](fiche:mahaleb)
 - **Porteur sain** : Personne qui porte un microbe sans être malade et peut le transmettre. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 - **Potager** : Jardin de légumes. → [Alain Passard](fiche:alain-passard)
 - **Potiron** (en : *winter squash, pumpkin*) : Courge aplatie de l'espèce *Cucurbita maxima*. → [Les courges](fiche:courges-produit)

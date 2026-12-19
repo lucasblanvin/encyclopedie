@@ -4012,16 +4012,21 @@
       {
        "id": "epices-bases",
        "titre": "Les épices de base du cuisinier",
-       "type": "produit",
+       "type": "epice",
        "niveau": "CAP",
-       "resume": "Poivres, muscade, clou de girofle, cannelle, vanille, paprika, piment d'Espelette, cumin, curcuma, gingembre, safran, quatre-épices ; utiliser, torréfier, conserver.",
+       "resume": "Ce qu'est une épice ; les épices de base de la cuisine française et leurs fiches ; choisir (entières, fraudes), conserver, torréfier, moudre, infuser dans le gras ou le liquide, doser ; allergènes. Les règles communes à toutes les épices du manuel.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 124,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-19"
       }
      ]
     },
@@ -4030,31 +4035,113 @@
      "titre": "Épices d'Asie occidentale et du Moyen-Orient",
      "fiches": [
       {
+       "id": "sumac-fenugrec-nigelle",
+       "titre": "Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Fiche famille des épices du Moyen-Orient, de la Méditerranée orientale et de l'Inde qui n'ont pas leur place dans les grands groupes : sumac (acidité), fenugrec (odeur de sirop d'érable), nigelle (graines noires des pains), mahaleb (noyau de cerise), citron noir (acidité fumée). Tableau, règles communes, précautions.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 381,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "revu": "2026-12-19"
+      },
+      {
        "id": "safran",
        "titre": "Le safran",
        "type": "epice",
        "niveau": "CAP",
-       "resume": "Les stigmates séchés d'un crocus ; l'épice la plus chère du monde au poids. À infuser avant usage.",
+       "resume": "L'épice la plus chère du monde : les trois stigmates rouges d'un crocus d'automne, cueillis et séchés à la main. Couleur (crocine), amertume (picrocrocine) et parfum (safranal). Norme ISO 3632, AOP Azafrán de La Mancha et Krokos Kozanis. Toujours infuser avant usage. Bouillabaisse, paella, risotto alla milanese.",
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "zaferan (persan)",
-       "numero": 340
+       "numero": 340,
+       "difficulte": 1,
+       "revu": "2026-12-19"
       },
       {
-       "id": "sumac-fenugrec-nigelle",
-       "titre": "Sumac, fenugrec, nigelle, mahaleb et citron noir",
+       "id": "sumac",
+       "titre": "Le sumac",
        "type": "epice",
        "niveau": "BP",
-       "resume": "Les épices propres au Moyen-Orient et à l'Asie occidentale : le sumac acide, le fenugrec au parfum de sirop d'érable, la nigelle aux graines noires, le mahaleb au goût d'amande et de cerise, le citron noir séché (loomi) et la mélasse de grenade.",
+       "resume": "Poudre rouge pourpre des fruits séchés d'un arbuste méditerranéen : goût acide et fruité, sans piquant, dû aux acides organiques (acide malique). Remplace le citron sur les salades, les oignons, les grillades. Fattouche, za'atar, musakhan. Famille de la noix de cajou et de la mangue : prudence en cas d'allergie.",
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "summāq (arabe) ; faenum graecum (latin, « foin grec ») ; nigellus (latin, « noirâtre »)",
-       "numero": 381,
+       "numero": 554,
+       "difficulte": 1,
        "marques": [
         "BP"
-       ]
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "fenugrec",
+       "titre": "Le fenugrec",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Petites graines jaunes très dures, amères, à l'odeur de sirop d'érable et de curry (sotolon). Indispensables aux currys, aux pickles indiens, au çemen de la pastırma ; feuilles fraîches ou séchées (kasuri méthi). Légumineuse : allergie croisée possible avec l'arachide. Graines germées en cause dans l'épidémie d'E. coli de 2011.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 551,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "nigelle",
+       "titre": "La nigelle",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Petites graines noires anguleuses d'une renonculacée, au goût poivré, un peu amer et grillé (thymoquinone). Sur les naans, les pains plats, le çörek, les fromages tressés ; dans le panch phoron. Souvent appelée à tort cumin noir ou graine d'oignon.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 553,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "mahaleb",
+       "titre": "Le mahaleb",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Amande extraite du noyau d'un petit cerisier sauvage : parfum d'amande amère, de cerise et de pâte d'amande. Moulu au moment, en très petite quantité, dans les pains et gâteaux de fête de Grèce, de Turquie, d'Arménie et du Moyen-Orient (tsoureki, çörek, choereg, ma'amoul).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 552,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "citron-noir",
+       "titre": "Le citron noir",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Citron vert blanchi dans une saumure puis séché au soleil jusqu'à devenir brun ou noir, dur et creux. Goût acide, amer, légèrement fumé et fermenté. Entier, percé, dans les ragoûts persans (ghormeh sabzi) et les riz du Golfe (machboos, kabsa) ; moulu sur les grillades ; en thé.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 550,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
       }
      ]
     },
@@ -10965,7 +11052,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11020,7 +11107,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 127 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 129 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11042,7 +11129,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 90 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 93 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11064,7 +11151,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 135 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11086,7 +11173,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 89 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 90 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11097,7 +11184,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 108 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

@@ -155,9 +155,9 @@ Principe : les anciennes fiches qui regroupent plusieurs épices deviennent des 
 | Herbes fraîches | Persil ; Cerfeuil ; Ciboulette ; Estragon ; Basilic ; Coriandre (feuilles) ; Aneth ; Menthe | Fait |
 | Herbes fraîches | Thym ; Romarin ; Laurier ; Sauge ; Origan et marjolaine ; Sarriette | Fait |
 | Herbes fraîches | Livèche ; Hysope ; Verveine citronnelle et mélisse ; Shiso ; Citronnelle ; Feuilles de combava ; Feuilles de curry ; Coriandre longue ; Pandan | Fait |
-| Les épices : principes | Les épices de base (choisir, conserver, torréfier, moudre) | À réécrire |
-| Asie occidentale et Moyen-Orient | Safran ; Sumac, fenugrec, nigelle, mahaleb, citron noir (fiche famille) | À réécrire |
-| Asie occidentale et Moyen-Orient | Sumac ; Fenugrec ; Nigelle ; Mahaleb ; Citron noir | À créer |
+| Les épices : principes | Les épices de base (choisir, conserver, torréfier, moudre) | Fait |
+| Asie occidentale et Moyen-Orient | Safran ; Sumac, fenugrec, nigelle, mahaleb, citron noir (fiche famille) | Fait |
+| Asie occidentale et Moyen-Orient | Sumac ; Fenugrec ; Nigelle ; Mahaleb ; Citron noir | Fait |
 | Asie du Sud et de l'Est | Les poivres (fiche famille) ; Cannelle ; Cardamome ; Girofle et muscade (fiche famille) ; Badiane, gingembre, curcuma, galanga (fiche famille) | À réécrire |
 | Asie du Sud et de l'Est | Poivre de Sichuan et timut ; Poivre long et cubèbe ; Baies roses ; Clou de girofle ; Noix de muscade et macis ; Badiane ; Gingembre ; Curcuma ; Galanga ; Asa-fœtida ; Ajowan ; Amchur | À créer |
 | Méditerranée et Europe | Graines d'ombellifères (fiche famille) ; Genièvre et moutarde (fiche famille) | À réécrire |
@@ -220,6 +220,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 19/12/2026 | Étape 4, Herbes et épices, lot 4 : principes des épices, Moyen-Orient | Réécrits : Les épices de base (principes, tableau des fiches, fraudes : enquête européenne 2021), Safran (gabarit 9.4, AOP La Mancha et Kozani, source Wikipédia remplacée), Les épices du Moyen-Orient (fiche famille). Créés : Sumac, Fenugrec (épidémie de 2011), Nigelle, Mahaleb, Citron noir |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 3 : dernières herbes ; chapitre Herbes fraîches complet | Créés : Livèche, Hysope, Verveine citronnelle et mélisse, Shiso, Citronnelle, Feuilles de combava, Feuilles de curry, Coriandre longue, Pandan ; tous liés depuis la fiche famille |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 2 : herbes dures | Créés : Thym, Romarin (Salvia rosmarinus), Laurier (avec les lauriers toxiques), Sauge (thuyone), Origan et marjolaine, Sarriette ; liens ajoutés dans la fiche famille |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 1 : herbes tendres | Réécrit : Les herbes aromatiques (fiche famille, tableau de toutes les herbes). Créés : Persil, Cerfeuil, Ciboulette, Estragon, Basilic, Coriandre (feuilles), Aneth, Menthe (gabarit 9.4 : noms, goût et molécules, usages, plats, conservation, histoire, erreurs) |

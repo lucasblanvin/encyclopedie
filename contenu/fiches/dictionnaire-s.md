@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 89 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 90 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -76,6 +76,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sonde** : Thermomètre à pointe pour mesurer la température à cœur. → [Les modes de cuisson](fiche:modes-de-cuisson)
 - **Sorbais**, **mignon**, **quart** : Formats réduits du maroilles. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
 - **Sot-l'y-laisse** : Petit muscle tendre sur le dos, près de la cuisse. → [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille)
+- **Sotolon** : Molécule à odeur de sirop d'érable. → [Le fenugrec](fiche:fenugrec)
 - **Souci** (en : *pot marigold, calendula*) : Fleur orange, pétales en salade. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Soumbala** : Graines de néré fermentées. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Sous vide** : Cuisson en sachet étanche, à basse température précise. → [Thomas Keller](fiche:thomas-keller)
@@ -87,13 +88,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sporophore** (en : *fruiting body*) : La partie visible du champignon, que l'on mange. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Stagionatura** : Affinage. → [Le taleggio (AOP)](fiche:taleggio)
 - **Stichelton** : Bleu au lait cru, sans droit au nom. → [Le stilton (AOP)](fiche:stilton)
-- **Stigmate** : Partie femelle de la fleur, qui reçoit le pollen ; ce sont les filaments rouges. → [Le safran](fiche:safran)
+- **Stigmate** : Partie femelle de la fleur ; les filaments rouges. → [Le safran](fiche:safran)
 - **Stip** : Moucheté. → [L'édam (Edam Holland IGP)](fiche:edam)
 - **Stockfisch** (en : *stockfish*) : Cabillaud séché sans sel. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Stracchino** : Nom lombard de fromages jeunes à pâte molle. → [Le gorgonzola (AOP)](fiche:gorgonzola)
 - **Stracciatella** : Lambeaux de pâte filée dans la crème (de *stracciare*, déchirer). → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Street food** : Cuisine de rue. → [La street food, cuisine de rue du monde](fiche:street-food)
-- **Style** : La tige pâle qui relie les stigmates à la fleur. → [Le safran](fiche:safran)
+- **Style** : Partie pâle qui relie les stigmates à la fleur. → [Le safran](fiche:safran)
 - **Succédané de caviar** (en : *caviar substitute*) : Œufs d'autres poissons préparés comme du caviar. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Suer** (en : *to sweat*) : Cuire doucement sans coloration pour faire rendre l'eau. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [Bouillon de légumes](fiche:bouillon-legumes), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Sugo, ragù** : Sauce ; sauce à la viande longuement mijotée. → [L'Italie](fiche:italie)

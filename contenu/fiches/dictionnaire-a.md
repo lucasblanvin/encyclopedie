@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -55,7 +55,6 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Amchur** : Poudre de mangue verte séchée. → [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
 - **Amylose** (en : *amylose*) : Molécule d'amidon qui rend les grains fermes et séparés. → [Le riz](fiche:riz-produit)
 - **Anaphylaxie** : Réaction allergique grave, généralisée, qui peut être mortelle. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
-- **Anardana** : Graines de grenade séchées. → [Sumac, fenugrec, nigelle, mahaleb et citron noir](fiche:sumac-fenugrec-nigelle)
 - **Ancho** : Poblano séché. → [Les piments](fiche:les-piments)
 - **Anéthol** : Molécule de l'anis, de la badiane et du fenouil. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma)
 - **Anglaise** : Œuf battu avec un peu d'huile, sel et poivre, pour paner. → [Frire](fiche:frire)
