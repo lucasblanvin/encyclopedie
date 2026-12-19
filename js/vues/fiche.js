@@ -78,7 +78,7 @@ function rendreFiche(f, el, opts) {
         ${infos.length ? `<p class="infos">${infos.join(" · ")}</p>` : ""}
         ${r && r.grammage ? `<p class="infos">Grammage : ${esc(r.grammage)}</p>` : ""}
       </header>
-      ${meta.length ? `<dl class="meta">${meta.map(([k, l]) => `<div><dt>${l}</dt><dd>${f.type === "epice" && k === "nom_botanique" ? `<em>${esc(f[k])}</em>` : esc(f[k])}</dd></div>`).join("")}</dl>` : ""}
+      ${meta.length ? `<dl class="meta">${meta.map(([k, l]) => `<div><dt>${l}</dt><dd>${f.type === "epice" && k === "nom_botanique" ? `<em>${esc(f[k])}</em>` : window.mdEnLigne(String(f[k]))}</dd></div>`).join("")}</dl>` : ""}
       ${f.intro && !r ? `<div class="intro">${md(f.intro)}</div>` : ""}
       ${!r ? sommaireFiche : ""}
       ${onglets.length ? `<div class="onglets" role="tablist" aria-label="Sections de la fiche">${onglets.map(([v, l]) => `<button role="tab" data-onglet-choix="${v}" aria-selected="${v === (S.reglages.ongletDefaut || "ingredients")}">${v === "ingredients" ? `<span class="o-court">${l}</span><span class="o-long">Recette</span>` : l}</button>`).join("")}</div>` : ""}

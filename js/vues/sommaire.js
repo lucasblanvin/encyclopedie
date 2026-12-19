@@ -2,7 +2,7 @@
 import { S, sauver } from "../noyau/etat.js";
 import { ORDRE_SAISONS, SAISONS, TYPES } from "../noyau/libelles.js";
 import { $, $$, esc, fiche, index, largeEcran, principal, sommaire } from "../noyau/base.js";
-import { carteFiche, onglet, ouvrirCote, saisonActuelle, titre } from "../noyau/navigation.js";
+import { carteFiche, onglet, saisonActuelle, titre } from "../noyau/navigation.js";
 import { ENC } from "../noyau/enc.js";
 
 // ───────────── Accueil ─────────────
@@ -183,15 +183,7 @@ function outilsPartie(p) {
   });
 }
 
-// Fold déplié : dans une partie, une fiche touchée s'ouvre à droite ; le sommaire du chapitre reste à gauche.
-document.addEventListener("click", (e) => {
-  const a = e.target.closest(".chapitres .carte-fiche");
-  if (!a || !largeEcran.matches || !a.closest("#principal")) return;
-  e.preventDefault();
-  $$(".chapitres .carte-fiche.ouverte", principal).forEach((x) => x.classList.remove("ouverte"));
-  a.classList.add("ouverte");
-  ouvrirCote(a.dataset.fiche);
-});
+// Fold déplié : une fiche touchée s'ouvre en plein écran, comme sur le téléphone plié (choix de Lucas, 20/12/2026).
 
 // Pages enregistrées auprès de l'aiguillage (noyau/navigation.js)
 ENC.routes[""] = vueAccueil;

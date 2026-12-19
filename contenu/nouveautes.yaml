@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-20
+  titre: "Téléphone déplié : les fiches s'ouvrent en plein écran"
+  details:
+    - "Le partage de l'écran en deux (« À côté ») est supprimé : une fiche touchée dans une partie ou un lien vers une autre fiche s'ouvre désormais en grand"
+    - "Les noms en italique des en-têtes de fiche (autres noms, origine…) s'affichent correctement, sans astérisques"
+- date: 2026-12-20
   titre: "L'épicerie (4) : les vinaigres"
   details:
     - "Une fiche d'entrée « Les vinaigres » : fermentation, familles, acidité, usages (vinaigrette, réductions, pochage, pickles)"

@@ -241,6 +241,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 20/12/2026 | Appli | Demande de Lucas : sur le Fold déplié, plus de partage d'écran « À côté » ; fiches toujours en plein écran. Italiques des en-têtes corrigés |
 | 20/12/2026 | 4 | L'épicerie, lot 4 (vinaigres) : créées : Les vinaigres (famille), Le vinaigre balsamique (IGP et AOP), Le vinaigre de Xérès (AOP), Vinaigres de vin et de cidre (méthode d'Orléans), Vinaigres d'Asie |
 | 20/12/2026 | 4 | L'épicerie, lot 3 (huiles) : créées : Les huiles (famille), L'huile d'olive et ses 9 AOP, Huiles de graines, Huiles de noix et noisette, Huiles du monde, Margarines |
 | 19/12/2026 | 4 | L'épicerie, lot 2 (sucres) : fiche famille refaite ; créées : Sucres de canne et de betterave, Sucres de pâtisserie, Le miel, Le sirop d'érable, La mélasse de grenade |

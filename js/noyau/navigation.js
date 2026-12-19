@@ -45,13 +45,7 @@ async function routeInterne() {
 }
 window.addEventListener("hashchange", route);
 
-// Liens entre fiches : sur grand écran (Fold déplié), ouverture à côté.
-document.addEventListener("click", (e) => {
-  const a = e.target.closest("a.fl");
-  if (!a || a.classList.contains("dico") || !largeEcran.matches || !a.closest("#principal .fiche")) return;
-  e.preventDefault();
-  ouvrirCote(a.dataset.fiche);
-});
+// Liens entre fiches : toujours en plein écran (le panneau « À côté » n'est plus ouvert automatiquement, 20/12/2026).
 async function ouvrirCote(id) {
   let f;
   try { f = await fiche(id); } catch (e) { toast("Cette fiche n'est pas encore écrite"); return; }
