@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 68 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -82,6 +82,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Exsudat** (en : *drip loss, purge*) : Liquide rendu par un produit qui décongèle. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Extraction** : Passage des arômes et des matières du café dans l'eau. → [Le café](fiche:le-cafe)
 - **Extrait sec** (en : *dry matter*) : Ce qui reste du fromage sans son eau. → [Le brillat-savarin (IGP)](fiche:brillat-savarin)
+- **Extravecchio** : Traditionnel de plus de 25 ans. → [Le vinaigre balsamique : Modène et Reggio Emilia (IGP et AOP)](fiche:vinaigre-balsamique)
 
 ## Sources {.sources}
 

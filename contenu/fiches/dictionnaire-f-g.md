@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 141 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -29,6 +29,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Faux poivre** : Épice appelée poivre sans être un *Piper*. → [Les baies roses](fiche:baies-roses)
 - **Favisme** (en : *favism*) : Maladie génétique liée à un déficit en G6PD, aggravée par la consommation de fèves. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Fendant** : Vin blanc du Valais (chasselas). → [La raclette du Valais (AOP)](fiche:raclette-du-valais)
+- **Fermentation acétique** : Transformation de l'alcool en acide acétique. → [Les vinaigres](fiche:les-vinaigres)
+- **Fermentation en milieu solide** : Sans liquide libre. → [Les vinaigres d'Asie : riz, Zhenjiang, Shanxi, Sichuan](fiche:vinaigres-asie)
 - **Fermentation lactique** (en : *lactic fermentation*) : Transformation des sucres en acide lactique par des bactéries. → [Les choux](fiche:choux)
 - **Ferments du rouge** (en : *red smear bacteria*) : Bactéries qui colorent les croûtes lavées. → [Le munster ou munster-géromé (AOP)](fiche:munster)
 - **Feta** : « tranche ». → [La feta (AOP)](fiche:feta)
@@ -105,6 +107,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Garrigue** : Végétation basse et odorante du Midi. → [Les herbes de Provence](fiche:herbes-de-provence), [Le pélardon (AOP)](fiche:pelardon)
 - **Garum** : Sauce fermentée (à l'origine romaine, à base de poisson) ; Noma en fait avec toutes sortes de produits. → [René Redzepi](fiche:rene-redzepi)
 - **Gastéropode** (en : *gastropod*) : Mollusque à une coquille. → [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit)
+- **Gastrique** : Caramel décuit au vinaigre. → [Les vinaigres](fiche:les-vinaigres)
 - **Gastronomie moléculaire** : Étude scientifique des transformations des aliments en cuisine (Hervé This). → [Pierre Gagnaire](fiche:pierre-gagnaire)
 - **Genévrier** : Arbuste qui donne le genièvre. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines), [Le genièvre](fiche:genievre)
 - **Génoise** : Biscuit léger d'œufs entiers et de sucre montés au bain-marie, puis de farine. → [Génoise](fiche:genoise)

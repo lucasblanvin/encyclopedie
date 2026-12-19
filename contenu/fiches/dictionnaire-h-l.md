@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -45,6 +45,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Injera** : Galette de teff fermentée. → [Le berbéré](fiche:berbere)
 - **Insert** : Élément placé au cœur d'un entremets. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses), [Philippe Conticini](fiche:philippe-conticini)
 - **Inuline** (en : *inulin*) : Sucre de réserve du topinambour et du salsifis, que l'intestin ne digère pas. → [Les légumes racines et tubercules](fiche:legumes-racines)
+- **Invecchiato** : Vieilli (IGP, au moins 3 ans). → [Le vinaigre balsamique : Modène et Reggio Emilia (IGP et AOP)](fiche:vinaigre-balsamique)
 - **Inventaire** : Comptage des stocks. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
 - **Isot** : Piment d'Urfa. → [Les piments turcs et d'Alep](fiche:piments-turcs-alep)
 - **Isothiocyanate** : Molécule piquante de la moutarde, du raifort et du wasabi. → [Les graines de moutarde](fiche:graines-moutarde)
@@ -77,6 +78,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Khobz** : Pain. → [Le Maroc](fiche:maroc)
 - **Kili** : Autre nom du poivre de Selim. → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
 - **Kimchi** : Légumes salés et fermentés. → [Le gochugaru](fiche:gochugaru)
+- **Komezu** : Vinaigre de riz japonais. → [Les vinaigres d'Asie : riz, Zhenjiang, Shanxi, Sichuan](fiche:vinaigres-asie)
 - **Komijnekaas** : Fromage au cumin (Leyde) (repère du manuel). → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
 - **Korarima** : Cardamome d'Éthiopie. → [Le berbéré](fiche:berbere), [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Kretek** : Cigarette indonésienne au girofle. → [Le clou de girofle](fiche:clou-de-girofle)

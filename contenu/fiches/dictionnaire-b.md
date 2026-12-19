@@ -30,7 +30,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Barista** : Spécialiste de la préparation du café. → [Le café](fiche:le-cafe)
 - **Baserrikoa** : De ferme (basque). → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Bâtonnets** : Taillage en petites baguettes ; la jardinière mesure 4 à 5 mm d'épaisseur et 3,5 à 5 cm de long. → [Les taillages des légumes](fiche:taillages-legumes)
-- **Batterie** : Ensemble des ustensiles de cuisson. → [La brigade de cuisine](fiche:brigade), [Le matériel de cuisine](fiche:materiel-cuisine)
+- **Batterie** : Ensemble des ustensiles de cuisson. → [La brigade de cuisine](fiche:brigade), [Le matériel de cuisine](fiche:materiel-cuisine), [Le vinaigre balsamique : Modène et Reggio Emilia (IGP et AOP)](fiche:vinaigre-balsamique)
 - **Battitura** : L'expertise des meules au petit marteau. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Battuto** : En Italie, hachis aromatique cru (oignon, carotte, céleri, parfois ail ou pancetta) ; cuit doucement dans la matière grasse, il devient le soffritto. → [L'Italie](fiche:italie)
 - **Bavarois** : Entremets à base de crème anglaise ou de purée de fruits, gélatine et crème fouettée. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses)

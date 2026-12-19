@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 59 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -16,6 +16,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Da tavola** / **da grattugia** : De table / à râper. → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Dal** : Légumineuse sèche, et le plat qu'on en fait. → [L'Inde](fiche:inde), [Le panch phoron](fiche:panch-phoron)
+- **Daqu** : Levain de céréales chinois. → [Les vinaigres d'Asie : riz, Zhenjiang, Shanxi, Sichuan](fiche:vinaigres-asie)
 - **Darne** (en : *steak, cross-section cut*) : Tranche épaisse d'un gros poisson rond, coupée perpendiculairement à l'arête. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Dashi** (en : *dashi*) : Bouillon japonais de kombu et de bonite. → [Les algues](fiche:les-algues)
 - **DDM** : Date de durabilité minimale. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage)
@@ -30,6 +31,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Déglacer** : Dissoudre les sucs avec un liquide. → [Fond brun de veau](fiche:fond-brun-veau), [Sauter, sauter déglacer](fiche:sauter)
 - **Dégorger** (en : *to soak, to purge*) : Faire tremper pour éliminer le sang ou l'eau. → [Les abats](fiche:abats), [Fumet de poisson](fiche:fumet-poisson), [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
 - **Dégraisser** : Retirer la graisse qui remonte en surface. → [Fond blanc de veau](fiche:fond-blanc-veau)
+- **Degré** : Teneur en acide acétique. → [Les vinaigres](fiche:les-vinaigres)
 - **Degré Brix** : Pourcentage de sucre d'un liquide. → [Le sirop d'érable et les autres sirops (agave, riz, datte)](fiche:sirop-erable)
 - **Délactosage** : Lavage du caillé pour en retirer une partie du lactose. → [La raclette de Savoie (IGP)](fiche:raclette-de-savoie)
 - **Délayer** : Mélanger une poudre à un liquide froid. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon)
@@ -61,6 +63,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Djar** : Poivre de Selim (wolof). → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
 - **DLC** : Date limite de consommation. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage)
 - **Dolce** / **piccante** : Doux / piquant. → [Le gorgonzola (AOP)](fiche:gorgonzola)
+- **DOP** : AOP en italien. → [Le vinaigre balsamique : Modène et Reggio Emilia (IGP et AOP)](fiche:vinaigre-balsamique)
 - **DOP, IGP** : Appellation et indication géographique protégées. → [L'Italie](fiche:italie)
 - **Dorer** : Badigeonner de dorure (œuf battu) pour donner une belle couleur à la cuisson ; aussi : colorer en cuisant. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Dorure** (en : *egg wash*) : Œuf battu passé au pinceau pour faire briller. → [L'œuf de poule](fiche:oeuf)

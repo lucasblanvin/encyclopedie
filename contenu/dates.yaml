@@ -307,6 +307,7 @@ les-huitres: {publie: avant-reprise, revu: 2026-12-17}
 les-piments: {publie: avant-reprise, revu: 2026-12-19}
 les-poissons: {publie: avant-reprise, revu: 2026-12-17}
 les-sels: {publie: 2026-12-19}
+les-vinaigres: {publie: 2026-12-19}
 les-volailles: {publie: avant-reprise, revu: 2026-12-17}
 les-whiskys: {publie: avant-reprise}
 lever-filets: {publie: avant-reprise}
@@ -590,7 +591,11 @@ veau: {publie: 2026-12-17, revu: 2026-12-18}
 veau-artichauts-risdonne: {publie: avant-reprise}
 verveine-melisse: {publie: 2026-12-19}
 viandes-boucherie: {publie: avant-reprise, revu: 2026-12-17}
+vinaigre-balsamique: {publie: 2026-12-19}
 vinaigre-butternut-noma: {publie: avant-reprise}
+vinaigre-xeres: {publie: 2026-12-19}
+vinaigres-asie: {publie: 2026-12-19}
+vinaigres-vin-cidre: {publie: 2026-12-19}
 vinaigrette-sauces-froides: {publie: avant-reprise}
 vinification: {publie: avant-reprise}
 vins-allemagne: {publie: avant-reprise}

@@ -19,8 +19,8 @@ L'**épicerie** réunit les produits secs ou stables qui servent à **assaisonne
 | --- | --- | --- |
 | Sels | Sel gemme, sel marin, raffiné, iodé ; fleur de sel ; sels du monde ; sel nitrité | [Les sels](fiche:les-sels) · [La fleur de sel et les sels de l'Atlantique](fiche:fleur-de-sel-guerande) · [Les sels du monde](fiche:sels-du-monde) · [Le sel nitrité](fiche:sel-nitrite) |
 | Sucres et produits sucrants | Sucres de betterave et de canne, sucres de pâtisserie, miel, sirops | [Les sucres](fiche:sucres) |
-| Huiles | Olive, graines, noix, huiles du monde ; point de fumée | [Beurre et matières grasses](fiche:beurre-matieres-grasses) |
-| Vinaigres | Vin, xérès, cidre, balsamique, alcool, riz | (ci-dessous) |
+| Huiles | Olive, graines, noix, huiles du monde ; point de fumée | [Les huiles](fiche:les-huiles) |
+| Vinaigres | Vin, xérès, cidre, balsamique, alcool, riz | [Les vinaigres](fiche:les-vinaigres) |
 | Moutardes et condiments | Moutardes, sauces d'Asie, condiments du monde, câpres et cornichons | [Les graines de moutarde](fiche:graines-moutarde) |
 | Cacao et chocolat | Fèves, poudre, chocolats | [La ganache](fiche:ganache-chocolat) |
 | Conserves et produits d'épicerie | Gammes de produits, conserves, gélifiants, levures | [Les gammes de produits](fiche:produits-semi-elabores) |

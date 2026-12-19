@@ -1,6 +1,14 @@
 {
- "version": "65d725245f",
+ "version": "25e8e9fe20",
  "nouveautes": [
+  {
+   "date": "2026-12-20",
+   "titre": "L'épicerie (4) : les vinaigres",
+   "details": [
+    "Une fiche d'entrée « Les vinaigres » : fermentation, familles, acidité, usages (vinaigrette, réductions, pochage, pickles)",
+    "Quatre nouvelles fiches : le balsamique (IGP et AOP), le Xérès (AOP), les vinaigres de vin et de cidre (méthode d'Orléans), les vinaigres d'Asie"
+   ]
+  },
   {
    "date": "2026-12-20",
    "titre": "L'épicerie (3) : les huiles",
@@ -1400,5 +1408,5 @@
    ]
   }
  ],
- "fiches": 612
+ "fiches": 617
 }

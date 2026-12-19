@@ -405,7 +405,7 @@ livres:
       fiches: [les-huiles, huile-olive, huiles-graines, huiles-noix-noisette, huiles-du-monde, margarines]
     - id: vinaigres
       titre: Vinaigres
-      fiches: []
+      fiches: [les-vinaigres, vinaigre-balsamique, vinaigre-xeres, vinaigres-vin-cidre, vinaigres-asie]
     - id: moutardes-condiments
       titre: Moutardes et condiments
       fiches: []
