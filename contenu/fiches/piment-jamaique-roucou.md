@@ -1,104 +1,130 @@
 ---
 id: piment-jamaique-roucou
 type: epice
-titre: Les épices des Amériques (piment de la Jamaïque, roucou, tonka…)
-nom_origine: pimienta (espagnol) ; urucu (tupi, pour le roucou)
+charte: 2
+titre: "Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)"
+nom_botanique: "Vanilla planifolia ; Pimenta dioica ; Bixa orellana ; Dipteryx odorata"
+autres_noms: "Allspice, annatto ou achiote, tonka bean"
+origine: "Amérique centrale, Caraïbes, Amazonie"
+famille_aromatique: "Épices douces, chaudes et colorantes"
 niveau: BP
-resume: "Ce que les Amériques ont donné aux épices du monde : la vanille et les piments (fiches à part), le piment de la Jamaïque (« toute-épice »), le roucou (achiote) qui colore en rouge, la fève tonka (à doser avec soin), l'épazote et les mélanges des Antilles."
-nom_botanique: Pimenta dioica (piment de la Jamaïque) ; Bixa orellana (roucou) ; Dipteryx odorata (fève tonka)
-autres_noms: allspice, pimienta gorda, quatre-épices (en grain) ; achiote, annatto, urucum ; cumaru
-origine: Caraïbes, Amérique centrale et du Sud
-famille_aromatique: Épices chaudes et colorantes
+difficulte: 1
+badges: []
+resume: "Les épices nées sur le continent américain : la vanille, le piment de la Jamaïque (toute-épice), le roucou colorant (E160b) et la fève tonka riche en coumarine, avec les autres aromates (épazote, culantro, bois d'Inde) et les mélanges des Antilles et d'Amérique latine. Chaque épice a sa fiche."
 saisons: [toute-annee]
-tags: [épice, Amériques, piment de la Jamaïque, allspice, roucou, achiote, tonka, jerk, colombo, cochinita pibil]
+allergenes: []
+tags: [épice, Amériques, vanille, piment de la Jamaïque, roucou, achiote, tonka, colombo, jerk]
 ---
-Les Amériques ont donné au monde deux des épices les plus utilisées : la **vanille** (voir [la vanille](fiche:vanille)) et les **piments** (voir le chapitre des piments). Cette fiche présente les autres grandes épices du continent.
+Le continent américain a donné au monde la **vanille**, le **cacao**, les **piments**, mais aussi des épices moins connues en France : le **piment de la Jamaïque**, le **roucou** et la **fève tonka**. Cette fiche les compare et présente les mélanges des Antilles et d'Amérique latine ; chaque épice a sa fiche détaillée (les piments ont leur chapitre).
 
-## Le piment de la Jamaïque
+## Les quatre épices
 
-- **Ce que c'est** : la baie séchée d'un arbre des Caraïbes et d'Amérique centrale, de la famille du giroflier (Myrtacées). Elle ressemble à un gros grain de poivre brun, lisse.
-- **Le goût** : il rappelle à lui seul le **girofle**, la **cannelle**, la **muscade** et le poivre : d'où ses noms de « toute-épice » (*allspice* en anglais) et, en grain, de « quatre-épices ». Attention : le **quatre-épices** français en poudre est souvent un **mélange** (poivre, muscade, girofle, cannelle), pas cette baie. Vérifier l'étiquette.
-- **Ce n'est pas un piment** : il ne pique pas. Son nom vient de l'espagnol *pimienta*, « poivre ».
-- **En cuisine** : le **jerk** jamaïcain (marinade de poulet ou de porc au piment de la Jamaïque, piment scotch bonnet, thym, ciboule), les soupes et ragoûts antillais, les boudins, les terrines et pâtés, les saumures et harengs marinés scandinaves, les pains d'épices et gâteaux de Noël anglais, le chili de Cincinnati. Entier dans les marinades ; moulu au moment.
+| Épice | Plante, partie | Goût | Usage phare | Fiche |
+| --- | --- | --- | --- | --- |
+| Vanille | Gousse d'une orchidée | Doux, sucré, boisé | Crème anglaise, pâtisserie | [La vanille](fiche:vanille) |
+| Piment de la Jamaïque | Baie séchée (Myrtacées) | Girofle, cannelle, muscade, poivre | Jerk, ragoûts, saumures | [Le piment de la Jamaïque](fiche:piment-jamaique) |
+| Roucou | Graines enrobées de pulpe rouge | Discret ; surtout colorant (E160b) | Huile rouge, cochinita pibil | [Le roucou](fiche:roucou) |
+| Fève tonka | Graine d'un arbre d'Amazonie | Amande amère, vanille, foin | Pâtisserie, à doser très peu | [La fève tonka](fiche:feve-tonka) |
 
-## Le roucou (achiote)
+## Nom botanique et autres noms
 
-- **Ce que c'est** : les graines d'un arbuste d'Amérique tropicale, *Bixa orellana*, enrobées d'une **pulpe rouge orangé**. Les peuples amérindiens s'en servaient pour se peindre le corps.
-- **Le goût** : discret (terreux, légèrement poivré et floral) ; c'est surtout un **colorant**, autorisé comme additif sous le nom de **rocou, bixine, norbixine (E160b)**. Il colore la **mimolette**, le cheddar orangé, le red leicester et de nombreux produits industriels.
-- **En cuisine** :
-  - **Huile de roucou** : faire chauffer doucement les graines dans l'huile (sans les brûler), filtrer ; l'huile devient rouge.
-  - **Pâte d'achiote** (*recado rojo*) du Yucatán : roucou broyé avec agrumes amers, ail, épices ; pour la **cochinita pibil** (porc mariné et cuit en feuille de bananier) et les tacos al pastor.
-  - **Antilles et Guyane** : colore les blaff, les courts-bouillons, le riz.
-- **Il tache** fortement : planches, mains, tissus.
+- **Piment de la Jamaïque** : ce n'est pas un piment, il ne pique pas.
+- **Quatre-épices** : en grain, autre nom du piment de la Jamaïque ; en poudre, souvent un mélange français (voir [les mélanges de France](fiche:melanges-france)).
 
-## La fève tonka
+## Description et production
 
-- **Ce que c'est** : la graine d'un grand arbre d'Amazonie (*Dipteryx odorata*), noire, ridée, de la taille d'une amande.
-- **Le goût** : très puissant : **amande amère**, vanille, caramel, foin coupé, tabac blond.
-- **En cuisine** : pâtisserie (crèmes, ganaches, glaces, desserts au chocolat), parfois avec le gibier ou les crustacés. **Râper** à la râpe à muscade, comme la muscade.
-- **Sécurité** : elle est très riche en **coumarine** (voir [la cannelle](fiche:cannelle)), qui peut abîmer le foie à forte dose. Aux États-Unis, la coumarine est interdite dans les aliments, ce qui écarte la tonka ; en Europe, elle n'est pas interdite, mais elle se dose **avec parcimonie** : un peu de fève râpée pour une crème entière, jamais à la cuillère.
+- **Les autres aromates américains** :
+- **Épazote** : herbe mexicaine au goût puissant pour les haricots noirs (repère du manuel).
+- **Feuilles d'avocatier** (Mexique), **culantro** (*Eryngium foetidum*, Caraïbes et Amérique latine), **bois d'Inde** (feuilles de *Pimenta racemosa*, Antilles) (repère du manuel).
+- **Cacao** : graine fermentée et torréfiée, à l'origine du chocolat.
 
-## Les autres épices et aromates américains
+## Goût et arômes
 
-- **Épazote** : herbe mexicaine au goût puissant (anisé, résineux) pour les haricots noirs.
-- **Feuilles d'avocatier** (Mexique), **culantro** (*Eryngium foetidum*, Caraïbes et Amérique latine), **bois d'Inde** (feuilles de *Pimenta racemosa*, Antilles).
-- **Cacao** : graine fermentée et torréfiée, à l'origine du chocolat (voir les fiches chocolat de la pâtisserie).
+- Des plus doux (vanille) aux plus puissants (tonka), en passant par le chaud (piment de la Jamaïque) et le neutre (roucou).
 
-## Les mélanges des Antilles et d'Amérique latine
+## Choisir : qualités et fraudes
 
-| Mélange | Pays | Composition type |
-| --- | --- | --- |
-| **Colombo** | Antilles françaises | Curcuma, coriandre, cumin, moutarde, fenugrec, poivre, riz grillé… ; arrivé avec les travailleurs indiens au XIXe siècle |
-| **Jerk** | Jamaïque | Piment de la Jamaïque, scotch bonnet, thym, ciboule, ail |
-| **Recado rojo** | Mexique (Yucatán) | Roucou, agrumes amers, ail, cumin, origan |
-| **Adobo** | Mexique, Philippines | Piments séchés, vinaigre, ail, épices |
-| **Sazón** | Porto Rico | Roucou, coriandre, cumin, ail, origan |
+- Chez un épicier sérieux, avec l'origine et le nom botanique.
+
+## Usages
+
+- **Vanille** : fendre, gratter, infuser.
+- **Piment de la Jamaïque** : entier dans les marinades, moulu au moment.
+- **Roucou** : chauffé doucement dans l'huile, puis filtré.
+- **Tonka** : râpée comme la muscade, en très petite quantité.
+
+## Plats emblématiques
+
+- **Jerk** jamaïcain, **cochinita pibil** (Yucatán), **colombo** (Antilles), **blaff** (repère du manuel pour le blaff).
 
 ## Accords aromatiques
 
-- **Piment de la Jamaïque** : porc, poulet, bœuf, patate douce, banane plantain, ananas, rhum, piment, thym, ail.
-- **Roucou** : porc, poulet, poisson, riz, agrumes, ail, origan.
-- **Tonka** : chocolat, café, caramel, vanille, fruits rouges, abricot, lait.
+Vanille : lait, œuf, chocolat. Piment de la Jamaïque : porc, poulet, piment, thym. Roucou : porc, poulet, riz, agrumes amers. Tonka : chocolat, fruits rouges, café.
 
-## Allergènes {.hygiene}
+## Mélanges
 
-Le **colombo** contient souvent de la **moutarde** (allergène majeur). Lire l'étiquette des mélanges du commerce.
+| Mélange | Pays | Composition type |
+| --- | --- | --- |
+| **Colombo** | Antilles françaises | Curcuma, coriandre, cumin, moutarde, fenugrec, poivre, riz grillé… |
+| **Jerk** | Jamaïque | Piment de la Jamaïque, piment scotch bonnet, thym, ciboule, ail |
+| **Recado rojo** | Mexique (Yucatán) | Roucou, agrumes amers, ail, cumin, origan |
+| **Adobo** | Mexique | Piments séchés, vinaigre, ail, épices |
+| **Sazón** | Porto Rico | Roucou, coriandre, cumin, ail, origan |
 
-## Conservation
+Compositions indicatives (repère du manuel).
 
-Baies et graines entières : un à deux ans en boîte hermétique, à l'abri de la lumière. Fèves tonka : très longtemps au sec.
+## Conservation {.hygiene}
 
-## Conseils de pro
+- Baies, graines et fèves entières : un à deux ans en boîte hermétique ; vanille en tube de verre (repère du manuel).
 
-- Pour parfumer un pain d'épices « à l'ancienne », moudre quelques baies de piment de la Jamaïque avec la cannelle et le girofle.
-- Pour une huile de roucou, chauffer à feu **doux** : les graines brûlées donnent une huile amère et brune.
-- Râper la tonka **au dernier moment** dans la crème chaude, puis goûter avant d'en remettre.
+## Pourquoi ça marche {.science}
 
-## Erreurs à éviter
+- **La coumarine de la tonka** : interdite dans les aliments aux États-Unis, encadrée en Europe ; la fève se dose avec parcimonie.
 
-- Confondre piment de la Jamaïque et piment : il ne pique pas.
-- Confondre le quatre-épices en baie et le mélange quatre-épices.
-- Surdoser la tonka : amertume et risque pour la santé.
+## Histoire {.histoire}
+
+- **Le piment de la Jamaïque** a été découvert par les Européens en Jamaïque, lors des voyages de Christophe Colomb.
+- **La vanille** quitte le Mexique grâce à la pollinisation manuelle mise au point à La Réunion en 1841.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Plat brûlant attendu | « Piment » de la Jamaïque pris pour un piment | Il ne pique pas | Ajouter un vrai piment |
+| Taches rouges | Roucou sur planche et tissus | Gants, planche dédiée | Laver vite |
+| Excès de coumarine | Tonka dosée à la cuillère | Râper très peu | Diluer, refaire |
 
 ## Vocabulaire
 
-- **Allspice** : piment de la Jamaïque (anglais).
-- **Achiote** : roucou (Mexique) ; **annatto** (anglais).
-- **Recado** : pâte d'épices du Yucatán.
-- **Bois d'Inde** : feuilles aromatiques des Antilles.
+- **Achiote** : roucou.
+- **Allspice** : piment de la Jamaïque.
+- **Recado rojo** : pâte d'achiote du Yucatán.
+- **Coumarine** : molécule odorante de la tonka et de la cannelle casse.
+
+## Recettes du manuel
+
+- Les recettes qui l'emploient seront rattachées au fil de la reprise du livre des recettes.
+
+## Voir aussi {.voir}
+
+- [La vanille](fiche:vanille) · [Le piment de la Jamaïque](fiche:piment-jamaique) · [Le roucou](fiche:roucou) · [La fève tonka](fiche:feve-tonka) · [Les piments](fiche:les-piments) · [Les épices de base](fiche:epices-bases)
 
 ## À retenir {.retenir}
 
-| Épice | Repère |
+| Point | À retenir |
 | --- | --- |
-| Piment de la Jamaïque | Baie ; goût girofle-cannelle-muscade ; ne pique pas ; jerk |
-| Roucou | Graines colorantes rouges (E160b) ; huile de roucou, cochinita pibil ; tache |
-| Tonka | Amande amère-vanille ; riche en coumarine ; à râper avec parcimonie |
-| Colombo | Mélange des Antilles, d'origine indienne |
+| Vanille | Orchidée ; fendre, gratter, infuser |
+| Piment de la Jamaïque | Toute-épice ; ne pique pas |
+| Roucou | Colorant E160b ; tache |
+| Tonka | Coumarine ; doser très peu |
+| Mélanges | Colombo, jerk, recado rojo |
 
 ## Sources {.sources}
 
+- Drugs.com, monographie *Allspice* (2024) : cultivé au Mexique, au Honduras, à Trinité, à Cuba et en Jamaïque ; la Jamaïque premier producteur ; 1 à 4 % d'huile dans les baies, 60 à 80 % d'eugénol.
+- FAO, JECFA, monographie *Annatto extracts* : colorant tiré de la couche externe des graines de *Bixa orellana* ; pigment principal cis-bixine (caroténoïde) dans l'enrobage résineux ; utilisé depuis plus de 200 ans en Europe et en Amérique du Nord, surtout pour les fromages.
 - Règlement (CE) n° 1333/2008 sur les additifs alimentaires (annexe II) : rocou, bixine, norbixine, E160b.
-- Anses, « Compléments alimentaires à base de plantes contenant de la coumarine » (2021) : coumarine présente dans la cannelle, la fève tonka et le mélilot ; atteintes hépatiques à forte dose.
-- Agence canadienne d'inspection des aliments, études ciblées sur la coumarine : présence dans la fève tonka.
-- Larousse gastronomique : piment de la Jamaïque, roucou, colombo.
+- PROSEA (*Plant Resources of South-East Asia*), fiche *Dipteryx odorata* : Légumineuses, originaire d'Amérique du Sud (affluents de l'Orénoque : Brésil, Colombie, Guyanes, Venezuela) ; fèves trempées plusieurs jours dans le rhum puis séchées, couvertes de cristaux de coumarine, odeur de foin coupé ; 2 à 3 % de coumarine.
+- 21 CFR § 189.130 (États-Unis) : tout aliment contenant de la coumarine ajoutée, telle quelle ou par la fève tonka ou son extrait, est considéré comme falsifié (arrêté du 5 mars 1954).
+- Règlement (CE) n° 1334/2008 sur les arômes, annexe III : la coumarine ne doit pas être ajoutée telle quelle aux aliments ; teneurs maximales dans les aliments composés, par exemple 5 mg/kg dans les desserts, 15 mg/kg dans la pâtisserie fine, 20 mg/kg dans les céréales du petit-déjeuner.
+- Larousse gastronomique : vanille, piment de la Jamaïque, roucou, colombo, usages classiques.

@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 68 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -14,6 +14,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 ## E
 
+- **E160b** : Code additif du rocou. → [Le roucou (achiote)](fiche:roucou)
 - **Eau de fleur d'oranger** (en : *orange blossom water*) : Eau aromatique distillée des fleurs de bigaradier. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Eau dure** : Riche en calcaire (calcium et magnésium). → [Les eaux](fiche:les-eaux)
 - **Eau pétillante** : Gazeuse. → [Les eaux](fiche:les-eaux)
@@ -22,7 +23,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Écaler** : Retirer la coquille. → [Les cuissons des œufs](fiche:oeufs-cuissons)
 - **Échalion** (en : *banana shallot, echalion*) : Oignon allongé vendu à tort comme une échalote. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Échalote grise** : Variété au goût plus fin et plus marqué, traditionnelle du beurre blanc. → [Le beurre blanc](fiche:beurre-blanc)
-- **Échaudage, étuvage** : Les deux premières étapes de la préparation des gousses. → [La vanille](fiche:vanille)
+- **Échaudage, étuvage** : Premières étapes de préparation. → [La vanille](fiche:vanille)
 - **Échauder** (en : *to scald*) : Plonger dans l'eau très chaude pour retirer poils et peau. → [Les abats](fiche:abats)
 - **Échelle de Scoville** (en : *Scoville scale*) : Mesure de la force du piquant des piments. → [Le piment d'Espelette](fiche:piment-espelette)
 - **Échinococcose** (en : *echinococcosis*) : Maladie due à un parasite du renard. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
@@ -75,7 +76,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Étoile verte** : Distinction du guide Michelin pour les restaurants engagés dans une gastronomie durable. → [Massimo Bottura](fiche:massimo-bottura)
 - **Étouffée** : Cuisson à l'étouffée : à couvert, à feu doux, presque sans liquide, l'aliment cuisant dans sa propre vapeur. → [Les modes de cuisson](fiche:modes-de-cuisson)
 - **Étuver** : Cuire à couvert dans sa propre eau. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
-- **Eugénol** : Molécule aromatique du girofle. → [Le clou de girofle](fiche:clou-de-girofle), [Le girofle, la muscade et le macis](fiche:girofle-muscade)
+- **Eugénol** : Molécule aromatique du girofle. → [Le clou de girofle](fiche:clou-de-girofle), [Le girofle, la muscade et le macis](fiche:girofle-muscade), [Le piment de la Jamaïque (toute-épice)](fiche:piment-jamaique)
 - **Éveiner** (en : *to devein*) : Retirer les veines du foie. → [Le foie gras](fiche:foie-gras-produit)
 - **Évider** (en : *to core*) : Retirer le cœur ou l'intérieur d'un fruit ou d'un légume (pomme, tomate) pour le garnir ou le cuire. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes), [Tarte Tatin](fiche:tarte-tatin)
 - **Exsudat** (en : *drip loss, purge*) : Liquide rendu par un produit qui décongèle. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)

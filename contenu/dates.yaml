@@ -186,6 +186,7 @@ ferran-adria: {publie: avant-reprise}
 feta: {publie: avant-reprise, revu: 2026-12-18}
 feuilles-combava: {publie: 2026-12-19}
 feuilles-curry: {publie: 2026-12-19}
+feve-tonka: {publie: 2026-12-19}
 ficeler-barder-larder: {publie: avant-reprise}
 fiche-technique-economat: {publie: avant-reprise}
 financier-roquette-gagnaire: {publie: avant-reprise}
@@ -391,7 +392,8 @@ picodon: {publie: 2026-12-18, revu: 2026-12-19}
 pierre-gagnaire: {publie: avant-reprise}
 pierre-herme: {publie: avant-reprise}
 piment-espelette: {publie: avant-reprise, revu: 2026-12-17}
-piment-jamaique-roucou: {publie: avant-reprise}
+piment-jamaique: {publie: 2026-12-19}
+piment-jamaique-roucou: {publie: avant-reprise, revu: 2026-12-19}
 pizza-margherita: {publie: avant-reprise}
 plantes-sauvages: {publie: avant-reprise, revu: 2026-12-17}
 pocher-vapeur: {publie: avant-reprise}
@@ -458,6 +460,7 @@ romesco-andres: {publie: avant-reprise}
 roquefort: {publie: avant-reprise, revu: 2026-12-18}
 roti-legumes-algues-lhorphelin: {publie: avant-reprise}
 rotir: {publie: avant-reprise}
+roucou: {publie: 2026-12-19}
 rougail-rangama: {publie: avant-reprise}
 roux: {publie: avant-reprise, revu: 2026-12-17}
 safran: {publie: avant-reprise, revu: 2026-12-19}
@@ -551,7 +554,7 @@ truffes-produit: {publie: 2026-12-17, revu: 2026-12-18}
 truite-fumee-meder: {publie: avant-reprise}
 vacherin-fribourgeois: {publie: 2026-12-18, revu: 2026-12-19}
 valencay: {publie: 2026-12-18, revu: 2026-12-19}
-vanille: {publie: avant-reprise}
+vanille: {publie: avant-reprise, revu: 2026-12-19}
 veau: {publie: 2026-12-17, revu: 2026-12-18}
 veau-artichauts-risdonne: {publie: avant-reprise}
 verveine-melisse: {publie: 2026-12-19}

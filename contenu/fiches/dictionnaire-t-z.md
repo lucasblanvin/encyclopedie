@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 114 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -106,8 +106,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## V
 
 - **Vacherin** : Nom de plusieurs fromages de vache de l'arc jurassien. → [Le mont d'or ou vacherin du Haut-Doubs (AOP)](fiche:mont-d-or)
-- **Vanille Bourbon** : Vanille *planifolia* de l'océan Indien (de l'ancien nom de La Réunion). → [La vanille](fiche:vanille)
-- **Vanilline** : La principale molécule aromatique de la vanille, aussi fabriquée industriellement. → [La vanille](fiche:vanille)
+- **Vanilline** : Principale molécule aromatique de la vanille. → [La vanille](fiche:vanille)
 - **Vanner** : Remuer une sauce qui refroidit. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Velouté et sauces blanches dérivées](fiche:sauce-veloutee)
 - **Veau sous la mère** (en : *suckler-reared veal*) : Veau qui tète le lait au pis de sa mère jusqu'à l'abattage. → [Le veau](fiche:veau)
 - **Velho** : Vieux, affiné. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)

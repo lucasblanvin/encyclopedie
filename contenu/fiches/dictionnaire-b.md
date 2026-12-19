@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 93 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -46,6 +46,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Beurre blanc** : Réduction d'échalote, de vin blanc et de vinaigre, montée au beurre froid. → [Le beurre blanc](fiche:beurre-blanc)
 - **Beurre clarifié** (en : *clarified butter*) : Beurre fondu débarrassé de son petit-lait ; il supporte mieux la chaleur. → [Les roux (blanc, blond, brun)](fiche:roux), [La sauce béarnaise](fiche:sauce-bearnaise)
 - **Beurre clarifié** (en : *clarified butter*) ; **ghee** : Beurre clarifié cuit plus longuement, de la cuisine indienne. → [Le beurre et les matières grasses](fiche:beurre-matieres-grasses)
+- **Beurre de tonka** : Matière grasse de la fève. → [La fève tonka](fiche:feve-tonka)
 - **Beurre manié** : Beurre mélangé à froid avec de la farine, ajouté en fin de cuisson pour lier rapidement une sauce. → [Les roux (blanc, blond, brun)](fiche:roux)
 - **Beurre noisette** : Beurre cuit jusqu'à une couleur et une odeur de noisette. → [La sauge](fiche:sauge), [Sole meunière](fiche:sole-meuniere)
 - **Bhuna** : Faire revenir jusqu'à ce que l'huile se sépare. → [L'Inde](fiche:inde)
@@ -58,13 +59,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bisque** (en : *bisque*) : Potage de crustacés. → [Les crustacés (le produit)](fiche:les-crustaces), [Préparer et cuire les crustacés](fiche:preparer-crustaces)
 - **Bistronomie** : Contraction de bistrot et gastronomie. → [Histoire de la cuisine française](fiche:histoire-cuisine-francaise)
 - **Bivalve** : Mollusque à deux coquilles. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages)
+- **Bixine** : Pigment orange du roucou. → [Le roucou (achiote)](fiche:roucou)
 - **Blaff** : Poisson poché dans un bouillon citronné et pimenté (Antilles). → [La coriandre longue](fiche:coriandre-longue)
 - **Blanc** (en : *blanc, flour and lemon cooking liquid*) : Eau, farine et citron pour cuire sans noircir. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Blanchir** (en : *to whisk until pale*) : Plonger dans l'eau bouillante (ou départ à froid) puis rafraîchir ; ou fouetter jaunes et sucre. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits), [Crème pâtissière et ses dérivées](fiche:creme-patissiere), [Fond blanc de volaille](fiche:fond-blanc-volaille), [L'œuf de poule](fiche:oeuf)
 - **Blanquette** : Ragoût blanc : viande cuite dans un fond blanc, sans coloration, liée à la crème et aux jaunes. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Les ragoûts (bruns et blancs)](fiche:ragouts)
 - **Blue Stilton** / **White Stilton** : Bleu / non persillé. → [Le stilton (AOP)](fiche:stilton)
 - **Boerenkaas** : Fromage de ferme au lait cru. → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
-- **Bois d'Inde** : Feuilles aromatiques des Antilles. → [Les épices des Amériques (piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou)
 - **Boîte chaude** : Mont d'or cuit au four dans sa boîte. → [Le mont d'or ou vacherin du Haut-Doubs (AOP)](fiche:mont-d-or)
 - **Bol** : Boule. → [L'édam (Edam Holland IGP)](fiche:edam)
 - **Bon** : Ticket de commande. → [Le service, les annonces et la mise en place](fiche:annonces-service)

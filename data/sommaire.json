@@ -4634,34 +4634,84 @@
      "titre": "Épices des Amériques",
      "fiches": [
       {
+       "id": "piment-jamaique-roucou",
+       "titre": "Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Les épices nées sur le continent américain : la vanille, le piment de la Jamaïque (toute-épice), le roucou colorant (E160b) et la fève tonka riche en coumarine, avec les autres aromates (épazote, culantro, bois d'Inde) et les mélanges des Antilles et d'Amérique latine. Chaque épice a sa fiche.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 290,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "revu": "2026-12-19"
+      },
+      {
        "id": "vanille",
        "titre": "La vanille",
        "type": "epice",
        "niveau": "CAP",
-       "resume": "Le fruit d'une orchidée du Mexique, pollinisé à la main et préparé pendant des mois (échaudage, étuvage, séchage, affinage). Vanille Bourbon (Madagascar, La Réunion IGP), de Tahiti, du Mexique ; gousse, poudre, extrait ; vanilline.",
+       "resume": "Le fruit d'une orchidée du Mexique, pollinisé à la main et préparé pendant des mois (échaudage, étuvage, séchage, affinage). Vanille Bourbon (Madagascar, La Réunion IGP), de Tahiti, du Mexique ; gousse, poudre, extrait ; vanille ou vanilline. Fendre, gratter, infuser.",
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "vainilla (espagnol, « petite gaine »)",
        "numero": 408,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-19"
       },
       {
-       "id": "piment-jamaique-roucou",
-       "titre": "Les épices des Amériques (piment de la Jamaïque, roucou, tonka…)",
+       "id": "piment-jamaique",
+       "titre": "Le piment de la Jamaïque (toute-épice)",
        "type": "epice",
-       "niveau": "BP",
-       "resume": "Ce que les Amériques ont donné aux épices du monde : la vanille et les piments (fiches à part), le piment de la Jamaïque (« toute-épice »), le roucou (achiote) qui colore en rouge, la fève tonka (à doser avec soin), l'épazote et les mélanges des Antilles.",
+       "niveau": "CAP",
+       "resume": "La baie séchée, cueillie verte, d'un arbre des Caraïbes de la famille du giroflier. Elle ressemble à un gros grain de poivre brun et rappelle à elle seule le girofle, la cannelle, la muscade et le poivre, grâce à l'eugénol. Ne pique pas. Jerk jamaïcain, ragoûts antillais, terrines, saumures et harengs, gâteaux de Noël.",
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "pimienta (espagnol) ; urucu (tupi, pour le roucou)",
-       "numero": 290,
+       "numero": 579,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "roucou",
+       "titre": "Le roucou (achiote)",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Les graines d'un arbuste d'Amérique tropicale, enrobées d'une pulpe rouge vermillon. Goût discret, terreux et légèrement poivré : c'est surtout un colorant (bixine, norbixine, E160b), celui de la mimolette et du cheddar orangé. Huile de roucou, pâte d'achiote du Yucatán (cochinita pibil), cuisines des Antilles et de Guyane. Il tache.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 580,
+       "difficulte": 1,
        "marques": [
         "BP"
-       ]
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "feve-tonka",
+       "titre": "La fève tonka",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "La graine noire et ridée d'un grand arbre d'Amérique du Sud, de la famille des légumineuses. Parfum très puissant d'amande amère, de vanille, de caramel et de foin coupé, dû à la coumarine (2 à 3 %). Râpée comme la muscade dans les crèmes, ganaches et glaces. Interdite aux États-Unis, encadrée en Europe : très peu à la fois.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 578,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
       }
      ]
     },
@@ -11418,7 +11468,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 93 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11429,7 +11479,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 149 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11451,7 +11501,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 68 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11473,7 +11523,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 89 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11506,7 +11556,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 145 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11539,7 +11589,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 114 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

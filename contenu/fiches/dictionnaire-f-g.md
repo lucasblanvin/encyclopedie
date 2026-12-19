@@ -114,7 +114,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gin khao** : Manger (littéralement « manger du riz »). → [La Thaïlande](fiche:thailande)
 - **Gingérol**, **shogaol** : Molécules piquantes du gingembre. → [Le gingembre](fiche:gingembre)
 - **Girolle** (en : *chanterelle, girolle*) : Champignon jaune à plis. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit), [La tête de moine (AOP)](fiche:tete-de-moine)
-- **Givre** : Cristaux de vanilline à la surface d'une gousse. → [La vanille](fiche:vanille)
+- **Givre** : Cristaux de vanilline sur la gousse. → [La vanille](fiche:vanille)
 - **Glace de viande** : Fond brun réduit jusqu'à une consistance sirupeuse, qui se fige en refroidissant. → [Glaces et demi-glace](fiche:glace-demi-glace)
 - **Glacer** : Rendre brillant (légumes, viande, sauce dorée à la salamandre, glaçage). → [Les sauces de poisson](fiche:sauces-poisson), [Tourner les légumes](fiche:tourner-legumes)
 - **Glacer à blanc** (en : *to glaze without colouring*) : Cuire des légumes avec un peu d'eau, de beurre et de sucre jusqu'à évaporation, pour les enrober d'une pellicule brillante sans coloration. → [Les légumes racines et tubercules](fiche:legumes-racines), [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)

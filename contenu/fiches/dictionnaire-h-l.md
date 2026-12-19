@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 89 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -45,6 +45,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Jasserie** : Ferme d'estive des monts du Forez. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
 - **Jeera** : Cumin (hindi). → [Le cumin](fiche:cumin)
+- **Jerk** : Marinade et cuisson épicées jamaïcaines. → [Le piment de la Jamaïque (toute-épice)](fiche:piment-jamaique)
 - **Jeune bovin** (en : *young cattle meat*) : Bovin de 8 à moins de 12 mois, qui ne peut plus être vendu comme veau. → [Le veau](fiche:veau)
 - **Jong**, **belegen**, **oud** : Jeune, mi-vieux, vieux. → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
 - **Julienne** : Bâtonnets très fins, de 1 à 2 mm d'épaisseur et 4 à 6 cm de long. → [Les taillages des légumes](fiche:taillages-legumes)

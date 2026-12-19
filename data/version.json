@@ -1,6 +1,15 @@
 {
- "version": "10f7086b6d",
+ "version": "127a5cc110",
  "nouveautes": [
+  {
+   "date": "2026-12-19",
+   "titre": "Les épices (6) : les Amériques",
+   "details": [
+    "La vanille refaite (vanille de Tahiti, IGP Réunion, vanille ou vanilline)",
+    "La fiche des épices des Amériques refaite, avec les mélanges des Antilles et d'Amérique latine",
+    "Trois nouvelles fiches : le piment de la Jamaïque, le roucou et la fève tonka (ce que dit la loi sur la coumarine)"
+   ]
+  },
   {
    "date": "2026-12-19",
    "titre": "Les épices (5) : l'Afrique",
@@ -1341,5 +1350,5 @@
    ]
   }
  ],
- "fiches": 577
+ "fiches": 580
 }
