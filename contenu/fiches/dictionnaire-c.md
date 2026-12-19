@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 135 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -66,10 +66,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier)
 - **Chemiser** : Tapisser un moule (de caramel). → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Chéneau** : Gouttière, ici en bois d'épicéa, où s'égouttent les fourmes. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
+- **Chermoula** : Marinade maghrébine aux herbes et aux épices. → [La coriandre (feuilles)](fiche:coriandre)
 - **Chhena** : Caillé frais non pressé. → [Le paneer et les fromages frais du monde](fiche:paneer)
 - **Chicon** (en : *Belgian endive*) : Nom de l'endive dans le Nord et en Belgique. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Chifa** : Cuisine sino-péruvienne. → [La cuisine fusion](fiche:cuisine-fusion)
-- **Chiffonnade** (en : *chiffonade*) : Feuilles (salade, oseille, basilic) roulées puis taillées en fines lanières. → [Les choux](fiche:choux), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
+- **Chiffonnade** (en : *chiffonade*) : Feuilles (salade, oseille, basilic) roulées puis taillées en fines lanières. → [Le basilic](fiche:basilic), [Les choux](fiche:choux), [La menthe](fiche:menthe), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Chinois** : Passoire conique à maille fine, pour filtrer fonds et sauces. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Chinoiser** : Passer au chinois.
 - **Chipiron**, **supion** (en : *baby squid, baby cuttlefish*) : Noms régionaux des petits calmars et seiches. → [Les céphalopodes : seiche, calmar, encornet, poulpe](fiche:cephalopodes-produit)
@@ -77,7 +78,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chocolat de couverture** : Chocolat riche en beurre de cacao, pour la pâtisserie. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Chou cabus** (en : *white cabbage*) : Chou pommé lisse et serré. → [Les choux](fiche:choux)
 - **Chou de Milan** (en : *savoy cabbage*) : Chou pommé à feuilles cloquées. → [Les choux](fiche:choux)
-- **Ciseler** : Tailler finement oignon, échalote ou herbes ([ciseler](fiche:ciseler-hacher-emincer)).
+- **Ciseler** (en : *to finely slice*) : Tailler finement oignon, échalote ou herbes ([ciseler](fiche:ciseler-hacher-emincer)). → [La ciboulette](fiche:ciboulette)
 - **Ciseler un poisson** : Faire des entailles sur les flancs. → [Griller](fiche:griller)
 - **Citronner** (en : *to brush with lemon juice*) : Enduire de jus de citron pour éviter le brunissement. → [Les familles de fruits](fiche:fruits-familles)
 - **Citrouille** (en : *pumpkin*) : Courge ronde de l'espèce *Cucurbita pepo*. → [Les courges](fiche:courges-produit)

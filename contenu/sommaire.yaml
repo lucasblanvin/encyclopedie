@@ -364,7 +364,7 @@ livres:
     chapitres:
     - id: herbes-fraiches
       titre: Herbes fraîches
-      fiches: [herbes-aromatiques]
+      fiches: [herbes-aromatiques, persil, cerfeuil, ciboulette, estragon, basilic, coriandre, aneth, menthe]
     - id: epices-principes
       titre: 'Les épices : principes'
       fiches: [epices-bases]

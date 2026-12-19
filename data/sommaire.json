@@ -2111,7 +2111,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       }
      ]
     },
@@ -2173,7 +2174,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "chaource",
@@ -2191,7 +2193,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "neufchatel",
@@ -2209,7 +2212,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "brillat-savarin",
@@ -2227,7 +2231,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "saint-marcellin",
@@ -2243,7 +2248,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "perail",
@@ -2260,7 +2266,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       }
      ]
     },
@@ -2315,7 +2322,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "livarot",
@@ -2331,7 +2339,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "maroilles",
@@ -2345,7 +2354,8 @@
        ],
        "numero": 469,
        "difficulte": 1,
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "mont-d-or",
@@ -2359,7 +2369,8 @@
        ],
        "numero": 470,
        "difficulte": 1,
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "pont-l-eveque",
@@ -2372,7 +2383,8 @@
        ],
        "numero": 471,
        "difficulte": 1,
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "soumaintrain",
@@ -2388,7 +2400,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       }
      ]
     },
@@ -2468,7 +2481,8 @@
        ],
        "numero": 473,
        "difficulte": 1,
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "salers",
@@ -2485,7 +2499,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "laguiole",
@@ -2501,7 +2516,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "morbier",
@@ -2514,7 +2530,8 @@
        ],
        "numero": 475,
        "difficulte": 1,
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "tome-des-bauges",
@@ -2530,7 +2547,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "tomme-de-savoie",
@@ -2543,7 +2561,8 @@
        ],
        "numero": 480,
        "difficulte": 1,
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "raclette-de-savoie",
@@ -2557,7 +2576,8 @@
        ],
        "numero": 476,
        "difficulte": 1,
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "tomme-des-pyrenees",
@@ -2573,7 +2593,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "tome-fraiche-aubrac",
@@ -2586,7 +2607,8 @@
        ],
        "numero": 479,
        "difficulte": 1,
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       }
      ]
     },
@@ -2646,7 +2668,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "emmentals",
@@ -2659,7 +2682,8 @@
        ],
        "numero": 483,
        "difficulte": 1,
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       }
      ]
     },
@@ -2697,7 +2721,8 @@
        ],
        "numero": 484,
        "difficulte": 1,
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "bleu-des-causses",
@@ -2713,7 +2738,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "bleu-de-gex",
@@ -2729,7 +2755,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "bleu-du-vercors-sassenage",
@@ -2745,7 +2772,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "fourme-d-ambert",
@@ -2758,7 +2786,8 @@
        ],
        "numero": 488,
        "difficulte": 1,
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "fourme-de-montbrison",
@@ -2774,7 +2803,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       }
      ]
     },
@@ -2816,7 +2846,8 @@
        ],
        "numero": 503,
        "difficulte": 1,
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "pouligny-saint-pierre",
@@ -2834,7 +2865,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "selles-sur-cher",
@@ -2852,7 +2884,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "sainte-maure-de-touraine",
@@ -2867,7 +2900,8 @@
        ],
        "numero": 501,
        "difficulte": 1,
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "chabichou-du-poitou",
@@ -2885,7 +2919,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "mothais-sur-feuille",
@@ -2903,7 +2938,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "banon",
@@ -2921,7 +2957,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "pelardon",
@@ -2939,7 +2976,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "picodon",
@@ -2957,7 +2995,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "rocamadour",
@@ -2975,7 +3014,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "charolais-fromage",
@@ -2993,7 +3033,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "maconnais",
@@ -3011,7 +3052,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "chevrotin",
@@ -3029,7 +3071,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "rigotte-de-condrieu",
@@ -3047,7 +3090,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       }
      ]
     },
@@ -3072,7 +3116,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "brocciu",
@@ -3086,7 +3131,8 @@
        ],
        "numero": 504,
        "difficulte": 1,
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "brousse-du-rove",
@@ -3103,7 +3149,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "cancoillotte",
@@ -3119,7 +3166,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       }
      ]
     },
@@ -3154,7 +3202,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "pecorino-romano",
@@ -3187,7 +3236,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "gorgonzola",
@@ -3220,7 +3270,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "fontina",
@@ -3238,7 +3289,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "mozzarella-di-bufala",
@@ -3267,7 +3319,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       }
      ]
     },
@@ -3307,7 +3360,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "cabrales",
@@ -3324,7 +3378,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "torta-del-casar",
@@ -3341,7 +3396,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "serra-da-estrela",
@@ -3358,7 +3414,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       }
      ]
     },
@@ -3393,7 +3450,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "vacherin-fribourgeois",
@@ -3410,7 +3468,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "tete-de-moine",
@@ -3426,7 +3485,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "raclette-du-valais",
@@ -3443,7 +3503,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       }
      ]
     },
@@ -3481,7 +3542,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       }
      ]
     },
@@ -3503,7 +3565,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "edam",
@@ -3519,7 +3582,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       },
       {
        "id": "herve",
@@ -3536,7 +3600,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       }
      ]
     },
@@ -3574,7 +3639,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       }
      ]
     },
@@ -3596,7 +3662,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-18"
+       "publie": "2026-12-18",
+       "revu": "2026-12-19"
       }
      ]
     }
@@ -3621,16 +3688,125 @@
       {
        "id": "herbes-aromatiques",
        "titre": "Les herbes aromatiques",
-       "type": "produit",
+       "type": "epice",
        "niveau": "CAP",
-       "resume": "Persil, cerfeuil, ciboulette, estragon (fines herbes), basilic, coriandre, menthe, aneth ; thym, laurier, romarin, sauge, sarriette, origan ; quand les ajouter, conserver.",
+       "resume": "Fiche famille : herbes tendres et herbes dures, fines herbes et bouquet garni, quand les ajouter, comment les préparer et les conserver, frais ou séché. Tableau de toutes les herbes du manuel, avec liens vers leur fiche.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 178,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-19"
+      },
+      {
+       "id": "persil",
+       "titre": "Le persil",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "L'herbe la plus employée de la cuisine française : persil plat (plus parfumé, riche en apiol) ou frisé (plus doux, décoratif). Persillade, hachis, beurre maître d'hôtel, bouquet garni avec les queues. Ajouté en fin de cuisson ou cru.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 534,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "cerfeuil",
+       "titre": "Le cerfeuil",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "La plus délicate des fines herbes : feuilles finement découpées, goût doux et légèrement anisé. Toujours cru ou ajouté au dernier moment, en pluches. Soupe au cerfeuil, omelette aux fines herbes, sauces, décor.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 529,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "ciboulette",
+       "titre": "La ciboulette",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Petite cousine de l'oignon : tiges creuses au goût d'oignon doux, ciselées crues en finition. Fines herbes, omelettes, fromage blanc, sauces froides, beurre blanc. Ses fleurs violettes se mangent. Ne pas confondre avec la ciboule ni avec la ciboulette chinoise.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 530,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "estragon",
+       "titre": "L'estragon",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "L'herbe de la béarnaise et du poulet à l'estragon : goût anisé puissant, dû surtout à l'estragole. L'estragon français, stérile, se multiplie par bouture ; l'estragon russe, semé, est moins parfumé. Une des quatre fines herbes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 532,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "basilic",
+       "titre": "Le basilic",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "L'herbe de l'été et de la tomate : goût sucré, poivré, parfois anisé (linalol, eugénol, estragole selon les variétés). Pesto alla genovese (Basilico Genovese AOP), pistou, sauces tomate, salades. Toujours cru ou en fin de cuisson ; il noircit au froid et sous un couteau émoussé.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 528,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "coriandre",
+       "titre": "La coriandre (feuilles)",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "L'herbe la plus discutée : goût frais et citronné pour les uns, savonneux pour d'autres, à cause d'aldéhydes et sans doute d'une variante génétique. Cuisines d'Asie, d'Inde, du Mexique, du Maghreb. Feuilles crues ; racines dans les pâtes de curry. Les graines ont une fiche à part.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 531,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "aneth",
+       "titre": "L'aneth",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Herbe plumeuse au goût frais, légèrement anisé et citronné : saumon (gravlax), sauces à la crème, pommes de terre, concombre, cornichons. Les feuilles (α-phellandrène, éther d'aneth) et les graines (carvone) ont des goûts différents. Fragile : crue ou en fin de cuisson.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 527,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "menthe",
+       "titre": "La menthe",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Herbe fraîche aux nombreuses espèces : la menthe verte (carvone) pour la cuisine et le thé à la menthe, la menthe poivrée (menthol) pour les infusions et la confiserie. Taboulé, raïta, mojito, sauce à la menthe de l'agneau, desserts aux fruits rouges.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 533,
+       "difficulte": 1,
+       "publie": "2026-12-19"
       }
      ]
     },
@@ -10594,7 +10770,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 64 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10616,7 +10792,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 135 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10638,7 +10814,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10649,7 +10825,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 121 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10682,7 +10858,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 38 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 39 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -10693,7 +10869,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 128 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 131 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

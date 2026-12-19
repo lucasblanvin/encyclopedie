@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 64 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -39,9 +39,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Albacore**, **thon jaune** (en : *yellowfin tuna*) : Thon à chair rouge. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Albédo**, **ziste** (en : *pith*) : Peau blanche amère sous le zeste. → [Les agrumes](fiche:agrumes-produit)
 - **Albumen** (en : *albumen*) : Le blanc. → [L'œuf de poule](fiche:oeuf)
+- **Aldéhyde** : Famille de molécules odorantes. → [La coriandre (feuilles)](fiche:coriandre)
 - **Aligot** : Purée de pommes de terre filée à la tome fraîche. → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
 - **Allergène** : Substance qui déclenche une allergie. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
-- **Alliacées** (en : *alliums*) : Plantes du genre *Allium* (oignon, ail, échalote, poireau). → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
+- **Alliacées** (en : *alliums*) : Plantes du genre *Allium* (oignon, ail, échalote, poireau). → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [La ciboulette](fiche:ciboulette)
 - **Allicine** (en : *allicin*) : Composé soufré au goût puissant formé quand on écrase l'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Allspice** : Piment de la Jamaïque (anglais). → [Les épices des Amériques (piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou)
 - **Alpeggio** : Alpage. → [La fontina (AOP)](fiche:fontina)

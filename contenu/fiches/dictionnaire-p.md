@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 128 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 131 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -68,8 +68,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Peralhièira** : Évier en pierre (occitan) qui a donné son nom au pérail. → [Le pérail (IGP)](fiche:perail)
 - **Perçage** (en : *piercing*) : Piquer la pâte pour faire entrer l'air. → [Le stilton (AOP)](fiche:stilton)
 - **Périgueux**, **périgourdine** (en : *Périgueux sauce, à la périgourdine*) : Sauce et apprêts à la truffe. → [Les truffes](fiche:truffes-produit)
-- **Persillade** : Mélange d'ail et de persil hachés. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
+- **Persillade** (en : *persillade*) : Mélange d'ail et de persil hachés. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [Le persil](fiche:persil)
 - **Persillé** (en : *marbling*) : Pâte veinée de moisissures, qui rappellent le persil haché. → [Le roquefort (AOP)](fiche:roquefort), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
+- **Pesto** : De *pestare*, piler. → [Le basilic](fiche:basilic)
 - **Pétale de tomate** (en : *tomato petal*) : Quartier de tomate mondé et épépiné. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
 - **Petisco** : Petite assiette à partager. → [Le Brésil](fiche:bresil)
 - **Petit-lait** : Partie aqueuse et blanche du beurre fondu. → [Les beurres composés et les beurres cuits](fiche:beurres-composes)
@@ -82,6 +83,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Picada** : Pilé d'amandes, ail, pain, persil, pour lier une sauce. → [L'Espagne](fiche:espagne)
 - **Picante / no pica** : Piquant / ne pique pas. → [Le Mexique](fiche:mexique)
 - **Piccata** (en : *piccata*) : Petite escalope fine, vite sautée. → [Le veau](fiche:veau)
+- **Pico de gallo** : Salsa crue mexicaine. → [La coriandre (feuilles)](fiche:coriandre)
 - **Pièce montée** : Grande construction décorative en pâtisserie et en sucre (aujourd'hui, surtout la pyramide de choux des mariages). → [Antonin Carême](fiche:antonin-careme)
 - **Pilaf** (en : *pilaf, pilau*) : Riz nacré puis cuit à couvert dans un bouillon mesuré. → [Le riz](fiche:riz-produit)
 - **Pilat** : Massif au sud de Saint-Étienne. → [La rigotte de Condrieu (AOP)](fiche:rigotte-de-condrieu)
@@ -94,6 +96,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pirão** : Bouillie de farine de manioc cuite dans un bouillon de poisson. → [Le Brésil](fiche:bresil)
 - **Pissenlit** (en : *dandelion*) : Feuilles amères de printemps. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Pistoles** : Pastilles de chocolat. → [Chocolat, ganache et tempérage](fiche:ganache-chocolat)
+- **Pistou** : Sauce provençale au basilic, sans pignons. → [Le basilic](fiche:basilic)
 - **Pithiviers** : Gâteau feuilleté rond à la crème d'amande, du nom de la ville du Loiret. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
 - **Placenta** : Membrane blanche intérieure du piment, la plus piquante. → [Les piments](fiche:les-piments)
 - **Plágano** : Érable sycomore (*Acer pseudoplatanus*). → [Le cabrales (AOP)](fiche:cabrales)
@@ -104,7 +107,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pleita** : Bande d'alfa tressé qui servait de moule. → [Le queso manchego (AOP)](fiche:manchego)
 - **Plié** : Enveloppé dans des feuilles. → [Le banon (AOP)](fiche:banon)
 - **Plonge** : Zone de lavage de la vaisselle et des ustensiles. → [La marche en avant et l'organisation des locaux](fiche:marche-en-avant)
-- **Pluches** : Sommités de feuilles d'herbes. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
+- **Pluches** (en : *chervil sprigs*) : Feuilles détachées pour le décor. → [Le cerfeuil](fiche:cerfeuil), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [Les herbes aromatiques](fiche:herbes-aromatiques), [Le persil](fiche:persil)
 - **Plume** : Lame transparente interne du calamar. → [Préparer les céphalopodes (seiche, calamar, poulpe)](fiche:preparer-cephalopodes)
 - **PNNS** : Programme national nutrition santé. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
 - **Pocher** (en : *to poach*) : Cuire dans un liquide frémissant. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Les familles de fruits](fiche:fruits-familles), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes), [Pocher, cuire à la vapeur, en papillote](fiche:pocher-vapeur)

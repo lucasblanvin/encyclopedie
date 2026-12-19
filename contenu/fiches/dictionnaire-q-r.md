@@ -40,7 +40,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Re-blocher** : Traire une seconde fois (savoyard). → [Le reblochon ou reblochon de Savoie (AOP)](fiche:reblochon)
 - **Réaction de Maillard** : Réaction entre sucres et protéines, à la chaleur, qui donne aux aliments leur couleur brune et leurs arômes grillés. → [Les modes de cuisson](fiche:modes-de-cuisson), [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Recado** : Pâte d'épices du Yucatán. → [Les épices des Amériques (piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou)
-- **Réduction** : Liquide aromatique qu'on fait évaporer au début d'une sauce. → [Sauce espagnole et sauces brunes](fiche:sauces-brunes)
+- **Réduction** : Liquide évaporé pour concentrer le goût. → [L'estragon](fiche:estragon), [Sauce espagnole et sauces brunes](fiche:sauces-brunes)
 - **Réduire** : Faire évaporer pour concentrer. → [Glaces et demi-glace](fiche:glace-demi-glace)
 - **Référentiel** : Texte officiel qui décrit le diplôme, les compétences et les épreuves. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
 - **Refettorio** : Réfectoire ; ici, cantine solidaire de Food for Soul. → [Massimo Bottura](fiche:massimo-bottura)

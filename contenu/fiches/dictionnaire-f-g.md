@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 121 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -40,7 +40,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fileter** : Lever les filets. → [Lever les filets d'un poisson](fiche:lever-filets)
 - **Filière en bronze** (en : *bronze die*) : Filière qui donne une surface rugueuse. → [Les pâtes sèches](fiche:pates-seches-produit)
 - **Filmer au contact** : Poser le film directement sur la crème. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
-- **Fines herbes** : Persil, cerfeuil, ciboulette, estragon. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [La vinaigrette et les sauces froides](fiche:vinaigrette-sauces-froides)
+- **Fines herbes** : Persil, cerfeuil, ciboulette, estragon. → [Le cerfeuil](fiche:cerfeuil), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [La vinaigrette et les sauces froides](fiche:vinaigrette-sauces-froides)
 - **Fior di latte** : Mozzarella au lait de vache. → [La mozzarella di bufala campana (AOP)](fiche:mozzarella-di-bufala)
 - **Flamber** : Brûler le duvet d'une volaille ; ou enflammer un alcool.
 - **Flamiche** : Tarte du Nord, aux poireaux ou au maroilles. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
@@ -125,8 +125,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Grand cru** / **first flush** : Thé de la première récolte de printemps (Darjeeling). → [Le thé](fiche:le-the)
 - **Gras de couverture** (en : *fat cover*) : Gras sous la peau. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Gratiner** : Faire dorer la surface d'un plat sous la salamandre ou au four (souvent avec fromage, chapelure ou sauce). → [Les modes de cuisson](fiche:modes-de-cuisson)
-- **Gravlax** (en : *gravlax*) : Saumon cru salé-sucré à l'aneth. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
+- **Gravlax** (en : *gravlax*) : Saumon « enterré » (mariné), en suédois. → [L'aneth](fiche:aneth), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Grelot** (en : *pearl onion, button onion*) : Petit oignon rond. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
+- **Gremolata** : Persil, ail et zeste de citron hachés (Italie). → [Le persil](fiche:persil)
 - **Grenadin** (en : *grenadin of veal*) : Petite tranche épaisse de filet de veau. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes), [Le veau](fiche:veau)
 - **Griller** : Cuire par contact avec une source de chaleur vive (gril, plancha, braise), sans liquide. → [Griller](fiche:griller)
 - **Griotte** (en : *morello cherry, sour cherry*) : Cerise acide, pour la cuisson. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)

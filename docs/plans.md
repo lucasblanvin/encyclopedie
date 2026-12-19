@@ -151,8 +151,9 @@ Principe : les anciennes fiches qui regroupent plusieurs épices deviennent des 
 
 | Chapitre | Fiche | État |
 | --- | --- | --- |
-| Herbes fraîches | Les herbes aromatiques (fiche famille) | À réécrire |
-| Herbes fraîches | Basilic ; Persil ; Ciboulette ; Cerfeuil ; Estragon ; Coriandre (feuilles) ; Aneth ; Menthe ; Thym ; Romarin ; Laurier ; Sauge ; Origan et marjolaine ; Sarriette ; Livèche ; Hysope ; Verveine citronnelle et mélisse ; Shiso ; Citronnelle ; Feuilles de combava ; Feuilles de curry ; Coriandre longue ; Pandan | À créer |
+| Herbes fraîches | Les herbes aromatiques (fiche famille) | Fait |
+| Herbes fraîches | Persil ; Cerfeuil ; Ciboulette ; Estragon ; Basilic ; Coriandre (feuilles) ; Aneth ; Menthe | Fait |
+| Herbes fraîches | Thym ; Romarin ; Laurier ; Sauge ; Origan et marjolaine ; Sarriette ; Livèche ; Hysope ; Verveine citronnelle et mélisse ; Shiso ; Citronnelle ; Feuilles de combava ; Feuilles de curry ; Coriandre longue ; Pandan | À créer |
 | Les épices : principes | Les épices de base (choisir, conserver, torréfier, moudre) | À réécrire |
 | Asie occidentale et Moyen-Orient | Safran ; Sumac, fenugrec, nigelle, mahaleb, citron noir (fiche famille) | À réécrire |
 | Asie occidentale et Moyen-Orient | Sumac ; Fenugrec ; Nigelle ; Mahaleb ; Citron noir | À créer |
@@ -218,6 +219,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 19/12/2026 | Étape 4, Herbes et épices, lot 1 : herbes tendres | Réécrit : Les herbes aromatiques (fiche famille, tableau de toutes les herbes). Créés : Persil, Cerfeuil, Ciboulette, Estragon, Basilic, Coriandre (feuilles), Aneth, Menthe (gabarit 9.4 : noms, goût et molécules, usages, plats, conservation, histoire, erreurs) |
 | 18/12/2026 | Étape 4, Fromages, lot 8c ; partie complète | Réécrits : Stilton, Feta (sources Wikipédia remplacées par des textes officiels, histoire). Créés : Cheddar (West Country Farmhouse Cheddar AOP), Gouda, Édam, Herve, Halloumi, Paneer et fromages frais du monde. Partie Fromages complète ; inventaire de la partie Herbes, épices et aromates |
 | 18/12/2026 | Étape 4, Fromages, lot 8b : Espagne, Portugal, Suisse | Réécrits : Manchego, Gruyère (histoire, vocabulaire, liens). Créés : Idiazabal, Cabrales, Torta del Casar, Queijo Serra da Estrela, Emmentaler, Vacherin fribourgeois, Tête de Moine, Raclette du Valais |
 | 18/12/2026 | Étape 4, Fromages, lot 8a : fromages d'Italie | Réécrits : Parmigiano Reggiano, Pecorino Romano, Gorgonzola, Mozzarella di Bufala (histoire, vocabulaire, liens). Créés : Grana Padano, Taleggio, Fontina, Burrata (IGP 2016), Ricotta (ricotta romana AOP 2005) |
