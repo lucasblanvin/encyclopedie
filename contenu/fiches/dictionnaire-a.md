@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -34,6 +34,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Acides gras essentiels** : Graisses que le corps ne sait pas fabriquer (oméga-3, oméga-6). → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
 - **Acidifiant** : Ingrédient qui apporte l'acidité. → [L'amchur (poudre de mangue verte)](fiche:amchur)
 - **Acrylamide** (en : *acrylamide*) : Substance qui se forme dans les aliments riches en amidon cuits à haute température et à sec. → [La pomme de terre](fiche:pomme-de-terre-produit)
+- **Adobo** : Marinade de piments, vinaigre, ail. → [Les piments mexicains (ancho, chipotle, guajillo…)](fiche:piments-mexicains)
 - **Affineur** : Celui qui fait vieillir les meules en cave. → [Le comté (AOP)](fiche:comte)
 - **Affleurement** : La crème remonte d'elle-même à la surface du lait au repos. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Aflatoxine** (en : *aflatoxin*) : Toxine de moisissure. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
@@ -61,7 +62,6 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Amylose** (en : *amylose*) : Molécule d'amidon qui rend les grains fermes et séparés. → [Le riz](fiche:riz-produit)
 - **Anacardiacées** : Famille de la noix de cajou, de la pistache, de la mangue. → [Les baies roses](fiche:baies-roses)
 - **Anaphylaxie** : Réaction allergique grave. → [Les baies roses](fiche:baies-roses), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
-- **Ancho** : Poblano séché. → [Les piments](fiche:les-piments)
 - **Anéthol** : Molécule de l'anis. → [L'anis vert](fiche:anis-vert), [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma), [La badiane (anis étoilé)](fiche:badiane), [Les graines de fenouil](fiche:graines-fenouil)
 - **Anglaise** : Œuf battu avec un peu d'huile, sel et poivre, pour paner. → [Frire](fiche:frire)
 - **Anis étoilé** : Badiane. → [L'anis vert](fiche:anis-vert), [La badiane (anis étoilé)](fiche:badiane)
@@ -87,6 +87,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Artesano** : Fabriqué au lait cru. → [Le queso manchego (AOP)](fiche:manchego)
 - **Asa-fœtida composée** : Résine mêlée de gomme et de farine. → [L'asa-fœtida](fiche:asa-foetida)
 - **Assaisonner** : Ajouter sel, poivre et condiments pour relever le goût ; on goûte et on rectifie en fin de cuisson. → [Sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
+- **ASTA** : Unité de couleur des piments. → [Les piments d'Asie et du Cachemire](fiche:piments-asie-cachemire)
 - **Atelier** : Formule de restaurant de Robuchon, au comptoir, cuisine ouverte. → [Joël Robuchon](fiche:joel-robuchon)
 - **Au bleu** (en : *au bleu, blue trout*) : Truite vivante plongée dans un court-bouillon vinaigré. → [Cuire les poissons](fiche:cuire-poissons), [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
 - **Au torchon** (en : *au torchon, cloth-wrapped*) : Roulé dans un linge et poché. → [Le foie gras](fiche:foie-gras-produit)

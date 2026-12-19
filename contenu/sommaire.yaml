@@ -385,7 +385,7 @@ livres:
       fiches: [piment-jamaique-roucou, vanille, piment-jamaique, roucou, feve-tonka]
     - id: piments
       titre: Les piments
-      fiches: [les-piments, piment-espelette, paprikas-pimenton]
+      fiches: [les-piments, piment-espelette, paprikas-pimenton, piment-cayenne, piments-mexicains, piments-turcs-alep, gochugaru, piments-asie-cachemire]
     - id: melanges
       titre: Mélanges d'épices
       fiches: [melanges-france, melanges-asie, garam-masala-jaffrey, melanges-orient-maghreb]

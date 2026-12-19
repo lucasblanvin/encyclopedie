@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 89 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 93 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -17,6 +17,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Habiller** : Préparer un poisson ou une volaille avant cuisson. → [Habiller un poisson](fiche:habiller-poissons)
 - **HACCP** : Méthode d'analyse des dangers et de maîtrise des points critiques, base du plan de maîtrise sanitaire. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
 - **Haddock** (en : *smoked haddock*) : Églefin fumé. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
+- **Halaby** : « d'Alep ». → [Les piments turcs et d'Alep](fiche:piments-turcs-alep)
 - **Haldi** : Curcuma en hindi. → [Le curcuma](fiche:curcuma)
 - **Hâloir** (en : *drying room*) : Pièce d'affinage des pâtes molles. → [Le camembert de Normandie (AOP)](fiche:camembert-de-normandie)
 - **HAP** : Hydrocarbures aromatiques polycycliques. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
@@ -39,6 +40,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Insert** : Élément placé au cœur d'un entremets. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses), [Philippe Conticini](fiche:philippe-conticini)
 - **Inuline** (en : *inulin*) : Sucre de réserve du topinambour et du salsifis, que l'intestin ne digère pas. → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Inventaire** : Comptage des stocks. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
+- **Isot** : Piment d'Urfa. → [Les piments turcs et d'Alep](fiche:piments-turcs-alep)
 - **Isothiocyanate** : Molécule piquante de la moutarde, du raifort et du wasabi. → [Les graines de moutarde](fiche:graines-moutarde)
 - **Itamae** : Cuisinier au comptoir, « devant la planche ». → [Jiro Ono](fiche:jiro-ono)
 ## J
@@ -47,6 +49,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Jeera** : Cumin (hindi). → [Le cumin](fiche:cumin)
 - **Jerk** : Marinade et cuisson épicées jamaïcaines. → [Le piment de la Jamaïque (toute-épice)](fiche:piment-jamaique)
 - **Jeune bovin** (en : *young cattle meat*) : Bovin de 8 à moins de 12 mois, qui ne peut plus être vendu comme veau. → [Le veau](fiche:veau)
+- **Jjigae** : Ragoût coréen. → [Le gochugaru](fiche:gochugaru)
 - **Jong**, **belegen**, **oud** : Jeune, mi-vieux, vieux. → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
 - **Julienne** : Bâtonnets très fins, de 1 à 2 mm d'épaisseur et 4 à 6 cm de long. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Jus** : Liquide de cuisson concentré d'une viande, dégraissé et réduit ; jus lié : épaissi à la fécule. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
@@ -66,6 +69,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Khao / khao niao** : Riz / riz gluant. → [La Thaïlande](fiche:thailande)
 - **Khobz** : Pain. → [Le Maroc](fiche:maroc)
 - **Kili** : Autre nom du poivre de Selim. → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
+- **Kimchi** : Légumes salés et fermentés. → [Le gochugaru](fiche:gochugaru)
 - **Komijnekaas** : Fromage au cumin (Leyde) (repère du manuel). → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
 - **Korarima** : Cardamome d'Éthiopie (*Aframomum corrorima*). → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Kretek** : Cigarette indonésienne au girofle. → [Le clou de girofle](fiche:clou-de-girofle)

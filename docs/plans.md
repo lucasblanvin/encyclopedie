@@ -168,8 +168,8 @@ Principe : les anciennes fiches qui regroupent plusieurs épices deviennent des 
 | Afrique | Maniguette ; Poivre de Selim ; Poivre de Penja (IGP) | Fait |
 | Amériques | Vanille ; Les épices des Amériques (fiche famille) | Fait |
 | Amériques | Piment de la Jamaïque ; Roucou ; Fève tonka | Fait |
-| Les piments | Les piments (fiche famille) ; Piment d'Espelette ; Paprikas et pimentón | À réécrire |
-| Les piments | Piment de Cayenne ; Piments mexicains (ancho, chipotle, guajillo…) ; Piments turcs et d'Alep ; Gochugaru ; Piments d'Asie et du Cachemire | À créer |
+| Les piments | Les piments (fiche famille) ; Piment d'Espelette ; Paprikas et pimentón | Fait |
+| Les piments | Piment de Cayenne ; Piments mexicains (ancho, chipotle, guajillo…) ; Piments turcs et d'Alep ; Gochugaru ; Piments d'Asie et du Cachemire | Fait |
 | Mélanges d'épices | Mélanges français, d'Asie, du Maghreb et du Moyen-Orient (fiches famille) ; Garam masala de Madhur Jaffrey | À réécrire |
 | Mélanges d'épices | Quatre-épices ; Herbes de Provence ; Bouquet garni et fines herbes ; Curry et colombo ; Cinq-épices ; Shichimi tōgarashi ; Panch phoron ; Ras el hanout ; Za'atar ; Baharat ; Dukkah ; Berbéré | À créer |
 
@@ -222,6 +222,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 19/12/2026 | Étape 4, Herbes et épices, lot 9 : les piments ; chapitre complet | Réécrits : Les piments (fiche famille, avec tableau des fiches), Paprikas et pimentón (source Wikipédia remplacée par l'histoire du paprika de Szeged). Piment d'Espelette déjà en charte 2 : liens ajoutés. Créés : Piment de Cayenne, Piments mexicains (frais et secs), Piments turcs et d'Alep, Gochugaru, Piments d'Asie et du Cachemire (couleur ASTA) |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 8 : Amériques ; chapitre complet | Réécrits : Vanille (source Wikipédia remplacée, vanille de Tahiti sourcée), Les épices des Amériques (fiche famille). Créés : Piment de la Jamaïque (eugénol), Roucou (bixine, E160b), Fève tonka (coumarine : règles UE et États-Unis) |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 7 : Afrique ; chapitre complet | Réécrit : Les épices d'Afrique (fiche famille, sources Wikipédia remplacées). Créés : Maniguette (monopole portugais de 1469), Poivre de Selim (café Touba), Poivre de Penja IGP (cahier des charges : rouissage, séchage, contrôles) |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 6 : Méditerranée et Europe ; chapitre complet | Réécrits : Cumin, coriandre, fenouil, anis, carvi et aneth (fiche famille), Le genièvre et les graines de moutarde (fiche famille). Créés : Cumin (Inde, cuminaldéhyde), Graines de coriandre (linalol), Graines de fenouil, Anis vert (trans-anéthol), Carvi (carvone), Graines d'aneth, Genièvre (règle du gin), Graines de moutarde (pénurie de 2022, IGP) |

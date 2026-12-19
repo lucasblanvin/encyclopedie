@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 114 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -17,6 +17,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tablard** : Planche d'épicéa de la cave d'affinage. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere)
 - **Tadka** : Épices frites dans le gras, versées sur un plat. → [L'asa-fœtida](fiche:asa-foetida), [Le cumin](fiche:cumin), [Les épices de base du cuisinier](fiche:epices-bases), [Les feuilles de curry](fiche:feuilles-curry)
 - **Tadka (tarka)** : Épices frites dans le ghee versées sur un plat. → [L'Inde](fiche:inde)
+- **Taeyangcho** : Piment séché au soleil. → [Le gochugaru](fiche:gochugaru)
 - **Tahini (tahiné)** : Purée de sésame. → [Le Liban](fiche:liban)
 - **Tailler** : Couper des légumes ou des fruits en formes et dimensions régulières (brunoise, julienne…). → [Les taillages des légumes](fiche:taillages-legumes)
 - **Tajine** : Plat en terre à couvercle conique, et le mets qu'on y cuit. → [Le Maroc](fiche:maroc)

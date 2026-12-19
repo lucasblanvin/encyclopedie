@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 133 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 134 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -122,6 +122,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Glucides complexes** : Amidon (féculents) ; **glucides simples** : sucres. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
 - **Gluten** (en : *gluten*) : Réseau de protéines du blé. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **GN** : Gastronorme, format normalisé de bacs. → [Le matériel de cuisine](fiche:materiel-cuisine)
+- **Gochujang** : Pâte de piment fermentée. → [Le gochugaru](fiche:gochugaru)
 - **Goémon** (en : *wrack, seaweed*) : Nom breton des algues récoltées sur l'estran. → [Les algues](fiche:les-algues)
 - **Gorria** (en : *Gorria pepper*) : Type variétal du piment d'Espelette ; le mot veut dire « rouge » en basque. → [Le piment d'Espelette](fiche:piment-espelette)
 - **Goujonnette** (en : *goujon, fish strip*) : Lanière de filet taillée en biais. → [Les poissons de mer ronds : bar, cabillaud, lieu, merlan, dorade, rouget, saint-pierre, lotte…](fiche:poissons-ronds-produit)
@@ -148,7 +149,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gruau** (en : *strong flour, high-protein flour*) : Farine riche en gluten. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Gruyère d'alpage** : Fabriqué l'été sur les alpages. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere)
 - **Gsaa** : Grand plat pour rouler le couscous. → [Le Maroc](fiche:maroc)
-- **Gulyás** : Goulasch, soupe de bœuf au paprika. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
+- **Gulyás** : Goulasch ; **pörkölt** : ragoût. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 
 ## Sources {.sources}
 

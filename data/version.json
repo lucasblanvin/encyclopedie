@@ -1,6 +1,15 @@
 {
- "version": "127a5cc110",
+ "version": "99ebcbe1a3",
  "nouveautes": [
+  {
+   "date": "2026-12-19",
+   "titre": "Les épices (7) : les piments",
+   "details": [
+    "La fiche des piments refaite, avec un tableau qui mène à chaque piment",
+    "Les paprikas et le pimentón refaits",
+    "Cinq nouvelles fiches : le cayenne, les piments mexicains (ancho, chipotle, guajillo…), les piments turcs et d'Alep, le gochugaru, les piments d'Asie et du Cachemire"
+   ]
+  },
   {
    "date": "2026-12-19",
    "titre": "Les épices (6) : les Amériques",
@@ -1350,5 +1359,5 @@
    ]
   }
  ],
- "fiches": 580
+ "fiches": 585
 }

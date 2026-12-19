@@ -230,6 +230,7 @@ gingembre: {publie: 2026-12-19}
 girofle-muscade: {publie: avant-reprise, revu: 2026-12-19}
 glace-demi-glace: {publie: avant-reprise}
 gnocchis-keller: {publie: avant-reprise}
+gochugaru: {publie: 2026-12-19}
 gorgonzola: {publie: avant-reprise, revu: 2026-12-18}
 gouda: {publie: 2026-12-18, revu: 2026-12-19}
 gougeres-keller: {publie: avant-reprise}
@@ -289,7 +290,7 @@ les-bieres: {publie: avant-reprise}
 les-crustaces: {publie: avant-reprise, revu: 2026-12-17}
 les-eaux: {publie: avant-reprise}
 les-huitres: {publie: avant-reprise, revu: 2026-12-17}
-les-piments: {publie: avant-reprise}
+les-piments: {publie: avant-reprise, revu: 2026-12-19}
 les-poissons: {publie: avant-reprise, revu: 2026-12-17}
 les-volailles: {publie: avant-reprise, revu: 2026-12-17}
 les-whiskys: {publie: avant-reprise}
@@ -362,7 +363,7 @@ paleron-cidre-fouchet: {publie: avant-reprise}
 pandan: {publie: 2026-12-19}
 paneer: {publie: 2026-12-18, revu: 2026-12-19}
 panisses-antoni: {publie: avant-reprise}
-paprikas-pimenton: {publie: avant-reprise}
+paprikas-pimenton: {publie: avant-reprise, revu: 2026-12-19}
 parer-detailler-viandes: {publie: avant-reprise}
 paris-brest: {publie: avant-reprise}
 paris-brest-conticini: {publie: avant-reprise}
@@ -391,9 +392,13 @@ philippe-conticini: {publie: avant-reprise}
 picodon: {publie: 2026-12-18, revu: 2026-12-19}
 pierre-gagnaire: {publie: avant-reprise}
 pierre-herme: {publie: avant-reprise}
+piment-cayenne: {publie: 2026-12-19}
 piment-espelette: {publie: avant-reprise, revu: 2026-12-17}
 piment-jamaique: {publie: 2026-12-19}
 piment-jamaique-roucou: {publie: avant-reprise, revu: 2026-12-19}
+piments-asie-cachemire: {publie: 2026-12-19}
+piments-mexicains: {publie: 2026-12-19}
+piments-turcs-alep: {publie: 2026-12-19}
 pizza-margherita: {publie: avant-reprise}
 plantes-sauvages: {publie: avant-reprise, revu: 2026-12-17}
 pocher-vapeur: {publie: avant-reprise}

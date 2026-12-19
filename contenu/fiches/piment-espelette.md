@@ -169,7 +169,7 @@ Repère du manuel, d'après les plats basques :
 
 ## Voir aussi {.voir}
 
-- [Les piments](fiche:les-piments) · [Paprikas et pimentón](fiche:paprikas-pimenton) · [Les poivres](fiche:poivres)
+- [Les piments](fiche:les-piments) · [Paprikas et pimentón](fiche:paprikas-pimenton) · [Les poivres](fiche:poivres) · [Le piment de Cayenne](fiche:piment-cayenne) · [Les piments turcs et d'Alep](fiche:piments-turcs-alep)
 - [Les bases des épices](fiche:epices-bases)
 
 ## À retenir {.retenir}

@@ -4724,13 +4724,19 @@
        "titre": "Les piments",
        "type": "epice",
        "niveau": "CAP",
-       "resume": "Tous les piments et poivrons sont des Capsicum, venus des Amériques. Les cinq espèces cultivées, la capsaïcine et l'échelle de Scoville, les piments frais et secs du monde, et comment les travailler sans se brûler.",
+       "resume": "Les piments (genre Capsicum, famille des Solanacées) : cinq espèces cultivées, la capsaïcine qui pique, l'échelle de Scoville, les piments du monde, frais ou secs, et les règles de sécurité. Chaque grand piment ou groupe de piments a sa fiche : Espelette, paprikas, cayenne, Mexique, Turquie, Corée, Inde et Asie.",
        "saisons": [
-        "ete",
-        "automne"
+        "toute-annee"
        ],
-       "nom_origine": "pigmentum (latin, la couleur) ; chilli (nahuatl)",
-       "numero": 210
+       "numero": 210,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-19"
       },
       {
        "id": "piment-espelette",
@@ -4752,12 +4758,90 @@
        "titre": "Les paprikas et le pimentón",
        "type": "epice",
        "niveau": "CAP",
-       "resume": "Poudres de piments rouges séchés, doux ou forts. Le paprika de Hongrie (Szeged et Kalocsa, AOP) et le pimentón d'Espagne (de la Vera, AOP, fumé au bois de chêne ; de Murcia, non fumé). Doux, mi-fort, fort ; fumé ou non.",
+       "resume": "Les poudres de piments rouges séchés de Hongrie et d'Espagne. Paprika de Szeged et de Kalocsa (AOP), du doux à l'erős ; pimentón de la Vera (AOP, fumé au bois de chêne) et de Murcie (non fumé), en dulce, agridulce, picante. Il brûle très vite : hors du feu, quelques secondes dans le gras, puis mouiller.",
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "paprika (hongrois, du serbe papar, le poivre) ; pimentón (espagnol)",
-       "numero": 265
+       "numero": 265,
+       "difficulte": 1,
+       "revu": "2026-12-19"
+      },
+      {
+       "id": "piment-cayenne",
+       "titre": "Le piment de Cayenne",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Un piment long, fin et effilé, presque toujours vendu en poudre rouge vif. Piquant net (30 000 à 50 000 SHU), peu d'arôme : on l'utilise pour relever, à la pointe de couteau. En français, « piment de Cayenne » désigne souvent n'importe quel piment fort en poudre. Pas un mélange, contrairement au chili powder.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 582,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "piments-mexicains",
+       "titre": "Les piments mexicains (ancho, chipotle, guajillo…)",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Au Mexique, un piment frais change de nom une fois séché ou fumé : le poblano devient ancho, le jalapeño fumé chipotle, le mirasol guajillo, la chilaca pasilla. Les piments secs sont la base des sauces, des adobos et des moles. Griller quelques secondes, réhydrater, mixer.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 584,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "piments-turcs-alep",
+       "titre": "Les piments turcs et d'Alep",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Des piments rouges en flocons, souvent légèrement huilés et salés, de la région d'Alep et du sud-est de la Turquie (Şanlıurfa, Kahramanmaraş, Gaziantep). Alep : fruité, doux à moyen ; Urfa : presque noir, fumé, goût de raisin sec. Sur les kebabs, les œufs, les salades, le houmous. La guerre de Syrie a déplacé la production vers la Turquie.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 585,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "gochugaru",
+       "titre": "Le gochugaru",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "La poudre ou les flocons de piment rouge de Corée, rouge vif, fruités, légèrement fumés et sucrés. Indispensable au kimchi et au gochujang. Sa force varie beaucoup : les normes coréennes classent les poudres selon leur teneur en capsaïcinoïdes, indiquée sur l'étiquette. Ne se remplace pas par du cayenne.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 581,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "piments-asie-cachemire",
+       "titre": "Les piments d'Asie et du Cachemire",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "L'Inde est le grand pays du piment. Deux usages : la couleur (Kashmiri, Byadgi : rouge profond, peu piquants, mesurés en unités ASTA) et le piquant (Guntur, piment oiseau). En Asie du Sud-Est et en Chine : piment oiseau thaï, piments séchés du Sichuan (avec le poivre de Sichuan, le mala), sambal.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 583,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
       }
      ]
     },
@@ -11457,7 +11541,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11468,7 +11552,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 93 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11479,7 +11563,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 154 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11512,7 +11596,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 133 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 134 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11523,7 +11607,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 89 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 93 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11556,7 +11640,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 145 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 146 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11589,7 +11673,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 114 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

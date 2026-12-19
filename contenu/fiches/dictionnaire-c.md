@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 154 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -21,6 +21,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Caïeu** ou **gousse d'ail** (en : *clove*) : Chacune des parties d'une tête d'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Caillage acide** : Coagulation par un acide, sans présure. → [Le paneer et les fromages frais du monde](fiche:paneer)
 - **Caillé lactique** (en : *lactic curd*) : Caillé obtenu surtout par l'acidification du lait, lent et friable. → [Le brie de Melun (AOP)](fiche:brie-de-melun)
+- **Cajun** : Cuisine et mélange d'épices de Louisiane. → [Le piment de Cayenne](fiche:piment-cayenne)
 - **Calibre** (en : *size grade*) : Taille ou poids d'un fruit ou d'un légume, selon une échelle. → [Les familles de légumes](fiche:legumes-familles)
 - **Calibrer** : Mettre à la même taille. → [Tourner les légumes](fiche:tourner-legumes)
 - **Calice** : Partie de la fleur qui forme la « tige » du clou. → [Le clou de girofle](fiche:clou-de-girofle)
@@ -78,10 +79,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chicon** (en : *Belgian endive*) : Nom de l'endive dans le Nord et en Belgique. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Chifa** : Cuisine sino-péruvienne. → [La cuisine fusion](fiche:cuisine-fusion)
 - **Chiffonnade** (en : *chiffonade*) : Feuilles (salade, oseille, basilic) roulées puis taillées en fines lanières. → [Le basilic](fiche:basilic), [Les choux](fiche:choux), [La menthe](fiche:menthe), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
+- **Chile seco** : Piment sec. → [Les piments mexicains (ancho, chipotle, guajillo…)](fiche:piments-mexicains)
+- **Chiles rellenos** : Poblanos farcis. → [Les piments mexicains (ancho, chipotle, guajillo…)](fiche:piments-mexicains)
+- **Chili powder** : Mélange américain (piment, cumin, origan). → [Le piment de Cayenne](fiche:piment-cayenne)
 - **Chinois** : Passoire conique à maille fine, pour filtrer fonds et sauces. → [La verveine citronnelle et la mélisse](fiche:verveine-melisse), [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Chinoiser** : Passer au chinois.
 - **Chipiron**, **supion** (en : *baby squid, baby cuttlefish*) : Noms régionaux des petits calmars et seiches. → [Les céphalopodes : seiche, calmar, encornet, poulpe](fiche:cephalopodes-produit)
-- **Chipotle** : Jalapeño mûr séché et fumé. → [Les piments](fiche:les-piments)
 - **Chocolat de couverture** : Chocolat riche en beurre de cacao, pour la pâtisserie. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Chou cabus** (en : *white cabbage*) : Chou pommé lisse et serré. → [Les choux](fiche:choux)
 - **Chou de Milan** (en : *savoy cabbage*) : Chou pommé à feuilles cloquées. → [Les choux](fiche:choux)
@@ -164,6 +167,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Curcumine** : Pigment jaune du curcuma (E100). → [Le curcuma](fiche:curcuma)
 - **Curcumine (E100)** : Le pigment jaune du curcuma. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma)
 - **Curiste** : Personne qui fait une cure dans une station thermale. → [Michel Guérard](fiche:michel-guerard)
+- **Çılbır** : Œufs au yaourt et beurre pimenté. → [Les piments turcs et d'Alep](fiche:piments-turcs-alep)
 
 ## Sources {.sources}
 
