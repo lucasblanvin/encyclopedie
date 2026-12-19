@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -26,7 +26,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Maladie du froid** (en : *chilling injury*) : Dégâts du froid sur les fruits tropicaux. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Malaguette** : Ancien nom portugais. → [La maniguette (graine de paradis)](fiche:maniguette)
 - **Malossol** (en : *malossol, lightly salted*) : Cornichons peu salés (Russie). → [Les graines d'aneth](fiche:graines-aneth), [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
-- **Manakish** : Galette levantine au za'atar. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb), [Le sumac](fiche:sumac)
+- **Manakish** : Galette au za'atar. → [Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (ras el hanout, za'atar, baharat, dukkah, berbéré…)](fiche:melanges-orient-maghreb), [Le sumac](fiche:sumac), [Le za'atar](fiche:zaatar)
 - **Manchonner** (en : *to french the bones*) : Dégager l'os du bout d'une côte ou d'une aile. → [L'agneau et le mouton](fiche:agneau-produit), [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille), [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Mandoline à truffe** (en : *truffle slicer*) : Petit outil pour tailler la truffe en lamelles. → [Les truffes](fiche:truffes-produit)
 - **Mandorla gessata** : Cœur crayeux (comme une « amande de plâtre »). → [Le taleggio (AOP)](fiche:taleggio)
@@ -35,6 +35,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Maniguette** : Graine de paradis, *Aframomum melegueta*. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Manteca** : Pâte filée garnie de beurre. → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Mantecare** (en : *to toss, to finish in the sauce*) : Lier un risotto au beurre et au parmesan, hors du feu. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz), [L'Italie](fiche:italie), [Les pâtes sèches](fiche:pates-seches-produit)
+- **Maqluba** : Riz « renversé ». → [Le baharat](fiche:baharat)
 - **Marc de Bourgogne** (en : *marc de Bourgogne, grape pomace brandy*) : Eau-de-vie de marc de raisin, AOC. → [L'époisses (AOP)](fiche:epoisses)
 - **Marche en avant** (en : *forward flow principle*) : Principe d'organisation : les produits avancent du sale vers le propre, sans retour en arrière ni croisement. → [Les familles de légumes](fiche:legumes-familles), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant)
 - **Mareyeur** (en : *fish wholesaler*) : Grossiste qui achète la pêche à la criée et la revend. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
@@ -99,10 +100,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mouiller** (en : *to add liquid*) : Ajouter un liquide. → [Fond blanc de veau](fiche:fond-blanc-veau), [Les roux (blanc, blond, brun)](fiche:roux)
 - **Moulage à la louche** : Caillé déposé à la louche dans les moules. → [Le pouligny-saint-pierre (AOP)](fiche:pouligny-saint-pierre)
 - **Mouné** : Provisions préparées pour l'hiver. → [Le Liban](fiche:liban)
-- **Mousseline** : Farce fine montée à la crème. → [Les farces](fiche:farces), [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons)
+- **Mousseline** : Sachet de tissu fin. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Les farces](fiche:farces), [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons)
 - **Moutarde à l'ancienne** : Moutarde à grains entiers. → [Les graines de moutarde](fiche:graines-moutarde)
 - **Mozzatura** : Le geste de couper la pâte filée à la main. → [La mozzarella di bufala campana (AOP)](fiche:mozzarella-di-bufala)
 - **Mqualli, mhammer** : Sauce jaune (gingembre, safran) ; sauce rouge (paprika, cumin). → [Le Maroc](fiche:maroc)
+- **Mrouzia** : Tajine d'agneau sucré-salé. → [Le ras el hanout](fiche:ras-el-hanout)
 - **Mulard** (en : *mulard duck*) : Canard croisé pour le foie gras. → [Le foie gras](fiche:foie-gras-produit)
 - **Mungitura** : Traite. → [La fontina (AOP)](fiche:fontina)
 - **Mycélium** (en : *mycelium*) : Réseau de filaments du champignon dans son support. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)

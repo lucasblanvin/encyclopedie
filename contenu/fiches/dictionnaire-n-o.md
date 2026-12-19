@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 42 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 45 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -27,8 +27,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Naturalité** : Cuisine de Ducasse sans viande, autour des poissons, légumes et céréales. → [Alain Ducasse](fiche:alain-ducasse)
 - **Navarin** (en : *navarin, lamb stew*) : Ragoût d'agneau aux légumes. → [L'agneau et le mouton](fiche:agneau-produit), [Les ragoûts (bruns et blancs)](fiche:ragouts)
 - **Nikkei** : Cuisine des Japonais du Pérou. → [La cuisine fusion](fiche:cuisine-fusion)
+- **Niter kibbeh** : Beurre clarifié épicé. → [Le berbéré](fiche:berbere)
 - **Nixtamal** : Maïs cuit à la chaux, prêt à moudre. → [Le Mexique](fiche:mexique)
 - **Noix** : Muscle de la Saint-Jacques. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages)
+- **Noix de farce** : Petite boule pochée pour goûter. → [Le quatre-épices](fiche:quatre-epices)
 - **Noix pâtissière** (en : *knuckle, thick flank*) : Muscle du cuisseau, à rôtir ou à détailler en escalopes. → [Le veau](fiche:veau)
 - **Non-conformité** : Écart à une règle ou à une limite. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
 - **Norme de commercialisation** (en : *marketing standard*) : Règle européenne de qualité, de calibre et d'étiquetage des fruits et légumes. → [Les familles de légumes](fiche:legumes-familles)
@@ -49,6 +51,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ombellifères** : Ancien nom des Apiacées. → [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
 - **Oméga-3** (en : *omega-3 fatty acids*) : Acides gras polyinsaturés. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Ordonnancement** : Organisation des tâches dans le temps. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine), [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat), [Organiser son poste de travail](fiche:organisation-poste), [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
+- **Origanum syriacum** : Herbe za'atar. → [Le za'atar](fiche:zaatar)
 - **Ortie** (en : *nettle*) : Plante piquante comestible cuite. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Os du quasi** : Os du bassin dans le gigot. → [Désosser (épaule, gigot, cuisse de volaille)](fiche:desosser)
 - **Oseille** : Herbe potagère au goût acide, qui noircit à la cuisson. → [Les frères Troisgros](fiche:freres-troisgros)

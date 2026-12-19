@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 134 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 135 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -19,6 +19,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Faisander** (en : *to hang game*) : Laisser mûrir le gibier pour lui donner du goût. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
 - **Faisselle** : Moule percé ; fromage frais vendu dedans. → [Les fromages frais : fromage blanc, faisselle, petits-suisses](fiche:fromages-frais), [Le mâconnais (AOP)](fiche:maconnais)
 - **Fanes** (en : *greens, tops*) : Feuilles qui surmontent la racine (carotte, radis, navet). → [Les légumes racines et tubercules](fiche:legumes-racines)
+- **Farce** : Chair hachée assaisonnée. → [Le quatre-épices](fiche:quatre-epices)
 - **Farcir** : Garnir l'intérieur d'un aliment avec une farce. → [Les farces](fiche:farces)
 - **Farigoule** : Thym (provençal). → [Le thym](fiche:thym)
 - **Farmhouse** : Fermier. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
@@ -44,7 +45,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fileter** : Lever les filets. → [Lever les filets d'un poisson](fiche:lever-filets)
 - **Filière en bronze** (en : *bronze die*) : Filière qui donne une surface rugueuse. → [Les pâtes sèches](fiche:pates-seches-produit)
 - **Filmer au contact** : Poser le film directement sur la crème. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
-- **Fines herbes** : Persil, cerfeuil, ciboulette, estragon. → [Le cerfeuil](fiche:cerfeuil), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [La vinaigrette et les sauces froides](fiche:vinaigrette-sauces-froides)
+- **Fines herbes** : Persil, cerfeuil, ciboulette, estragon. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Le cerfeuil](fiche:cerfeuil), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [La vinaigrette et les sauces froides](fiche:vinaigrette-sauces-froides)
 - **Finocchiona** : Salami toscan au fenouil. → [Les graines de fenouil](fiche:graines-fenouil)
 - **Fior di latte** : Mozzarella au lait de vache. → [La mozzarella di bufala campana (AOP)](fiche:mozzarella-di-bufala)
 - **Flamber** : Brûler le duvet d'une volaille ; ou enflammer un alcool.
@@ -98,7 +99,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Garde-manger** : Poste de la brigade chargé des préparations froides ; aussi : le local froid où l'on stocke. → [La brigade de cuisine](fiche:brigade)
 - **Gari** : Gingembre mariné au vinaigre de riz. → [Le gingembre](fiche:gingembre)
 - **Garniture aromatique** (en : *aromatic garnish, mirepoix*) : Légumes (oignon, carotte, céleri, poireau) qui parfument un fond ou une cuisson. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
-- **Garrigue** : Végétation basse des collines calcaires méditerranéennes. → [Le pélardon (AOP)](fiche:pelardon)
+- **Garrigue** : Végétation basse et odorante du Midi. → [Les herbes de Provence](fiche:herbes-de-provence), [Le pélardon (AOP)](fiche:pelardon)
 - **Garum** : Sauce fermentée (à l'origine romaine, à base de poisson) ; Noma en fait avec toutes sortes de produits. → [René Redzepi](fiche:rene-redzepi)
 - **Gastéropode** (en : *gastropod*) : Mollusque à une coquille. → [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit)
 - **Gastronomie moléculaire** : Étude scientifique des transformations des aliments en cuisine (Hervé This). → [Pierre Gagnaire](fiche:pierre-gagnaire)

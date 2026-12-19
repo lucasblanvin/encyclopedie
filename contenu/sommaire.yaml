@@ -388,7 +388,7 @@ livres:
       fiches: [les-piments, piment-espelette, paprikas-pimenton, piment-cayenne, piments-mexicains, piments-turcs-alep, gochugaru, piments-asie-cachemire]
     - id: melanges
       titre: Mélanges d'épices
-      fiches: [melanges-france, melanges-asie, garam-masala-jaffrey, melanges-orient-maghreb]
+      fiches: [melanges-france, quatre-epices, herbes-de-provence, bouquet-garni, melanges-orient-maghreb, ras-el-hanout, zaatar, baharat, dukkah, berbere, melanges-asie, garam-masala-jaffrey]
   - id: epicerie
     titre: L'épicerie
     icone: produits

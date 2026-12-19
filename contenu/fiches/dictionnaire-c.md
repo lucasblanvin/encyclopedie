@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 154 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 156 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -67,6 +67,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chaleur directe / indirecte** : Au-dessus des braises / à côté. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Champagne humide** : Région naturelle argileuse du sud de la Champagne. → [Le chaource (AOP)](fiche:chaource)
 - **Chapa** : Plaque de fonte posée sur le feu. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
+- **Charcuterie** : Préparations à base de porc. → [Le quatre-épices](fiche:quatre-epices)
 - **Chasen** : Fouet en bambou du matcha. → [Le thé](fiche:le-the)
 - **Châtrer** : Retirer l'intestin d'une écrevisse. → [Préparer et cuire les crustacés](fiche:preparer-crustaces)
 - **Chaudière** : Grande cuve en cuivre. → [L'emmentaler (AOP suisse)](fiche:emmentaler)
@@ -88,7 +89,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chocolat de couverture** : Chocolat riche en beurre de cacao, pour la pâtisserie. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Chou cabus** (en : *white cabbage*) : Chou pommé lisse et serré. → [Les choux](fiche:choux)
 - **Chou de Milan** (en : *savoy cabbage*) : Chou pommé à feuilles cloquées. → [Les choux](fiche:choux)
-- **Ciseler** (en : *to finely slice*) : Tailler finement oignon, échalote ou herbes ([ciseler](fiche:ciseler-hacher-emincer)). → [La ciboulette](fiche:ciboulette)
+- **Ciseler** (en : *to finely slice*) : Tailler finement oignon, échalote ou herbes ([ciseler](fiche:ciseler-hacher-emincer)). → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [La ciboulette](fiche:ciboulette)
 - **Ciseler un poisson** : Faire des entailles sur les flancs. → [Griller](fiche:griller)
 - **Citral** : Molécule au goût de citron. → [La verveine citronnelle et la mélisse](fiche:verveine-melisse)
 - **Citronellal** : Molécule à l'odeur citronnée et fleurie. → [Les feuilles de combava](fiche:feuilles-combava)
@@ -111,7 +112,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Compagnons du Devoir** : Association qui forme des artisans par le voyage (« tour de France ») et le travail en entreprise. → [Joël Robuchon](fiche:joel-robuchon)
 - **Composés polaires** : Produits de dégradation de l'huile. → [Frire](fiche:frire)
 - **Compoter** (en : *to stew down*) : Cuire longuement à feu doux jusqu'à une texture fondante. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
-- **Concasser** (en : *to dice, concassé*) : Couper grossièrement ou en dés. → [Les graines de coriandre](fiche:graines-coriandre), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
+- **Concasser** (en : *to dice, concassé*) : Couper grossièrement ou en dés. → [Le dukkah](fiche:dukkah), [Les graines de coriandre](fiche:graines-coriandre), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
 - **Cône** : « fruit » des conifères. → [Le genièvre](fiche:genievre)
 - **Confire** : Cuire lentement et conserver un aliment dans une matière grasse (confit de canard), du sucre (fruits confits) ou du sel (citrons confits). → [Cuisses de canard confites de Magali Martini](fiche:confit-canard-martini), [Citrons confits au sel](fiche:citrons-confits)
 - **Conformation** (en : *conformation*) : Développement musculaire de la carcasse. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
@@ -148,6 +149,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cristalliser** (en : *to crystallize, to candy*) : Enrober une fleur de blanc d'œuf et de sucre. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Crosta lavata** : Croûte lavée. → [Le taleggio (AOP)](fiche:taleggio)
 - **Crottin** : Petit fromage de chèvre rond et plat. → [Le crottin de Chavignol ou chavignol (AOP)](fiche:crottin-de-chavignol)
+- **Croûte** : Couche croustillante sur une viande ou un poisson. → [Le dukkah](fiche:dukkah)
 - **Croûte fleurie** (en : *bloomy rind*) : Croûte couverte d'un duvet de moisissure blanche. → [Le camembert de Normandie (AOP)](fiche:camembert-de-normandie)
 - **Croûte tourmentée** : Croûte irrégulière, pleine de reliefs. → [La tome des Bauges (AOP)](fiche:tome-des-bauges)
 - **Croûtons** : Petits morceaux de pain dorés au beurre ou à l'huile, servis avec potages ou garnitures. → [Les garnitures et appellations classiques](fiche:garnitures-classiques)

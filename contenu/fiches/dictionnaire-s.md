@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 93 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -47,6 +47,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Scarpetta** : Le pain qu'on passe dans l'assiette pour saucer. → [L'Italie](fiche:italie)
 - **Se relâcher** : Redevenir liquide. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon)
 - **Seitan** : Gluten de blé cuit, à la texture de viande. → [La cuisine végétale](fiche:cuisine-vegetale)
+- **Sel épicé** : Sel mêlé d'épices pour les farces. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [Le quatre-épices](fiche:quatre-epices)
 - **Semicotta** : Mi-cuite. → [La fontina (AOP)](fiche:fontina)
 - **Semola rimacinata** : Semoule de blé dur remoulue, très fine. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
 - **Semoule** (en : *semolina*) : Mouture granuleuse, surtout de blé dur. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
@@ -102,7 +103,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Suer** (en : *to sweat*) : Cuire doucement sans coloration pour faire rendre l'eau. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [Bouillon de légumes](fiche:bouillon-legumes), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Sugo, ragù** : Sauce ; sauce à la viande longuement mijotée. → [L'Italie](fiche:italie)
 - **Suint** (en : *suint, wool grease*) : Matières grasses de la peau des brebis mêlées à la laine. → [Le pérail (IGP)](fiche:perail)
-- **Sumac** : Baie rouge acidulée, moulue. → [Le Liban](fiche:liban), [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb)
+- **Sumac** : Baie rouge acidulée, moulue. → [Le Liban](fiche:liban), [Le za'atar](fiche:zaatar)
 - **Suprême** (en : *segment, supreme*) : Quartier d'agrume sans peau ni membrane. → [Les agrumes](fiche:agrumes-produit), [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille), [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
 - **Sur canapé** (en : *on a crouton*) : Posé sur une tranche de pain frite tartinée d'une farce de foies. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
 - **Sureau** (en : *elder, elderflower*) : Arbuste aux fleurs parfumées. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)

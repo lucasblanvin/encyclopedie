@@ -28,6 +28,7 @@ badiane: {publie: 2026-12-19}
 badiane-gingembre-curcuma: {publie: avant-reprise, revu: 2026-12-19}
 baeckeoffe-nasti: {publie: avant-reprise}
 baguette-kayser: {publie: avant-reprise}
+baharat: {publie: 2026-12-19}
 baiao-de-dois-oliveira: {publie: avant-reprise}
 baies-roses: {publie: 2026-12-19}
 banon: {publie: 2026-12-18, revu: 2026-12-19}
@@ -35,6 +36,7 @@ bar-vapeur-gingembre: {publie: avant-reprise}
 basilic: {publie: 2026-12-19}
 bavarois-mousses: {publie: avant-reprise}
 beaufort: {publie: avant-reprise, revu: 2026-12-18}
+berbere: {publie: 2026-12-19}
 beurre-blanc: {publie: avant-reprise}
 beurre-matieres-grasses: {publie: avant-reprise, revu: 2026-12-17}
 beurres-composes: {publie: avant-reprise}
@@ -52,6 +54,7 @@ boeuf-bourguignon: {publie: avant-reprise}
 boeuf-produit: {publie: 2026-12-17, revu: 2026-12-18}
 bouillabaisse-passedat: {publie: avant-reprise}
 bouillon-legumes: {publie: avant-reprise}
+bouquet-garni: {publie: 2026-12-19}
 braiser: {publie: avant-reprise}
 bresil: {publie: avant-reprise}
 brie-de-meaux: {publie: avant-reprise, revu: 2026-12-18}
@@ -164,6 +167,7 @@ dictionnaire-p: {publie: avant-reprise}
 dictionnaire-q-r: {publie: avant-reprise}
 dictionnaire-s: {publie: avant-reprise}
 dictionnaire-t-z: {publie: avant-reprise}
+dukkah: {publie: 2026-12-19}
 eclairs: {publie: avant-reprise}
 edam: {publie: 2026-12-18, revu: 2026-12-19}
 emmentaler: {publie: 2026-12-18, revu: 2026-12-19}
@@ -250,6 +254,7 @@ haccp: {publie: avant-reprise}
 hachis-parmentier-etchebest: {publie: avant-reprise}
 halloumi: {publie: 2026-12-18, revu: 2026-12-19}
 herbes-aromatiques: {publie: avant-reprise, revu: 2026-12-19}
+herbes-de-provence: {publie: 2026-12-19}
 herve: {publie: 2026-12-18, revu: 2026-12-19}
 histoire-cuisine-francaise: {publie: avant-reprise}
 hygiene-personnel: {publie: avant-reprise}
@@ -317,8 +322,8 @@ masoor-dal: {publie: avant-reprise}
 massimo-bottura: {publie: avant-reprise}
 materiel-cuisine: {publie: avant-reprise}
 melanges-asie: {publie: avant-reprise}
-melanges-france: {publie: avant-reprise}
-melanges-orient-maghreb: {publie: avant-reprise}
+melanges-france: {publie: avant-reprise, revu: 2026-12-19}
+melanges-orient-maghreb: {publie: avant-reprise, revu: 2026-12-19}
 menthe: {publie: 2026-12-19}
 meringues: {publie: avant-reprise}
 mexique: {publie: avant-reprise}
@@ -442,11 +447,13 @@ produits-semi-elabores: {publie: avant-reprise}
 pulpo-a-feira: {publie: avant-reprise}
 puree-robuchon: {publie: avant-reprise}
 quatorze-allergenes: {publie: avant-reprise}
+quatre-epices: {publie: 2026-12-19}
 quiche-lorraine: {publie: avant-reprise}
 raclette-de-savoie: {publie: 2026-12-18, revu: 2026-12-19}
 raclette-du-valais: {publie: 2026-12-18, revu: 2026-12-19}
 ragouts: {publie: avant-reprise}
 ragu-bolognese: {publie: avant-reprise}
+ras-el-hanout: {publie: 2026-12-19}
 reblochon: {publie: avant-reprise, revu: 2026-12-18}
 reception-tracabilite: {publie: avant-reprise}
 regimes-particuliers: {publie: avant-reprise}
@@ -585,3 +592,4 @@ vins-rhone: {publie: avant-reprise}
 vins-sud-ouest: {publie: avant-reprise}
 virgin-mary: {publie: avant-reprise}
 vocabulaire-professionnel: {publie: avant-reprise}
+zaatar: {publie: 2026-12-19}

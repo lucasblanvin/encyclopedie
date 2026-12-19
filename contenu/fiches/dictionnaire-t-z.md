@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 114 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 117 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -20,7 +20,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Taeyangcho** : Piment séché au soleil. → [Le gochugaru](fiche:gochugaru)
 - **Tahini (tahiné)** : Purée de sésame. → [Le Liban](fiche:liban)
 - **Tailler** : Couper des légumes ou des fruits en formes et dimensions régulières (brunoise, julienne…). → [Les taillages des légumes](fiche:taillages-legumes)
-- **Tajine** : Plat en terre à couvercle conique, et le mets qu'on y cuit. → [Le Maroc](fiche:maroc)
+- **Tajine** : Plat en terre à couvercle conique, et le mets qu'on y cuit. → [Le Maroc](fiche:maroc), [Le ras el hanout](fiche:ras-el-hanout)
 - **Talon** (en : *rind end, heel*) : Partie de la lame la plus proche du manche. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux), [Le brie de Meaux (AOP)](fiche:brie-de-meaux), [Le brie de Melun (AOP)](fiche:brie-de-melun), [Le comté (AOP)](fiche:comte)
 - **Talon concave** : Bord creusé de la meule. → [Le beaufort (AOP)](fiche:beaufort)
 - **Tamiser** (en : *to sift*) : Passer au tamis. → [Céréales, farines et amidons](fiche:farines-cereales)
@@ -41,10 +41,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Termizzazione** : Thermisation du lait. → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Terroir** : Un lieu, ses produits et ses savoir-faire. → [Alain Chapel](fiche:alain-chapel)
 - **Thali** : Plateau-repas de petits bols. → [L'Inde](fiche:inde)
+- **Thériaque** : Ancien remède à base de nombreux ingrédients. → [Le ras el hanout](fiche:ras-el-hanout)
 - **Thermisé** : Chauffé doucement, moins que pasteurisé. → [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
 - **Thuyone** : Molécule de la sauge, toxique à forte dose. → [La sauge](fiche:sauge)
 - **Thymol** : Molécule du thym et de l'ajowan. → [L'ajowan](fiche:ajowan)
 - **Thymoquinone** : Molécule principale des graines. → [La nigelle](fiche:nigelle)
+- **Tian** : Gratin de légumes provençal. → [Les herbes de Provence](fiche:herbes-de-provence)
 - **Timbale** (en : *timbale, deep serving dish*) : Récipient creux et rond de service. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - **Tisane** : Boisson de plantes, préparée par infusion, décoction ou macération. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **TMS** : Troubles musculosquelettiques (douleurs du dos, des épaules, des poignets). → [La sécurité au travail en cuisine](fiche:securite-cuisine)
@@ -123,6 +125,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## W
 
 - **Warqa** : Feuilles de pâte très fines. → [Le Maroc](fiche:maroc)
+- **Wot** : Ragoût éthiopien. → [Le berbéré](fiche:berbere)
 ## Y
 
 - **Yam** : Salade acidulée et piquante. → [La Thaïlande](fiche:thailande)

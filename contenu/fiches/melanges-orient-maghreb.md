@@ -1,119 +1,117 @@
 ---
 id: melanges-orient-maghreb
 type: epice
-titre: Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)
+charte: 2
+titre: "Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (ras el hanout, za'atar, baharat, dukkah, berbéré…)"
+nom_botanique: "Mélanges"
+autres_noms: "Épices composées"
+origine: "Maghreb, Levant, Égypte, Golfe, Yémen, Éthiopie"
+famille_aromatique: "Mélanges d'épices"
 niveau: BP
-resume: "Ras el hanout, za'atar, baharat, dukkah, hawaij, harissa, sumac et zhug : les mélanges du Maghreb, du Levant, d'Égypte et du Yémen. Compositions types, usages, et une recette classique de za'atar."
-nom_botanique: Mélanges
-autres_noms: ras el hanout (« tête de la boutique »), za'atar, baharat (« épices »), dukkah (« piler »)
-origine: Maghreb, Levant, Égypte, péninsule arabique
-famille_aromatique: Mélanges d'épices et d'herbes
+difficulte: 1
+badges: []
+resume: "Les grands mélanges du Maghreb, du Moyen-Orient et de la Corne de l'Afrique : ras el hanout, za'atar, baharat, dukkah, berbéré, hawaij, et les pâtes pimentées (harissa, zhug, chermoula). Composition, usages, allergènes (sésame, fruits à coque). Les cinq grands mélanges ont leur fiche."
 saisons: [toute-annee]
-allergenes: [sesame, fruits-a-coque]
-tags: [mélange, ras el hanout, za'atar, sumac, baharat, dukkah, hawaij, harissa, zhug, Maghreb, Moyen-Orient]
+allergenes: []
+tags: [mélange, ras el hanout, za'atar, baharat, dukkah, berbéré, harissa, sésame]
 ---
-Du Maroc au Yémen, chaque marché a ses mélanges, et chaque épicier ou chaque famille ses proportions. Cette fiche donne les compositions **types** des plus courants ; les épices propres à l'Afrique de l'Est (berbéré) sont dans [les épices d'Afrique](fiche:epices-afrique).
+Du Maroc à l'Éthiopie, chaque région a ses **mélanges** : le **ras el hanout** de l'épicier marocain, le **za'atar** levantin, le **baharat** du Moyen-Orient, le **dukkah** égyptien, le **berbéré** éthiopien. Leur composition varie d'une famille et d'un épicier à l'autre : les listes données sont des **repères**, pas des recettes fixes.
 
-## Le ras el hanout (Maroc, Maghreb)
+## Les grands mélanges
 
-- **Le nom** veut dire « la tête de la boutique » : le meilleur mélange de l'épicier, sa signature.
-- **Composition** : de **dix à plusieurs dizaines** d'épices : cannelle, cumin, coriandre, gingembre, curcuma, poivres (noir, long, cubèbe), cardamome, muscade et macis, girofle, piment, paprika, maniguette, galanga, parfois boutons de rose, lavande, safran.
-- **Usages** : tajines, couscous, mrouzia (tajine d'agneau sucré-salé), pastilla, kefta, légumes rôtis, sauces.
-- Le dosage dépend de la force du mélange : commencer par une cuillère à café pour un plat de 4 à 6 personnes, puis goûter.
+| Mélange | Région | Base | Usage phare | Fiche |
+| --- | --- | --- | --- | --- |
+| Ras el hanout | Maroc, Maghreb | 10 à 30 épices et plus | Tajines, couscous | [Le ras el hanout](fiche:ras-el-hanout) |
+| Za'atar | Levant | Herbe za'atar (ou thym-origan), sumac, sésame, sel | Manakish, pain à l'huile | [Le za'atar](fiche:zaatar) |
+| Baharat | Levant, Turquie, Golfe | Poivre noir, piment de la Jamaïque, cannelle, girofle… | Kefta, riz aux viandes | [Le baharat](fiche:baharat) |
+| Dukkah | Égypte | Noisettes, sésame, coriandre, cumin | Pain, huile d'olive | [Le dukkah](fiche:dukkah) |
+| Berbéré | Éthiopie, Érythrée | Piment, korarima, fenugrec, gingembre… | Doro wot, shiro | [Le berbéré](fiche:berbere) |
 
-## Le sumac
+## Nom botanique et autres noms
 
-Ce n'est pas un mélange, mais une épice indispensable du Moyen-Orient : les **baies séchées et moulues** d'un arbuste (*Rhus coriaria*), d'un **rouge pourpre**, au goût **acide** de citron, sans être liquide. Il s'utilise cru : fattouche, oignons émincés pour les kebabs, poulet msakhan, houmous, za'atar.
+- **Ras el hanout** : « tête de la boutique » ; **baharat** : « épices » ; **dukkah** : « pilé » (repère du manuel pour les sens).
+- Le [sumac](fiche:sumac) n'est pas un mélange, mais il entre dans le za'atar.
 
-## Le za'atar (Levant)
+## Description et production
 
-- **Le mot** désigne à la fois une **herbe** sauvage du Levant (*Origanum syriacum*, proche de l'origan et du thym) et le **mélange** fait avec : herbe séchée, **sumac**, **sésame** grillé, **sel**.
-- Hors du Proche-Orient, l'herbe za'atar est rare : on la remplace par du **thym**, de l'**origan** et/ou de la **marjolaine** séchés.
-- **Usages** : manakish (galette au za'atar et à l'huile d'olive), pain trempé dans l'huile d'olive puis dans le za'atar, labneh, œufs, légumes rôtis, poulet, salades.
+- **Hawaij** (Yémen) : pour les soupes et ragoûts (cumin, poivre noir, curcuma, cardamome) ou pour le café (gingembre, cardamome, cannelle, girofle) (repère du manuel).
+- **Pâtes pimentées** : **harissa** (Tunisie : piments séchés réhydratés, ail, carvi, coriandre, sel, huile d'olive) ; **zhug** (Yémen : piments verts, coriandre et persil frais, ail, cumin, cardamome) ; **chermoula** (Maroc : coriandre, persil, ail, cumin, paprika, citron, huile ; marinade de poisson) (repère du manuel).
 
-### Recette classique (proportions de base, sans auteur)
+## Goût et arômes
 
-| Ingrédient | Quantité |
-| --- | --- |
-| Thym séché (ou mélange thym, origan, marjolaine) | 2 cuillères à soupe |
-| Sumac | 1 à 2 cuillères à soupe |
-| Graines de sésame grillées | 1 à 2 cuillères à soupe |
-| Sel fin | 1/4 à 1/2 cuillère à café |
+- Du **floral** et **chaud** (ras el hanout) à l'**acide** et **herbacé** (za'atar), au **grillé** (dukkah), au **piquant** (berbéré).
 
-1. Griller le sésame à sec, à feu moyen, en remuant, jusqu'à ce qu'il soit blond ; laisser refroidir.
-2. Moudre ou frotter les herbes séchées pour obtenir une poudre grossière.
-3. Mélanger herbes, sumac, sésame et sel ; goûter et ajuster (plus de sumac pour l'acidité, plus de sel pour le relief).
-4. Garder en bocal hermétique, à l'abri de la lumière.
+## Choisir : qualités et fraudes
 
-Les proportions varient selon les familles et les pays (Liban, Palestine, Syrie, Jordanie) : ces quantités sont celles que l'on retrouve dans la plupart des recettes publiées.
+- Chez un épicier qui **mélange lui-même** ; sentir avant d'acheter ; lire les allergènes.
 
-## Le baharat (Levant, Turquie, Golfe)
+## Usages
 
-- **Le nom** veut simplement dire « épices ».
-- **Composition type** : poivre noir (dominant), piment de la Jamaïque, cannelle, girofle, cumin, coriandre, cardamome, muscade, paprika. Version du Golfe avec citron noir séché (*loomi*).
-- **Usages** : kebbé, kefta, riz aux viandes, farces de légumes, soupes, ragoûts d'agneau.
+- **Za'atar, sumac, dukkah** : en fin de cuisson ou sur le plat.
+- **Ras el hanout, baharat, berbéré** : revenus dans le gras en début de cuisson (repère du manuel).
 
-## Le dukkah (Égypte)
+## Plats emblématiques
 
-- **Le nom** vient du verbe « piler ».
-- **Composition** : **noisettes** (ou amandes, pistaches), **sésame**, coriandre et cumin grillés, poivre, sel, parfois thym ou menthe séchés. Concassé grossièrement, pas en poudre.
-- **Usages** : pain trempé dans l'huile d'olive puis dans le dukkah, en croûte sur un poisson ou un agneau, sur les salades et les œufs.
+- **Tajines**, **couscous**, **mrouzia** ; **manakish** ; **kebbé**, **kefta** ; **doro wot**.
 
-## Le hawaij (Yémen)
+## Accords aromatiques
 
-- **Pour la soupe et les ragoûts** : cumin, poivre noir, curcuma, cardamome, parfois coriandre et girofle.
-- **Pour le café** : gingembre, cardamome, cannelle, girofle.
+Agneau, poulet, pois chiches, lentilles, aubergine, tomate, yaourt, huile d'olive, citron, pain.
 
-## Les pâtes pimentées
+## Mélanges
 
-- **Harissa** (Tunisie) : piments séchés réhydratés, ail, **carvi**, coriandre, sel, huile d'olive. Pour le couscous, les merguez, la chorba, les sauces.
-- **Zhug** (Yémen) : piments verts frais, coriandre et persil frais, ail, cumin, cardamome, huile ; pour les sandwichs et les soupes.
-- **Chermoula** (Maroc) : coriandre et persil frais, ail, cumin, paprika, citron, huile ; marinade de poisson.
+Voir chaque fiche.
 
-## Allergènes {.hygiene}
+## Conservation {.hygiene}
 
-- **Sésame** : za'atar, dukkah, et souvent dans les mélanges du commerce.
-- **Fruits à coque** : dukkah (noisettes, amandes, pistaches).
-- Les ras el hanout du commerce peuvent contenir des traces de **moutarde**, de **céleri** ou de **fruits à coque** : lire l'étiquette.
+- Quelques mois en bocal hermétique, au noir ; le dukkah, gras, rancit plus vite (repère du manuel).
 
-## Conservation
+## Pourquoi ça marche {.science}
 
-Mélanges secs : un à trois mois à l'abri de la lumière (le sésame et les fruits à coque rancissent : dukkah au frais, à consommer vite). Pâtes (harissa, zhug, chermoula) : quelques jours au frais, sous une couche d'huile.
+- **Allergènes.** **Sésame** : za'atar, dukkah, souvent les mélanges du commerce. **Fruits à coque** : dukkah. **Arachide** : certains dukkahs d'Égypte et le suya. Les ras el hanout du commerce peuvent contenir des traces de **moutarde**, de **céleri** ou de **fruits à coque** : lire l'étiquette.
 
-## Conseils de pro
+## Histoire {.histoire}
 
-- Acheter le ras el hanout chez un épicier qui le **mélange lui-même** et sentir avant d'acheter : un bon ras el hanout est complexe, floral et chaud.
-- Mettre le za'atar et le sumac **en fin de cuisson** ou sur le plat : la chaleur leur fait perdre leur fraîcheur.
+- **Le ras el hanout** est à la fois une épice et un remède traditionnel marocain.
 
-## Erreurs à éviter
+## Erreurs fréquentes {.erreurs}
 
-- Confondre sumac et piment (même couleur, goût sans rapport).
-- Oublier de signaler le sésame d'un za'atar ou d'un dukkah.
-- Brûler le sésame en le grillant.
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Allergie | Sésame d'un za'atar ou d'un dukkah non signalé | Déclarer sésame, fruits à coque | Secours (15) |
+| Za'atar fade | Cuit trop longtemps | En fin de cuisson | En remettre au service |
+| Sésame amer | Brûlé au grillage | Feu moyen, remuer | Recommencer |
 
 ## Vocabulaire
 
-- **Ras el hanout** : « tête de la boutique ».
-- **Baharat** : « épices ».
-- **Dukkah** : « pilé ».
-- **Sumac** : baie acide pourpre.
-- **Loomi** : citron vert séché, noir.
-- **Manakish** : galette levantine au za'atar.
+- **Ras el hanout** : tête de la boutique.
+- **Baharat** : épices.
+- **Dukkah** : pilé.
+- **Manakish** : galette au za'atar.
+
+## Recettes du manuel
+
+- Les recettes qui l'emploient seront rattachées au fil de la reprise du livre des recettes.
+
+## Voir aussi {.voir}
+
+- [Le ras el hanout](fiche:ras-el-hanout) · [Le za'atar](fiche:zaatar) · [Le baharat](fiche:baharat) · [Le dukkah](fiche:dukkah) · [Le berbéré](fiche:berbere) · [Le sumac](fiche:sumac) · [Les mélanges français](fiche:melanges-france) · [Les épices de base](fiche:epices-bases)
 
 ## À retenir {.retenir}
 
-| Mélange | Composition clé | Usage |
-| --- | --- | --- |
-| Ras el hanout | 10 à plusieurs dizaines d'épices | Tajines, couscous |
-| Za'atar | Herbe za'atar (ou thym, origan), sumac, sésame, sel | Manakish, huile d'olive, labneh |
-| Baharat | Poivre dominant, piment de la Jamaïque, cannelle, girofle | Kebbé, kefta, riz |
-| Dukkah | Noisettes, sésame, coriandre, cumin | Pain et huile, croûtes |
-| Harissa | Piment, ail, carvi, coriandre | Couscous, merguez |
+| Point | À retenir |
+| --- | --- |
+| Maghreb | Ras el hanout ; harissa, chermoula |
+| Levant | Za'atar, baharat |
+| Égypte | Dukkah |
+| Éthiopie | Berbéré |
+| Allergènes | Sésame, fruits à coque |
 
 ## Sources {.sources}
 
-- Ottolenghi (site officiel), « Foodipedia : za'atar » : le mot désigne une herbe et un mélange de cette herbe séchée, de sésame et de sumac.
-- Yotam Ottolenghi, définition reprise par *ckbk* (2018) : poudre de feuilles de za'atar séchées, sésame, sumac et sel.
-- MasterClass, « Yotam Ottolenghi's za'atar oil recipe » : za'atar traditionnel (herbe, sésame, sumac, sel), remplacement de l'herbe par le thym ou l'origan.
-- America's Test Kitchen, « Za'atar » : 2 c. à soupe de thym, 1 c. à soupe d'origan, 1,5 c. à soupe de sumac, 1 c. à soupe de sésame grillé, 1/4 c. à café de sel ; conservation jusqu'à un an.
-- Larousse gastronomique : ras el hanout, harissa, baharat.
+- *Ethnobotany Research and Applications*, enquête à Meknès : en arabe dialectal marocain, « tête de la boutique » ; composition selon l'herboriste et l'usage ; *Cinnamomum cassia* parmi les plantes les plus citées.
+- Ottolenghi (site officiel), « Foodipedia : za'atar » : le mot désigne une herbe et un mélange de cette herbe séchée, de sésame et de sumac. MasterClass, « Yotam Ottolenghi's za'atar oil recipe » : remplacement de l'herbe par le thym ou l'origan.
+- Ottolenghi (boutique officielle), « Baharat » : « le baharat est au Moyen-Orient ce que le garam masala est à l'Inde » ; poivre noir, coriandre, cannelle, girofle, piment de la Jamaïque, cumin, cardamome, muscade.
+- C. Roden, *A Book of Middle Eastern Food* (1968), cité par Gewürzhaus : épices du dukkah, cumin, coriandre, sésame et noisettes ; en Égypte, chacun a son mélange.
+- *Journal of Ethnic Foods* (Springer, 2025), revue ethnobotanique des épices d'Éthiopie : berbéré, mitmita, awaze ; korarima (*Aframomum corrorima*), nigelle, coriandre, piment, gingembre, poivre long ; doro wot, shiro, kitfo.
+- Larousse gastronomique : bouquet garni, fines herbes, quatre-épices, ras el hanout, harissa, baharat.

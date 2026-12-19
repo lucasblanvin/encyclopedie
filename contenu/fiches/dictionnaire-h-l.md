@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 93 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 96 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -33,10 +33,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Huajiao** : Poivre de Sichuan. → [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
 ## I
 
-- **IGP** : Indication géographique protégée. → [Le poivre de Penja (IGP)](fiche:poivre-penja)
+- **IGP** : Indication géographique protégée. → [Les herbes de Provence](fiche:herbes-de-provence), [Le poivre de Penja (IGP)](fiche:poivre-penja)
 - **Œil de perdrix** : Petit trou dans la pâte. → [Le beaufort (AOP)](fiche:beaufort)
 - **Imbiber** : Humecter de sirop. → [Génoise](fiche:genoise), [Pâte à savarin et baba au rhum](fiche:savarin-baba)
 - **Indice de remplissage** (en : *meat index*) : Rapport entre le poids de chair et le poids total. → [Les huîtres](fiche:les-huitres)
+- **Injera** : Galette de teff fermentée. → [Le berbéré](fiche:berbere)
 - **Insert** : Élément placé au cœur d'un entremets. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses), [Philippe Conticini](fiche:philippe-conticini)
 - **Inuline** (en : *inulin*) : Sucre de réserve du topinambour et du salsifis, que l'intestin ne digère pas. → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Inventaire** : Comptage des stocks. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
@@ -64,14 +65,15 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Katsuobushi** (en : *bonito flakes*) : Bonite séchée, fumée et fermentée, en copeaux. → [Les algues](fiche:les-algues)
 - **Kaya** : Confiture d'œufs, de coco et de pandan. → [Le pandan](fiche:pandan)
 - **kcal** : Kilocalorie, unité d'énergie. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
-- **Kebbé** : Pâte de boulgour et de viande. → [Le Liban](fiche:liban)
+- **Kebbé** : Boulettes de boulgour et de viande. → [Le baharat](fiche:baharat), [Le Liban](fiche:liban)
+- **Kefta** : Viande hachée épicée. → [Le baharat](fiche:baharat)
 - **Kha** : Galanga en thaï. → [Le galanga](fiche:galanga)
 - **Khao / khao niao** : Riz / riz gluant. → [La Thaïlande](fiche:thailande)
 - **Khobz** : Pain. → [Le Maroc](fiche:maroc)
 - **Kili** : Autre nom du poivre de Selim. → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
 - **Kimchi** : Légumes salés et fermentés. → [Le gochugaru](fiche:gochugaru)
 - **Komijnekaas** : Fromage au cumin (Leyde) (repère du manuel). → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
-- **Korarima** : Cardamome d'Éthiopie (*Aframomum corrorima*). → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
+- **Korarima** : Cardamome d'Éthiopie. → [Le berbéré](fiche:berbere), [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Kretek** : Cigarette indonésienne au girofle. → [Le clou de girofle](fiche:clou-de-girofle)
 - **Krok** : Mortier. → [La Thaïlande](fiche:thailande)
 - **Krueang kaeng** : Pâte de curry thaïe. → [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
@@ -79,7 +81,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## L
 
 - **La Dombes** : Région d'étangs de l'Ain, au nord-est de Lyon (poissons, gibier d'eau, grenouilles). → [Alain Chapel](fiche:alain-chapel)
-- **Labneh** : Yaourt égoutté épais. → [Le Liban](fiche:liban)
+- **Label Rouge** : Signe de qualité supérieure. → [Les herbes de Provence](fiche:herbes-de-provence)
+- **Labneh** : Yaourt égoutté. → [Le dukkah](fiche:dukkah), [Le Liban](fiche:liban), [Le za'atar](fiche:zaatar)
 - **Laboratoire** : Atelier de production d'une pâtisserie. → [Gaston Lenôtre](fiche:gaston-lenotre)
 - **Labourd** (en : *Labourd*) : Province historique du Pays basque français, où se trouve Espelette. → [Le piment d'Espelette](fiche:piment-espelette)
 - **Lacaune** : Race de brebis laitière du Sud-Ouest, la seule autorisée aussi pour le Roquefort. → [Le pérail (IGP)](fiche:perail)
@@ -112,7 +115,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Linalol** : Molécule florale. → [Les graines de coriandre](fiche:graines-coriandre)
 - **Liqueur** : Le thé infusé (la boisson). → [Le thé](fiche:le-the)
 - **Lisette** (en : *small mackerel*) : Petit maquereau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
-- **Loomi** : Citron noir (Oman). → [Le citron noir](fiche:citron-noir), [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
+- **Loomi** : Citron noir (Oman). → [Le citron noir](fiche:citron-noir), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Lot** : Numéro qui identifie une série de fabrication. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage), [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Lustrer** : Badigeonner de beurre pour faire briller.
 

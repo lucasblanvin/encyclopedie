@@ -4854,14 +4854,160 @@
        "titre": "Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)",
        "type": "epice",
        "niveau": "CAP",
-       "resume": "Les mélanges de la cuisine française : quatre-épices de la charcuterie, épices à pain d'épices, herbes de Provence (Label Rouge : romarin, origan, sarriette, thym), bouquet garni, fines herbes, mignonnette. Compositions et usages.",
+       "resume": "Les mélanges de la cuisine française : le quatre-épices de la charcuterie, les épices à pain d'épices, les herbes de Provence (Label Rouge), le bouquet garni et les fines herbes, la mignonnette, le sel épicé. Ce qui est fixé, ce qui ne l'est pas, et ce qu'il faut savoir pour l'examen.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 231,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-19"
+      },
+      {
+       "id": "quatre-epices",
+       "titre": "Le quatre-épices",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Le mélange de la charcuterie française : poivre (dominant), muscade, clou de girofle et cannelle ou gingembre. Pâtés, terrines, saucisses, boudins, farces, civets, marinades de gibier. Quelques grammes par kilo de farce. À ne pas confondre avec le piment de la Jamaïque, appelé aussi quatre-épices en grain.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 591,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "herbes-de-provence",
+       "titre": "Les herbes de Provence",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Un mélange d'herbes séchées de la garrigue. Avec le Label Rouge (2003), la composition est fixe : 27 % de romarin, 27 % d'origan, 27 % de sarriette et 19 % de thym. Sans label, le mélange est libre et souvent importé. Grillades, agneau, ratatouille, tian, pizzas. Séchées et fortes : elles cuisent avec le plat.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 590,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "bouquet-garni",
+       "titre": "Le bouquet garni et les fines herbes",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Le bouquet garni : thym, laurier et queues de persil ficelés, souvent dans du vert de poireau, pour parfumer fonds, sauces et ragoûts ; on le retire avant de servir. Les fines herbes : persil, cerfeuil, ciboulette et estragon frais, ciselés au dernier moment. Deux bases de l'examen.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 588,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "melanges-orient-maghreb",
+       "titre": "Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (ras el hanout, za'atar, baharat, dukkah, berbéré…)",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Les grands mélanges du Maghreb, du Moyen-Orient et de la Corne de l'Afrique : ras el hanout, za'atar, baharat, dukkah, berbéré, hawaij, et les pâtes pimentées (harissa, zhug, chermoula). Composition, usages, allergènes (sésame, fruits à coque). Les cinq grands mélanges ont leur fiche.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 232,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "revu": "2026-12-19"
+      },
+      {
+       "id": "ras-el-hanout",
+       "titre": "Le ras el hanout",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "« La tête de la boutique » : le mélange signature de l'épicier marocain, de dix à plus de trente épices (cannelle, cumin, coriandre, gingembre, curcuma, poivres, cardamome, muscade, girofle, piment, boutons de rose…). Épice et remède traditionnel. Tajines, couscous, mrouzia, pastilla. Une cuillère à café pour 4 à 6, puis goûter.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 592,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "zaatar",
+       "titre": "Le za'atar",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Le mot désigne une herbe sauvage du Levant, proche de l'origan et du thym, et le mélange fait avec : herbe séchée, sumac, sésame grillé et sel. Acidulé, herbacé, grillé. Manakish, pain trempé dans l'huile d'olive puis dans le za'atar, labneh, œufs, légumes. Contient du sésame.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 593,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "baharat",
+       "titre": "Le baharat",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "« Épices » en arabe : le mélange de base du Moyen-Orient, souvent comparé au garam masala indien. Poivre noir, coriandre, cannelle, girofle, piment de la Jamaïque, cumin, cardamome, muscade ; variantes à la menthe (Turquie), aux boutons de rose (Tunisie), au citron noir (Golfe). Kebbé, kefta, riz aux viandes, farces.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 586,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "dukkah",
+       "titre": "Le dukkah",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Le mélange égyptien de noisettes (ou autres fruits à coque), sésame, coriandre et cumin grillés, sel et poivre, concassé grossièrement. On y trempe du pain à l'huile d'olive ; il fait une croûte sur un poisson ou un agneau. Contient fruits à coque et sésame, parfois arachide.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 589,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "berbere",
+       "titre": "Le berbéré",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Le mélange pimenté d'Éthiopie et d'Érythrée : piment rouge séché (le mot berbéré désigne aussi le piment), ail, gingembre, korarima (cardamome éthiopienne), fenugrec, nigelle, coriandre, poivre long, girofle… Rouge, piquant, chaud. Base du doro wot, du shiro, des lentilles misir wot.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 587,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
       },
       {
        "id": "melanges-asie",
@@ -4888,20 +5034,6 @@
        ],
        "numero": 157,
        "difficulte": 1
-      },
-      {
-       "id": "melanges-orient-maghreb",
-       "titre": "Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)",
-       "type": "epice",
-       "niveau": "BP",
-       "resume": "Ras el hanout, za'atar, baharat, dukkah, hawaij, harissa, sumac et zhug : les mélanges du Maghreb, du Levant, d'Égypte et du Yémen. Compositions types, usages, et une recette classique de za'atar.",
-       "saisons": [
-        "toute-annee"
-       ],
-       "numero": 232,
-       "marques": [
-        "BP"
-       ]
       }
      ]
     }
@@ -11563,7 +11695,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 154 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 156 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11596,7 +11728,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 134 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 135 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11607,7 +11739,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 93 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 96 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11618,7 +11750,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11629,7 +11761,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 42 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 45 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11651,7 +11783,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 61 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11662,7 +11794,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 93 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11673,7 +11805,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 114 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 117 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

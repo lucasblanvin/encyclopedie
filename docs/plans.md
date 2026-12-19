@@ -170,8 +170,10 @@ Principe : les anciennes fiches qui regroupent plusieurs épices deviennent des 
 | Amériques | Piment de la Jamaïque ; Roucou ; Fève tonka | Fait |
 | Les piments | Les piments (fiche famille) ; Piment d'Espelette ; Paprikas et pimentón | Fait |
 | Les piments | Piment de Cayenne ; Piments mexicains (ancho, chipotle, guajillo…) ; Piments turcs et d'Alep ; Gochugaru ; Piments d'Asie et du Cachemire | Fait |
-| Mélanges d'épices | Mélanges français, d'Asie, du Maghreb et du Moyen-Orient (fiches famille) ; Garam masala de Madhur Jaffrey | À réécrire |
-| Mélanges d'épices | Quatre-épices ; Herbes de Provence ; Bouquet garni et fines herbes ; Curry et colombo ; Cinq-épices ; Shichimi tōgarashi ; Panch phoron ; Ras el hanout ; Za'atar ; Baharat ; Dukkah ; Berbéré | À créer |
+| Mélanges d'épices | Mélanges français ; Mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (fiches famille) | Fait |
+| Mélanges d'épices | Mélanges d'Asie (fiche famille) ; Garam masala de Madhur Jaffrey | À réécrire |
+| Mélanges d'épices | Quatre-épices ; Herbes de Provence ; Bouquet garni et fines herbes ; Ras el hanout ; Za'atar ; Baharat ; Dukkah ; Berbéré | Fait |
+| Mélanges d'épices | Curry et colombo ; Cinq-épices ; Shichimi tōgarashi ; Panch phoron | À créer |
 
 ## 2. Cahier des charges — le contenu
 
@@ -222,6 +224,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 19/12/2026 | Étape 4, Herbes et épices, lot 10a : mélanges français, du Maghreb, du Moyen-Orient et d'Éthiopie | Réécrits : Les mélanges français, Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (fiches famille). Créés : Quatre-épices, Herbes de Provence (Label Rouge), Bouquet garni et fines herbes (examen), Ras el hanout, Za'atar, Baharat, Dukkah, Berbéré |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 9 : les piments ; chapitre complet | Réécrits : Les piments (fiche famille, avec tableau des fiches), Paprikas et pimentón (source Wikipédia remplacée par l'histoire du paprika de Szeged). Piment d'Espelette déjà en charte 2 : liens ajoutés. Créés : Piment de Cayenne, Piments mexicains (frais et secs), Piments turcs et d'Alep, Gochugaru, Piments d'Asie et du Cachemire (couleur ASTA) |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 8 : Amériques ; chapitre complet | Réécrits : Vanille (source Wikipédia remplacée, vanille de Tahiti sourcée), Les épices des Amériques (fiche famille). Créés : Piment de la Jamaïque (eugénol), Roucou (bixine, E160b), Fève tonka (coumarine : règles UE et États-Unis) |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 7 : Afrique ; chapitre complet | Réécrit : Les épices d'Afrique (fiche famille, sources Wikipédia remplacées). Créés : Maniguette (monopole portugais de 1469), Poivre de Selim (café Touba), Poivre de Penja IGP (cahier des charges : rouissage, séchage, contrôles) |

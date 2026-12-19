@@ -1,6 +1,14 @@
 {
- "version": "99ebcbe1a3",
+ "version": "00139b21a8",
  "nouveautes": [
+  {
+   "date": "2026-12-19",
+   "titre": "Les épices (8) : les mélanges de France, du Maghreb, du Moyen-Orient et d'Éthiopie",
+   "details": [
+    "Les deux fiches qui comparent les mélanges, refaites",
+    "Huit nouvelles fiches : quatre-épices, herbes de Provence, bouquet garni et fines herbes (pour l'examen), ras el hanout, za'atar, baharat, dukkah, berbéré"
+   ]
+  },
   {
    "date": "2026-12-19",
    "titre": "Les épices (7) : les piments",
@@ -1359,5 +1367,5 @@
    ]
   }
  ],
- "fiches": 585
+ "fiches": 593
 }
