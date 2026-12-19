@@ -1,6 +1,7 @@
 ---
 id: cardamome
 type: epice
+charte: 2
 titre: La cardamome
 nom_origine: kardamomon (grec)
 niveau: BP
@@ -77,11 +78,17 @@ En capsules entières, en boîte hermétique, à l'abri de la lumière : un an. 
 
 ## Histoire {.histoire}
 
-La cardamome est citée dans les textes anciens de l'Inde et était connue des Grecs et des Romains. Elle a été introduite au Guatemala par un planteur de café allemand, Oscar Majus Klöffer, avant la Première Guerre mondiale ; le pays est devenu un géant de cette épice.
+- **Originaire des Ghâts occidentaux** du sud de l'Inde, la cardamome verte est citée dans les textes anciens de l'Inde (repère du manuel pour les textes).
+- **Au Guatemala**, un planteur de café allemand, Oscar Majus Klöffer, l'introduit avant la Première Guerre mondiale ; en 2000, le pays est devenu le premier producteur et exportateur mondial, devant l'Inde.
+- **La reine des épices** : on l'appelle ainsi, le poivre noir étant le roi.
 
 ## Ce que disent les sources {.critique}
 
-**Premier producteur mondial** : les sources ne disent pas la même chose. Plusieurs sources de commerce (CBI, centre néerlandais pour les importations ; Banque interaméricaine de développement) placent le **Guatemala** en tête, avec plus de la moitié de l'offre mondiale. Les chiffres de la FAO pour 2022 placent l'**Inde** devant l'Indonésie et le Guatemala, mais ils regroupent plusieurs épices (muscade, macis, cardamomes) et plusieurs espèces de cardamome. Ce qui est sûr : le Guatemala est le **premier exportateur**, et l'Inde consomme presque toute sa production.
+**Premier producteur mondial** : les sources ne disent pas la même chose. Plusieurs sources de commerce (CBI, centre néerlandais pour les importations ; Banque interaméricaine de développement) placent le **Guatemala** en tête, avec plus de la moitié de l'offre mondiale ; dans les années 1990 déjà, le Guatemala produisait environ 5 000 t sur 10 000 t, l'Inde 4 000 t. D'autres statistiques, qui regroupent plusieurs épices ou plusieurs espèces de cardamome, placent l'Inde en tête. Ce qui est sûr : le Guatemala est le **premier exportateur**, et l'Inde consomme une grande partie de sa production (repère du manuel pour la consommation indienne).
+
+## Voir aussi {.voir}
+
+- [La cannelle](fiche:cannelle) · [Le mahaleb](fiche:mahaleb) · [Le garam masala et les mélanges d'Asie](fiche:melanges-asie) · [Les épices de base](fiche:epices-bases)
 
 ## À retenir {.retenir}
 
@@ -98,4 +105,7 @@ La cardamome est citée dans les textes anciens de l'Inde et était connue des G
 - CBI (ministère néerlandais des Affaires étrangères), « Cardamom », étude de marché (2024) : Guatemala et Inde principaux producteurs, le Guatemala ne produisant que la petite cardamome ; production guatémaltèque habituelle d'environ 36 000 t par an.
 - Banque interaméricaine de développement, « Lessons from cardamom » (2020) : Guatemala premier producteur et exportateur.
 - GBIF : origine en Asie tropicale, introduction au Guatemala par Oscar Majus Klöffer avant la Première Guerre mondiale.
-- Wikipedia (anglais), « Cardamom », d'après FAOSTAT (2022) : chiffres de production par pays.
+- *Frontiers in Nutrition* (PMC, 2022), cardamomes verte et noire : 1,8-cinéole et acétate d'α-terpinyle, principaux composés ; Zingibéracées.
+- B. Blažeković et al., « Content and chemical composition of essential oil from cardamom », *Croatica Chemica Acta* : acétate d'α-terpinyle (36 à 62 %), 1,8-cinéole ; fruit entier supérieur à la poudre ; Guatemala premier producteur.
+- Royal Botanic Gardens, Kew (*Plants of the World Online*), *Elettaria cardamomum* : Zingibéracées, « reine des épices » à côté du poivre « roi des épices », originaire des Ghâts occidentaux ; fausses cardamomes (*Amomum subulatum*, grande cardamome du nord-est de l'Inde).
+- PROSEA (*Plant Resources of South-East Asia*), *Elettaria cardamomum* : production des années 1990, environ 10 000 t dont 5 000 t au Guatemala et 4 000 t en Inde ; huile riche en 1,8-cinéole.

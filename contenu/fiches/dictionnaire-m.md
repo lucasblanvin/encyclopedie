@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 93 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -22,6 +22,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Macis** : Arille rouge, puis orangé, qui entoure la noix de muscade. → [Le clou de girofle, la noix de muscade et le macis](fiche:girofle-muscade)
 - **Mâconnais** : Région viticole du sud de la Bourgogne. → [Le mâconnais (AOP)](fiche:maconnais)
 - **Magret** (en : *duck breast*) : Filet de canard gras. → [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles)
+- **Mala** : Engourdissant (*ma*) et piquant (*la*). → [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
 - **Maladie du froid** (en : *chilling injury*) : Dégâts du froid sur les fruits tropicaux. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Malossol** (en : *malossol, lightly salted*) : Peu salé. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Manakish** : Galette levantine au za'atar. → [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb), [Le sumac](fiche:sumac)

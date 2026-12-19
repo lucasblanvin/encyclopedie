@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 90 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 91 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -29,6 +29,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Salsa** : Sauce (souvent pimentée). → [Le Mexique](fiche:mexique)
 - **Saltimbocca** : « saute en bouche », escalope roulée au jambon et à la sauge. → [La sauge](fiche:sauge)
 - **Sambar** : Ragoût de lentilles et de légumes au tamarin. → [Les feuilles de curry](fiche:feuilles-curry)
+- **Sanshool** : Molécule du fourmillement. → [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
 - **Saponine** (en : *saponin*) : Substance amère qui enrobe le quinoa. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Sauce chien** : Sauce antillaise aux herbes, piment, citron vert. → [La coriandre longue](fiche:coriandre-longue)
 - **Sauce mère** : Sauce de base dont on tire d'autres sauces (les dérivées). → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)

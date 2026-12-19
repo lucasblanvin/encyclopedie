@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 138 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -60,6 +60,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **PCEA** : Préparation culinaire élaborée à l'avance. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
 - **Pecorino** : Fromage de brebis (de *pecora*, brebis). → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Pectine** (en : *pectin*) : Substance des parois des fruits qui gélifie avec le sucre et l'acide. → [Les familles de fruits](fiche:fruits-familles)
+- **Pédoncule** : Petite queue qui relie le fruit à la plante. → [Le poivre long et le cubèbe](fiche:poivre-long-cubebe)
 - **Peler** (en : *to skin*) : Retirer la peau. → [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit)
 - **Peler à vif** (en : *to peel to the flesh*) : Retirer écorce et peau blanche au couteau. → [Les agrumes](fiche:agrumes-produit)
 - **Pelle à brie** (en : *brie shovel*) : Grande pelle perforée pour mouler le caillé. → [Le brie de Meaux (AOP)](fiche:brie-de-meaux)
@@ -93,7 +94,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pincer** : Faire colorer les sucs ou le concentré de tomate. → [Fond brun de veau](fiche:fond-brun-veau), [Rôtir](fiche:rotir)
 - **Pinocamphone** : Cétone de l'hysope, toxique à forte dose. → [L'hysope](fiche:hysope)
 - **Piperade** (en : *piperade*) : Spécialité basque de piments et de tomates, souvent liée aux œufs. → [Le piment d'Espelette](fiche:piment-espelette)
-- **Pipérine** : La molécule piquante du poivre. → [Les poivres](fiche:poivres)
+- **Pipérine** : Molécule piquante des poivres. → [Le poivre long et le cubèbe](fiche:poivre-long-cubebe), [Les poivres](fiche:poivres)
+- **Pippali** : Poivre long (sanskrit). → [Le poivre long et le cubèbe](fiche:poivre-long-cubebe)
 - **Piquage** : Perçage des fromages pour aérer la pâte. → [Le bleu d'Auvergne (AOP)](fiche:bleu-d-auvergne), [La fourme d'Ambert (AOP)](fiche:fourme-d-ambert), [Le roquefort (AOP)](fiche:roquefort)
 - **Piquant** : Affiné longtemps. → [Le fromage de Herve (AOP)](fiche:herve)
 - **Pirão** : Bouillie de farine de manioc cuite dans un bouillon de poisson. → [Le Brésil](fiche:bresil)

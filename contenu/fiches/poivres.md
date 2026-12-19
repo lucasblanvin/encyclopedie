@@ -1,9 +1,11 @@
 ---
 id: poivres
 type: epice
+charte: 2
 titre: Les poivres
 nom_origine: pippali (sanskrit, le poivre long)
 niveau: CAP
+badges: [examen]
 resume: "Le poivre noir, blanc, vert et rouge viennent tous de la même liane, Piper nigrum ; seuls la cueillette et le traitement changent. Avec les cousins (poivre long, cubèbe), les faux poivres (Sichuan, baies roses) et les poivres d'origine (Kampot, Penja)."
 nom_botanique: Piper nigrum
 autres_noms: pepe (italien), pimienta (espagnol), pepper (anglais), kali mirch (hindi)
@@ -31,16 +33,15 @@ Le **poivre** est l'épice la plus utilisée au monde. C'est le fruit d'une **li
 
 ## Les cousins (vrais poivres, autres espèces)
 
-- **Poivre long** (*Piper longum*, *Piper retrofractum*) : des épis entiers, très piquants, notes de cannelle et de réglisse. C'est lui que les Grecs et les Romains connaissaient d'abord ; son nom sanskrit, *pippali*, a donné le mot « poivre ».
-- **Cubèbe** (*Piper cubeba*), dit poivre à queue : grains munis d'un petit pédoncule, goût résineux et mentholé ; on le trouve dans certains ras el hanout.
+- **[Poivre long et cubèbe](fiche:poivre-long-cubebe)** : le poivre long (*Piper longum*) vient en épis entiers, très piquants ; le cubèbe (*Piper cubeba*), dit poivre à queue, a des grains munis d'un petit pédoncule et un goût résineux. Le mot « poivre » viendrait du sanskrit *pippali*, « poivre long » (repère du manuel).
 
 ## Les faux poivres
 
 Ils portent le nom de poivre mais ne viennent pas d'un poivrier.
 
-- **Poivre de Sichuan** (*Zanthoxylum*, famille des agrumes) : on utilise la coque du fruit séché. Il n'est pas piquant comme le poivre : il donne un goût citronné et un **fourmillement** qui engourdit la langue, dû à une molécule, l'**hydroxy-alpha-sanshool**. Indispensable à la cuisine du Sichuan (le *mala*, « engourdissant et piquant », avec le piment) et au [cinq-épices](fiche:epices-bases). Le **sansho** japonais est un proche parent.
-- **Baies roses** (*Schinus*), dites poivre rose : baies d'un arbuste d'Amérique du Sud, sucrées et résineuses, peu piquantes. Fragiles : à écraser au dernier moment, en finition.
-- **Maniguette** ou graine de paradis (*Aframomum melegueta*) : une graine d'Afrique de l'Ouest, de la famille du gingembre, piquante et citronnée (voir les épices d'Afrique).
+- **[Poivre de Sichuan et timut](fiche:poivre-sichuan)** (*Zanthoxylum*, famille des agrumes) : on utilise la coque du fruit séché. Il n'est pas piquant comme le poivre : il donne un goût citronné et un **fourmillement**, dû à l'**hydroxy-alpha-sanshool**. Indispensable à la cuisine du Sichuan (le *mala*) et au cinq-épices.
+- **[Baies roses](fiche:baies-roses)** (*Schinus*), dites poivre rose : baies d'un arbre d'Amérique du Sud, de la famille de la noix de cajou, sucrées et résineuses, peu piquantes.
+- **Maniguette** ou graine de paradis (*Aframomum melegueta*) : une graine d'Afrique de l'Ouest, de la famille du gingembre, piquante et citronnée (voir [les épices d'Afrique](fiche:epices-afrique)).
 - **Piment de la Jamaïque** (*Pimenta dioica*), dit quatre-épices en grain : rappelle à lui seul girofle, cannelle et muscade.
 
 ## Les poivres d'origine protégée
@@ -90,12 +91,25 @@ En grains, dans une boîte hermétique, à l'abri de la lumière : un à deux an
 
 ## Histoire {.histoire}
 
-Le poivre est échangé depuis l'Antiquité entre l'Inde et la Méditerranée. Au Moyen Âge, il valait si cher qu'on payait parfois en poivre (les « épices » versées aux juges). La recherche de la route maritime des épices a poussé les Portugais vers l'Inde à la fin du XVe siècle. Le poivre de Kampot était déjà apprécié en France au XIXe siècle.
+- **Le poivre noir** est originaire de la côte de Malabar, au sud-ouest de l'Inde ; il est échangé depuis l'Antiquité entre l'Inde et la Méditerranée.
+- **Au Moyen Âge**, il est une marchandise de grand prix ; la recherche d'une route maritime vers les épices pousse les Portugais vers l'Inde à la fin du XVe siècle (repère du manuel).
+- **Les poivres d'origine** : le poivre de Kampot devient une indication géographique au Cambodge en 2010, puis une IGP européenne en 2016 ; le poivre de Penja (Cameroun) est reconnu par l'OAPI en 2013, puis comme IGP européenne en 2022.
 
 ## À savoir pour l'examen {.examen}
 
 - Savoir d'où viennent les quatre couleurs de poivre et quand utiliser le **blanc** (sauces et préparations claires).
 - Savoir faire une **mignonnette** et une **sauce au poivre**.
+
+## Questions possibles du jury {.jury}
+
+- **D'où viennent les poivres noir, blanc, vert et rouge ?** De la même liane, Piper nigrum : seuls le moment de la cueillette et le traitement changent.
+- **Pourquoi du poivre blanc dans une sauce claire ?** Pour ne pas laisser de points noirs.
+- **Qu'est-ce qu'une mignonnette ?** Du poivre concassé ; aussi la sauce échalote-vinaigre-poivre des huîtres.
+- **Le poivre de Sichuan est-il un poivre ?** Non : c'est le fruit d'un arbuste de la famille des agrumes.
+
+## Voir aussi {.voir}
+
+- [Le poivre de Sichuan](fiche:poivre-sichuan) · [Le poivre long et le cubèbe](fiche:poivre-long-cubebe) · [Les baies roses](fiche:baies-roses) · [Le piment de la Jamaïque](fiche:piment-jamaique-roucou) · [Les épices de base](fiche:epices-bases)
 
 ## À retenir {.retenir}
 
@@ -113,5 +127,6 @@ Le poivre est échangé depuis l'Antiquité entre l'Inde et la Méditerranée. A
 - Règlement d'exécution (UE) 2016/222 de la Commission : enregistrement de l'IGP « Mrech Kampot / Poivre de Kampot ».
 - Office cambodgien de la propriété intellectuelle, cahier des charges du poivre de Kampot : poivres vert frais, noir, rouge, blanc.
 - Délégation de l'Union européenne au Cameroun, communiqué du 17 mars 2022 : enregistrement du poivre de Penja comme IGP ; première reconnaissance par l'OAPI en 2013.
-- Wikipedia (anglais), « Sichuan pepper » et « Sanshool » : genre *Zanthoxylum*, famille des Rutacées, hydroxy-alpha-sanshool.
 - Escoffier, *Le Guide culinaire* : ajout du poivre en fin de cuisson dans les courts-bouillons.
+- *Foods* (PMC, 2025), analyse des « poivres » en gastronomie : poivre noir, cubèbe, poivre long, baies roses, piment de la Jamaïque, poivre du Japon ; noms et origines.
+- Thermo Fisher, encyclopédie des allergènes, *Piper nigrum* : quatre types (noir, vert, blanc, rouge), pipérine dans l'amande, arômes dans l'enveloppe ; poivre rouge en saumure à ne pas confondre avec les baies roses.

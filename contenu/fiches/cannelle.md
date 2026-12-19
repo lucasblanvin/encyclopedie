@@ -1,6 +1,7 @@
 ---
 id: cannelle
 type: epice
+charte: 2
 titre: La cannelle
 nom_origine: canna (latin, le roseau, pour la forme du bâton roulé)
 niveau: CAP
@@ -88,11 +89,16 @@ Bâtons : un an ou plus, en boîte hermétique, à l'abri de la lumière. Poudre
 
 ## Histoire {.histoire}
 
-La cannelle et la casse comptent parmi les plus anciennes épices du commerce entre l'Asie, l'Égypte et la Méditerranée. Le Sri Lanka a été au cœur des rivalités entre Portugais, Hollandais et Britanniques pour le contrôle de la cannelle, du XVIe au XIXe siècle.
+- **Parmi les plus anciennes épices du commerce** entre l'Asie, l'Égypte et la Méditerranée (repère du manuel).
+- **Le Sri Lanka**, patrie de la cannelle de Ceylan, a été au cœur des rivalités entre Portugais, Hollandais et Britanniques, du XVIe au XIXe siècle (repère du manuel).
 
 ## À savoir pour l'examen {.examen}
 
 Savoir infuser une épice entière (cannelle, vanille) dans un lait ou un sirop, et citer les desserts classiques à la cannelle (tarte aux pommes, compote, riz au lait).
+
+## Voir aussi {.voir}
+
+- [Le girofle et la muscade](fiche:girofle-muscade) · [Le quatre-épices](fiche:melanges-france) · [La cardamome](fiche:cardamome) · [Les épices de base](fiche:epices-bases)
 
 ## À retenir {.retenir}
 

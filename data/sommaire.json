@@ -4160,9 +4160,61 @@
        ],
        "nom_origine": "pippali (sanskrit, le poivre long)",
        "numero": 297,
+       "badges": [
+        "examen"
+       ],
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-19"
+      },
+      {
+       "id": "poivre-sichuan",
+       "titre": "Le poivre de Sichuan et le timut",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Pas un poivre : les coques séchées des fruits d'arbustes épineux de la famille des agrumes. Goût citronné et floral, et un fourmillement qui engourdit les lèvres, dû à l'hydroxy-alpha-sanshool, ressenti comme une vibration d'environ 50 Hz. Base du mala sichuanais (avec le piment) et du cinq-épices ; timut népalais au goût de pamplemousse.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 557,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "poivre-long-cubebe",
+       "titre": "Le poivre long et le cubèbe",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Deux vrais poivres, cousins du poivre noir (Piperacées). Le poivre long : des épis entiers, très piquants, notes chaudes et sucrées ; le premier poivre connu des Grecs et des Romains. Le cubèbe : grains à petite queue, goût résineux, mentholé et amer ; ras el hanout, cuisine indonésienne. À moudre au moment.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 556,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "baies-roses",
+       "titre": "Les baies roses",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Pas un poivre : les petites baies rouges d'arbres sud-américains de la famille de la noix de cajou. Goût sucré, fruité et résineux, très peu piquant. Écrasées au dernier moment sur les poissons, les foies gras, les desserts aux fruits. Allergie croisée possible avec la noix de cajou et la pistache.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 555,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
       },
       {
        "id": "cannelle",
@@ -4174,7 +4226,8 @@
         "toute-annee"
        ],
        "nom_origine": "canna (latin, le roseau, pour la forme du bâton roulé)",
-       "numero": 44
+       "numero": 44,
+       "revu": "2026-12-19"
       },
       {
        "id": "cardamome",
@@ -4189,7 +4242,8 @@
        "numero": 46,
        "marques": [
         "BP"
-       ]
+       ],
+       "revu": "2026-12-19"
       },
       {
        "id": "girofle-muscade",
@@ -11052,7 +11106,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11107,7 +11161,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 129 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 130 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11118,7 +11172,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11129,7 +11183,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 93 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11151,7 +11205,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 138 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11173,7 +11227,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 90 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 91 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

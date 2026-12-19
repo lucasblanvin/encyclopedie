@@ -373,7 +373,7 @@ livres:
       fiches: [sumac-fenugrec-nigelle, safran, sumac, fenugrec, nigelle, mahaleb, citron-noir]
     - id: epices-asie
       titre: Épices d'Asie du Sud et de l'Est
-      fiches: [poivres, cannelle, cardamome, girofle-muscade, badiane-gingembre-curcuma]
+      fiches: [poivres, poivre-sichuan, poivre-long-cubebe, baies-roses, cannelle, cardamome, girofle-muscade, badiane-gingembre-curcuma]
     - id: epices-mediterranee
       titre: Épices de Méditerranée et d'Europe
       fiches: [graines-ombelliferes, genievre-moutarde-graines]

@@ -24,6 +24,7 @@ badiane-gingembre-curcuma: {publie: avant-reprise}
 baeckeoffe-nasti: {publie: avant-reprise}
 baguette-kayser: {publie: avant-reprise}
 baiao-de-dois-oliveira: {publie: avant-reprise}
+baies-roses: {publie: 2026-12-19}
 banon: {publie: 2026-12-18, revu: 2026-12-19}
 bar-vapeur-gingembre: {publie: avant-reprise}
 basilic: {publie: 2026-12-19}
@@ -61,10 +62,10 @@ calendrier-saisons: {publie: avant-reprise}
 calvados-eaux-de-vie-fruits: {publie: avant-reprise}
 camembert-de-normandie: {publie: avant-reprise, revu: 2026-12-18}
 cancoillotte: {publie: 2026-12-18, revu: 2026-12-19}
-cannelle: {publie: avant-reprise}
+cannelle: {publie: avant-reprise, revu: 2026-12-19}
 cantal: {publie: 2026-12-18, revu: 2026-12-19}
 carbonnade-watelet: {publie: avant-reprise}
-cardamome: {publie: avant-reprise}
+cardamome: {publie: avant-reprise, revu: 2026-12-19}
 carotte-dog-berger: {publie: avant-reprise}
 carre-agneau-fabignon: {publie: avant-reprise}
 cassoulet-constant: {publie: avant-reprise}
@@ -384,7 +385,9 @@ poissons-gras-produit: {publie: 2026-12-17, revu: 2026-12-18}
 poissons-plats-produit: {publie: 2026-12-17, revu: 2026-12-18}
 poissons-ronds-produit: {publie: 2026-12-17, revu: 2026-12-18}
 poissons-transformes-produit: {publie: 2026-12-17, revu: 2026-12-18}
-poivres: {publie: avant-reprise}
+poivre-long-cubebe: {publie: 2026-12-19}
+poivre-sichuan: {publie: 2026-12-19}
+poivres: {publie: avant-reprise, revu: 2026-12-19}
 pomme-de-terre-produit: {publie: avant-reprise, revu: 2026-12-17}
 pommes-de-terre-cuissons: {publie: avant-reprise}
 pont-l-eveque: {publie: 2026-12-18, revu: 2026-12-19}

@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -27,6 +27,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Historier** : Découper un agrume en dents de loup.
 - **Hollandaise** : Sauce émulsionnée chaude : jaunes d'œufs montés en sabayon puis beurre (clarifié ou non). → [La sauce hollandaise](fiche:sauce-hollandaise)
 - **HT** : Hors taxes. **TTC** : toutes taxes comprises. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
+- **Huajiao** : Poivre de Sichuan. → [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
 ## I
 
 - **Œil de perdrix** : Petit trou dans la pâte. → [Le beaufort (AOP)](fiche:beaufort)

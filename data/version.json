@@ -1,6 +1,15 @@
 {
- "version": "36a02d4961",
+ "version": "a09a9db107",
  "nouveautes": [
+  {
+   "date": "2026-12-19",
+   "titre": "Les épices (2) : les poivres, la cannelle, la cardamome",
+   "details": [
+    "Les poivres refaits : les quatre couleurs, les cousins, les faux poivres, les poivres d'origine",
+    "Trois nouvelles fiches : poivre de Sichuan et timut, poivre long et cubèbe, baies roses (avec l'allergie croisée noix de cajou et pistache)",
+    "La cannelle et la cardamome refaites"
+   ]
+  },
   {
    "date": "2026-12-19",
    "titre": "Les épices (1) : les principes et le Moyen-Orient",
@@ -1307,5 +1316,5 @@
    ]
   }
  ],
- "fiches": 554
+ "fiches": 557
 }
