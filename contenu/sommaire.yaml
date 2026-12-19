@@ -376,7 +376,7 @@ livres:
       fiches: [poivres, poivre-sichuan, poivre-long-cubebe, baies-roses, cannelle, cardamome, girofle-muscade, clou-de-girofle, muscade-macis, badiane-gingembre-curcuma, badiane, gingembre, curcuma, galanga, asa-foetida, ajowan, amchur]
     - id: epices-mediterranee
       titre: Épices de Méditerranée et d'Europe
-      fiches: [graines-ombelliferes, genievre-moutarde-graines]
+      fiches: [graines-ombelliferes, cumin, graines-coriandre, graines-fenouil, anis-vert, carvi, graines-aneth, genievre-moutarde-graines, genievre, graines-moutarde]
     - id: epices-d-afrique
       titre: Épices d'Afrique
       fiches: [epices-afrique]

@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 141 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 143 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -76,6 +76,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pesto** : De *pestare*, piler. → [Le basilic](fiche:basilic)
 - **Pétale de tomate** (en : *tomato petal*) : Quartier de tomate mondé et épépiné. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
 - **Petisco** : Petite assiette à partager. → [Le Brésil](fiche:bresil)
+- **Petit anis** : Anis vert. → [L'anis vert](fiche:anis-vert)
 - **Petit-lait** : Partie aqueuse et blanche du beurre fondu. → [Les beurres composés et les beurres cuits](fiche:beurres-composes)
 - **Petits fruits** (en : *soft fruits, berries*) : Fruits rouges. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Pets-de-nonne** : Beignets de pâte à choux. → [Pâtes à crêpes, à gaufres et à frire](fiche:pate-crepes-frire)
@@ -129,6 +130,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Poivrade** : Sauce brune au poivre pour le gibier. → [Les poivres](fiche:poivres)
 - **Poivre d'âne** : Sarriette (Provence) ; aussi un fromage de chèvre qui en est couvert. → [La sarriette](fiche:sarriette)
 - **Polenta** (en : *polenta*) : Semoule de maïs cuite. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
+- **Pollen de fenouil** : Fleurs séchées du fenouil. → [Les graines de fenouil](fiche:graines-fenouil)
 - **Polvilho doce / azedo** : Fécule de manioc non fermentée / fermentée. → [Le Brésil](fiche:bresil)
 - **Pommade** : Consistance d'une crème épaisse, obtenue en ramollissant le beurre. → [Les beurres composés et les beurres cuits](fiche:beurres-composes), [Crème au beurre](fiche:creme-au-beurre), [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
 - **Pommes tournées** (en : *turned potatoes*) : Pommes de terre taillées en forme de petits tonneaux réguliers (cocotte, château, anglaise). → [La pomme de terre](fiche:pomme-de-terre-produit)

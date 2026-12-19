@@ -15,7 +15,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## T
 
 - **Tablard** : Planche d'épicéa de la cave d'affinage. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere)
-- **Tadka** : Épices frites dans le gras, versées sur un plat. → [L'asa-fœtida](fiche:asa-foetida), [Les épices de base du cuisinier](fiche:epices-bases), [Les feuilles de curry](fiche:feuilles-curry), [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines)
+- **Tadka** : Épices frites dans le gras, versées sur un plat. → [L'asa-fœtida](fiche:asa-foetida), [Le cumin](fiche:cumin), [Les épices de base du cuisinier](fiche:epices-bases), [Les feuilles de curry](fiche:feuilles-curry)
 - **Tadka (tarka)** : Épices frites dans le ghee versées sur un plat. → [L'Inde](fiche:inde)
 - **Tahini (tahiné)** : Purée de sésame. → [Le Liban](fiche:liban)
 - **Tailler** : Couper des légumes ou des fruits en formes et dimensions régulières (brunoise, julienne…). → [Les taillages des légumes](fiche:taillages-legumes)

@@ -4417,27 +4417,145 @@
        "titre": "Cumin, coriandre, fenouil, anis, carvi et aneth",
        "type": "epice",
        "niveau": "CAP",
-       "resume": "Les graines des ombellifères (Apiacées), la famille de la carotte et du persil : cumin, coriandre, fenouil, anis vert, carvi et aneth. Proches d'aspect, très différentes de goût. À torréfier et moudre au moment.",
+       "resume": "Les graines des Apiacées (ombellifères), la famille de la carotte et du persil : cumin, coriandre, fenouil, anis vert, carvi et aneth. Proches d'aspect, très différentes de goût : savoir les reconnaître à l'œil et au nez. À torréfier et moudre au moment. Légumes à la grecque à l'examen.",
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "kuminon (grec) ; koriannon (grec) ; foeniculum (latin)",
        "numero": 169,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-19"
+      },
+      {
+       "id": "cumin",
+       "titre": "Le cumin",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Le petit fruit allongé, beige-gris et strié d'une ombellifère de Méditerranée orientale. Goût chaud, terreux, puissant, dû au cuminaldéhyde. Couscous, tajines, merguez, houmous, chili, currys. L'Inde produit, consomme et exporte le plus de cumin au monde. Torréfié, il perd son côté animal.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 569,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "graines-coriandre",
+       "titre": "Les graines de coriandre",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Les petits fruits ronds et creux de la coriandre, beige clair. Rien à voir avec les feuilles : goût doux d'orange, de fleur et de bois, dû au linalol (58 à 80 % de l'huile). La graine des légumes à la grecque, des courts-bouillons, des saumures, du garam masala et des bières blanches.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 572,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "graines-fenouil",
+       "titre": "Les graines de fenouil",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Les fruits allongés, vert pâle et striés du fenouil. Goût anisé doux et frais (anéthol). Saucisses italiennes et finocchiona, poissons grillés, courts-bouillons, pains, cinq-épices, panch phoron ; en Inde, mâchées après le repas. Plus doux que l'anis vert.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 573,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "anis-vert",
+       "titre": "L'anis vert",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Les petits fruits en forme de poire, gris-vert et duveteux d'une ombellifère méditerranéenne. Goût anisé sucré et très net, dû au trans-anéthol (77 à 94 % de l'huile). Surtout en pâtisserie et confiserie (pain d'épices, biscuits, dragées) et dans les boissons anisées (pastis, ouzo, raki).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 567,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "carvi",
+       "titre": "Le carvi",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Les fruits fins, brun foncé et courbés d'une ombellifère d'Europe du Nord et centrale. Goût anisé et terreux, « pain de seigle », dû à la carvone et au limonène. Choucroute, chou rouge, pain de seigle, goulasch, munster, gouda, kummel et akvavit. Souvent confondu avec le cumin.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 568,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "graines-aneth",
+       "titre": "Les graines d'aneth",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Les fruits plats, ovales, brun clair bordés de pâle de l'aneth. Goût proche du carvi, plus frais, dû à la carvone et au limonène. Saumures et cornichons à l'aneth, harengs et poissons marinés, pains scandinaves et d'Europe de l'Est. À ne pas confondre avec les feuilles.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 571,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
       },
       {
        "id": "genievre-moutarde-graines",
        "titre": "Le genièvre et les graines de moutarde",
        "type": "epice",
        "niveau": "CAP",
-       "resume": "Deux épices d'Europe. Le genièvre, petite baie bleu-noir d'un conifère, au goût de résine, pour la choucroute, le gibier et le gin. Les graines de moutarde, jaunes, brunes ou noires, qui ne piquent qu'une fois broyées et mouillées ; allergène majeur.",
+       "resume": "Deux épices d'Europe. Le genièvre, cône bleu-noir d'un conifère, résineux, pour la choucroute, le gibier et le gin. Les graines de moutarde, jaunes, brunes ou noires, qui ne piquent qu'une fois broyées et mouillées. La moutarde est l'un des 14 allergènes majeurs.",
        "saisons": [
         "toute-annee"
        ],
-       "nom_origine": "juniperus (latin) ; mustum ardens (latin, « moût brûlant », origine de « moutarde »)",
-       "numero": 162
+       "numero": 162,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-19"
+      },
+      {
+       "id": "genievre",
+       "titre": "Le genièvre",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Le petit cône charnu, bleu-noir et poudré du genévrier commun, un conifère. Goût résineux, pin, poivré, un peu sucré et citronné (α-pinène). Choucroute, gibier et ses marinades, terrines, salaisons, gravlax, sauerbraten. L'arôme obligatoire du gin. Écraser avant usage.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 570,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "graines-moutarde",
+       "titre": "Les graines de moutarde",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "Les graines rondes de trois plantes de la famille du chou : blanche (douce), brune (forte, celle de Dijon) et noire (la plus piquante). Sèches, elles ne piquent pas ; broyées et mouillées, une enzyme crée la molécule piquante. Frites dans l'huile, elles prennent un goût de noisette. Allergène majeur.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 574,
+       "difficulte": 1,
+       "publie": "2026-12-19"
       }
      ]
     },
@@ -11240,7 +11358,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 73 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11262,7 +11380,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 143 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 147 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11273,7 +11391,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 56 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11295,7 +11413,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 131 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 132 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11306,7 +11424,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11317,7 +11435,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 95 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 96 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11339,7 +11457,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 141 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 143 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11361,7 +11479,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 91 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 93 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

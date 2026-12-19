@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -38,10 +38,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Insert** : Élément placé au cœur d'un entremets. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses), [Philippe Conticini](fiche:philippe-conticini)
 - **Inuline** (en : *inulin*) : Sucre de réserve du topinambour et du salsifis, que l'intestin ne digère pas. → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Inventaire** : Comptage des stocks. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
+- **Isothiocyanate** : Molécule piquante de la moutarde, du raifort et du wasabi. → [Les graines de moutarde](fiche:graines-moutarde)
 - **Itamae** : Cuisinier au comptoir, « devant la planche ». → [Jiro Ono](fiche:jiro-ono)
 ## J
 
 - **Jasserie** : Ferme d'estive des monts du Forez. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
+- **Jeera** : Cumin (hindi). → [Le cumin](fiche:cumin)
 - **Jeune bovin** (en : *young cattle meat*) : Bovin de 8 à moins de 12 mois, qui ne peut plus être vendu comme veau. → [Le veau](fiche:veau)
 - **Jong**, **belegen**, **oud** : Jeune, mi-vieux, vieux. → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
 - **Julienne** : Bâtonnets très fins, de 1 à 2 mm d'épaisseur et 4 à 6 cm de long. → [Les taillages des légumes](fiche:taillages-legumes)
@@ -66,6 +68,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Kretek** : Cigarette indonésienne au girofle. → [Le clou de girofle](fiche:clou-de-girofle)
 - **Krok** : Mortier. → [La Thaïlande](fiche:thailande)
 - **Krueang kaeng** : Pâte de curry thaïe. → [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
+- **Kümmel** : Carvi, et liqueur au carvi. → [Le carvi](fiche:carvi)
 ## L
 
 - **La Dombes** : Région d'étangs de l'Ain, au nord-est de Lyon (poissons, gibier d'eau, grenouilles). → [Alain Chapel](fiche:alain-chapel)
@@ -99,6 +102,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Liaison** : Passage d'un plat de la production au service. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines)
 - **Liaison amylacée** : Liaison à l'amidon. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon)
 - **Lier** (en : *to thicken, to bind*) : Épaissir ([liaisons](fiche:liaisons-amidon)). → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
+- **Linalol** : Molécule florale. → [Les graines de coriandre](fiche:graines-coriandre)
 - **Liqueur** : Le thé infusé (la boisson). → [Le thé](fiche:le-the)
 - **Lisette** (en : *small mackerel*) : Petit maquereau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Loomi** : Citron noir (Oman). → [Le citron noir](fiche:citron-noir), [Les mélanges du Maghreb et du Moyen-Orient (ras el hanout, za'atar, baharat, dukkah…)](fiche:melanges-orient-maghreb), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)

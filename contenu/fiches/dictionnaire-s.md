@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 91 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 93 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -34,8 +34,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sauce chien** : Sauce antillaise aux herbes, piment, citron vert. → [La coriandre longue](fiche:coriandre-longue)
 - **Sauce mère** : Sauce de base dont on tire d'autres sauces (les dérivées). → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Saucier** : Chef de partie chargé des sauces et des viandes en sauce. → [La brigade de cuisine](fiche:brigade)
-- **Saumure** : Solution salée. → [Les marinades et les saumures](fiche:marinades)
+- **Sauerbraten** : Bœuf mariné et braisé allemand. → [Le genièvre](fiche:genievre)
+- **Saumure** : Eau salée et parfois vinaigrée pour conserver. → [Les graines d'aneth](fiche:graines-aneth), [Les marinades et les saumures](fiche:marinades)
 - **Saumurer** (en : *to brine*) : Plonger un aliment dans une saumure (eau salée, parfois sucrée et aromatisée) pour le conserver ou l'assaisonner à cœur. → [Le porc](fiche:porc-produit), [Les marinades et les saumures](fiche:marinades)
+- **Saunf** : Fenouil (hindi). → [Les graines de fenouil](fiche:graines-fenouil)
 - **Sauté** : Ragoût de pièces de viande saisies puis cuites dans une sauce (sauté de veau) ; aussi : cuit à feu vif dans une sauteuse. → [Sauter, sauter déglacer](fiche:sauter)
 - **Sauter** : Cuire vivement dans peu de matière grasse.
 - **Sauteuse** : Récipient à bords évasés. → [Sauter, sauter déglacer](fiche:sauter)
@@ -49,7 +51,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Semola rimacinata** : Semoule de blé dur remoulue, très fine. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
 - **Semoule** (en : *semolina*) : Mouture granuleuse, surtout de blé dur. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Semoule de blé dur** (en : *durum wheat semolina*) : Farine granuleuse de blé dur, riche en gluten. → [Cuire les pâtes](fiche:cuisson-pates), [Les pâtes sèches](fiche:pates-seches-produit)
-- **Sénevé** : Ancien nom de la graine de moutarde. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines)
+- **Sénevé** : Ancien nom de la graine de moutarde. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines), [Les graines de moutarde](fiche:graines-moutarde)
 - **Sépia** : Encre de seiche ; aussi le nom latin de la seiche. → [Préparer les céphalopodes (seiche, calamar, poulpe)](fiche:preparer-cephalopodes)
 - **Septmoncel** : Village du Haut-Jura. → [Le bleu de Gex Haut-Jura ou bleu de Septmoncel (AOP)](fiche:bleu-de-gex)
 - **Serrer** (en : *to tighten*) : Fouetter vivement des blancs en fin de montage pour les raffermir. → [L'œuf de poule](fiche:oeuf)

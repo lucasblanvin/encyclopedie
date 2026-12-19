@@ -1,6 +1,14 @@
 {
- "version": "9d87f402b9",
+ "version": "97a0018521",
  "nouveautes": [
+  {
+   "date": "2026-12-19",
+   "titre": "Les épices (4) : Méditerranée et Europe",
+   "details": [
+    "Les graines d'ombellifères et le genièvre-moutarde : deux fiches qui comparent, refaites",
+    "Une fiche pour le cumin, les graines de coriandre, de fenouil et d'aneth, l'anis vert, le carvi, le genièvre et les graines de moutarde"
+   ]
+  },
   {
    "date": "2026-12-19",
    "titre": "Les épices (3) : l'Asie du Sud et de l'Est est complète",
@@ -1325,5 +1333,5 @@
    ]
   }
  ],
- "fiches": 566
+ "fiches": 574
 }

@@ -16,6 +16,7 @@ aligot-attrazic: {publie: avant-reprise}
 alliacees: {publie: avant-reprise, revu: 2026-12-17}
 amchur: {publie: 2026-12-19}
 aneth: {publie: 2026-12-19}
+anis-vert: {publie: 2026-12-19}
 anne-sophie-pic: {publie: avant-reprise}
 annonces-service: {publie: avant-reprise}
 anti-gaspillage: {publie: avant-reprise}
@@ -72,6 +73,7 @@ carbonnade-watelet: {publie: avant-reprise}
 cardamome: {publie: avant-reprise, revu: 2026-12-19}
 carotte-dog-berger: {publie: avant-reprise}
 carre-agneau-fabignon: {publie: avant-reprise}
+carvi: {publie: 2026-12-19}
 cassoulet-constant: {publie: avant-reprise}
 cedric-grolet: {publie: avant-reprise}
 cepages-blancs: {publie: avant-reprise}
@@ -140,6 +142,7 @@ cuisiner-avec-les-alcools: {publie: avant-reprise}
 cuisson-pates: {publie: avant-reprise}
 cuisson-riz: {publie: avant-reprise}
 cuissons-legumes: {publie: avant-reprise}
+cumin: {publie: 2026-12-19}
 curcuma: {publie: 2026-12-19}
 curry-poisson-kerala: {publie: avant-reprise}
 dadinho-tapioca-oliveira: {publie: avant-reprise}
@@ -218,7 +221,8 @@ gasteropodes-produit: {publie: 2026-12-17, revu: 2026-12-18}
 gaston-lenotre: {publie: avant-reprise}
 gazpacho-andaluz: {publie: avant-reprise}
 gelifiants: {publie: avant-reprise}
-genievre-moutarde-graines: {publie: avant-reprise}
+genievre: {publie: 2026-12-19}
+genievre-moutarde-graines: {publie: avant-reprise, revu: 2026-12-19}
 genoise: {publie: avant-reprise}
 gibier-poil-produit: {publie: 2026-12-17, revu: 2026-12-18}
 gingembre: {publie: 2026-12-19}
@@ -228,7 +232,11 @@ gnocchis-keller: {publie: avant-reprise}
 gorgonzola: {publie: avant-reprise, revu: 2026-12-18}
 gouda: {publie: 2026-12-18, revu: 2026-12-19}
 gougeres-keller: {publie: avant-reprise}
-graines-ombelliferes: {publie: avant-reprise}
+graines-aneth: {publie: 2026-12-19}
+graines-coriandre: {publie: 2026-12-19}
+graines-fenouil: {publie: 2026-12-19}
+graines-moutarde: {publie: 2026-12-19}
+graines-ombelliferes: {publie: avant-reprise, revu: 2026-12-19}
 grana-padano: {publie: 2026-12-18, revu: 2026-12-19}
 gratin-dauphinois-gras: {publie: avant-reprise}
 griller: {publie: avant-reprise}

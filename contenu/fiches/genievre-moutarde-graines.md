@@ -1,110 +1,131 @@
 ---
 id: genievre-moutarde-graines
 type: epice
-titre: Le genièvre et les graines de moutarde
-nom_origine: juniperus (latin) ; mustum ardens (latin, « moût brûlant », origine de « moutarde »)
+charte: 2
+titre: "Le genièvre et les graines de moutarde"
+nom_botanique: "Juniperus communis (genièvre) ; Sinapis alba, Brassica juncea, Brassica nigra (moutardes)"
+autres_noms: "Juniper berries ; mustard seeds, rai (hindi)"
+origine: "Europe, Asie occidentale"
+famille_aromatique: "Épices résineuses et piquantes"
 niveau: CAP
-resume: "Deux épices d'Europe. Le genièvre, petite baie bleu-noir d'un conifère, au goût de résine, pour la choucroute, le gibier et le gin. Les graines de moutarde, jaunes, brunes ou noires, qui ne piquent qu'une fois broyées et mouillées ; allergène majeur."
-nom_botanique: Juniperus communis (genièvre) ; Sinapis alba (moutarde blanche ou jaune), Brassica juncea (brune), Brassica nigra (noire)
-autres_noms: juniper berries, ginepro, enebro ; mustard seeds, senape, mostaza, rai (hindi)
-origine: Europe, Asie occidentale
-famille_aromatique: Épices résineuses et piquantes
+difficulte: 1
+badges: ['examen']
+resume: "Deux épices d'Europe. Le genièvre, cône bleu-noir d'un conifère, résineux, pour la choucroute, le gibier et le gin. Les graines de moutarde, jaunes, brunes ou noires, qui ne piquent qu'une fois broyées et mouillées. La moutarde est l'un des 14 allergènes majeurs."
 saisons: [toute-annee]
-allergenes: [moutarde]
-tags: [épice, genièvre, moutarde, choucroute, gibier, marinade, allergène]
+allergenes: ['moutarde']
+tags: [épice, genièvre, moutarde, choucroute, gibier, allergène, examen]
 ---
-Le **genièvre** et la **moutarde** sont deux épices qui poussent en Europe, très présentes dans la cuisine française et d'Europe du Nord. Le condiment « moutarde » (Dijon, à l'ancienne, IGP Moutarde de Bourgogne) est traité dans [sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments) ; ici, on parle de la **graine**.
+Le **genièvre** et la **moutarde** sont deux épices d'Europe, très présentes dans la cuisine française et d'Europe du Nord. Le genièvre parfume la **choucroute** et le **gibier** ; la graine de moutarde donne le **condiment** et les **graines frites** de la cuisine indienne. Le condiment lui-même (Dijon, à l'ancienne, IGP Moutarde de Bourgogne) est traité dans [sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments). Chaque épice a sa fiche détaillée.
 
-## Le genièvre
+## Les deux épices
 
-- **Ce que c'est** : le « fruit » d'un petit conifère, le genévrier commun. En réalité c'est un **cône** aux écailles soudées et charnues, qui met deux à trois ans à mûrir et passe du vert au **bleu-noir** poudré.
-- **Le goût** : résineux, pin, poivré, un peu sucré et citronné.
-- **En cuisine** : **choucroute** et chou, **gibier** et marinades de gibier (civet, chevreuil, sanglier), terrines et pâtés, saumures de jambon et de viandes fumées, sauerbraten allemand, salaisons de magret et de poisson (gravlax), canard, porc.
-- **Préparation** : **écraser** légèrement les baies au plat du couteau avant usage, pour ouvrir l'écorce. Dosage : 6 à 10 baies pour une choucroute ou une marinade de 6 personnes.
-- **Boissons** : c'est l'arôme obligatoire du **gin** et des genièvres (eaux-de-vie du Nord, de Belgique et des Pays-Bas) ; voir [rhums, gins et vodkas](fiche:rhums-gins-vodkas).
+| Épice | Plante, partie | Goût | Usage classique | Fiche |
+| --- | --- | --- | --- | --- |
+| Genièvre | Genévrier, cône charnu | Résineux, pin, poivré | Choucroute, gibier, marinades, gin | [Le genièvre](fiche:genievre) |
+| Moutarde blanche | *Sinapis alba*, graine | La plus douce | Pickles, saumures | [Les graines de moutarde](fiche:graines-moutarde) |
+| Moutarde brune | *Brassica juncea*, graine | Forte | Moutarde de Dijon, cuisine indienne | [Les graines de moutarde](fiche:graines-moutarde) |
+| Moutarde noire | *Brassica nigra*, graine | La plus piquante | Cuisine indienne | [Les graines de moutarde](fiche:graines-moutarde) |
 
-## Les graines de moutarde
+## Nom botanique et autres noms
 
-| Graine | Plante | Goût |
-| --- | --- | --- |
-| **Blanche** (jaune) | *Sinapis alba* | La plus douce ; moutardes américaines, saumures, pickles |
-| **Brune** | *Brassica juncea* | Forte ; la base des moutardes de Dijon ; cuisine indienne |
-| **Noire** | *Brassica nigra* | La plus piquante ; rare (récolte difficile) ; cuisine indienne |
+- **Genièvre** : *Juniperus communis*, famille des **Cupressacées** (conifères).
+- **Moutardes** : famille des **Brassicacées** (chou, navet, radis).
 
-### Pourquoi la moutarde pique (et pourquoi pas toujours)
+## Description et production
 
-La graine sèche **ne pique pas**. Elle contient deux choses séparées : un **glucosinolate** (la sinigrine dans la moutarde brune et noire) et une **enzyme**, la myrosinase. Quand on **broie** la graine **et qu'on la mouille**, l'enzyme transforme le glucosinolate en **isothiocyanate**, la molécule piquante qui monte au nez.
+- **Genièvre** : cueilli sauvage ou cultivé en Europe (repère du manuel pour l'origine).
+- **Moutarde** : le **Canada** est le premier exportateur de graines ; la **Bourgogne** relance sa production depuis la pénurie de 2022.
 
-- **L'eau froide** donne le piquant le plus fort ; l'eau très chaude détruit l'enzyme et donne une moutarde douce.
-- **L'acide** (vinaigre, vin, verjus) stabilise le piquant : c'est pourquoi la moutarde condiment se fait avec du vinaigre ou du vin.
-- Le piquant **s'évapore à la cuisson** : on ajoute la moutarde **hors du feu** dans une sauce quand on veut garder sa force (et pour éviter qu'elle ne tranche).
+## Goût et arômes
 
-### En cuisine
+- **Genièvre** : résineux, pin, un peu sucré.
+- **Moutarde** : sans piquant à sec ; piquante une fois broyée et mouillée.
 
-- **Grains entiers** frits dans l'huile chaude jusqu'à ce qu'ils **éclatent** (*tadka* indien) : ils prennent un goût de noisette, sans piquant. Dals, currys, chutneys, pickles.
-- **Saumures et marinades** : cornichons, pickles, harengs, corned beef.
-- **Moutarde maison** : graines brunes et blanches moulues ou concassées, trempées dans du vin blanc ou du vinaigre, salées, reposées quelques jours.
-- **Huile de moutarde** : très utilisée au Bengale et au Pendjab ; elle se chauffe jusqu'à fumer avant usage.
+## Choisir : qualités et fraudes
 
-## Allergène {.hygiene}
+- **Genièvre** : baies bleu-noir, charnues, pas desséchées.
+- **Moutarde** : graines entières, rondes, de couleur franche.
 
-La **moutarde** (graines, poudre, condiment, huile, feuilles) fait partie des **14 allergènes majeurs** qui doivent être signalés au client. Penser aux préparations où elle se cache : vinaigrette, mayonnaise, sauces, marinades, mélanges d'épices, charcuteries.
+## Usages
+
+- **Genièvre** : écraser légèrement, 6 à 10 baies pour une choucroute de 6 personnes.
+- **Moutarde** : graines frites dans l'huile jusqu'à éclater (tadka), ou trempées dans du vin ou du vinaigre pour une moutarde maison.
+
+## Plats emblématiques
+
+- **Choucroute**, **civet** et **marinades de gibier**, **terrines** (genièvre).
+- **Sauce moutarde**, **lapin à la moutarde**, **pickles**, **dals** (moutarde).
 
 ## Accords aromatiques
 
-- **Genièvre** : chou, gibier, porc, canard, pomme, laurier, thym, ail, poivre, vin rouge, gin.
-- **Moutarde** : porc, lapin, bœuf, saucisses, poisson gras, chou, lentilles, miel, estragon, vinaigre, crème.
+Genièvre : chou, gibier, porc, canard, pomme, laurier, vin rouge. Moutarde : porc, lapin, bœuf, saucisses, poisson gras, chou, lentilles, miel, estragon, crème.
 
-## Mélanges où on les trouve
+## Mélanges
 
-- **Genièvre** : mélanges pour choucroute et pour gibier, épices à saumure.
-- **Moutarde** : panch phoron (Bengale), curry de Madras, sambar podi, épices à pickles.
+Épices à choucroute et à gibier (genièvre) ; panch phoron, curry de Madras, épices à pickles (moutarde).
 
-## Conservation
+## Conservation {.hygiene}
 
-Baies de genièvre : un an environ en boîte hermétique (elles sèchent et perdent leur résine). Graines de moutarde entières : plusieurs années ; poudre : quelques mois.
+- Genièvre : un an environ en boîte hermétique ; graines de moutarde entières : plusieurs années ; poudre : quelques mois (repère du manuel).
 
-## Conseils de pro
+## Pourquoi ça marche {.science}
 
-- Mettre le genièvre d'une choucroute **dans un nouet** avec le girofle et le laurier : on le retire facilement.
-- Pour une sauce moutarde qui reste piquante, ajouter la moutarde **à la fin, hors du feu**, et ne plus faire bouillir.
-- Pour faire éclater les graines de moutarde, couvrir la poêle : elles sautent.
-
-## Erreurs à éviter
-
-- Laisser les baies de genièvre entières dans l'assiette.
-- Faire bouillir une sauce moutarde : elle perd son piquant et peut tourner.
-- Oublier de signaler l'allergène moutarde dans une vinaigrette ou une marinade.
-
-## Vocabulaire
-
-- **Genévrier** : l'arbuste qui donne le genièvre.
-- **Myrosinase** : l'enzyme qui fait piquer la moutarde quand on la mouille.
-- **Sénevé** : ancien nom de la graine de moutarde.
-- **Tadka** : graines frites dans l'huile chaude, en Inde.
+- **Le piquant de la moutarde** naît d'une réaction : broyée et mouillée, la graine libère une enzyme qui forme une molécule piquante ; il s'évapore à la cuisson.
 
 ## Histoire {.histoire}
 
-Le nom « moutarde » vient du latin *mustum ardens*, le « moût brûlant » : les Romains mélangeaient déjà la graine broyée avec du moût de raisin. La Bourgogne produit des graines et fabrique de la moutarde depuis très longtemps ; son IGP Moutarde de Bourgogne (2009) impose des graines et un vin blanc de Bourgogne.
+- **« Moutarde »** viendrait du latin *mustum ardens*, « moût brûlant » : graine broyée mêlée au moût de raisin (repère du manuel).
+- **La Bourgogne** a obtenu l'IGP Moutarde de Bourgogne en 2009.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Baies dans l'assiette | Genièvre non retiré | Nouet | Retirer avant de servir |
+| Sauce moutarde fade ou tranchée | Moutarde bouillie | Ajouter hors du feu | Remettre de la moutarde à la fin |
+| Réaction allergique | Moutarde non signalée | Déclarer l'allergène | Secours si réaction grave |
 
 ## À savoir pour l'examen {.examen}
 
 - La **moutarde est un allergène majeur** : savoir le dire au client et l'indiquer sur une fiche technique.
-- Genièvre : choucroute, gibier, marinades.
+- **Genièvre** : choucroute, gibier, marinades.
+- **Sauce moutarde** : moutarde ajoutée hors du feu.
+
+## Questions possibles du jury {.jury}
+
+- **La moutarde est-elle un allergène ?** Oui, l'un des 14 allergènes majeurs à déclarer : graines, poudre, condiment, huile, feuilles.
+- **Pourquoi ajouter la moutarde hors du feu ?** La chaleur fait perdre le piquant et peut faire trancher la sauce.
+- **Qu'est-ce qu'une baie de genièvre ?** Le cône charnu d'un conifère, le genévrier ; résineux, pour la choucroute et le gibier.
+
+## Vocabulaire
+
+- **Genévrier** : arbuste qui donne le genièvre.
+- **Sénevé** : ancien nom de la graine de moutarde.
+- **Myrosinase** : enzyme du piquant de la moutarde.
+- **Tadka** : graines frites dans l'huile chaude.
+
+## Recettes du manuel
+
+- Les recettes qui l'emploient seront rattachées au fil de la reprise du livre des recettes.
+
+## Voir aussi {.voir}
+
+- [Le genièvre](fiche:genievre) · [Les graines de moutarde](fiche:graines-moutarde) · [Les moutardes condiments](fiche:sel-vinaigres-condiments) · [Le carvi](fiche:carvi) · [Les épices de base](fiche:epices-bases)
 
 ## À retenir {.retenir}
 
-| Point | Repère |
+| Point | À retenir |
 | --- | --- |
-| Genièvre | Cône bleu-noir d'un conifère ; écraser avant usage ; choucroute, gibier, gin |
+| Genièvre | Cône bleu-noir ; choucroute, gibier, gin |
 | Moutarde blanche | Douce ; pickles |
-| Moutarde brune | Forte ; Dijon, cuisine indienne |
-| Piquant | Naît quand la graine broyée est mouillée ; eau froide = plus fort ; disparaît à la cuisson |
-| Allergène | La moutarde fait partie des 14 allergènes majeurs |
+| Moutarde brune | Forte ; Dijon, Inde |
+| Piquant | Broyée + mouillée ; s'évapore à la cuisson |
+| Allergène | Moutarde : 14 allergènes majeurs |
 
 ## Sources {.sources}
 
-- Règlement (UE) n° 1169/2011, annexe II : la moutarde parmi les substances ou produits provoquant des allergies.
-- INAO, fiche et cahier des charges de l'IGP « Moutarde de Bourgogne » : graines et vin blanc d'appellation de Bourgogne, transformation en Bourgogne ; teneur minimale en sinigrine des graines.
-- DRAAF Bourgogne-Franche-Comté : IGP reconnue depuis 2009, moutarde à l'ancienne ajoutée au cahier des charges en 2021.
-- Larousse gastronomique : usages du genièvre et origine du mot « moutarde ».
+- Règlement (UE) n° 1169/2011, annexe II : céleri et moutarde parmi les substances ou produits provoquant des allergies ou intolérances.
+- INAO, cahier des charges de l'IGP « Moutarde de Bourgogne » : graines et vin blanc de Bourgogne ; DRAAF Bourgogne-Franche-Comté : IGP depuis 2009, moutarde à l'ancienne ajoutée en 2021.
+- Règlement (UE) 2019/787 sur les boissons spiritueuses, annexe I, catégories « gin » et « gin distillé » : aromatisation aux baies de genévrier (*Juniperus communis* L.), goût de genièvre prédominant ; boissons au genièvre, kummel, akvavit, pastis.
+- *Réussir* (2023), « La pénurie de moutarde, c'est fini » : production bourguignonne de graines visée à 23 000 t, contre 6 000 t en 2022 ; Canada, premier exportateur mondial ; graines brunes *Brassica juncea* pour la moutarde de Dijon.
+- Larousse gastronomique : légumes à la grecque, usages classiques des graines d'ombellifères, du genièvre et de la moutarde.
