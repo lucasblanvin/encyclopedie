@@ -388,7 +388,7 @@ livres:
       fiches: [les-piments, piment-espelette, paprikas-pimenton, piment-cayenne, piments-mexicains, piments-turcs-alep, gochugaru, piments-asie-cachemire]
     - id: melanges
       titre: Mélanges d'épices
-      fiches: [melanges-france, quatre-epices, herbes-de-provence, bouquet-garni, melanges-orient-maghreb, ras-el-hanout, zaatar, baharat, dukkah, berbere, melanges-asie, garam-masala-jaffrey]
+      fiches: [melanges-france, quatre-epices, herbes-de-provence, bouquet-garni, melanges-orient-maghreb, ras-el-hanout, zaatar, baharat, dukkah, berbere, melanges-asie, garam-masala-jaffrey, curry-colombo, cinq-epices, shichimi, panch-phoron]
   - id: epicerie
     titre: L'épicerie
     icone: produits
@@ -1280,7 +1280,7 @@ livres:
       fiches: []
     - id: chefs-asie
       titre: Asie
-      fiches: [jiro-ono]
+      fiches: [jiro-ono, madhur-jaffrey]
     - id: chefs-ameriques
       titre: Amériques
       fiches: [thomas-keller]

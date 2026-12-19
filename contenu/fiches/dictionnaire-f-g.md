@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 135 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -95,7 +95,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gaiwan** : Tasse chinoise à couvercle pour infuser. → [Le thé](fiche:le-the)
 - **Gamme** (en : *product range by processing level*) : Degré de préparation d'un produit vendu (frais, conserve, surgelé, prêt à l'emploi, cuit). → [Les familles de légumes](fiche:legumes-familles)
 - **Ganache** : Émulsion de chocolat et de crème (parfois de beurre). → [Chocolat, ganache et tempérage](fiche:ganache-chocolat)
-- **Garam masala** : « Mélange chaud » d'épices torréfiées, ajouté en fin de cuisson. → [L'Inde](fiche:inde)
+- **Garam masala** : Mélange d'épices « chaudes », sans piment. → [Garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey), [L'Inde](fiche:inde), [Madhur Jaffrey](fiche:madhur-jaffrey)
 - **Garde-manger** : Poste de la brigade chargé des préparations froides ; aussi : le local froid où l'on stocke. → [La brigade de cuisine](fiche:brigade)
 - **Gari** : Gingembre mariné au vinaigre de riz. → [Le gingembre](fiche:gingembre)
 - **Garniture aromatique** (en : *aromatic garnish, mirepoix*) : Légumes (oignon, carotte, céleri, poireau) qui parfument un fond ou une cuisson. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
@@ -114,6 +114,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gigue**, **cuissot** (en : *haunch*) : Cuisse du grand gibier. → [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit)
 - **Gin khao** : Manger (littéralement « manger du riz »). → [La Thaïlande](fiche:thailande)
 - **Gingérol**, **shogaol** : Molécules piquantes du gingembre. → [Le gingembre](fiche:gingembre)
+- **Giraumon** : Potiron des Antilles. → [Le curry en poudre et le colombo](fiche:curry-colombo)
 - **Girolle** (en : *chanterelle, girolle*) : Champignon jaune à plis. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit), [La tête de moine (AOP)](fiche:tete-de-moine)
 - **Givre** : Cristaux de vanilline sur la gousse. → [La vanille](fiche:vanille)
 - **Glace de viande** : Fond brun réduit jusqu'à une consistance sirupeuse, qui se fige en refroidissant. → [Glaces et demi-glace](fiche:glace-demi-glace)

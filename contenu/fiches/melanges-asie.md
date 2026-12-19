@@ -1,101 +1,120 @@
 ---
 id: melanges-asie
 type: epice
-titre: Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)
+charte: 2
+titre: "Les mélanges d'épices d'Asie (garam masala, curry, panch phoron, cinq-épices, shichimi…)"
+nom_botanique: "Mélanges"
+autres_noms: "Masala (Inde) ; wǔxiāng fěn (Chine)"
+origine: "Inde, Chine, Japon, Asie du Sud-Est, Antilles (colombo)"
+famille_aromatique: "Mélanges d'épices"
 niveau: BP
-resume: "Les grands mélanges d'Inde et d'Asie de l'Est : garam masala, curry en poudre (une invention britannique), curry de Madras, panch phoron, chaat masala, cinq-épices chinois, shichimi togarashi japonais, pâtes de curry thaïes. Compositions types et usages."
-nom_botanique: Mélanges
-autres_noms: masala (hindi), wǔxiāngfěn (cinq-épices), shichimi tōgarashi (japonais)
-origine: Inde, Chine, Japon, Asie du Sud-Est
-famille_aromatique: Mélanges d'épices
+difficulte: 1
+badges: []
+resume: "Les grands mélanges d'Asie : en Inde, garam masala, curry en poudre (une invention anglaise), panch phoron, chaat masala, sambar podi, tandoori masala ; en Chine, le cinq-épices ; au Japon, le shichimi ; en Asie du Sud-Est, les pâtes de curry. Le colombo antillais, venu d'Inde. Torréfier, moudre, conserver peu."
 saisons: [toute-annee]
-tags: [mélange, curry, garam masala, panch phoron, chaat masala, cinq-épices, shichimi, pâte de curry thaïe]
+allergenes: []
+tags: [mélange, garam masala, curry, panch phoron, cinq-épices, shichimi, colombo, Inde, Chine, Japon]
 ---
-En Asie, les épices sont presque toujours **mélangées**, et chaque famille, chaque région, chaque plat a sa recette. En Inde, le mot **masala** désigne n'importe quel mélange d'épices, sec ou en pâte. Les compositions ci-dessous sont des **repères** : il n'existe pas de recette officielle.
+L'Asie est le continent des **mélanges**. En **Inde**, chaque plat a ses épices, mélangées à la maison (*masala*) ; la **poudre de curry** est une invention **britannique**. En **Chine**, le **cinq-épices** parfume les viandes laquées ; au **Japon**, le **shichimi** se saupoudre sur les nouilles ; en **Asie du Sud-Est**, on pile des **pâtes** fraîches. Les grands mélanges ont leur fiche.
 
-## Inde
+## Les mélanges d'Asie
 
-| Mélange | Composition type | Usage |
-| --- | --- | --- |
-| **Garam masala** | Cardamome, cannelle, girofle, poivre, cumin, muscade… | En fin de cuisson ; voir la [recette de Madhur Jaffrey](fiche:garam-masala-jaffrey) |
-| **Curry en poudre** | Curcuma, coriandre, cumin, fenugrec, piment, gingembre, moutarde… | Plats « au curry » à l'occidentale |
-| **Curry de Madras** | Curry en poudre plus relevé (piment) | Currys du Sud, à l'anglaise |
-| **Panch phoron** (Bengale) | Cinq **graines entières** à parts égales : cumin, fenouil, nigelle, fenugrec, moutarde | Frites dans l'huile chaude (*tadka*) ; dals, légumes, chutneys |
-| **Chaat masala** | Mangue verte séchée (*amchur*), sel noir (*kala namak*), cumin, coriandre, piment, menthe séchée… | Saupoudré cru : fruits, salades, en-cas (*chaat*) ; goût acide et soufré |
-| **Sambar podi** (Sud) | Coriandre, lentilles grillées, piment, fenugrec, cumin, curry (feuilles) | Sambar (soupe de lentilles du Sud) |
-| **Tandoori masala** | Piment kashmiri, paprika, coriandre, cumin, gingembre, ail… | Marinades au yaourt du poulet tandoori |
+| Mélange | Pays | Base | Usage | Fiche |
+| --- | --- | --- | --- | --- |
+| Garam masala | Inde du Nord | Cardamome, cannelle, girofle, poivre, cumin, muscade | En fin de cuisson | [Le garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey) |
+| Curry en poudre, colombo | Grande-Bretagne ; Antilles | Curcuma, coriandre, cumin, fenugrec, piment ; riz grillé (colombo) | Plats « au curry », colombo | [Le curry et le colombo](fiche:curry-colombo) |
+| Panch phoron | Bengale | Cinq graines entières | Frites dans l'huile (tadka) | [Le panch phoron](fiche:panch-phoron) |
+| Cinq-épices | Chine | Badiane, poivre de Sichuan, casse, girofle, fenouil | Viandes laquées, braisés | [Le cinq-épices](fiche:cinq-epices) |
+| Shichimi tōgarashi | Japon | Piment + six ingrédients | Sur les nouilles, les grillades | [Le shichimi tōgarashi](fiche:shichimi) |
+| Chaat masala | Inde du Nord | Amchur, sel noir, cumin, coriandre, piment, menthe | Saupoudré cru (fruits, en-cas) | [L'amchur](fiche:amchur) |
+| Sambar podi | Inde du Sud | Coriandre, lentilles grillées, piment, fenugrec, cumin, feuilles de curry | Sambar | [L'asa-fœtida](fiche:asa-foetida) |
+| Tandoori masala | Inde du Nord | Piment Kashmiri, paprika, coriandre, cumin, gingembre, ail | Marinades au yaourt | [Les piments d'Asie](fiche:piments-asie-cachemire) |
 
-### Le « curry », une invention anglaise
+## Nom botanique et autres noms
 
-Le mot **curry** vient probablement du tamoul *kari* (sauce, plat relevé). Les Britanniques de l'époque coloniale ont appelé « curry » tous les plats en sauce épicée de l'Inde, puis vendu en Europe une **poudre toute prête**. En Inde, on n'utilise pas « le » curry : chaque plat a ses épices. Les **feuilles de curry** (*Murraya koenigii*) sont une autre chose : des feuilles fraîches au goût d'agrume, utilisées dans le Sud.
+- **Masala** : mélange d'épices (Inde).
+- **Feuilles de curry** (*Murraya koenigii*) : une plante, sans rapport avec la poudre de curry ; voir [les feuilles de curry](fiche:feuilles-curry).
 
-## Chine
+## Description et production
 
-- **Cinq-épices** (*wǔxiāngfěn*) : **badiane**, **poivre de Sichuan**, **cannelle** (casse), **clou de girofle** et **graines de fenouil**, moulus. Le nombre cinq est symbolique : on y trouve parfois du gingembre, de la réglisse ou de la cardamome noire.
-- **Usages** : porc laqué (char siu), canard, poitrine de porc braisée, marinades, œufs au thé, et en France terrines de canard ou de porc.
-- Voir [la badiane](fiche:badiane-gingembre-curcuma) et [les poivres](fiche:poivres).
+- **Japon** : **ichimi tōgarashi** (piment seul) ; **furikake** (sésame, nori, bonite séchée, sel, sucre…) à saupoudrer sur le riz.
+- **Asie du Sud-Est** : **pâtes de curry thaïes** (*krueang kaeng*), pilées au mortier : piments (frais pour le vert, secs pour le rouge), échalote, ail, galanga, citronnelle, zeste et racine de coriandre, pâte de crevettes ; **rempah** et **bumbu** (Malaisie, Indonésie) pour le rendang, les sambals, les satays (repère du manuel pour les compositions).
 
-## Japon
+## Goût et arômes
 
-- **Shichimi tōgarashi** (« piment aux sept saveurs ») : piment rouge, poivre sansho, zeste d'orange (ou de yuzu), graines de sésame noir et blanc, graines de chanvre ou de pavot, algue nori, gingembre. Sur les nouilles (udon, soba), les soupes, les grillades (yakitori).
-- **Ichimi tōgarashi** : piment seul.
-- **Furikake** : condiment à saupoudrer sur le riz (sésame, nori, bonite séchée, sel, sucre…) ; contient souvent du **poisson** et du **sésame**.
+- Du **chaud et doux** (garam masala) au **terreux et coloré** (curry), à l'**anisé** (cinq-épices), au **piquant et zesté** (shichimi).
 
-## Asie du Sud-Est
+## Choisir : qualités et fraudes
 
-- **Pâtes de curry thaïes** (*krueang kaeng*) : pilées au mortier, à base de piments (frais pour le curry vert, secs pour le rouge), échalote, ail, **galanga**, **citronnelle**, zeste et racine de coriandre, combava, pâte de crevettes, épices sèches (cumin, coriandre). Voir [le poulet au curry rouge et basilic](fiche:poulet-curry-rouge-basilic).
-- **Rempah** et **bumbu** (Malaisie, Indonésie) : pâtes d'aromates frais et d'épices pour le rendang, les sambals, les satays.
+- **Faire soi-même** en petite quantité : un mélange frais change tout ; acheter les épices entières.
 
-## Préparer un mélange
+## Usages
 
-1. **Torréfier** chaque épice séparément (elles ne grillent pas à la même vitesse : la coriandre est plus lente que le cumin).
-2. Laisser **refroidir** complètement.
-3. **Moudre** finement, puis tamiser si on veut une poudre fine.
-4. Mettre en **petits bocaux** étiquetés et datés.
+- **Préparer un mélange** : 1. torréfier chaque épice séparément (elles ne grillent pas à la même vitesse) ; 2. laisser refroidir ; 3. moudre finement, tamiser si besoin ; 4. mettre en petits bocaux étiquetés et datés.
+- **Faire revenir** les poudres (sauf garam masala et chaat masala) quelques secondes dans le gras avant de mouiller : elles perdent leur goût de poudre crue.
 
-## Allergènes {.hygiene}
+## Plats emblématiques
 
-- La **moutarde** est presque toujours dans le curry en poudre et le panch phoron.
-- Le **shichimi** et le **furikake** contiennent du **sésame** ; le furikake souvent du **poisson** ; les pâtes de curry thaïes des **crustacés** (pâte de crevettes) et parfois du **poisson** (sauce).
-- Le sambar podi contient des **lentilles** (pas un allergène réglementaire, mais à signaler sur demande).
+- **Dal**, **biryani**, **poulet au beurre** (garam masala) ; **colombo de poulet** ; **char siu** (cinq-épices) ; **soba**, **udon**, **yakitori** (shichimi) ; **currys thaïs**.
 
-## Conservation
+## Accords aromatiques
 
-Mélanges moulus : quelques semaines à trois mois, à l'abri de la lumière et de l'humidité. Pâtes de curry fraîches : quelques jours au frais, ou congelées en portions.
+Riz, lentilles, pois chiches, poulet, agneau, porc, canard, poisson, lait de coco, yaourt, ail, gingembre, coriandre fraîche, citron vert.
 
-## Conseils de pro
+## Mélanges
 
-- **Faire revenir** les mélanges en poudre (sauf garam masala et chaat masala) quelques secondes dans la matière grasse avant de mouiller : ils perdent leur goût de poudre crue.
-- Préparer de **petites quantités** : un mélange maison bien frais fait toute la différence.
+Voir chaque fiche.
 
-## Erreurs à éviter
+## Conservation {.hygiene}
 
-- Mettre du curry en poudre « pour faire indien » dans tous les plats indiens.
-- Faire cuire longtemps le garam masala ou le chaat masala : ils s'ajoutent à la fin.
-- Brûler les épices en les torréfiant ensemble.
+- Mélanges moulus : quelques semaines à trois mois, au noir et au sec ; pâtes de curry fraîches : quelques jours au frais, ou congelées en portions (repère du manuel).
+
+## Pourquoi ça marche {.science}
+
+- **Allergènes.** La **moutarde** est presque toujours dans le curry en poudre, le colombo et le panch phoron. Le **shichimi** et le **furikake** contiennent du **sésame** ; le furikake souvent du **poisson** ; les pâtes de curry thaïes des **crustacés** (pâte de crevettes) et parfois du **poisson** (sauce).
+
+## Histoire {.histoire}
+
+- **Le curry en poudre** est une invention anglaise du XVIIIe siècle ; il gagne ensuite le Japon (kare) au XIXe siècle et les Antilles avec les travailleurs indiens (colombo).
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Plat indien « au curry » partout | Poudre de curry à la place des épices du plat | Suivre la recette, épices par épices | — |
+| Arômes perdus | Garam masala cuit longtemps | En fin de cuisson | En remettre |
+| Amertume | Épices brûlées en torréfiant ensemble | Torréfier séparément | Recommencer |
 
 ## Vocabulaire
 
-- **Masala** : mélange d'épices (Inde).
-- **Tadka** : épices entières frites dans l'huile chaude.
-- **Amchur** : poudre de mangue verte séchée.
-- **Kala namak** : sel noir indien, au goût d'œuf (soufré).
+- **Masala** : mélange d'épices.
+- **Tadka** : épices frites dans l'huile chaude.
+- **Kala namak** : sel noir indien, soufré.
 - **Krueang kaeng** : pâte de curry thaïe.
+
+## Recettes du manuel
+
+- Les recettes qui l'emploient seront rattachées au fil de la reprise du livre des recettes.
+
+## Voir aussi {.voir}
+
+- [Le garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey) · [Le curry et le colombo](fiche:curry-colombo) · [Le panch phoron](fiche:panch-phoron) · [Le cinq-épices](fiche:cinq-epices) · [Le shichimi tōgarashi](fiche:shichimi) · [Les mélanges du Maghreb et du Moyen-Orient](fiche:melanges-orient-maghreb) · [Les mélanges français](fiche:melanges-france) · [Les épices de base](fiche:epices-bases)
 
 ## À retenir {.retenir}
 
-| Mélange | Repère |
+| Point | À retenir |
 | --- | --- |
-| Garam masala | Épices chaudes, sans piment ; en fin de cuisson |
-| Curry en poudre | Création anglaise ; curcuma, coriandre, cumin, fenugrec, piment |
-| Panch phoron | Cinq graines entières ; frites dans l'huile |
-| Chaat masala | Acide et soufré ; saupoudré cru |
-| Cinq-épices | Badiane, Sichuan, cannelle, girofle, fenouil |
-| Shichimi | Sept saveurs japonaises ; sésame |
-| Pâtes thaïes | Piment, galanga, citronnelle, crevette |
+| Inde | Garam masala, panch phoron, chaat masala, sambar podi |
+| Curry | Poudre inventée par les Anglais |
+| Chine | Cinq-épices |
+| Japon | Shichimi |
+| Règle | Torréfier séparément, moudre peu à la fois |
 
 ## Sources {.sources}
 
-- MasterClass, « Madhur Jaffrey's Garam Masala Recipe » : différence entre garam masala (épices chaudes douces) et curry en poudre (curcuma, moutarde, piment).
+- Smithsonian Libraries, « Smithson's cookbook : English curry » (2012) : la poudre de curry, invention anglaise du XVIIIe siècle ; première recette imprimée dans *The Art of Cookery* de Hannah Glasse (1747), avec poivre et graines de coriandre.
+- MasterClass, « Madhur Jaffrey on where did curry originate » : le mot curry employé par les Britanniques pour tout plat en sauce épicée ; poudre de curry dans les recettes britanniques depuis au moins 1796, sur le modèle des mélanges indiens comme le garam masala ; le Japon découvre la poudre de curry au XIXe siècle par l'Angleterre.
+- America's Test Kitchen, « Five-spice powder » : la plupart des mélanges chinois contiennent cannelle, badiane, girofle, fenouil et poivre de Sichuan ; aux États-Unis, poivre blanc ou noir à la place du Sichuan, longtemps interdit à l'importation ; recette : 5 c. à café de fenouil, 8 c. à café de poivre de Sichuan (ou 4 de poivre blanc), 1 c. à soupe de girofle, 8 étoiles de badiane, 7,5 cm de cannelle.
+- Nippon.com, « Shichimi : the Japanese seven-spice blend with a long history » : né en 1625 chez le marchand Karashiya Tokuemon, au bord du canal Yagenbori (Ryōgoku, Edo), inspiré par la pharmacopée ; trois grandes maisons : Yagenbori (Tokyo), Yawataya Isogorō (Nagano), Shichimiya Honpo (Kyoto) ; ingrédients selon la maison.
+- *ckbk*, « Panch phoron » : le cinq-épices bengali ne ressemble pas au cinq-épices chinois ; cumin, moutarde noire ou brune, nigelle, fenouil et fenugrec à parts presque égales.
 - Larousse gastronomique : curry, cinq-épices, usages.
-- Fiches du manuel : [garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey), [la badiane, le gingembre et le curcuma](fiche:badiane-gingembre-curcuma), [cumin, coriandre, fenouil…](fiche:graines-ombelliferes), [le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines).

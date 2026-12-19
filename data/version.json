@@ -1,6 +1,15 @@
 {
- "version": "00139b21a8",
+ "version": "1e71cd9515",
  "nouveautes": [
+  {
+   "date": "2026-12-19",
+   "titre": "Les épices (9) : les mélanges d'Asie ; la partie Herbes et épices est terminée",
+   "details": [
+    "Les mélanges d'Asie refaits ; le garam masala de Madhur Jaffrey au format recette complet",
+    "Quatre nouvelles fiches : curry et colombo, cinq-épices, shichimi tōgarashi, panch phoron",
+    "Le portrait de Madhur Jaffrey"
+   ]
+  },
   {
    "date": "2026-12-19",
    "titre": "Les épices (8) : les mélanges de France, du Maghreb, du Moyen-Orient et d'Éthiopie",
@@ -1367,5 +1376,5 @@
    ]
   }
  ],
- "fiches": 593
+ "fiches": 598
 }

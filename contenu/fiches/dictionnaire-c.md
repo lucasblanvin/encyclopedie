@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 156 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 160 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -34,7 +34,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Carcasse** (en : *carcass*) : Squelette de la volaille après prélèvement des morceaux. → [Fond blanc de volaille](fiche:fond-blanc-volaille), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Carvacrol** : Molécule chaude et épicée de l'origan et de la sarriette. → [L'origan et la marjolaine](fiche:origan-marjolaine)
 - **Carvone** : Molécule du carvi. → [Le carvi](fiche:carvi)
-- **Casse** : Nom des cannelles autres que celle de Ceylan. → [La cannelle](fiche:cannelle)
+- **Casse** : Nom des cannelles autres que celle de Ceylan. → [La cannelle](fiche:cannelle), [Le cinq-épices chinois](fiche:cinq-epices)
 - **Catégorie Extra** (en : *Extra class*) : La meilleure catégorie commerciale des fruits et légumes frais. → [Les familles de légumes](fiche:legumes-familles)
 - **Causses** : Plateaux calcaires du sud du Massif central. → [Le bleu des Causses (AOP)](fiche:bleu-des-causses)
 - **Cavage** (en : *truffle hunting*) : Recherche des truffes avec un chien ou un cochon. → [Les truffes](fiche:truffes-produit)
@@ -67,6 +67,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chaleur directe / indirecte** : Au-dessus des braises / à côté. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Champagne humide** : Région naturelle argileuse du sud de la Champagne. → [Le chaource (AOP)](fiche:chaource)
 - **Chapa** : Plaque de fonte posée sur le feu. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
+- **Char siu** : Porc laqué cantonais. → [Le cinq-épices chinois](fiche:cinq-epices)
 - **Charcuterie** : Préparations à base de porc. → [Le quatre-épices](fiche:quatre-epices)
 - **Chasen** : Fouet en bambou du matcha. → [Le thé](fiche:le-the)
 - **Châtrer** : Retirer l'intestin d'une écrevisse. → [Préparer et cuire les crustacés](fiche:preparer-crustaces)
@@ -89,6 +90,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chocolat de couverture** : Chocolat riche en beurre de cacao, pour la pâtisserie. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Chou cabus** (en : *white cabbage*) : Chou pommé lisse et serré. → [Les choux](fiche:choux)
 - **Chou de Milan** (en : *savoy cabbage*) : Chou pommé à feuilles cloquées. → [Les choux](fiche:choux)
+- **Christophine** : Chayote. → [Le curry en poudre et le colombo](fiche:curry-colombo)
 - **Ciseler** (en : *to finely slice*) : Tailler finement oignon, échalote ou herbes ([ciseler](fiche:ciseler-hacher-emincer)). → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [La ciboulette](fiche:ciboulette)
 - **Ciseler un poisson** : Faire des entailles sur les flancs. → [Griller](fiche:griller)
 - **Citral** : Molécule au goût de citron. → [La verveine citronnelle et la mélisse](fiche:verveine-melisse)
@@ -106,6 +108,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Colchique** (en : *autumn crocus, meadow saffron*) : Plante mortelle confondue avec l'ail des ours. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Collagène** (en : *collagen*) : Protéine du tissu qui entoure et tient les fibres de la viande ; une cuisson longue et humide la transforme en gélatine. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - **Collection** : Série de créations autour d'un thème ou d'un goût, renouvelée selon les saisons. → [Pierre Hermé](fiche:pierre-herme)
+- **Colombo** : Mélange et plat antillais. → [Le curry en poudre et le colombo](fiche:curry-colombo)
 - **Coloquinte** (en : *ornamental gourd*) : Petite courge décorative, toxique. → [Les courges](fiche:courges-produit)
 - **Comal** : Plaque de cuisson ronde. → [Le Mexique](fiche:mexique)
 - **Commis** : Cuisinier débutant de la brigade, qui assiste un chef de partie. → [La brigade de cuisine](fiche:brigade)
@@ -169,6 +172,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Curcumine** : Pigment jaune du curcuma (E100). → [Le curcuma](fiche:curcuma)
 - **Curcumine (E100)** : Le pigment jaune du curcuma. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma)
 - **Curiste** : Personne qui fait une cure dans une station thermale. → [Michel Guérard](fiche:michel-guerard)
+- **Curry** : Plat en sauce épicée ; poudre d'épices. → [Le curry en poudre et le colombo](fiche:curry-colombo)
 - **Çılbır** : Œufs au yaourt et beurre pimenté. → [Les piments turcs et d'Alep](fiche:piments-turcs-alep)
 
 ## Sources {.sources}

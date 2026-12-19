@@ -98,6 +98,7 @@ chocolat-chaud: {publie: avant-reprise}
 choux: {publie: avant-reprise, revu: 2026-12-17}
 ciboulette: {publie: 2026-12-19}
 cidres-poires: {publie: avant-reprise}
+cinq-epices: {publie: 2026-12-19}
 ciseler-hacher-emincer: {publie: avant-reprise}
 citron-noir: {publie: 2026-12-19}
 citronnelle: {publie: 2026-12-19}
@@ -147,6 +148,7 @@ cuisson-riz: {publie: avant-reprise}
 cuissons-legumes: {publie: avant-reprise}
 cumin: {publie: 2026-12-19}
 curcuma: {publie: 2026-12-19}
+curry-colombo: {publie: 2026-12-19}
 curry-poisson-kerala: {publie: avant-reprise}
 dadinho-tapioca-oliveira: {publie: avant-reprise}
 dangers-alimentaires: {publie: avant-reprise}
@@ -220,7 +222,7 @@ galanga: {publie: 2026-12-19}
 galbi-jjim-pierre-sang: {publie: avant-reprise}
 gambas-al-ajillo: {publie: avant-reprise}
 ganache-chocolat: {publie: avant-reprise}
-garam-masala-jaffrey: {publie: avant-reprise}
+garam-masala-jaffrey: {publie: avant-reprise, revu: 2026-12-19}
 garnitures-classiques: {publie: avant-reprise}
 gasteropodes-produit: {publie: 2026-12-17, revu: 2026-12-18}
 gaston-lenotre: {publie: avant-reprise}
@@ -309,6 +311,7 @@ liqueurs-aperitifs: {publie: avant-reprise}
 livarot: {publie: 2026-12-18, revu: 2026-12-19}
 liveche: {publie: 2026-12-19}
 maconnais: {publie: 2026-12-18, revu: 2026-12-19}
+madhur-jaffrey: {publie: 2026-12-19}
 magret-seche: {publie: avant-reprise}
 mahaleb: {publie: 2026-12-19}
 manchego: {publie: avant-reprise, revu: 2026-12-18}
@@ -321,7 +324,7 @@ maroilles: {publie: 2026-12-18, revu: 2026-12-19}
 masoor-dal: {publie: avant-reprise}
 massimo-bottura: {publie: avant-reprise}
 materiel-cuisine: {publie: avant-reprise}
-melanges-asie: {publie: avant-reprise}
+melanges-asie: {publie: avant-reprise, revu: 2026-12-19}
 melanges-france: {publie: avant-reprise, revu: 2026-12-19}
 melanges-orient-maghreb: {publie: avant-reprise, revu: 2026-12-19}
 menthe: {publie: 2026-12-19}
@@ -365,6 +368,7 @@ pain-campagne-kayser: {publie: avant-reprise}
 pain-de-mie-japonais-kayser: {publie: avant-reprise}
 pain-de-seigle-kayser: {publie: avant-reprise}
 paleron-cidre-fouchet: {publie: avant-reprise}
+panch-phoron: {publie: 2026-12-19}
 pandan: {publie: 2026-12-19}
 paneer: {publie: 2026-12-18, revu: 2026-12-19}
 panisses-antoni: {publie: avant-reprise}
@@ -510,6 +514,7 @@ semoules-graines-produit: {publie: 2026-12-17, revu: 2026-12-18}
 serra-da-estrela: {publie: 2026-12-18, revu: 2026-12-19}
 service-du-vin: {publie: avant-reprise}
 service-fromages: {publie: 2026-12-18, revu: 2026-12-19}
+shichimi: {publie: 2026-12-19}
 shirley-temple: {publie: avant-reprise}
 shiso: {publie: 2026-12-19}
 siphon-chevre-bouttier: {publie: avant-reprise}

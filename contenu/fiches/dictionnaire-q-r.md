@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 61 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -28,6 +28,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Racine pivotante** (en : *taproot*) : Racine principale qui s'enfonce verticalement et grossit en stockant des réserves. → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Raclabilité** : Aptitude à faire des rosettes. → [La tête de moine (AOP)](fiche:tete-de-moine)
 - **Racler** : Gratter la pâte fondue avec un couteau. → [La raclette du Valais (AOP)](fiche:raclette-du-valais)
+- **Radhuni** : Céleri sauvage. → [Le panch phoron](fiche:panch-phoron)
 - **Rafle** (en : *stalk, stem*) : Charpente de la grappe de raisin. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Rafraîchir** : Refroidir rapidement dans l'eau glacée. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
 - **Ragoût** : Pièces de viande cuites dans un liquide lié, à couvert ; brun (avec coloration) ou blanc. → [Les ragoûts (bruns et blancs)](fiche:ragouts)

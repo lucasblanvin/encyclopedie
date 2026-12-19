@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 117 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 118 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -126,6 +126,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Warqa** : Feuilles de pâte très fines. → [Le Maroc](fiche:maroc)
 - **Wot** : Ragoût éthiopien. → [Le berbéré](fiche:berbere)
+- **Wǔxiāng fěn** : Cinq-épices. → [Le cinq-épices chinois](fiche:cinq-epices)
 ## Y
 
 - **Yam** : Salade acidulée et piquante. → [La Thaïlande](fiche:thailande)

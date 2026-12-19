@@ -58,7 +58,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Alpeggio** : Alpage. → [La fontina (AOP)](fiche:fontina)
 - **Alpine** : Race de chèvre laitière des Alpes. → [Le chevrotin (AOP)](fiche:chevrotin)
 - **Amanteigado** : Beurré, crémeux. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
-- **Amchur** : Poudre de mangue verte. → [L'amchur (poudre de mangue verte)](fiche:amchur), [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
+- **Amchur** : Poudre de mangue verte. → [L'amchur (poudre de mangue verte)](fiche:amchur)
 - **Amylose** (en : *amylose*) : Molécule d'amidon qui rend les grains fermes et séparés. → [Le riz](fiche:riz-produit)
 - **Anacardiacées** : Famille de la noix de cajou, de la pistache, de la mangue. → [Les baies roses](fiche:baies-roses)
 - **Anaphylaxie** : Réaction allergique grave. → [Les baies roses](fiche:baies-roses), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)

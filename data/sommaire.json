@@ -5011,17 +5011,19 @@
       },
       {
        "id": "melanges-asie",
-       "titre": "Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)",
+       "titre": "Les mélanges d'épices d'Asie (garam masala, curry, panch phoron, cinq-épices, shichimi…)",
        "type": "epice",
        "niveau": "BP",
-       "resume": "Les grands mélanges d'Inde et d'Asie de l'Est : garam masala, curry en poudre (une invention britannique), curry de Madras, panch phoron, chaat masala, cinq-épices chinois, shichimi togarashi japonais, pâtes de curry thaïes. Compositions types et usages.",
+       "resume": "Les grands mélanges d'Asie : en Inde, garam masala, curry en poudre (une invention anglaise), panch phoron, chaat masala, sambar podi, tandoori masala ; en Chine, le cinq-épices ; au Japon, le shichimi ; en Asie du Sud-Est, les pâtes de curry. Le colombo antillais, venu d'Inde. Torréfier, moudre, conserver peu.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 230,
+       "difficulte": 1,
        "marques": [
         "BP"
-       ]
+       ],
+       "revu": "2026-12-19"
       },
       {
        "id": "garam-masala-jaffrey",
@@ -5033,7 +5035,73 @@
         "toute-annee"
        ],
        "numero": 157,
-       "difficulte": 1
+       "difficulte": 1,
+       "fidelite": "fidele",
+       "marques": [
+        "chefrec"
+       ],
+       "revu": "2026-12-19"
+      },
+      {
+       "id": "curry-colombo",
+       "titre": "Le curry en poudre et le colombo",
+       "type": "epice",
+       "niveau": "CAP",
+       "resume": "La poudre de curry : une invention britannique du XVIIIe siècle pour imiter les plats indiens, à base de curcuma, coriandre, cumin, fenugrec, piment, souvent moutarde. Le colombo des Antilles : un cousin apporté par les travailleurs indiens après 1854, plus riche en coriandre, avec du riz grillé. Revenir dans le gras avant de mouiller.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 595,
+       "difficulte": 1,
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "cinq-epices",
+       "titre": "Le cinq-épices chinois",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Le mélange le plus connu de Chine : badiane, poivre de Sichuan, cannelle casse, clou de girofle et graines de fenouil, moulus. Anisé, chaud, légèrement fourmillant. Porc laqué (char siu), canard, poitrine braisée, œufs au thé ; en France, terrines de canard. Très puissant : une petite cuillère suffit.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 594,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "shichimi",
+       "titre": "Le shichimi tōgarashi",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "« Piment aux sept saveurs » : le condiment japonais des soba, udon, yakitori et soupes. Piment rouge moulu plus six ingrédients selon la maison : piment grillé, sanshō, sésame noir et blanc, zeste d'agrume, pavot, chanvre, nori, shiso, gingembre. Né en 1625 à Edo (Tokyo). Contient du sésame.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 598,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
+      },
+      {
+       "id": "panch-phoron",
+       "titre": "Le panch phoron",
+       "type": "epice",
+       "niveau": "BP",
+       "resume": "Le « cinq-épices » du Bengale : cinq graines entières, à parts presque égales — cumin, fenouil, nigelle, fenugrec, moutarde noire (ou radhuni). On ne le moud pas : on le fait crépiter dans l'huile chaude (tadka) au début d'un plat. Dals, légumes, poissons, chutneys. Rien à voir avec le cinq-épices chinois.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 597,
+       "difficulte": 1,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-19"
       }
      ]
     }
@@ -10542,6 +10610,18 @@
         "toute-annee"
        ],
        "numero": 187
+      },
+      {
+       "id": "madhur-jaffrey",
+       "titre": "Madhur Jaffrey",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Actrice et autrice indienne, née à Delhi en 1933 ; ses livres et ses émissions de la BBC ont fait connaître la cuisine indienne familiale en Grande-Bretagne et aux États-Unis.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 596,
+       "publie": "2026-12-19"
       }
      ]
     },
@@ -11695,7 +11775,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 156 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 160 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11728,7 +11808,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 135 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11739,7 +11819,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 96 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11783,7 +11863,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 61 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11794,7 +11874,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -11805,7 +11885,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 117 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 118 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

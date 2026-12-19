@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 96 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -33,6 +33,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Huajiao** : Poivre de Sichuan. → [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
 ## I
 
+- **Ichimi** : Piment seul. → [Le shichimi tōgarashi](fiche:shichimi)
 - **IGP** : Indication géographique protégée. → [Les herbes de Provence](fiche:herbes-de-provence), [Le poivre de Penja (IGP)](fiche:poivre-penja)
 - **Œil de perdrix** : Petit trou dans la pâte. → [Le beaufort (AOP)](fiche:beaufort)
 - **Imbiber** : Humecter de sirop. → [Génoise](fiche:genoise), [Pâte à savarin et baba au rhum](fiche:savarin-baba)
@@ -58,7 +59,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## K
 
 - **Kaasmarkt** : Marché au fromage. → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
-- **Kala namak** : Sel noir indien, au goût d'œuf (soufré). → [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
+- **Kala namak** : Sel noir indien, soufré. → [Les mélanges d'épices d'Asie (garam masala, curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
 - **Kalonji** : Nigelle (hindi, ourdou). → [La nigelle](fiche:nigelle), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Kasha** (en : *kasha, toasted buckwheat*) : Sarrasin grillé. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Kasuri méthi** : Feuilles séchées. → [Le fenugrec](fiche:fenugrec)
@@ -76,7 +77,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Korarima** : Cardamome d'Éthiopie. → [Le berbéré](fiche:berbere), [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Kretek** : Cigarette indonésienne au girofle. → [Le clou de girofle](fiche:clou-de-girofle)
 - **Krok** : Mortier. → [La Thaïlande](fiche:thailande)
-- **Krueang kaeng** : Pâte de curry thaïe. → [Les mélanges d'épices d'Asie (curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
+- **Krueang kaeng** : Pâte de curry thaïe. → [Les mélanges d'épices d'Asie (garam masala, curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
 - **Kümmel** : Carvi, et liqueur au carvi. → [Le carvi](fiche:carvi)
 ## L
 
@@ -92,6 +93,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Laitance** (en : *milky oyster, spawning*) : Produits de reproduction, en été. → [Les huîtres](fiche:les-huitres), [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Lamelles** (en : *gills*) : Fines lames sous le chapeau. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Laminer** : Étaler la pâte au laminoir. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
+- **Laquer** : Glacer de sauce sucrée en cuisant. → [Le cinq-épices chinois](fiche:cinq-epices)
 - **Lardoire** : Grosse aiguille creuse pour larder. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
 - **Latxa** : Race de brebis basque. → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Lauracées** : Famille du laurier, de la cannelle et de l'avocat. → [Le laurier](fiche:laurier)

@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -29,6 +29,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Salsa** : Sauce (souvent pimentée). → [Le Mexique](fiche:mexique)
 - **Saltimbocca** : « saute en bouche », escalope roulée au jambon et à la sauge. → [La sauge](fiche:sauge)
 - **Sambar** : Ragoût de lentilles et de légumes au tamarin. → [Les feuilles de curry](fiche:feuilles-curry)
+- **Sanshō** : Poivre japonais. → [Le shichimi tōgarashi](fiche:shichimi)
 - **Sanshool** : Molécule du fourmillement. → [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
 - **Saponine** (en : *saponin*) : Substance amère qui enrobe le quinoa. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Sauce chien** : Sauce antillaise aux herbes, piment, citron vert. → [La coriandre longue](fiche:coriandre-longue)
@@ -59,6 +60,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sertão** : L'intérieur semi-aride du Nordeste. → [Le Brésil](fiche:bresil)
 - **Service à la française** : Tous les plats d'un même service posés ensemble sur la table. → [Histoire de la cuisine française](fiche:histoire-cuisine-francaise)
 - **Service à la russe** : Les plats servis l'un après l'autre. → [Auguste Escoffier](fiche:auguste-escoffier), [Histoire de la cuisine française](fiche:histoire-cuisine-francaise)
+- **Shahi jeera** : Cumin noir (*Bunium persicum*). → [Garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey)
+- **Shichimi** : Sept saveurs. → [Le shichimi tōgarashi](fiche:shichimi)
 - **Shokunin** : Artisan qui consacre sa vie à son métier. → [Jiro Ono](fiche:jiro-ono)
 - **SHU** : *Scoville Heat Units*. → [Les piments](fiche:les-piments), [Le piment de Cayenne](fiche:piment-cayenne)
 - **Sicot** : Reste de plume dans la peau. → [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille)
@@ -69,6 +72,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sirop de Liège** : Sirop de pommes et de poires. → [Le fromage de Herve (AOP)](fiche:herve)
 - **Smen** : Beurre salé fermenté et vieilli. → [Le Maroc](fiche:maroc)
 - **Snacker** : Saisir vivement sur plaque très chaude. → [Griller](fiche:griller)
+- **Soba** : Nouilles de sarrasin. → [Le shichimi tōgarashi](fiche:shichimi)
 - **Sobremesa** : Le temps passé à table après le repas. → [L'Espagne](fiche:espagne)
 - **Socarrat** (en : *socarrat*) : Riz légèrement grillé au fond de la paella. → [L'Espagne](fiche:espagne), [Le riz](fiche:riz-produit)
 - **Soffritto** : Base aromatique d'oignon, carotte, céleri. → [L'Italie](fiche:italie)

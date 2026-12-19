@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (18/12/2026) : Les produits › Herbes, épices et aromates (Légumes, Fruits, Champignons, Céréales, Poissons, Fruits de mer, Viandes, Volailles et gibier, Œufs et produits laitiers, Fromages : complètes) |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (19/12/2026) : Les produits › L'épicerie (Légumes, Fruits, Champignons, Céréales, Poissons, Fruits de mer, Viandes, Volailles et gibier, Œufs et produits laitiers, Fromages, Herbes, épices et aromates : complètes) |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -145,7 +145,7 @@ Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
 Repères : 47 fromages AOP en France (le Mothais sur feuille enregistré le 11 juin 2026 s'ajoute aux 46) et 12 IGP (dont le Pérail, 26 mai 2025). Publication par lots testés.
 
-**Les produits › 11. Herbes, épices et aromates** (en cours)
+**Les produits › 11. Herbes, épices et aromates** (partie complète le 19/12/2026)
 
 Principe : les anciennes fiches qui regroupent plusieurs épices deviennent des **fiches famille** (présentation, tableau de tous les membres avec liens, règles communes), et chaque herbe, épice et mélange reçoit **sa propre fiche** (gabarit 9.4).
 
@@ -171,9 +171,26 @@ Principe : les anciennes fiches qui regroupent plusieurs épices deviennent des 
 | Les piments | Les piments (fiche famille) ; Piment d'Espelette ; Paprikas et pimentón | Fait |
 | Les piments | Piment de Cayenne ; Piments mexicains (ancho, chipotle, guajillo…) ; Piments turcs et d'Alep ; Gochugaru ; Piments d'Asie et du Cachemire | Fait |
 | Mélanges d'épices | Mélanges français ; Mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (fiches famille) | Fait |
-| Mélanges d'épices | Mélanges d'Asie (fiche famille) ; Garam masala de Madhur Jaffrey | À réécrire |
+| Mélanges d'épices | Mélanges d'Asie (fiche famille) ; Garam masala de Madhur Jaffrey | Fait |
 | Mélanges d'épices | Quatre-épices ; Herbes de Provence ; Bouquet garni et fines herbes ; Ras el hanout ; Za'atar ; Baharat ; Dukkah ; Berbéré | Fait |
-| Mélanges d'épices | Curry et colombo ; Cinq-épices ; Shichimi tōgarashi ; Panch phoron | À créer |
+| Mélanges d'épices | Curry et colombo ; Cinq-épices ; Shichimi tōgarashi ; Panch phoron | Fait |
+
+**Les produits › 12. L'épicerie** (inventaire du 19/12/2026)
+
+Principe : comme pour les épices, une **fiche famille** par chapitre (présentation, tableau des produits avec liens, règles communes), puis **une fiche par produit** ou petit groupe de produits (gabarit produit : histoire, hygiène, nutrition, anti-gaspillage). Les repères sur les huiles de la fiche Beurre et matières grasses passent dans la fiche des huiles ; le sel nitrité reste dans la charcuterie (lien).
+
+| Chapitre | Fiche | État |
+| --- | --- | --- |
+| Sels | Sel, vinaigres et condiments (fiche famille de l'épicerie de base) | À réécrire |
+| Sels | Les sels (gemme, marin, raffiné, iodé) ; Fleur de sel et sel de Guérande (IGP) ; Sels du monde (Maldon, Himalaya, kala namak, sels fumés) | À créer |
+| Sucres et produits sucrants | Les sucres et produits sucrants (fiche famille) | À réécrire |
+| Sucres et produits sucrants | Sucres de canne et de betterave (cassonade, vergeoise, muscovado, rapadura) ; Sucres de pâtisserie (glucose, sucre inverti, isomalt, fondant) ; Le miel (AOP, IGP) ; Sirop d'érable et autres sirops ; Mélasse de grenade | À créer |
+| Huiles et matières grasses végétales | Les huiles (fiche famille, avec les repères repris de la fiche Beurre et matières grasses) ; L'huile d'olive (AOP de France) ; Huiles de graines (tournesol, colza, arachide, pépins de raisin) ; Huiles de noix et de noisette ; Huiles du monde (sésame grillé, moutarde, coco, palme) ; Margarines et graisses végétales | À créer |
+| Vinaigres | Les vinaigres (fiche famille) ; Vinaigre balsamique (IGP et AOP de Modène) ; Vinaigre de Xérès (AOP) ; Vinaigres de vin et de cidre (méthode d'Orléans) ; Vinaigres d'Asie (riz, noir de Chinkiang) | À créer |
+| Moutardes et condiments | Les moutardes (Dijon, IGP Bourgogne, Meaux) ; Sauces et condiments d'Asie (soja, poisson, huître, miso) ; Condiments du monde (ketchup, Worcestershire, sauces piquantes) ; Câpres, cornichons et pickles | À créer |
+| Cacao et chocolat | Le cacao (de la fève à la poudre) ; Le chocolat (catégories, couverture, directive 2000/36/CE) ; Pralinés, gianduja et pâtes de fruits secs | À créer |
+| Conserves et produits d'épicerie | Les gammes de produits et les produits semi-élaborés | À réécrire |
+| Conserves et produits d'épicerie | Conserves et appertisation ; Gélifiants et épaississants (gélatine, agar-agar, pectine, amidons) ; Levures et poudres levantes | À créer |
 
 ## 2. Cahier des charges — le contenu
 
@@ -224,6 +241,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 19/12/2026 | Étape 4, Herbes et épices, lot 10b ; partie complète | Réécrits : Les mélanges d'Asie (fiche famille), Garam masala de Madhur Jaffrey (gabarit recette : progression, hygiène, erreurs, anti-gaspillage). Créés : Curry et colombo, Cinq-épices, Shichimi tōgarashi, Panch phoron, portrait de Madhur Jaffrey. Partie Herbes, épices et aromates complète ; inventaire de la partie L'épicerie |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 10a : mélanges français, du Maghreb, du Moyen-Orient et d'Éthiopie | Réécrits : Les mélanges français, Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (fiches famille). Créés : Quatre-épices, Herbes de Provence (Label Rouge), Bouquet garni et fines herbes (examen), Ras el hanout, Za'atar, Baharat, Dukkah, Berbéré |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 9 : les piments ; chapitre complet | Réécrits : Les piments (fiche famille, avec tableau des fiches), Paprikas et pimentón (source Wikipédia remplacée par l'histoire du paprika de Szeged). Piment d'Espelette déjà en charte 2 : liens ajoutés. Créés : Piment de Cayenne, Piments mexicains (frais et secs), Piments turcs et d'Alep, Gochugaru, Piments d'Asie et du Cachemire (couleur ASTA) |
 | 19/12/2026 | Étape 4, Herbes et épices, lot 8 : Amériques ; chapitre complet | Réécrits : Vanille (source Wikipédia remplacée, vanille de Tahiti sourcée), Les épices des Amériques (fiche famille). Créés : Piment de la Jamaïque (eugénol), Roucou (bixine, E160b), Fève tonka (coumarine : règles UE et États-Unis) |

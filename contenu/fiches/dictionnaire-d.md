@@ -15,7 +15,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## D
 
 - **Da tavola** / **da grattugia** : De table / à râper. → [Le pecorino romano (AOP)](fiche:pecorino-romano)
-- **Dal** : Légumineuse sèche, et le plat qu'on en fait. → [L'Inde](fiche:inde)
+- **Dal** : Légumineuse sèche, et le plat qu'on en fait. → [L'Inde](fiche:inde), [Le panch phoron](fiche:panch-phoron)
 - **Darne** (en : *steak, cross-section cut*) : Tranche épaisse d'un gros poisson rond, coupée perpendiculairement à l'arête. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Dashi** (en : *dashi*) : Bouillon japonais de kombu et de bonite. → [Les algues](fiche:les-algues)
 - **DDM** : Date de durabilité minimale. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage)
