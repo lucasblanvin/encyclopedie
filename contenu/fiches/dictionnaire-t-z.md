@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 128 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 129 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -94,7 +94,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Trognon** (en : *core*) : Partie centrale dure du chou. → [Les choux](fiche:choux), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Trompe-l'œil** : Création qui imite parfaitement un autre objet (ici un fruit). → [Cédric Grolet](fiche:cedric-grolet)
 - **Trompette-de-la-mort** (en : *black trumpet, horn of plenty*) : Champignon noir en entonnoir. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
-- **Tronçon** (en : *tronçon, cross-section of flatfish*) : Tranche d'un gros poisson plat, avec l'arête. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons), [Les taillages des légumes](fiche:taillages-legumes)
+- **Tronçon** (en : *tronçon, cross-section of flatfish*) : Tranche d'un gros poisson plat, avec l'arête. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons), [Les taillages des légumes](fiche:taillages-legumes)
 - **Truffade** : Pommes de terre à la tome fondue (Auvergne). → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
 - **Truffé** (en : *truffled*) : Garni ou parfumé de truffe. → [Les truffes](fiche:truffes-produit)
 - **Trufficulture** (en : *truffle farming*) : Culture de la truffe. → [Les truffes](fiche:truffes-produit)
@@ -129,6 +129,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Verrine** : Préparation servie en couches dans un verre. → [Philippe Conticini](fiche:philippe-conticini)
 - **Vestiaire** : Local où l'on se change, séparé de la cuisine. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 - **Vide-pomme** (en : *apple corer*) : Ustensile pour évider une pomme entière. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
+- **Vider** : Retirer les viscères. → [Habiller un poisson : ébarber, écailler, vider, laver](fiche:habiller-poissons)
 - **Villarde** : Race bovine du Vercors. → [Le bleu du Vercors-Sassenage (AOP)](fiche:bleu-du-vercors-sassenage)
 - **Vinaigrette** : Sauce froide instable : vinaigre, sel, poivre et huile (souvent 1 volume de vinaigre pour 3 d'huile). → [La vinaigrette et les sauces froides](fiche:vinaigrette-sauces-froides)
 - **Vinaigrier** : Récipient pour faire son vinaigre. → [Les vinaigres de vin et de cidre, et la méthode d'Orléans](fiche:vinaigres-vin-cidre)

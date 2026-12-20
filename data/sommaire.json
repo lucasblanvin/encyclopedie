@@ -6092,18 +6092,43 @@
      "fiches": [
       {
        "id": "habiller-poissons",
-       "titre": "Habiller un poisson",
+       "titre": "Habiller un poisson : ébarber, écailler, vider, laver",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Ébarber, écailler, vider, étêter, laver, parer ; habiller un poisson rond et un poisson plat ; peler une sole ; détailler en darnes, tronçons, pavés.",
+       "resume": "Préparer un poisson pour la cuisine : ébarber, écailler, retirer les ouïes, vider, gratter la poche de sang, laver, éponger, parer la queue ; poisson rond, poisson plat à 2 ou 4 filets, peler une sole. Pourquoi écailler avant de vider, rigor mortis, hygiène du poste poisson.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 175,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
        "marques": [
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-20"
+      },
+      {
+       "id": "vider-desareter-poissons",
+       "titre": "Vider par les ouïes et désarêter un poisson entier",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Vider un poisson par les ouïes sans ouvrir le ventre ; désarêter un poisson rond par le dos pour le farcir (en portefeuille) ou par le ventre ; ouvrir une sardine ou un maquereau en papillon ; retirer les arêtes à la pince. Pour les poissons servis entiers, farcis ou en croûte.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 638,
+       "badges": [
         "examen"
-       ]
+       ],
+       "difficulte": 4,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-20"
       }
      ]
     },
@@ -6125,6 +6150,25 @@
        "marques": [
         "examen"
        ]
+      },
+      {
+       "id": "detailler-poissons",
+       "titre": "Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les découpes du poisson et leur usage : darnes (gros poissons ronds), tronçons (gros poissons plats), pavés, dos, longes, médaillons, escalopes, goujonnettes, aiguillettes, paupiettes, filets pliés ; grammages par portion, rendement, cuissons adaptées.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 637,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-20"
       }
      ]
     },
@@ -12573,7 +12617,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12584,7 +12628,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 151 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12628,7 +12672,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 159 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 160 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12639,7 +12683,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 68 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12661,7 +12705,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 128 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 129 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

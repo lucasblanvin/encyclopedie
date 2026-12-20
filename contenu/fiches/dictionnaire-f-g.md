@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 151 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -139,8 +139,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gochujang** : Pâte de piment fermentée. → [Le gochugaru](fiche:gochugaru)
 - **Goémon** (en : *wrack, seaweed*) : Nom breton des algues récoltées sur l'estran. → [Les algues](fiche:les-algues)
 - **Gorria** (en : *Gorria pepper*) : Type variétal du piment d'Espelette ; le mot veut dire « rouge » en basque. → [Le piment d'Espelette](fiche:piment-espelette)
-- **Goujonnette** (en : *goujon, fish strip*) : Lanière de filet taillée en biais. → [Les poissons de mer ronds : bar, cabillaud, lieu, merlan, dorade, rouget, saint-pierre, lotte…](fiche:poissons-ronds-produit)
-- **Goujonnettes** : Lanières de filets de poisson. → [Habiller un poisson](fiche:habiller-poissons)
+- **Goujonnette** (en : *goujon, fish strip*) : Lanière de filet en biais. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Les poissons de mer ronds : bar, cabillaud, lieu, merlan, dorade, rouget, saint-pierre, lotte…](fiche:poissons-ronds-produit)
 - **Gousse** (en : *pod*) : Enveloppe allongée qui contient les graines des légumineuses. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit), [Les légumineuses sèches (légumes secs)](fiche:legumineuses), [La vanille](fiche:vanille)
 - **Goyère** : Tarte au maroilles et au fromage blanc. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
 - **Graine de paradis** : Maniguette. → [La maniguette (graine de paradis)](fiche:maniguette)

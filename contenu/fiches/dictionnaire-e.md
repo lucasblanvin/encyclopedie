@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -19,7 +19,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Eau dure** : Riche en calcaire (calcium et magnésium). → [Les eaux](fiche:les-eaux)
 - **Eau pétillante** : Gazeuse. → [Les eaux](fiche:les-eaux)
 - **Eau plate** : Sans gaz. → [Les eaux](fiche:les-eaux)
-- **Ébarber** (en : *to debeard*) : Couper les nageoires ; ou retirer les filaments d'un œuf poché. → [Habiller un poisson](fiche:habiller-poissons), [Moules, Saint-Jacques et autres coquillages](fiche:moules-saint-jacques-coquillages), [Les cuissons des œufs](fiche:oeufs-cuissons), [Les poissons de mer ronds : bar, cabillaud, lieu, merlan, dorade, rouget, saint-pierre, lotte…](fiche:poissons-ronds-produit)
+- **Ébarber** (en : *to debeard*) : Couper les nageoires ; ou retirer les filaments d'un œuf poché. → [Habiller un poisson : ébarber, écailler, vider, laver](fiche:habiller-poissons), [Moules, Saint-Jacques et autres coquillages](fiche:moules-saint-jacques-coquillages), [Les cuissons des œufs](fiche:oeufs-cuissons), [Les poissons de mer ronds : bar, cabillaud, lieu, merlan, dorade, rouget, saint-pierre, lotte…](fiche:poissons-ronds-produit)
+- **Écailler** : Retirer les écailles. → [Habiller un poisson : ébarber, écailler, vider, laver](fiche:habiller-poissons)
 - **Écaler** : Retirer la coquille. → [Les cuissons des œufs](fiche:oeufs-cuissons)
 - **Échalion** (en : *banana shallot, echalion*) : Oignon allongé vendu à tort comme une échalote. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Échalote grise** : Variété au goût plus fin et plus marqué, traditionnelle du beurre blanc. → [Le beurre blanc](fiche:beurre-blanc)
@@ -46,6 +47,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Émulsifiant** : Molécule qui stabilise une émulsion (lécithine du jaune). → [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Émulsion** : Mélange stable de gras et d'eau. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [La sauce hollandaise](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Émulsion instable** : Qui se sépare au repos. → [La vinaigrette et les sauces froides](fiche:vinaigrette-sauces-froides)
+- **En papillon** : Ouvert à plat, les deux filets réunis par la peau du dos. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
+- **En portefeuille** : Ouvert par le dos, arête retirée. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
 - **Enceinte froide** : Chambre froide, armoire réfrigérée, frigo. → [Les températures réglementaires](fiche:temperatures-reglementaires)
 - **Enrobage** : Couche protectrice (cire ou paraffine colorée) qui remplace la croûte. → [La tomme des Pyrénées (IGP)](fiche:tomme-des-pyrenees)
 - **Ensemencer** (en : *to inoculate*) : Ajouter des ferments. → [Les laits fermentés et les yaourts](fiche:laits-fermentes-produit)
@@ -63,6 +66,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Erborinato** : Persillé. → [Le gorgonzola (AOP)](fiche:gorgonzola)
 - **Ergonomie** : Adaptation du poste au corps du travailleur. → [Organiser son poste de travail](fiche:organisation-poste)
 - **Escabèche** (en : *escabeche*) : Poisson frit ou poêlé puis mariné dans un vinaigre aromatisé. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
+- **Escalope** : Tranche fine en biais. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons)
 - **Escalope de poisson** : Tranche fine, taillée en biais ou dédoublée dans l'épaisseur. → [Les frères Troisgros](fiche:freres-troisgros)
 - **Escaloper** : Couper en tranches fines et larges, en biais (escalopes de viande, de poisson, de champignon). → [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons), [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Espagnole** : Sauce mère brune liée au roux brun. → [Glaces et demi-glace](fiche:glace-demi-glace)

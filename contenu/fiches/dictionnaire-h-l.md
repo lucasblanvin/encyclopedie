@@ -14,7 +14,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 ## H
 
-- **Habiller** : Préparer un poisson ou une volaille avant cuisson. → [Habiller un poisson](fiche:habiller-poissons)
+- **Habiller** : Préparer un poisson ou une volaille avant cuisson. → [Habiller un poisson : ébarber, écailler, vider, laver](fiche:habiller-poissons)
 - **HACCP** : Méthode d'analyse des dangers et de maîtrise des points critiques, base du plan de maîtrise sanitaire. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
 - **Hacher** : Réduire en très petits morceaux. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Haddock** (en : *smoked haddock*) : Églefin fumé. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)

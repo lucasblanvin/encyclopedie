@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 159 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 160 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -58,8 +58,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pâte semi-dure** : Pâte pressée, entre souple et ferme. → [La tomme des Pyrénées (IGP)](fiche:tomme-des-pyrenees)
 - **Pâtes aux œufs** (en : *egg pasta*) : Pâtes contenant des œufs. → [Les pâtes sèches](fiche:pates-seches-produit)
 - **Pathogène** : Qui peut rendre malade. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires)
-- **Paupiette** : Filet de poisson roulé, souvent farci. → [Lever les filets d'un poisson](fiche:lever-filets)
-- **Pavé** (en : *fillet portion*) : Portion épaisse taillée dans un filet. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
+- **Paupiette** : Filet farci et roulé. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Lever les filets d'un poisson](fiche:lever-filets)
+- **Pavé** (en : *fillet portion*) : Morceau épais de filet. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Pays d'Auge** : Région herbagère de Normandie. → [Le pont-l'évêque (AOP)](fiche:pont-l-eveque)
 - **Pays de Bray** (en : *Pays de Bray*) : Région d'élevage de Haute-Normandie. → [Le neufchâtel (AOP)](fiche:neufchatel)
 - **Pays mothais** : Région de La Mothe-Saint-Héray. → [Le mothais sur feuille (AOP)](fiche:mothais-sur-feuille)
@@ -103,6 +103,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pilat** : Massif au sud de Saint-Étienne. → [La rigotte de Condrieu (AOP)](fiche:rigotte-de-condrieu)
 - **Pimento** : Piment de la Jamaïque (Jamaïque). → [Le piment de la Jamaïque (toute-épice)](fiche:piment-jamaique)
 - **Pimentón** : Paprika espagnol. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
+- **Pince à arêtes** : Petite pince pour tirer les arêtes. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
 - **Pincer** : Faire colorer les sucs ou le concentré de tomate. → [Fond brun de veau](fiche:fond-brun-veau), [Rôtir](fiche:rotir)
 - **Pinocamphone** : Cétone de l'hysope, toxique à forte dose. → [L'hysope](fiche:hysope)
 - **Piperade** (en : *piperade*) : Spécialité basque de piments et de tomates, souvent liée aux œufs. → [Le piment d'Espelette](fiche:piment-espelette)

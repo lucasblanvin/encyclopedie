@@ -444,10 +444,10 @@ livres:
     chapitres:
     - id: habiller-vider
       titre: Habiller et vider
-      fiches: [habiller-poissons]
+      fiches: [habiller-poissons, vider-desareter-poissons]
     - id: lever-detailler
       titre: Lever et détailler
-      fiches: [lever-filets]
+      fiches: [lever-filets, detailler-poissons]
     - id: t-coquillages
       titre: Coquillages
       fiches: [preparer-coquillages]

@@ -64,7 +64,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Os du quasi** : Os du bassin dans le gigot. → [Désosser (épaule, gigot, cuisse de volaille)](fiche:desosser)
 - **Oseille** : Herbe potagère au goût acide, qui noircit à la cuisson. → [Les frères Troisgros](fiche:freres-troisgros)
 - **Osteria** : En Italie, à l'origine, auberge simple où l'on boit et mange. → [Massimo Bottura](fiche:massimo-bottura)
-- **Ouïes** : Branchies du poisson. → [Fumet de poisson](fiche:fumet-poisson)
+- **Ouïes** : Branchies du poisson. → [Fumet de poisson](fiche:fumet-poisson), [Habiller un poisson : ébarber, écailler, vider, laver](fiche:habiller-poissons)
 - **Ouïes**, **branchies** (en : *gills*) : Organes de respiration. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Ouverture** : Trou dans la pâte. → [Le comté (AOP)](fiche:comte), [L'emmentaler (AOP suisse)](fiche:emmentaler)
 - **Ovoproduits** (en : *egg products*) : Œufs cassés, pasteurisés, liquides ou en poudre. → [L'œuf de poule](fiche:oeuf)

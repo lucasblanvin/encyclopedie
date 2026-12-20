@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base : complète ; prochain : Poissons et fruits de mer (inventaire) |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base : complète ; en cours : Poissons et fruits de mer (inventaire du 20/12/2026) |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -205,6 +205,22 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Tourner | Tourner les légumes (pommes cocotte, château, anglaise, fondantes) | Fait (20/12/2026) |
 | Tourner | Tourner un artichaut (fonds et artichauts poivrade) ; Tourner et canneler un champignon | Fait (20/12/2026) |
 
+**Les techniques › 2. Poissons et fruits de mer** (inventaire du 20/12/2026)
+
+| Chapitre | Fiches | État |
+| --- | --- | --- |
+| Habiller et vider | Habiller un poisson (ébarber, écailler, vider, peler une sole) | Fait (20/12/2026) |
+| Habiller et vider | Vider par les ouïes et désarêter un poisson entier (portefeuille, papillon) | Fait (20/12/2026) |
+| Lever et détailler | Lever les filets (poisson rond, poisson plat, dépouiller) | À réécrire |
+| Lever et détailler | Détailler un poisson (darnes, tronçons, pavés, goujonnettes, paupiettes) | Fait (20/12/2026) |
+| Lever et détailler | Les poissons particuliers (lotte, raie, anguille, saumon entier, saint-pierre) ; Le poisson cru (anisakis, congélation, tartare, sashimi) | À créer |
+| Coquillages | Préparer les coquillages (huîtres, moules, palourdes, coques) | À réécrire |
+| Coquillages | Préparer les Saint-Jacques ; Les autres coquillages (oursins, bulots, couteaux, ormeaux) | À créer |
+| Crustacés | Préparer et cuire les crustacés (choisir, court-bouillon, décortiquer) | À réécrire |
+| Crustacés | Le homard et la langouste (tuer, découper à cru, à l'américaine) ; Les crabes (tourteau, araignée) | À créer |
+| Céphalopodes | Préparer les céphalopodes (calamar, seiche, encre) | À réécrire |
+| Céphalopodes | Le poulpe (attendrir, cuire) | À créer |
+
 ## 2. Cahier des charges — le contenu
 
 | Domaine | Décision |
@@ -254,6 +270,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 20/12/2026 | 4 | Poissons et fruits de mer : inventaire (14 fiches) ; lot 1 : Habiller un poisson refaite ; créées : Vider par les ouïes et désarêter, Détailler un poisson |
 | 20/12/2026 | 4 | Gestes de base, lot 4 (tourner) : Tourner les légumes refaite ; créées : Tourner un artichaut, Tourner et canneler un champignon. Partie Les gestes de base complète (13 fiches) |
 | 20/12/2026 | 4 | Gestes de base, lot 3 (préparer les légumes et les fruits) : fiche refaite ; créées : Préparer les fruits, Préparer les poivrons et les piments |
 | 20/12/2026 | 4 | Gestes de base, lot 2 (ciseler, hacher, émincer) : fiche refaite ; créées : Les herbes en cuisine pro, Escaloper et émincer les champignons |

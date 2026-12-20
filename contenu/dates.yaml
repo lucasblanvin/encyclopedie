@@ -161,6 +161,7 @@ dates-etiquetage: {publie: avant-reprise}
 decoupes-japonaises: {publie: 2026-12-20}
 degustation-du-vin: {publie: avant-reprise}
 desosser: {publie: avant-reprise}
+detailler-poissons: {publie: 2026-12-20}
 dictionnaire-a: {publie: avant-reprise}
 dictionnaire-b: {publie: avant-reprise}
 dictionnaire-c: {publie: avant-reprise}
@@ -259,7 +260,7 @@ griller: {publie: avant-reprise}
 gruyere: {publie: avant-reprise, revu: 2026-12-18}
 guacamole: {publie: avant-reprise}
 habiller-decouper-volaille: {publie: avant-reprise}
-habiller-poissons: {publie: avant-reprise}
+habiller-poissons: {publie: avant-reprise, revu: 2026-12-20}
 haccp: {publie: avant-reprise}
 hachis-parmentier-etchebest: {publie: avant-reprise}
 halloumi: {publie: 2026-12-18, revu: 2026-12-19}
@@ -610,6 +611,7 @@ veau: {publie: 2026-12-17, revu: 2026-12-18}
 veau-artichauts-risdonne: {publie: avant-reprise}
 verveine-melisse: {publie: 2026-12-19, revu: 2026-12-20}
 viandes-boucherie: {publie: avant-reprise, revu: 2026-12-17}
+vider-desareter-poissons: {publie: 2026-12-20}
 vinaigre-balsamique: {publie: 2026-12-19, revu: 2026-12-20}
 vinaigre-butternut-noma: {publie: avant-reprise}
 vinaigre-xeres: {publie: 2026-12-19, revu: 2026-12-20}
