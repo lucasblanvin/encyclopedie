@@ -450,7 +450,7 @@ livres:
       fiches: [lever-filets, detailler-poissons, poissons-particuliers, poisson-cru]
     - id: t-coquillages
       titre: Coquillages
-      fiches: [preparer-coquillages]
+      fiches: [preparer-coquillages, preparer-saint-jacques, autres-coquillages]
     - id: t-crustaces
       titre: Crustacés
       fiches: [preparer-crustaces]

@@ -86,7 +86,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Siphon** : Appareil qui foisonne une crème avec du gaz. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
 - **Sirop de Liège** : Sirop de pommes et de poires. → [Le fromage de Herve (AOP)](fiche:herve)
 - **Smen** : Beurre salé fermenté et vieilli. → [Le Maroc](fiche:maroc)
-- **Snacker** : Saisir vivement sur plaque très chaude. → [Griller](fiche:griller)
+- **Snacker** : Saisir vivement sur plaque très chaude. → [Griller](fiche:griller), [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
 - **Soba** : Nouilles de sarrasin. → [Le shichimi tōgarashi](fiche:shichimi)
 - **Sobremesa** : Le temps passé à table après le repas. → [L'Espagne](fiche:espagne)
 - **Socarrat** (en : *socarrat*) : Riz légèrement grillé au fond de la paella. → [L'Espagne](fiche:espagne), [Le riz](fiche:riz-produit)

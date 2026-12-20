@@ -6216,18 +6216,56 @@
      "fiches": [
       {
        "id": "preparer-coquillages",
-       "titre": "Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)",
+       "titre": "Préparer les coquillages : huîtres, moules, palourdes, coques",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Choisir des coquillages vivants, étiquette sanitaire, ouvrir les huîtres, gratter et ébarber les moules, ouvrir et nettoyer les Saint-Jacques, dégorger les palourdes, moules marinière.",
+       "resume": "Recevoir des coquillages vivants (étiquette sanitaire gardée 60 jours, stockage), ouvrir les huîtres, gratter et ébarber les moules, dégorger palourdes et coques, ouvrir à cru ou à la vapeur, moules marinière, jus de cuisson. Pourquoi les bivalves filtrent, norovirus, coquillages morts.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 313,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
        "marques": [
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-20"
+      },
+      {
+       "id": "preparer-saint-jacques",
+       "titre": "Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "La coquille Saint-Jacques : saison (octobre à mi-mai), taille minimale, Label Rouge ; ouvrir, décoller, séparer noix, corail et barbes, retirer le petit muscle, rincer et éponger ; escaloper, snacker, servir cru ; barbes au fumet. Pourquoi la noix rend de l'eau.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 642,
+       "badges": [
         "examen"
-       ]
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-20"
+      },
+      {
+       "id": "autres-coquillages",
+       "titre": "Les autres coquillages : oursins, bulots, bigorneaux, couteaux, ormeaux",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Ouvrir un oursin aux ciseaux et prélever le corail ; cuire bulots et bigorneaux au court-bouillon ; dégorger et ouvrir les couteaux ; attendrir et cuire les ormeaux ; amandes et praires. Saisons, tailles minimales, cuissons courtes ou longues.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 641,
+       "difficulte": 3,
+       "publie": "2026-12-20"
       }
      ]
     },
@@ -12622,7 +12660,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 100 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12633,7 +12671,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 175 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 176 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12655,7 +12693,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12699,7 +12737,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 53 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12710,7 +12748,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 160 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 161 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

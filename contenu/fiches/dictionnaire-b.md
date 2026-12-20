@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 100 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -24,6 +24,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bain-marie** : Cuisson dans un récipient posé dans de l'eau chaude. → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise)
 - **Ballottine** : Cuisse ou volaille désossée, farcie et roulée. → [Désosser (épaule, gigot, cuisse de volaille)](fiche:desosser)
 - **Baratter** (en : *to churn*) : Agiter la crème pour en séparer le beurre. → [Le beurre et les matières grasses](fiche:beurre-matieres-grasses)
+- **Barbes** : Frange grise autour de la noix. → [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
 - **Barde** : Fine tranche de lard gras. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
 - **Barder** (en : *to bard*) : Envelopper d'une barde de lard ([ficeler, barder](fiche:ficeler-barder-larder)). → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier), [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
 - **Barème** : Couple temps-température d'un traitement. → [Les conserves et l'appertisation](fiche:conserves-appertisation), [Les procédés de conservation](fiche:procedes-conservation)
@@ -61,7 +62,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bismillah** : « Au nom de Dieu », dit avant de manger. → [Le Maroc](fiche:maroc)
 - **Bisque** (en : *bisque*) : Potage de crustacés. → [Les crustacés (le produit)](fiche:les-crustaces), [Préparer et cuire les crustacés](fiche:preparer-crustaces)
 - **Bistronomie** : Contraction de bistrot et gastronomie. → [Histoire de la cuisine française](fiche:histoire-cuisine-francaise)
-- **Bivalve** : Mollusque à deux coquilles. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages)
+- **Bivalve** : Mollusque à deux coquilles. → [Préparer les coquillages : huîtres, moules, palourdes, coques](fiche:preparer-coquillages)
 - **Bixine** : Pigment orange du roucou. → [Le roucou (achiote)](fiche:roucou)
 - **Blaff** : Poisson poché dans un bouillon citronné et pimenté (Antilles). → [La coriandre longue](fiche:coriandre-longue)
 - **Blanc** (en : *blanc, flour and lemon cooking liquid*) : Eau, farine et citron pour cuire sans noircir. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Les légumes racines et tubercules](fiche:legumes-racines), [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits), [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
@@ -112,7 +113,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Buron** : Abri d'estive en pierre où l'on fabriquait le fromage. → [Le cantal ou fourme de Cantal (AOP)](fiche:cantal), [Le laguiole (AOP)](fiche:laguiole), [Le salers (AOP)](fiche:salers)
 - **Burrata** : De *burro*, beurre. → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Butternut** (en : *butternut squash*) : Courge musquée en forme de poire, à chair dense. → [Les courges](fiche:courges-produit)
-- **Byssus** : Filaments par lesquels la moule s'accroche. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages)
+- **Byssus** : Filaments qui fixent la moule, appelés « barbes ». → [Préparer les coquillages : huîtres, moules, palourdes, coques](fiche:preparer-coquillages)
 
 ## Sources {.sources}
 

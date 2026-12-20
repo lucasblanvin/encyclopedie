@@ -1,101 +1,153 @@
 ---
 id: preparer-coquillages
 type: technique
-titre: Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)
+charte: 2
+titre: "Préparer les coquillages : huîtres, moules, palourdes, coques"
 niveau: CAP
 difficulte: 2
-resume: Choisir des coquillages vivants, étiquette sanitaire, ouvrir les huîtres, gratter et ébarber les moules, ouvrir et nettoyer les Saint-Jacques, dégorger les palourdes, moules marinière.
+badges: [examen, classique]
+resume: "Recevoir des coquillages vivants (étiquette sanitaire gardée 60 jours, stockage), ouvrir les huîtres, gratter et ébarber les moules, dégorger palourdes et coques, ouvrir à cru ou à la vapeur, moules marinière, jus de cuisson. Pourquoi les bivalves filtrent, norovirus, coquillages morts."
 saisons: [toute-annee]
 allergenes: [mollusques]
-tags: [coquillages, huîtres, moules, Saint-Jacques, palourdes, mollusques, hygiène, examen]
+tags: [coquillages, huîtres, moules, palourdes, coques, étiquette sanitaire, marinière, examen]
 ---
-Les **coquillages** sont des **mollusques** à coquille : **bivalves** (deux coquilles : huîtres, moules, coques, palourdes, Saint-Jacques) et **univalves** (bulots, bigorneaux, ormeaux). Ils s'achètent et se travaillent **vivants**, avec des règles d'hygiène strictes. Le référentiel du CAP cite : ouvrir des huîtres, ouvrir et ébarber des moules (techniques signalées comme non évaluées à l'épreuve, mais à connaître).
+Les **coquillages** sont des **mollusques** à coquille. Les **bivalves** ont deux coquilles (huîtres, moules, palourdes, coques, Saint-Jacques) ; les **univalves** une seule (bulots, bigorneaux, ormeaux). Ils s'achètent et se travaillent **vivants**, avec des règles d'hygiène strictes. Le CAP cite : ouvrir des huîtres, ouvrir et ébarber des moules. Pour les espèces et les crus d'huîtres, voir [Les huîtres](fiche:les-huitres) et [Moules, Saint-Jacques et coquillages](fiche:moules-saint-jacques-coquillages). La Saint-Jacques a sa fiche : [Préparer les Saint-Jacques](fiche:preparer-saint-jacques).
+
+## Pourquoi ça marche {.science}
+
+- **Les bivalves filtrent l'eau** pour se nourrir : ils peuvent concentrer des bactéries, des virus (norovirus) ou des toxines d'algues. Les zones de production sont donc surveillées et classées, et les coquillages passent par des centres d'expédition agréés.
+- **Vivant = fermé** : un bivalve vivant garde sa coquille fermée grâce à son **muscle adducteur**, ou la referme quand on le touche. Un coquillage mort se dégrade très vite.
+- **À la cuisson**, le muscle lâche et la coquille s'ouvre ; une coquille restée fermée après cuisson signale un coquillage douteux (repère du manuel).
+- **Le sable** : palourdes et coques vivent enfouies ; plongées dans une eau salée, elles rejettent le sable en filtrant.
+
+## Matériel
+
+- **Couteau à huîtres** (lame courte et rigide, garde), **gant anti-coupure** ou torchon plié.
+- **Couteau d'office** pour gratter les moules, **brosse**.
+- **Faitout** avec couvercle, **chinois** et **étamine** pour passer le jus.
+- **Glace pilée**, **plateau**, algues pour le dressage.
 
 ## Choisir et recevoir
 
-- Les coquillages doivent être **vivants** : coquilles **fermées**, ou qui se referment quand on les tapote. Une coquille cassée ou qui reste ouverte : on jette.
-- Chaque colis ou bourriche porte une **étiquette sanitaire** (nom et numéro d'agrément de l'expéditeur, espèce, date de conditionnement, mention « ces coquillages doivent être vivants au moment de l'achat » ou une date limite).
-- **Conserver l'étiquette sanitaire** : en France, le distributeur (le restaurant en fait partie) la garde **60 jours**. Elle permet la **traçabilité** en cas d'intoxication.
-- Stocker au **frais** (entre +5 et +15 °C environ), à l'abri de la lumière, **à plat**, sans les plonger dans l'eau douce ni les enfermer dans un sac étanche. Les huîtres se conservent quelques jours (4 à 5 jours selon la DGCCRF, posées bien à plat).
+- **Vivants** : coquilles fermées, ou qui se referment quand on les tapote ; jeter les coquilles cassées ou qui restent ouvertes.
+- **Étiquette sanitaire** sur chaque colis ou bourriche : expéditeur et numéro d'agrément, espèce, date de conditionnement, mention « ces coquillages doivent être vivants au moment de l'achat » ou une date limite.
+- **Garder l'étiquette 60 jours** : le restaurant, comme tout distributeur, la conserve pour la traçabilité en cas d'intoxication.
+- **Stocker** au frais (environ +5 à +15 °C), à l'abri de la lumière, **à plat**, coquille bombée dessous, serrés ; jamais dans l'eau douce, jamais dans un sac fermé. Les huîtres se gardent 4 à 5 jours.
 
-## Ouvrir les huîtres
+## Les gestes pas à pas
 
-1. Protéger la main qui tient l'huître avec un **torchon plié** ou un **gant anti-coupure**.
-2. Tenir l'huître **côté creux en dessous**, le talon (charnière) vers soi.
-3. Introduire la pointe du **couteau à huîtres** sur le côté droit, aux deux tiers de la longueur (là où se trouve le muscle), sans forcer vers la main.
-4. Couper le **muscle** en glissant la lame contre la coquille du dessus, et retirer celle-ci.
-5. Retirer les éclats de coquille ; **jeter la première eau** (l'huître en refait une, plus fine), ou la garder selon les usages.
-6. Dresser sur **glace pilée** ou algues, avec citron, pain de seigle, beurre, vinaigre à l'échalote (sauce mignonnette).
+### Ouvrir une huître creuse
 
-## Préparer les moules
+1. Protéger la main qui tient l'huître : **gant anti-coupure** ou torchon plié en plusieurs épaisseurs.
+2. Tenir l'huître **côté creux dessous**, le talon (charnière) vers soi, bien à plat.
+3. Piquer la pointe du **couteau à huîtres** sur le côté droit, aux **deux tiers** de la longueur depuis le talon (là où est le muscle), lame dirigée vers l'extérieur, jamais vers la main.
+4. Couper le **muscle** en glissant la lame contre la coquille du dessus ; retirer celle-ci.
+5. Retirer les éclats de coquille ; **jeter la première eau** (l'huître en refait une plus fine en quelques minutes), ou la garder selon l'usage de la maison.
+6. Pour une huître servie chaude ou pochée : décoller aussi le muscle de la coquille creuse.
+7. Dresser sur **glace pilée** ou algues ; citron, pain de seigle, beurre, vinaigre à l'échalote (mignonnette).
 
-1. **Gratter** les coquilles au couteau (retirer les balanes, la vase).
-2. **Ébarber** : tirer le **byssus** (les « barbes » qui dépassent) vers la charnière.
-3. **Laver** dans plusieurs eaux froides, rapidement, sans laisser tremper.
-4. Jeter les moules **ouvertes** qui ne se referment pas, et celles qui sont anormalement lourdes (pleines de sable).
+### Huître plate
 
-### Les moules marinière
+1. Elle s'ouvre par le **talon** : y glisser la pointe du couteau et faire levier en tournant, puis couper le muscle contre la coquille du dessus (repère du manuel).
 
-Dans un grand faitout : faire suer échalotes ciselées au beurre, ajouter les moules, **vin blanc sec**, thym, laurier, poivre (pas de sel : les moules sont salées), **couvrir** et cuire à feu vif **4 à 6 minutes**, en secouant, jusqu'à ce qu'elles soient **toutes ouvertes**. Parsemer de persil haché. Jeter les moules **restées fermées**. Le jus de cuisson, passé, sert de base à des sauces (sauce poulette, sole normande).
+### Préparer les moules
 
-## Ouvrir et nettoyer les Saint-Jacques
+1. **Gratter** les coquilles au couteau (balanes, vase), sous l'eau froide.
+2. **Ébarber** : tirer le **byssus** (les « barbes ») vers la charnière, juste avant la cuisson.
+3. **Laver** dans plusieurs eaux froides, vite, sans laisser tremper.
+4. Jeter les moules **ouvertes** qui ne se referment pas, et celles anormalement lourdes (pleines de vase).
 
-1. Tenir la coquille **côté plat dessus**, charnière vers soi.
-2. Glisser un couteau à lame souple entre les deux coquilles et couper le **muscle** contre la coquille plate.
-3. Retirer la coquille plate. Avec une cuillère, décoller l'ensemble de la coquille creuse.
-4. Séparer la **noix** (muscle blanc) et le **corail** (orangé) des **barbes** et de la **poche noire** (viscères) ; retirer le petit muscle dur sur le côté de la noix.
-5. **Rincer** rapidement les noix à l'eau froide, les **éponger** aussitôt.
-6. Les barbes, bien lavées et dégorgées, peuvent servir à un fumet.
+### Dégorger les palourdes et les coques
 
-## Dégorger les palourdes et les coques
+1. Les plonger 1 à 2 heures dans de l'eau de mer ou de l'eau froide salée (environ 30 à 35 g de sel par litre), au frais, en changeant l'eau une ou deux fois.
+2. Les sortir **à la main** ou à l'écumoire, sans remuer le fond où est tombé le sable.
 
-Les plonger 1 à 2 heures dans de l'**eau de mer** ou de l'eau froide salée (environ 30 à 35 g de sel par litre), en changeant l'eau : elles rejettent leur **sable**. Les égoutter sans remuer le fond.
+### Ouvrir à la vapeur (à la marinière)
 
-## La science {.science}
+1. Dans un faitout chaud : échalote suée au beurre, coquillages, **vin blanc sec**, thym, laurier, poivre (pas de sel : les coquillages sont salés).
+2. **Couvrir**, cuire à feu vif en secouant, jusqu'à ce que toutes les coquilles soient **ouvertes** (4 à 6 minutes pour les moules).
+3. Jeter celles restées fermées.
+4. **Passer le jus** au chinois et à l'étamine (sable) : c'est une base de sauce (sauce poulette, sole normande).
 
-- Les bivalves **filtrent l'eau** pour se nourrir : ils peuvent concentrer des bactéries, des virus (norovirus) ou des toxines d'algues présentes dans l'eau. C'est pourquoi les zones de production sont **surveillées** et classées, et les coquillages passent par des centres d'expédition agréés.
-- Un coquillage mort se dégrade très vite.
+## Critères de réussite {.criteres}
+
+- **Huître** ouverte sans éclat, chair intacte, muscle coupé net.
+- **Moules** propres, sans byssus ni balanes.
+- **Palourdes et coques** sans sable.
+- **Cuisson** juste : coquilles ouvertes, chair moelleuse, pas sèche.
+- **Jus** passé, limpide.
 
 ## Hygiène {.hygiene}
 
-- **Vivants** à la réception et jusqu'à la préparation ; étiquette sanitaire **conservée 60 jours**.
-- Les coquillages crus (huîtres) sont une cause fréquente d'**intoxications** (norovirus) : chaîne du froid, ouverture au dernier moment, ne jamais servir une huître sans eau ou qui sent mauvais.
-- Personnes fragiles : coquillages **cuits** de préférence.
-- Allergène : **mollusques**.
+- **Étiquette sanitaire** gardée 60 jours.
+- **Coquillages vivants** jusqu'au moment de les ouvrir ou de les cuire ; jamais de coquillage mort.
+- **Norovirus** : les coquillages crus sont une source connue de gastro-entérites ; les personnes fragiles doivent les manger cuits (repère du manuel).
+- **Huîtres ouvertes** : servies aussitôt, sur glace.
+- **Couteau à huîtres** : la première cause de coupure au poste ; gant ou torchon, lame vers l'extérieur (voir [Tenir son couteau et sa planche](fiche:tenue-couteau-planche)).
+
+## Variantes et dérivés
+
+- **Moules à la crème** (normande), **mouclade** (Charente : crème, curry ou safran), **moules farcies** au beurre d'escargot.
+- **Huîtres chaudes** : pochées dans leur eau, gratinées au sabayon.
+- **Spaghetti alle vongole** : palourdes ouvertes à l'ail et au vin blanc.
+
+## Recettes d'application {.application}
+
+- [Les huîtres](fiche:les-huitres) : les huîtres et leurs crus.
+- [Moules, Saint-Jacques et coquillages](fiche:moules-saint-jacques-coquillages) : moules et coquillages.
+- [Les sauces de poisson](fiche:sauces-poisson) : jus de moules dans les sauces.
+- [Le fumet de poisson](fiche:fumet-poisson) : le fumet et les cuissons de poisson.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Coupure à la main | Lame dirigée vers la main, pas de protection | Gant ou torchon, lame vers l'extérieur | Soigner, désinfecter, signaler |
+| Éclats dans l'huître | Couteau forcé dans la coquille | Piquer au bon endroit, couper le muscle | Retirer à la pointe du couteau |
+| Sable dans le plat | Pas de dégorgeage, jus non passé | Dégorger, passer le jus à l'étamine | Passer à nouveau |
+| Moules caoutchouteuses | Cuisson trop longue | Retirer dès l'ouverture | — |
+| Coquillage douteux servi | Coquille ouverte avant ou fermée après cuisson | Trier avant et après | Jeter |
 
 ## À savoir pour l'examen {.examen}
 
-- Savoir **reconnaître un coquillage vivant** et connaître le rôle de l'**étiquette sanitaire**.
-- Savoir **ouvrir une huître** en sécurité, **gratter et ébarber des moules**, préparer des **moules marinière**, ouvrir et nettoyer une **Saint-Jacques**.
+- **Ouvrir des huîtres**, **ouvrir et ébarber des moules** (techniques du référentiel).
+- Connaître l'**étiquette sanitaire** (60 jours) et les **règles de stockage**.
+- Savoir **dégorger** et **passer le jus**.
+
+## Questions possibles du jury {.jury}
+
+- **Combien de temps garder l'étiquette sanitaire ?** 60 jours.
+- **Pourquoi ne sale-t-on pas des moules marinière ?** Les moules rejettent leur eau de mer, déjà salée.
+- **Que faire d'une moule restée fermée après cuisson ?** La jeter.
+
+## Vocabulaire
+
+- **Bivalve** : mollusque à deux coquilles.
+- **Byssus** : filaments qui fixent la moule, appelés « barbes ».
+- **Ébarber** (une moule) : retirer le byssus.
+- **Dégorger** : faire rejeter le sable.
+- **Talon** : charnière de l'huître.
+- **Mignonnette** : vinaigre à l'échalote.
+
+## Voir aussi {.voir}
+
+- [Préparer les Saint-Jacques](fiche:preparer-saint-jacques) · [Les autres coquillages](fiche:autres-coquillages) · [Les huîtres](fiche:les-huitres) · [Moules, Saint-Jacques et coquillages](fiche:moules-saint-jacques-coquillages) · [Les sauces de poisson](fiche:sauces-poisson)
 
 ## À retenir {.retenir}
 
 | Point | Repère |
 | --- | --- |
-| Achat | Vivants, coquilles fermées |
-| Étiquette sanitaire | Conservée 60 jours |
-| Stockage | Au frais, à plat, pas dans l'eau douce |
-| Moules | Gratter, ébarber, laver ; jeter les fermées après cuisson |
-| Saint-Jacques | Noix et corail ; retirer barbes et poche noire |
-| Palourdes | Dégorger à l'eau salée |
-
-## Erreurs à éviter
-
-- Ouvrir une huître en poussant le couteau vers la main.
-- Laisser tremper les moules ou les Saint-Jacques dans l'eau douce.
-- Saler des moules marinière.
-- Servir un coquillage resté fermé après cuisson.
-
-## Vocabulaire
-
-- **Bivalve** : mollusque à deux coquilles.
-- **Byssus** : filaments par lesquels la moule s'accroche.
-- **Noix** : muscle de la Saint-Jacques.
-- **Corail** : glande génitale orangée de la Saint-Jacques.
+| Vivants | Coquilles fermées |
+| Étiquette | Gardée 60 jours |
+| Stockage | À plat, au frais, jamais dans l'eau douce |
+| Huître | Muscle aux deux tiers, lame vers l'extérieur |
+| Marinière | Couvert, feu vif, pas de sel |
 
 ## Sources {.sources}
 
-- DGCCRF, « Les huîtres : comment les choisir et les conserver ? » : étiquette sanitaire, mention « vivants au moment de l'achat », conservation 4 à 5 jours à plat.
-- Préfecture de l'Hérault, DDPP, « Réglementation sanitaire et conchyliculture » : conservation de l'étiquette 60 jours chez le distributeur, traçabilité.
-- Arrêté du 6 novembre 2013 (conditions sanitaires de transfert et de traçabilité des coquillages vivants) ; règlement (CE) n° 853/2004, annexe III, section VII.
-- Référentiel du CAP Cuisine (Éduscol) : ouvrir des huîtres, ouvrir et ébarber des moules.
+- Référentiel du CAP Cuisine (Éduscol) : ouvrir des huîtres, ouvrir et ébarber des moules ; préparer des coquillages.
+- DGCCRF, « Les huîtres : comment les choisir et les conserver ? » : étiquette sanitaire, mention « vivants au moment de l'achat », conservation 4 à 5 jours posées à plat.
+- Préfecture de l'Hérault (DDPP), « Réglementation sanitaire et conchyliculture » : étiquette sanitaire conservée 60 jours par le distributeur, traçabilité.
+- Arrêté du 6 novembre 2013 (conditions sanitaires de transfert et traçabilité des coquillages vivants) ; règlement (CE) n° 853/2004, annexe III, section VII (mollusques bivalves vivants).
+- Académie de Versailles (webtv), fiches « Habiller un poisson, préparer un coquillage » (M3) et « Le poisson » (M2) : préparer les coquillages ; coquillages placés à plat, coquille bombée dessous, bien serrés.
+- H. McGee, *On Food and Cooking* (2004) : mollusques, muscle adducteur, chair des bivalves et des gastéropodes, cuisson courte ou très longue.

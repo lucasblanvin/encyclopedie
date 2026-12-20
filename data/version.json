@@ -1,6 +1,14 @@
 {
- "version": "5f1bef5e92",
+ "version": "462e29d099",
  "nouveautes": [
+  {
+   "date": "2026-12-20",
+   "titre": "Les techniques (7) : les coquillages",
+   "details": [
+    "La fiche « Préparer les coquillages » refaite (huîtres, moules, palourdes, coques, étiquette sanitaire)",
+    "Deux nouvelles fiches : préparer les Saint-Jacques (ouvrir, noix, corail, snacker) ; les autres coquillages (oursins, bulots, bigorneaux, couteaux, ormeaux)"
+   ]
+  },
   {
    "date": "2026-12-20",
    "titre": "Les techniques (6) : lever les filets, poissons particuliers, poisson cru",
@@ -1490,5 +1498,5 @@
    ]
   }
  ],
- "fiches": 640
+ "fiches": 642
 }

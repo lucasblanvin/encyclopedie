@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 53 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -14,7 +14,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 ## N
 
-- **Nacré** : Cuit juste, brillant et légèrement translucide. → [Cuire les poissons](fiche:cuire-poissons), [Les frères Troisgros](fiche:freres-troisgros), [Les modes de cuisson](fiche:modes-de-cuisson)
+- **Nacré** : Cuit juste, brillant et légèrement translucide. → [Cuire les poissons](fiche:cuire-poissons), [Les frères Troisgros](fiche:freres-troisgros), [Les modes de cuisson](fiche:modes-de-cuisson), [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
 - **Nacrer** (en : *to toast the rice in fat*) : Enrober le riz cru de matière grasse chaude. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz), [Le riz](fiche:riz-produit)
 - **Nage** : Court-bouillon servi avec le produit. → [Court-bouillons et nage](fiche:court-bouillon-nage)
 - **Nakiri** : Couteau à légumes japonais à double biseau. → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
@@ -32,7 +32,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Nimono** : Mijoté japonais. → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
 - **Niter kibbeh** : Beurre clarifié épicé. → [Le berbéré](fiche:berbere)
 - **Nixtamal** : Maïs cuit à la chaux, prêt à moudre. → [Le Mexique](fiche:mexique)
-- **Noix** : Muscle de la Saint-Jacques. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages)
+- **Noix** : Muscle de la Saint-Jacques. → [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
 - **Noix de farce** : Petite boule pochée pour goûter. → [Le quatre-épices](fiche:quatre-epices)
 - **Noix pâtissière** (en : *knuckle, thick flank*) : Muscle du cuisseau, à rôtir ou à détailler en escalopes. → [Le veau](fiche:veau)
 - **Non-conformité** : Écart à une règle ou à une limite. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
@@ -66,6 +66,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Osteria** : En Italie, à l'origine, auberge simple où l'on boit et mange. → [Massimo Bottura](fiche:massimo-bottura)
 - **Ouïes** : Branchies du poisson. → [Fumet de poisson](fiche:fumet-poisson), [Habiller un poisson : ébarber, écailler, vider, laver](fiche:habiller-poissons)
 - **Ouïes**, **branchies** (en : *gills*) : Organes de respiration. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
+- **Oursinade** : Préparation à base de corail d'oursin. → [Les autres coquillages : oursins, bulots, bigorneaux, couteaux, ormeaux](fiche:autres-coquillages)
 - **Ouverture** : Trou dans la pâte. → [Le comté (AOP)](fiche:comte), [L'emmentaler (AOP suisse)](fiche:emmentaler)
 - **Ovoproduits** (en : *egg products*) : Œufs cassés, pasteurisés, liquides ou en poudre. → [L'œuf de poule](fiche:oeuf)
 - **Oxydation** : Brunissement des feuilles à l'air, qui fait les thés noirs et oolongs. → [Le thé](fiche:le-the)
