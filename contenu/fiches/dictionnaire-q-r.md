@@ -24,7 +24,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## R
 
 - **Rabattre** : Dégazer la pâte en la repliant. → [Pâte à brioche](fiche:pate-brioche)
-- **Râble** (en : *saddle of hare or rabbit*) : Dos du lièvre et du lapin. → [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit)
+- **Râble** (en : *saddle of hare or rabbit*) : Dos du lapin ou du lièvre. → [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin), [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit)
 - **Racine pivotante** (en : *taproot*) : Racine principale qui s'enfonce verticalement et grossit en stockant des réserves. → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Raclabilité** : Aptitude à faire des rosettes. → [La tête de moine (AOP)](fiche:tete-de-moine)
 - **Racler** : Gratter la pâte fondue avec un couteau. → [La raclette du Valais (AOP)](fiche:raclette-du-valais)

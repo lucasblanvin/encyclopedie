@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 154 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 155 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -16,6 +16,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Façonner** : Donner sa forme définitive à une pâte ou à une préparation (pain, boulettes, croquettes). → [Pain de seigle d'Éric Kayser](fiche:pain-de-seigle-kayser)
 - **Faire la langue** : Pâte qui s'avance légèrement à la coupe sans couler. → [Le brie de Meaux (AOP)](fiche:brie-de-meaux)
+- **Faisandage** : Maturation poussée du gibier. → [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier)
 - **Faisander** (en : *to hang game*) : Laisser mûrir le gibier pour lui donner du goût. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
 - **Faisselle** : Moule percé ; fromage frais vendu dedans. → [Les fromages frais : fromage blanc, faisselle, petits-suisses](fiche:fromages-frais), [Le mâconnais (AOP)](fiche:maconnais)
 - **Fanes** (en : *greens, tops*) : Feuilles qui surmontent la racine (carotte, radis, navet). → [Les légumes racines et tubercules](fiche:legumes-racines)
@@ -40,7 +41,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ficeler** : Maintenir une pièce avec de la ficelle de cuisine pour qu'elle garde sa forme à la cuisson. → [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
 - **Fiche de données de sécurité (FDS)** : Document du fabricant qui décrit les dangers d'un produit et les précautions. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
 - **Fiche technique** : Document qui décrit une recette : ingrédients, quantités, étapes, coût et rendement. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
-- **Fiel** (en : *gall bladder*) : Vésicule biliaire. → [Les abats](fiche:abats), [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille)
+- **Fiel** (en : *gall bladder*) : Vésicule biliaire. → [Les abats](fiche:abats), [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin), [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille)
 - **FIFO** : « Premier entré, premier sorti » : on utilise d'abord les produits les plus anciens. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
 - **Fil** : Le tranchant de la lame. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux), [Tenir son couteau et sa planche : la base de tous les taillages](fiche:tenue-couteau-planche)
 - **Filer** (en : *to string*) : S'étirer en fils élastiques. → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)

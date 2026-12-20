@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 80 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -61,6 +61,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Envoi** : Le moment où l'assiette part au client (ici au jury). → [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
 - **Envoyer** : Faire partir un plat de la cuisine vers la salle, à l'annonce du chef (« Envoyez ! »). → [Le service, les annonces et la mise en place](fiche:annonces-service)
 - **Enzyme** : Protéine qui accélère une réaction. → [Sciences appliquées aux aliments](fiche:sciences-aliments)
+- **Épaule** : Patte avant. → [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin)
 - **Épépiner** (en : *to deseed*) : Retirer les pépins. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Les piments](fiche:les-piments)
 - **EPI** : Équipement de protection individuelle. → [La sécurité au travail en cuisine](fiche:securite-cuisine)
 - **Épreuve blanche** : Entraînement dans les conditions de l'examen. → [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
@@ -88,6 +89,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Éveiner** (en : *to devein*) : Retirer les veines du foie. → [Le foie gras](fiche:foie-gras-produit)
 - **Éventée** : Qui a perdu son piquant. → [Les moutardes : Dijon, Bourgogne, à l'ancienne, Meaux, violette](fiche:les-moutardes)
 - **Évider** (en : *to core*) : Retirer le cœur ou l'intérieur d'un fruit ou d'un légume (pomme, tomate) pour le garnir ou le cuire. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes), [Tarte Tatin](fiche:tarte-tatin)
+- **Examen initial** : Contrôle de la carcasse par un chasseur formé. → [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier)
 - **Exsudat** (en : *drip loss, purge*) : Liquide rendu par un produit qui décongèle. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Extraction** : Passage des arômes et des matières du café dans l'eau. → [Le café](fiche:le-cafe)
 - **Extrait sec** (en : *dry matter*) : Ce qui reste du fromage sans son eau. → [Le brillat-savarin (IGP)](fiche:brillat-savarin)

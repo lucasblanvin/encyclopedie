@@ -1,6 +1,14 @@
 {
- "version": "0745d6abe0",
+ "version": "f94e2e575a",
  "nouveautes": [
+  {
+   "date": "2026-12-20",
+   "titre": "Les techniques (14) : le gibier et le lapin",
+   "details": [
+    "Nouvelle fiche : préparer le gibier (réception et documents, trichine du sanglier, plumer, dépouiller un lièvre, grand gibier)",
+    "Nouvelle fiche : découper un lapin à cru (technique évaluée au CAP), désosser un râble"
+   ]
+  },
   {
    "date": "2026-12-20",
    "titre": "Les techniques (13) : le canard et le foie gras",
@@ -1555,5 +1563,5 @@
    ]
   }
  ],
- "fiches": 652
+ "fiches": 654
 }

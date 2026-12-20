@@ -6597,6 +6597,47 @@
         "BP"
        ],
        "publie": "2026-12-20"
+      },
+      {
+       "id": "preparer-gibier",
+       "titre": "Préparer le gibier : recevoir, plumer, dépouiller, vider",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Recevoir du gibier sauvage (examen initial, fiche d'accompagnement, trichine pour le sanglier, documents gardés) ; plumer à sec, flamber et vider un faisan, une perdrix, un pigeon ; dépouiller et vider un lièvre en gardant le sang ; découper chevreuil et sanglier ; barder ; faisandage et maturation.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 654,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 4,
+       "marques": [
+        "classique",
+        "BP"
+       ],
+       "publie": "2026-12-20"
+      },
+      {
+       "id": "decouper-lapin",
+       "titre": "Découper un lapin à cru : cuisses, épaules, râble",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Découper un lapin à cru (technique évaluée au CAP) : retirer foie, rognons et graisse, détacher les cuisses arrière et les épaules, couper le râble en tronçons ou le garder entier, séparer la cage thoracique ; désosser un râble ; usages et cuissons de chaque morceau.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 653,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-20"
       }
      ]
     },
@@ -12886,7 +12927,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 184 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 185 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12908,7 +12949,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 80 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12919,7 +12960,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 154 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 155 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12930,7 +12971,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 114 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
