@@ -122,7 +122,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Légumineuse** (en : *legume, pulse*) : Plante à gousse, ou sa graine. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Les mères lyonnaises** : Cuisinières qui ont fait la réputation de Lyon (Eugénie Brazier, la mère Fillioux). → [Paul Bocuse](fiche:paul-bocuse)
 - **Levain** : Petite pâte fermentée à l'avance. → [Pâte à brioche](fiche:pate-brioche)
-- **Lever** : Prélever proprement une partie (lever les filets d'un poisson, les suprêmes d'une volaille) ; pour une pâte, gonfler sous l'effet de la levure. → [Lever les filets d'un poisson](fiche:lever-filets)
+- **Lever** : Prélever proprement une partie (lever les filets d'un poisson, les suprêmes d'une volaille) ; pour une pâte, gonfler sous l'effet de la levure. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets)
 - **Lever en salle** : Découper et servir devant le client. → [Sole meunière](fiche:sole-meuniere)
 - **Liaison** : Passage d'un plat de la production au service. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines)
 - **Liaison amylacée** : Liaison à l'amidon. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon)

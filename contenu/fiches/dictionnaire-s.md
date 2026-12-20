@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 117 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 118 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -35,6 +35,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sanshō** : Poivre japonais. → [Le shichimi tōgarashi](fiche:shichimi)
 - **Sanshool** : Molécule du fourmillement. → [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
 - **Saponine** (en : *saponin*) : Substance amère qui enrobe le quinoa. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
+- **Sashimi** : Tranches de poisson cru (Japon). → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
 - **Saturé** : Acide gras stable, solide à froid. → [Les huiles du monde : sésame, moutarde, coco, palme, avocat, beurre de karité](fiche:huiles-du-monde)
 - **Sauce chien** : Sauce antillaise aux herbes, piment, citron vert. → [La coriandre longue](fiche:coriandre-longue)
 - **Sauce mère** : Sauce de base dont on tire d'autres sauces (les dérivées). → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)

@@ -211,9 +211,9 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | --- | --- | --- |
 | Habiller et vider | Habiller un poisson (ébarber, écailler, vider, peler une sole) | Fait (20/12/2026) |
 | Habiller et vider | Vider par les ouïes et désarêter un poisson entier (portefeuille, papillon) | Fait (20/12/2026) |
-| Lever et détailler | Lever les filets (poisson rond, poisson plat, dépouiller) | À réécrire |
+| Lever et détailler | Lever les filets (poisson rond, poisson plat, dépouiller) | Fait (20/12/2026) |
 | Lever et détailler | Détailler un poisson (darnes, tronçons, pavés, goujonnettes, paupiettes) | Fait (20/12/2026) |
-| Lever et détailler | Les poissons particuliers (lotte, raie, anguille, saumon entier, saint-pierre) ; Le poisson cru (anisakis, congélation, tartare, sashimi) | À créer |
+| Lever et détailler | Les poissons particuliers (lotte, raie, anguille, saumon entier, saint-pierre) ; Le poisson cru (anisakis, congélation, tartare, sashimi) | Fait (20/12/2026) |
 | Coquillages | Préparer les coquillages (huîtres, moules, palourdes, coques) | À réécrire |
 | Coquillages | Préparer les Saint-Jacques ; Les autres coquillages (oursins, bulots, couteaux, ormeaux) | À créer |
 | Crustacés | Préparer et cuire les crustacés (choisir, court-bouillon, décortiquer) | À réécrire |
@@ -270,6 +270,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 20/12/2026 | 4 | Poissons, lot 2 : Lever les filets refaite ; créées : Les poissons particuliers (lotte, raie, anguille, saumon, saint-pierre), Le poisson cru (anisakis, tartare, sashimi) |
 | 20/12/2026 | 4 | Poissons et fruits de mer : inventaire (14 fiches) ; lot 1 : Habiller un poisson refaite ; créées : Vider par les ouïes et désarêter, Détailler un poisson |
 | 20/12/2026 | 4 | Gestes de base, lot 4 (tourner) : Tourner les légumes refaite ; créées : Tourner un artichaut, Tourner et canneler un champignon. Partie Les gestes de base complète (13 fiches) |
 | 20/12/2026 | 4 | Gestes de base, lot 3 (préparer les légumes et les fruits) : fiche refaite ; créées : Préparer les fruits, Préparer les poivrons et les piments |

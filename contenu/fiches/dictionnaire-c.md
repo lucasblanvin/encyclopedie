@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 173 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 175 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -36,6 +36,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Caquelon** : Poêlon à fondue. → [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
 - **Caraméliser** : Cuire du sucre jusqu'à la couleur caramel ; par extension, colorer en surface un aliment sucré ou glacé. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Carcasse** (en : *carcass*) : Squelette de la volaille après prélèvement des morceaux. → [Fond blanc de volaille](fiche:fond-blanc-volaille), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
+- **Carpaccio** : Tranches très fines de produit cru. → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
 - **Carvacrol** : Molécule chaude et épicée de l'origan et de la sarriette. → [L'origan et la marjolaine](fiche:origan-marjolaine)
 - **Carvone** : Molécule du carvi. → [Le carvi](fiche:carvi)
 - **Casse** : Nom des cannelles autres que celle de Ceylan. → [La cannelle](fiche:cannelle), [Le cinq-épices chinois](fiche:cinq-epices)
@@ -128,6 +129,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cône** : « fruit » des conifères. → [Le genièvre](fiche:genievre)
 - **Confire** : Cuire lentement et conserver un aliment dans une matière grasse (confit de canard), du sucre (fruits confits) ou du sel (citrons confits). → [Cuisses de canard confites de Magali Martini](fiche:confit-canard-martini), [Citrons confits au sel](fiche:citrons-confits)
 - **Conformation** (en : *conformation*) : Développement musculaire de la carcasse. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
+- **Congélation assainissante** : Congélation qui tue les parasites. → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
 - **Contamination croisée** : Passage de microbes d'un aliment (souvent cru) à un autre (souvent cuit), par les mains, le matériel ou le contact. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Contraetiqueta** : Contre-étiquette numérotée du conseil régulateur. → [Le queso manchego (AOP)](fiche:manchego)
 - **Corail** : Glande génitale orangée de la Saint-Jacques. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages), [Préparer et cuire les crustacés](fiche:preparer-crustaces)

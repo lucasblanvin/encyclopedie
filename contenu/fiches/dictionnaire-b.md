@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -25,7 +25,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ballottine** : Cuisse ou volaille désossée, farcie et roulée. → [Désosser (épaule, gigot, cuisse de volaille)](fiche:desosser)
 - **Baratter** (en : *to churn*) : Agiter la crème pour en séparer le beurre. → [Le beurre et les matières grasses](fiche:beurre-matieres-grasses)
 - **Barde** : Fine tranche de lard gras. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
-- **Barder** (en : *to bard*) : Envelopper d'une barde de lard ([ficeler, barder](fiche:ficeler-barder-larder)). → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
+- **Barder** (en : *to bard*) : Envelopper d'une barde de lard ([ficeler, barder](fiche:ficeler-barder-larder)). → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier), [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
 - **Barème** : Couple temps-température d'un traitement. → [Les conserves et l'appertisation](fiche:conserves-appertisation), [Les procédés de conservation](fiche:procedes-conservation)
 - **Barigoule** : Préparation provençale d'artichauts braisés. → [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Barista** : Spécialiste de la préparation du café. → [Le café](fiche:le-cafe)
@@ -34,6 +34,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Batterie** : Ensemble des ustensiles de cuisson. → [La brigade de cuisine](fiche:brigade), [Le matériel de cuisine](fiche:materiel-cuisine), [Le vinaigre balsamique : Modène et Reggio Emilia (IGP et AOP)](fiche:vinaigre-balsamique)
 - **Battitura** : L'expertise des meules au petit marteau. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Battuto** : En Italie, hachis aromatique cru (oignon, carotte, céleri, parfois ail ou pancetta) ; cuit doucement dans la matière grasse, il devient le soffritto. → [L'Italie](fiche:italie)
+- **Baudroie** : Autre nom de la lotte de mer. → [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
 - **Bavarois** : Entremets à base de crème anglaise ou de purée de fruits, gélatine et crème fouettée. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses)
 - **Baveuse** : Omelette encore crémeuse au centre. → [Les cuissons des œufs](fiche:oeufs-cuissons)
 - **Béarnaise** : Sauce émulsionnée chaude au beurre et aux jaunes, parfumée d'une réduction d'échalote, d'estragon et de vinaigre. → [La sauce béarnaise](fiche:sauce-bearnaise)

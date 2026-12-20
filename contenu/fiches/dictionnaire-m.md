@@ -55,7 +55,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Masser** : Devenir épais et granuleux (au contact de l'eau ou par surchauffe). → [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel), [Les sucres et produits sucrants](fiche:sucres)
 - **Masseria** : Grande ferme des Pouilles. → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Mastic** : Résine du pistachier lentisque de Chios. → [Le mahaleb](fiche:mahaleb)
-- **Matelote** (en : *matelote, fish stew in wine*) : Poissons de rivière cuits au vin. → [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
+- **Matelote** (en : *matelote, fish stew in wine*) : Poissons de rivière cuits au vin. → [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit), [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
 - **Matignon** : Garniture aromatique émincée finement, suée au beurre. → [Poêler (cuisson en cocotte)](fiche:poeler), [Les taillages des légumes](fiche:taillages-legumes)
 - **Maturation**, **rassis** (en : *ageing*) : Attendrissement naturel de la viande au froid. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Mature**, **extra mature**, **vintage** : De plus en plus affiné (repère du manuel). → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)

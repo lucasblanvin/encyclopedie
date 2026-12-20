@@ -447,7 +447,7 @@ livres:
       fiches: [habiller-poissons, vider-desareter-poissons]
     - id: lever-detailler
       titre: Lever et détailler
-      fiches: [lever-filets, detailler-poissons]
+      fiches: [lever-filets, detailler-poissons, poissons-particuliers, poisson-cru]
     - id: t-coquillages
       titre: Coquillages
       fiches: [preparer-coquillages]

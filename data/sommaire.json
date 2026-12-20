@@ -6138,18 +6138,24 @@
      "fiches": [
       {
        "id": "lever-filets",
-       "titre": "Lever les filets d'un poisson",
+       "titre": "Lever les filets d'un poisson rond et d'un poisson plat",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Fileter un poisson rond (2 filets) et un poisson plat (4 filets), dépouiller, parer, tailler pavés et goujonnettes ; utiliser les arêtes.",
+       "resume": "Fileter un poisson rond (2 filets) et un poisson plat (4 filets), lame à plat contre l'arête ; dépouiller, parer, désarêter ; rendement, rigor mortis, réutiliser les arêtes en fumet. Les gestes du CAP pas à pas.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 214,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 3,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-20"
       },
       {
        "id": "detailler-poissons",
@@ -6161,6 +6167,38 @@
         "toute-annee"
        ],
        "numero": 637,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-20"
+      },
+      {
+       "id": "poissons-particuliers",
+       "titre": "Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les gestes propres à certains poissons : lotte (dépouiller, retirer la membrane, désosser la queue, joues et foie), raie (peau, ailes, ammoniac), anguille (tuer, dépouiller, sang irritant), saumon entier (lever, parer, arêtes), saint-pierre (épines, 3 morceaux par filet).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 640,
+       "difficulte": 3,
+       "publie": "2026-12-20"
+      },
+      {
+       "id": "poisson-cru",
+       "titre": "Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Servir du poisson cru en sécurité : anisakis et règle de congélation (−20 °C 24 h ou −35 °C 15 h, 7 jours en congélateur domestique), dérogations, allergie, histamine, listeria ; choisir, décongeler, tailler un tartare, un carpaccio, des tranches de sashimi ; ceviche et gravlax.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 639,
        "badges": [
         "examen"
        ],
@@ -12573,7 +12611,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 89 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12584,7 +12622,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12595,7 +12633,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 173 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 175 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12683,7 +12721,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12694,7 +12732,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 117 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 118 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12705,7 +12743,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 129 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 131 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

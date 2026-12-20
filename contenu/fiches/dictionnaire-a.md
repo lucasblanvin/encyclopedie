@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 89 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -45,6 +45,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ahumado** : Fumé. → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Aide culinaire** : Produit qui facilite une préparation (fond, roux). → [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
 - **Ail des ours** (en : *wild garlic, ramsons*) : *Allium ursinum*, ail sauvage des sous-bois. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
+- **Aile de raie** : Nageoire pectorale de la raie. → [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
 - **Ajwain** : Ajowan. → [L'ajowan](fiche:ajowan)
 - **Akvavit** : Eau-de-vie scandinave au carvi ou à l'aneth. → [Le carvi](fiche:carvi)
 - **Al ajillo** : À l'ail (dans l'huile chaude). → [L'Espagne](fiche:espagne)
@@ -71,7 +72,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Anéthol** : Molécule de l'anis. → [L'anis vert](fiche:anis-vert), [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma), [La badiane (anis étoilé)](fiche:badiane), [Les graines de fenouil](fiche:graines-fenouil)
 - **Anglaise** : Œuf battu avec un peu d'huile, sel et poivre, pour paner. → [Frire](fiche:frire)
 - **Anis étoilé** : Badiane. → [L'anis vert](fiche:anis-vert), [La badiane (anis étoilé)](fiche:badiane)
-- **Anisakis** (en : *anisakis, herring worm*) : Ver parasite des poissons de mer. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
+- **Anisakis** (en : *anisakis, herring worm*) : Ver parasite des poissons de mer. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons), [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
 - **Anisette** : Liqueur à l'anis. → [L'anis vert](fiche:anis-vert)
 - **Annonacées** : Famille de l'anone. → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
 - **Antiagglomérant** : Additif qui empêche le sel de prendre en bloc. → [Les sels](fiche:les-sels)
