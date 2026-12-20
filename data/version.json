@@ -1,6 +1,14 @@
 {
- "version": "6b572b10e6",
+ "version": "cf23077de9",
  "nouveautes": [
+  {
+   "date": "2026-12-20",
+   "titre": "Les techniques (12) : habiller, brider et découper une volaille",
+   "details": [
+    "La fiche « Habiller et brider une volaille » refaite (flamber, vider, brider, pourquoi on ne lave pas une volaille crue)",
+    "Deux nouvelles fiches : découper une volaille crue (en 4, en 8, suprêmes, crapaudine) ; découper une volaille cuite (poulet rôti, canard, au guéridon)"
+   ]
+  },
   {
    "date": "2026-12-20",
    "titre": "Les techniques (11) : ficeler, barder, paupiettes",
@@ -1539,5 +1547,5 @@
    ]
   }
  ],
- "fiches": 648
+ "fiches": 650
 }

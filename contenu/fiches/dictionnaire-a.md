@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 91 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -29,6 +29,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **A la plancha** : Cuit sur plaque très chaude. → [L'Espagne](fiche:espagne)
 - **Abaisser** : Étaler une pâte au rouleau ([pâte brisée](fiche:pate-brisee)). → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Abats** : Parties comestibles d'un animal autres que la viande des muscles (foie, rognons, ris, langue, tripes…). → [Les abats](fiche:abats)
+- **Abattis** : Foie, cœur, gésier, cou, ailerons. → [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille)
 - **Abricoter** : Napper de nappage ou de confiture d'abricot. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes), [Crème d'amande et frangipane](fiche:creme-amande-frangipane), [Pâte à savarin et baba au rhum](fiche:savarin-baba)
 - **Achar** : Pickle (fruits ou légumes au sel, à l'huile et aux épices). → [L'Inde](fiche:inde)
 - **Achiote** : Roucou. → [Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou), [Le roucou (achiote)](fiche:roucou)
@@ -44,6 +45,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Agrément sanitaire** : Autorisation spéciale pour certaines activités (cuisines centrales, ateliers de transformation). → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Ahumado** : Fumé. → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Aide culinaire** : Produit qui facilite une préparation (fond, roux). → [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
+- **Aiguillette** : Petit filet sous le blanc. → [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue)
+- **Aiguillettes** : Tranches fines de magret. → [Découper une volaille cuite : poulet rôti, canard, en cuisine ou en salle](fiche:decouper-volaille-cuite)
 - **Ail des ours** (en : *wild garlic, ramsons*) : *Allium ursinum*, ail sauvage des sous-bois. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Aile de raie** : Nageoire pectorale de la raie. → [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
 - **Ajwain** : Ajowan. → [L'ajowan](fiche:ajowan)

@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 168 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 169 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -104,6 +104,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pieuvre** : Autre nom du poulpe. → [Le poulpe : attendrir et cuire](fiche:le-poulpe)
 - **Pilaf** (en : *pilaf, pilau*) : Riz nacré puis cuit à couvert dans un bouillon mesuré. → [Le riz](fiche:riz-produit)
 - **Pilat** : Massif au sud de Saint-Étienne. → [La rigotte de Condrieu (AOP)](fiche:rigotte-de-condrieu)
+- **Pilon** : Bas de la cuisse. → [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue)
 - **Pimento** : Piment de la Jamaïque (Jamaïque). → [Le piment de la Jamaïque (toute-épice)](fiche:piment-jamaique)
 - **Pimentón** : Paprika espagnol. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 - **Pince à arêtes** : Petite pince pour tirer les arêtes. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)

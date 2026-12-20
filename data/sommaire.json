@@ -6500,18 +6500,64 @@
      "fiches": [
       {
        "id": "habiller-decouper-volaille",
-       "titre": "Habiller, brider et découper une volaille",
+       "titre": "Habiller et brider une volaille : flamber, vider, brider",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Flamber, vider, brider ; découper une volaille à cru en 4 ou en 8, lever les suprêmes, préparer en crapaudine ; découper une volaille cuite.",
+       "resume": "Préparer une volaille pour la cuisine : flamber, éplucher les pattes, retirer le cou, le jabot et le bréchet, vider par le croupion, garder foie, cœur et gésier (retirer le fiel) ; ne pas laver ; brider à l'aiguille (deux passages) ou à la ficelle ; poulet Label Rouge et volaille courante.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 174,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 3,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-20"
+      },
+      {
+       "id": "decouper-volaille-crue",
+       "titre": "Découper une volaille crue : en 4, en 8, suprêmes, crapaudine",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Découper une volaille habillée à cru : détacher les cuisses avec le sot-l'y-laisse, lever les suprêmes avec le manchon, découper en 4 ou en 8 pour un sauté ou une fricassée, séparer haut de cuisse et pilon, manchonner ; ouvrir en crapaudine ; utiliser la carcasse.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 649,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-20"
+      },
+      {
+       "id": "decouper-volaille-cuite",
+       "titre": "Découper une volaille cuite : poulet rôti, canard, en cuisine ou en salle",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Découper une volaille rôtie après repos : retirer les ficelles, détacher les cuisses, séparer pilon et haut de cuisse, lever les blancs entiers ou en tranches ; découper un canard rôti en aiguillettes ; dresser ; découpe devant le client au guéridon ; contrôle de cuisson.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 650,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "classique"
+       ],
+       "publie": "2026-12-20"
       }
      ]
     },
@@ -12779,7 +12825,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 91 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12834,7 +12880,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 151 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 153 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12856,7 +12902,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 112 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12878,7 +12924,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 168 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 169 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12889,7 +12935,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

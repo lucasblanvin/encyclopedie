@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -57,6 +57,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Remoudou** : De *rimoude*, retraire (wallon). → [Le fromage de Herve (AOP)](fiche:herve)
 - **Rendement** : Part utilisable d'un produit. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets)
 - **Repassé** : Crottin très affiné, sec et dur. → [Le crottin de Chavignol ou chavignol (AOP)](fiche:crottin-de-chavignol)
+- **Repos** : Temps d'attente après cuisson. → [Découper une volaille cuite : poulet rôti, canard, en cuisine ou en salle](fiche:decouper-volaille-cuite)
 - **Rescoldo** : Cuisson dans les cendres chaudes. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Réserver** : Mettre de côté une préparation, au chaud ou au froid selon le cas, en attendant de l'utiliser.
 - **Résidence** : Installation temporaire d'un restaurant dans un autre pays. → [René Redzepi](fiche:rene-redzepi)

@@ -159,7 +159,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Couvert** : Un client servi (on compte les couverts). → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
 - **Couverture** : Chocolat riche en beurre de cacao, pour enrober et mouler. → [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
 - **Cramaillotte** (en : *dandelion jelly*) : Gelée de fleurs de pissenlit. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
-- **Crapaudine** : Volaille ouverte par le dos et aplatie pour être grillée. → [Griller](fiche:griller)
+- **Crapaudine** : Volaille ouverte et aplatie. → [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue), [Griller](fiche:griller)
 - **Craquelin** : Fine pâte sucrée posée sur les choux avant cuisson. → [Pâte à choux](fiche:pate-a-choux), [Philippe Conticini](fiche:philippe-conticini)
 - **Crémage** : Mélanger beurre pommade et sucre avant d'ajouter les autres ingrédients. → [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
 - **Crème** : Mousse noisette à la surface de l'espresso. → [Le café](fiche:le-cafe)
