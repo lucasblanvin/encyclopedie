@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 181 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 183 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -112,7 +112,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Claire** (en : *claire, oyster pond*) : Bassin d'affinage peu profond. → [Les huîtres](fiche:les-huitres)
 - **Clarifier** (en : *to separate eggs*) : Rendre limpide (beurre, consommé). → [Les beurres composés et les beurres cuits](fiche:beurres-composes), [L'œuf de poule](fiche:oeuf)
 - **Cloth-bound** : Bandé de toile. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
-- **Clouter** : Piquer de clous de girofle. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
+- **Clouter** : Piquer de clous de girofle. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
 - **Coagulation** : Prise des protéines sous l'effet de la chaleur ou d'un acide (œuf qui cuit, lait qui caille). → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise), [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Codex Alimentarius** : Le recueil international de normes alimentaires (FAO et OMS). → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
 - **Coefficient** : Nombre par lequel on multiplie le coût matière pour obtenir le prix de vente. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
@@ -168,6 +168,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Crème pâtissière** : Crème de lait, jaunes, sucre et amidon (farine ou poudre à crème), cuite jusqu'à ébullition. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Crème prise** : Crème qui se solidifie à la cuisson grâce aux œufs. → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise)
 - **Crémer** : Travailler beurre et sucre jusqu'à obtenir une texture lisse et légère, comme une crème ; aussi : ajouter de la crème. → [Crème au beurre](fiche:creme-au-beurre)
+- **Crépine** : Membrane graisseuse en dentelle (porc). → [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)
+- **Crépinette** : Galette de farce enveloppée de crépine. → [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)
 - **Criaderas** : Rangées de fûts au-dessus de la solera. → [Le vinaigre de Xérès (Vinagre de Jerez, AOP)](fiche:vinaigre-xeres)
 - **Cristalliser** (en : *to crystallize, to candy*) : Enrober une fleur de blanc d'œuf et de sucre. → [Les fleurs comestibles](fiche:fleurs-comestibles), [Le miel](fiche:le-miel)
 - **Crosta lavata** : Croûte lavée. → [Le taleggio (AOP)](fiche:taleggio)

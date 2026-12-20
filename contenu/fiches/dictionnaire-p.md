@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 165 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 168 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -59,7 +59,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pâte semi-dure** : Pâte pressée, entre souple et ferme. → [La tomme des Pyrénées (IGP)](fiche:tomme-des-pyrenees)
 - **Pâtes aux œufs** (en : *egg pasta*) : Pâtes contenant des œufs. → [Les pâtes sèches](fiche:pates-seches-produit)
 - **Pathogène** : Qui peut rendre malade. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires)
-- **Paupiette** : Filet farci et roulé. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons)
+- **Paupiette** : Filet farci et roulé. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)
 - **Pavé** (en : *fillet portion*) : Morceau épais de filet. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Pays d'Auge** : Région herbagère de Normandie. → [Le pont-l'évêque (AOP)](fiche:pont-l-eveque)
 - **Pays de Bray** (en : *Pays de Bray*) : Région d'élevage de Haute-Normandie. → [Le neufchâtel (AOP)](fiche:neufchatel)
@@ -114,6 +114,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pippali** : Poivre long (sanskrit). → [Le poivre long et le cubèbe](fiche:poivre-long-cubebe)
 - **Piquage** : Perçage des fromages pour aérer la pâte. → [Le bleu d'Auvergne (AOP)](fiche:bleu-d-auvergne), [La fourme d'Ambert (AOP)](fiche:fourme-d-ambert), [Le roquefort (AOP)](fiche:roquefort)
 - **Piquant** : Affiné longtemps. → [Le fromage de Herve (AOP)](fiche:herve)
+- **Piquer** : Introduire de petits lardons en surface. → [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
 - **Pirão** : Bouillie de farine de manioc cuite dans un bouillon de poisson. → [Le Brésil](fiche:bresil)
 - **Pissenlit** (en : *dandelion*) : Feuilles amères de printemps. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Pistoles** : Pastilles de chocolat. → [Chocolat, ganache et tempérage](fiche:ganache-chocolat)
@@ -153,9 +154,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pont-neuf** : Gros bâtonnets de pomme de terre frits. → [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
 - **Poolish** : Pré-ferment liquide à la levure. → [Les levures et poudres levantes](fiche:levures-poudres-levantes)
 - **Porc charcutier** (en : *pig for slaughter*) : Porc élevé pour sa viande. → [Le porc](fiche:porc-produit)
+- **Porchetta** : Porc désossé, roulé et rôti (Italie). → [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)
 - **Port and Stilton** : L'accord de Noël anglais. → [Le stilton (AOP)](fiche:stilton)
 - **Porte-filtre** : La poignée qui contient le café sur la machine. → [Le café](fiche:le-cafe)
 - **Porte-greffe** : Arbre sur lequel on greffe une variété. → [Le mahaleb](fiche:mahaleb)
+- **Portefeuille** : Pièce ouverte en deux comme un livre. → [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)
 - **Porteur sain** : Personne qui porte un microbe sans être malade et peut le transmettre. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 - **Potager** : Jardin de légumes. → [Alain Passard](fiche:alain-passard)
 - **Potiron** (en : *winter squash, pumpkin*) : Courge aplatie de l'espèce *Cucurbita maxima*. → [Les courges](fiche:courges-produit)

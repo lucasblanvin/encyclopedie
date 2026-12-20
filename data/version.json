@@ -1,6 +1,14 @@
 {
- "version": "d7d6669359",
+ "version": "6b572b10e6",
  "nouveautes": [
+  {
+   "date": "2026-12-20",
+   "titre": "Les techniques (11) : ficeler, barder, paupiettes",
+   "details": [
+    "La fiche « Ficeler, barder, larder et piquer » refaite (nœud de boucher, ficelage en continu, ce qu'en dit la science)",
+    "Une nouvelle fiche : paupiettes, roulades et rôtis farcis (ouvrir en portefeuille ou en spirale, crépine, crépinettes, porchetta)"
+   ]
+  },
   {
    "date": "2026-12-20",
    "titre": "Le retour en arrière remet la page où elle était",
@@ -1531,5 +1539,5 @@
    ]
   }
  ],
- "fiches": 647
+ "fiches": 648
 }

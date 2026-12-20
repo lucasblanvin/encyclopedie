@@ -37,7 +37,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Feta** : « tranche ». → [La feta (AOP)](fiche:feta)
 - **Feuille bifoliée** : Feuille en deux parties. → [Les feuilles de combava](fiche:feuilles-combava)
 - **Fiadone** : Gâteau corse au brocciu. → [Le brocciu ou brocciu corse (AOP)](fiche:brocciu)
-- **Ficeler** : Maintenir une pièce avec de la ficelle de cuisine pour qu'elle garde sa forme à la cuisson. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
+- **Ficeler** : Maintenir une pièce avec de la ficelle de cuisine pour qu'elle garde sa forme à la cuisson. → [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
 - **Fiche de données de sécurité (FDS)** : Document du fabricant qui décrit les dangers d'un produit et les précautions. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
 - **Fiche technique** : Document qui décrit une recette : ingrédients, quantités, étapes, coût et rendement. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
 - **Fiel** (en : *gall bladder*) : Vésicule biliaire. → [Les abats](fiche:abats)
@@ -84,7 +84,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Frémir** : Être au bord de l'ébullition.
 - **Frémissement** : Quelques petites bulles en surface, environ 90 à 95 °C. → [Pocher, cuire à la vapeur, en papillote](fiche:pocher-vapeur)
 - **Fresco**, **semicurado**, **curado**, **viejo** : Frais, mi-affiné, affiné, vieux (repère du manuel pour « viejo »). → [Le queso manchego (AOP)](fiche:manchego)
-- **Fricandeau** : Pièce de veau piquée et braisée. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
+- **Fricandeau** : Noix de veau piquée et braisée. → [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
 - **Fricassée** : Ragoût à blanc de volaille ou de veau raidi au beurre. → [Les ragoûts (bruns et blancs)](fiche:ragouts)
 - **Frire** : Cuire en plongeant dans un bain de matière grasse très chaude. → [Frire](fiche:frire)
 - **Fritto misto** : Friture mélangée. → [L'Italie](fiche:italie)

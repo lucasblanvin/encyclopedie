@@ -107,7 +107,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Lamelles** (en : *gills*) : Fines lames sous le chapeau. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Laminer** : Étaler la pâte au laminoir. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
 - **Laquer** : Glacer de sauce sucrée en cuisant. → [Le cinq-épices chinois](fiche:cinq-epices)
-- **Lardoire** : Grosse aiguille creuse pour larder. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
+- **Lardoire** : Grosse aiguille creuse pour larder. → [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
 - **Latxa** : Race de brebis basque. → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Lauracées** : Famille du laurier, de la cannelle et de l'avocat. → [Le laurier](fiche:laurier)
 - **Lauréat** : Couronné de laurier. → [Le laurier](fiche:laurier)

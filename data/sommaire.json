@@ -6454,18 +6454,43 @@
      "fiches": [
       {
        "id": "ficeler-barder-larder",
-       "titre": "Ficeler, barder, larder, piquer",
+       "titre": "Ficeler, barder, larder et piquer une viande",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Ficeler un rôti au nœud de boucher, barder de lard, larder et piquer une pièce ; pourquoi et quand.",
+       "resume": "Ficeler un rôti au nœud de boucher ou en continu, ficeler un tournedos ; barder une pièce maigre ou une volaille, larder une pièce à braiser à la lardoire, piquer en surface, clouter ; pourquoi, quand, et ce qu'en dit la science aujourd'hui.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 137,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
        "marques": [
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-20"
+      },
+      {
+       "id": "paupiettes-roulades",
+       "titre": "Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Préparer des paupiettes de veau (escalope aplatie, farce, roulée, bardée ou ficelée), des roulades et des rôtis farcis (porc, veau, agneau), ouvrir une pièce en portefeuille ou en spirale, envelopper dans la crépine, crépinettes ; porchetta ; cuire et trancher.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 648,
+       "badges": [
         "examen"
-       ]
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-20"
       }
      ]
     },
@@ -12776,7 +12801,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 181 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 183 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12842,7 +12867,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 56 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 55 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12853,7 +12878,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 165 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 168 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12864,7 +12889,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

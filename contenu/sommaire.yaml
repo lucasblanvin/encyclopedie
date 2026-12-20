@@ -467,7 +467,7 @@ livres:
       fiches: [parer-detailler-viandes, preparer-carres-selles, viande-hachee-tartare]
     - id: ficeler
       titre: Ficeler, barder, larder
-      fiches: [ficeler-barder-larder]
+      fiches: [ficeler-barder-larder, paupiettes-roulades]
     - id: brider-decouper
       titre: Brider et découper une volaille
       fiches: [habiller-decouper-volaille]

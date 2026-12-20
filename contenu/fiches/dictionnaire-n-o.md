@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 56 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 55 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -46,7 +46,6 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Noyau libre**, **adhérent** (en : *freestone, clingstone*) : Chair qui se détache ou non du noyau. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Nuoc-mâm** : Sauce de poisson vietnamienne. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie)
 - **Nutriment** : Substance de l'aliment utilisée par le corps. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
-- **Nœud de boucher** : Nœud coulant qui se bloque. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
 ## O
 
 - **OAPI** : Organisation africaine de la propriété intellectuelle. → [Le poivre de Penja (IGP)](fiche:poivre-penja)
