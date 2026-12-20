@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 170 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 171 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -132,6 +132,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Corail** : Glande génitale orangée de la Saint-Jacques. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages), [Préparer et cuire les crustacés](fiche:preparer-crustaces)
 - **Corde de piments** (en : *string of peppers*) : Piments enfilés sur une ficelle et mis à sécher. → [Le piment d'Espelette](fiche:piment-espelette)
 - **Corme** : Bulbe du crocus. → [Le safran](fiche:safran)
+- **Corne** : Raclette souple pour ramasser. → [Tenir son couteau et sa planche : la base de tous les taillages](fiche:tenue-couteau-planche)
 - **Cornet** : Petit moule conique percé. → [La brousse du Rove (AOP)](fiche:brousse-du-rove)
 - **Corser** : Renforcer le goût. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
 - **Cossettes** : Lamelles de betterave. → [Sucres de canne et de betterave : blancs, roux et complets](fiche:sucres-canne-betterave)

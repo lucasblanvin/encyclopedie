@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 148 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -42,7 +42,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fiche technique** : Document qui décrit une recette : ingrédients, quantités, étapes, coût et rendement. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
 - **Fiel** (en : *gall bladder*) : Vésicule biliaire. → [Les abats](fiche:abats)
 - **FIFO** : « Premier entré, premier sorti » : on utilise d'abord les produits les plus anciens. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
-- **Fil** : Le tranchant de la lame. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux)
+- **Fil** : Le tranchant de la lame. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux), [Tenir son couteau et sa planche : la base de tous les taillages](fiche:tenue-couteau-planche)
 - **Filer** (en : *to string*) : S'étirer en fils élastiques. → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
 - **Filet** : Partie charnue levée le long de l'arête d'un poisson ; en boucherie, muscle tendre situé sous les lombes. → [Lever les filets d'un poisson](fiche:lever-filets)
 - **Fileter** : Lever les filets. → [Lever les filets d'un poisson](fiche:lever-filets)
@@ -110,6 +110,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gastéropode** (en : *gastropod*) : Mollusque à une coquille. → [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit)
 - **Gastrique** : Caramel décuit au vinaigre. → [Les vinaigres](fiche:les-vinaigres)
 - **Gastronomie moléculaire** : Étude scientifique des transformations des aliments en cuisine (Hervé This). → [Pierre Gagnaire](fiche:pierre-gagnaire)
+- **Gaufrette** : Rondelle quadrillée à la mandoline. → [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
 - **Genévrier** : Arbuste qui donne le genièvre. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines), [Le genièvre](fiche:genievre)
 - **Génoise** : Biscuit léger d'œufs entiers et de sucre montés au bain-marie, puis de farine. → [Génoise](fiche:genoise)
 - **Geotrichum** : Levure qui forme la croûte de nombreux fromages lactiques. → [Le pérail (IGP)](fiche:perail)
@@ -153,6 +154,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Grelot** (en : *pearl onion, button onion*) : Petit oignon rond. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Gremolata** : Persil, ail et zeste de citron hachés (Italie). → [Le persil](fiche:persil)
 - **Grenadin** (en : *grenadin of veal*) : Petite tranche épaisse de filet de veau. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes), [Le veau](fiche:veau)
+- **Griffe** : Main qui guide, doigts repliés. → [Tenir son couteau et sa planche : la base de tous les taillages](fiche:tenue-couteau-planche)
 - **Grignons** : Résidus solides du pressage. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
 - **Griller** : Cuire par contact avec une source de chaleur vive (gril, plancha, braise), sans liquide. → [Griller](fiche:griller)
 - **Griotte** (en : *morello cherry, sour cherry*) : Cerise acide, pour la cuisson. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)

@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 64 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -15,6 +15,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## D
 
 - **Da tavola** / **da grattugia** : De table / à râper. → [Le pecorino romano (AOP)](fiche:pecorino-romano)
+- **Daikon** : Grand radis blanc japonais. → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
 - **Dal** : Légumineuse sèche, et le plat qu'on en fait. → [L'Inde](fiche:inde), [Le panch phoron](fiche:panch-phoron)
 - **Daqu** : Levain de céréales chinois. → [Les vinaigres d'Asie : riz, Zhenjiang, Shanxi, Sichuan](fiche:vinaigres-asie)
 - **Darne** (en : *steak, cross-section cut*) : Tranche épaisse d'un gros poisson rond, coupée perpendiculairement à l'arête. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)

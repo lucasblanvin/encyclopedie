@@ -39,7 +39,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Égrapper** (en : *to destem*) : Détacher les grains de la grappe. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Égrener** (en : *to fluff, to separate the grains*) : Séparer les grains. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Elaichi** : La cardamome verte en hindi. → [La cardamome](fiche:cardamome)
-- **Émincer** : Couper en tranches fines. → [Les taillages des légumes](fiche:taillages-legumes)
+- **Émincer** : Couper en tranches fines.
 - **Émondage** : Séparer les stigmates de la fleur. → [Le safran](fiche:safran)
 - **Émonder** : Retirer la peau d'un fruit ou d'un légume (tomate, amande, pêche) après un court passage à l'eau bouillante puis à l'eau glacée. → [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
 - **Empois** (en : *starch paste, gel*) : Amidon gonflé dans l'eau chaude. → [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants), [Céréales, farines et amidons](fiche:farines-cereales), [Les roux (blanc, blond, brun)](fiche:roux)

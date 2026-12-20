@@ -1,6 +1,14 @@
 {
- "version": "f304973f2b",
+ "version": "80bbeeb031",
  "nouveautes": [
+  {
+   "date": "2026-12-20",
+   "titre": "Les techniques (1) : les taillages",
+   "details": [
+    "La fiche des taillages des légumes refaite au nouveau format (gestes pas à pas, critères de réussite, recettes d'application, vidéo)",
+    "Trois nouvelles fiches : tenir son couteau et sa planche, les taillages des pommes de terre, les découpes japonaises"
+   ]
+  },
   {
    "date": "2026-12-20",
    "titre": "L'épicerie (7) : conserves, épaississants, levures ; le livre Les produits est terminé",
@@ -1441,5 +1449,5 @@
    ]
   }
  ],
- "fiches": 627
+ "fiches": 630
 }

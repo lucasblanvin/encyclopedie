@@ -427,7 +427,7 @@ livres:
     chapitres:
     - id: taillages
       titre: Taillages et découpes
-      fiches: [taillages-legumes]
+      fiches: [tenue-couteau-planche, taillages-legumes, taillages-pommes-de-terre, decoupes-japonaises]
     - id: ciseler
       titre: Ciseler, hacher, émincer
       fiches: [ciseler-hacher-emincer]

@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 51 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 53 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -17,6 +17,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Nacré** : Cuit juste, brillant et légèrement translucide. → [Cuire les poissons](fiche:cuire-poissons), [Les frères Troisgros](fiche:freres-troisgros), [Les modes de cuisson](fiche:modes-de-cuisson)
 - **Nacrer** (en : *to toast the rice in fat*) : Enrober le riz cru de matière grasse chaude. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz), [Le riz](fiche:riz-produit)
 - **Nage** : Court-bouillon servi avec le produit. → [Court-bouillons et nage](fiche:court-bouillon-nage)
+- **Nakiri** : Couteau à légumes japonais à double biseau. → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
 - **Nam pla** : Sauce de poisson. → [La Thaïlande](fiche:thailande)
 - **Œnanthe safranée** (en : *hemlock water dropwort*) : Plante mortelle confondue avec la carotte sauvage. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Nappant** (en : *coating*) : Se dit d'une sauce assez épaisse pour couvrir le dos d'une cuillère. → [Les roux (blanc, blond, brun)](fiche:roux)
@@ -28,6 +29,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Navarin** (en : *navarin, lamb stew*) : Ragoût d'agneau aux légumes. → [L'agneau et le mouton](fiche:agneau-produit), [Les ragoûts (bruns et blancs)](fiche:ragouts)
 - **Nectar** : Liquide sucré des fleurs. → [Le miel](fiche:le-miel)
 - **Nikkei** : Cuisine des Japonais du Pérou. → [La cuisine fusion](fiche:cuisine-fusion)
+- **Nimono** : Mijoté japonais. → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
 - **Niter kibbeh** : Beurre clarifié épicé. → [Le berbéré](fiche:berbere)
 - **Nixtamal** : Maïs cuit à la chaux, prêt à moudre. → [Le Mexique](fiche:mexique)
 - **Noix** : Muscle de la Saint-Jacques. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages)

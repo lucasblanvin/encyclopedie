@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 108 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -80,6 +80,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Khobz** : Pain. → [Le Maroc](fiche:maroc)
 - **Kili** : Autre nom du poivre de Selim. → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
 - **Kimchi** : Légumes salés et fermentés. → [Le gochugaru](fiche:gochugaru)
+- **Kinpira** : Légumes sautés-mijotés (bardane, carotte). → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
 - **Kōji** : Moisissure de fermentation japonaise. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie)
 - **Komezu** : Vinaigre de riz japonais. → [Les vinaigres d'Asie : riz, Zhenjiang, Shanxi, Sichuan](fiche:vinaigres-asie)
 - **Komijnekaas** : Fromage au cumin (Leyde) (repère du manuel). → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
