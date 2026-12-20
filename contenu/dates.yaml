@@ -401,7 +401,7 @@ pandan: {publie: 2026-12-19, revu: 2026-12-20}
 paneer: {publie: 2026-12-18, revu: 2026-12-19}
 panisses-antoni: {publie: avant-reprise}
 paprikas-pimenton: {publie: avant-reprise, revu: 2026-12-19}
-parer-detailler-viandes: {publie: avant-reprise}
+parer-detailler-viandes: {publie: avant-reprise, revu: 2026-12-20}
 paris-brest: {publie: avant-reprise}
 paris-brest-conticini: {publie: avant-reprise}
 parmentier-cochon-miso-bauduret: {publie: avant-reprise}
@@ -472,6 +472,7 @@ pouligny-saint-pierre: {publie: 2026-12-18, revu: 2026-12-19}
 pozole-rojo: {publie: avant-reprise}
 praires-feu-cadre: {publie: avant-reprise}
 pralines-gianduja: {publie: 2026-12-19, revu: 2026-12-20}
+preparer-carres-selles: {publie: 2026-12-20}
 preparer-cephalopodes: {publie: avant-reprise, revu: 2026-12-20}
 preparer-coquillages: {publie: avant-reprise, revu: 2026-12-20}
 preparer-crustaces: {publie: avant-reprise, revu: 2026-12-20}
@@ -617,6 +618,7 @@ vanille: {publie: avant-reprise, revu: 2026-12-19}
 veau: {publie: 2026-12-17, revu: 2026-12-18}
 veau-artichauts-risdonne: {publie: avant-reprise}
 verveine-melisse: {publie: 2026-12-19, revu: 2026-12-20}
+viande-hachee-tartare: {publie: 2026-12-20}
 viandes-boucherie: {publie: avant-reprise, revu: 2026-12-17}
 vider-desareter-poissons: {publie: 2026-12-20}
 vinaigre-balsamique: {publie: 2026-12-19, revu: 2026-12-20}

@@ -464,7 +464,7 @@ livres:
     chapitres:
     - id: parer
       titre: Parer, dénerver, détailler
-      fiches: [parer-detailler-viandes]
+      fiches: [parer-detailler-viandes, preparer-carres-selles, viande-hachee-tartare]
     - id: ficeler
       titre: Ficeler, barder, larder
       fiches: [ficeler-barder-larder]

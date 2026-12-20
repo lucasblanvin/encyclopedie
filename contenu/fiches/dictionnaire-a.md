@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 90 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 91 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -56,6 +56,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Alcaliniser** : Traiter à l'alcali (cacao « hollandais »). → [Le cacao : de la fève à la poudre](fiche:le-cacao)
 - **Aldéhyde** : Famille de molécules odorantes. → [La coriandre (feuilles)](fiche:coriandre)
 - **Aligot** : Purée de pommes de terre filée à la tome fraîche. → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
+- **Aller-retour** : Saisi très brièvement de chaque côté. → [La viande hachée et le tartare : hacher, sécurité, steak, tartare au couteau](fiche:viande-hachee-tartare)
 - **Allergène** : Substance qui déclenche une allergie. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Alliacées** (en : *alliums*) : Plantes du genre *Allium* (oignon, ail, échalote, poireau). → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [La ciboulette](fiche:ciboulette)
 - **Allicine** (en : *allicin*) : Composé soufré au goût puissant formé quand on écrase l'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)

@@ -6390,15 +6390,61 @@
        "titre": "Parer, dénerver et détailler les viandes",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Parer et dénerver un filet, habiller et manchonner un carré, détailler tournedos, escalopes, noisettes, médaillons, morceaux de ragoût ; grammages.",
+       "resume": "Parer et dénerver un filet et un contre-filet de bœuf, détailler châteaubriand, tournedos, pavés, entrecôtes ; tailler et aplatir des escalopes ; grenadins, médaillons, noisettes ; morceaux de sauté et de ragoût ; couper contre les fibres ; grammages ; valoriser les parures.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 266,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-20"
+      },
+      {
+       "id": "preparer-carres-selles",
+       "titre": "Préparer un carré, une selle, une côte de bœuf",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Habiller et manchonner un carré d'agneau, de veau ou de porc ; détailler côtelettes et côtes ; couronne d'agneau ; préparer une selle d'agneau entière, roulée ou en noisettes ; parer et manchonner une côte de bœuf ; ficeler, cuire, découper.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 646,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-20"
+      },
+      {
+       "id": "viande-hachee-tartare",
+       "titre": "La viande hachée et le tartare : hacher, sécurité, steak, tartare au couteau",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Hacher une viande au hachoir ou au couteau, choisir le morceau et le taux de gras ; pourquoi la viande hachée est plus risquée (E. coli, salmonelles), règles de température (+2 °C), hacher à la demande, cuire à cœur 70 °C pour les personnes sensibles ; façonner un steak haché, préparer un tartare au couteau.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 647,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 2,
        "marques": [
         "examen"
-       ]
+       ],
+       "publie": "2026-12-20"
       }
      ]
     },
@@ -12708,7 +12754,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 90 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 91 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12730,7 +12776,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 178 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 181 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12741,7 +12787,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12752,7 +12798,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12763,7 +12809,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 151 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12829,7 +12875,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 118 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 120 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12840,7 +12886,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 133 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 134 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

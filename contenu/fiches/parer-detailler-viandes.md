@@ -1,48 +1,69 @@
 ---
 id: parer-detailler-viandes
 type: technique
-titre: Parer, dénerver et détailler les viandes
+charte: 2
+titre: "Parer, dénerver et détailler les viandes"
 niveau: CAP
-difficulte: 2
-resume: Parer et dénerver un filet, habiller et manchonner un carré, détailler tournedos, escalopes, noisettes, médaillons, morceaux de ragoût ; grammages.
+difficulte: 3
+badges: [examen, classique]
+resume: "Parer et dénerver un filet et un contre-filet de bœuf, détailler châteaubriand, tournedos, pavés, entrecôtes ; tailler et aplatir des escalopes ; grenadins, médaillons, noisettes ; morceaux de sauté et de ragoût ; couper contre les fibres ; grammages ; valoriser les parures."
 saisons: [toute-annee]
-tags: [viande, parer, dénerver, carré, manchonner, tournedos, escalope, détailler, examen]
+allergenes: []
+tags: [viande, parer, dénerver, détailler, tournedos, escalope, ragoût, examen]
 ---
-**Parer**, c'est retirer d'une pièce de viande les parties **inutiles ou gênantes** (gras en excès, nerfs, aponévroses, cartilages) ; **détailler**, c'est la couper en **portions** régulières. Le référentiel du CAP cite : détailler de la viande en morceaux, parer et détailler un filet et un contre-filet, tailler une escalope (noix de veau), habiller et parer un carré.
+**Parer**, c'est retirer d'une pièce de viande ce qui ne se mange pas bien : gras en excès, **nerfs** (aponévroses), cartilages. **Détailler**, c'est la couper en **portions** régulières adaptées à la cuisson. Ce sont des techniques du CAP. Pour les carrés et les selles, voir [Préparer un carré, une selle, une côte](fiche:preparer-carres-selles) ; pour la viande hachée, [La viande hachée et le tartare](fiche:viande-hachee-tartare). Les morceaux et leurs cuissons sont décrits dans [Les viandes de boucherie](fiche:viandes-boucherie).
 
-## Parer et dénerver un filet de bœuf
+## Pourquoi ça marche {.science}
 
-1. **Retirer la chaînette** (le long muscle latéral) en la tirant avec les doigts : elle se détache presque seule. Elle servira pour un jus ou un sauté.
+- **Les fibres** : un muscle est fait de faisceaux de fibres parallèles. Coupées **perpendiculairement**, elles sont courtes sous la dent : la viande paraît plus tendre.
+- **Le tissu conjonctif** : l'**aponévrose** (la membrane nacrée, ou « nerf ») est surtout faite d'**élastine**, qui ne fond jamais : on la retire. Le **collagène** des morceaux de ragoût, lui, fond en gélatine à la cuisson longue : on le garde.
+- **Des portions régulières** cuisent de façon égale et facilitent le calcul du coût.
+
+## Matériel
+
+- **Couteau à désosser** et **couteau à filet** fins et souples, **éminceur**.
+- **Batte** à aplatir, **film** alimentaire.
+- **Planche** réservée aux viandes (souvent rouge), **balance**, **bacs** au froid.
+- **Fusil** pour garder le fil (voir [Affûter ses couteaux](fiche:affuter-couteaux)).
+
+## Les gestes pas à pas
+
+### Parer et dénerver un filet de bœuf
+
+1. **Retirer la chaînette** (le long muscle latéral) en la tirant avec les doigts ; elle sert pour un jus ou un sauté.
 2. Retirer le **gras** de surface.
-3. **Dénerver** : glisser la pointe d'un couteau fin sous l'**aponévrose** argentée (le « nerf »), lame légèrement inclinée **vers le nerf**, et la retirer en bandes en tirant dessus, sans entamer la chair.
-4. On obtient un filet **paré**, prêt à rôtir entier ou à **détailler** :
+3. **Dénerver** : glisser la pointe d'un couteau fin sous l'**aponévrose**, lame légèrement inclinée **vers le nerf**, et la retirer en bandes en la tirant de l'autre main, sans entamer la chair.
+4. Détailler selon la partie du filet :
 
 | Partie du filet | Découpe |
 | --- | --- |
-| Tête | Châteaubriand (pièce épaisse pour deux, 300 à 400 g) |
+| Tête | **Châteaubriand** (pièce épaisse pour deux, 300 à 400 g) |
 | Cœur | **Tournedos** (épais, 120 à 160 g, souvent bardés et ficelés), filet en pièce |
-| Bout (pointe) | Filet mignon, émincé (bœuf Stroganoff), brochettes |
+| Pointe | Émincé (bœuf Stroganoff), brochettes |
 
-## Habiller et parer un carré (agneau, veau, porc)
+### Parer un contre-filet
 
-1. Retirer l'**échine** (la colonne vertébrale) à la scie ou au couperet, si ce n'est pas fait.
-2. Retirer le **cartilage** de l'omoplate et le nerf jaune sous le gras.
-3. **Manchonner** : à environ 3 à 4 cm du bout des côtes, inciser le gras et la membrane jusqu'à l'os, gratter les os au couteau sur leur longueur pour les mettre à nu, propres et blancs.
-4. **Parer** le gras de couverture pour n'en laisser qu'une fine couche régulière ; **quadriller** légèrement le gras au couteau.
-5. Ficeler entre les côtes si besoin. Les **parures** servent au jus.
+1. Retirer le **nerf** épais du dessus (la « barde » de nerf), en gardant une fine couche de gras si on rôtit.
+2. Détailler en **faux-filets** ou rôtir entier, gras quadrillé.
 
-Le carré se rôtit entier, ou se détaille en **côtelettes** (agneau) ou **côtes** (veau, porc).
+### Tailler des escalopes (noix de veau)
 
-## Tailler des escalopes (noix de veau)
+1. Parer la **noix** : gras et aponévroses.
+2. Tailler des tranches d'environ **1 cm**, en biais, **perpendiculairement aux fibres**.
+3. **Aplatir** légèrement à la batte, entre deux films, jusqu'à environ **5 mm** régulier.
+4. Inciser les bords pour qu'elles ne se recroquevillent pas.
 
-1. Parer la **noix** (retirer gras et aponévroses).
-2. Tailler des tranches de **1 cm environ**, en biais, **perpendiculairement aux fibres**.
-3. **Aplatir** légèrement à la batte (ou entre deux feuilles de film) pour une épaisseur régulière d'environ **5 mm**.
-4. Inciser les bords pour éviter qu'elles se rétractent à la cuisson.
+### Détailler pour un sauté ou un ragoût
 
-Escalopes de veau, de volaille (dans le blanc), de dinde ; **paupiettes** (escalope farcie et roulée).
+1. Couper en **cubes réguliers** de 40 à 60 g.
+2. Retirer les gros nerfs et l'excès de gras, mais garder le collagène (voir [Les ragoûts](fiche:ragouts)).
 
-## Les découpes en portions
+### Trancher une viande cuite
+
+1. Laisser **reposer** la pièce.
+2. Repérer le sens des fibres, trancher **contre les fibres**, d'un long mouvement.
+
+## Les portions
 
 | Découpe | Viande | Grammage indicatif (net) |
 | --- | --- | --- |
@@ -57,50 +78,78 @@ Escalopes de veau, de volaille (dans le blanc), de dinde ; **paupiettes** (escal
 
 Ces grammages sont des **repères d'école** : ils varient selon l'établissement et le menu.
 
-## Détailler pour un ragoût
+## Critères de réussite {.criteres}
 
-Couper en **cubes réguliers** de 40 à 60 g, en **retirant les gros nerfs** mais en gardant le collagène (il donnera le moelleux). Voir [les ragoûts](fiche:ragouts).
-
-## Couper dans le bon sens
-
-- **Contre les fibres** (perpendiculairement) : la viande est plus **tendre** sous la dent (les fibres sont courtes). C'est la règle pour trancher une viande cuite et pour tailler escalopes et émincés.
-- Repérer le sens des fibres avant de couper.
+- **Plus d'aponévrose**, pas de chair arrachée.
+- **Portions régulières** en poids et en épaisseur.
+- **Escalopes** fines et égales, sans trous.
+- **Parures** triées : maigres pour un jus ou une farce, gras jeté ou fondu.
 
 ## Hygiène {.hygiene}
 
-- Travailler la viande **au froid**, rapidement, sur une planche dédiée ; remettre les portions au froid au fur et à mesure.
-- Couteaux propres et affûtés (voir [affûter ses couteaux](fiche:affuter-couteaux)).
+- **Au froid et vite** : viande sortie au moment du travail, portions remises au froid au fur et à mesure (0 à +4 °C).
+- **Planche et couteaux** dédiés, nettoyés et désinfectés.
+- **Couteau à désosser** : la lame vient souvent vers soi ; tablier de protection et gant anti-coupure pour les gros travaux (voir [Tenir son couteau et sa planche](fiche:tenue-couteau-planche)).
+
+## Variantes et dérivés
+
+- **Paupiettes** : escalopes farcies et roulées (voir [Ficeler, barder, larder](fiche:ficeler-barder-larder)).
+- **Émincés** : lanières fines pour sauter à la minute (voir [Sauter](fiche:sauter)).
+- **Piccata**, **saltimbocca** : petites escalopes de veau (Italie).
+
+## Recettes d'application {.application}
+
+- [Le bœuf bourguignon](fiche:boeuf-bourguignon) : morceaux de ragoût.
+- [La blanquette de veau](fiche:blanquette-de-veau) : morceaux de veau.
+- [Le sauté de veau Marengo](fiche:saute-veau-marengo) : sauté.
+- [Rôtir](fiche:rotir) : rôtir un filet ou un contre-filet.
+- [Le jus de veau](fiche:jus-de-veau) : avec les parures.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Chair emportée avec le nerf | Lame inclinée vers la chair | Lame inclinée vers le nerf, tirer le nerf | Utiliser la chair en farce |
+| Viande filandreuse | Coupée dans le sens des fibres | Couper contre les fibres | — |
+| Cuissons inégales | Portions irrégulières | Peser, même épaisseur | Trier par taille |
+| Escalopes trouées | Battues trop fort | Aplatir doucement entre deux films | — |
 
 ## À savoir pour l'examen {.examen}
 
-- Savoir **parer et dénerver** un filet, **habiller et manchonner** un carré, **tailler des escalopes**, **détailler** en portions régulières et en morceaux de ragoût.
+- **Parer et dénerver** un filet, un contre-filet ; **tailler des escalopes** ; **détailler** en portions et en morceaux de ragoût.
 - **Utiliser les parures** (jus, fonds, farces) : anti-gaspillage.
 
-## À retenir {.retenir}
+## Questions possibles du jury {.jury}
 
-| Geste | Clé |
-| --- | --- |
-| Dénerver | Lame inclinée vers le nerf |
-| Manchonner | Os gratté sur 3 à 4 cm |
-| Escalope | Contre les fibres, aplatie à environ 5 mm |
-| Tournedos | 120 à 160 g, cœur du filet |
-| Ragoût | Morceaux de 40 à 60 g |
-| Trancher | Contre les fibres |
-
-## Erreurs à éviter
-
-- Dénerver en emportant de la chair.
-- Couper dans le sens des fibres : viande filandreuse.
-- Portions irrégulières : cuissons inégales.
+- **Pourquoi couper contre les fibres ?** Les fibres sont plus courtes sous la dent : la viande paraît plus tendre.
+- **Pourquoi retirer l'aponévrose mais garder le collagène d'un ragoût ?** L'aponévrose (élastine) ne fond jamais ; le collagène fond en gélatine à la cuisson longue.
+- **Où taille-t-on les tournedos ?** Dans le cœur du filet de bœuf.
 
 ## Vocabulaire
 
 - **Aponévrose** : membrane nacrée qui entoure les muscles.
 - **Chaînette** : muscle long qui longe le filet de bœuf.
-- **Manchonner** : dégager l'os du bout des côtes.
+- **Dénerver** : retirer les nerfs.
 - **Grenadin** : petite tranche épaisse de filet de veau.
+- **Tournedos** : tranche épaisse du cœur du filet de bœuf.
+- **Châteaubriand** : pièce épaisse de la tête du filet.
+
+## Voir aussi {.voir}
+
+- [Préparer un carré, une selle, une côte](fiche:preparer-carres-selles) · [La viande hachée et le tartare](fiche:viande-hachee-tartare) · [Ficeler, barder, larder](fiche:ficeler-barder-larder) · [Désosser](fiche:desosser) · [Les viandes de boucherie](fiche:viandes-boucherie) · [Le bœuf](fiche:boeuf-produit) · [Le veau](fiche:veau)
+
+## À retenir {.retenir}
+
+| Point | Repère |
+| --- | --- |
+| Dénerver | Lame inclinée vers le nerf |
+| Escalope | Contre les fibres, aplatie à environ 5 mm |
+| Tournedos | 120 à 160 g, cœur du filet |
+| Ragoût | Morceaux de 40 à 60 g |
+| Trancher | Contre les fibres |
 
 ## Sources {.sources}
 
-- Référentiel du CAP Cuisine (Éduscol) : détailler de la viande en morceaux ; parer et détailler un filet et un contre-filet ; tailler une escalope (noix de veau).
+- Référentiel du CAP Cuisine (Éduscol) : détailler de la viande en morceaux ; parer et détailler un filet et un contre-filet ; tailler une escalope (noix de veau) ; habiller un carré.
 - Académie de Versailles, livret de techniques CAP Cuisine : fiche 6AT5 « Habiller et parer un carré ».
+- H. McGee, *On Food and Cooking* (2004) : fibres musculaires, tissu conjonctif (collagène, élastine), tendreté et sens de coupe ; la surface d'un morceau entier porte les bactéries, le hachage les répartit dans la masse.

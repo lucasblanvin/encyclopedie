@@ -27,7 +27,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Malaguette** : Ancien nom portugais. → [La maniguette (graine de paradis)](fiche:maniguette)
 - **Malossol** (en : *malossol, lightly salted*) : Cornichon lactofermenté peu salé (russe). → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles), [Les graines d'aneth](fiche:graines-aneth), [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Manakish** : Galette au za'atar. → [Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (ras el hanout, za'atar, baharat, dukkah, berbéré…)](fiche:melanges-orient-maghreb), [Le sumac](fiche:sumac), [Le za'atar](fiche:zaatar)
-- **Manchonner** (en : *to french the bones*) : Dégager l'os du bout d'une côte ou d'une aile. → [L'agneau et le mouton](fiche:agneau-produit), [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille), [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
+- **Manchonner** (en : *to french the bones*) : Dégager l'os du bout d'une côte ou d'une aile. → [L'agneau et le mouton](fiche:agneau-produit), [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille), [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
 - **Mandoline à truffe** (en : *truffle slicer*) : Petit outil pour tailler la truffe en lamelles. → [Les truffes](fiche:truffes-produit)
 - **Mandorla gessata** : Cœur crayeux (comme une « amande de plâtre »). → [Le taleggio (AOP)](fiche:taleggio)
 - **Manech** : Race de brebis laitière basque. → [L'ossau-iraty (AOP)](fiche:ossau-iraty)

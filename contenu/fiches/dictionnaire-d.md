@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -42,6 +42,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Demi-sec** (en : *semi-dried*) : Se dit d'un haricot récolté quand le grain commence à sécher, encore tendre. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Dénaturation** : Changement de forme d'une protéine (chaleur, acide, fouet). → [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Dendê** : Huile de palme rouge. → [Le Brésil](fiche:bresil), [Les huiles du monde : sésame, moutarde, coco, palme, avocat, beurre de karité](fiche:huiles-du-monde)
+- **Dénerver** : Retirer les nerfs. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Dénoyauter** (en : *to pit, to stone*) : Retirer le noyau. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Dénoyauteur** (en : *cherry pitter*) : Ustensile pour dénoyauter les cerises. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Denrée** : Produit alimentaire. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)

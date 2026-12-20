@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 118 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 120 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -57,6 +57,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sel en flocons** : Sel en cristaux plats et minces. → [Les sels du monde (Maldon, sel rose, kala namak, sels fumés…)](fiche:sels-du-monde)
 - **Sel épicé** : Sel mêlé d'épices pour les farces. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [Le quatre-épices](fiche:quatre-epices)
 - **Sel gemme** : Sel extrait de la terre. → [Les sels](fiche:les-sels), [Les sels du monde (Maldon, sel rose, kala namak, sels fumés…)](fiche:sels-du-monde)
+- **Selle** : Partie entre le carré et le gigot (agneau). → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
 - **Semi-conserve** : Conserve à garder au froid. → [Les conserves et l'appertisation](fiche:conserves-appertisation)
 - **Semicotta** : Mi-cuite. → [La fontina (AOP)](fiche:fontina)
 - **Semola rimacinata** : Semoule de blé dur remoulue, très fine. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
@@ -75,7 +76,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Shokunin** : Artisan qui consacre sa vie à son métier. → [Jiro Ono](fiche:jiro-ono)
 - **Shortening** : Graisse végétale solide sans eau. → [Les margarines et graisses végétales](fiche:margarines)
 - **Shōyu** : Sauce soja en japonais. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie)
-- **SHU** : *Scoville Heat Units*. → [Les piments](fiche:les-piments), [Le piment de Cayenne](fiche:piment-cayenne)
+- **SHU** : *Scoville Heat Units*. → [Les piments](fiche:les-piments), [Le piment de Cayenne](fiche:piment-cayenne), [La viande hachée et le tartare : hacher, sécurité, steak, tartare au couteau](fiche:viande-hachee-tartare)
 - **Sicot** : Reste de plume dans la peau. → [Habiller, brider et découper une volaille](fiche:habiller-decouper-volaille)
 - **Siero** : Lactosérum, petit-lait. → [La ricotta (et la ricotta romana AOP)](fiche:ricotta)
 - **Simmental française** : Race mixte lait et viande. → [Le laguiole (AOP)](fiche:laguiole)
@@ -110,6 +111,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Spore** : Forme très résistante d'une bactérie. → [Les conserves et l'appertisation](fiche:conserves-appertisation), [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [Les procédés de conservation](fiche:procedes-conservation)
 - **Sporophore** (en : *fruiting body*) : La partie visible du champignon, que l'on mange. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Stagionatura** : Affinage. → [Le taleggio (AOP)](fiche:taleggio)
+- **STEC** : E. coli productrices de shigatoxines. → [La viande hachée et le tartare : hacher, sécurité, steak, tartare au couteau](fiche:viande-hachee-tartare)
 - **Stichelton** : Bleu au lait cru, sans droit au nom. → [Le stilton (AOP)](fiche:stilton)
 - **Stigmate** : Partie femelle de la fleur ; les filaments rouges. → [Le safran](fiche:safran)
 - **Stip** : Moucheté. → [L'édam (Edam Holland IGP)](fiche:edam)

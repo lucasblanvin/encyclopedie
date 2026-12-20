@@ -1,6 +1,14 @@
 {
- "version": "1c28f667b8",
+ "version": "3774bc11cc",
  "nouveautes": [
+  {
+   "date": "2026-12-20",
+   "titre": "Les techniques (10) : parer et détailler les viandes",
+   "details": [
+    "La fiche « Parer, dénerver et détailler les viandes » refaite (filet, contre-filet, escalopes, portions, sens des fibres)",
+    "Deux nouvelles fiches : préparer un carré, une selle, une côte de bœuf ; la viande hachée et le tartare (hygiène, cuisson à cœur 70 °C)"
+   ]
+  },
   {
    "date": "2026-12-20",
    "titre": "Les techniques (9) : les céphalopodes ; la partie Poissons et fruits de mer est terminée",
@@ -1515,5 +1523,5 @@
    ]
   }
  ],
- "fiches": 645
+ "fiches": 647
 }
