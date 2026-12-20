@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 155 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 159 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -55,6 +55,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Flamber** : Brûler le duvet d'une volaille ; ou enflammer un alcool. → [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille)
 - **Flamiche** : Tarte du Nord, aux poireaux ou au maroilles. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
 - **Flanchet** : Partie mince du ventre. → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
+- **Flanchets** : Bavettes de la selle. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
 - **Fleur comestible** (en : *edible flower*) : Fleur produite pour être mangée. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Fleur de sel** : Cristaux qui se forment à la surface. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
 - **Fleur de thym** : Thym émietté avec ses fleurs. → [Le thym](fiche:thym)
@@ -103,10 +104,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gabelle** : Ancien impôt sur le sel. → [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
 - **Gaeng** : Curry, plat en sauce. → [La Thaïlande](fiche:thailande)
 - **Gaiwan** : Tasse chinoise à couvercle pour infuser. → [Le thé](fiche:le-the)
+- **Galantine** : Volaille désossée, farcie, roulée, pochée, servie froide. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere)
 - **Gamme** (en : *product range by processing level*) : Degré de préparation d'un produit vendu (frais, conserve, surgelé, prêt à l'emploi, cuit). → [Les familles de légumes](fiche:legumes-familles)
 - **Ganache** : Émulsion de chocolat et de crème (parfois de beurre). → [Chocolat, ganache et tempérage](fiche:ganache-chocolat)
+- **Ganglion** : Petite boule grasse du gigot, à retirer. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
 - **Garam masala** : Mélange d'épices « chaudes », sans piment. → [Garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey), [L'Inde](fiche:inde), [Madhur Jaffrey](fiche:madhur-jaffrey)
-- **Garde-manger** : Poste de la brigade chargé des préparations froides ; aussi : le local froid où l'on stocke. → [Tourner et canneler un champignon](fiche:tourner-canneler-champignons), [La brigade de cuisine](fiche:brigade)
+- **Garde-manger** : Poste de la brigade chargé des préparations froides ; aussi : le local froid où l'on stocke. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere), [Tourner et canneler un champignon](fiche:tourner-canneler-champignons), [La brigade de cuisine](fiche:brigade)
 - **Gari** : Gingembre mariné au vinaigre de riz. → [Le gingembre](fiche:gingembre)
 - **Garniture aromatique** (en : *aromatic garnish, mirepoix*) : Légumes (oignon, carotte, céleri, poireau) qui parfument un fond ou une cuisson. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Garrigue** : Végétation basse et odorante du Midi. → [Les herbes de Provence](fiche:herbes-de-provence), [Le pélardon (AOP)](fiche:pelardon)
@@ -126,6 +129,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ghormeh sabzi** : Ragoût persan aux herbes. → [Le citron noir](fiche:citron-noir)
 - **Gianduiotto** : Bonbon de gianduja turinois. → [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)
 - **Gianduja** : Noisettes, chocolat et sucre. → [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)
+- **Gigot en papillon** : Désossé et ouvert à plat. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
 - **Gigue**, **cuissot** (en : *haunch*) : Cuisse du grand gibier. → [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit)
 - **Gin khao** : Manger (littéralement « manger du riz »). → [La Thaïlande](fiche:thailande)
 - **Gingelly** : Huile de sésame clair de l'Inde du Sud. → [Les huiles du monde : sésame, moutarde, coco, palme, avocat, beurre de karité](fiche:huiles-du-monde)

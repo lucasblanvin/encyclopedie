@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 185 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 186 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -147,6 +147,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cossettes** : Lamelles de betterave. → [Sucres de canne et de betterave : blancs, roux et complets](fiche:sucres-canne-betterave)
 - **Côtes de collet** (en : *neck end*) : Morceau du cou du veau, avec os, à chair goûteuse. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - **Coucher** : Déposer à la poche. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits), [Pâte à choux](fiche:pate-a-choux)
+- **Coudre** : Fermer à l'aiguille et à la ficelle. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere)
 - **Coulis** (en : *coulis*) : Purée de fruits fluide et passée. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes), [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques), [Sauce tomate](fiche:sauce-tomate)
 - **Coumarine** : Molécule odorante de la casse, à limiter. → [La cannelle](fiche:cannelle), [La fève tonka](fiche:feve-tonka), [Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou)
 - **Coumarou** : Autre nom de la tonka. → [La fève tonka](fiche:feve-tonka)

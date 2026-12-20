@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 68 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -50,8 +50,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dérober** (en : *to peel broad beans*) : Retirer la peau des fèves après un court blanchiment. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Dés** : Cubes réguliers ; selon la taille : brunoise, macédoine, mirepoix. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Désarêter** : Retirer les arêtes. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
-- **Désosser** : Retirer les os d'une pièce de viande ou de volaille sans abîmer la chair. → [Désosser (épaule, gigot, cuisse de volaille)](fiche:desosser)
-- **Désosseur** : Couteau court et rigide. → [Désosser (épaule, gigot, cuisse de volaille)](fiche:desosser)
+- **Désosser** : Retirer les os d'une pièce de viande ou de volaille sans abîmer la chair. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
 - **Dessaler** (en : *to desalt*) : Faire tremper pour retirer le sel. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles), [Les algues](fiche:les-algues), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Dessécher** : Évaporer l'eau sur le feu (panade, purée). → [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons)
 - **Détailler** : Couper en morceaux ou en portions. → [Les taillages des légumes](fiche:taillages-legumes)

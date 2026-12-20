@@ -1,86 +1,132 @@
 ---
 id: desosser
 type: technique
-titre: Désosser (épaule, gigot, cuisse de volaille)
+charte: 2
+titre: "Désosser une épaule, un gigot, une selle d'agneau"
 niveau: CAP
-difficulte: 3
-resume: Désosser une épaule d'agneau, raccourcir et parer un gigot, désosser une cuisse de volaille pour la farcir (ballottine) ; outils et gestes.
+difficulte: 4
+badges: [classique]
+resume: "Le principe du désossage (la lame suit l'os) ; désosser une épaule d'agneau et la rouler ; préparer un gigot (os du quasi, manche raccourci, manchonné) ou le désosser entièrement ; désosser une selle en gardant les filets et les flanchets ; outils, sécurité, os pour le jus."
 saisons: [toute-annee]
-tags: [viande, désosser, épaule, gigot, ballottine, volaille]
+allergenes: []
+tags: [viande, désosser, épaule, gigot, selle, agneau, os du quasi]
 ---
-**Désosser**, c'est retirer les os d'une pièce de viande ou d'une volaille, en gardant la chair **le plus entière possible**. On désosse pour **farcir**, **rouler**, **ficeler** une pièce, ou pour la découper plus facilement après cuisson. Les os servent ensuite aux **fonds** et aux **jus**.
+**Désosser**, c'est retirer les os d'une pièce de viande en laissant le moins de chair possible dessus et sans percer la surface. Une pièce désossée se **roule**, se **farcit**, cuit plus régulièrement et se tranche facilement. Cette fiche donne le principe et les grandes pièces d'agneau ; la volaille entière a sa fiche ([Désosser une volaille entière](fiche:desosser-volaille-entiere)), le râble de lapin est dans [Découper un lapin](fiche:decouper-lapin).
 
-## Les outils
+## Pourquoi ça marche {.science}
+
+- **La lame gratte l'os** : la chair est attachée aux os par du tissu conjonctif ; en suivant l'os à petits coups de pointe, on coupe ces attaches sans entamer le muscle.
+- **Une pièce roulée** a une épaisseur égale : elle cuit uniformément, contrairement à une épaule sur l'os, épaisse par endroits et fine ailleurs.
+- **Les os** gardent tout leur intérêt : concassés et rôtis, ils donnent un jus ou un fond (repère du manuel).
+
+## Matériel
 
 - **Couteau désosseur** : lame courte, rigide et pointue.
-- **Couteau d'office**, **feuille** ou **couperet**, **scie** à os.
-- Ficelle alimentaire, aiguille à brider.
+- **Couteau d'office**, **feuille** ou couperet, **scie** à os.
+- **Ficelle** alimentaire, aiguille à brider.
+- **Gant anti-coupure** et **tablier de protection** pour le désossage des grosses pièces (repère du manuel).
 
-## Le principe
+## Les gestes pas à pas
 
-La lame suit **toujours l'os**, en le « grattant », à petits coups de pointe : on laisse le moins de chair possible sur l'os, et on ne perce pas la peau ou la surface.
+### Le principe
 
-## Désosser une épaule d'agneau
+1. Repérer la forme des os au toucher avant de commencer.
+2. La lame suit **toujours l'os**, en le grattant à petits coups de pointe.
+3. Tirer la chair de l'autre main pour voir où couper ; ne jamais percer la peau ou la surface.
+
+### Désosser une épaule d'agneau
 
 1. Poser l'épaule côté peau sur la planche.
-2. Dégager l'**omoplate** (os plat) : inciser le long de l'arête de l'omoplate, glisser la lame à plat de chaque côté de l'os en suivant sa forme, puis dégager l'articulation et tirer l'os.
-3. Dégager l'**humérus** (os de la palette) en incisant le long de l'os, en suivant sa forme jusqu'à l'articulation du coude, et le retirer.
-4. Garder ou retirer l'os du **jarret** (manchon), selon la présentation.
-5. **Parer** le gras en excès, assaisonner l'intérieur, **farcir** si on veut, **rouler** et **ficeler** (voir [ficeler](fiche:ficeler-barder-larder)).
+2. Dégager l'**omoplate** (os plat) : inciser le long de son arête, glisser la lame à plat de chaque côté en suivant sa forme, dégager l'articulation et tirer l'os.
+3. Dégager l'**humérus** : inciser le long de l'os, suivre sa forme jusqu'à l'articulation du coude, le retirer.
+4. Garder ou retirer l'os du **jarret** selon la présentation.
+5. **Parer** l'excès de gras, assaisonner l'intérieur, **farcir** si on veut, **rouler** et **ficeler** (voir [Ficeler, barder, larder](fiche:ficeler-barder-larder)).
 
-On obtient une épaule **roulée**, qui se rôtit ou se braise et se tranche facilement.
+### Préparer un gigot
 
-## Préparer un gigot
+1. **Retirer l'os du quasi** (os du bassin) : le suivre à la pointe du couteau, dégager l'articulation, le retirer. Le gigot se tranche ensuite bien plus facilement.
+2. **Raccourcir** le manche à la scie et **manchonner** l'os du jarret.
+3. Parer le gras de surface, retirer le **nerf jaune** et le **ganglion** (petite boule grasse sous la noix de gras).
+4. Ficeler pour garder la forme ; **clouter** d'ail si on veut.
 
-1. **Retirer l'os du quasi** (os du bassin, l'« os de la hanche ») : suivre l'os à la pointe du couteau, dégager l'articulation et le retirer. Le gigot se tranche ensuite beaucoup plus facilement.
-2. **Raccourcir** le manche à la scie et **manchonner** l'os du jarret (le gratter sur quelques centimètres).
-3. Parer le gras de surface, retirer le nerf jaune et la glande (le « ganglion ») sous la noix de gras.
-4. Ficeler pour maintenir la forme ; on peut **clouter** d'ail.
+### Désosser entièrement un gigot
 
-Un gigot entièrement désossé peut être farci et roulé.
+1. Après l'os du quasi, inciser le long du **fémur** depuis le haut, le dégager jusqu'au genou.
+2. Dégager l'os du **tibia** (le manche) ; ou le laisser en place pour un gigot « demi-désossé ».
+3. Farcir, rouler, ficeler ; ou ouvrir à plat (gigot en papillon) pour griller.
 
-## Désosser une cuisse de volaille (ballottine)
+### Désosser une selle d'agneau
 
-1. Poser la cuisse côté peau sur la planche.
-2. Inciser le long de l'**os du haut de cuisse**, le dégager au couteau jusqu'à l'articulation.
-3. Continuer le long de l'**os du pilon** et dégager l'ensemble, en coupant l'os au bout du pilon (on garde parfois le bout pour la présentation).
-4. Retirer les tendons du pilon.
-5. Étaler la chair, l'assaisonner, la **farcir** (farce fine, voir [les farces](fiche:farces)), la refermer en la roulant dans sa peau : c'est une **ballottine**. La ficeler ou la rouler dans du film pour la pocher.
+1. Selle posée sur le dos, flanchets (bavettes) étalés.
+2. Retirer les **filets mignons** sous la colonne.
+3. Glisser la lame le long des vertèbres de chaque côté, en suivant les apophyses (les petites ailettes osseuses), pour décoller les deux **filets** du dessus.
+4. Dégager la colonne sans percer la peau du dos ; les filets restent attachés à la couche de gras et aux flanchets.
+5. Remettre les filets mignons au centre, assaisonner, farcir si on veut, rouler dans les flanchets raccourcis, ficeler (voir [Préparer un carré, une selle, une côte](fiche:preparer-carres-selles)).
+
+## Critères de réussite {.criteres}
+
+- **Os propres**, presque sans chair.
+- **Surface intacte**, sans trou.
+- **Pièce roulée** régulière, bien ficelée.
+- **Os et parures** gardés pour le jus.
 
 ## Hygiène {.hygiene}
 
-- Travailler **vite** et **au froid** ; planche et couteaux propres et dédiés ; mains lavées.
-- Les os et parures partent aussitôt au froid pour faire un fond.
+- **Sécurité** : la lame vient souvent vers soi ; gant et tablier de protection, couteau bien affûté (moins d'effort, moins de dérapage).
+- **Froid** : travailler vite, remettre la pièce au froid.
+- **Esquilles** : vérifier après le sciage.
 
-## À savoir pour l'examen {.examen}
+## Variantes et dérivés
 
-- Connaître le principe : la **lame suit l'os**.
-- Savoir **préparer un gigot** (retirer l'os du quasi, manchonner) et désosser une **cuisse de volaille**.
-- Le désossage d'une selle d'agneau fait partie des techniques **non évaluées** à l'épreuve du CAP, mais il faut savoir de quoi il s'agit.
+- **Épaule roulée** braisée aux légumes, **épaule farcie** aux herbes.
+- **Gigot de sept heures** (sur l'os, braisé longuement).
+- **Gigot en papillon** grillé ou au barbecue.
+- **Selle roulée** et rôtie, servie rosée.
 
-## À retenir {.retenir}
+## Recettes d'application {.application}
 
-| Pièce | Clé |
-| --- | --- |
-| Épaule | Retirer omoplate et humérus, rouler, ficeler |
-| Gigot | Retirer l'os du quasi, manchonner le jarret |
-| Cuisse de volaille | Dégager haut de cuisse et pilon, farcir, rouler (ballottine) |
-| Os | Pour les fonds et les jus |
+- [Rôtir](fiche:rotir) : rôtir un gigot ou une selle.
+- [Braiser](fiche:braiser) : braiser une épaule roulée.
+- [Paupiettes, roulades et rôtis farcis](fiche:paupiettes-roulades) : farcir et rouler.
+- [Le jus de veau](fiche:jus-de-veau) : la même méthode pour un jus d'agneau.
 
-## Erreurs à éviter
+## Erreurs fréquentes {.erreurs}
 
-- Percer la peau ou la surface de la pièce (la farce sort à la cuisson).
-- Laisser beaucoup de chair sur les os.
-- Couteau mal affûté : il glisse et blesse.
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Chair laissée sur l'os | Lame qui s'écarte de l'os | Gratter l'os à petits coups de pointe | Gratter l'os ensuite (farce, jus) |
+| Surface percée | Lame trop profonde | Repérer les os au toucher, avancer doucement | Couvrir de crépine ou de barde |
+| Coupure | Lame vers soi sans protection | Gant, tablier, geste vers l'extérieur | Soigner, désinfecter |
+| Pièce qui se déroule | Ficelage lâche | Ficeler serré, régulier | Recoudre |
+
+## Niveau BP {.bp}
+
+- **Désosser une selle d'agneau** (technique citée au référentiel du CAP, non évaluée à l'épreuve) et une épaule, les farcir et les rouler.
 
 ## Vocabulaire
 
-- **Désosseur** : couteau court et rigide.
+- **Désosser** : retirer les os.
 - **Os du quasi** : os du bassin dans le gigot.
-- **Ballottine** : cuisse ou volaille désossée, farcie et roulée.
-- **Roulé** : pièce désossée, roulée et ficelée.
+- **Omoplate** : os plat de l'épaule.
+- **Ganglion** : petite boule grasse du gigot, à retirer.
+- **Flanchets** : bavettes de la selle.
+- **Gigot en papillon** : désossé et ouvert à plat.
+
+## Voir aussi {.voir}
+
+- [Désosser une volaille entière](fiche:desosser-volaille-entiere) · [Préparer un carré, une selle, une côte](fiche:preparer-carres-selles) · [Paupiettes, roulades et rôtis farcis](fiche:paupiettes-roulades) · [Ficeler, barder, larder](fiche:ficeler-barder-larder) · [L'agneau](fiche:agneau-produit)
+
+## À retenir {.retenir}
+
+| Point | Repère |
+| --- | --- |
+| Principe | La lame suit l'os |
+| Épaule | Omoplate puis humérus, rouler |
+| Gigot | Os du quasi, manche manchonné |
+| Selle | Filets attachés aux flanchets |
+| Os | Au jus |
 
 ## Sources {.sources}
 
-- Référentiel du CAP Cuisine (Éduscol) : préparations préliminaires des viandes ; désosser une selle d'agneau (technique non évaluée à l'épreuve).
-- Pratiques professionnelles de boucherie et de cuisine classique.
+- Référentiel du CAP Cuisine (Éduscol) : désosser une selle d'agneau (technique non évaluée à l'épreuve) ; désosser une cuisse de volaille ; désosser des pièces entières (agneau : carré, selle, épaule ; lapin : râble ; volailles entières).
+- H. McGee, *On Food and Cooking* (2004) : os, articulations et tissu conjonctif ; cuisson d'une pièce désossée et roulée plus régulière.

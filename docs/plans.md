@@ -233,8 +233,8 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Brider et découper une volaille | Découper une volaille crue (4, 8, suprêmes, crapaudine) ; Découper une volaille cuite | Fait (20/12/2026) |
 | Brider et découper une volaille | Préparer un canard (magrets, cuisses, aiguillettes) ; Déveiner un foie gras | Fait (20/12/2026) |
 | Brider et découper une volaille | Préparer le gibier (plumer, dépouiller) ; Découper un lapin | Fait (20/12/2026) |
-| Désosser | Désosser (épaule, gigot) | À réécrire |
-| Désosser | Désosser une volaille entière (galantine, ballottine) | À créer |
+| Désosser | Désosser (épaule, gigot) | Fait (20/12/2026) |
+| Désosser | Désosser une volaille entière (galantine, ballottine) | Fait (20/12/2026) |
 | Préparer les abats | Préparer les abats rouges (foie, rognons, cœur, langue) ; Préparer les abats blancs (ris, cervelle, tête, pieds, tripes) | À créer |
 
 ## 2. Cahier des charges — le contenu
@@ -286,6 +286,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 20/12/2026 | 4 | Viandes, lot 6 (désosser) : Désosser (épaule, gigot, selle) refaite ; créée : Désosser une volaille entière (galantine, ballottine) |
 | 20/12/2026 | 4 | Viandes, lot 5 : créées : Préparer le gibier (réception, examen initial, trichine, plumer, dépouiller), Découper un lapin à cru. Chapitre Brider et découper une volaille complet |
 | 20/12/2026 | 4 | Viandes, lot 4 : créées : Préparer un canard (magrets, aiguillettes, cuisses, graisse), Déveiner un foie gras (terrine, escalopes, dénominations) |
 | 20/12/2026 | 4 | Viandes, lot 3 (volailles) : Habiller et brider une volaille refaite ; créées : Découper une volaille crue, Découper une volaille cuite |

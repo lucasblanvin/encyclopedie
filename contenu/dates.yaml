@@ -164,7 +164,8 @@ decouper-volaille-crue: {publie: 2026-12-20}
 decouper-volaille-cuite: {publie: 2026-12-20}
 decoupes-japonaises: {publie: 2026-12-20}
 degustation-du-vin: {publie: avant-reprise}
-desosser: {publie: avant-reprise}
+desosser: {publie: avant-reprise, revu: 2026-12-20}
+desosser-volaille-entiere: {publie: 2026-12-20}
 detailler-poissons: {publie: 2026-12-20}
 deveiner-foie-gras: {publie: 2026-12-20}
 dictionnaire-a: {publie: avant-reprise}

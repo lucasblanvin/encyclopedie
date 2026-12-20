@@ -6647,15 +6647,42 @@
      "fiches": [
       {
        "id": "desosser",
-       "titre": "Désosser (épaule, gigot, cuisse de volaille)",
+       "titre": "Désosser une épaule, un gigot, une selle d'agneau",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Désosser une épaule d'agneau, raccourcir et parer un gigot, désosser une cuisse de volaille pour la farcir (ballottine) ; outils et gestes.",
+       "resume": "Le principe du désossage (la lame suit l'os) ; désosser une épaule d'agneau et la rouler ; préparer un gigot (os du quasi, manche raccourci, manchonné) ou le désosser entièrement ; désosser une selle en gardant les filets et les flanchets ; outils, sécurité, os pour le jus.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 108,
-       "difficulte": 3
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 4,
+       "marques": [
+        "classique"
+       ],
+       "revu": "2026-12-20"
+      },
+      {
+       "id": "desosser-volaille-entiere",
+       "titre": "Désosser une volaille entière : galantine, ballottine, cuisse farcie",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Désosser une volaille entière par le dos en gardant la peau intacte, désosser une cuisse de volaille ; galantine (servie froide) et ballottine (chaude ou froide) : farcir, rouler, envelopper, pocher ; cailles et pigeons désossés ; sécurité de la cuisson à cœur.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 655,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 5,
+       "marques": [
+        "classique",
+        "BP"
+       ],
+       "publie": "2026-12-20"
       }
      ]
     },
@@ -12927,7 +12954,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 185 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 186 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12938,7 +12965,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 68 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12960,7 +12987,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 155 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 159 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12993,7 +13020,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 55 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 56 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13015,7 +13042,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

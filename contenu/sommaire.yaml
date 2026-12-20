@@ -473,7 +473,7 @@ livres:
       fiches: [habiller-decouper-volaille, decouper-volaille-crue, decouper-volaille-cuite, preparer-canard, deveiner-foie-gras, preparer-gibier, decouper-lapin]
     - id: t-desosser
       titre: Désosser
-      fiches: [desosser]
+      fiches: [desosser, desosser-volaille-entiere]
     - id: preparer-abats
       titre: Préparer les abats
       fiches: []
