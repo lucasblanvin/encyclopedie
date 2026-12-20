@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 163 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 165 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -101,6 +101,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pickles** : Légumes conservés au vinaigre ou en saumure. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles)
 - **Pico de gallo** : Salsa crue mexicaine. → [La coriandre (feuilles)](fiche:coriandre)
 - **Pièce montée** : Grande construction décorative en pâtisserie et en sucre (aujourd'hui, surtout la pyramide de choux des mariages). → [Antonin Carême](fiche:antonin-careme)
+- **Pieuvre** : Autre nom du poulpe. → [Le poulpe : attendrir et cuire](fiche:le-poulpe)
 - **Pilaf** (en : *pilaf, pilau*) : Riz nacré puis cuit à couvert dans un bouillon mesuré. → [Le riz](fiche:riz-produit)
 - **Pilat** : Massif au sud de Saint-Étienne. → [La rigotte de Condrieu (AOP)](fiche:rigotte-de-condrieu)
 - **Pimento** : Piment de la Jamaïque (Jamaïque). → [Le piment de la Jamaïque (toute-épice)](fiche:piment-jamaique)
@@ -128,7 +129,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Plié** : Enveloppé dans des feuilles. → [Le banon (AOP)](fiche:banon)
 - **Plonge** : Zone de lavage de la vaisselle et des ustensiles. → [La marche en avant et l'organisation des locaux](fiche:marche-en-avant)
 - **Pluches** (en : *chervil sprigs*) : Feuilles détachées pour le décor. → [Le cerfeuil](fiche:cerfeuil), [Les herbes aromatiques](fiche:herbes-aromatiques), [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro), [Le persil](fiche:persil)
-- **Plume** : Lame transparente interne du calamar. → [Préparer les céphalopodes (seiche, calamar, poulpe)](fiche:preparer-cephalopodes)
+- **Plume** : Lame transparente interne du calamar. → [Préparer les céphalopodes : calamar, seiche, encre](fiche:preparer-cephalopodes)
 - **PNNS** : Programme national nutrition santé. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
 - **Poche à graviers** : Estomac, à retirer. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste)
 - **Pocher** (en : *to poach*) : Cuire dans un liquide frémissant. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Les familles de fruits](fiche:fruits-familles), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes), [Pocher, cuire à la vapeur, en papillote](fiche:pocher-vapeur)
@@ -175,6 +176,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pruine** (en : *bloom*) : Voile cireux blanc sur certaines prunes et le raisin. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Pseudo-céréale** (en : *pseudocereal*) : Graine utilisée comme une céréale mais d'une autre famille (quinoa, sarrasin, amarante). → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Pul biber** : Piment en flocons (turc). → [Les piments turcs et d'Alep](fiche:piments-turcs-alep)
+- **Pulpo a feira** : Poulpe « à la foire », à la galicienne. → [Le poulpe : attendrir et cuire](fiche:le-poulpe)
 - **Puncher** : Imbiber de sirop.
 - **Pyramide tronquée** : Pyramide dont on a coupé la pointe. → [Le valençay (AOP)](fiche:valencay)
 

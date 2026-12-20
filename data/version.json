@@ -1,6 +1,15 @@
 {
- "version": "619cef2f9b",
+ "version": "1c28f667b8",
  "nouveautes": [
+  {
+   "date": "2026-12-20",
+   "titre": "Les techniques (9) : les céphalopodes ; la partie Poissons et fruits de mer est terminée",
+   "details": [
+    "La fiche « Préparer les céphalopodes » refaite (calamar, seiche, encre, quadriller, cuisson courte ou longue)",
+    "Une nouvelle fiche : le poulpe (attendrir, cuire, à la galicienne, ce que dit la science)",
+    "Les 14 fiches de la partie Poissons et fruits de mer sont reprises"
+   ]
+  },
   {
    "date": "2026-12-20",
    "titre": "Les techniques (8) : les crustacés",
@@ -1506,5 +1515,5 @@
    ]
   }
  ],
- "fiches": 644
+ "fiches": 645
 }

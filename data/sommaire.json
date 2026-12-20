@@ -6335,15 +6335,35 @@
      "fiches": [
       {
        "id": "preparer-cephalopodes",
-       "titre": "Préparer les céphalopodes (seiche, calamar, poulpe)",
+       "titre": "Préparer les céphalopodes : calamar, seiche, encre",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Nettoyer seiche, calamar (encornet) et poulpe, récupérer l'encre, attendrir le poulpe ; cuissons très courtes ou très longues.",
+       "resume": "Reconnaître seiche, calamar (encornet, chipiron) et poulpe ; nettoyer un calamar et une seiche, garder la poche d'encre, retirer bec, yeux, plume ou os, peau ; anneaux, tube à farcir, quadrillage ; cuisson très courte ou très longue ; pourquoi la chair devient caoutchouteuse.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 312,
-       "difficulte": 2
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-20"
+      },
+      {
+       "id": "le-poulpe",
+       "titre": "Le poulpe : attendrir et cuire",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Choisir un poulpe (taille minimale 750 grammes), le nettoyer (bec, yeux, poche), l'attendrir (congélation, autrefois battu), le plonger trois fois dans l'eau bouillante, le cuire longuement à frémissement, le refroidir dans son eau ; poulpe à la galicienne, grillé, en salade ; ce que dit la science.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 645,
+       "difficulte": 3,
+       "publie": "2026-12-20"
       }
      ]
     }
@@ -12710,7 +12730,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 177 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 178 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12732,7 +12752,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12776,7 +12796,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 55 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 56 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12787,7 +12807,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 163 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 165 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

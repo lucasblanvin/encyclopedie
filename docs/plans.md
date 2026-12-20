@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base : complète ; en cours : Poissons et fruits de mer (inventaire du 20/12/2026) |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base et Poissons et fruits de mer : complètes ; prochain : Viandes, volailles, abats (inventaire) |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -205,7 +205,7 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Tourner | Tourner les légumes (pommes cocotte, château, anglaise, fondantes) | Fait (20/12/2026) |
 | Tourner | Tourner un artichaut (fonds et artichauts poivrade) ; Tourner et canneler un champignon | Fait (20/12/2026) |
 
-**Les techniques › 2. Poissons et fruits de mer** (inventaire du 20/12/2026)
+**Les techniques › 2. Poissons et fruits de mer** (inventaire du 20/12/2026 ; partie complète le 20/12/2026)
 
 | Chapitre | Fiches | État |
 | --- | --- | --- |
@@ -218,8 +218,8 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Coquillages | Préparer les Saint-Jacques ; Les autres coquillages (oursins, bulots, couteaux, ormeaux) | Fait (20/12/2026) |
 | Crustacés | Préparer et cuire les crustacés (choisir, court-bouillon, décortiquer) | Fait (20/12/2026) |
 | Crustacés | Le homard et la langouste (tuer, découper à cru, à l'américaine) ; Les crabes (tourteau, araignée) | Fait (20/12/2026) |
-| Céphalopodes | Préparer les céphalopodes (calamar, seiche, encre) | À réécrire |
-| Céphalopodes | Le poulpe (attendrir, cuire) | À créer |
+| Céphalopodes | Préparer les céphalopodes (calamar, seiche, encre) | Fait (20/12/2026) |
+| Céphalopodes | Le poulpe (attendrir, cuire) | Fait (20/12/2026) |
 
 ## 2. Cahier des charges — le contenu
 
@@ -270,6 +270,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 20/12/2026 | 4 | Poissons, lot 5 (céphalopodes) : Préparer les céphalopodes refaite ; créée : Le poulpe. Partie Poissons et fruits de mer complète (14 fiches) |
 | 20/12/2026 | 4 | Poissons, lot 4 (crustacés) : Préparer et cuire les crustacés refaite ; créées : Le homard et la langouste, Les crabes (tourteau, araignée, étrille) |
 | 20/12/2026 | 4 | Poissons, lot 3 (coquillages) : Préparer les coquillages refaite ; créées : Préparer les Saint-Jacques, Les autres coquillages (oursins, bulots, bigorneaux, couteaux, ormeaux) |
 | 20/12/2026 | 4 | Poissons, lot 2 : Lever les filets refaite ; créées : Les poissons particuliers (lotte, raie, anguille, saumon, saint-pierre), Le poisson cru (anisakis, tartare, sashimi) |

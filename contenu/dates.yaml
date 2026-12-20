@@ -303,6 +303,7 @@ le-chocolat: {publie: 2026-12-19, revu: 2026-12-20}
 le-gibier: {publie: avant-reprise, revu: 2026-12-17}
 le-koji: {publie: avant-reprise}
 le-miel: {publie: 2026-12-19, revu: 2026-12-20}
+le-poulpe: {publie: 2026-12-20}
 le-siphon: {publie: avant-reprise}
 le-the: {publie: avant-reprise}
 legumes-familles: {publie: 2026-12-17, revu: 2026-12-18}
@@ -471,7 +472,7 @@ pouligny-saint-pierre: {publie: 2026-12-18, revu: 2026-12-19}
 pozole-rojo: {publie: avant-reprise}
 praires-feu-cadre: {publie: avant-reprise}
 pralines-gianduja: {publie: 2026-12-19, revu: 2026-12-20}
-preparer-cephalopodes: {publie: avant-reprise}
+preparer-cephalopodes: {publie: avant-reprise, revu: 2026-12-20}
 preparer-coquillages: {publie: avant-reprise, revu: 2026-12-20}
 preparer-crustaces: {publie: avant-reprise, revu: 2026-12-20}
 preparer-epreuve-pratique: {publie: avant-reprise}

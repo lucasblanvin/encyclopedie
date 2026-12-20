@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 55 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 56 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -62,6 +62,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ordonnancement** : Organisation des tâches dans le temps. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine), [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat), [Organiser son poste de travail](fiche:organisation-poste), [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
 - **Origanum syriacum** : Herbe za'atar. → [Le za'atar](fiche:zaatar)
 - **Ortie** (en : *nettle*) : Plante piquante comestible cuite. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
+- **Os de seiche** : Coquille interne calcaire. → [Préparer les céphalopodes : calamar, seiche, encre](fiche:preparer-cephalopodes)
 - **Os du quasi** : Os du bassin dans le gigot. → [Désosser (épaule, gigot, cuisse de volaille)](fiche:desosser)
 - **Oseille** : Herbe potagère au goût acide, qui noircit à la cuisson. → [Les frères Troisgros](fiche:freres-troisgros)
 - **Osteria** : En Italie, à l'origine, auberge simple où l'on boit et mange. → [Massimo Bottura](fiche:massimo-bottura)

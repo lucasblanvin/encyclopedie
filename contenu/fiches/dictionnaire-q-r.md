@@ -15,7 +15,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## Q
 
 - **Qahwa** : Café arabe, souvent parfumé à la cardamome. → [La cardamome](fiche:cardamome)
-- **Quadriller** : Marquer de stries croisées. → [Griller](fiche:griller)
+- **Quadriller** : Marquer de stries croisées. → [Griller](fiche:griller), [Préparer les céphalopodes : calamar, seiche, encre](fiche:preparer-cephalopodes)
 - **Quasi** (en : *rump of veal*) : Morceau tendre du haut du cuisseau, à rôtir ou à poêler. → [Le veau](fiche:veau)
 - **¡Que aproveche!** : Bon appétit. → [L'Espagne](fiche:espagne)
 - **Queijo** : Fromage (portugais). → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)

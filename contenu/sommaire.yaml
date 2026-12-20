@@ -456,7 +456,7 @@ livres:
       fiches: [preparer-crustaces, homard-langouste, les-crabes]
     - id: t-cephalopodes
       titre: Céphalopodes
-      fiches: [preparer-cephalopodes]
+      fiches: [preparer-cephalopodes, le-poulpe]
   - id: gestes-viandes
     titre: Viandes, volailles et gibier
     icone: techniques

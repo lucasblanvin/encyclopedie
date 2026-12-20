@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 177 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 178 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -18,6 +18,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cabécou** : Petit fromage de chèvre (occitan). → [Le rocamadour (AOP)](fiche:rocamadour)
 - **Cabosse** : Fruit du cacaoyer. → [Le cacao : de la fève à la poudre](fiche:le-cacao)
 - **Cacao en poudre** : Cacao dégraissé et moulu, sans sucre. → [Le chocolat chaud](fiche:chocolat-chaud)
+- **Cachelos** : Pommes de terre cuites servies avec le poulpe en Galice. → [Le poulpe : attendrir et cuire](fiche:le-poulpe)
 - **Cacio e pepe** : Pâtes au pecorino et au poivre, plat romain. → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Café Touba** : Café sénégalais au poivre de Selim. → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
 - **Caïeu** ou **gousse d'ail** (en : *clove*) : Chacune des parties d'une tête d'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
@@ -51,7 +52,6 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cendrage** : Saupoudrage de charbon de bois salé. → [Le selles-sur-cher (AOP)](fiche:selles-sur-cher)
 - **Cendré** : Couvert de poudre de charbon végétal salé. → [Le valençay (AOP)](fiche:valencay)
 - **Cèpe**, **bolet** (en : *porcini, cep, bolete*) : Champignons à tubes sous le chapeau. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
-- **Céphalopode** : « tête-pied », mollusque dont les bras partent de la tête. → [Préparer les céphalopodes (seiche, calamar, poulpe)](fiche:preparer-cephalopodes)
 - **Céphalothorax** (en : *cephalothorax*) : Tête et thorax réunis. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste), [Les crustacés (le produit)](fiche:les-crustaces)
 - **Cerclage** : Pose des lanières autour du fromage. → [Le livarot (AOP)](fiche:livarot)
 - **Cerises** : Baies de poivre fraîches. → [Le poivre de Penja (IGP)](fiche:poivre-penja)
@@ -92,6 +92,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chili powder** : Mélange américain (piment, cumin, origan). → [Le piment de Cayenne](fiche:piment-cayenne)
 - **Chinois** : Passoire conique à maille fine, pour filtrer fonds et sauces. → [La verveine citronnelle et la mélisse](fiche:verveine-melisse), [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Chinoiser** : Passer au chinois.
+- **Chipiron** : Petit calamar (Pays basque). → [Préparer les céphalopodes : calamar, seiche, encre](fiche:preparer-cephalopodes)
 - **Chipiron**, **supion** (en : *baby squid, baby cuttlefish*) : Noms régionaux des petits calmars et seiches. → [Les céphalopodes : seiche, calmar, encornet, poulpe](fiche:cephalopodes-produit)
 - **Chlorure de sodium** : Le sel de cuisine. → [Les sels](fiche:les-sels)
 - **Chocolat de couverture** : Chocolat riche en beurre de cacao, pour la pâtisserie. → [Le chocolat chaud](fiche:chocolat-chaud)
