@@ -11,6 +11,35 @@ function onglet(nom) { $$(".barre-bas a").forEach((a) => a.classList.toggle("act
 $("#btn-retour").onclick = () => (history.length > 1 ? history.back() : (location.hash = "#/"));
 $("#btn-reglages").onclick = () => (location.hash = "#/reglages");
 
+// ───────────── Retour à l'endroit où l'on était (demande de Lucas, 20/12/2026) ─────────────
+// Chaque entrée de l'historique garde sa position de défilement (y) et l'état de sa page (recherche tapée,
+// filtres…) dans history.state. Une page ouverte par un lien part du haut ; une page retrouvée avec le bouton
+// retour (ou le geste retour du téléphone) revient à la même position.
+if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+function etatHisto() { return (history.state && typeof history.state === "object") ? history.state : {}; }
+function ecrireHisto(ajout) {
+  try { history.replaceState({ ...etatHisto(), ...ajout }, ""); } catch (e) { /* trop d'appels : sans gravité */ }
+}
+let attenteDefil = 0;
+function noterDefilement() { ecrireHisto({ y: Math.round(window.scrollY) }); }
+window.addEventListener("scroll", () => { clearTimeout(attenteDefil); attenteDefil = setTimeout(noterDefilement, 150); }, { passive: true });
+// Avant de quitter la page (toucher un lien, le bouton retour), la position est notée tout de suite.
+document.addEventListener("pointerdown", () => { clearTimeout(attenteDefil); noterDefilement(); }, true);
+// État propre à une page (ex. { q: "sole", type: "recette" }) : lu au retour, écrit à chaque changement.
+function memoire() { return etatHisto().page || {}; }
+function memoriser(etat) { ecrireHisto({ page: { ...memoire(), ...etat } }); }
+function revenirOuHaut() {
+  const y = etatHisto().y;
+  if (!y) { window.scrollTo(0, 0); return; }
+  // La page peut grandir un peu après l'affichage (images, polices) : quelques essais, puis on s'arrête.
+  let essais = 0;
+  const viser = () => {
+    window.scrollTo(0, y);
+    if (Math.abs(window.scrollY - y) > 2 && ++essais < 20) requestAnimationFrame(viser);
+  };
+  viser();
+}
+
 // Transitions entre pages : l'API View Transitions quand le navigateur la connaît.
 function route() {
   const anim = S.reglages.animations && document.startViewTransition && !matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -40,7 +69,7 @@ async function routeInterne() {
     (window.__erreurs || []).push("page #/" + (vue || "") + " : " + (e && e.message ? e.message : e));
     principal.innerHTML = `<div class="vide"><p>Cette page n'est pas disponible.</p><p><a href="#/">Retour à l'accueil</a></p></div>`;
   }
-  window.scrollTo(0, 0);
+  revenirOuHaut();
   principal.classList.remove("entre"); void principal.offsetWidth; principal.classList.add("entre");
 }
 window.addEventListener("hashchange", route);
@@ -91,4 +120,4 @@ function saisonActuelle() {
   return m < 2 || m === 11 ? "hiver" : m < 5 ? "printemps" : m < 8 ? "ete" : "automne";
 }
 
-export { badgesDe, badgesHTML, carteFiche, fermerCote, onglet, ouvrirCote, route, routeInterne, saisonActuelle, titre };
+export { badgesDe, badgesHTML, carteFiche, fermerCote, memoire, memoriser, onglet, ouvrirCote, route, routeInterne, saisonActuelle, titre };

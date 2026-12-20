@@ -285,6 +285,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 20/12/2026 | Appli | Demande de Lucas : le retour en arrière remet la page à la position où elle était ; la recherche et les filtres des parties sont gardés (navigation.js : memoire, memoriser) |
 | 20/12/2026 | 4 | Viandes, volailles et gibier : inventaire (16 fiches) ; lot 1 : Parer, dénerver et détailler refaite ; créées : Préparer un carré, une selle, une côte de bœuf ; La viande hachée et le tartare |
 | 20/12/2026 | 4 | Poissons, lot 5 (céphalopodes) : Préparer les céphalopodes refaite ; créée : Le poulpe. Partie Poissons et fruits de mer complète (14 fiches) |
 | 20/12/2026 | 4 | Poissons, lot 4 (crustacés) : Préparer et cuire les crustacés refaite ; créées : Le homard et la langouste, Les crabes (tourteau, araignée, étrille) |

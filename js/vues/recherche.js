@@ -2,7 +2,7 @@
 import { S, sauver } from "../noyau/etat.js";
 import { ORDRE_SAISONS, SAISONS, TYPES } from "../noyau/libelles.js";
 import { $, $$, esc, fiche, index, normaliser, principal, toast } from "../noyau/base.js";
-import { carteFiche, onglet, titre } from "../noyau/navigation.js";
+import { carteFiche, memoire, memoriser, onglet, titre } from "../noyau/navigation.js";
 import { ENC } from "../noyau/enc.js";
 
 // ───────────── Recherche ─────────────
@@ -41,7 +41,10 @@ function proches(mot, idx) {
 async function vueRecherche(q) {
   titre("Recherche"); onglet("recherche");
   const idx = await index();
-  let filtreType = "", filtreSaison = "", filtreBadge = "";
+  // Au retour sur la page, la recherche tapée et les filtres choisis sont remis (navigation.js, memoire).
+  const m = memoire();
+  if (typeof m.q === "string") q = m.q;
+  let filtreType = m.type || "", filtreSaison = m.saison || "", filtreBadge = m.badge || "";
   principal.innerHTML = `
     <form class="recherche-grande" id="form-r"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
       <input type="search" name="q" value="${esc(q)}" placeholder="Une recette, un produit, un ingrédient…" autocomplete="off"></form>
@@ -50,7 +53,10 @@ async function vueRecherche(q) {
     <div class="filtres" data-f="badge">${[["", "Tout"], ["examen", "Examen CAP"], ["chefrec", "Recette de chef"], ["classique", "Grand classique"], ["BP", "Niveau BP"], ["Chef", "Niveau chef"]].map(([v, l]) => `<button class="chip-btn ${v === "" ? "actif" : ""}" data-v="${v}">${l}</button>`).join("")}</div>
     <div id="resultats"></div>`;
   const champ = $("#form-r input");
+  const choisis = { type: filtreType, saison: filtreSaison, badge: filtreBadge };
+  $$(".filtres", principal).forEach((g) => $$("button", g).forEach((x) => x.classList.toggle("actif", x.dataset.v === choisis[g.dataset.f])));
   function chercher() {
+    memoriser({ q: champ.value, type: filtreType, saison: filtreSaison, badge: filtreBadge });
     const mots = normaliser(champ.value).split(" ").filter(Boolean);
     const notesDe = (id) => normaliser(S.notes[id] || "");
     let res = idx.filter((f) => (!filtreType || f.type === filtreType)

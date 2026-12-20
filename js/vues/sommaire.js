@@ -2,7 +2,7 @@
 import { S, sauver } from "../noyau/etat.js";
 import { ORDRE_SAISONS, SAISONS, TYPES } from "../noyau/libelles.js";
 import { $, $$, esc, fiche, index, largeEcran, principal, sommaire } from "../noyau/base.js";
-import { carteFiche, onglet, saisonActuelle, titre } from "../noyau/navigation.js";
+import { carteFiche, memoire, memoriser, onglet, saisonActuelle, titre } from "../noyau/navigation.js";
 import { ENC } from "../noyau/enc.js";
 
 // ───────────── Accueil ─────────────
@@ -150,8 +150,11 @@ function outilsPartie(p) {
       <button data-liste="cartes" class="${S.reglages.listes !== "compacte" ? "actif" : ""}">Cartes</button><button data-liste="compacte" class="${S.reglages.listes === "compacte" ? "actif" : ""}">Liste compacte</button></div>
     <p class="discret filtre-compte" hidden></p>`;
   $(".partie-tete", principal).after(barre);
-  const f = { type: "", saison: "", autre: "" };
+  // Filtres remis au retour sur la page (navigation.js, memoire).
+  const m = memoire();
+  const f = { type: m.type || "", saison: m.saison || "", autre: m.autre || "" };
   function appliquer() {
+    memoriser({ type: f.type, saison: f.saison, autre: f.autre });
     const actif = f.type || f.saison || f.autre;
     let n = 0;
     $$(".chapitres .carte-fiche", principal).forEach((c) => {
@@ -181,6 +184,10 @@ function outilsPartie(p) {
     $(".chapitres", principal).classList.toggle("compacte", b.dataset.liste === "compacte");
     $$("[data-liste]", barre).forEach((x) => x.classList.toggle("actif", x === b));
   });
+  if (f.type || f.saison || f.autre) {
+    $$(".filtres", barre).forEach((g) => $$("button", g).forEach((x) => x.classList.toggle("actif", x.dataset.v === f[g.dataset.f])));
+    appliquer();
+  }
 }
 
 // Fold déplié : une fiche touchée s'ouvre en plein écran, comme sur le téléphone plié (choix de Lucas, 20/12/2026).

@@ -1,5 +1,10 @@
 # Journal des nouveautés, le plus récent en haut. Affiché dans l'appli après chaque mise à jour.
 - date: 2026-12-20
+  titre: "Le retour en arrière remet la page où elle était"
+  details:
+    - "Avec le bouton retour ou le geste retour du téléphone, la page précédente revient à l'endroit exact où elle avait été laissée"
+    - "La recherche garde le mot tapé et les filtres ; les listes d'une partie gardent leurs filtres"
+- date: 2026-12-20
   titre: "Les techniques (10) : parer et détailler les viandes"
   details:
     - "La fiche « Parer, dénerver et détailler les viandes » refaite (filet, contre-filet, escalopes, portions, sens des fibres)"
