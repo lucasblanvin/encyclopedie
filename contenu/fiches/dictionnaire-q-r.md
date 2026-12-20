@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -44,7 +44,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ras el hanout** : « Tête de la boutique », mélange d'épices. → [Le Maroc](fiche:maroc), [Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (ras el hanout, za'atar, baharat, dukkah, berbéré…)](fiche:melanges-orient-maghreb), [Le ras el hanout](fiche:ras-el-hanout)
 - **Rayon** : Plaque d'alvéoles de cire. → [Le miel](fiche:le-miel)
 - **Re-blocher** : Traire une seconde fois (savoyard). → [Le reblochon ou reblochon de Savoie (AOP)](fiche:reblochon)
-- **Réaction de Maillard** : Réaction entre sucres et protéines, à la chaleur, qui donne aux aliments leur couleur brune et leurs arômes grillés. → [Les modes de cuisson](fiche:modes-de-cuisson), [Sciences appliquées aux aliments](fiche:sciences-aliments)
+- **Réaction de Maillard** : Réaction entre sucres et protéines, à la chaleur, qui donne aux aliments leur couleur brune et leurs arômes grillés. → [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson), [Sciences appliquées aux aliments](fiche:sciences-aliments)
+- **Réactions de Maillard** : Brunissement par réaction entre sucres et acides aminés. → [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
 - **Recado rojo** : Pâte d'achiote du Yucatán. → [Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou), [Le roucou (achiote)](fiche:roucou)
 - **Rectifier** : Corriger l'assaisonnement après avoir goûté. → [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
 - **Réduction** : Liquide évaporé pour concentrer le goût. → [L'estragon](fiche:estragon), [Les vinaigres](fiche:les-vinaigres), [Sauce espagnole et sauces brunes](fiche:sauces-brunes)
@@ -62,6 +63,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Réserver** : Mettre de côté une préparation, au chaud ou au froid selon le cas, en attendant de l'utiliser.
 - **Résidence** : Installation temporaire d'un restaurant dans un autre pays. → [René Redzepi](fiche:rene-redzepi)
 - **Résidu sec** : Minéraux restant après évaporation de l'eau, en mg/L. → [Les eaux](fiche:les-eaux)
+- **Rétrogradation** : Durcissement de l'amidon refroidi. → [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
 - **Rhizome** : Tige souterraine gonflée de réserves. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma), [Le curcuma](fiche:curcuma), [Le gingembre](fiche:gingembre)
 - **Rhodoïd** : Feuille plastique transparente pour chemiser les cercles. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses)
 - **Ricotta** : « recuite ». → [La ricotta (et la ricotta romana AOP)](fiche:ricotta)

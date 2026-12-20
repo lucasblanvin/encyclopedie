@@ -1,6 +1,14 @@
 {
- "version": "06217e3ace",
+ "version": "811ae1b695",
  "nouveautes": [
+  {
+   "date": "2026-12-20",
+   "titre": "Les techniques (17) : les principes des cuissons",
+   "details": [
+    "La fiche « Les modes de cuisson » refaite (trois familles, départ à froid ou à chaud, l'eau limite la température, repos)",
+    "Une nouvelle fiche : ce que la chaleur fait aux aliments (protéines, collagène, amidon, légumes, Maillard, caramélisation)"
+   ]
+  },
   {
    "date": "2026-12-20",
    "titre": "Les techniques (16) : les abats ; la partie Viandes, volailles et gibier est terminée",
@@ -1580,5 +1588,5 @@
    ]
   }
  ],
- "fiches": 657
+ "fiches": 658
 }

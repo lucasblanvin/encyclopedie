@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 186 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 189 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -35,6 +35,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Capsaïcine** (en : *capsaicin*) : Molécule qui donne le piquant aux piments. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Les piments](fiche:les-piments), [Le piment d'Espelette](fiche:piment-espelette), [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments)
 - **Capucine** (en : *nasturtium*) : Fleur au goût poivré. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Caquelon** : Poêlon à fondue. → [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
+- **Caramélisation** : Brunissement des sucres seuls. → [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
 - **Caraméliser** : Cuire du sucre jusqu'à la couleur caramel ; par extension, colorer en surface un aliment sucré ou glacé. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Carcasse** (en : *carcass*) : Squelette de la volaille après prélèvement des morceaux. → [Fond blanc de volaille](fiche:fond-blanc-volaille), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Carpaccio** : Tranches très fines de produit cru. → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
@@ -114,11 +115,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cloth-bound** : Bandé de toile. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Clouter** : Piquer de clous de girofle. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
 - **Coagulation** : Prise des protéines sous l'effet de la chaleur ou d'un acide (œuf qui cuit, lait qui caille). → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise), [Sciences appliquées aux aliments](fiche:sciences-aliments)
+- **Coaguler** : Passer de liquide à solide sous l'effet de la chaleur (protéines). → [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
 - **Codex Alimentarius** : Le recueil international de normes alimentaires (FAO et OMS). → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
 - **Coefficient** : Nombre par lequel on multiplie le coût matière pour obtenir le prix de vente. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
 - **Coffre** : Carapace de la tête et du thorax. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste)
 - **Colchique** (en : *autumn crocus, meadow saffron*) : Plante mortelle confondue avec l'ail des ours. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
-- **Collagène** (en : *collagen*) : Protéine du tissu qui entoure et tient les fibres de la viande ; une cuisson longue et humide la transforme en gélatine. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
+- **Collagène** (en : *collagen*) : Protéine du tissu qui entoure et tient les fibres de la viande ; une cuisson longue et humide la transforme en gélatine. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
 - **Collection** : Série de créations autour d'un thème ou d'un goût, renouvelée selon les saisons. → [Pierre Hermé](fiche:pierre-herme)
 - **Colombo** : Mélange et plat antillais. → [Le curry en poudre et le colombo](fiche:curry-colombo)
 - **Coloquinte** (en : *ornamental gourd*) : Petite courge décorative, toxique. → [Les courges](fiche:courges-produit)
@@ -192,6 +194,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cuisse** : Patte arrière, la plus charnue. → [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin)
 - **Cuisseau** (en : *leg of veal*) : Cuisse du veau, qui donne la noix, la sous-noix, la noix pâtissière et le quasi. → [Le veau](fiche:veau)
 - **Cuisson à blanc** : Cuisson qui garde la blancheur (eau, beurre, citron). → [Tourner et canneler un champignon](fiche:tourner-canneler-champignons)
+- **Cuisson combinée** : Coloration puis cuisson humide. → [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Cul-de-poule** : Bassine ronde à fond arrondi, en inox, pour mélanger et fouetter. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Cumin des prés** : Le carvi. → [Le carvi](fiche:carvi), [Le cumin](fiche:cumin)
 - **Cuminaldéhyde** : Molécule aromatique du cumin. → [Le cumin](fiche:cumin)

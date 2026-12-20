@@ -6750,17 +6750,39 @@
      "fiches": [
       {
        "id": "modes-de-cuisson",
-       "titre": "Les modes de cuisson",
+       "titre": "Les modes de cuisson : avec et sans brunissement, combinés",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Ce que la chaleur fait aux aliments, les trois familles de cuisson (avec brunissement, sans brunissement, combinées), températures à cœur, repos et appoints de cuisson.",
+       "resume": "Pourquoi cuire, les trois familles de cuisson (avec brunissement, sans brunissement, combinées), les cuissons du référentiel, départ à froid et à chaud, la fausse théorie de la concentration et de l'expansion, appoints de cuisson, repos, maintien au chaud et refroidissement.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 237,
+       "badges": [
+        "examen"
+       ],
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-20"
+      },
+      {
+       "id": "reactions-cuisson",
+       "titre": "Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "La science des cuissons expliquée simplement : coagulation des protéines (viande, poisson, œuf), contraction et fonte du collagène, gélatinisation de l'amidon, ramollissement des légumes, réactions de Maillard et caramélisation, rôle de l'eau, du sel et de l'acide ; ce que chaque cuisson en tire.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 658,
+       "badges": [
+        "examen"
+       ],
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-20"
       }
      ]
     },
@@ -12993,7 +13015,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 186 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 189 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13026,7 +13048,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 161 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 162 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13081,7 +13103,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

@@ -484,7 +484,7 @@ livres:
     chapitres:
     - id: principes-cuisson
       titre: Principes
-      fiches: [modes-de-cuisson]
+      fiches: [modes-de-cuisson, reactions-cuisson]
     - id: eau-vapeur
       titre: À l'eau et à la vapeur
       fiches: [pocher-vapeur, cuire-poissons]

@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base, Poissons et fruits de mer, Viandes, volailles et gibier : complètes ; prochain : Les cuissons (inventaire) |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base, Poissons et fruits de mer, Viandes, volailles et gibier : complètes ; en cours : Les cuissons (inventaire du 20/12/2026) |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -237,6 +237,32 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Désosser | Désosser une volaille entière (galantine, ballottine) | Fait (20/12/2026) |
 | Préparer les abats | Préparer les abats rouges (foie, rognons, cœur, langue) ; Préparer les abats blancs (ris, cervelle, tête, pieds, tripes) | Fait (20/12/2026) |
 
+**Les techniques › 4. Les cuissons** (inventaire du 20/12/2026)
+
+| Chapitre | Fiches | État |
+| --- | --- | --- |
+| Principes | Les modes de cuisson | Fait (20/12/2026) |
+| Principes | Ce que la chaleur fait aux aliments (protéines, collagène, amidon, Maillard, caramel) | Fait (20/12/2026) |
+| À l'eau et à la vapeur | Pocher ; Cuire les poissons | À réécrire |
+| À l'eau et à la vapeur | Blanchir et cuire à l'anglaise ; Papillote et étuver | À créer |
+| Sauter et poêler | Sauter ; Poêler | À réécrire |
+| Sauter et poêler | Wok et plancha | À créer |
+| Rôtir et griller | Rôtir ; Griller | À réécrire |
+| Rôtir et griller | Contrôler la cuisson d'une viande (appoints, toucher, sonde, repos) | À créer |
+| Braiser et ragoûts | Braiser ; Les ragoûts | À réécrire |
+| Braiser et ragoûts | Confire | À créer |
+| Frire | Frire | À réécrire |
+| Frire | Paner et enrober (anglaise, milanaise, pâtes à frire, tempura) | À créer |
+| Cuisine au feu | La cuisine au feu (les recettes du chapitre sont reprises avec le livre des recettes) | À réécrire |
+| Sous vide et basse température | Sous vide et basse température | À réécrire |
+| Sous vide et basse température | Pasteuriser et refroidir sous vide (sécurité, durées de vie) | À créer |
+| Cuissons des œufs | Les cuissons des œufs | À réécrire |
+| Cuissons des œufs | Omelettes et œufs brouillés | À créer |
+| Cuissons des légumes | Les cuissons des légumes | À réécrire |
+| Cuissons des légumes | Les purées de légumes | À créer |
+| Riz, pâtes, céréales et pommes de terre | La cuisson du riz ; La cuisson des pâtes ; Les cuissons des pommes de terre | À réécrire |
+| Riz, pâtes, céréales et pommes de terre | Cuire les céréales et les graines (semoule, couscous, boulgour, quinoa, polenta, sarrasin) | À créer |
+
 ## 2. Cahier des charges — le contenu
 
 | Domaine | Décision |
@@ -286,6 +312,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 20/12/2026 | 4 | Les cuissons : inventaire (28 fiches) ; lot 1 : Les modes de cuisson refaite ; créée : Ce que la chaleur fait aux aliments |
 | 20/12/2026 | 4 | Viandes, lot 7 (abats) : créées : Préparer les abats rouges, Préparer les abats blancs. Partie Viandes, volailles et gibier complète (16 fiches) |
 | 20/12/2026 | 4 | Viandes, lot 6 (désosser) : Désosser (épaule, gigot, selle) refaite ; créée : Désosser une volaille entière (galantine, ballottine) |
 | 20/12/2026 | 4 | Viandes, lot 5 : créées : Préparer le gibier (réception, examen initial, trichine, plumer, dépouiller), Découper un lapin à cru. Chapitre Brider et découper une volaille complet |
