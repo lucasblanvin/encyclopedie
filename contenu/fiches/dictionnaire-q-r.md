@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -69,6 +69,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rigani** : Origan grec séché en bouquets. → [L'origan et la marjolaine](fiche:origan-marjolaine)
 - **Rigor mortis** : Raideur du muscle après la mort. → [Habiller un poisson : ébarber, écailler, vider, laver](fiche:habiller-poissons)
 - **Rigotte** : Petit fromage rond du Lyonnais et du Pilat. → [La rigotte de Condrieu (AOP)](fiche:rigotte-de-condrieu)
+- **Ris** : Thymus du veau ou de l'agneau. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
 - **Riserva** : Réserve, affinage long. → [Le grana padano (AOP)](fiche:grana-padano)
 - **Rissoler** : Colorer dans un corps gras chaud. → [Jus de veau corsé et jus lié](fiche:jus-de-veau), [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons), [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
 - **Riz créole** (en : *boiled rice*) : Riz cuit à grande eau puis égoutté. → [Le riz](fiche:riz-produit)

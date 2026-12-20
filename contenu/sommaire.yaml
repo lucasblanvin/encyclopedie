@@ -476,7 +476,7 @@ livres:
       fiches: [desosser, desosser-volaille-entiere]
     - id: preparer-abats
       titre: Préparer les abats
-      fiches: []
+      fiches: [preparer-abats-rouges, preparer-abats-blancs]
   - id: cuissons
     titre: Les cuissons
     icone: techniques

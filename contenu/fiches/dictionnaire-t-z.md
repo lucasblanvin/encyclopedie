@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 135 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -128,6 +128,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Velho** : Vieux, affiné. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
 - **Velouté** : Sauce mère blanche à base de fond ; aussi un potage lié (velouté de légumes). → [Velouté et sauces blanches dérivées](fiche:sauce-veloutee)
 - **Venaison** : Chair du grand gibier. → [Les marinades et les saumures](fiche:marinades), [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier)
+- **Vénitienne** : Avec des oignons fondus. → [Préparer les abats rouges : foie, rognons, cœur, langue, joues](fiche:preparer-abats-rouges)
 - **Ventrêche** : Partie grasse du ventre (saumon, thon). → [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
 - **Vercors** : Massif des Préalpes entre Isère et Drôme. → [Le bleu du Vercors-Sassenage (AOP)](fiche:bleu-du-vercors-sassenage)
 - **Verjus** : Jus acide de raisin vert. → [Les moutardes : Dijon, Bourgogne, à l'ancienne, Meaux, violette](fiche:les-moutardes)

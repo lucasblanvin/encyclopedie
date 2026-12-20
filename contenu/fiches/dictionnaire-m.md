@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 112 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -105,6 +105,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Morge** : Saumure et flore frottées sur la croûte. → [L'abondance (AOP)](fiche:abondance), [Le fromage de Herve (AOP)](fiche:herve), [La raclette de Savoie (IGP)](fiche:raclette-de-savoie), [La tête de moine (AOP)](fiche:tete-de-moine)
 - **Morille** (en : *morel*) : Champignon de printemps à chapeau alvéolé. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Morue** (en : *salt cod*) : Cabillaud salé. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
+- **Mou** : Poumon. → [Préparer les abats rouges : foie, rognons, cœur, langue, joues](fiche:preparer-abats-rouges)
 - **Mouillement** : Quantité de liquide ajoutée. → [Braiser](fiche:braiser)
 - **Mouiller** (en : *to add liquid*) : Ajouter un liquide. → [Fond blanc de veau](fiche:fond-blanc-veau), [Les roux (blanc, blond, brun)](fiche:roux)
 - **Moulage à la louche** : Caillé déposé à la louche dans les moules. → [Le pouligny-saint-pierre (AOP)](fiche:pouligny-saint-pierre)

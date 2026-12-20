@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base et Poissons et fruits de mer : complètes ; en cours : Viandes, volailles et gibier (inventaire du 20/12/2026) |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base, Poissons et fruits de mer, Viandes, volailles et gibier : complètes ; prochain : Les cuissons (inventaire) |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -221,7 +221,7 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Céphalopodes | Préparer les céphalopodes (calamar, seiche, encre) | Fait (20/12/2026) |
 | Céphalopodes | Le poulpe (attendrir, cuire) | Fait (20/12/2026) |
 
-**Les techniques › 3. Viandes, volailles et gibier** (inventaire du 20/12/2026)
+**Les techniques › 3. Viandes, volailles et gibier** (inventaire du 20/12/2026 ; partie complète le 20/12/2026)
 
 | Chapitre | Fiches | État |
 | --- | --- | --- |
@@ -235,7 +235,7 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Brider et découper une volaille | Préparer le gibier (plumer, dépouiller) ; Découper un lapin | Fait (20/12/2026) |
 | Désosser | Désosser (épaule, gigot) | Fait (20/12/2026) |
 | Désosser | Désosser une volaille entière (galantine, ballottine) | Fait (20/12/2026) |
-| Préparer les abats | Préparer les abats rouges (foie, rognons, cœur, langue) ; Préparer les abats blancs (ris, cervelle, tête, pieds, tripes) | À créer |
+| Préparer les abats | Préparer les abats rouges (foie, rognons, cœur, langue) ; Préparer les abats blancs (ris, cervelle, tête, pieds, tripes) | Fait (20/12/2026) |
 
 ## 2. Cahier des charges — le contenu
 
@@ -286,6 +286,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 20/12/2026 | 4 | Viandes, lot 7 (abats) : créées : Préparer les abats rouges, Préparer les abats blancs. Partie Viandes, volailles et gibier complète (16 fiches) |
 | 20/12/2026 | 4 | Viandes, lot 6 (désosser) : Désosser (épaule, gigot, selle) refaite ; créée : Désosser une volaille entière (galantine, ballottine) |
 | 20/12/2026 | 4 | Viandes, lot 5 : créées : Préparer le gibier (réception, examen initial, trichine, plumer, dépouiller), Découper un lapin à cru. Chapitre Brider et découper une volaille complet |
 | 20/12/2026 | 4 | Viandes, lot 4 : créées : Préparer un canard (magrets, aiguillettes, cuisses, graisse), Déveiner un foie gras (terrine, escalopes, dénominations) |

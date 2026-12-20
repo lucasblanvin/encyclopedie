@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 159 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 161 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -41,7 +41,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ficeler** : Maintenir une pièce avec de la ficelle de cuisine pour qu'elle garde sa forme à la cuisson. → [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
 - **Fiche de données de sécurité (FDS)** : Document du fabricant qui décrit les dangers d'un produit et les précautions. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
 - **Fiche technique** : Document qui décrit une recette : ingrédients, quantités, étapes, coût et rendement. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
-- **Fiel** (en : *gall bladder*) : Vésicule biliaire. → [Les abats](fiche:abats), [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin), [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille)
+- **Fiel** (en : *gall bladder*) : Vésicule biliaire. → [Les abats](fiche:abats), [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin), [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Préparer les abats rouges : foie, rognons, cœur, langue, joues](fiche:preparer-abats-rouges)
 - **FIFO** : « Premier entré, premier sorti » : on utilise d'abord les produits les plus anciens. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
 - **Fil** : Le tranchant de la lame. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux), [Tenir son couteau et sa planche : la base de tous les taillages](fiche:tenue-couteau-planche)
 - **Filer** (en : *to string*) : S'étirer en fils élastiques. → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
@@ -82,6 +82,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fourchette à découper** : Grande fourchette à deux dents. → [Découper une volaille cuite : poulet rôti, canard, en cuisine ou en salle](fiche:decouper-volaille-cuite)
 - **Fourme** : Nom ancien des grands fromages d'Auvergne (du latin *forma*, moule). → [Le cantal ou fourme de Cantal (AOP)](fiche:cantal), [La fourme d'Ambert (AOP)](fiche:fourme-d-ambert)
 - **Fraise** (en : *caul, mesentery*) : Mésentère (membrane de l'intestin) du veau. → [Les abats](fiche:abats)
+- **Fraise de veau** : Mésentère du veau, interdit à la vente. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
 - **Fraiser** : Écraser une pâte avec la paume. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Frasage** : Première phase du pétrissage : mélanger farine et eau à petite vitesse jusqu'à une pâte homogène. → [Pain de seigle d'Éric Kayser](fiche:pain-de-seigle-kayser)
 - **Frémir** : Être au bord de l'ébullition.
@@ -157,6 +158,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Grana** : Fromage à pâte granuleuse. → [Le grana padano (AOP)](fiche:grana-padano), [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Grand cru** / **first flush** : Thé de la première récolte de printemps (Darjeeling). → [Le thé](fiche:le-the)
 - **Gras de couverture** (en : *fat cover*) : Gras sous la peau. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
+- **Gras-double** : Panse de bœuf blanchie. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
 - **Gratiner** : Faire dorer la surface d'un plat sous la salamandre ou au four (souvent avec fromage, chapelure ou sauce). → [Les modes de cuisson](fiche:modes-de-cuisson)
 - **Gravlax** (en : *gravlax*) : Saumon « enterré » (mariné), en suédois. → [L'aneth](fiche:aneth), [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Grelot** (en : *pearl onion, button onion*) : Petit oignon rond. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)

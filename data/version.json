@@ -1,6 +1,15 @@
 {
- "version": "18851b2357",
+ "version": "06217e3ace",
  "nouveautes": [
+  {
+   "date": "2026-12-20",
+   "titre": "Les techniques (16) : les abats ; la partie Viandes, volailles et gibier est terminée",
+   "details": [
+    "Nouvelle fiche : préparer les abats rouges (foie, rognons, cœur, langue, joues, griller des abats)",
+    "Nouvelle fiche : préparer les abats blancs (ris de veau, cervelle, tête de veau, pieds, tripes, braiser à blanc, réglementation)",
+    "Les 16 fiches de la partie Viandes, volailles et gibier sont reprises"
+   ]
+  },
   {
    "date": "2026-12-20",
    "titre": "Les techniques (15) : désosser",
@@ -1571,5 +1580,5 @@
    ]
   }
  ],
- "fiches": 655
+ "fiches": 657
 }

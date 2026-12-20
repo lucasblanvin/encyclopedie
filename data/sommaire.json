@@ -6689,7 +6689,46 @@
     {
      "id": "preparer-abats",
      "titre": "Préparer les abats",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "preparer-abats-rouges",
+       "titre": "Préparer les abats rouges : foie, rognons, cœur, langue, joues",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Parer et cuire les abats rouges : foie de veau (membrane, vaisseaux, tranches rosées), foie de volaille (fiel), rognons de veau et d'agneau (graisse, membrane, partie blanche, sautés ou rôtis), cœur, langue (dégorger, cuire, peler à chaud), joues ; griller des abats ; foie de porc et hépatite E.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 657,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-20"
+      },
+      {
+       "id": "preparer-abats-blancs",
+       "titre": "Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Dégorger, blanchir, parer et presser les ris de veau ; préparer une cervelle (dégorger, retirer la membrane, pocher) ; cuire une tête de veau dans un blanc ; pieds de veau et de porc ; tripes et gras-double ; braiser à blanc ; règles des matériels à risque spécifiés (fraise de veau interdite, cervelle des bovins de plus de 12 mois).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 656,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "classique"
+       ],
+       "publie": "2026-12-20"
+      }
+     ]
     }
    ]
   },
@@ -12932,7 +12971,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12976,7 +13015,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 80 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 81 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12987,7 +13026,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 159 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 161 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13009,7 +13048,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 112 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13042,7 +13081,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13064,7 +13103,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 135 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 94 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -29,6 +29,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **A la plancha** : Cuit sur plaque très chaude. → [L'Espagne](fiche:espagne)
 - **Abaisser** : Étaler une pâte au rouleau ([pâte brisée](fiche:pate-brisee)). → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Abats** : Parties comestibles d'un animal autres que la viande des muscles (foie, rognons, ris, langue, tripes…). → [Les abats](fiche:abats)
+- **Abats blancs** : Ris, cervelle, tête, pieds, tripes, amourettes. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
+- **Abats rouges** : Foie, rognons, cœur, langue, joues, mou. → [Préparer les abats rouges : foie, rognons, cœur, langue, joues](fiche:preparer-abats-rouges)
 - **Abattis** : Foie, cœur, gésier, cou, ailerons. → [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille)
 - **Abricoter** : Napper de nappage ou de confiture d'abricot. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes), [Crème d'amande et frangipane](fiche:creme-amande-frangipane), [Pâte à savarin et baba au rhum](fiche:savarin-baba)
 - **Achar** : Pickle (fruits ou légumes au sel, à l'huile et aux épices). → [L'Inde](fiche:inde)
@@ -70,6 +72,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Amanteigado** : Beurré, crémeux. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
 - **Amchur** : Poudre de mangue verte. → [L'amchur (poudre de mangue verte)](fiche:amchur)
 - **Amlou** : Pâte marocaine d'amandes, miel et huile d'argan. → [Les huiles de noix, de noisette et autres huiles de finition](fiche:huiles-noix-noisette)
+- **Amourettes** : Moelle épinière (de veau ou d'agneau, selon la réglementation). → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
 - **Amylose** (en : *amylose*) : Molécule d'amidon qui rend les grains fermes et séparés. → [Le riz](fiche:riz-produit)
 - **Anacardiacées** : Famille de la noix de cajou, de la pistache, de la mangue. → [Les baies roses](fiche:baies-roses)
 - **Anaphylaxie** : Réaction allergique grave. → [Les baies roses](fiche:baies-roses), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
