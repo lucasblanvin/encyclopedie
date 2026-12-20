@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 153 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 154 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -114,6 +114,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gastrique** : Caramel décuit au vinaigre. → [Les vinaigres](fiche:les-vinaigres)
 - **Gastronomie moléculaire** : Étude scientifique des transformations des aliments en cuisine (Hervé This). → [Pierre Gagnaire](fiche:pierre-gagnaire)
 - **Gaufrette** : Rondelle quadrillée à la mandoline. → [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
+- **Gavage** : Engraissement des canards et des oies pour le foie gras. → [Déveiner un foie gras et le préparer : terrine, escalopes poêlées](fiche:deveiner-foie-gras)
 - **Genévrier** : Arbuste qui donne le genièvre. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines), [Le genièvre](fiche:genievre)
 - **Génoise** : Biscuit léger d'œufs entiers et de sucre montés au bain-marie, puis de farine. → [Génoise](fiche:genoise)
 - **Geotrichum** : Levure qui forme la croûte de nombreux fromages lactiques. → [Le pérail (IGP)](fiche:perail)

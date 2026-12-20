@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 112 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -130,6 +130,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Linalol** : Molécule florale. → [Les graines de coriandre](fiche:graines-coriandre)
 - **Liqueur** : Le thé infusé (la boisson). → [Le thé](fiche:le-the)
 - **Lisette** (en : *small mackerel*) : Petit maquereau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
+- **Lobe** : Chacune des deux parties du foie. → [Déveiner un foie gras et le préparer : terrine, escalopes poêlées](fiche:deveiner-foie-gras)
 - **Loomi** : Citron noir (Oman). → [Le citron noir](fiche:citron-noir), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Lot** : Numéro qui identifie une série de fabrication. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage), [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Lousse** : Outil pour cueillir la fleur de sel. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)

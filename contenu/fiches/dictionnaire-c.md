@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 183 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 184 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -132,6 +132,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Condiment** : Préparation qui relève un plat. → [Les condiments du monde : ketchup, Worcestershire, sauces piquantes, harissa, chutneys](fiche:condiments-du-monde), [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
 - **Cône** : « fruit » des conifères. → [Le genièvre](fiche:genievre)
 - **Confire** : Cuire lentement et conserver un aliment dans une matière grasse (confit de canard), du sucre (fruits confits) ou du sel (citrons confits). → [Cuisses de canard confites de Magali Martini](fiche:confit-canard-martini), [Citrons confits au sel](fiche:citrons-confits)
+- **Confit** : Viande cuite et conservée dans sa graisse. → [Préparer un canard : magrets, cuisses, aiguillettes, carcasse](fiche:preparer-canard)
 - **Conformation** (en : *conformation*) : Développement musculaire de la carcasse. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Congélation assainissante** : Congélation qui tue les parasites. → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
 - **Contamination croisée** : Passage de microbes d'un aliment (souvent cru) à un autre (souvent cuit), par les mains, le matériel ou le contact. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)

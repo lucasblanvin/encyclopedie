@@ -231,7 +231,8 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Ficeler, barder, larder | Paupiettes, roulades et rôtis farcis (crépine) | Fait (20/12/2026) |
 | Brider et découper une volaille | Habiller et brider une volaille (flamber, vider, brider) | Fait (20/12/2026) |
 | Brider et découper une volaille | Découper une volaille crue (4, 8, suprêmes, crapaudine) ; Découper une volaille cuite | Fait (20/12/2026) |
-| Brider et découper une volaille | Préparer un canard (magrets, cuisses, aiguillettes) ; Déveiner un foie gras ; Préparer le gibier (plumer, dépouiller) ; Découper un lapin | À créer |
+| Brider et découper une volaille | Préparer un canard (magrets, cuisses, aiguillettes) ; Déveiner un foie gras | Fait (20/12/2026) |
+| Brider et découper une volaille | Préparer le gibier (plumer, dépouiller) ; Découper un lapin | À créer |
 | Désosser | Désosser (épaule, gigot) | À réécrire |
 | Désosser | Désosser une volaille entière (galantine, ballottine) | À créer |
 | Préparer les abats | Préparer les abats rouges (foie, rognons, cœur, langue) ; Préparer les abats blancs (ris, cervelle, tête, pieds, tripes) | À créer |
@@ -285,6 +286,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 20/12/2026 | 4 | Viandes, lot 4 : créées : Préparer un canard (magrets, aiguillettes, cuisses, graisse), Déveiner un foie gras (terrine, escalopes, dénominations) |
 | 20/12/2026 | 4 | Viandes, lot 3 (volailles) : Habiller et brider une volaille refaite ; créées : Découper une volaille crue, Découper une volaille cuite |
 | 20/12/2026 | 4 | Viandes, lot 2 : Ficeler, barder, larder refaite ; créée : Paupiettes, roulades et rôtis farcis |
 | 20/12/2026 | Appli | Demande de Lucas : le retour en arrière remet la page à la position où elle était ; la recherche et les filtres des parties sont gardés (navigation.js : memoire, memoriser) |

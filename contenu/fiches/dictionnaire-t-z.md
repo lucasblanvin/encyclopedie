@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 134 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 135 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -71,6 +71,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tomme noire** : Tomme des Pyrénées enrobée de noir, au lait pasteurisé. → [La tomme des Pyrénées (IGP)](fiche:tomme-des-pyrenees)
 - **Tonnelet** : Petit tonneau ; forme du charolais. → [Le charolais (AOP)](fiche:charolais-fromage)
 - **Toque** : Coiffe du cuisinier, qui fait partie de la tenue et retient les cheveux. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
+- **Torchon** : Foie gras roulé dans un linge et poché. → [Déveiner un foie gras et le préparer : terrine, escalopes poêlées](fiche:deveiner-foie-gras)
 - **Torréfaction** : Cuisson des grains verts. → [Le café](fiche:le-cafe)
 - **Torréfier** (en : *to toast*) : Chauffer à sec pour développer les arômes. → [Les épices de base du cuisinier](fiche:epices-bases), [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Les huiles de noix, de noisette et autres huiles de finition](fiche:huiles-noix-noisette), [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)
 - **Torta** : Galette ; fromage de brebis crémeux. → [La torta del Casar (AOP)](fiche:torta-del-casar)

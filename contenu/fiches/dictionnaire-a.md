@@ -45,7 +45,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Agrément sanitaire** : Autorisation spéciale pour certaines activités (cuisines centrales, ateliers de transformation). → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Ahumado** : Fumé. → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Aide culinaire** : Produit qui facilite une préparation (fond, roux). → [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
-- **Aiguillette** : Petit filet sous le blanc. → [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue)
+- **Aiguillette** : Petit filet sous le blanc. → [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue), [Préparer un canard : magrets, cuisses, aiguillettes, carcasse](fiche:preparer-canard)
 - **Aiguillettes** : Tranches fines de magret. → [Découper une volaille cuite : poulet rôti, canard, en cuisine ou en salle](fiche:decouper-volaille-cuite)
 - **Ail des ours** (en : *wild garlic, ramsons*) : *Allium ursinum*, ail sauvage des sous-bois. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Aile de raie** : Nageoire pectorale de la raie. → [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)

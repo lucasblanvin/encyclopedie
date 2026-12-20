@@ -6558,6 +6558,45 @@
         "classique"
        ],
        "publie": "2026-12-20"
+      },
+      {
+       "id": "preparer-canard",
+       "titre": "Préparer un canard : magrets, cuisses, aiguillettes, carcasse",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Canards de Barbarie, mulard et Pékin ; magret (filet de canard gavé) ; découper un canard cru : lever les magrets et les aiguillettes, détacher les cuisses, parer et quadriller la peau ; cuire un magret côté peau, confire les cuisses, utiliser la graisse et la carcasse.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 652,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "classique"
+       ],
+       "publie": "2026-12-20"
+      },
+      {
+       "id": "deveiner-foie-gras",
+       "titre": "Déveiner un foie gras et le préparer : terrine, escalopes poêlées",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Choisir un foie gras cru (canard au moins 300 g, oie au moins 400 g, qualités extra et premier choix), le tempérer, séparer les lobes, retirer les veines sans le briser, assaisonner au poids ; mouler une terrine, cuire au bain-marie à la sonde, presser, conserver ; escalopes poêlées ; dénominations du commerce.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 651,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 4,
+       "marques": [
+        "classique",
+        "BP"
+       ],
+       "publie": "2026-12-20"
       }
      ]
     },
@@ -12847,7 +12886,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 183 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 184 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12858,7 +12897,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 68 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12880,7 +12919,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 153 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 154 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12891,7 +12930,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 112 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12957,7 +12996,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 134 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 135 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

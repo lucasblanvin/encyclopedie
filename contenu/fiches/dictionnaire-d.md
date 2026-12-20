@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 68 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -59,6 +59,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Détendre** : Rendre une préparation plus souple ou plus fluide en ajoutant un liquide (lait, fond, crème). → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Détergent** : Produit qui nettoie. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
 - **Détrempe** : Pâte de farine, eau et sel, sans beurre. → [Pâte feuilletée](fiche:pate-feuilletee)
+- **Déveiner** : Retirer les veines du foie gras. → [Déveiner un foie gras et le préparer : terrine, escalopes poêlées](fiche:deveiner-foie-gras)
 - **DGCCRF** : Direction générale de la concurrence, de la consommation et de la répression des fraudes. → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Dhania** : Coriandre (hindi). → [Les graines de coriandre](fiche:graines-coriandre)
 - **Dibs rumman** : Nom arabe de la mélasse de grenade. → [La mélasse de grenade](fiche:melasse-grenade)

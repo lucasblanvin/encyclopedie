@@ -1,6 +1,14 @@
 {
- "version": "cf23077de9",
+ "version": "0745d6abe0",
  "nouveautes": [
+  {
+   "date": "2026-12-20",
+   "titre": "Les techniques (13) : le canard et le foie gras",
+   "details": [
+    "Nouvelle fiche : préparer un canard (magrets, aiguillettes, cuisses, cuire un magret côté peau, graisse et carcasse)",
+    "Nouvelle fiche : déveiner un foie gras (tempérer, déveiner, assaisonner au poids, terrine, escalopes poêlées, dénominations)"
+   ]
+  },
   {
    "date": "2026-12-20",
    "titre": "Les techniques (12) : habiller, brider et découper une volaille",
@@ -1547,5 +1555,5 @@
    ]
   }
  ],
- "fiches": 650
+ "fiches": 652
 }

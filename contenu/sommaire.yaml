@@ -470,7 +470,7 @@ livres:
       fiches: [ficeler-barder-larder, paupiettes-roulades]
     - id: brider-decouper
       titre: Brider et découper une volaille
-      fiches: [habiller-decouper-volaille, decouper-volaille-crue, decouper-volaille-cuite]
+      fiches: [habiller-decouper-volaille, decouper-volaille-crue, decouper-volaille-cuite, preparer-canard, deveiner-foie-gras]
     - id: t-desosser
       titre: Désosser
       fiches: [desosser]
