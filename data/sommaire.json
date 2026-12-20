@@ -6016,18 +6016,59 @@
      "fiches": [
       {
        "id": "tourner-legumes",
-       "titre": "Tourner les légumes",
+       "titre": "Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Donner aux légumes une forme régulière à facettes ; pommes cocotte, château, anglaise, fondantes, légumes glacés.",
+       "resume": "Donner aux légumes une forme régulière en tonnelet à facettes (souvent 7), renflé au centre : pommes cocotte, château, anglaise, fondantes, savonnettes ; carottes, navets, courgettes tournés et glacés. Couteau à tourner, geste courbe continu, calibrage, parures, cuissons associées.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 403,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-20"
+      },
+      {
+       "id": "tourner-artichauts",
+       "titre": "Tourner un artichaut : fonds d'artichaut et artichauts poivrade",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Tourner un artichaut, c'est retirer les feuilles et le vert dur pour ne garder que le fond (gros artichaut) ou le cœur et quelques feuilles tendres (poivrade). Casser la queue, effeuiller, parer le fond en tournant contre la lame, citronner sans attendre, retirer le foin, cuire dans un blanc ou à la barigoule. Pourquoi il noircit.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 635,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 3,
        "marques": [
         "examen"
-       ]
+       ],
+       "publie": "2026-12-20"
+      },
+      {
+       "id": "tourner-canneler-champignons",
+       "titre": "Tourner et canneler un champignon",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Le champignon tourné : technique de garniture classique et de concours qui grave sur le chapeau d'un gros champignon blanc des cannelures en spirale avec la pointe d'un couteau d'office. Choisir les champignons, citronner, geste rotatif, étoile au centre ; champignons cannelés au canneleur ; cuisson à blanc ; usages en garniture.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 636,
+       "difficulte": 4,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-20"
       }
      ]
     }
@@ -12499,7 +12540,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12510,7 +12551,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 171 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 173 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12543,7 +12584,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 151 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

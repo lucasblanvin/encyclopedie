@@ -436,7 +436,7 @@ livres:
       fiches: [preparer-legumes-fruits, preparer-fruits, preparer-poivrons-piments]
     - id: tourner
       titre: Tourner
-      fiches: [tourner-legumes]
+      fiches: [tourner-legumes, tourner-artichauts, tourner-canneler-champignons]
   - id: gestes-poissons
     titre: Poissons et fruits de mer
     icone: techniques

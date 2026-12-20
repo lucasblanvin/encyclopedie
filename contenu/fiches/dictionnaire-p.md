@@ -136,7 +136,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Poisson bleu** (en : *oily fish*) : Poisson gras de pleine eau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Poisson plat** (en : *flatfish*) : Poisson à quatre filets. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Poisson rond** (en : *roundfish*) : Poisson à deux filets. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
-- **Poivrade** : Sauce brune au poivre pour le gibier. → [Les poivres](fiche:poivres)
+- **Poivrade** : Sauce brune au poivre pour le gibier. → [Les poivres](fiche:poivres), [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Poivre d'âne** : Sarriette (Provence) ; aussi un fromage de chèvre qui en est couvert. → [La sarriette](fiche:sarriette)
 - **Polenta** (en : *polenta*) : Semoule de maïs cuite. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Pollen de fenouil** : Fleurs séchées du fenouil. → [Les graines de fenouil](fiche:graines-fenouil)

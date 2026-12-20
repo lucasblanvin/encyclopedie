@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 151 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -62,12 +62,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Floculation** : Formation de flocons de protéines par la chaleur et l'acide. → [La brousse du Rove (AOP)](fiche:brousse-du-rove)
 - **Flor de cardo** : Fleur de chardon. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
 - **Focaccia** : Pain plat italien à l'huile d'olive. → [Le romarin](fiche:romarin)
-- **Foin** (en : *choke*) : Partie poilue au centre de l'artichaut. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
+- **Foin** (en : *choke*) : Partie poilue au centre de l'artichaut. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Foisonner** (en : *to aerate, to whip*) : Incorporer de l'air pour augmenter le volume. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly), [Le lait et les crèmes](fiche:lait-creme)
 - **Foncer** : Garnir un moule de pâte. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Fond** : Bouillon de base, blanc ou brun, obtenu en cuisant os, parures et garniture aromatique ; il sert à mouiller et à faire les sauces. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond brun de veau](fiche:fond-brun-veau)
 - **Fond blanc** : Fond cuit sans coloration préalable des os et de la garniture. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond blanc de volaille](fiche:fond-blanc-volaille)
 - **Fond brun** : Fond dont les os et la garniture sont d'abord colorés au four ou au sautoir. → [Fond brun de veau](fiche:fond-brun-veau)
+- **Fond d'artichaut** : Base charnue, sans feuilles ni foin. → [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Fond de poêlage** : Sauce faite avec les sucs et la matignon. → [Poêler (cuisson en cocotte)](fiche:poeler)
 - **Fonduta** : Fondue valdôtaine liée aux jaunes d'œufs. → [La fontina (AOP)](fiche:fontina)
 - **Fontaine** : Farine disposée en cercle, avec un creux au centre où l'on verse les liquides avant de mélanger. → [Le langres (AOP)](fiche:langres), [Pâte brisée et pâte à foncer](fiche:pate-brisee)
@@ -102,7 +103,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gamme** (en : *product range by processing level*) : Degré de préparation d'un produit vendu (frais, conserve, surgelé, prêt à l'emploi, cuit). → [Les familles de légumes](fiche:legumes-familles)
 - **Ganache** : Émulsion de chocolat et de crème (parfois de beurre). → [Chocolat, ganache et tempérage](fiche:ganache-chocolat)
 - **Garam masala** : Mélange d'épices « chaudes », sans piment. → [Garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey), [L'Inde](fiche:inde), [Madhur Jaffrey](fiche:madhur-jaffrey)
-- **Garde-manger** : Poste de la brigade chargé des préparations froides ; aussi : le local froid où l'on stocke. → [La brigade de cuisine](fiche:brigade)
+- **Garde-manger** : Poste de la brigade chargé des préparations froides ; aussi : le local froid où l'on stocke. → [Tourner et canneler un champignon](fiche:tourner-canneler-champignons), [La brigade de cuisine](fiche:brigade)
 - **Gari** : Gingembre mariné au vinaigre de riz. → [Le gingembre](fiche:gingembre)
 - **Garniture aromatique** (en : *aromatic garnish, mirepoix*) : Légumes (oignon, carotte, céleri, poireau) qui parfument un fond ou une cuisson. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Garrigue** : Végétation basse et odorante du Midi. → [Les herbes de Provence](fiche:herbes-de-provence), [Le pélardon (AOP)](fiche:pelardon)
@@ -129,7 +130,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Girolle** (en : *chanterelle, girolle*) : Champignon jaune à plis. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit), [La tête de moine (AOP)](fiche:tete-de-moine)
 - **Givre** : Cristaux de vanilline sur la gousse. → [La vanille](fiche:vanille)
 - **Glace de viande** : Fond brun réduit jusqu'à une consistance sirupeuse, qui se fige en refroidissant. → [Glaces et demi-glace](fiche:glace-demi-glace)
-- **Glacer** : Rendre brillant (légumes, viande, sauce dorée à la salamandre, glaçage). → [Les sauces de poisson](fiche:sauces-poisson), [Tourner les légumes](fiche:tourner-legumes)
+- **Glacer** : Rendre brillant (légumes, viande, sauce dorée à la salamandre, glaçage). → [Les sauces de poisson](fiche:sauces-poisson), [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
 - **Glacer à blanc** (en : *to glaze without colouring*) : Cuire des légumes avec un peu d'eau, de beurre et de sucre jusqu'à évaporation, pour les enrober d'une pellicule brillante sans coloration. → [Les légumes racines et tubercules](fiche:legumes-racines), [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
 - **Glacer à brun** : Comme glacer à blanc, mais en poursuivant jusqu'à une légère coloration caramélisée. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
 - **Glucides complexes** : Amidon (féculents) ; **glucides simples** : sucres. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)

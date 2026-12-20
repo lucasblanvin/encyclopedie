@@ -67,7 +67,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rigani** : Origan grec séché en bouquets. → [L'origan et la marjolaine](fiche:origan-marjolaine)
 - **Rigotte** : Petit fromage rond du Lyonnais et du Pilat. → [La rigotte de Condrieu (AOP)](fiche:rigotte-de-condrieu)
 - **Riserva** : Réserve, affinage long. → [Le grana padano (AOP)](fiche:grana-padano)
-- **Rissoler** : Colorer dans un corps gras chaud. → [Jus de veau corsé et jus lié](fiche:jus-de-veau), [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons)
+- **Rissoler** : Colorer dans un corps gras chaud. → [Jus de veau corsé et jus lié](fiche:jus-de-veau), [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons), [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
 - **Riz créole** (en : *boiled rice*) : Riz cuit à grande eau puis égoutté. → [Le riz](fiche:riz-produit)
 - **Riz étuvé** (en : *parboiled rice*) : Riz précuit à la vapeur avant décorticage. → [Le riz](fiche:riz-produit)
 - **Riz gluant** (en : *glutinous rice, sticky rice*) : Riz très collant, sans gluten malgré son nom. → [Le riz](fiche:riz-produit)

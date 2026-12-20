@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -27,6 +27,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Barde** : Fine tranche de lard gras. → [Ficeler, barder, larder, piquer](fiche:ficeler-barder-larder)
 - **Barder** (en : *to bard*) : Envelopper d'une barde de lard ([ficeler, barder](fiche:ficeler-barder-larder)). → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
 - **Barème** : Couple temps-température d'un traitement. → [Les conserves et l'appertisation](fiche:conserves-appertisation), [Les procédés de conservation](fiche:procedes-conservation)
+- **Barigoule** : Préparation provençale d'artichauts braisés. → [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Barista** : Spécialiste de la préparation du café. → [Le café](fiche:le-cafe)
 - **Baserrikoa** : De ferme (basque). → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Bâtonnets** : Taillage en petites baguettes ; la jardinière mesure 4 à 5 mm d'épaisseur et 3,5 à 5 cm de long. → [Les taillages des légumes](fiche:taillages-legumes)
@@ -62,7 +63,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bivalve** : Mollusque à deux coquilles. → [Préparer les coquillages (huîtres, moules, Saint-Jacques, palourdes)](fiche:preparer-coquillages)
 - **Bixine** : Pigment orange du roucou. → [Le roucou (achiote)](fiche:roucou)
 - **Blaff** : Poisson poché dans un bouillon citronné et pimenté (Antilles). → [La coriandre longue](fiche:coriandre-longue)
-- **Blanc** (en : *blanc, flour and lemon cooking liquid*) : Eau, farine et citron pour cuire sans noircir. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Les légumes racines et tubercules](fiche:legumes-racines), [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
+- **Blanc** (en : *blanc, flour and lemon cooking liquid*) : Eau, farine et citron pour cuire sans noircir. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Les légumes racines et tubercules](fiche:legumes-racines), [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits), [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Blanchiment** : Voile blanc gras ou sucré. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
 - **Blanchir** (en : *to whisk until pale*) : Plonger dans l'eau bouillante (ou départ à froid) puis rafraîchir ; ou fouetter jaunes et sucre. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits), [Crème pâtissière et ses dérivées](fiche:creme-patissiere), [Fond blanc de volaille](fiche:fond-blanc-volaille), [L'œuf de poule](fiche:oeuf)
 - **Blanquette** : Ragoût blanc : viande cuite dans un fond blanc, sans coloration, liée à la crème et aux jaunes. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Les ragoûts (bruns et blancs)](fiche:ragouts)

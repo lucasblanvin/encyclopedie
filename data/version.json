@@ -1,6 +1,15 @@
 {
- "version": "0aae6e12e0",
+ "version": "4e2356d0bd",
  "nouveautes": [
+  {
+   "date": "2026-12-20",
+   "titre": "Les techniques (4) : tourner ; la partie Les gestes de base est terminée",
+   "details": [
+    "La fiche « Tourner les légumes » refaite (pommes cocotte, château, anglaise ; glacer)",
+    "Deux nouvelles fiches : tourner un artichaut (fonds et poivrades, cuisson dans un blanc), tourner et canneler un champignon",
+    "Les 13 fiches des gestes de base sont reprises"
+   ]
+  },
   {
    "date": "2026-12-20",
    "titre": "Les techniques (3) : préparer les légumes et les fruits",
@@ -1465,5 +1474,5 @@
    ]
   }
  ],
- "fiches": 634
+ "fiches": 636
 }

@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; en cours : Les techniques › Les gestes de base (inventaire du 20/12/2026) |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base : complète ; prochain : Poissons et fruits de mer (inventaire) |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -192,7 +192,7 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Conserves et produits d'épicerie | Les gammes de produits et les produits semi-élaborés | Fait (20/12/2026) |
 | Conserves et produits d'épicerie | Conserves et appertisation ; Gélifiants et épaississants (gélatine, agar-agar, pectine, amidons) ; Levures et poudres levantes | Fait (20/12/2026) |
 
-**Les techniques › 1. Les gestes de base** (inventaire du 20/12/2026)
+**Les techniques › 1. Les gestes de base** (inventaire du 20/12/2026 ; partie complète le 20/12/2026)
 
 | Chapitre | Fiches | État |
 | --- | --- | --- |
@@ -202,8 +202,8 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Ciseler, hacher, émincer | Les herbes en cuisine pro (pluches, persillade, herbes frites) ; Escaloper et émincer les champignons | Fait (20/12/2026) |
 | Préparer les légumes et les fruits | Préparer les légumes et les fruits (laver, éplucher, monder, peler à vif, canneler, historier) | Fait (20/12/2026) |
 | Préparer les légumes et les fruits | Préparer les fruits (ananas, mangue, grenade, fruits de la passion, agrumes) ; Préparer les poivrons et les piments (peler, épépiner) | Fait (20/12/2026) |
-| Tourner | Tourner les légumes (pommes cocotte, château, anglaise, fondantes) | À réécrire |
-| Tourner | Tourner un artichaut (fonds et artichauts poivrade) ; Tourner et canneler un champignon | À créer |
+| Tourner | Tourner les légumes (pommes cocotte, château, anglaise, fondantes) | Fait (20/12/2026) |
+| Tourner | Tourner un artichaut (fonds et artichauts poivrade) ; Tourner et canneler un champignon | Fait (20/12/2026) |
 
 ## 2. Cahier des charges — le contenu
 
@@ -254,6 +254,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 20/12/2026 | 4 | Gestes de base, lot 4 (tourner) : Tourner les légumes refaite ; créées : Tourner un artichaut, Tourner et canneler un champignon. Partie Les gestes de base complète (13 fiches) |
 | 20/12/2026 | 4 | Gestes de base, lot 3 (préparer les légumes et les fruits) : fiche refaite ; créées : Préparer les fruits, Préparer les poivrons et les piments |
 | 20/12/2026 | 4 | Gestes de base, lot 2 (ciseler, hacher, émincer) : fiche refaite ; créées : Les herbes en cuisine pro, Escaloper et émincer les champignons |
 | 20/12/2026 | 4 | Les techniques commencent : inventaire des gestes de base ; lot 1 (taillages) : Les taillages des légumes refaite ; créées : Tenir son couteau et sa planche, Les taillages des pommes de terre, Les découpes japonaises |
