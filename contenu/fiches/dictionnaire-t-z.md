@@ -148,10 +148,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Za'atar** : Plante sauvage et mélange (za'atar, sumac, sésame). → [Le Liban](fiche:liban), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Zeste** (en : *zest*) : Partie colorée de l'écorce, parfumée. → [Les agrumes](fiche:agrumes-produit)
-- **Zester** : Prélever le zeste d'un agrume.
+- **Zester** : Prélever le zeste d'un agrume. → [Préparer les fruits : ananas, mangue, grenade, passion, kiwi, agrumes, fruits à noyau](fiche:preparer-fruits)
 - **Zesteur** (en : *zester*) : Ustensile qui prélève le zeste en filaments. → [Les agrumes](fiche:agrumes-produit)
 - **Zingibéracées** : La famille du gingembre. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma)
-- **Ziste** : La peau blanche sous le zeste des agrumes. → [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
+- **Ziste** : Peau blanche sous le zeste des agrumes. → [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
 
 ## Sources {.sources}
 

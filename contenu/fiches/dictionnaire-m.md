@@ -94,7 +94,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mole** : Sauce complexe aux piments (du nahuatl *mulli*, sauce). → [Le Mexique](fiche:mexique), [Les piments mexicains (ancho, chipotle, guajillo…)](fiche:piments-mexicains)
 - **Molinillo** : Moussoir mexicain en bois. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Monascus** : Moisissure qui colore le riz en rouge. → [Les vinaigres d'Asie : riz, Zhenjiang, Shanxi, Sichuan](fiche:vinaigres-asie)
-- **Monder** (en : *to peel, to skin*) : Retirer la peau après un passage dans l'eau bouillante. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit), [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
+- **Monder** (en : *to peel, to skin*) : Retirer la peau après un passage dans l'eau bouillante. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit), [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
 - **Monofloral** : Issu surtout d'une plante. → [Le miel](fiche:le-miel)
 - **Montbéliarde** : Race laitière de l'Est de la France. → [Le morbier (AOP)](fiche:morbier)
 - **Monter** : Fouetter pour incorporer de l'air ; ou incorporer du beurre. → [La sauce hollandaise](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)

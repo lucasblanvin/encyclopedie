@@ -1,6 +1,14 @@
 {
- "version": "cc6d01374e",
+ "version": "0aae6e12e0",
  "nouveautes": [
+  {
+   "date": "2026-12-20",
+   "titre": "Les techniques (3) : préparer les légumes et les fruits",
+   "details": [
+    "La fiche « Préparer les légumes et les fruits » refaite (monder, peler à vif, suprêmes, canneler, historier, vidéo)",
+    "Deux nouvelles fiches : préparer les fruits (ananas, mangue, grenade…, et les enzymes qui gênent la gélatine), préparer les poivrons et les piments"
+   ]
+  },
   {
    "date": "2026-12-20",
    "titre": "Les techniques (2) : ciseler, hacher, émincer",
@@ -1457,5 +1465,5 @@
    ]
   }
  ],
- "fiches": 632
+ "fiches": 634
 }

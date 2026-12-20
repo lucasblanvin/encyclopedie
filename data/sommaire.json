@@ -5957,18 +5957,56 @@
      "fiches": [
       {
        "id": "preparer-legumes-fruits",
-       "titre": "Préparer les légumes et les fruits",
+       "titre": "Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Laver, éplucher, monder et concasser une tomate, peler à vif et lever les suprêmes, canneler, historier, lever à la cuillère, citronner.",
+       "resume": "Les préparations préliminaires du CAP : éplucher puis laver (ordre d'hygiène, légumerie), décontaminer, monder et concasser une tomate, peler à vif et lever les suprêmes d'un agrume, canneler et historier, lever à la cuillère à racine, empêcher le noircissement (citron, eau, blanc), brûler des demi-oignons.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 316,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-20"
+      },
+      {
+       "id": "preparer-fruits",
+       "titre": "Préparer les fruits : ananas, mangue, grenade, passion, kiwi, agrumes, fruits à noyau",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les gestes pour les fruits frais en cuisine et en pâtisserie : éplucher et détailler un ananas (yeux, cœur), lever et quadriller une mangue (hérisson), égrener une grenade, vider un fruit de la passion, peler un kiwi, zester et presser les agrumes, dénoyauter, équeuter les fraises, épépiner les raisins. Enzymes qui gênent la gélatine et les produits laitiers, noircissement, conservation.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 633,
+       "difficulte": 2,
+       "publie": "2026-12-20"
+      },
+      {
+       "id": "preparer-poivrons-piments",
+       "titre": "Préparer les poivrons et les piments : peler, épépiner, tailler",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Peler un poivron (technique du CAP) : au four, au gril, à la flamme ou à l'économe ; épépiner et tailler en lanières, en brunoise ; préparer les piments frais sans se brûler (capsaïcine dans le placenta et les membranes, gants, yeux) ; réhydrater les piments secs. Pourquoi la peau se décolle, comment doser le piquant.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 634,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 2,
        "marques": [
         "examen"
-       ]
+       ],
+       "publie": "2026-12-20"
       }
      ]
     },
@@ -12516,7 +12554,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 112 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

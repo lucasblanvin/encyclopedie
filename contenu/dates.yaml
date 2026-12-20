@@ -469,7 +469,9 @@ preparer-cephalopodes: {publie: avant-reprise}
 preparer-coquillages: {publie: avant-reprise}
 preparer-crustaces: {publie: avant-reprise}
 preparer-epreuve-pratique: {publie: avant-reprise}
-preparer-legumes-fruits: {publie: avant-reprise}
+preparer-fruits: {publie: 2026-12-20}
+preparer-legumes-fruits: {publie: avant-reprise, revu: 2026-12-20}
+preparer-poivrons-piments: {publie: 2026-12-20}
 procedes-conservation: {publie: avant-reprise}
 produits-semi-elabores: {publie: avant-reprise, revu: 2026-12-19}
 pulpo-a-feira: {publie: avant-reprise}

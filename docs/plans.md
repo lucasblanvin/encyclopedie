@@ -200,8 +200,8 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Taillages et découpes | Tenir son couteau et sa planche ; Les taillages des pommes de terre ; Les découpes japonaises | Fait (20/12/2026) |
 | Ciseler, hacher, émincer | Ciseler, hacher, émincer (oignon, échalote, herbes, ail, chiffonnade, clouter) | Fait (20/12/2026) |
 | Ciseler, hacher, émincer | Les herbes en cuisine pro (pluches, persillade, herbes frites) ; Escaloper et émincer les champignons | Fait (20/12/2026) |
-| Préparer les légumes et les fruits | Préparer les légumes et les fruits (laver, éplucher, monder, peler à vif, canneler, historier) | À réécrire |
-| Préparer les légumes et les fruits | Préparer les fruits (ananas, mangue, grenade, fruits de la passion, agrumes) ; Préparer les poivrons et les piments (peler, épépiner) | À créer |
+| Préparer les légumes et les fruits | Préparer les légumes et les fruits (laver, éplucher, monder, peler à vif, canneler, historier) | Fait (20/12/2026) |
+| Préparer les légumes et les fruits | Préparer les fruits (ananas, mangue, grenade, fruits de la passion, agrumes) ; Préparer les poivrons et les piments (peler, épépiner) | Fait (20/12/2026) |
 | Tourner | Tourner les légumes (pommes cocotte, château, anglaise, fondantes) | À réécrire |
 | Tourner | Tourner un artichaut (fonds et artichauts poivrade) ; Tourner et canneler un champignon | À créer |
 
@@ -254,6 +254,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 20/12/2026 | 4 | Gestes de base, lot 3 (préparer les légumes et les fruits) : fiche refaite ; créées : Préparer les fruits, Préparer les poivrons et les piments |
 | 20/12/2026 | 4 | Gestes de base, lot 2 (ciseler, hacher, émincer) : fiche refaite ; créées : Les herbes en cuisine pro, Escaloper et émincer les champignons |
 | 20/12/2026 | 4 | Les techniques commencent : inventaire des gestes de base ; lot 1 (taillages) : Les taillages des légumes refaite ; créées : Tenir son couteau et sa planche, Les taillages des pommes de terre, Les découpes japonaises |
 | 20/12/2026 | 4 | L'épicerie, lot 7 (conserves et produits d'épicerie) : fiche des gammes refaite ; créées : Les conserves et l'appertisation, Épaississants et gélifiants, Levures et poudres levantes. Partie L'épicerie complète ; livre Les produits complet |

@@ -433,7 +433,7 @@ livres:
       fiches: [ciseler-hacher-emincer, herbes-cuisine-pro, escaloper-emincer-champignons]
     - id: preparer-legumes
       titre: Préparer les légumes et les fruits
-      fiches: [preparer-legumes-fruits]
+      fiches: [preparer-legumes-fruits, preparer-fruits, preparer-poivrons-piments]
     - id: tourner
       titre: Tourner
       fiches: [tourner-legumes]

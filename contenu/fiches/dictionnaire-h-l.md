@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 112 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -27,10 +27,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Hawker** : Vendeur de cuisine de rue (Singapour, Malaisie). → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Hellim** : Nom turc de l'halloumi. → [L'halloumi (AOP de Chypre)](fiche:halloumi)
 - **Herbes dures** : Thym, romarin, laurier, sauge. → [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro)
+- **Hérisson** : Découpe de la mangue quadrillée retournée. → [Préparer les fruits : ananas, mangue, grenade, passion, kiwi, agrumes, fruits à noyau](fiche:preparer-fruits)
 - **Hérisson de mangue** (en : *mango hedgehog*) : Joue de mangue quadrillée et retournée. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Hing** : Asa-fœtida. → [L'asa-fœtida](fiche:asa-foetida)
 - **Histamine** (en : *histamine*) : Substance toxique des poissons mal conservés. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
-- **Historier** : Découper un agrume en dents de loup.
+- **Historier** : Découper un agrume en dents de loup. → [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
 - **Hollandaise** : Sauce émulsionnée chaude : jaunes d'œufs montés en sabayon puis beurre (clarifié ou non). → [La sauce hollandaise](fiche:sauce-hollandaise)
 - **HT** : Hors taxes. **TTC** : toutes taxes comprises. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
 - **Huajiao** : Poivre de Sichuan. → [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
@@ -116,7 +117,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Lectines** (en : *lectins*) : Protéines végétales ; certaines, dans les haricots crus, sont toxiques et détruites par la cuisson. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Légume de garde** (en : *storage vegetable*) : Légume récolté à maturité et conservé plusieurs mois. → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Légume primeur** (en : *early vegetable*) : Légume récolté jeune, en début de saison, vendu avec ses fanes. → [Les légumes racines et tubercules](fiche:legumes-racines)
-- **Légumerie** (en : *vegetable preparation room*) : Zone de lavage et d'épluchage des légumes bruts. → [Les familles de légumes](fiche:legumes-familles), [Les légumes racines et tubercules](fiche:legumes-racines), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
+- **Légumerie** (en : *vegetable preparation room*) : Zone de lavage et d'épluchage des légumes bruts. → [Les familles de légumes](fiche:legumes-familles), [Les légumes racines et tubercules](fiche:legumes-racines), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
 - **Légumes secs** (en : *pulses, dried beans*) : Graines séchées de légumineuses. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Légumineuse** (en : *legume, pulse*) : Plante à gousse, ou sa graine. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Les mères lyonnaises** : Cuisinières qui ont fait la réputation de Lyon (Eugénie Brazier, la mère Fillioux). → [Paul Bocuse](fiche:paul-bocuse)
