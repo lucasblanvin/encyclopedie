@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 161 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 163 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -39,6 +39,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Parmesan** (en : *Parmesan*) : Traduction protégée dans l'Union européenne. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Parrilla** : Gril argentin ; **asado** : le repas de viandes grillées. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Partie** : Poste de travail spécialisé. → [La brigade de cuisine](fiche:brigade)
+- **Partie crémeuse** : Foie et gonades dans la carapace. → [Les crabes : tourteau, araignée, étrille](fiche:les-crabes)
 - **Parures** : Chutes de parage. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets), [Les taillages des légumes](fiche:taillages-legumes)
 - **Passe** : Poste où les plats sont contrôlés avant d'aller en salle. → [Le service, les annonces et la mise en place](fiche:annonces-service), [Auguste Escoffier](fiche:auguste-escoffier), [La brigade de cuisine](fiche:brigade)
 - **Passu** : Brocciu affiné. → [Le brocciu ou brocciu corse (AOP)](fiche:brocciu)
@@ -129,6 +130,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pluches** (en : *chervil sprigs*) : Feuilles détachées pour le décor. → [Le cerfeuil](fiche:cerfeuil), [Les herbes aromatiques](fiche:herbes-aromatiques), [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro), [Le persil](fiche:persil)
 - **Plume** : Lame transparente interne du calamar. → [Préparer les céphalopodes (seiche, calamar, poulpe)](fiche:preparer-cephalopodes)
 - **PNNS** : Programme national nutrition santé. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
+- **Poche à graviers** : Estomac, à retirer. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste)
 - **Pocher** (en : *to poach*) : Cuire dans un liquide frémissant. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Les familles de fruits](fiche:fruits-familles), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes), [Pocher, cuire à la vapeur, en papillote](fiche:pocher-vapeur)
 - **Pocher à court mouillement** : Cuire dans un peu de liquide, à couvert, au four. → [Les sauces de poisson](fiche:sauces-poisson)
 - **Poêler** : Cuire au four à couvert, au beurre, sur matignon. → [Poêler (cuisson en cocotte)](fiche:poeler)

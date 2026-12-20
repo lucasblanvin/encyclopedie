@@ -6275,18 +6275,57 @@
      "fiches": [
       {
        "id": "preparer-crustaces",
-       "titre": "Préparer et cuire les crustacés",
+       "titre": "Préparer et cuire les crustacés : choisir, court-bouillon, décortiquer",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Homard, langouste, langoustines, crevettes, tourteau, écrevisses ; choisir, cuire au court-bouillon, décortiquer, châtrer, découper un homard à cru ; le homard à l'américaine d'Escoffier.",
+       "resume": "Choisir et stocker des crustacés vivants, les cuire au court-bouillon (tableau des temps), décortiquer crevettes et langoustines, châtrer les écrevisses, retirer le boyau ; pourquoi ils rougissent, pourquoi la chair devient pâteuse, utiliser les carapaces (bisque, beurre).",
        "saisons": [
         "toute-annee"
        ],
        "numero": 314,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-20"
+      },
+      {
+       "id": "homard-langouste",
+       "titre": "Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Homard bleu et homard américain, langouste ; tailles minimales ; endormir et tuer rapidement ; découper à cru (pinces, tronçons, coffre fendu, corail et parties crémeuses) ; cuire entier, griller en deux, rôtir ; décortiquer un homard cuit ; le homard à l'américaine d'Escoffier.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 643,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 4,
+       "marques": [
+        "classique",
+        "BP"
+       ],
+       "publie": "2026-12-20"
+      },
+      {
+       "id": "les-crabes",
+       "titre": "Les crabes : tourteau, araignée, étrille",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Choisir un tourteau ou une araignée (lourd, mâle ou femelle), tailles minimales ; cuire au court-bouillon, décortiquer : pinces, pattes, coffre, retirer les branchies et l'estomac, récupérer chair blanche et partie crémeuse ; étrilles en soupe ou en bisque.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 644,
+       "difficulte": 3,
+       "publie": "2026-12-20"
       }
      ]
     },
@@ -12649,7 +12688,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 89 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 90 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12660,7 +12699,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 100 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 101 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12671,7 +12710,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 176 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 177 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12682,7 +12721,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 64 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12693,7 +12732,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12726,7 +12765,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 110 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12737,7 +12776,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 54 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 55 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12748,7 +12787,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 161 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 163 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12781,7 +12820,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 131 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 133 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 64 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -28,6 +28,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Déconditionnement** : Retrait de l'emballage extérieur (carton) avant d'entrer en zone propre. → [La marche en avant et l'organisation des locaux](fiche:marche-en-avant)
 - **Déconditionner** : Sortir un produit de son emballage d'origine. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage)
 - **Déconstruction** : Réinterpréter un plat connu en séparant et en transformant ses éléments. → [Ferran Adrià](fiche:ferran-adria)
+- **Décortiquer** : Retirer la carapace. → [Préparer et cuire les crustacés : choisir, court-bouillon, décortiquer](fiche:preparer-crustaces)
 - **Décuire** : Arrêter la cuisson d'un caramel en ajoutant un liquide. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Déglacer** : Dissoudre les sucs avec un liquide. → [Fond brun de veau](fiche:fond-brun-veau), [Sauter, sauter déglacer](fiche:sauter)
 - **Dégorger** (en : *to soak, to purge*) : Faire tremper pour éliminer le sang ou l'eau. → [Les abats](fiche:abats), [Fumet de poisson](fiche:fumet-poisson), [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
@@ -64,6 +65,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Djar** : Poivre de Selim (wolof). → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
 - **DLC** : Date limite de consommation. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage)
 - **DLC** / **DDM** : Date limite de consommation / date de durabilité minimale. → [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
+- **Doigts de mort** : Nom populaire des branchies. → [Les crabes : tourteau, araignée, étrille](fiche:les-crabes)
 - **Dolce** / **piccante** : Doux / piquant. → [Le gorgonzola (AOP)](fiche:gorgonzola)
 - **DOP** : AOP en italien. → [Le vinaigre balsamique : Modène et Reggio Emilia (IGP et AOP)](fiche:vinaigre-balsamique)
 - **DOP, IGP** : Appellation et indication géographique protégées. → [L'Italie](fiche:italie)

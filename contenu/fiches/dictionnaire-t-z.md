@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 131 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 133 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -16,6 +16,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Tablage** : Tempérage sur marbre. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
 - **Tablard** : Planche d'épicéa de la cave d'affinage. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere)
+- **Tablier** : Queue repliée sous le crabe. → [Les crabes : tourteau, araignée, étrille](fiche:les-crabes)
 - **Tadka** : Épices frites dans le gras, versées sur un plat. → [L'asa-fœtida](fiche:asa-foetida), [Le cumin](fiche:cumin), [Les épices de base du cuisinier](fiche:epices-bases), [Les feuilles de curry](fiche:feuilles-curry)
 - **Tadka (tarka)** : Épices frites dans le ghee versées sur un plat. → [L'Inde](fiche:inde)
 - **Taeyangcho** : Piment séché au soleil. → [Le gochugaru](fiche:gochugaru)
@@ -60,6 +61,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tom** : Bouillir, soupe. → [La Thaïlande](fiche:thailande)
 - **Tom kha** : Soupe au galanga. → [Le galanga](fiche:galanga)
 - **Tom yum** : Soupe aigre et piquante thaïe. → [La citronnelle](fiche:citronnelle)
+- **Tomalley** : Foie crémeux du homard. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste)
 - **Tomber** : Faire cuire à couvert, sans coloration, des légumes riches en eau jusqu'à ce qu'ils perdent leur volume (faire tomber des épinards) ; tomber à glace : réduire jusqu'à consistance sirupeuse. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
 - **Tomber à glace** : Réduire jusqu'à ce que le liquide devienne sirupeux et attache. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
 - **Tome** : Caillé pressé une première fois, avant broyage. → [Le cantal ou fourme de Cantal (AOP)](fiche:cantal)
@@ -77,7 +79,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tourner un artichaut** (en : *to turn an artichoke*) : Le parer au couteau jusqu'au fond. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Tourner un champignon** (en : *to flute a mushroom*) : Le décorer de stries en spirale. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Tourner, trancher** : Se séparer. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire)
-- **Tourteau** : Ce qui reste après pressage du beurre. → [Le cacao : de la fève à la poudre](fiche:le-cacao)
+- **Tourteau** : Ce qui reste après pressage du beurre. → [Le cacao : de la fève à la poudre](fiche:le-cacao), [Les crabes : tourteau, araignée, étrille](fiche:les-crabes)
 - **Toxine** : Poison produit par certaines bactéries ou moisissures. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires)
 - **Traçabilité** : Possibilité de retrouver l'origine d'un produit et son parcours (étiquettes, bons de livraison, registres). → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Tradition Salers** : Mention pour le fromage au lait de vaches de race Salers. → [Le salers (AOP)](fiche:salers)

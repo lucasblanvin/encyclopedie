@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 176 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 177 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -52,7 +52,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cendré** : Couvert de poudre de charbon végétal salé. → [Le valençay (AOP)](fiche:valencay)
 - **Cèpe**, **bolet** (en : *porcini, cep, bolete*) : Champignons à tubes sous le chapeau. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Céphalopode** : « tête-pied », mollusque dont les bras partent de la tête. → [Préparer les céphalopodes (seiche, calamar, poulpe)](fiche:preparer-cephalopodes)
-- **Céphalothorax** (en : *cephalothorax*) : Tête et thorax soudés. → [Les crustacés (le produit)](fiche:les-crustaces)
+- **Céphalothorax** (en : *cephalothorax*) : Tête et thorax réunis. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste), [Les crustacés (le produit)](fiche:les-crustaces)
 - **Cerclage** : Pose des lanières autour du fromage. → [Le livarot (AOP)](fiche:livarot)
 - **Cerises** : Baies de poivre fraîches. → [Le poivre de Penja (IGP)](fiche:poivre-penja)
 - **Cerneau** (en : *walnut kernel*) : Moitié d'amande de noix. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
@@ -76,7 +76,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Char siu** : Porc laqué cantonais. → [Le cinq-épices chinois](fiche:cinq-epices)
 - **Charcuterie** : Préparations à base de porc. → [Le quatre-épices](fiche:quatre-epices)
 - **Chasen** : Fouet en bambou du matcha. → [Le thé](fiche:le-the)
-- **Châtrer** : Retirer l'intestin d'une écrevisse. → [Préparer et cuire les crustacés](fiche:preparer-crustaces)
+- **Châtrer** : Retirer l'intestin d'une écrevisse. → [Préparer et cuire les crustacés : choisir, court-bouillon, décortiquer](fiche:preparer-crustaces)
 - **Chaudière** : Grande cuve en cuivre. → [L'emmentaler (AOP suisse)](fiche:emmentaler)
 - **Cheddaring** : Empilage et retournement des blocs de caillé. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier)
@@ -113,6 +113,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Coagulation** : Prise des protéines sous l'effet de la chaleur ou d'un acide (œuf qui cuit, lait qui caille). → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise), [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Codex Alimentarius** : Le recueil international de normes alimentaires (FAO et OMS). → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
 - **Coefficient** : Nombre par lequel on multiplie le coût matière pour obtenir le prix de vente. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
+- **Coffre** : Carapace de la tête et du thorax. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste)
 - **Colchique** (en : *autumn crocus, meadow saffron*) : Plante mortelle confondue avec l'ail des ours. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Collagène** (en : *collagen*) : Protéine du tissu qui entoure et tient les fibres de la viande ; une cuisson longue et humide la transforme en gélatine. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - **Collection** : Série de créations autour d'un thème ou d'un goût, renouvelée selon les saisons. → [Pierre Hermé](fiche:pierre-herme)
@@ -132,7 +133,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Congélation assainissante** : Congélation qui tue les parasites. → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
 - **Contamination croisée** : Passage de microbes d'un aliment (souvent cru) à un autre (souvent cuit), par les mains, le matériel ou le contact. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Contraetiqueta** : Contre-étiquette numérotée du conseil régulateur. → [Le queso manchego (AOP)](fiche:manchego)
-- **Corail** : Œufs (ou parties génitales) orangés des crustacés. → [Préparer et cuire les crustacés](fiche:preparer-crustaces), [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
+- **Corail** : Œufs ou glande qui rougit à la cuisson. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste), [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
 - **Corail d'oursin** : Gonades orangées. → [Les autres coquillages : oursins, bulots, bigorneaux, couteaux, ormeaux](fiche:autres-coquillages)
 - **Corde de piments** (en : *string of peppers*) : Piments enfilés sur une ficelle et mis à sécher. → [Le piment d'Espelette](fiche:piment-espelette)
 - **Corme** : Bulbe du crocus. → [Le safran](fiche:safran)

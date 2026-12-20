@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 100 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 101 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -60,7 +60,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bird's eye** : Piment oiseau. → [Les piments d'Asie et du Cachemire](fiche:piments-asie-cachemire)
 - **Biseauté** : Aux bords taillés en pente. → [Le selles-sur-cher (AOP)](fiche:selles-sur-cher)
 - **Bismillah** : « Au nom de Dieu », dit avant de manger. → [Le Maroc](fiche:maroc)
-- **Bisque** (en : *bisque*) : Potage de crustacés. → [Les crustacés (le produit)](fiche:les-crustaces), [Préparer et cuire les crustacés](fiche:preparer-crustaces)
+- **Bisque** (en : *bisque*) : Potage de crustacés. → [Les crustacés (le produit)](fiche:les-crustaces), [Préparer et cuire les crustacés : choisir, court-bouillon, décortiquer](fiche:preparer-crustaces)
 - **Bistronomie** : Contraction de bistrot et gastronomie. → [Histoire de la cuisine française](fiche:histoire-cuisine-francaise)
 - **Bivalve** : Mollusque à deux coquilles. → [Préparer les coquillages : huîtres, moules, palourdes, coques](fiche:preparer-coquillages)
 - **Bixine** : Pigment orange du roucou. → [Le roucou (achiote)](fiche:roucou)
@@ -87,6 +87,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bourrache** (en : *borage*) : Fleur bleue au goût d'huître et de concombre. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Bourriche** (en : *oyster basket*) : Panier de transport des huîtres. → [Les huîtres](fiche:les-huitres)
 - **Bout terreux** : Base du pied, à couper. → [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons)
+- **Boyau** : Intestin des crustacés. → [Préparer et cuire les crustacés : choisir, court-bouillon, décortiquer](fiche:preparer-crustaces)
 - **Bractée** : Feuille modifiée à la base des fleurs du tilleul. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **Braise** : Bois ou charbon incandescent, sans flamme. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Braiser** : Cuire longuement, à couvert, avec peu de liquide ([braiser](fiche:braiser)).

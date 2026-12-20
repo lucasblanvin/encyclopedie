@@ -270,6 +270,7 @@ herbes-cuisine-pro: {publie: 2026-12-20}
 herbes-de-provence: {publie: 2026-12-19, revu: 2026-12-20}
 herve: {publie: 2026-12-18, revu: 2026-12-19}
 histoire-cuisine-francaise: {publie: avant-reprise}
+homard-langouste: {publie: 2026-12-20}
 huile-olive: {publie: 2026-12-19, revu: 2026-12-20}
 huiles-du-monde: {publie: 2026-12-19, revu: 2026-12-20}
 huiles-graines: {publie: 2026-12-19, revu: 2026-12-20}
@@ -312,6 +313,7 @@ legumineuses: {publie: avant-reprise, revu: 2026-12-17}
 legumineuses-fraiches-produit: {publie: 2026-12-17, revu: 2026-12-18}
 les-algues: {publie: avant-reprise, revu: 2026-12-17}
 les-bieres: {publie: avant-reprise}
+les-crabes: {publie: 2026-12-20}
 les-crustaces: {publie: avant-reprise, revu: 2026-12-17}
 les-eaux: {publie: avant-reprise}
 les-huiles: {publie: 2026-12-19, revu: 2026-12-20}
@@ -471,7 +473,7 @@ praires-feu-cadre: {publie: avant-reprise}
 pralines-gianduja: {publie: 2026-12-19, revu: 2026-12-20}
 preparer-cephalopodes: {publie: avant-reprise}
 preparer-coquillages: {publie: avant-reprise, revu: 2026-12-20}
-preparer-crustaces: {publie: avant-reprise}
+preparer-crustaces: {publie: avant-reprise, revu: 2026-12-20}
 preparer-epreuve-pratique: {publie: avant-reprise}
 preparer-fruits: {publie: 2026-12-20}
 preparer-legumes-fruits: {publie: avant-reprise, revu: 2026-12-20}

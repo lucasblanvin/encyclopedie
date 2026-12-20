@@ -216,8 +216,8 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Lever et détailler | Les poissons particuliers (lotte, raie, anguille, saumon entier, saint-pierre) ; Le poisson cru (anisakis, congélation, tartare, sashimi) | Fait (20/12/2026) |
 | Coquillages | Préparer les coquillages (huîtres, moules, palourdes, coques) | Fait (20/12/2026) |
 | Coquillages | Préparer les Saint-Jacques ; Les autres coquillages (oursins, bulots, couteaux, ormeaux) | Fait (20/12/2026) |
-| Crustacés | Préparer et cuire les crustacés (choisir, court-bouillon, décortiquer) | À réécrire |
-| Crustacés | Le homard et la langouste (tuer, découper à cru, à l'américaine) ; Les crabes (tourteau, araignée) | À créer |
+| Crustacés | Préparer et cuire les crustacés (choisir, court-bouillon, décortiquer) | Fait (20/12/2026) |
+| Crustacés | Le homard et la langouste (tuer, découper à cru, à l'américaine) ; Les crabes (tourteau, araignée) | Fait (20/12/2026) |
 | Céphalopodes | Préparer les céphalopodes (calamar, seiche, encre) | À réécrire |
 | Céphalopodes | Le poulpe (attendrir, cuire) | À créer |
 
@@ -270,6 +270,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 20/12/2026 | 4 | Poissons, lot 4 (crustacés) : Préparer et cuire les crustacés refaite ; créées : Le homard et la langouste, Les crabes (tourteau, araignée, étrille) |
 | 20/12/2026 | 4 | Poissons, lot 3 (coquillages) : Préparer les coquillages refaite ; créées : Préparer les Saint-Jacques, Les autres coquillages (oursins, bulots, bigorneaux, couteaux, ormeaux) |
 | 20/12/2026 | 4 | Poissons, lot 2 : Lever les filets refaite ; créées : Les poissons particuliers (lotte, raie, anguille, saumon, saint-pierre), Le poisson cru (anisakis, tartare, sashimi) |
 | 20/12/2026 | 4 | Poissons et fruits de mer : inventaire (14 fiches) ; lot 1 : Habiller un poisson refaite ; créées : Vider par les ouïes et désarêter, Détailler un poisson |

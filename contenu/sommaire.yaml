@@ -453,7 +453,7 @@ livres:
       fiches: [preparer-coquillages, preparer-saint-jacques, autres-coquillages]
     - id: t-crustaces
       titre: Crustacés
-      fiches: [preparer-crustaces]
+      fiches: [preparer-crustaces, homard-langouste, les-crabes]
     - id: t-cephalopodes
       titre: Céphalopodes
       fiches: [preparer-cephalopodes]

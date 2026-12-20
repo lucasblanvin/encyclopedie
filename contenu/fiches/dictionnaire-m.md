@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 110 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -115,6 +115,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mozzatura** : Le geste de couper la pâte filée à la main. → [La mozzarella di bufala campana (AOP)](fiche:mozzarella-di-bufala)
 - **Mqualli, mhammer** : Sauce jaune (gingembre, safran) ; sauce rouge (paprika, cumin). → [Le Maroc](fiche:maroc)
 - **Mrouzia** : Tajine d'agneau sucré-salé. → [Le ras el hanout](fiche:ras-el-hanout)
+- **Muer** : Changer de carapace. → [Préparer et cuire les crustacés : choisir, court-bouillon, décortiquer](fiche:preparer-crustaces)
 - **Muhammara** : Purée syrienne de poivrons et de noix. → [La mélasse de grenade](fiche:melasse-grenade)
 - **Mulard** (en : *mulard duck*) : Canard croisé pour le foie gras. → [Le foie gras](fiche:foie-gras-produit)
 - **Mungitura** : Traite. → [La fontina (AOP)](fiche:fontina)
