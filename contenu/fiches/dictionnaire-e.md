@@ -39,7 +39,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Égrapper** (en : *to destem*) : Détacher les grains de la grappe. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Égrener** (en : *to fluff, to separate the grains*) : Séparer les grains. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Elaichi** : La cardamome verte en hindi. → [La cardamome](fiche:cardamome)
-- **Émincer** : Couper en tranches fines.
+- **Émincer** : Couper en tranches fines. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Émondage** : Séparer les stigmates de la fleur. → [Le safran](fiche:safran)
 - **Émonder** : Retirer la peau d'un fruit ou d'un légume (tomate, amande, pêche) après un court passage à l'eau bouillante puis à l'eau glacée. → [Préparer les légumes et les fruits](fiche:preparer-legumes-fruits)
 - **Empois** (en : *starch paste, gel*) : Amidon gonflé dans l'eau chaude. → [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants), [Céréales, farines et amidons](fiche:farines-cereales), [Les roux (blanc, blond, brun)](fiche:roux)
@@ -64,7 +64,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ergonomie** : Adaptation du poste au corps du travailleur. → [Organiser son poste de travail](fiche:organisation-poste)
 - **Escabèche** (en : *escabeche*) : Poisson frit ou poêlé puis mariné dans un vinaigre aromatisé. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Escalope de poisson** : Tranche fine, taillée en biais ou dédoublée dans l'épaisseur. → [Les frères Troisgros](fiche:freres-troisgros)
-- **Escaloper** : Couper en tranches fines et larges, en biais (escalopes de viande, de poisson, de champignon). → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
+- **Escaloper** : Couper en tranches fines et larges, en biais (escalopes de viande, de poisson, de champignon). → [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons), [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Espagnole** : Sauce mère brune liée au roux brun. → [Glaces et demi-glace](fiche:glace-demi-glace)
 - **Espuma** : Écume légère obtenue au siphon. → [Ferran Adrià](fiche:ferran-adria)
 - **Essoreuse** (en : *salad spinner*) : Appareil qui chasse l'eau des salades par rotation. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)

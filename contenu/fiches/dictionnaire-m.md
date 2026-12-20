@@ -84,7 +84,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mirepoix** : Garniture aromatique en gros dés. → [Fond brun de veau](fiche:fond-brun-veau), [La livèche](fiche:liveche)
 - **Miroir** : Œuf au plat dont le jaune est voilé de beurre. → [Les cuissons des œufs](fiche:oeufs-cuissons)
 - **Mise en demeure** : Obligation officielle de corriger dans un délai. → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
-- **Mise en place** : Préparation de tout ce qui est nécessaire avant de produire. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat), [Organiser son poste de travail](fiche:organisation-poste)
+- **Mise en place** : Préparation de tout ce qui est nécessaire avant de produire. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat), [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro), [Organiser son poste de travail](fiche:organisation-poste)
 - **Mise sous vide** : Retrait de l'air d'un emballage avant soudure. → [Cuisson sous vide et à basse température](fiche:sous-vide-basse-temperature)
 - **Moelle** : Substance grasse à l'intérieur des os à moelle. → [Sauce espagnole et sauces brunes](fiche:sauces-brunes)
 - **MOF** : Meilleur Ouvrier de France, titre décerné par un concours d'excellence professionnelle. → [Paul Bocuse](fiche:paul-bocuse)

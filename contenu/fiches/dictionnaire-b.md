@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 96 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -83,6 +83,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bouquet**, **sommité** (en : *floret*) : Petite partie de la tête d'un chou-fleur ou d'un brocoli. → [Les choux](fiche:choux)
 - **Bourrache** (en : *borage*) : Fleur bleue au goût d'huître et de concombre. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Bourriche** (en : *oyster basket*) : Panier de transport des huîtres. → [Les huîtres](fiche:les-huitres)
+- **Bout terreux** : Base du pied, à couper. → [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons)
 - **Bractée** : Feuille modifiée à la base des fleurs du tilleul. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **Braise** : Bois ou charbon incandescent, sans flamme. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Braiser** : Cuire longuement, à couvert, avec peu de liquide ([braiser](fiche:braiser)).

@@ -1,6 +1,14 @@
 {
- "version": "80bbeeb031",
+ "version": "cc6d01374e",
  "nouveautes": [
+  {
+   "date": "2026-12-20",
+   "titre": "Les techniques (2) : ciseler, hacher, émincer",
+   "details": [
+    "La fiche « Ciseler, hacher, émincer » refaite : gestes pas à pas, pourquoi l'oignon fait pleurer, vidéo",
+    "Deux nouvelles fiches : les herbes en cuisine pro (pluches, cresson, herbes frites), escaloper et émincer les champignons (et la duxelles)"
+   ]
+  },
   {
    "date": "2026-12-20",
    "titre": "Les techniques (1) : les taillages",
@@ -1449,5 +1457,5 @@
    ]
   }
  ],
- "fiches": 630
+ "fiches": 632
 }

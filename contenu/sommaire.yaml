@@ -430,7 +430,7 @@ livres:
       fiches: [tenue-couteau-planche, taillages-legumes, taillages-pommes-de-terre, decoupes-japonaises]
     - id: ciseler
       titre: Ciseler, hacher, émincer
-      fiches: [ciseler-hacher-emincer]
+      fiches: [ciseler-hacher-emincer, herbes-cuisine-pro, escaloper-emincer-champignons]
     - id: preparer-legumes
       titre: Préparer les légumes et les fruits
       fiches: [preparer-legumes-fruits]

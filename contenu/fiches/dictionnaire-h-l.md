@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -16,6 +16,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Habiller** : Préparer un poisson ou une volaille avant cuisson. → [Habiller un poisson](fiche:habiller-poissons)
 - **HACCP** : Méthode d'analyse des dangers et de maîtrise des points critiques, base du plan de maîtrise sanitaire. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
+- **Hacher** : Réduire en très petits morceaux. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Haddock** (en : *smoked haddock*) : Églefin fumé. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Halaby** : « d'Alep ». → [Les piments turcs et d'Alep](fiche:piments-turcs-alep)
 - **Haldi** : Curcuma en hindi. → [Le curcuma](fiche:curcuma)
@@ -25,6 +26,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Harissa** : Purée de piments du Maghreb. → [Les condiments du monde : ketchup, Worcestershire, sauces piquantes, harissa, chutneys](fiche:condiments-du-monde)
 - **Hawker** : Vendeur de cuisine de rue (Singapour, Malaisie). → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Hellim** : Nom turc de l'halloumi. → [L'halloumi (AOP de Chypre)](fiche:halloumi)
+- **Herbes dures** : Thym, romarin, laurier, sauge. → [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro)
 - **Hérisson de mangue** (en : *mango hedgehog*) : Joue de mangue quadrillée et retournée. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Hing** : Asa-fœtida. → [L'asa-fœtida](fiche:asa-foetida)
 - **Histamine** (en : *histamine*) : Substance toxique des poissons mal conservés. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)

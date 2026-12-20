@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 126 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 128 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -42,6 +42,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tendron** (en : *veal breast riblets*) : Morceau de la poitrine, avec des cartilages, à braiser ou à pocher. → [Le veau](fiche:veau)
 - **Termizzazione** : Thermisation du lait. → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Terroir** : Un lieu, ses produits et ses savoir-faire. → [Alain Chapel](fiche:alain-chapel)
+- **Tête** : Chapeau du champignon. → [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons)
 - **Thali** : Plateau-repas de petits bols. → [L'Inde](fiche:inde)
 - **Thériaque** : Ancien remède à base de nombreux ingrédients. → [Le ras el hanout](fiche:ras-el-hanout)
 - **Thermisé** : Chauffé doucement, moins que pasteurisé. → [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
@@ -85,6 +86,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Trempage** (en : *soaking*) : Réhydratation dans l'eau froide. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Trentingrana** : Grana padano du Trentin, sans lysozyme. → [Le grana padano (AOP)](fiche:grana-padano)
 - **Trichine** (en : *Trichinella*) : Ver parasite. → [Le porc](fiche:porc-produit)
+- **Trier** : Retirer les parties abîmées. → [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro)
 - **Trimoline** : Nom courant du sucre inverti. → [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)
 - **Tripier** (en : *tripe butcher, offal butcher*) : Commerçant spécialisé dans les abats. → [Les abats](fiche:abats)
 - **Triple-crème** (en : *triple-cream*) : Fromage enrichi en crème, avec au moins 75 % de matière grasse sur l'extrait sec selon l'usage courant (repère du manuel). → [Le brillat-savarin (IGP)](fiche:brillat-savarin)

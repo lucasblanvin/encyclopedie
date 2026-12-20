@@ -5895,15 +5895,59 @@
        "titre": "Ciseler, hacher, émincer",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Ciseler un oignon ou une échalote, hacher persil et ail, émincer, faire une chiffonnade ; les gestes de tous les jours.",
+       "resume": "Les gestes de tous les jours : ciseler un oignon ou une échalote en dés réguliers et secs, hacher l'ail et le persil sans bouillie, émincer (oignons, poireaux, viandes), faire une chiffonnade, clouter un oignon. Pourquoi l'oignon fait pleurer et l'ail sent plus fort écrasé ; erreurs, critères, applications.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 61,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-20"
+      },
+      {
+       "id": "herbes-cuisine-pro",
+       "titre": "Les herbes en cuisine pro : trier, laver, pluches, hacher, frire",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Préparer les herbes comme en brigade : trier (cresson, mâche), laver et sécher, effeuiller, pluches de cerfeuil et d'aneth, persil en branche, ciseler la ciboulette, concasser, chiffonnade, herbes frites, huiles et beurres d'herbes ; conserver au froid, herbes tendres et herbes dures, mise en place.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 632,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "publie": "2026-12-20"
+      },
+      {
+       "id": "escaloper-emincer-champignons",
+       "titre": "Escaloper et émincer les champignons",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Préparer les champignons de Paris et les champignons sauvages : nettoyer sans les gorger d'eau, couper le bout terreux, citronner, émincer en lamelles régulières, escaloper (tranches en biais, technique du CAP), escaloper un cèpe, quartiers et duxelles. Pourquoi ils noircissent et rendent leur eau ; applications.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 631,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-20"
       }
      ]
     },
@@ -12417,7 +12461,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 96 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12472,7 +12516,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -12538,7 +12582,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 126 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 128 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
