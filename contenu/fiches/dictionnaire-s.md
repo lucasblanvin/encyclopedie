@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 124 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 125 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -15,7 +15,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## S
 
 - **Sabayon** (en : *sabayon*) : Jaunes fouettés à chaud jusqu'à épaissir. → [La sauce hollandaise et ses dérivées](fiche:sauce-hollandaise), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson)
-- **Sablage** : Frotter beurre froid et farine en un sable. → [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
+- **Sablage** : Beurre froid frotté avec la farine. → [Pâte sucrée, pâte sablée et sablé breton](fiche:pate-sucree-sablee)
 - **Sabzi** : Plat de légumes. → [L'Inde](fiche:inde)
 - **Saccharose** : Le sucre de table, fait de glucose et de fructose liés. → [Les sucres et produits sucrants](fiche:sucres)
 - **Safranière** : Champ de crocus à safran. → [Le safran](fiche:safran)
@@ -53,7 +53,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sauter** : Cuire vivement dans peu de matière grasse.
 - **Sauteuse** : Récipient à bords évasés. → [Sauter et sauter-déglacer](fiche:sauter)
 - **Sautoir** : Récipient à bords droits. → [Sauter et sauter-déglacer](fiche:sauter)
-- **Savarin** : Couronne en hommage au gastronome Brillat-Savarin. → [Pâte à savarin et baba au rhum](fiche:savarin-baba)
+- **Savarin** : Couronne nommée en hommage à Brillat-Savarin. → [Pâte à savarin et pâte à baba](fiche:savarin-baba)
 - **SBM** : Société des bains de mer de Monaco, propriétaire de l'Hôtel de Paris. → [Alain Ducasse](fiche:alain-ducasse)
 - **Scarpetta** : Le pain qu'on passe dans l'assiette pour saucer. → [L'Italie](fiche:italie)
 - **Se relâcher** : Redevenir liquide. → [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon)
@@ -86,7 +86,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Simple biseau** : Lame aiguisée d'un seul côté. → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
 - **Singer** (en : *to dust with flour*) : Saupoudrer de farine. → [Braiser à brun, à blanc, à court mouillement](fiche:braiser), [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon), [Cuire en ragoût : à brun et à blanc](fiche:ragouts), [Les roux (blanc, blond, brun)](fiche:roux)
 - **Sinigrine** : Molécule de la graine à l'origine du piquant. → [Les moutardes : Dijon, Bourgogne, à l'ancienne, Meaux, violette](fiche:les-moutardes)
-- **Siphon** : Appareil qui foisonne une crème avec du gaz. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
+- **Siphon** : Appareil qui fait mousser au gaz. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
+- **Sirop** : Sucre dissous dans l'eau. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Sirop de Liège** : Sirop de pommes et de poires. → [Le fromage de Herve (AOP)](fiche:herve)
 - **Smen** : Beurre salé fermenté et vieilli. → [Le Maroc](fiche:maroc)
 - **Snacker** : Saisir vivement sur plaque très chaude. → [Griller : grille, gril strié, salamandre, braises](fiche:griller), [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)

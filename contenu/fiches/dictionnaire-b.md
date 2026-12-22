@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 106 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -14,7 +14,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 ## B
 
-- **Babeurre** (en : *buttermilk*) : Liquide qui reste après le barattage. → [Le beurre et les matières grasses](fiche:beurre-matieres-grasses), [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
+- **Babeurre** (en : *buttermilk*) : Liquide qui reste après le barattage. → [Le beurre et les matières grasses](fiche:beurre-matieres-grasses)
 - **Babeurre** (en : *buttermilk*) ; **lait ribot** : Babeurre fermenté breton. → [Les laits fermentés et les yaourts](fiche:laits-fermentes-produit)
 - **Baby Edam** : Petit édam. → [L'édam (Edam Holland IGP)](fiche:edam)
 - **Bactéries propioniques** : Bactéries qui font les trous. → [L'emmentaler (AOP suisse)](fiche:emmentaler), [Les emmentals : emmental de Savoie et emmental français est-central (IGP)](fiche:emmentals)
@@ -37,11 +37,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Battitura** : L'expertise des meules au petit marteau. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Battuto** : En Italie, hachis aromatique cru (oignon, carotte, céleri, parfois ail ou pancetta) ; cuit doucement dans la matière grasse, il devient le soffritto. → [L'Italie](fiche:italie)
 - **Baudroie** : Autre nom de la lotte de mer. → [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
-- **Bavarois** : Entremets à base de crème anglaise ou de purée de fruits, gélatine et crème fouettée. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses)
+- **Bavarois** : Entremets à base de crème anglaise ou de purée de fruits, gélatine et crème fouettée. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses), [Crème anglaise](fiche:creme-anglaise)
 - **Baveuse** : Encore crémeuse au centre. → [Omelettes et œufs brouillés](fiche:omelettes-oeufs-brouilles)
 - **Béarnaise** : Sauce émulsionnée chaude au beurre et aux jaunes, parfumée d'une réduction d'échalote, d'estragon et de vinaigre. → [La sauce béarnaise et ses dérivées](fiche:sauce-bearnaise)
 - **Bec** (en : *beak*) : Bouche dure au centre des bras. → [Les céphalopodes : seiche, calmar, encornet, poulpe](fiche:cephalopodes-produit)
-- **Bec d'oiseau** : Pointe recourbée d'une meringue bien montée. → [Les meringues (française, italienne, suisse)](fiche:meringues)
+- **Bec d'oiseau** : Pointe qui se recourbe au bout du fouet. → [Les meringues : française, italienne, suisse](fiche:meringues), [Pâte à choux](fiche:pate-a-choux)
 - **Béchamel** : Sauce mère blanche : roux blanc mouillé au lait. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Beldi** : « Du pays », traditionnel, fermier. → [Le Maroc](fiche:maroc)
 - **Bellota** : Gland ; porc engraissé aux glands. → [L'Espagne](fiche:espagne)
@@ -54,14 +54,15 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Beurre manié** : Beurre mélangé à froid avec de la farine, ajouté en fin de cuisson pour lier rapidement une sauce. → [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants), [Les roux (blanc, blond, brun)](fiche:roux)
 - **Beurre nantais** : Beurre blanc à la crème. → [Le beurre blanc](fiche:beurre-blanc)
 - **Beurre noisette** : Beurre cuit jusqu'à couleur et odeur de noisette. → [Les beurres composés, clarifiés et cuits](fiche:beurres-composes), [La sauge](fiche:sauge), [Sole meunière](fiche:sole-meuniere)
-- **Beurre pommade** : Beurre ramolli, crémeux. → [Les beurres composés, clarifiés et cuits](fiche:beurres-composes)
+- **Beurre pommade** : Beurre ramolli, crémeux. → [Les beurres composés, clarifiés et cuits](fiche:beurres-composes), [La crème au beurre](fiche:creme-au-beurre), [Pâte sucrée, pâte sablée et sablé breton](fiche:pate-sucree-sablee)
 - **Beurre rouge** : Version au vin rouge. → [Le beurre blanc](fiche:beurre-blanc)
 - **Bhuna** : Faire revenir jusqu'à ce que l'huile se sépare. → [L'Inde](fiche:inde)
 - **Bigarade** (en : *bitter orange, Seville orange*) : Orange amère. → [Les agrumes](fiche:agrumes-produit)
-- **Bilig** : Grande crêpière bretonne en fonte. → [Pâtes à crêpes, à gaufres et à frire](fiche:pate-crepes-frire)
+- **Bilig** : Crêpière bretonne en fonte. → [Pâtes à crêpes, à gaufres, à beignets et à frire](fiche:pate-crepes-frire)
 - **Biocide** : Produit qui détruit des organismes vivants (désinfectants). → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
 - **Biodéchets** : Déchets alimentaires et végétaux biodégradables. → [Anti-gaspillage, déchets et cuisine durable](fiche:anti-gaspillage)
 - **Bird's eye** : Piment oiseau. → [Les piments d'Asie et du Cachemire](fiche:piments-asie-cachemire)
+- **Biscuit** : Pâte à œufs séparés. → [Les biscuits à œufs séparés : à la cuillère, de Savoie, roulé](fiche:biscuits)
 - **Biseauté** : Aux bords taillés en pente. → [Le selles-sur-cher (AOP)](fiche:selles-sur-cher)
 - **Bismillah** : « Au nom de Dieu », dit avant de manger. → [Le Maroc](fiche:maroc)
 - **Bisque** (en : *bisque*) : Potage de crustacés. → [Les crustacés (le produit)](fiche:les-crustaces), [Les potages : familles, règles et service](fiche:potages-classification), [Les potages liés : purées, coulis, bisques, veloutés, crèmes](fiche:potages-lies), [Préparer et cuire les crustacés : choisir, court-bouillon, décortiquer](fiche:preparer-crustaces)
@@ -71,7 +72,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Blaff** : Poisson poché dans un bouillon citronné et pimenté (Antilles). → [La coriandre longue](fiche:coriandre-longue)
 - **Blanc** (en : *blanc, flour and lemon cooking liquid*) : Eau, farine, citron, pour cuire sans noircir. → [Les court-bouillons et la nage](fiche:court-bouillon-nage), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes), [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Blanchiment** : Voile blanc gras ou sucré. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
-- **Blanchir** (en : *to blanch*) : Plonger dans l'eau bouillante (ou départ à froid) puis rafraîchir ; ou fouetter jaunes et sucre. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits), [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise), [Crème pâtissière et ses dérivées](fiche:creme-patissiere), [Fond blanc de volaille](fiche:fond-blanc-volaille)
+- **Blanchir** (en : *to blanch*) : Plonger dans l'eau bouillante (ou départ à froid) puis rafraîchir ; ou fouetter jaunes et sucre. → [Les biscuits à œufs séparés : à la cuillère, de Savoie, roulé](fiche:biscuits), [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise), [Crème pâtissière et ses dérivées](fiche:creme-patissiere), [Fond blanc de volaille](fiche:fond-blanc-volaille)
 - **Blanquette** : Ragoût blanc : viande cuite dans un fond blanc, sans coloration, liée à la crème et aux jaunes. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
 - **Bloom** : Mesure de la force d'une gélatine. → [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants)
 - **Blue Stilton** / **White Stilton** : Bleu / non persillé. → [Le stilton (AOP)](fiche:stilton)
@@ -89,6 +90,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Boulgour** (en : *bulgur*) : Blé concassé précuit. → [Cuire les céréales et les graines : couscous, boulgour, quinoa, polenta, sarrasin, épeautre](fiche:cereales-graines-cuisson), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Bouquet garni** : Fagot d'herbes ficelé. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france)
 - **Bouquet**, **sommité** (en : *floret*) : Petite partie de la tête d'un chou-fleur ou d'un brocoli. → [Les choux](fiche:choux)
+- **Bourdaloue** : Tarte poires et crème d'amande. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
 - **Bourrache** (en : *borage*) : Fleur bleue au goût d'huître et de concombre. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Bourriche** (en : *oyster basket*) : Panier de transport des huîtres. → [Les huîtres](fiche:les-huitres)
 - **Bout terreux** : Base du pied, à couper. → [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons)
@@ -105,6 +107,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Brie noir** (en : *black brie*) : Brie affiné très longtemps. → [Le brie de Melun (AOP)](fiche:brie-de-melun)
 - **Brigade** : L'équipe de cuisine, organisée en postes. → [Auguste Escoffier](fiche:auguste-escoffier)
 - **Brionnais** : Pays voisin du Charolais. → [Le charolais (AOP)](fiche:charolais-fromage)
+- **Brix** : Mesure de la teneur en sucre. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Brodo** : Bouillon. → [L'Italie](fiche:italie)
 - **Bromélaïne** (en : *bromelain*) : Enzyme de l'ananas qui coupe les protéines. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit), [Préparer les fruits : ananas, mangue, grenade, passion, kiwi, agrumes, fruits à noyau](fiche:preparer-fruits)
 - **Brousse** : Fromage frais provençal obtenu par floculation. → [La brousse du Rove (AOP)](fiche:brousse-du-rove)

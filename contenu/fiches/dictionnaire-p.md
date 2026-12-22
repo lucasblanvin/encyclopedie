@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 186 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 187 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -25,7 +25,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Paloise** : Béarnaise à la menthe. → [La sauce béarnaise et ses dérivées](fiche:sauce-bearnaise)
 - **Palomino** : Cépage principal des vins de Jerez. → [Le vinaigre de Xérès (Vinagre de Jerez, AOP)](fiche:vinaigre-xeres)
 - **Paludier** : Récoltant de sel des marais de l'Atlantique. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
-- **Panade** : Mélange de liquide, beurre et farine desséché sur le feu. → [Pâte à choux](fiche:pate-a-choux), [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
+- **Panade** : Eau, beurre et farine cuits ensemble. → [Pâte à choux](fiche:pate-a-choux), [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
 - **Panch phoron** : Mélange bengali de cinq graines. → [La nigelle](fiche:nigelle), [Le panch phoron](fiche:panch-phoron)
 - **Paneer** : Fromage frais indien pressé. → [Le paneer et les fromages frais du monde](fiche:paneer)
 - **Paner** : Enrober de farine, d'œuf battu (anglaise) puis de chapelure avant de cuire. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober), [Costoletta alla milanese](fiche:costoletta-milanese)
@@ -53,15 +53,16 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pasteuriser** (en : *to pasteurize*) : Chauffer modérément pour détruire les germes pathogènes. → [Le lait et les crèmes](fiche:lait-creme)
 - **Pastillage** : Pâte de sucre glace et de gélatine (ou gomme), qui durcit en séchant ; sert aux décors. → [Antonin Carême](fiche:antonin-careme)
 - **Pastoreo** : Pâturage. → [L'idiazabal (AOP)](fiche:idiazabal)
-- **Pâte à bombe** : Jaunes fouettés avec un sirop cuit. → [Crème au beurre](fiche:creme-au-beurre)
+- **Pâte à bombe** : Jaunes montés avec un sirop cuit. → [La crème au beurre](fiche:creme-au-beurre)
 - **Pâte à choux** : Panade d'eau ou de lait, de beurre et de farine, desséchée puis additionnée d'œufs ; elle gonfle et se creuse à la cuisson. → [Pâte à choux](fiche:pate-a-choux)
 - **Pâte à pâté** : Pâte ferme pour pâtés et tourtes. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate)
-- **Pâte brisée** : Pâte friable de farine, beurre, eau et sel, peu travaillée, pour tartes et quiches. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
+- **Pâte brisée** (en : *shortcrust pastry*) : Pâte friable de farine, beurre, eau et sel, peu travaillée, pour tartes et quiches. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Pâte de cacao** : Fèves broyées, 100 % cacao. → [Le cacao : de la fève à la poudre](fiche:le-cacao)
 - **Pâte de coing** (en : *quince paste*) : Pâte de fruits épaisse au coing. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Pâte feuilletée** : Pâte faite de couches alternées de détrempe et de beurre, obtenues par tourage ; elle gonfle en feuillets à la cuisson. → [Pâte feuilletée](fiche:pate-feuilletee)
+- **Pâte levée** : Pâte gonflée par la levure. → [Pâte à savarin et pâte à baba](fiche:savarin-baba)
 - **Pâte pressée mi-cuite** : Caillé chauffé moins que pour une pâte cuite. → [L'abondance (AOP)](fiche:abondance)
-- **Pâte sablée** : Pâte sucrée, très friable, obtenue en sablant la farine avec le beurre. → [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
+- **Pâte sablée** : Pâte sucrée, très friable, obtenue en sablant la farine avec le beurre. → [Pâte sucrée, pâte sablée et sablé breton](fiche:pate-sucree-sablee)
 - **Pâte semi-dure** : Pâte pressée, entre souple et ferme. → [La tomme des Pyrénées (IGP)](fiche:tomme-des-pyrenees)
 - **Pâtes aux œufs** (en : *egg pasta*) : Pâtes contenant des œufs. → [Les pâtes sèches](fiche:pates-seches-produit)
 - **Pathogène** : Qui peut rendre malade. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires)
@@ -94,7 +95,6 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Petit anis** : Anis vert. → [L'anis vert](fiche:anis-vert)
 - **Petit-lait** : Partie blanche et liquide du beurre fondu. → [Les beurres composés, clarifiés et cuits](fiche:beurres-composes)
 - **Petits fruits** (en : *soft fruits, berries*) : Fruits rouges. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
-- **Pets-de-nonne** : Beignets de pâte à choux. → [Pâtes à crêpes, à gaufres et à frire](fiche:pate-crepes-frire)
 - **PFMP** : Période de formation en milieu professionnel (le stage). → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
 - **Phénol** : Famille de molécules aromatiques peu volatiles. → [L'origan et la marjolaine](fiche:origan-marjolaine)
 - **Phet / mai phet** : Piquant / pas piquant. → [La Thaïlande](fiche:thailande)
@@ -127,7 +127,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pissenlit** (en : *dandelion*) : Feuilles amères de printemps. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Pistoles** : Pastilles de chocolat. → [Chocolat, ganache et tempérage](fiche:ganache-chocolat)
 - **Pistou** : Sauce provençale au basilic, sans pignons. → [Le basilic](fiche:basilic)
-- **Pithiviers** : Gâteau feuilleté rond à la crème d'amande, du nom de la ville du Loiret. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
+- **Pithiviers** : Feuilleté rond garni de crème d'amande. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
 - **Placenta** : Membrane blanche intérieure, la plus piquante. → [Les piments](fiche:les-piments), [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments)
 - **Plágano** : Érable sycomore (*Acer pseudoplatanus*). → [Le cabrales (AOP)](fiche:cabrales)
 - **Plancha** : Plaque de cuisson. → [L'halloumi (AOP de Chypre)](fiche:halloumi), [Wok et plancha : sauter à très haute température](fiche:wok-plancha)
@@ -136,6 +136,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Plaque de caséine** (en : *casein label*) : Petite plaque comestible qui identifie un fromage. → [Le reblochon ou reblochon de Savoie (AOP)](fiche:reblochon)
 - **Plat signature** : Plat emblématique d'un chef. → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
 - **Pleita** : Bande d'alfa tressé qui servait de moule. → [Le queso manchego (AOP)](fiche:manchego)
+- **Pleurer** : Rendre des gouttes de sirop. → [Les meringues : française, italienne, suisse](fiche:meringues)
 - **Plié** : Enveloppé dans des feuilles. → [Le banon (AOP)](fiche:banon)
 - **Plonge** : Zone de lavage de la vaisselle et des ustensiles. → [La marche en avant et l'organisation des locaux](fiche:marche-en-avant)
 - **Pluches** (en : *chervil sprigs*) : Feuilles détachées pour le décor. → [Le cerfeuil](fiche:cerfeuil), [Les herbes aromatiques](fiche:herbes-aromatiques), [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro), [Le persil](fiche:persil)
@@ -160,7 +161,6 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Polvilho doce / azedo** : Fécule de manioc non fermentée / fermentée. → [Le Brésil](fiche:bresil)
 - **Polyinsaturé** : Acide gras fragile à plusieurs doubles liaisons. → [Les huiles de noix, de noisette et autres huiles de finition](fiche:huiles-noix-noisette)
 - **Polyol** : Sucre-alcool (isomalt, sorbitol). → [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)
-- **Pommade** : Beurre ramolli, souple, non fondu. → [Crème au beurre](fiche:creme-au-beurre), [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
 - **Pommes tournées** (en : *turned potatoes*) : Pommes de terre taillées en forme de petits tonneaux réguliers (cocotte, château, anglaise). → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Pont-neuf** : Gros bâtonnets de pomme de terre frits. → [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
 - **Ponzu** : Sauce japonaise au soja et aux agrumes. → [Panorama des sauces du monde](fiche:sauces-du-monde-panorama)
@@ -177,9 +177,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Potage taillé** : Potage aux légumes en morceaux, non mixé. → [Les soupes et potages taillés : paysanne, cultivateur, soupe à l'oignon](fiche:soupes-potages-tailles)
 - **Potager** : Jardin de légumes. → [Alain Passard](fiche:alain-passard)
 - **Potiron** (en : *winter squash, pumpkin*) : Courge aplatie de l'espèce *Cucurbita maxima*. → [Les courges](fiche:courges-produit)
-- **Poudre à crème** : Amidon de maïs aromatisé et coloré. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
+- **Poudre à crème** : Amidon aromatisé et coloré. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Poudre à lever** : Autre nom de la levure chimique. → [Les levures et poudres levantes](fiche:levures-poudres-levantes)
-- **Poudrer** : Saupoudrer de sucre glace. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits)
+- **Poudrer** : Saupoudrer de sucre glace. → [Les biscuits à œufs séparés : à la cuillère, de Savoie, roulé](fiche:biscuits)
+- **Pousse** : Fermentation qui fait lever la pâte. → [Pâte à savarin et pâte à baba](fiche:savarin-baba)
 - **Poutargue**, **boutargue** (en : *bottarga*) : Œufs de mulet séchés. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Praliné** (en : *praline paste*) : Fruits secs caramélisés puis broyés. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)
 - **Précuire** : Cuire partiellement à l'avance. → [La cuisson des pâtes : al dente, eau, sel, finir dans la sauce](fiche:cuisson-pates)

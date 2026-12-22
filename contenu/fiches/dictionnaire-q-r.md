@@ -97,7 +97,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Roux blanc** : Beurre et farine cuits sans coloration. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Roux blond** : Beurre et farine cuits jusqu'à une légère couleur. → [Le velouté et les sauces blanches dérivées](fiche:sauce-veloutee)
 - **Royale** : Crème prise au consommé, en garniture. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise), [Le consommé blanc et le consommé clarifié](fiche:consomme)
-- **Ruban** : Mélange monté qui tombe du fouet en formant un ruban qui se plie. → [Génoise](fiche:genoise)
+- **Ruban** : Mousse qui tombe en se pliant. → [Génoise](fiche:genoise)
 
 ## Sources {.sources}
 

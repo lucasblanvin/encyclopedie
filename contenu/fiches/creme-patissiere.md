@@ -1,126 +1,200 @@
 ---
 id: creme-patissiere
 type: recette
-titre: Crème pâtissière et ses dérivées
+charte: 2
+titre: "Crème pâtissière et ses dérivées"
 niveau: CAP
 difficulte: 2
-resume: La crème de base de la pâtisserie ; proportions repères, cuisson, refroidissement rapide, crèmes diplomate, mousseline, chiboust, frangipane d'Escoffier.
+badges: [examen, classique]
+fidelite: reference
+resume: "Lait vanillé, jaunes, sucre et poudre à crème, cuits à ébullition 1 à 2 minutes, refroidis vite : la crème des choux, éclairs, mille-feuilles et tartes aux fruits. Recette de référence de formation, avec la frangipane et la crème Saint-Honoré d'Escoffier et les dérivées (mousseline, diplomate, chiboust)."
 saisons: [toute-annee]
-allergenes: [gluten, oeufs, lait]
-classement: France › National › Pâtisserie classique › Toute l'année
-tags: [crème, crème pâtissière, mousseline, diplomate, chiboust, choux, éclairs, examen]
+allergenes: [oeufs, lait, gluten]
+classement: "France › National › Pâtisserie classique › Toute l'année"
+tags: [crème, crème pâtissière, choux, mille-feuille, diplomate, mousseline, examen]
 recette:
-  rendement: {valeur: 1.35, unite: kg}
+  rendement:
+    valeur: 1.35
+    unite: kg
   grammage: environ 30 g par chou, 60 g par éclair, 400 g pour une tarte de 24 cm
   temps_actif: 20
   temps_total: 30
-  materiel: [Casserole à fond épais, cul-de-poule, fouet, plaque filmée, film alimentaire, cellule de refroidissement]
+  materiel:
+  - Casserole à fond épais
+  - cul-de-poule
+  - fouet
+  - plaque filmée
+  - film alimentaire
+  - cellule de refroidissement
   ingredients:
-    - groupe: Crème
-      items:
-        - {id: lait, nom: Lait entier, qte: 1, unite: L}
-        - {id: vanille, nom: Gousse de vanille fendue et grattée, qte: 1, unite: pièce}
-        - {id: jaunes, nom: Jaunes d'œufs, qte: 8, unite: pièce}
-        - {id: sucre, nom: Sucre semoule, qte: 250, unite: g}
-        - {id: poudre, nom: "Poudre à crème ou fécule de maïs (ou farine)", qte: 90, unite: g}
-        - {id: beurre, nom: Beurre (facultatif), qte: 50, unite: g}
+  - groupe: Crème
+    items:
+    - id: lait
+      nom: Lait entier
+      qte: 1
+      unite: L
+    - id: vanille
+      nom: Gousse de vanille fendue et grattée
+      qte: 1
+      unite: pièce
+    - id: jaunes
+      nom: Jaunes d'œufs
+      qte: 8
+      unite: pièce
+    - id: sucre
+      nom: Sucre semoule
+      qte: 250
+      unite: g
+    - id: poudre
+      nom: Poudre à crème ou fécule de maïs (ou farine)
+      qte: 90
+      unite: g
+    - id: beurre
+      nom: Beurre (facultatif)
+      qte: 50
+      unite: g
   phases:
-    - titre: Infuser
-      etapes:
-        - Porter à ébullition [[lait]] de lait avec [[vanille]] gousse de vanille (et environ un quart du sucre pour éviter qu'il attache).
-    - titre: Blanchir
-      etapes:
-        - "Fouetter [[jaunes]] jaunes avec le reste de [[sucre]] de sucre jusqu'à ce qu'ils blanchissent, puis ajouter [[poudre]] de poudre à crème et mélanger sans trop travailler."
-    - titre: Cuire
-      etapes:
-        - Verser un tiers du lait bouillant sur le mélange en fouettant, puis reverser le tout dans la casserole.
-        - "Porter à ébullition en fouettant sans arrêt et en raclant le fond, et laisser bouillir 1 à 2 min : la crème épaissit, puis se détend légèrement et devient brillante (l'amidon est cuit)."
-        - Hors du feu, retirer la gousse et incorporer [[beurre]] de beurre si on le souhaite.
-    - titre: Refroidir
-      etapes:
-        - "Étaler aussitôt la crème sur une plaque filmée, filmer au contact, et la refroidir rapidement en cellule (moins de +10 °C en moins de 2 heures). Stocker entre 0 et +3 °C."
-        - Avant utilisation, la lisser au fouet.
+  - titre: Infuser
+    etapes:
+    - Porter à ébullition [[lait]] de lait avec [[vanille]] gousse de vanille (et environ un quart du sucre pour éviter qu'il attache).
+  - titre: Blanchir
+    etapes:
+    - Fouetter [[jaunes]] jaunes avec le reste de [[sucre]] de sucre jusqu'à ce qu'ils blanchissent, puis ajouter [[poudre]] de poudre à crème et mélanger sans trop travailler.
+  - titre: Cuire
+    etapes:
+    - Verser un tiers du lait bouillant sur le mélange en fouettant, puis reverser le tout dans la casserole.
+    - 'Porter à ébullition en fouettant sans arrêt et en raclant le fond, et laisser bouillir 1 à 2 min : la crème épaissit, puis se détend légèrement et devient brillante (l''amidon est cuit).'
+    - Hors du feu, retirer la gousse et incorporer [[beurre]] de beurre si on le souhaite.
+  - titre: Refroidir
+    etapes:
+    - Étaler aussitôt la crème sur une plaque filmée, filmer au contact, et la refroidir rapidement en cellule (moins de +10 °C en moins de 2 heures). Stocker entre 0 et +3 °C.
+    - Avant utilisation, la lisser au fouet.
+  progression:
+  - debut: 0
+    duree: 5
+    tache: Bouillir le lait avec la vanille
+  - debut: 5
+    duree: 3
+    tache: Blanchir jaunes et sucre, ajouter la poudre
+  - debut: 8
+    duree: 5
+    tache: Verser le lait, cuire 1 à 2 min à ébullition
+  - debut: 13
+    duree: 5
+    tache: Débarrasser en plaque, filmer au contact
+  - debut: 18
+    duree: 60
+    tache: Refroidir en cellule
 ---
-Proportions **repères d'école**, couramment enseignées en pâtisserie. Escoffier donne surtout des crèmes déjà « finies » (crème frangipane, crème Saint-Honoré), présentées plus bas. Le texte est réécrit.
+**Recette de référence**, aux proportions courantes en formation (par litre de lait), croisée avec la frangipane et la crème pâtissière d'Escoffier (n° 2399 et 2401) et le référentiel du CAP.
 
-La **crème pâtissière** est une crème **cuite**, épaissie par les **jaunes d'œufs** et un **amidon** (poudre à crème, fécule ou farine). C'est la crème de base des **choux**, **éclairs**, **tartes aux fruits**, **mille-feuilles**, et de nombreuses crèmes dérivées. « Réaliser une crème pâtissière » est une technique du CAP.
+La **crème pâtissière** est une crème cuite, épaissie par l'**amidon** et les jaunes. Elle garnit choux et éclairs, mille-feuilles et tartes aux fruits, et sert de base à de nombreuses crèmes. Contrairement à la [crème anglaise](fiche:creme-anglaise), elle **doit bouillir**.
 
-## Proportions repères par litre de lait
+## Histoire {.histoire}
 
-| Ingrédient | Quantité | Rôle |
+- **Chez Escoffier**, la crème qu'il appelle « crème pâtissière » est allégée de blancs montés et tenue par la gélatine : c'est notre **crème Saint-Honoré** ; sans blancs ni gélatine, c'est sa **frangipane**.
+- **La crème pâtissière d'aujourd'hui** est une crème liée à l'amidon, sans blancs, beaucoup plus simple.
+
+## Pourquoi ça marche {.science}
+
+- **L'amidon** (poudre à crème, fécule, farine) gonfle et épaissit vers 70 à 90 °C, mais il doit **bouillir** 1 à 2 minutes pour être cuit : sinon goût de farine et crème qui se liquéfie.
+- **L'amidon protège les jaunes** : ils ne coagulent pas en grains malgré l'ébullition.
+- **Les jaunes** de qualité contiennent une enzyme (amylase) qui défait l'amidon : l'ébullition la détruit, sinon la crème devient liquide en refroidissant.
+- **Refroidir en couche mince**, filmée au contact : pas de peau, refroidissement rapide.
+
+## Points critiques d'hygiène {.hygiene}
+
+| Point | Règle | Pourquoi et source |
 | --- | --- | --- |
-| Lait entier | 1 L | Liquide, goût |
-| Jaunes | 6 à 8 (ou 4 œufs entiers pour une crème plus économique) | Liaison, onctuosité, couleur |
-| Sucre | 200 à 250 g | Goût, texture |
-| Poudre à crème, fécule ou farine | 80 à 100 g | Épaississant (amidon) |
-| Beurre | 0 à 100 g | Onctuosité, conservation de la texture |
+| Refroidissement | De +63 °C à moins de +10 °C en moins de 2 h, filmée au contact, en couche mince | Crème aux œufs et au lait : milieu très favorable aux bactéries (arrêté du 21 décembre 2009, annexe IV) |
+| Conservation | Entre 0 et +3 °C ; 24 à 48 heures (repère du manuel) | Arrêté du 21 décembre 2009, annexe I |
+| Manipulation | Poche jetable, ustensiles propres, jamais de reste remis avec de la crème fraîche | Contaminations |
+| Collectivité | Ovoproduits pasteurisés | Personnes fragiles |
 
-## Pourquoi il faut la faire bouillir {.science}
+## Critères de réussite {.criteres}
 
-- L'**amidon** doit **bouillir 1 à 2 minutes** pour être complètement **cuit** : la crème perd son goût de farine et devient lisse.
-- Les **jaunes** ne tranchent pas grâce à l'amidon, qui les protège : contrairement à une crème anglaise, une crème pâtissière **doit bouillir**.
-- Une crème pas assez cuite se **liquéfie** au bout de quelques heures (des enzymes du jaune, non détruites, dégradent l'amidon).
+- **Lisse**, brillante, sans grumeaux.
+- **Épaisse**, se tient à la poche.
+- **Goût** de vanille, pas de goût de farine.
 
-## Les crèmes dérivées
+## Dressage {.dressage}
+
+Lissée au fouet avant usage, la crème se dresse à la poche (douille unie ou à garnir) : choux et éclairs garnis par le dessous, mille-feuilles, fonds de tartes aux fruits.
+
+## Les dérivées {.variantes}
 
 | Crème | Composition | Pour |
 | --- | --- | --- |
-| **Diplomate** | Crème pâtissière + **crème fouettée** (et parfois gélatine) | Charlottes, tartes, choux légers |
-| **Mousseline** | Crème pâtissière + **beurre pommade** fouetté (environ 250 à 400 g par litre de lait) | Fraisier, Paris-Brest |
-| **Chiboust** (crème Saint-Honoré) | Crème pâtissière chaude + **gélatine** + **meringue italienne** | Saint-Honoré, tarte chiboust caramélisée |
-| **Frangipane** | Crème pâtissière + **crème d'amande** | Galette des rois, tartes amandines |
-| Aromatisées | Chocolat, café, praliné, agrumes, alcools | Éclairs, choux |
+| **Frangipane d'Escoffier** (n° 2399) | 225 g de sucre, 57 g de farine, 2 œufs et 5 jaunes, 57 cL de lait bouillant, sel ; hors du feu, 85 g de beurre et 2 cuillerées de macarons écrasés | Fourrer crêpes et tartes |
+| **Crème Saint-Honoré** (Escoffier n° 2401) | 450 g de sucre, 115 g de farine, 12 jaunes, 1,15 L de lait, fleur d'oranger, 4 feuilles de gélatine ; hors du feu, 12 blancs montés | Saint-Honoré |
+| **Mousseline** | Pâtissière et beurre pommade fouettés (repère : 150 à 250 g de beurre par litre de lait) | Fraisier, Paris-Brest |
+| **Diplomate** | Pâtissière et crème fouettée, parfois gélatine | Mille-feuille léger, charlottes |
+| **Chiboust** | Pâtissière chaude et meringue italienne, gélatine | Saint-Honoré, tartes brûlées |
+| **Chocolat, café, praliné** | Pâtissière parfumée | Éclairs, choux |
 
-Voir [la crème d'amande et la frangipane](fiche:creme-amande-frangipane), [la crème au beurre](fiche:creme-au-beurre), [les meringues](fiche:meringues).
+Les proportions des crèmes mousseline et diplomate sont des repères du manuel.
 
-## Les crèmes d'Escoffier
+## Conservation {.conservation}
 
-Quantités de l'édition anglaise de 1907 (*A Guide to Modern Cookery*), converties :
-
-- **Crème frangipane** (n° 2399) : 225 g de sucre, 57 g de farine, 2 œufs entiers, 5 jaunes, 57 cL de lait bouillant, une pincée de sel, un arôme ; cuire en remuant, bouillir quelques minutes, puis ajouter **85 g de beurre** et **2 cuillerées de macarons écrasés** ; beurrer la surface pour éviter la peau.
-- **Crème pâtissière** au sens d'Escoffier (n° 2401, l'ancêtre de la chiboust) : 450 g de sucre, 115 g de farine, 12 jaunes, 1,14 L de lait bouillant, eau de fleur d'oranger ; bouillir quelques minutes, ajouter **4 feuilles de gélatine** ramollies, laisser tiédir, puis incorporer **12 blancs montés** en neige ferme. La gélatine est nécessaire si la crème doit attendre.
-
-## Hygiène : une préparation sensible {.hygiene}
-
-- La crème pâtissière est un **produit à haut risque** (œufs, lait, sucre, température tiède idéale pour les bactéries).
-- **Refroidir rapidement** (de +63 °C à moins de +10 °C en moins de 2 heures), en couche fine, **filmée au contact** ; stocker entre **0 et +3 °C** ; utiliser dans les **24 à 36 heures**.
-- Ustensiles propres et désinfectés, ne pas toucher la crème avec les mains, poche à douille propre (ou jetable).
-- Pâtisseries garnies : au froid jusqu'au service.
+- Au froid entre 0 et 3 °C, filmée au contact ; 24 à 48 heures (repère du manuel).
+- Ne se congèle pas bien (elle rend de l'eau).
 
 ## Adaptations {.adaptations}
 
-- **Sans gluten** : poudre à crème ou fécule de maïs (pas de farine).
-- **Sans lactose** : lait végétal (soja, amande, avoine) ou lait sans lactose ; sans beurre.
+- **Sans gluten** : fécule de maïs à la place de la farine.
+- **Sans lactose** : lait sans lactose ou boisson végétale (amande, avoine) ; beurre supprimé.
+- **Allégée** : moins de sucre (200 g par litre) et pas de beurre.
+
+## Rien ne se perd {.antigaspi}
+
+- **Les blancs** : meringues, macarons, financiers.
+- **Gousse de vanille** utilisée : séchée et mixée avec du sucre (sucre vanillé).
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Goût de farine, crème qui se liquéfie | Pas assez bouillie | Bouillir 1 à 2 min en fouettant | Recuire |
+| Grumeaux | Pas assez fouettée | Fouetter sans arrêt en raclant | Passer au chinois ou mixer |
+| Crème brûlée au fond | Feu trop fort, pas raclée | Racler le fond | Changer de casserole sans gratter |
+| Peau en surface | Pas filmée au contact | Film au contact | Lisser au fouet |
 
 ## À savoir pour l'examen {.examen}
 
-- Réaliser une crème pâtissière **lisse**, **bien cuite** (1 à 2 minutes d'ébullition), et la **refroidir rapidement** : c'est un point d'hygiène très observé par le jury.
-- Connaître les dérivées : **diplomate**, **mousseline**, **chiboust**, **frangipane**.
+- Réaliser une **crème pâtissière** : la faire **bouillir** 1 à 2 minutes et la **refroidir rapidement** (filmée au contact).
+- Connaître ses dérivées (mousseline, diplomate, chiboust).
 
-## À retenir {.retenir}
+## Questions possibles du jury {.jury}
 
-| Point | Repère |
-| --- | --- |
-| Pour 1 L de lait | 6 à 8 jaunes, 200 à 250 g sucre, 80 à 100 g poudre à crème |
-| Cuisson | Bouillir 1 à 2 min en fouettant |
-| Refroidir | Plaque filmée au contact, < +10 °C en moins de 2 h |
-| Conservation | 0 à +3 °C, 24 à 36 h |
-| Dérivées | Diplomate (crème fouettée), mousseline (beurre), chiboust (meringue) |
-
-## Erreurs à éviter
-
-- Ne pas faire bouillir : crème qui se liquéfie et goût de farine.
-- Ne pas racler le fond : la crème attache et brûle.
-- Laisser refroidir la crème à l'air libre dans la casserole.
+- **Pourquoi faire bouillir la crème pâtissière ?** Pour cuire l'amidon et détruire l'enzyme des jaunes qui la liquéfierait.
+- **Comment la refroidir ?** En couche mince, filmée au contact, en cellule : moins de +10 °C en moins de 2 heures.
+- **Qu'est-ce qu'une crème diplomate ?** Une crème pâtissière allégée de crème fouettée.
 
 ## Vocabulaire
 
-- **Poudre à crème** : amidon de maïs aromatisé et coloré.
+- **Crème pâtissière** : crème cuite liée à l'amidon.
+- **Poudre à crème** : amidon aromatisé et coloré.
 - **Blanchir** : fouetter jaunes et sucre jusqu'à ce qu'ils pâlissent.
-- **Filmer au contact** : poser le film directement sur la crème.
+- **Filmer au contact** : poser le film sur la surface même.
+- **Chiboust** : pâtissière allégée de meringue italienne.
+
+## Voir aussi {.voir}
+
+- [La crème anglaise](fiche:creme-anglaise) · [La pâte à choux](fiche:pate-a-choux) · [La pâte feuilletée](fiche:pate-feuilletee) · [Les meringues](fiche:meringues) · [La Chantilly](fiche:creme-chantilly)
+
+## À retenir {.retenir}
+
+| Point | À retenir |
+| --- | --- |
+| Proportion | 1 L de lait, 8 jaunes, 250 g de sucre, 90 g de poudre |
+| Cuisson | Bouillir 1 à 2 min |
+| Refroidir | Couche mince, filmée au contact, cellule |
+| Conservation | 24 à 48 h au froid |
+| Dérivées | Mousseline, diplomate, chiboust |
 
 ## Sources {.sources}
 
-- A. Escoffier, *Le Guide culinaire*, 1903 ; *A Guide to Modern Cookery*, Heinemann, 1907, n° 2399 (crème frangipane) et n° 2401 (crème pâtissière à la gélatine et aux blancs) ; Project Gutenberg n° 71395.
-- Référentiel du CAP Cuisine (Éduscol, annexe VI) : réaliser une crème pâtissière.
-- Règles de refroidissement : arrêté du 21 décembre 2009 (voir la fiche « Les températures réglementaires »).
+- A. Escoffier, *Le Guide culinaire*, Paris, 1903 ; traduction anglaise abrégée *A Guide to Modern Cookery*, Londres, Heinemann, 1907, chapitre I (Project Gutenberg n° 71395), n° 2399 (crème frangipane) et n° 2401 (crème pâtissière à la gélatine et aux blancs, dite crème Saint-Honoré).
+- Référentiel du CAP Cuisine (Éduscol, annexe VI) : pâtes de base (brisée, sucrée, feuilletée, à choux, levée), biscuits et génoise, cuire à blanc un fond de tarte.
+- Arrêté du 21 décembre 2009 (Légifrance), annexes I et IV : préparations culinaires élaborées à l'avance conservées à +3 °C au plus ; refroidissement de +63 °C à moins de +10 °C en moins de 2 heures ; remise en température jusqu'à +63 °C en moins d'une heure ; maintien au chaud à +63 °C au moins.
+- H. McGee (auteur et chercheur, pas chef), *On Food and Cooking*, Scribner, 2004 : collagène et gélatine, extraction des os, clarté des fonds, réduction et glaces.

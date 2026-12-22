@@ -1,116 +1,191 @@
 ---
 id: creme-anglaise
 type: recette
-titre: Crème anglaise
+charte: 2
+titre: "Crème anglaise"
 niveau: CAP
 difficulte: 2
-resume: Lait, jaunes et sucre cuits à la nappe sans bouillir ; recette fidèle d'Escoffier, températures, rattraper, utilisations (îles flottantes, bavarois, glaces, crème au beurre).
+badges: [examen, classique]
+fidelite: fidele
+chef: auguste-escoffier
+resume: "Lait vanillé bouillant versé sur les jaunes blanchis au sucre, cuit à la nappe sans jamais bouillir (82 à 84 °C), passé et refroidi sur glace. Recette fidèle d'Escoffier (1903, recettes A et B), avec ses usages : sauce, bavarois, crème au beurre, glaces."
 saisons: [toute-annee]
 allergenes: [oeufs, lait]
-classement: France › National › Pâtisserie classique › Toute l'année
-tags: [crème, crème anglaise, à la nappe, îles flottantes, bavarois, escoffier, examen]
+classement: "France › National › Pâtisserie classique › Toute l'année"
+tags: [crème, crème anglaise, nappe, bavarois, glace, Escoffier, examen]
 recette:
-  rendement: {valeur: 1.15, unite: L}
+  rendement:
+    valeur: 1.15
+    unite: L
   grammage: environ 8 à 10 cL par personne en sauce
   temps_actif: 20
   temps_total: 25
-  materiel: [Casserole à fond épais, cul-de-poule, fouet, spatule en bois, thermomètre, chinois, bac sur glace]
+  materiel:
+  - Casserole à fond épais
+  - cul-de-poule
+  - fouet
+  - spatule en bois
+  - thermomètre
+  - chinois
+  - bac sur glace
   ingredients:
-    - groupe: Crème
-      items:
-        - {id: lait, nom: Lait entier, qte: 1.15, unite: L}
-        - {id: vanille, nom: Gousse de vanille fendue et grattée, qte: 1, unite: pièce}
-        - {id: jaunes, nom: Jaunes d'œufs, qte: 12, unite: pièce}
-        - {id: sucre, nom: Sucre semoule, qte: 340, unite: g}
+  - groupe: Crème
+    items:
+    - id: lait
+      nom: Lait entier
+      qte: 1.15
+      unite: L
+    - id: vanille
+      nom: Gousse de vanille fendue et grattée
+      qte: 1
+      unite: pièce
+    - id: jaunes
+      nom: Jaunes d'œufs
+      qte: 12
+      unite: pièce
+    - id: sucre
+      nom: Sucre semoule
+      qte: 340
+      unite: g
   phases:
-    - titre: Infuser
-      etapes:
-        - Porter à ébullition [[lait]] de lait avec [[vanille]] gousse de vanille ; couvrir et laisser infuser quelques minutes hors du feu.
-    - titre: Blanchir
-      etapes:
-        - Fouetter [[jaunes]] jaunes et [[sucre]] de sucre jusqu'à ce que le mélange blanchisse et fasse le ruban.
-    - titre: Cuire à la nappe
-      etapes:
-        - Verser le lait bouillant sur les jaunes en fouettant, puis reverser dans la casserole.
-        - "Cuire à feu doux en remuant sans arrêt à la spatule, en traçant des 8, jusqu'à ce que la crème nappe la spatule (un trait de doigt reste net) : environ 82 à 84 °C, sans jamais bouillir."
-    - titre: Refroidir
-      etapes:
-        - "Passer aussitôt au chinois dans un récipient posé sur de la glace, pour arrêter la cuisson, et remuer de temps en temps jusqu'à refroidissement. Filmer, stocker entre 0 et +3 °C."
+  - titre: Infuser
+    etapes:
+    - Porter à ébullition [[lait]] de lait avec [[vanille]] gousse de vanille ; couvrir et laisser infuser quelques minutes hors du feu.
+  - titre: Blanchir
+    etapes:
+    - Fouetter [[jaunes]] jaunes et [[sucre]] de sucre jusqu'à ce que le mélange blanchisse et fasse le ruban.
+  - titre: Cuire à la nappe
+    etapes:
+    - Verser le lait bouillant sur les jaunes en fouettant, puis reverser dans la casserole.
+    - 'Cuire à feu doux en remuant sans arrêt à la spatule, en traçant des 8, jusqu''à ce que la crème nappe la spatule (un trait de doigt reste net) : environ 82 à 84 °C, sans jamais bouillir.'
+  - titre: Refroidir
+    etapes:
+    - Passer aussitôt au chinois dans un récipient posé sur de la glace, pour arrêter la cuisson, et remuer de temps en temps jusqu'à refroidissement. Filmer, stocker entre 0 et +3 °C.
+  progression:
+  - debut: 0
+    duree: 10
+    tache: Bouillir le lait, infuser la vanille
+  - debut: 10
+    duree: 3
+    tache: Blanchir jaunes et sucre
+  - debut: 13
+    duree: 8
+    tache: Cuire à la nappe, 82 à 84 °C
+  - debut: 21
+    duree: 10
+    tache: Passer sur glace, refroidir
 ---
-**Recette fidèle d'Auguste Escoffier**, *Le Guide culinaire* (1903), « Crème anglaise » (n° 2397 de l'édition anglaise de 1907, *A Guide to Modern Cookery*, recette A) : **12 jaunes, 340 g de sucre, 1,14 L de lait bouillant**. Quantités converties ; le texte est réécrit ; la température de nappe est un repère d'aujourd'hui.
+**Recette fidèle d'Auguste Escoffier**, *Le Guide culinaire* (1903), « Crème anglaise » (n° 2397 de l'édition anglaise de 1907, recette A). Les mesures sont converties ; le texte est réécrit ; la température de la nappe est un repère du manuel.
 
-La **crème anglaise** est une crème **cuite**, épaissie seulement par les **jaunes d'œufs** (sans amidon). Elle se cuit « **à la nappe** », c'est-à-dire jusqu'à ce qu'elle nappe la spatule, **sans jamais bouillir**. « Réaliser une crème anglaise » est une technique du CAP.
+La **crème anglaise** est une crème cuite **sans amidon**, liée seulement par les jaunes : elle ne doit **jamais bouillir**. Elle se sert en sauce (île flottante, fondant au chocolat) et sert de base aux bavarois, aux crèmes glacées et à la crème au beurre d'Escoffier.
 
-## Ce qu'Escoffier demande, et pourquoi
+## Histoire {.histoire}
 
-- **Jaunes et sucre travaillés au ruban** : le sucre se dissout et protège les jaunes de la chaleur.
-- **Ne pas laisser bouillir** : les jaunes coaguleraient en grains.
-- Pour les entremets **chauds**, il ajoute **une cuillerée d'arrow-root** (un amidon) qui stabilise la crème.
-- Sa **recette B** : le sucre (170 g) fondu dans le lait bouilli, versé sur les 12 jaunes ; on la passe **sans la cuire** pour les crèmes moulées (cuites ensuite au bain-marie), ou on la cuit comme la A pour les sauces, les crèmes au beurre et les glaces.
-- Pour une crème servie avec des fruits, il compte **10 jaunes par litre** (environ).
+- **Escoffier** en donne deux méthodes : la recette A, cuite à la nappe ; la recette B, où le sucre est fondu dans le lait bouilli, versé sur les jaunes et passé **sans cuire**, pour les crèmes moulées cuites au bain-marie.
+- **Il dose le sucre** de 85 à 340 g par litre selon l'usage, environ 170 g étant à ses yeux le juste milieu.
 
-## Repères d'aujourd'hui {.critique}
+## Pourquoi ça marche {.science}
 
-Pour **1 L de lait** : **6 à 10 jaunes** et **150 à 250 g de sucre**, selon la richesse voulue. La version d'Escoffier est riche (environ 10 jaunes et 300 g de sucre par litre). Beaucoup de pâtissiers remplacent une partie du lait par de la **crème** pour une anglaise plus onctueuse (base de glace).
+- **Les protéines du jaune** épaississent la crème entre environ 70 et 85 °C ; au-delà, elles coagulent en grains : la crème **tranche**.
+- **Sans amidon**, rien ne protège les jaunes : c'est pourquoi la crème ne bout pas.
+- **La nappe** : la crème couvre la spatule et un trait de doigt reste net, vers 82 à 84 °C.
+- **Refroidir aussitôt** sur glace arrête la cuisson (la chaleur de la casserole continue de cuire).
 
-## La science {.science}
+## Points critiques d'hygiène {.hygiene}
 
-- Les protéines du jaune **épaississent** la crème entre environ **70 et 85 °C**. Au-delà, elles coagulent en grains : la crème **tranche**.
-- La **nappe** se vérifie sur la spatule : on passe le doigt, le trait reste **net**, la crème ne coule pas dedans.
-- Le **refroidissement rapide** stoppe la cuisson (la crème continue de chauffer dans la casserole chaude).
+| Point | Règle | Pourquoi et source |
+| --- | --- | --- |
+| Refroidissement | De +63 °C à moins de +10 °C en moins de 2 h, filmée au contact, en couche mince | Crème aux œufs et au lait : milieu très favorable aux bactéries (arrêté du 21 décembre 2009, annexe IV) |
+| Conservation | Entre 0 et +3 °C ; 24 à 48 heures (repère du manuel) | Arrêté du 21 décembre 2009, annexe I |
+| Manipulation | Poche jetable, ustensiles propres, jamais de reste remis avec de la crème fraîche | Contaminations |
+| Collectivité | Ovoproduits pasteurisés | Personnes fragiles |
 
-## Rattraper une crème qui a tranché {.astuce}
+## Critères de réussite {.criteres}
 
-Si la crème commence à grainer : la verser **aussitôt** dans un récipient froid et la **mixer** au mixeur plongeant, ou la fouetter vivement. Elle redevient lisse si elle n'a pas trop cuit.
+- **Nappante**, lisse, sans grains.
+- **Goût** de vanille, sucre juste.
+- **Couleur** jaune pâle, piquée de grains de vanille.
 
-## Les utilisations
+## Dressage {.dressage}
 
-| Préparation | Lien |
-| --- | --- |
-| Îles flottantes, œufs à la neige | Meringue pochée sur crème anglaise |
-| Sauce d'accompagnement | Fondant au chocolat, charlotte, gâteau de riz |
-| **Bavarois** | Crème anglaise + gélatine + crème fouettée ; voir [bavarois et mousses](fiche:bavarois-mousses) |
-| **Glaces** | Base des glaces aux œufs (crème glacée) |
-| **Crème au beurre** | Crème anglaise tiède + beurre (Escoffier) ; voir [la crème au beurre](fiche:creme-au-beurre) |
+- **En sauce** froide autour d'un fondant, d'une charlotte.
+- **Île flottante** : blancs pochés sur la crème, caramel.
+- **Bavarois** : crème anglaise, gélatine, crème fouettée, en moule.
 
-## Hygiène {.hygiene}
+## Les versions {.versions}
 
-- Produit **à haut risque** : refroidissement rapide sur glace, stockage entre **0 et +3 °C**, utilisation dans les **24 à 48 heures**.
-- Œufs frais ou jaunes **pasteurisés**.
+| Recette | Méthode | Usage |
+| --- | --- | --- |
+| **A** (Escoffier) | 12 jaunes, 340 g de sucre, 1,15 L de lait bouillant ; cuire à la nappe sans bouillir ; une cuillerée d'arrow-root évite de trancher pour les entremets chauds | Sauce, glaces |
+| **B** (Escoffier) | 170 g de sucre fondus dans 1,15 L de lait bouilli, versés sur 12 jaunes, passés sans cuire | Crèmes moulées (cuites au bain-marie) ; cuite comme A pour les sauces, la crème au beurre, les glaces |
+| **Pour fruits** (n° 2398) | 10 jaunes par quart (1,15 L) de lait | Crème plus légère |
+
+**Bavarois d'Escoffier** : 8 feuilles de gélatine par quart de crème anglaise refroidie, puis deux fois son volume de crème fouettée. **Crème au beurre d'Escoffier** : anglaise tiède et poids égal de beurre.
+
+## Conservation {.conservation}
+
+- Au froid entre 0 et 3 °C, filmée ; 24 à 48 heures (repère du manuel).
+- Ne se congèle pas telle quelle ; elle se turbine en glace.
 
 ## Adaptations {.adaptations}
 
-- **Sans lactose** : lait végétal ou sans lactose.
-- **Plus légère** : moins de jaunes et un peu de fécule (crème « anglaise » liée), méthode souvent utilisée en restauration collective.
+- **Parfums** : infuser 20 minutes dans le lait bouillant noisette, praliné, café (Escoffier).
+- **Sans lactose** : lait sans lactose ou boisson végétale.
+- **Moins sucrée** : Escoffier descend jusqu'à 85 g par litre.
+
+## Rien ne se perd {.antigaspi}
+
+- **Les blancs** : île flottante, meringues.
+- **Reste de crème anglaise** : pain perdu, base de glace, flan.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Crème qui tranche (grains) | Ébullition, feu trop fort | Feu doux, 82 à 84 °C, thermomètre | Mixer aussitôt au mixeur plongeant sur glace |
+| Crème trop liquide | Pas assez cuite | Cuire jusqu'à la nappe | Recuire doucement |
+| Peau | Pas filmée | Filmer, remuer en refroidissant | Passer |
 
 ## À savoir pour l'examen {.examen}
 
-- Savoir cuire une crème anglaise **à la nappe** (82 à 84 °C environ) sans la faire bouillir, la **passer** et la **refroidir rapidement**.
-- Savoir la **rattraper** si elle tranche.
+- Réaliser une **crème anglaise** à la nappe sans bouillir, la passer et la **refroidir** aussitôt.
+- Savoir la **rattraper** si elle commence à trancher.
 
-## À retenir {.retenir}
+## Questions possibles du jury {.jury}
 
-| Point | Repère |
-| --- | --- |
-| Escoffier | 12 jaunes, 340 g sucre, 1,14 L lait |
-| Aujourd'hui | 6 à 10 jaunes, 150 à 250 g sucre par litre |
-| Cuisson | À la nappe, 82 à 84 °C, jamais d'ébullition |
-| Refroidir | Sur glace, aussitôt |
-| Conservation | 0 à +3 °C, 24 à 48 h |
+- **Pourquoi la crème anglaise ne doit-elle pas bouillir ?** Sans amidon, les jaunes coagulent en grains.
+- **Qu'est-ce que cuire à la nappe ?** Cuire jusqu'à ce que la crème couvre la spatule et qu'un trait de doigt reste net.
+- **Comment rattraper une anglaise qui tranche ?** La mixer aussitôt, sur glace.
 
-## Erreurs à éviter
+## Compléments du manuel {.complements}
 
-- Faire bouillir : la crème tranche.
-- Cuire à feu vif sans remuer.
-- Laisser la crème dans la casserole chaude après cuisson.
+- **Températures** : nappe vers 82 à 84 °C (repère du manuel) ; Escoffier dit seulement de ne pas faire bouillir.
+- **Conversion** : ¾ de livre = 340 g ; 1 quart = 1,15 L ; 6 onces = 170 g ; 3 à 12 onces = 85 à 340 g.
 
 ## Vocabulaire
 
-- **À la nappe** : cuite jusqu'à napper la spatule.
+- **Crème anglaise** : crème cuite liée aux jaunes.
+- **À la nappe** : jusqu'à ce que la crème couvre la spatule.
 - **Trancher** : se séparer en grains.
-- **Arrow-root** : amidon de racine tropicale, très fin.
+- **Bavarois** : crème anglaise gélifiée allégée de crème fouettée.
+
+## Voir aussi {.voir}
+
+- [La crème pâtissière](fiche:creme-patissiere) · [La crème au beurre](fiche:creme-au-beurre) · [Les crèmes prises](fiche:appareil-creme-prise) · [Lier aux protéines](fiche:liaisons-proteines)
+
+## À retenir {.retenir}
+
+| Point | À retenir |
+| --- | --- |
+| Proportion | 12 jaunes, 340 g de sucre, 1,15 L de lait |
+| Cuisson | À la nappe, 82 à 84 °C, sans bouillir |
+| Refroidir | Passer sur glace aussitôt |
+| Rattraper | Mixer sur glace |
+| Usages | Sauce, bavarois, glace, crème au beurre |
 
 ## Sources {.sources}
 
-- A. Escoffier, *Le Guide culinaire*, 1903 ; *A Guide to Modern Cookery*, Heinemann, 1907, n° 2397 (crème anglaise, recettes A et B) et n° 2398 (crème pour fruits) ; Project Gutenberg n° 71395.
-- Référentiel du CAP Cuisine (Éduscol, annexe VI) : réaliser une crème anglaise.
+- A. Escoffier, *Le Guide culinaire*, Paris, 1903 ; traduction anglaise abrégée *A Guide to Modern Cookery*, Londres, Heinemann, 1907, chapitre I (Project Gutenberg n° 71395), n° 2397 (crème anglaise, recettes A et B, usages) et n° 2398 (crème pour fruits).
+- Référentiel du CAP Cuisine (Éduscol, annexe VI) : pâtes de base (brisée, sucrée, feuilletée, à choux, levée), biscuits et génoise, cuire à blanc un fond de tarte.
+- Arrêté du 21 décembre 2009 (Légifrance), annexes I et IV : préparations culinaires élaborées à l'avance conservées à +3 °C au plus ; refroidissement de +63 °C à moins de +10 °C en moins de 2 heures ; remise en température jusqu'à +63 °C en moins d'une heure ; maintien au chaud à +63 °C au moins.
+- H. McGee (auteur et chercheur, pas chef), *On Food and Cooking*, Scribner, 2004 : collagène et gélatine, extraction des os, clarté des fonds, réduction et glaces.

@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 206 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 211 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -57,6 +57,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cèpe**, **bolet** (en : *porcini, cep, bolete*) : Champignons à tubes sous le chapeau. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Céphalothorax** (en : *cephalothorax*) : Tête et thorax réunis. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste), [Les crustacés (le produit)](fiche:les-crustaces)
 - **Cerclage** : Pose des lanières autour du fromage. → [Le livarot (AOP)](fiche:livarot)
+- **Cercle à tarte** : Moule sans fond. → [Pâte sucrée, pâte sablée et sablé breton](fiche:pate-sucree-sablee)
 - **Cerises** : Baies de poivre fraîches. → [Le poivre de Penja (IGP)](fiche:poivre-penja)
 - **Cerneau** (en : *walnut kernel*) : Moitié d'amande de noix. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Cervelle de canut** : Fromage blanc aux herbes lyonnais. → [Les fromages frais : fromage blanc, faisselle, petits-suisses](fiche:fromages-frais)
@@ -77,6 +78,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chaleur directe / indirecte** : Au-dessus des braises / à côté. → [La cuisine au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Champagne humide** : Région naturelle argileuse du sud de la Champagne. → [Le chaource (AOP)](fiche:chaource)
 - **Champignon tourné** : Chapeau gravé de cannelures en spirale. → [Tourner et canneler un champignon](fiche:tourner-canneler-champignons)
+- **Chantilly** : Crème fouettée sucrée et vanillée. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
 - **Chapa** : Plaque de fonte sur le feu. → [La cuisine au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Chapelure** : Pain émietté ou mixé. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober)
 - **Char siu** : Porc laqué cantonais. → [Le cinq-épices chinois](fiche:cinq-epices)
@@ -89,10 +91,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cheddaring** : Empilage et retournement des blocs de caillé. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier)
 - **Cheminée** : Trou dans le couvercle d'un pâté, pour la vapeur et la gelée. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate)
-- **Chemiser** : Tapisser un moule d'une couche de gelée. → [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
+- **Chemiser** : Tapisser un moule d'une couche de gelée. → [La gelée ordinaire et la clarification](fiche:gelees-clarification)
 - **Chéneau** : Gouttière, ici en bois d'épicéa, où s'égouttent les fourmes. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
 - **Chermoula** : Marinade maghrébine aux herbes et aux épices. → [La coriandre (feuilles)](fiche:coriandre)
 - **Chhena** : Caillé frais non pressé. → [Le paneer et les fromages frais du monde](fiche:paneer)
+- **Chiboust** : Pâtissière allégée de meringue italienne. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Chicon** (en : *Belgian endive*) : Nom de l'endive dans le Nord et en Belgique. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Chifa** : Cuisine sino-péruvienne. → [La cuisine fusion](fiche:cuisine-fusion)
 - **Chiffonnade** (en : *chiffonade*) : Feuilles (salade, oseille, basilic) roulées puis taillées en fines lanières. → [Le basilic](fiche:basilic), [Les choux](fiche:choux), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [La menthe](fiche:menthe)
@@ -159,7 +162,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cornet** : Petit moule conique percé. → [La brousse du Rove (AOP)](fiche:brousse-du-rove)
 - **Cossettes** : Lamelles de betterave. → [Sucres de canne et de betterave : blancs, roux et complets](fiche:sucres-canne-betterave)
 - **Côtes de collet** (en : *neck end*) : Morceau du cou du veau, avec os, à chair goûteuse. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
-- **Coucher** : Déposer à la poche. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits), [Pâte à choux](fiche:pate-a-choux)
+- **Coucher** : Déposer à la poche. → [Les biscuits à œufs séparés : à la cuillère, de Savoie, roulé](fiche:biscuits), [Pâte à choux](fiche:pate-a-choux)
 - **Coudre** : Fermer à l'aiguille et à la ficelle. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere)
 - **Coulis** (en : *coulis*) : Purée de fruits fluide et passée. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes), [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques), [Les potages : familles, règles et service](fiche:potages-classification), [Les potages liés : purées, coulis, bisques, veloutés, crèmes](fiche:potages-lies)
 - **Coumarine** : Molécule odorante de la casse, à limiter. → [La cannelle](fiche:cannelle), [La fève tonka](fiche:feve-tonka), [Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou)
@@ -176,14 +179,16 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Couverture** : Chocolat riche en beurre de cacao, pour enrober et mouler. → [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
 - **Cramaillotte** (en : *dandelion jelly*) : Gelée de fleurs de pissenlit. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Crapaudine** : Volaille ouverte et aplatie. → [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue), [Griller : grille, gril strié, salamandre, braises](fiche:griller)
-- **Craquelin** : Fine pâte sucrée posée sur les choux avant cuisson. → [Pâte à choux](fiche:pate-a-choux), [Philippe Conticini](fiche:philippe-conticini)
-- **Crémage** : Mélanger beurre pommade et sucre avant d'ajouter les autres ingrédients. → [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
+- **Craquelin** : Rondelle sucrée posée sur le chou. → [Pâte à choux](fiche:pate-a-choux), [Philippe Conticini](fiche:philippe-conticini)
+- **Crémage** : Beurre pommade et sucre mélangés en premier. → [Pâte sucrée, pâte sablée et sablé breton](fiche:pate-sucree-sablee)
 - **Crème** : Mousse noisette à la surface de l'espresso. → [Le café](fiche:le-cafe)
 - **Crème anglaise** : Crème cuite de lait, jaunes et sucre, cuite à la nappe, sans ébullition. → [Crème anglaise](fiche:creme-anglaise)
+- **Crème au beurre** : Beurre émulsionné avec une base sucrée aux œufs. → [La crème au beurre](fiche:creme-au-beurre)
+- **Crème d'amande** : Beurre, sucre, poudre d'amande et œufs. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
 - **Crème épaisse** (en : *thick cream, crème fraîche*) : Crème maturée par des ferments lactiques. → [Le lait et les crèmes](fiche:lait-creme)
 - **Crème pâtissière** : Crème de lait, jaunes, sucre et amidon (farine ou poudre à crème), cuite jusqu'à ébullition. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Crème prise** : Liquide et œufs coagulés à la cuisson. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise)
-- **Crémer** : Travailler beurre et sucre jusqu'à obtenir une texture lisse et légère, comme une crème ; aussi : ajouter de la crème. → [Crème au beurre](fiche:creme-au-beurre)
+- **Crémer** : Travailler beurre et sucre jusqu'à obtenir une texture lisse et légère, comme une crème ; aussi : ajouter de la crème. → [La crème au beurre](fiche:creme-au-beurre)
 - **Créole** : Riz cuit à grande eau. → [La cuisson du riz : créole, pilaf, risotto, riz japonais, riz au lait](fiche:cuisson-riz)
 - **Crépine** : Membrane graisseuse en dentelle (porc). → [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)
 - **Crépinette** : Galette de farce enveloppée de crépine. → [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)

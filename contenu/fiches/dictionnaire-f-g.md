@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 173 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 176 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -50,7 +50,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Filet** : Partie charnue levée le long de l'arête d'un poisson ; en boucherie, muscle tendre situé sous les lombes. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets)
 - **Fileter** : Lever les filets. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets)
 - **Filière en bronze** (en : *bronze die*) : Filière qui donne une surface rugueuse. → [Les pâtes sèches](fiche:pates-seches-produit)
-- **Filmer au contact** : Poser le film directement sur la crème. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
+- **Filmer au contact** : Poser le film sur la surface même. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Fines herbes** : Persil, cerfeuil, ciboulette, estragon. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Le cerfeuil](fiche:cerfeuil), [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france)
 - **Finocchiona** : Salami toscan au fenouil. → [Les graines de fenouil](fiche:graines-fenouil)
 - **Fior di latte** : Mozzarella au lait de vache. → [La mozzarella di bufala campana (AOP)](fiche:mozzarella-di-bufala)
@@ -68,13 +68,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Flor de cardo** : Fleur de chardon. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
 - **Focaccia** : Pain plat italien à l'huile d'olive. → [Le romarin](fiche:romarin)
 - **Foin** (en : *choke*) : Partie poilue au centre de l'artichaut. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
-- **Foisonner** (en : *to aerate, to whip*) : Incorporer de l'air pour augmenter le volume. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly), [Le lait et les crèmes](fiche:lait-creme)
+- **Foisonner** (en : *to aerate, to whip*) : Incorporer de l'air en fouettant. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly), [Le lait et les crèmes](fiche:lait-creme)
 - **Foncer** : Garnir un moule de pâte. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Fond** (en : *stock*) : Bouillon de base, blanc ou brun, obtenu en cuisant os, parures et garniture aromatique ; il sert à mouiller et à faire les sauces. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond brun de veau](fiche:fond-brun-veau)
 - **Fond blanc** (en : *white stock*) : Fond cuit sans coloration préalable des os et de la garniture. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond blanc de volaille](fiche:fond-blanc-volaille)
 - **Fond brun** (en : *brown stock*) : Fond dont les os et la garniture sont d'abord colorés au four ou au sautoir. → [Fond brun de veau](fiche:fond-brun-veau)
 - **Fond d'artichaut** : Base charnue, sans feuilles ni foin. → [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Fond de poêlage** : Sauce faite avec les sucs et la matignon. → [Poêler : à couvert, au four, sur matignon](fiche:poeler)
+- **Fondant** : Sucre cuit travaillé jusqu'à blanchir. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Fondantes** : Cuites au four dans du fond. → [Les cuissons des pommes de terre : anglaise, purées, duchesse, sautées, tournées, gratins](fiche:pommes-de-terre-cuissons)
 - **Fonduta** : Fondue valdôtaine liée aux jaunes d'œufs. → [La fontina (AOP)](fiche:fontina)
 - **Fontaine** : Farine disposée en cercle, avec un creux au centre où l'on verse les liquides avant de mélanger. → [Le langres (AOP)](fiche:langres), [Faire des pâtes fraîches : pâte aux œufs, laminage, formes, raviolis](fiche:pates-fraiches), [Pâte brisée et pâte à foncer](fiche:pate-brisee)
@@ -86,9 +87,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fourme** : Nom ancien des grands fromages d'Auvergne (du latin *forma*, moule). → [Le cantal ou fourme de Cantal (AOP)](fiche:cantal), [La fourme d'Ambert (AOP)](fiche:fourme-d-ambert)
 - **Fraise** (en : *caul, mesentery*) : Mésentère (membrane de l'intestin) du veau. → [Les abats](fiche:abats)
 - **Fraise de veau** : Mésentère du veau, interdit à la vente. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
-- **Fraiser** : Écraser une pâte avec la paume. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
+- **Fraiser** : Écraser une pâte avec la paume.
+- **Frangipane** : Crème d'amande et crème pâtissière. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
 - **Frasage** : Première phase du pétrissage : mélanger farine et eau à petite vitesse jusqu'à une pâte homogène. → [Pain de seigle d'Éric Kayser](fiche:pain-de-seigle-kayser)
-- **Fraser** : Écraser la pâte sous la paume pour la mélanger. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate)
+- **Fraser** : Écraser la pâte sous la paume pour la mélanger. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Frémir** : Être au bord de l'ébullition.
 - **Frémissement** : Petites bulles en surface, environ 90 à 95 °C. → [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur)
 - **Fresco**, **semicurado**, **curado**, **viejo** : Frais, mi-affiné, affiné, vieux (repère du manuel pour « viejo »). → [Le queso manchego (AOP)](fiche:manchego)
@@ -111,6 +113,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gaeng** : Curry, plat en sauce. → [La Thaïlande](fiche:thailande)
 - **Gaiwan** : Tasse chinoise à couvercle pour infuser. → [Le thé](fiche:le-the)
 - **Galantine** : Volaille désossée, farcie, roulée, pochée, servie froide. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere), [Les farces : familles, règles et usages](fiche:farces)
+- **Galette** : Crêpe de sarrasin, salée. → [Pâtes à crêpes, à gaufres, à beignets et à frire](fiche:pate-crepes-frire)
 - **Gamme** (en : *product range by processing level*) : Degré de préparation d'un produit vendu (frais, conserve, surgelé, prêt à l'emploi, cuit). → [Les familles de légumes](fiche:legumes-familles)
 - **Ganache** : Émulsion de chocolat et de crème (parfois de beurre). → [Chocolat, ganache et tempérage](fiche:ganache-chocolat)
 - **Ganglion** : Petite boule grasse du gigot, à retirer. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
@@ -164,7 +167,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Goyère** : Tarte au maroilles et au fromage blanc. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
 - **Graine de paradis** : Maniguette. → [La maniguette (graine de paradis)](fiche:maniguette)
 - **Grainée** (en : *berried*) : Femelle portant ses œufs. → [Les crustacés (le produit)](fiche:les-crustaces)
-- **Grainer** : Se séparer en grumeaux (blancs trop battus). → [Les meringues (française, italienne, suisse)](fiche:meringues)
+- **Grainer** : Prendre un aspect granuleux. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
 - **Graminée** / **Poacées** : Famille des herbes à tiges creuses. → [La citronnelle](fiche:citronnelle)
 - **Grana** : Fromage à pâte granuleuse. → [Le grana padano (AOP)](fiche:grana-padano), [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Grand cru** / **first flush** : Thé de la première récolte de printemps (Darjeeling). → [Le thé](fiche:le-the)
@@ -181,7 +184,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Griller** : Cuire par contact avec une source de chaleur vive (gril, plancha, braise), sans liquide. → [Griller : grille, gril strié, salamandre, braises](fiche:griller)
 - **Griotte** (en : *morello cherry, sour cherry*) : Cerise acide, pour la cuisson. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Gris de Lille** : Maroilles affiné très longtemps en saumure. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
-- **Gros boulé** : Stade de cuisson du sucre vers 118 à 121 °C. → [Les meringues (française, italienne, suisse)](fiche:meringues)
+- **Gros boulé** : Stade du sucre vers 118 à 121 °C. → [Les meringues : française, italienne, suisse](fiche:meringues)
 - **Gros bovin** (en : *adult bovine*) : Bovin de 8 mois et plus. → [Le bœuf](fiche:boeuf-produit)
 - **Gruau** (en : *strong flour, high-protein flour*) : Farine riche en gluten. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Grué** : Éclats de fèves torréfiées. → [Le cacao : de la fève à la poudre](fiche:le-cacao)

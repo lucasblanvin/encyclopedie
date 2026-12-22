@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 145 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 146 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -80,7 +80,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Torréfier** (en : *to toast*) : Chauffer à sec pour développer les arômes. → [Les épices de base du cuisinier](fiche:epices-bases), [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Les huiles de noix, de noisette et autres huiles de finition](fiche:huiles-noix-noisette), [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)
 - **Torta** : Galette ; fromage de brebis crémeux. → [La torta del Casar (AOP)](fiche:torta-del-casar)
 - **Tortilla** : Omelette épaisse aux pommes de terre (Espagne). → [Omelettes et œufs brouillés](fiche:omelettes-oeufs-brouilles)
-- **Tourage** : Donner les tours. → [Pâte feuilletée](fiche:pate-feuilletee)
+- **Tour double** : Pliage en quatre. → [Pâte feuilletée](fiche:pate-feuilletee)
+- **Tour simple** : Pliage en trois. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Tournedos** : Tranche épaisse du cœur du filet de bœuf. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Tourner** : Tailler en forme régulière ([tourner](fiche:tourner-legumes)). → [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
 - **Tourner un artichaut** (en : *to turn an artichoke*) : Le parer au couteau jusqu'au fond. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)

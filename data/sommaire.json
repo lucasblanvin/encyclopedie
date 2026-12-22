@@ -8566,84 +8566,130 @@
        "titre": "Pâte brisée et pâte à foncer",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "La pâte de base des tartes et quiches. Recettes fidèles d'Escoffier (pâte à foncer ordinaire et fine), sablage ou crémage, fraiser, foncer, cuire à blanc.",
+       "resume": "La pâte de base des tartes et des quiches : farine, beurre ramolli, sel et eau froide, fraisée deux fois et reposée. Recette fidèle d'Escoffier (1903), avec la pâte fine à foncer sucrée, foncer un cercle et cuire à blanc.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 274,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 1,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "pate-sucree-sablee",
-       "titre": "Pâte sucrée et pâte sablée",
+       "titre": "Pâte sucrée, pâte sablée et sablé breton",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Les pâtes sucrées des tartes et petits gâteaux ; crémage et sablage, proportions repères, pâte sablée bretonne, foncer et cuire.",
+       "resume": "Les pâtes friables sucrées des tartes et des petits gâteaux : crémage (pâte sucrée) et sablage (pâte sablée), proportions repères, la pâte fine à foncer et la pâte à galette d'Escoffier, le sablé breton, foncer, cuire à blanc, garder un fond croustillant.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 280,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "pate-feuilletee",
        "titre": "Pâte feuilletée",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Détrempe, beurrage, six tours simples ; recette fidèle d'Escoffier, tours simples et doubles, feuilletage inversé et rapide, cuisson, utilisations.",
+       "resume": "La pâte aux mille feuilles : une détrempe de farine, de sel et d'eau qui enferme son poids de beurre, puis six tours simples avec repos. Recette fidèle d'Escoffier (1903), avec le feuilletage inversé, les rognures et les pièces classiques (vol-au-vent, bouchées, mille-feuille).",
        "saisons": [
         "toute-annee"
        ],
        "numero": 278,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 3,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "pate-a-choux",
        "titre": "Pâte à choux",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Panade desséchée et œufs ; recette fidèle d'Escoffier et version CAP, coucher à la poche, cuire sans ouvrir le four ; choux, éclairs, gougères, pommes dauphine.",
+       "resume": "Une panade d'eau, de beurre et de farine desséchée sur le feu, puis des œufs incorporés deux par deux jusqu'au « bec d'oiseau » : la pâte des choux, éclairs, profiteroles, gougères et pommes dauphine. Recette fidèle d'Escoffier (1903), avec la pâte à choux ordinaire et la pâte à gougères.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 272,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "savarin-baba",
-       "titre": "Pâte à savarin et baba au rhum",
+       "titre": "Pâte à savarin et pâte à baba",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "La pâte levée molle des savarins et babas ; recettes fidèles d'Escoffier, cuisson, sirop d'imbibage, finition.",
+       "resume": "La pâte levée très molle des savarins et des babas : les recettes d'Escoffier (savarin et baba aux raisins), la méthode (pousse, sel, beurre, sucre en dernier), la version d'aujourd'hui, le sirop d'imbibage, imbiber, abricoter, garnir.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 360,
-       "difficulte": 2
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "pate-crepes-frire",
-       "titre": "Pâtes à crêpes, à gaufres et à frire",
+       "titre": "Pâtes à crêpes, à gaufres, à beignets et à frire",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Les pâtes liquides ; crêpes sucrées et galettes de sarrasin, gaufres, pâte à frire et à beignets, beignets soufflés d'Escoffier, tempura.",
+       "resume": "Les pâtes liquides de la pâtisserie : les quatre pâtes à crêpes d'Escoffier et la pâte d'aujourd'hui, la galette de sarrasin, les gaufres, les pâtes à beignets de fruits, les beignets soufflés et viennois, la macération des fruits ; repos, cuisson, hygiène.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 275,
-       "difficulte": 1
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-22"
       }
      ]
     },
@@ -8656,30 +8702,44 @@
        "titre": "Génoise",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Œufs et sucre montés au ruban au bain-marie, farine, beurre fondu ; recette fidèle d'Escoffier et version CAP 4 œufs ; cuisson, imbibage, utilisations.",
+       "resume": "Le biscuit à œufs entiers monté au bain-marie : œufs et sucre fouettés jusqu'au ruban, farine en pluie, beurre fondu. Recette fidèle d'Escoffier (génoise fine, 1903), avec la génoise à découper, le biscuit manqué et le biscuit punch.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 163,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "biscuits",
-       "titre": "Biscuit à la cuillère, de Savoie et biscuit roulé",
+       "titre": "Les biscuits à œufs séparés : à la cuillère, de Savoie, roulé",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Les biscuits à œufs séparés ; recettes d'Escoffier, version CAP, coucher à la poche, biscuit roulé pour bûches, charlottes.",
+       "resume": "Les biscuits à œufs séparés : jaunes et sucre au ruban, blancs montés, farine (et fécule) ; les recettes d'Escoffier (à la cuillère, de Savoie), la version d'aujourd'hui, coucher à la poche, poudrer, biscuit roulé pour bûches et fonds de charlottes.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 28,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       }
      ]
     },
@@ -8692,72 +8752,108 @@
        "titre": "Crème pâtissière et ses dérivées",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "La crème de base de la pâtisserie ; proportions repères, cuisson, refroidissement rapide, crèmes diplomate, mousseline, chiboust, frangipane d'Escoffier.",
+       "resume": "Lait vanillé, jaunes, sucre et poudre à crème, cuits à ébullition 1 à 2 minutes, refroidis vite : la crème des choux, éclairs, mille-feuilles et tartes aux fruits. Recette de référence de formation, avec la frangipane et la crème Saint-Honoré d'Escoffier et les dérivées (mousseline, diplomate, chiboust).",
        "saisons": [
         "toute-annee"
        ],
        "numero": 88,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
+       "fidelite": "reference",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "creme-anglaise",
        "titre": "Crème anglaise",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Lait, jaunes et sucre cuits à la nappe sans bouillir ; recette fidèle d'Escoffier, températures, rattraper, utilisations (îles flottantes, bavarois, glaces, crème au beurre).",
+       "resume": "Lait vanillé bouillant versé sur les jaunes blanchis au sucre, cuit à la nappe sans jamais bouillir (82 à 84 °C), passé et refroidi sur glace. Recette fidèle d'Escoffier (1903, recettes A et B), avec ses usages : sauce, bavarois, crème au beurre, glaces.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 83,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "creme-chantilly",
        "titre": "Crème fouettée et crème Chantilly",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Foisonner une crème ; matière grasse, froid, sucre, stabilisation ; Chantilly d'Escoffier, crème fouettée, usages et erreurs.",
+       "resume": "Foisonner une crème : la Chantilly d'Escoffier (crème gardée 24 h sur glace, fouettée sur glace, 100 g de sucre par litre), les règles (crème à 30-35 %, tout froid, sucre en cours de route, s'arrêter à temps), les stades, stabiliser, siphon, hygiène.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 86,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 1,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "creme-amande-frangipane",
        "titre": "Crème d'amande et frangipane",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "La crème d'amande à parts égales, la frangipane (avec crème pâtissière), utilisations ; galette des rois, tarte bourdaloue, amandines.",
+       "resume": "La crème d'amande à parts égales (beurre, sucre, poudre d'amande, œufs), cuite au four avec la pâte ; la frangipane d'aujourd'hui (crème d'amande et crème pâtissière) et celle d'Escoffier ; la pâte d'amande fondante d'Escoffier ; galette des rois, bourdaloue, amandines.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 82,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 1,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "creme-au-beurre",
-       "titre": "Crème au beurre",
+       "titre": "La crème au beurre",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Trois méthodes (à l'anglaise selon Escoffier, à la pâte à bombe, à la meringue italienne), aromatisation, utilisations, rattraper une crème qui tranche.",
+       "resume": "Les trois crèmes au beurre : à l'anglaise (Escoffier : crème anglaise tiède et poids égal de beurre), à la pâte à bombe, à la meringue italienne ; proportions, aromatiser, rattraper une crème qui tranche ou qui coule, usages (moka, bûche, fraisier, macarons).",
        "saisons": [
         "toute-annee"
        ],
        "numero": 84,
-       "difficulte": 2
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       }
      ]
     },
@@ -8767,18 +8863,24 @@
      "fiches": [
       {
        "id": "meringues",
-       "titre": "Les meringues (française, italienne, suisse)",
+       "titre": "Les meringues : française, italienne, suisse",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Monter les blancs, les trois meringues d'Escoffier et leurs usages ; proportions, cuisson du sucre pour l'italienne, séchage au four.",
+       "resume": "Monter des blancs et réaliser les trois meringues d'Escoffier (française ou ordinaire, italienne au sucre cuit au gros boulé, suisse sur le feu) : proportions, gestes, cuisson lente des meringues sèches, usages, hygiène des blancs.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 233,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       }
      ]
     },
@@ -8791,15 +8893,21 @@
        "titre": "Sirops, cuisson du sucre et caramel",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Les sirops (imbibage, pochage), les stades de cuisson du sucre du nappé au caramel, faire un caramel à sec ou à l'eau, caramel beurre salé, sécurité.",
+       "resume": "Les sirops (imbibage, pochage, sirop de base), les stades de cuisson du sucre d'Escoffier (petit filé à caramel, en degrés convertis) et les repères d'aujourd'hui, le fondant d'Escoffier, faire un caramel à sec ou à l'eau, la sauce caramel au beurre salé, la sécurité.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 368,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       }
      ]
     },
@@ -13787,7 +13895,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 104 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13798,7 +13906,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 106 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13809,7 +13917,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 206 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 211 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13842,7 +13950,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 173 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 176 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13864,7 +13972,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 114 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13886,7 +13994,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 186 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 187 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13908,7 +14016,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 124 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 125 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13919,7 +14027,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 145 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 146 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

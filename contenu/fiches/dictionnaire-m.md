@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 114 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -17,7 +17,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Macaron** : Petit gâteau de meringue aux amandes, en deux coques garnies. → [Pierre Hermé](fiche:pierre-herme)
 - **Macédoine** : Dés de 4 à 5 mm de côté ; aussi le mélange de légumes taillés ainsi. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Macération** : Plante trempée à froid. → [Les infusions et tisanes](fiche:infusions-tisanes)
-- **Macérer** : Laisser tremper un aliment (souvent des fruits) dans un liquide aromatique (alcool, sirop) pour le parfumer. → [Cuisiner avec les alcools](fiche:cuisiner-avec-les-alcools)
+- **Macérer** : Laisser tremper un aliment (souvent des fruits) dans un liquide aromatique (alcool, sirop) pour le parfumer. → [Pâtes à crêpes, à gaufres, à beignets et à frire](fiche:pate-crepes-frire), [Cuisiner avec les alcools](fiche:cuisiner-avec-les-alcools)
 - **Machboos**, **kabsa** : Riz épicés du Golfe. → [Le citron noir](fiche:citron-noir)
 - **Macis** : Arille de la muscade. → [Le girofle, la muscade et le macis](fiche:girofle-muscade), [La noix de muscade et le macis](fiche:muscade-macis)
 - **Mâconnais** : Région viticole du sud de la Bourgogne. → [Le mâconnais (AOP)](fiche:maconnais)
@@ -52,7 +52,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Maryse** : Spatule souple. → [Génoise](fiche:genoise)
 - **Masa** : Pâte de maïs nixtamalisé. → [Le Mexique](fiche:mexique)
 - **Masala** : Mélange d'épices. → [Garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey), [L'Inde](fiche:inde), [Madhur Jaffrey](fiche:madhur-jaffrey), [Les mélanges d'épices d'Asie (garam masala, curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
-- **Masquer** : Recouvrir entièrement un aliment ou un gâteau d'une couche de sauce, de crème ou de glaçage. → [Crème au beurre](fiche:creme-au-beurre)
+- **Masquer** : Recouvrir entièrement un aliment ou un gâteau d'une couche de sauce, de crème ou de glaçage. → [La crème au beurre](fiche:creme-au-beurre)
 - **Masser** : Devenir épais et granuleux (au contact de l'eau ou par surchauffe). → [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel), [Les sucres et produits sucrants](fiche:sucres)
 - **Masseria** : Grande ferme des Pouilles. → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Mastic** : Résine du pistachier lentisque de Chios. → [Le mahaleb](fiche:mahaleb)
@@ -68,7 +68,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Menu dégustation** : Suite de nombreuses petites portions. → [Thomas Keller](fiche:thomas-keller)
 - **Mère de vinaigre** : Voile de bactéries à la surface. → [Les vinaigres](fiche:les-vinaigres)
 - **Merina** : Race de brebis espagnole. → [La torta del Casar (AOP)](fiche:torta-del-casar)
-- **Meringue** : Blancs d'œufs montés et sucrés ; française, italienne ou suisse selon la façon d'ajouter le sucre. → [Les meringues (française, italienne, suisse)](fiche:meringues)
+- **Meringue** : Blancs d'œufs montés et sucrés ; française, italienne ou suisse selon la façon d'ajouter le sucre. → [Les meringues : française, italienne, suisse](fiche:meringues)
 - **Méthanisation** : Transformation des biodéchets en biogaz. → [Anti-gaspillage, déchets et cuisine durable](fiche:anti-gaspillage)
 - **Méthi** : Fenugrec (hindi). → [Le fenugrec](fiche:fenugrec), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Méthode d'Orléans** : Fermentation lente en surface, en tonneau. → [Les vinaigres de vin et de cidre, et la méthode d'Orléans](fiche:vinaigres-vin-cidre)
@@ -89,7 +89,6 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Moelle** : Graisse de l'intérieur des os à moelle. → [L'espagnole et les sauces brunes](fiche:sauces-brunes)
 - **MOF** : Meilleur Ouvrier de France, titre décerné par un concours d'excellence professionnelle. → [Paul Bocuse](fiche:paul-bocuse)
 - **Moitié-moitié** : Fondue gruyère et vacherin fribourgeois. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere), [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
-- **Moka** : Entremets génoise et crème au beurre au café. → [Crème au beurre](fiche:creme-au-beurre)
 - **Molcajete** : Mortier en pierre volcanique. → [Le Mexique](fiche:mexique)
 - **Mole** : Sauce complexe aux piments (du nahuatl *mulli*, sauce). → [Le Mexique](fiche:mexique), [Les piments mexicains (ancho, chipotle, guajillo…)](fiche:piments-mexicains), [Panorama des sauces du monde](fiche:sauces-du-monde-panorama)
 - **Molinillo** : Moussoir mexicain en bois. → [Le chocolat chaud](fiche:chocolat-chaud)

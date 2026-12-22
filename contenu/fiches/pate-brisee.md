@@ -1,124 +1,184 @@
 ---
 id: pate-brisee
 type: recette
-titre: Pâte brisée et pâte à foncer
+charte: 2
+titre: "Pâte brisée et pâte à foncer"
 niveau: CAP
 difficulte: 1
-resume: La pâte de base des tartes et quiches. Recettes fidèles d'Escoffier (pâte à foncer ordinaire et fine), sablage ou crémage, fraiser, foncer, cuire à blanc.
+badges: [examen, classique]
+fidelite: fidele
+chef: auguste-escoffier
+resume: "La pâte de base des tartes et des quiches : farine, beurre ramolli, sel et eau froide, fraisée deux fois et reposée. Recette fidèle d'Escoffier (1903), avec la pâte fine à foncer sucrée, foncer un cercle et cuire à blanc."
 saisons: [toute-annee]
 allergenes: [gluten, lait]
-classement: France › National › Pâtisserie classique › Toute l'année
-tags: [pâte de base, pâte brisée, pâte à foncer, tarte, quiche, cuire à blanc, escoffier, examen]
+classement: "France › National › Pâtisserie classique › Toute l'année"
+tags: [pâte de base, pâte brisée, pâte à foncer, tarte, quiche, cuire à blanc, Escoffier, examen]
 recette:
-  rendement: {valeur: 870, unite: g}
+  rendement:
+    valeur: 870
+    unite: g
   grammage: environ 250 g de pâte pour un cercle de 24 cm
   temps_actif: 15
   temps_total: 135
-  materiel: [Corne ou coupe-pâte, rouleau, cercle à tarte, papier sulfurisé, billes de cuisson, film]
+  materiel:
+  - Corne ou coupe-pâte
+  - rouleau
+  - cercle à tarte
+  - papier sulfurisé
+  - billes de cuisson
+  - film
   ingredients:
-    - groupe: Pâte à foncer ordinaire
-      items:
-        - {id: farine, nom: Farine T45 ou T55, qte: 450, unite: g}
-        - {id: sel, nom: Sel fin, qte: 5, unite: g}
-        - {id: eau, nom: Eau froide, qte: 19, unite: cL}
-        - {id: beurre, nom: Beurre ramolli, qte: 225, unite: g}
+  - groupe: Pâte à foncer ordinaire
+    items:
+    - id: farine
+      nom: Farine T45 ou T55
+      qte: 450
+      unite: g
+    - id: sel
+      nom: Sel fin
+      qte: 5
+      unite: g
+    - id: eau
+      nom: Eau froide
+      qte: 19
+      unite: cL
+    - id: beurre
+      nom: Beurre ramolli
+      qte: 225
+      unite: g
   phases:
-    - titre: Mélanger
-      etapes:
-        - Disposer [[farine]] de farine en fontaine. Mettre au centre [[sel]] de sel, [[eau]] d'eau froide et [[beurre]] de beurre ramolli.
-        - Mélanger le centre du bout des doigts, puis ramener peu à peu la farine jusqu'à obtenir une pâte.
-    - titre: Fraiser et reposer
-      etapes:
-        - "Fraiser deux fois : écraser la pâte devant soi avec la paume de la main, par petites quantités, pour la rendre homogène sans la travailler longtemps."
-        - "Former une boule, l'aplatir, la filmer et la laisser reposer au froid quelques heures (au moins 1 h)."
-    - titre: Foncer et cuire
-      etapes:
-        - Abaisser la pâte à environ 3 mm, foncer un cercle beurré, piquer le fond.
-        - "Pour cuire à blanc : couvrir d'un papier et de billes (ou de légumes secs), cuire au four à 180 °C environ 20 min, retirer les billes et dorer encore 5 à 10 min."
+  - titre: Mélanger
+    etapes:
+    - Disposer [[farine]] de farine en fontaine. Mettre au centre [[sel]] de sel, [[eau]] d'eau froide et [[beurre]] de beurre ramolli.
+    - Mélanger le centre du bout des doigts, puis ramener peu à peu la farine jusqu'à obtenir une pâte.
+  - titre: Fraiser et reposer
+    etapes:
+    - 'Fraiser deux fois : écraser la pâte devant soi avec la paume de la main, par petites quantités, pour la rendre homogène sans la travailler longtemps.'
+    - Former une boule, l'aplatir, la filmer et la laisser reposer au froid quelques heures (au moins 1 h).
+  - titre: Foncer et cuire
+    etapes:
+    - Abaisser la pâte à environ 3 mm, foncer un cercle beurré, piquer le fond.
+    - 'Pour cuire à blanc : couvrir d''un papier et de billes (ou de légumes secs), cuire au four à 180 °C environ 20 min, retirer les billes et dorer encore 5 à 10 min.'
+  progression:
+  - debut: 0
+    duree: 10
+    tache: Fontaine, mélanger, fraser deux fois
+  - debut: 10
+    duree: 60
+    tache: Repos au froid
+  - debut: 70
+    duree: 10
+    tache: Abaisser, foncer, piquer
+  - debut: 80
+    duree: 30
+    tache: Cuire à blanc avec billes, puis sans
 ---
-**Recette fidèle d'Auguste Escoffier**, *Le Guide culinaire* (1903), « Pâte à foncer ordinaire ». Quantités converties à partir de l'édition anglaise de 1907 (*A Guide to Modern Cookery*, n° 2356). Le texte est réécrit ; la température de cuisson est un repère d'aujourd'hui (Escoffier écrit « four moyennement chaud »).
+**Recette fidèle d'Auguste Escoffier**, *Le Guide culinaire* (1903), « Pâte à foncer ordinaire » (n° 2356 de l'édition anglaise de 1907). Les mesures sont converties ; le texte est réécrit ; la cuisson à blanc et ses températures sont des repères du manuel.
 
-La **pâte brisée** (ou **pâte à foncer**) est une pâte **friable**, peu ou pas sucrée, qui sert à **foncer** les moules : tartes salées et sucrées, quiches, tourtes. Elle ne lève pas et ne feuillette pas.
+La **pâte brisée** est une pâte friable, peu sucrée ou salée, pour les **tartes**, les **quiches** et les **tourtes**. Escoffier la laisse reposer quelques heures, voire une journée : elle est alors moins élastique et colore plus clair. Les pâtes plus sucrées sont dans [Pâte sucrée et sablée](fiche:pate-sucree-sablee), la pâte plus ferme des pâtés dans [La pâte à pâté](fiche:pate-a-pate).
 
-## Les pâtes à foncer d'Escoffier
+## Histoire {.histoire}
 
-Quantités de l'édition de 1907, converties, pour 450 g de farine :
+- **Les pâtes à foncer** servent depuis le Moyen Âge à cuire tartes et tourtes.
+- **Escoffier** distingue la pâte à foncer ordinaire (n° 2356), la pâte fine à foncer, légèrement sucrée et à l'œuf, pour les tartes aux fruits (n° 2358), et la pâte à pâté (n° 2359).
 
-| Pâte | Sel | Sucre | Œuf | Eau | Beurre |
-| --- | --- | --- | --- | --- | --- |
-| **Ordinaire** (n° 2356) | 5 g | — | — | 19 cL | 225 g |
-| **Fine, pour flans** (n° 2358) | 9 g | 42 g | 1 | 14 cL | 285 g |
-| **À dresser**, ferme (n° 2359) | 9 g | — | 1 | 14 cL | 115 g |
+## Pourquoi ça marche {.science}
 
-Pour la pâte fine, Escoffier mélange d'abord le beurre, l'œuf, l'eau, le sel et le sucre, puis ajoute la farine. La pâte « à dresser », plus ferme, sert aux pâtés et timbales montés à la main.
+- **Le beurre** enrobe la farine et limite la formation du gluten : la pâte est friable.
+- **Fraser** mélange sans trop travailler ; une pâte trop pétrie devient élastique, se rétracte et durcit.
+- **Le repos** détend le gluten et laisse l'eau se répartir : la pâte s'abaisse mieux et ne se rétracte pas à la cuisson.
+- **Cuire à blanc** (avec des billes) fixe la forme et sèche le fond avant une garniture humide.
 
-## Deux méthodes de mélange
+## Points critiques d'hygiène {.hygiene}
 
-| Méthode | Comment | Résultat |
+| Point | Règle | Pourquoi et source |
 | --- | --- | --- |
-| **Sablage** | Frotter beurre froid et farine entre les mains jusqu'à obtenir un sable, puis ajouter le liquide | Pâte **très friable** |
-| **Crémage** (ou méthode d'Escoffier) | Mélanger beurre mou et liquides, puis ajouter la farine | Pâte plus **souple**, facile à abaisser |
+| Pâte crue | Au froid entre 0 et +3 °C, filmée, étiquetée ; 48 heures environ (repère du manuel) ; se congèle | Beurre et œufs crus |
+| Pièces cuites garnies de crème | Au froid, 24 à 48 heures | Crèmes aux œufs : milieu favorable aux bactéries |
+| Œufs | Cassés à part, DLC contrôlée ; ovoproduits pasteurisés en collectivité | Salmonelles |
+| Allergènes | Gluten, lait, œufs ; fruits à coque selon les recettes | Règlement (UE) n° 1169/2011 |
 
-Dans tous les cas : **travailler le moins possible** la pâte une fois la farine mouillée.
+## Critères de réussite {.criteres}
 
-## La version CAP d'aujourd'hui {.critique}
+- **Pâte** lisse, souple, qui ne colle pas.
+- **Fond** d'épaisseur régulière (environ 3 mm), sans trous, bords nets.
+- **Cuite à blanc** dorée et sèche, sans rétraction.
 
-Repère courant : **250 g de farine**, **125 g de beurre**, 5 g de sel, 1 jaune ou 1 œuf, 5 à 6 cL d'eau froide. C'est la même proportion qu'Escoffier : **deux fois plus de farine que de beurre**.
+## Dressage {.dressage}
 
-## La science {.science}
+La pâte se **fonce** dans un cercle beurré : abaisser à environ 3 mm, rouler sur le rouleau, poser sur le cercle, faire tomber dans les angles sans étirer, couper l'excédent au rouleau, **piquer** le fond. Pour les tartes aux fruits crus ou à la crème, cuire à blanc ; pour les quiches, précuire.
 
-- Le **gluten** se forme quand la farine est mouillée et pétrie : il rend la pâte élastique. Une pâte brisée doit en développer **peu** (sinon elle se rétracte à la cuisson et devient dure).
-- Le **beurre** enrobe les grains de farine et limite le gluten : c'est lui qui rend la pâte **friable**.
-- Le **repos** au froid détend le gluten et raffermit le beurre : la pâte s'abaisse mieux et se rétracte moins.
+## Les versions {.versions}
 
-## Foncer un cercle
+| Pâte | Composition (Escoffier, convertie) | Usage |
+| --- | --- | --- |
+| **À foncer ordinaire** (n° 2356) | 450 g de farine, 5 g de sel, 19 cL d'eau froide, 225 g de beurre ramolli (davantage l'hiver) | Tartes, quiches, tourtes |
+| **Fine à foncer** (n° 2358) | 450 g de farine, 9 g de sel, 43 g de sucre glace, 1 œuf, 14 cL d'eau froide, 280 g de beurre | Tartes aux fruits |
+| **À pâté** (n° 2359) | 450 g de farine, 115 g de beurre, 1 œuf, 9 g de sel, 14 cL d'eau | Pâtés en croûte (voir [la pâte à pâté](fiche:pate-a-pate)) |
 
-1. Abaisser la pâte à environ **3 mm**, un peu plus grande que le cercle.
-2. La rouler sur le rouleau et la dérouler sur le cercle beurré posé sur une plaque.
-3. **Faire descendre** la pâte dans l'angle sans l'étirer, avec une petite boule de pâte.
-4. Passer le rouleau sur le cercle pour couper l'excédent ; **pincer** le bord si on veut.
-5. **Piquer** le fond à la fourchette ; remettre au froid 15 minutes avant de cuire.
+## Conservation {.conservation}
 
-## Hygiène {.hygiene}
-
-- Pâte crue : au froid (0 à +3 °C), filmée, 48 h environ ; elle se congèle très bien.
-- Une tarte à la crème (quiche) se garde au froid après cuisson et refroidissement rapide.
+- **Crue** : 48 heures au froid, filmée ; se congèle en boule aplatie.
+- **Fonds cuits** : quelques jours dans une boîte hermétique.
 
 ## Adaptations {.adaptations}
 
-- **Sans gluten** : mélange de farines de riz et de maïs, fécule, et un peu de gomme de guar ou de psyllium ; pâte plus fragile.
-- **Sans lactose** : margarine ou huile (pâte à l'huile, plus cassante).
-- **Végétalien** : sans œuf (version ordinaire d'Escoffier) et margarine.
+- **Sans lactose** : matière grasse végétale.
+- **Sans gluten** : farine de riz, fécule, poudre d'amande ; pâte plus fragile, à abaisser entre deux papiers.
+- **Au robot** : sabler beurre et farine, ajouter l'eau, arrêter dès que la pâte se rassemble.
+
+## Rien ne se perd {.antigaspi}
+
+- **Chutes** : tartelettes, petits sablés salés au fromage, couvercles de tourtes.
+- **Pâte en trop** : congelée.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Pâte qui se rétracte | Trop travaillée, pas reposée | Fraser deux fois, repos au froid | — |
+| Pâte élastique, dure | Trop pétrie, trop d'eau | Mélanger juste ce qu'il faut | — |
+| Fond qui gonfle | Pas piqué, pas de billes | Piquer, cuire à blanc avec billes | — |
+| Fond détrempé | Pas cuit à blanc | Cuire à blanc, dorer à l'œuf | — |
 
 ## À savoir pour l'examen {.examen}
 
-- Le CAP demande une **pâte de base** dans l'une des deux recettes de l'épreuve pratique : la pâte brisée est la plus fréquente.
-- Savoir **fraiser**, **foncer**, **cuire à blanc**.
+- Réaliser une **pâte brisée**, **foncer** un cercle et **cuire à blanc**.
 
-## À retenir {.retenir}
+## Questions possibles du jury {.jury}
 
-| Point | Repère |
-| --- | --- |
-| Proportion | 2 de farine pour 1 de beurre |
-| Travail | Le moins possible, fraiser 1 ou 2 fois |
-| Repos | Au froid, au moins 1 h |
-| Épaisseur | Environ 3 mm |
-| Cuire à blanc | Papier et billes, environ 180 °C |
+- **Pourquoi laisser reposer la pâte ?** Pour détendre le gluten : elle ne se rétracte pas à la cuisson.
+- **Qu'est-ce que fraser ?** Écraser la pâte sous la paume pour la rendre homogène sans la pétrir.
+- **Pourquoi cuire à blanc ?** Pour fixer la forme et sécher le fond avant une garniture humide.
 
-## Erreurs à éviter
+## Compléments du manuel {.complements}
 
-- Pétrir longtemps : pâte élastique qui se rétracte.
-- Trop d'eau : pâte collante et dure.
-- Étirer la pâte en fonçant : elle se rétracte à la cuisson.
+- **Cuisson à blanc** : environ 180 °C, 20 minutes avec billes, puis 5 à 10 minutes sans (repère du manuel).
+- **Conversion** : 1 livre = 450 g ; ⅙ once = 5 g ; ⅓ pinte = 19 cL ; ½ livre = 225 g.
 
 ## Vocabulaire
 
+- **Pâte brisée** (en : *shortcrust pastry*) : pâte friable.
+- **Fraser** : écraser la pâte sous la paume.
 - **Foncer** : garnir un moule de pâte.
-- **Fraiser** : écraser la pâte avec la paume pour l'homogénéiser.
-- **Abaisser** : étaler au rouleau ; l'**abaisse** est la pâte étalée.
-- **Cuire à blanc** : cuire un fond de tarte vide, lesté.
+- **Cuire à blanc** (en : *to blind bake*) : cuire un fond sans garniture.
+- **Abaisse** : pâte étalée.
+
+## Voir aussi {.voir}
+
+- [Pâte sucrée et sablée](fiche:pate-sucree-sablee) · [La pâte à pâté](fiche:pate-a-pate) · [La quiche](fiche:appareil-creme-prise) · [La pâte feuilletée](fiche:pate-feuilletee)
+
+## À retenir {.retenir}
+
+| Point | À retenir |
+| --- | --- |
+| Proportion | 450 g de farine, 225 g de beurre, 5 g de sel, 19 cL d'eau |
+| Geste | Fraser deux fois |
+| Repos | Au moins 1 h, jusqu'à une journée |
+| Épaisseur | Environ 3 mm |
+| À blanc | Billes, environ 180 °C |
 
 ## Sources {.sources}
 
-- A. Escoffier, *Le Guide culinaire*, 1903 ; *A Guide to Modern Cookery*, Heinemann, Londres, 1907, n° 2356 (pâte à foncer ordinaire), 2358 (pâte fine à foncer), 2359 (pâte à dresser), et fonds de flan cuits à blanc ; Project Gutenberg n° 71395.
-- Référentiel du CAP Cuisine (Éduscol) : pâte de base à l'épreuve EP2 ; cuire à blanc des fonds de tartes.
+- A. Escoffier, *Le Guide culinaire*, Paris, 1903 ; traduction anglaise abrégée *A Guide to Modern Cookery*, Londres, Heinemann, 1907, chapitre I (Project Gutenberg n° 71395), n° 2356 (pâte à foncer ordinaire), 2358 (pâte fine à foncer), 2359 (pâte à pâté), 2393 (fonds de tartelettes cuits à blanc).
+- Référentiel du CAP Cuisine (Éduscol, annexe VI) : pâtes de base (brisée, sucrée, feuilletée, à choux, levée), biscuits et génoise, cuire à blanc un fond de tarte.

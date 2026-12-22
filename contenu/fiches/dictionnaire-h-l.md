@@ -46,7 +46,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **IGP** : Indication géographique protégée. → [Les herbes de Provence](fiche:herbes-de-provence), [Le poivre de Penja (IGP)](fiche:poivre-penja)
 - **Œil de perdrix** : Petit trou dans la pâte. → [Le beaufort (AOP)](fiche:beaufort)
 - **Œillet** : Bassin d'argile où le sel cristallise. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
-- **Imbiber** : Humecter de sirop. → [Génoise](fiche:genoise), [Pâte à savarin et baba au rhum](fiche:savarin-baba)
+- **Imbiber** : Humecter de sirop. → [Génoise](fiche:genoise), [Pâte à savarin et pâte à baba](fiche:savarin-baba)
 - **Indice de remplissage** (en : *meat index*) : Rapport entre le poids de chair et le poids total. → [Les huîtres](fiche:les-huitres)
 - **Infuser** (en : *to infuse*) : Laisser des aromates dans un liquide chaud hors du feu. → [Bouillon de légumes aromatique](fiche:bouillon-legumes)
 - **Injera** : Galette de teff fermentée. → [Le berbéré](fiche:berbere)

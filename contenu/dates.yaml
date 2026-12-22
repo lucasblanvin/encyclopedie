@@ -43,7 +43,7 @@ beurre-blanc: {publie: avant-reprise, revu: 2026-12-22}
 beurre-matieres-grasses: {publie: avant-reprise, revu: 2026-12-17}
 beurres-composes: {publie: avant-reprise, revu: 2026-12-22}
 bibliographie: {publie: avant-reprise}
-biscuits: {publie: avant-reprise}
+biscuits: {publie: avant-reprise, revu: 2026-12-22}
 bistronomie-naturalite: {publie: avant-reprise}
 black-cod-miso-nobu: {publie: avant-reprise}
 blanchir-cuire-anglaise: {publie: 2026-12-22}
@@ -138,13 +138,13 @@ court-bouillon-nage: {publie: avant-reprise, revu: 2026-12-22}
 couscous-medfoun: {publie: avant-reprise}
 couts-prix-de-vente: {publie: avant-reprise}
 crema-catalana: {publie: avant-reprise}
-creme-amande-frangipane: {publie: avant-reprise}
-creme-anglaise: {publie: avant-reprise}
-creme-au-beurre: {publie: avant-reprise}
+creme-amande-frangipane: {publie: avant-reprise, revu: 2026-12-22}
+creme-anglaise: {publie: avant-reprise, revu: 2026-12-22}
+creme-au-beurre: {publie: avant-reprise, revu: 2026-12-22}
 creme-caramel: {publie: avant-reprise}
-creme-chantilly: {publie: avant-reprise}
+creme-chantilly: {publie: avant-reprise, revu: 2026-12-22}
 creme-glacee-vanille-gaudin: {publie: avant-reprise}
-creme-patissiere: {publie: avant-reprise}
+creme-patissiere: {publie: avant-reprise, revu: 2026-12-22}
 croissant-kayser: {publie: avant-reprise}
 croque-monsieur-brahimi: {publie: avant-reprise}
 crottin-de-chavignol: {publie: avant-reprise, revu: 2026-12-18}
@@ -255,7 +255,7 @@ gelees-clarification: {publie: 2026-12-22}
 gelifiants: {publie: avant-reprise}
 genievre: {publie: 2026-12-19, revu: 2026-12-20}
 genievre-moutarde-graines: {publie: avant-reprise, revu: 2026-12-19}
-genoise: {publie: avant-reprise}
+genoise: {publie: avant-reprise, revu: 2026-12-22}
 gibier-poil-produit: {publie: 2026-12-17, revu: 2026-12-18}
 gingembre: {publie: 2026-12-19, revu: 2026-12-20}
 girofle-muscade: {publie: avant-reprise, revu: 2026-12-19}
@@ -372,7 +372,7 @@ melanges-france: {publie: avant-reprise, revu: 2026-12-19}
 melanges-orient-maghreb: {publie: avant-reprise, revu: 2026-12-19}
 melasse-grenade: {publie: 2026-12-19, revu: 2026-12-20}
 menthe: {publie: 2026-12-19, revu: 2026-12-20}
-meringues: {publie: avant-reprise}
+meringues: {publie: avant-reprise, revu: 2026-12-22}
 mexique: {publie: avant-reprise}
 michel-guerard: {publie: avant-reprise}
 miso-shiru: {publie: avant-reprise}
@@ -427,16 +427,16 @@ parmentier-cochon-miso-bauduret: {publie: avant-reprise}
 parmigiano-reggiano: {publie: avant-reprise, revu: 2026-12-18}
 pasteis-nata-van-der-kroft: {publie: avant-reprise}
 pasteuriser-sous-vide: {publie: 2026-12-22}
-pate-a-choux: {publie: avant-reprise}
+pate-a-choux: {publie: avant-reprise, revu: 2026-12-22}
 pate-a-pate: {publie: 2026-12-22}
 pate-brioche: {publie: avant-reprise}
-pate-brisee: {publie: avant-reprise}
-pate-crepes-frire: {publie: avant-reprise}
+pate-brisee: {publie: avant-reprise, revu: 2026-12-22}
+pate-crepes-frire: {publie: avant-reprise, revu: 2026-12-22}
 pate-croute-le-guen-geffroy: {publie: avant-reprise}
 pate-de-campagne-blanc: {publie: avant-reprise}
-pate-feuilletee: {publie: avant-reprise}
+pate-feuilletee: {publie: avant-reprise, revu: 2026-12-22}
 pate-grand-mere-verot: {publie: avant-reprise}
-pate-sucree-sablee: {publie: avant-reprise}
+pate-sucree-sablee: {publie: avant-reprise, revu: 2026-12-22}
 pates-fraiches: {publie: avant-reprise, revu: 2026-12-22}
 pates-seches-produit: {publie: 2026-12-17, revu: 2026-12-18}
 paul-bocuse: {publie: avant-reprise}
@@ -574,7 +574,7 @@ sauge: {publie: 2026-12-19, revu: 2026-12-20}
 saumon-oseille-troisgros: {publie: avant-reprise}
 saute-veau-marengo: {publie: avant-reprise}
 sauter: {publie: avant-reprise, revu: 2026-12-22}
-savarin-baba: {publie: avant-reprise}
+savarin-baba: {publie: avant-reprise, revu: 2026-12-22}
 sciences-aliments: {publie: avant-reprise}
 securite-cuisine: {publie: avant-reprise}
 sel-nitrite: {publie: avant-reprise}
@@ -590,7 +590,7 @@ shirley-temple: {publie: avant-reprise}
 shiso: {publie: 2026-12-19, revu: 2026-12-20}
 siphon-chevre-bouttier: {publie: avant-reprise}
 sirop-erable: {publie: 2026-12-19, revu: 2026-12-20}
-sirops-caramel: {publie: avant-reprise}
+sirops-caramel: {publie: avant-reprise, revu: 2026-12-22}
 sole-bonne-femme: {publie: avant-reprise}
 sole-meuniere: {publie: avant-reprise}
 som-tam: {publie: avant-reprise}
