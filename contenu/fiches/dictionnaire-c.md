@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 199 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 201 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -104,6 +104,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chlorophylle** : Pigment vert. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
 - **Chlorure de sodium** : Le sel de cuisine. → [Les sels](fiche:les-sels)
 - **Chocolat de couverture** : Chocolat riche en beurre de cacao, pour la pâtisserie. → [Le chocolat chaud](fiche:chocolat-chaud)
+- **Choron** : Béarnaise tomatée. → [La sauce béarnaise et ses dérivées](fiche:sauce-bearnaise)
 - **Chou cabus** (en : *white cabbage*) : Chou pommé lisse et serré. → [Les choux](fiche:choux)
 - **Chou de Milan** (en : *savoy cabbage*) : Chou pommé à feuilles cloquées. → [Les choux](fiche:choux)
 - **Christophine** : Chayote. → [Le curry en poudre et le colombo](fiche:curry-colombo)
@@ -115,7 +116,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Citrouille** (en : *pumpkin*) : Courge ronde de l'espèce *Cucurbita pepo*. → [Les courges](fiche:courges-produit)
 - **Civet** (en : *civet, game stew*) : Ragoût au vin rouge lié au sang. → [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit), [Lier aux protéines : jaunes et crème, sang, corail, foie](fiche:liaisons-proteines)
 - **Claire** (en : *claire, oyster pond*) : Bassin d'affinage peu profond. → [Les huîtres](fiche:les-huitres)
-- **Clarifier** (en : *to clarify*) : Rendre limpide (beurre, consommé). → [Les beurres composés et les beurres cuits](fiche:beurres-composes), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [L'œuf de poule](fiche:oeuf)
+- **Clarifier** (en : *to clarify*) : Rendre limpide (beurre, consommé). → [La gelée ordinaire et la clarification](fiche:gelees-clarification), [L'œuf de poule](fiche:oeuf)
 - **Cloth-bound** : Bandé de toile. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Clouter** : Piquer de clous de girofle. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
 - **Coagulation** : Prise des protéines sous l'effet de la chaleur ou d'un acide (œuf qui cuit, lait qui caille). → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise), [Sciences appliquées aux aliments](fiche:sciences-aliments)
@@ -206,6 +207,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cuisson combinée** : Coloration puis cuisson humide. → [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Cul-de-poule** : Bassine ronde à fond arrondi, en inox, pour mélanger et fouetter. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Culotter** : Créer une couche protectrice en chauffant de l'huile. → [Wok et plancha : sauter à très haute température](fiche:wok-plancha)
+- **Cumberland** : Sauce à la gelée de groseille et au porto. → [Les sauces froides classiques : gribiche, ravigote, Cumberland, raifort](fiche:sauces-froides-classiques)
 - **Cumin des prés** : Le carvi. → [Le carvi](fiche:carvi), [Le cumin](fiche:cumin)
 - **Cuminaldéhyde** : Molécule aromatique du cumin. → [Le cumin](fiche:cumin)
 - **Curcumine** : Pigment jaune du curcuma (E100). → [Le curcuma](fiche:curcuma)

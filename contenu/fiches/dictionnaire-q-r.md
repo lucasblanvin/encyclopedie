@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 79 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 81 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -35,20 +35,21 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ragoût** : Pièces de viande cuites dans un liquide lié, à couvert ; brun (avec coloration) ou blanc. → [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
 - **Raidir** : Saisir sans colorer pour raffermir. → [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
 - **Raie** : Ligne de charbon végétal au cœur du morbier. → [Le morbier (AOP)](fiche:morbier)
-- **Raifort** : Racine piquante de la famille de la moutarde. → [Les condiments du monde : ketchup, Worcestershire, sauces piquantes, harissa, chutneys](fiche:condiments-du-monde)
+- **Raifort** : Racine piquante de la famille de la moutarde. → [Les condiments du monde : ketchup, Worcestershire, sauces piquantes, harissa, chutneys](fiche:condiments-du-monde), [Les sauces froides classiques : gribiche, ravigote, Cumberland, raifort](fiche:sauces-froides-classiques)
 - **Rance** (en : *rancid*) : Goût âcre d'une graisse oxydée. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Rancio** : Goût de noix des vins vieillis à l'air (Banyuls). → [Les vinaigres de vin et de cidre, et la méthode d'Orléans](fiche:vinaigres-vin-cidre)
 - **Rancir** : S'oxyder et prendre un mauvais goût. → [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
 - **Râpe à muscade** : Petite râpe fine. → [La noix de muscade et le macis](fiche:muscade-macis)
 - **Raphia** (en : *raffia*) : Fibre de palmier pour lier. → [Le banon (AOP)](fiche:banon)
 - **Ras el hanout** : « Tête de la boutique », mélange d'épices. → [Le Maroc](fiche:maroc), [Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (ras el hanout, za'atar, baharat, dukkah, berbéré…)](fiche:melanges-orient-maghreb), [Le ras el hanout](fiche:ras-el-hanout)
+- **Ravigote** : Vinaigrette aux câpres et aux herbes. → [Les sauces froides classiques : gribiche, ravigote, Cumberland, raifort](fiche:sauces-froides-classiques)
 - **Rayon** : Plaque d'alvéoles de cire. → [Le miel](fiche:le-miel)
 - **Re-blocher** : Traire une seconde fois (savoyard). → [Le reblochon ou reblochon de Savoie (AOP)](fiche:reblochon)
 - **Réaction de Maillard** : Réaction entre sucres et protéines, à la chaleur, qui donne aux aliments leur couleur brune et leurs arômes grillés. → [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson), [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Réactions de Maillard** : Brunissement par réaction entre sucres et acides aminés. → [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
 - **Recado rojo** : Pâte d'achiote du Yucatán. → [Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou), [Le roucou (achiote)](fiche:roucou)
 - **Rectifier** : Corriger l'assaisonnement après avoir goûté. → [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
-- **Réduction** : Liquide évaporé pour concentrer le goût. → [L'estragon](fiche:estragon), [Les vinaigres](fiche:les-vinaigres)
+- **Réduction** : Liquide évaporé pour concentrer le goût. → [L'estragon](fiche:estragon), [Les vinaigres](fiche:les-vinaigres), [La sauce béarnaise et ses dérivées](fiche:sauce-bearnaise)
 - **Réduction aromatique** : Échalote et vin réduits, base de sauce. → [L'espagnole et les sauces brunes](fiche:sauces-brunes)
 - **Réduire** : Faire évaporer pour concentrer. → [La mélasse de grenade](fiche:melasse-grenade), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire)
 - **Référentiel** : Texte officiel qui décrit le diplôme, les compétences et les épreuves. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
@@ -59,6 +60,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Remontée en température** : Hausse de température au centre pendant le repos. → [Contrôler la cuisson d'une viande : appoints, toucher, sonde, repos](fiche:controler-cuisson-viande)
 - **Remoudou** : De *rimoude*, retraire (wallon). → [Le fromage de Herve (AOP)](fiche:herve)
 - **Remouillage** : Second fond obtenu en recuisant les os. → [Fond brun de veau](fiche:fond-brun-veau)
+- **Rémoulade** : Mayonnaise relevée à la moutarde. → [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Rendement** : Part utilisable d'un produit. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets)
 - **Repassé** : Crottin très affiné, sec et dur. → [Le crottin de Chavignol ou chavignol (AOP)](fiche:crottin-de-chavignol)
 - **Repos** : Temps d'attente après cuisson. → [Découper une volaille cuite : poulet rôti, canard, en cuisine ou en salle](fiche:decouper-volaille-cuite)

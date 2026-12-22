@@ -274,11 +274,11 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Liaisons | Lier à l'amidon ; Lier aux protéines ; Réduire et monter au beurre | Fait (22/12/2026) |
 | Sauces mères et dérivées | Béchamel ; Velouté ; Espagnole et sauces brunes ; Sauce tomate ; Sauces de poisson | Fait (22/12/2026) |
 | Sauces mères et dérivées | Sauce américaine et coulis de crustacés | À créer |
-| Sauces émulsionnées | Hollandaise ; Béarnaise ; Beurre blanc ; Mayonnaise | À réécrire |
-| Sauces émulsionnées | Comprendre les émulsions (pourquoi elles tiennent, tranchent, se rattrapent) | À créer |
-| Beurres composés | Les beurres composés et les beurres cuits | À réécrire |
-| Sauces froides et vinaigrettes | La vinaigrette et les sauces froides | À réécrire |
-| Sauces froides et vinaigrettes | Les sauces froides classiques (gribiche, ravigote, verte, Cumberland, raifort) | À créer |
+| Sauces émulsionnées | Hollandaise ; Béarnaise ; Beurre blanc ; Mayonnaise | Fait (22/12/2026) |
+| Sauces émulsionnées | Comprendre les émulsions (pourquoi elles tiennent, tranchent, se rattrapent) | Fait (22/12/2026) |
+| Beurres composés | Les beurres composés et les beurres cuits | Fait (22/12/2026) |
+| Sauces froides et vinaigrettes | La vinaigrette et les sauces froides | Fait (22/12/2026) |
+| Sauces froides et vinaigrettes | Les sauces froides classiques (gribiche, ravigote, verte, Cumberland, raifort) | Fait (22/12/2026) |
 | Sauces modernes | Sauce vierge | À réécrire |
 | Sauces modernes | Les sauces d'aujourd'hui (jus, émulsions, huiles, beurres montés) | À créer |
 | Sauces du monde | Chimichurri ; Romesco ; Nuoc cham ; Toum ; Chermoula | À réécrire |
@@ -334,6 +334,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 22/12/2026 | 4 | Fonds, sauces et potages, lot 3 (8 fiches) : Hollandaise, Béarnaise, Mayonnaise (Escoffier), Beurre blanc (Michel Roux Jr), Beurres composés, Vinaigrette refaites ; créées : Comprendre les émulsions, Les sauces froides classiques |
 | 22/12/2026 | 4 | Fonds, sauces et potages, lot 2 (8 fiches) : Lier à l'amidon, Lier aux protéines, Réduire et monter au beurre, Béchamel, Velouté, Sauce tomate (recettes d'Escoffier), Sauces brunes, Sauces de poisson refaites |
 | 22/12/2026 | 4 | Fonds, sauces et potages : inventaire (40 fiches) et lot 1 (10 fiches) : fonds blancs de veau et de volaille, fond brun de veau, fumet, court-bouillons, bouillon de légumes, glaces et demi-glace, jus de veau refaits ; créés : Les autres fonds bruns, La gelée et la clarification |
 | 22/12/2026 | 4 | Cuissons, lot 4 (11 fiches) : La cuisine au feu, Sous vide, Les cuissons des œufs, Les cuissons des légumes, Riz, Pâtes, Pommes de terre refaites ; créées : Pasteuriser et refroidir sous vide, Omelettes et œufs brouillés, Les purées de légumes, Cuire les céréales et les graines. Partie Les cuissons complète (28 fiches) |

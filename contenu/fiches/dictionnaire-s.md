@@ -14,7 +14,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 ## S
 
-- **Sabayon** : Jaunes fouettés et cuits jusqu'à devenir mousseux et crémeux. → [La sauce béarnaise](fiche:sauce-bearnaise), [La sauce hollandaise](fiche:sauce-hollandaise), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson)
+- **Sabayon** (en : *sabayon*) : Jaunes fouettés à chaud jusqu'à épaissir. → [La sauce hollandaise et ses dérivées](fiche:sauce-hollandaise), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson)
 - **Sablage** : Frotter beurre froid et farine en un sable. → [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
 - **Sabzi** : Plat de légumes. → [L'Inde](fiche:inde)
 - **Saccharose** : Le sucre de table, fait de glucose et de fructose liés. → [Les sucres et produits sucrants](fiche:sucres)

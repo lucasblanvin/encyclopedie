@@ -1,6 +1,14 @@
 {
- "version": "05bf029b9c",
+ "version": "b665f57068",
  "nouveautes": [
+  {
+   "date": "2026-12-22",
+   "titre": "Les techniques (23) : sauces émulsionnées, beurres et sauces froides",
+   "details": [
+    "Refaites : hollandaise, béarnaise et mayonnaise (Escoffier), beurre blanc (d'après Michel Roux Jr), beurres composés et cuits, vinaigrette",
+    "Nouvelles : comprendre les émulsions (pourquoi une sauce tranche et comment la rattraper) ; les sauces froides classiques (gribiche, ravigote, Cumberland, raifort)"
+   ]
+  },
   {
    "date": "2026-12-22",
    "titre": "Les techniques (22) : liaisons et sauces mères reprises",
@@ -1630,5 +1638,5 @@
    ]
   }
  ],
- "fiches": 670
+ "fiches": 672
 }

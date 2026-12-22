@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 167 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 168 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -131,7 +131,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gerle** : Cuve en bois où l'on reçoit et caille le lait. → [Le salers (AOP)](fiche:salers)
 - **Germe** (en : *germ*) : Partie du grain qui donnerait la plante. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Germon**, **thon blanc** (en : *albacore, longfin tuna*) : Thon à chair claire ; attention, l'« albacore » des Anglais est notre germon. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
-- **Ghee** : Beurre clarifié indien. → [Les feuilles de curry](fiche:feuilles-curry), [Les huiles du monde : sésame, moutarde, coco, palme, avocat, beurre de karité](fiche:huiles-du-monde), [L'Inde](fiche:inde)
+- **Ghee** : Beurre clarifié indien. → [Les beurres composés, clarifiés et cuits](fiche:beurres-composes), [Les feuilles de curry](fiche:feuilles-curry), [Les huiles du monde : sésame, moutarde, coco, palme, avocat, beurre de karité](fiche:huiles-du-monde), [L'Inde](fiche:inde)
 - **Ghormeh sabzi** : Ragoût persan aux herbes. → [Le citron noir](fiche:citron-noir)
 - **Gianduiotto** : Bonbon de gianduja turinois. → [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)
 - **Gianduja** : Noisettes, chocolat et sucre. → [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)
@@ -170,6 +170,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Grelot** (en : *pearl onion, button onion*) : Petit oignon rond. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Gremolata** : Persil, ail et zeste de citron hachés (Italie). → [Le persil](fiche:persil)
 - **Grenadin** (en : *grenadin of veal*) : Petite tranche épaisse de filet de veau. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes), [Le veau](fiche:veau)
+- **Gribiche** : Sauce froide aux jaunes durs. → [Les sauces froides classiques : gribiche, ravigote, Cumberland, raifort](fiche:sauces-froides-classiques)
 - **Griffe** : Main qui guide, doigts repliés. → [Tenir son couteau et sa planche : la base de tous les taillages](fiche:tenue-couteau-planche)
 - **Grignons** : Résidus solides du pressage. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
 - **Griller** : Cuire par contact avec une source de chaleur vive (gril, plancha, braise), sans liquide. → [Griller : grille, gril strié, salamandre, braises](fiche:griller)

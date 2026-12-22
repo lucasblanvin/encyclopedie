@@ -1,22 +1,24 @@
 ---
 id: beurres-composes
 type: technique
-titre: Les beurres composés et les beurres cuits
+charte: 2
+titre: "Les beurres composés, clarifiés et cuits"
 niveau: CAP
-difficulte: 1
-resume: Beurre maître d'hôtel, Bercy, d'escargot, colbert ; beurre clarifié, noisette, noir ; recettes d'Escoffier et usages.
+difficulte: 2
+badges: [examen, classique]
+resume: "Faire un beurre pommade et les beurres composés d'Escoffier (maître d'hôtel, Bercy, Colbert, Montpellier, noisette, de crustacés, d'écrevisses, rouge, manié), les beurres d'escargot et d'anchois ; clarifier un beurre ; faire un beurre noisette, noir, meunière ; ghee."
 saisons: [toute-annee]
-allergenes: [lait]
-tags: [beurre composé, maître d'hôtel, beurre clarifié, beurre noisette, grillade, escoffier, examen]
+allergenes: [lait, crustaces, poissons, fruits-a-coque]
+tags: [beurre composé, maître d'hôtel, beurre clarifié, beurre noisette, meunière, examen]
 ---
-Un **beurre composé** est un beurre **pommade** (ramolli) auquel on mélange des aromates : herbes, échalote, ail, épices, citron, crustacés. Il se sert **cru** sur une grillade, ou fond sur un plat chaud. « Réaliser des beurres composés crus » est une technique du CAP. Les **beurres cuits** (clarifié, noisette, noir) sont des beurres transformés par la chaleur.
+Un **beurre composé** est un beurre **pommade** (ramolli) auquel on mélange des aromates : herbes, échalote, ail, épices, citron, crustacés. Il se sert **cru** sur une grillade ou fond sur un plat chaud. Les **beurres cuits** (clarifié, noisette, noir, meunière) sont transformés par la chaleur. « Réaliser des beurres composés » est une technique du CAP. Le produit lui-même est dans [Le beurre et les matières grasses](fiche:beurre-matieres-grasses).
 
-## Le geste de base
+## Pourquoi ça marche {.science}
 
-1. Mettre le beurre en **pommade** : le laisser ramollir à température ambiante, puis le travailler à la spatule jusqu'à la consistance d'une crème épaisse (sans le faire fondre).
-2. Incorporer les aromates.
-3. Rouler en **boudin** dans du papier sulfurisé ou du film, serrer, mettre au froid.
-4. Détailler en **rondelles** au moment du service.
+- **Le beurre** contient environ 82 % de matière grasse, 16 % d'eau, et des protéines et sucres du lait.
+- **En pommade**, le beurre est assez souple pour absorber les aromates sans fondre : fondu, il se sépare et ne reprend pas sa texture.
+- **Le beurre noisette** : vers 120 à 150 °C, les protéines et les sucres du lait brunissent (réaction de Maillard) et sentent la noisette ; plus loin, ils brûlent.
+- **Le beurre clarifié** n'a plus de protéines ni d'eau : il supporte une température bien plus haute sans brûler ; il perd environ 20 % de son poids.
 
 ## Les beurres composés d'Escoffier
 
@@ -24,73 +26,116 @@ Quantités de l'édition anglaise de 1907, converties.
 
 | Beurre | Composition | Pour |
 | --- | --- | --- |
-| **Maître d'hôtel** (n° 150) | 225 g de beurre pommade, 1 cuillerée à soupe de persil haché, sel, poivre, quelques gouttes de citron | Grillades, poissons grillés |
-| **Bercy** (n° 139) | 14 cL de vin blanc sec réduits de moitié avec 28 g d'échalotes hachées, refroidis ; 225 g de beurre ramolli, 1 cuillerée à café de persil, 57 g de moelle de bœuf en dés pochée, sel ; poivre et citron au service. Le beurre doit rester mou, pas fondu | Viandes grillées (entrecôte) |
+| **Maître d'hôtel** (n° 150) | 225 g de beurre en pommade, une cuillerée de persil haché, sel, poivre, quelques gouttes de citron | Grillades, poissons grillés |
+| **Bercy** (n° 139) | 14 cL de vin blanc réduits de moitié avec 28 g d'échalotes blanchies hachées ; 225 g de beurre en pommade, une cuillère à café de persil, 57 g de moelle pochée en dés, sel ; poivre et citron au service ; ne pas faire fondre entièrement | Viandes grillées |
+| **Colbert** (n° 141) | 450 g de beurre maître d'hôtel, 6 cuillerées de glace de viande blonde fondue, une cuillère à café d'estragon haché | Sole Colbert, poissons frits |
+| **Montpellier** (n° 153) | 170 g de cresson, persil, cerfeuil, ciboulette et estragon, 43 g d'échalotes et 14 g d'épinards blanchis 2 min, pressés ; pilés avec une cuillerée de câpres, 115 g de cornichons, une gousse d'ail, 4 filets d'anchois ; 680 g de beurre, 3 jaunes cuits et 2 crus, 23 cL d'huile ; sel, cayenne | Poissons froids, décors |
+| **De noisette** (n° 155) | 225 g de noisettes mondées au four, pilées avec quelques gouttes d'eau, même poids de beurre, passées au tamis | Sauces, hollandaise noisette |
+| **De crevettes** (n° 145), **de homard** (n° 149) | Débris de crevettes, ou corail, carapaces et parties crémeuses du homard, pilés avec le même poids de beurre, passés | Sauces de crustacés |
+| **D'écrevisses** (n° 147) | Carapaces d'écrevisses cuites à la mirepoix, pilées avec le même poids de beurre, passées | Sauce Nantua |
+| **Rouge** (n° 142) | Carapaces séchées au four, réduites en poudre, même poids de beurre fondu au bain-marie, passé dans l'eau glacée | Coloration des sauces |
+| **Manié** (n° 151) | 115 g de beurre et 85 g de farine | Liaison (voir [lier à l'amidon](fiche:liaisons-amidon)) |
 
-## Autres beurres classiques
+**Autres beurres classiques** (pratique courante) : **d'escargot** (ail, échalote, persil, sel, poivre), **d'anchois** (filets d'anchois pilés et passés), **aux herbes**, **au citron**, **au piment d'Espelette**.
 
-| Beurre | Aromates | Pour |
-| --- | --- | --- |
-| **D'escargot** (ou bourguignon) | Ail, échalote, persil haché, sel, poivre | Escargots, moules, cuisses de grenouille |
-| **Colbert** | Maître d'hôtel + glace de viande + estragon | Poissons frits (sole Colbert) |
-| **D'anchois** | Filets d'anchois pilés et passés | Poissons grillés, canapés |
-| **De crustacés** (homard, crevettes) | Carapaces pilées avec le beurre, cuites, passées | Sauces de crustacés (Nantua, homardine) |
-| **Aux herbes, au citron, au piment d'Espelette** | Selon la saison | Poissons, légumes |
+## Matériel
 
-## Les beurres cuits
+- **Spatule**, **cul-de-poule**, **planche**, **couteau**.
+- **Papier sulfurisé** ou **film** pour rouler les boudins.
+- **Mortier** ou **robot** pour les beurres pilés, **tamis**.
+- **Casserole** et **louche** pour clarifier, **passoire fine**.
 
-| Beurre | Comment | Pour |
-| --- | --- | --- |
-| **Clarifié** | Fondre doucement, retirer l'écume, verser le gras jaune en laissant le petit-lait blanc au fond | Sauces émulsionnées (béarnaise), cuissons à feu vif (il ne brûle pas aussi vite) |
-| **Noisette** | Cuire jusqu'à couleur noisette et odeur de noisette grillée ; arrêter aussitôt | Poisson meunière, légumes, pâtisserie (financiers) |
-| **Noir** | Cuire plus loin (brun foncé, pas brûlé), avec vinaigre et câpres | Raie au beurre noir, cervelle |
-| **Meunière** | Beurre noisette + jus de citron + persil haché | Sole, truite meunière |
-| **Ghee** (Inde) | Clarifié et cuit jusqu'à légère coloration, goût de noisette | Cuisine indienne |
+## Les gestes pas à pas
 
-## La science {.science}
+### Le beurre composé cru
 
-- Le beurre contient environ **82 % de matière grasse**, **16 % d'eau** et des **protéines** et sucres du lait. Ce sont ces protéines et sucres qui **brunissent** (beurre noisette) puis **brûlent** vers 120 à 150 °C.
-- Le **beurre clarifié** n'a plus de protéines ni d'eau : il supporte une température bien plus haute (environ 200 °C) sans brûler.
-- Un beurre clarifié **perd environ 20 %** de son poids (l'eau et le petit-lait).
+1. Mettre le beurre en **pommade** : le laisser ramollir, puis le travailler à la spatule jusqu'à la consistance d'une crème épaisse, sans le faire fondre.
+2. Incorporer les aromates (hachés finement, réductions refroidies).
+3. Rouler en **boudin** dans du papier sulfurisé ou du film, serrer, mettre au froid.
+4. Détailler en **rondelles** au moment du service.
+
+### Clarifier un beurre
+
+1. Faire fondre le beurre doucement, sans le remuer.
+2. Retirer l'écume blanche en surface.
+3. Verser la matière grasse jaune et limpide en laissant le **petit-lait** blanc au fond.
+
+### Le beurre noisette, noir, meunière
+
+1. **Noisette** : chauffer le beurre jusqu'à ce qu'il mousse puis prenne une couleur noisette et sente la noisette grillée ; arrêter aussitôt (verser dans un récipient froid).
+2. **Meunière** (Escoffier n° 152) : beurre cuit doucement jusqu'à couleur dorée et odeur de noisette, jus de citron, versé sur le poisson parsemé de persil (voir [la sole meunière](fiche:sole-meuniere)).
+3. **Noir** (n° 154) : cuire le beurre plus loin, jusqu'à ce qu'il fume, ajouter le persil et verser aussitôt ; souvent avec vinaigre et câpres (raie au beurre noir).
+4. **Ghee** (Inde) : beurre clarifié cuit jusqu'à légère coloration, au goût de noisette.
+
+## Critères de réussite {.criteres}
+
+- **Beurre composé** homogène, aromates répartis, boudin régulier.
+- **Beurre clarifié** limpide, sans petit-lait.
+- **Beurre noisette** doré, parfumé, sans brûlé.
 
 ## Hygiène {.hygiene}
 
-- Beurres composés : au froid (0 à +3 °C), filmés, étiquetés ; 2 à 3 jours avec des herbes ou de l'ail frais ; ils se congèlent bien en boudins.
-- Moelle : dégorgée, pochée, refroidie avant d'être mélangée.
+- **Beurres composés** : au froid entre 0 et +3 °C, filmés, étiquetés ; 2 à 3 jours avec des herbes ou de l'ail frais (repère du manuel) ; ils se congèlent bien en boudins.
+- **Moelle** : dégorgée, pochée, refroidie avant d'être mélangée.
+- **Beurres de crustacés** : carapaces très fraîches, cuits, refroidis vite.
 
-## Adaptations {.adaptations}
+## Variantes et dérivés
 
-- **Sans lactose** : beurre clarifié (presque sans lactose, souvent toléré) ou margarine ; huile d'olive aromatisée.
-- **Végétarien** : sans moelle ni anchois. **Halal** : sans vin (Bercy : fond ou vinaigre de cidre).
+- **Beurres d'algues**, **au miso**, **au yuzu** (cuisine d'aujourd'hui).
+- **Beurre blanc refroidi** utilisé comme beurre composé.
+- **Beurres sucrés** (cannelle, miel) en pâtisserie et au petit-déjeuner.
+
+## Recettes d'application {.application}
+
+- [La sole meunière](fiche:sole-meuniere) : beurre meunière.
+- [Griller](fiche:griller) : beurre maître d'hôtel.
+- [La hollandaise](fiche:sauce-hollandaise) : beurre clarifié.
+- [La béchamel](fiche:sauce-bechamel) : sauce Nantua au beurre d'écrevisses.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Beurre composé granuleux ou huileux | Beurre fondu au lieu de pommade | Ramollir sans fondre | Refroidir et retravailler |
+| Beurre noisette brûlé | Feu trop fort, cuisson pas arrêtée | Arrêter dès la couleur noisette, verser dans un récipient froid | Recommencer |
+| Beurre clarifié trouble | Petit-lait versé avec | Verser doucement, laisser le fond | Passer à l'étamine |
+| Herbes noircies | Herbes humides ou hachées trop tôt | Herbes sèches, hachées au dernier moment | — |
 
 ## À savoir pour l'examen {.examen}
 
-- Savoir réaliser un **beurre maître d'hôtel** (pommade, persil, citron, boudin, rondelles).
-- Savoir **clarifier** un beurre et faire un **beurre noisette**.
-- Connaître le beurre **meunière** et le beurre **d'escargot**.
+- Réaliser un **beurre maître d'hôtel** (pommade, persil, citron, boudin, rondelles).
+- **Clarifier** un beurre et faire un **beurre noisette** ; connaître le beurre **meunière** et le beurre **d'escargot**.
 
-## À retenir {.retenir}
+## Questions possibles du jury {.jury}
 
-| Beurre | Repère |
-| --- | --- |
-| Maître d'hôtel | Pommade + persil + citron |
-| Bercy | Réduction échalote vin blanc + moelle |
-| Clarifié | Sans eau ni petit-lait ; perd environ 20 % |
-| Noisette | Couleur et odeur de noisette |
-| Meunière | Noisette + citron + persil |
-
-## Erreurs à éviter
-
-- Faire fondre le beurre au lieu de le mettre en pommade : le beurre composé graine.
-- Laisser brûler un beurre noisette (quelques secondes suffisent) : le transvaser aussitôt.
+- **Qu'est-ce qu'un beurre pommade ?** Un beurre ramolli et travaillé jusqu'à la consistance d'une crème épaisse.
+- **Pourquoi clarifier un beurre ?** Pour retirer l'eau et le petit-lait : il supporte mieux la chaleur.
+- **Qu'est-ce qu'un beurre meunière ?** Un beurre noisette avec du jus de citron, versé sur un poisson persillé.
 
 ## Vocabulaire
 
-- **Pommade** : consistance d'une crème épaisse, obtenue en ramollissant le beurre.
-- **Clarifier** : séparer la matière grasse de l'eau et du petit-lait.
-- **Petit-lait** : partie aqueuse et blanche du beurre fondu.
+- **Beurre pommade** : beurre ramolli, crémeux.
+- **Beurre clarifié** : beurre sans eau ni petit-lait.
+- **Petit-lait** : partie blanche et liquide du beurre fondu.
+- **Beurre noisette** : beurre cuit jusqu'à couleur et odeur de noisette.
+- **Ghee** : beurre clarifié indien.
+
+## Voir aussi {.voir}
+
+- [Le beurre et les matières grasses](fiche:beurre-matieres-grasses) · [La sole meunière](fiche:sole-meuniere) · [La hollandaise](fiche:sauce-hollandaise) · [Monter au beurre](fiche:monter-au-beurre-reduire)
+
+## À retenir {.retenir}
+
+| Point | Repère |
+| --- | --- |
+| Maître d'hôtel | 225 g de beurre, persil, sel, poivre, citron |
+| Pommade | Ramolli, jamais fondu |
+| Clarifier | Écume retirée, petit-lait laissé |
+| Noisette | Couleur et odeur de noisette, arrêter aussitôt |
+| Conservation | Boudin au froid ou congelé |
 
 ## Sources {.sources}
 
-- A. Escoffier, *Le Guide culinaire*, 1903 ; *A Guide to Modern Cookery*, Heinemann, 1907, chap. II, n° 139 (beurre Bercy) et n° 150 (beurre maître d'hôtel) ; Project Gutenberg n° 71395.
-- Référentiel du CAP Cuisine (Éduscol) : réaliser des beurres composés crus.
+- A. Escoffier, *Le Guide culinaire*, Paris, 1903 ; traduction anglaise abrégée *A Guide to Modern Cookery*, Londres, Heinemann, 1907, chapitre I (Project Gutenberg n° 71395), n° 139 à 155 (beurres composés, beurres de crustacés, beurres manié, meunière, noir, noisette).
+- Référentiel du CAP Cuisine (Éduscol, annexe VI, liste des techniques) : réaliser des fonds blancs et bruns, des fumets, des court-bouillons, des glaces, des jus.
+- H. McGee (auteur et chercheur, pas chef), *On Food and Cooking*, Scribner, 2004 : collagène et gélatine, extraction des os, clarté des fonds, réduction et glaces.

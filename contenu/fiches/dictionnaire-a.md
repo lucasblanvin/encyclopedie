@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 100 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 101 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -52,6 +52,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ail des ours** (en : *wild garlic, ramsons*) : *Allium ursinum*, ail sauvage des sous-bois. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Aile de raie** : Nageoire pectorale de la raie. → [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
 - **Ailerons** (en : *wing tips*) : Extrémités des ailes. → [Fond blanc de volaille](fiche:fond-blanc-volaille)
+- **Aïoli** : Émulsion d'ail et d'huile d'olive. → [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Ajwain** : Ajowan. → [L'ajowan](fiche:ajowan)
 - **Akvavit** : Eau-de-vie scandinave au carvi ou à l'aneth. → [Le carvi](fiche:carvi)
 - **Al ajillo** : À l'ail (dans l'huile chaude). → [L'Espagne](fiche:espagne)
@@ -96,7 +97,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Appertisation** : Stérilisation en récipient fermé. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Les conserves et l'appertisation](fiche:conserves-appertisation), [Les procédés de conservation](fiche:procedes-conservation), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
 - **Appoint** : Degré de cuisson d'une viande ([modes de cuisson](fiche:modes-de-cuisson)). → [Contrôler la cuisson d'une viande : appoints, toucher, sonde, repos](fiche:controler-cuisson-viande), [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Apprêt** : Dernière pousse avant cuisson. → [Les levures et poudres levantes](fiche:levures-poudres-levantes), [Pâte à brioche](fiche:pate-brioche)
-- **Aquafaba** (en : *aquafaba*) : Jus de cuisson des pois chiches, qui se monte comme un blanc d'œuf. → [La cuisine végétale](fiche:cuisine-vegetale), [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
+- **Aquafaba** (en : *aquafaba*) : Eau de cuisson des pois chiches, émulsifiant végétal. → [Comprendre les émulsions : pourquoi une sauce tient, tranche et se rattrape](fiche:comprendre-emulsions), [La cuisine végétale](fiche:cuisine-vegetale), [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Araignée** : Écumoire en fil métallique. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire)
 - **Ardence** : Sensation de piquant dans la gorge. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
 - **Ardoise** : Carte courte, changée souvent, écrite à la craie. → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)

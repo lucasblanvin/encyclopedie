@@ -1,141 +1,220 @@
 ---
 id: sauce-bearnaise
-type: technique
-titre: La sauce béarnaise
+type: recette
+charte: 2
+titre: "La sauce béarnaise et ses dérivées"
 niveau: CAP
-difficulte: 2
-resume: Réduction d'échalote, d'estragon et de vinaigre, jaunes en sabayon, beurre ; la sœur de la hollandaise. Recette fidèle d'Escoffier, version CAP, sauces Choron, Foyot, paloise.
+difficulte: 3
+badges: [examen, classique]
+fidelite: fidele
+chef: auguste-escoffier
+resume: "Réduction d'échalote, d'estragon, de cerfeuil et de vinaigre à la mignonnette, jaunes montés en sabayon, beurre fondu, herbes fraîches et cayenne : la grande sauce des grillades. Recette fidèle d'Escoffier (1907), avec les dérivées (Choron, Foyot, paloise)."
 saisons: [toute-annee]
 allergenes: [oeufs, lait]
-tags: [sauce, émulsion, béarnaise, sabayon, estragon, escoffier, examen]
-usages: Viandes grillées (entrecôte, filet, côte de bœuf), poissons grillés ; base des sauces Choron, Foyot, paloise
+classement: "France › National › Cuisine classique › Toute l'année"
+tags: [sauce, émulsion, béarnaise, estragon, Escoffier, examen]
 recette:
-  rendement: {valeur: 4, unite: couverts}
+  rendement:
+    valeur: 5
+    unite: couverts
   grammage: environ 60 g de sauce par couvert
   temps_actif: 25
   temps_total: 25
-  materiel: [Sauteuse à fond épais ou cul-de-poule, fouet, bain-marie, thermomètre-sonde, chinois]
+  materiel:
+  - Sauteuse à fond épais ou cul-de-poule
+  - fouet
+  - bain-marie
+  - thermomètre-sonde
+  - chinois
   ingredients:
-    - groupe: Réduction
-      items:
-        - {id: echalote, nom: Échalote hachée, qte: 1, unite: cuillère à café}
-        - {id: estragon, nom: Tiges d'estragon hachées, qte: 57, unite: g}
-        - {id: cerfeuil, nom: Cerfeuil haché, qte: 85, unite: g}
-        - {id: vinaigre, nom: Vinaigre (d'estragon de préférence), qte: 4, unite: cuillère à soupe}
-        - {id: mignonnette, nom: Mignonnette (poivre concassé), qte: 1, unite: pincée}
-        - {id: sel, nom: Sel, qte: 1, unite: pincée}
-    - groupe: Sauce
-      items:
-        - {id: jaunes, nom: Jaunes d'œufs, qte: 5, unite: pièce}
-        - {id: beurre, nom: Beurre fondu, qte: 170, unite: g}
-        - {id: herbes, nom: "Feuilles d'estragon et de cerfeuil hachées (finition)", qte: 1, unite: cuillère à soupe}
-        - {id: cayenne, nom: Piment de Cayenne, qte: 1, unite: pointe}
+  - groupe: Réduction
+    items:
+    - id: echalote
+      nom: Échalote hachée
+      qte: 1
+      unite: cuillère à café
+    - id: estragon
+      nom: Tiges d'estragon hachées
+      qte: 57
+      unite: g
+    - id: cerfeuil
+      nom: Cerfeuil haché
+      qte: 85
+      unite: g
+    - id: vinaigre
+      nom: Vinaigre (d'estragon de préférence)
+      qte: 4
+      unite: cuillère à soupe
+    - id: mignonnette
+      nom: Mignonnette
+      qte: 1
+      unite: pincée
+    - id: sel
+      nom: Sel
+      qte: 1
+      unite: pincée
+  - groupe: Sauce
+    items:
+    - id: jaunes
+      nom: Jaunes d'œufs
+      qte: 5
+      unite: pièce
+    - id: beurre
+      nom: Beurre fondu
+      qte: 170
+      unite: g
+    - id: herbes
+      nom: Feuilles d'estragon et de cerfeuil hachées (finition)
+      qte: 1
+      unite: cuillère à soupe
+    - id: cayenne
+      nom: Piment de Cayenne
+      qte: 1
+      unite: pointe
   phases:
-    - titre: Réduction
-      etapes:
-        - Mettre dans la sauteuse [[echalote]] d'échalote, [[estragon]] de tiges d'estragon, [[cerfeuil]] de cerfeuil, [[mignonnette]] de mignonnette, [[sel]] de sel et [[vinaigre]] de vinaigre.
-        - Réduire des deux tiers, puis laisser tiédir.
-    - titre: Sabayon et montage
-      etapes:
-        - Ajouter [[jaunes]] jaunes à la réduction tiède et fouetter sur feu très doux ou au bain-marie jusqu'à obtenir un sabayon crémeux, vers 60 à 65 °C.
-        - "Hors du feu ou sur feu très doux, incorporer [[beurre]] de beurre fondu tiède petit à petit, en fouettant : la sauce épaissit et devient brillante."
-    - titre: Finition
-      etapes:
-        - Passer au chinois en pressant bien.
-        - Ajouter [[herbes]] de feuilles d'estragon et de cerfeuil hachées et [[cayenne]] de cayenne.
-        - "Servir tiède, jamais chaude : la maintenir au bain-marie tiède, vers 50 à 60 °C."
+  - titre: Réduction
+    etapes:
+    - Mettre [[echalote]] d'échalote, [[estragon]] de tiges d'estragon, [[cerfeuil]] de cerfeuil, [[mignonnette]] de mignonnette, [[sel]] de sel et [[vinaigre]] de vinaigre dans la sauteuse.
+    - Réduire des deux tiers ; laisser tiédir.
+  - titre: Sabayon et montage
+    etapes:
+    - Ajouter [[jaunes]] jaunes à la réduction tiède ; fouetter à feu très doux ou au bain-marie jusqu'à un sabayon crémeux (60 à 65 °C).
+    - Incorporer [[beurre]] de beurre fondu tiède petit à petit, en fouettant.
+  - titre: Finition
+    etapes:
+    - Passer au chinois en pressant bien.
+    - Ajouter [[herbes]] de feuilles d'estragon et de cerfeuil hachées et [[cayenne]] de cayenne.
+    - Servir tiède ; maintenir au bain-marie vers 50 à 60 °C.
+  progression:
+  - debut: 0
+    duree: 5
+    tache: Hacher échalote et herbes ; réduction au vinaigre
+  - debut: 5
+    duree: 3
+    tache: Laisser tiédir
+  - debut: 8
+    duree: 8
+    tache: Sabayon au bain-marie
+  - debut: 16
+    duree: 7
+    tache: Monter au beurre fondu
+  - debut: 23
+    duree: 2
+    tache: Passer, herbes, cayenne ; maintenir tiède
 ---
-**Recette fidèle d'Auguste Escoffier**, *Le Guide culinaire* (1903), « Sauce béarnaise ». Quantités converties à partir de l'édition anglaise de 1907 (*A Guide to Modern Cookery*, n° 62) ; le texte est réécrit. Les quantités d'herbes varient selon les éditions ; celles-ci sont celles de 1907.
+**Recette fidèle d'Auguste Escoffier**, *Le Guide culinaire* (1903), « Sauce béarnaise » (n° 62 de l'édition anglaise de 1907, qui renvoie au montage de [la hollandaise](fiche:sauce-hollandaise)). Les mesures sont converties ; le texte est réécrit ; les températures sont ajoutées.
 
-La béarnaise est une **sauce émulsionnée chaude**, construite comme la [hollandaise](fiche:sauce-hollandaise) : des jaunes cuits en **sabayon** dans lesquels on incorpore du **beurre**. Sa différence : une **réduction** d'échalote, d'estragon, de cerfeuil et de vinaigre, qui lui donne son goût acidulé et anisé. Malgré son nom, elle n'est pas née dans le Béarn : elle serait apparue au XIXe siècle près de Paris.
+La **béarnaise** est une émulsion chaude aux jaunes, comme la hollandaise, mais parfumée par une **réduction d'échalote, d'estragon et de vinaigre**. Elle accompagne les viandes grillées (entrecôte, chateaubriand) et les poissons grillés.
 
-## Ce qu'Escoffier demande, et pourquoi
+## Histoire {.histoire}
 
-- **Réduire des deux tiers** : le vinaigre se concentre, l'estragon infuse.
-- **Laisser tiédir** avant d'ajouter les jaunes : sur une réduction bouillante, ils cuiraient en grumeaux.
-- **Passer, puis ajouter les herbes fraîches** : la réduction donne le goût, les herbes fraîches la couleur et le parfum.
-- **Servir tiède** : la béarnaise se sert moins chaude qu'une sauce ordinaire.
+- **Son nom** évoque le Béarn, mais son origine exacte reste discutée.
+- **Escoffier** la sert tiède et dit qu'elle ne doit pas être chaude, car elle ne fait que monter comme une mayonnaise.
 
-## La version CAP d'aujourd'hui {.critique}
+## Pourquoi ça marche {.science}
 
-Repère courant en formation, pour 4 à 6 personnes : réduire à sec ou presque 2 échalotes ciselées, 1 dL de vinaigre de vin (ou moitié vinaigre, moitié vin blanc), de la mignonnette et des tiges d'estragon ; laisser tiédir ; 4 jaunes et un peu d'eau en sabayon ; monter avec **200 à 250 g de beurre clarifié** ; passer ou non ; finir à l'estragon et au cerfeuil ciselés.
+- **Même principe que la hollandaise** : gouttes de beurre entourées par les protéines et les lécithines du jaune.
+- **La réduction** concentre le goût de l'estragon et l'acidité du vinaigre.
+- **Les herbes de finition**, ajoutées hors du feu, gardent leur parfum et leur couleur.
+- **Servie tiède** (vers 50 à 60 °C) : plus chaude, les jaunes coagulent.
 
-| Point | Escoffier (1907) | En formation |
+## Points critiques d'hygiène {.hygiene}
+
+| Point | Règle | Pourquoi et source |
 | --- | --- | --- |
-| Beurre | Fondu, environ 35 g par jaune | Clarifié, 50 à 60 g par jaune |
-| Réduction | Vinaigre seul, réduit des deux tiers | Vinaigre et parfois vin blanc, réduit presque à sec |
-| Passer | Oui | Selon le chef ; souvent on garde l'échalote |
+| Moment | Préparer au plus près du service | Sauce aux œufs peu cuits, maintenue tiède : zone favorable aux bactéries |
+| Maintien | Au bain-marie tiède, vers 55 à 60 °C, 2 heures au plus | Repère du manuel ; au-delà de 65 à 70 °C les jaunes coagulent |
+| Restes | Jamais gardée ni réchauffée pour le service suivant | Guides de bonnes pratiques d'hygiène |
+| Collectivité | Jaunes d'œufs pasteurisés | Personnes fragiles ; pratique recommandée en restauration collective |
+| Œufs | Cassés à part, DLC contrôlée, mains lavées après | Voir [l'œuf](fiche:oeuf) |
 
-## Les dérivées
+## Critères de réussite {.criteres}
 
-| Sauce | Ajout | Pour |
+- **Nappante**, brillante, jaune, piquée d'herbes vertes.
+- **Goût** franc d'estragon, acidité équilibrée.
+- **Ni grains ni gras séparé**.
+
+## Dressage {.dressage}
+
+- En **saucière** tiède à côté d'une viande grillée.
+- En **cordon** ou en quenelle à côté de la pièce.
+- Avec des **pommes pont-neuf** ou des frites (entrecôte béarnaise).
+
+## Les dérivées {.variantes}
+
+| Sauce | Ajout à la béarnaise | Pour |
 | --- | --- | --- |
-| **Choron** | Purée de tomate bien réduite | Viandes et poissons grillés |
+| **Choron** | Tomate concassée réduite ou purée de tomate | Tournedos, poissons grillés |
 | **Foyot** (ou Valois) | Glace de viande | Viandes grillées |
 | **Paloise** | Menthe à la place de l'estragon | Agneau grillé |
+| **Arlésienne** | Tomate et anchois | Poissons |
 
-## La science {.science}
+## Conservation {.conservation}
 
-- Comme la hollandaise : les **lécithines** et les protéines du jaune entourent les gouttes de beurre et stabilisent l'**émulsion**.
-- Le jaune épaissit vers **65 °C** ; au-delà d'environ **75 °C**, il coagule en grains et la sauce **tranche**.
-- L'**acidité** de la réduction rend l'émulsion un peu plus stable et retarde la coagulation.
-
-## Rattraper une béarnaise tranchée {.astuce}
-
-- **Trop chaude** (grains, gras qui se sépare) : dans un cul-de-poule propre, une cuillerée d'eau froide ; y verser la sauce tranchée petit à petit en fouettant.
-- **Trop froide** (épaisse, terne) : une cuillerée d'eau chaude, en fouettant.
-- **Recommencer sur un jaune** : un jaune en sabayon, puis incorporer la sauce tranchée comme du beurre.
-
-## Hygiène {.hygiene}
-
-- Sauce aux **œufs** maintenue tiède : risque bactérien. La préparer **au plus près du service** et ne pas la garder plus de 2 heures environ au bain-marie ; ne jamais la réutiliser le lendemain.
-- Utiliser des œufs frais, cassés à part ; ou des **jaunes pasteurisés**.
-- Voir [l'œuf](fiche:oeuf).
-
-## Températures {.temperatures}
-
-| Étape | Température |
-| --- | --- |
-| Sabayon | 60 à 65 °C |
-| Beurre incorporé | Tiède, 50 à 60 °C |
-| Maintien | Bain-marie tiède, 50 à 60 °C, 2 h au plus |
+- **Ne se conserve pas** : préparée pour un service.
+- **Maintien** au bain-marie tiède, 2 heures au plus (repère du manuel).
 
 ## Adaptations {.adaptations}
 
-- **Sans lactose** : très difficile ; une béarnaise à l'huile neutre existe mais elle est moins stable.
-- **Halal** : vinaigre de vin autorisé selon les écoles ; sinon vinaigre de cidre ou d'alcool.
-- Sans gluten.
+- **Collectivité** : jaunes pasteurisés.
+- **Beurre clarifié** : sauce plus stable, plus facile à maintenir.
+- **Sans lactose** : non réalisable sans beurre.
+
+## Rien ne se perd {.antigaspi}
+
+- **Les blancs** : meringues, clarification.
+- **Les tiges d'estragon** : c'est elles qu'on met dans la réduction ; les feuilles vont en finition.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Jaunes cuits | Réduction chaude, feu trop fort | Réduction tiède, bain-marie | Recommencer |
+| Sauce qui tranche | Beurre trop vite ou trop chaud | Beurre tiède, peu à peu | Repartir d'un jaune ou d'un peu d'eau chaude |
+| Herbes noires, ternes | Ajoutées trop tôt | Herbes hors du feu, à la fin | — |
+| Goût trop acide | Réduction pas assez poussée ou trop de vinaigre | Réduire des deux tiers | Un peu de beurre en plus |
 
 ## À savoir pour l'examen {.examen}
 
-- Savoir faire une **réduction**, un **sabayon** et monter une émulsion chaude au beurre.
-- Connaître la différence **hollandaise / béarnaise** et les dérivées (Choron, Foyot, paloise).
-- Savoir **rattraper** une sauce tranchée.
+- **Réaliser une béarnaise** : réduction à l'estragon, sabayon, montage au beurre, herbes en finition.
+- Connaître la **Choron** et la **paloise**.
 
-## À retenir {.retenir}
+## Questions possibles du jury {.jury}
 
-| Point | Repère |
-| --- | --- |
-| Réduction | Échalote, estragon, cerfeuil, vinaigre, mignonnette |
-| Sabayon | 60 à 65 °C |
-| Maintien | Tiède, 50 à 60 °C |
-| Dérivées | Choron (tomate), Foyot (glace de viande), paloise (menthe) |
+- **Quelle différence entre hollandaise et béarnaise ?** La béarnaise a une réduction d'échalote, d'estragon et de vinaigre, et des herbes en finition.
+- **Qu'est-ce qu'une sauce Choron ?** Une béarnaise à la tomate.
+- **Pourquoi servir la béarnaise tiède ?** Plus chaude, les jaunes coagulent.
 
-## Erreurs à éviter
+## Compléments du manuel {.complements}
 
-- Ajouter les jaunes sur une réduction bouillante.
-- Chauffer trop fort : la sauce tranche.
-- Ajouter le beurre trop vite.
-- Garder la béarnaise d'un service à l'autre.
+- **Conversion** : 2 onces = 57 g ; 3 onces = 85 g ; 6 onces = 170 g.
+- **Beurre** : l'édition anglaise donne 170 g de beurre pour 5 jaunes ; beaucoup de recettes d'aujourd'hui en mettent davantage (repère du manuel).
+- **Températures** : ajoutées.
 
 ## Vocabulaire
 
-- **Sabayon** : jaunes fouettés et cuits jusqu'à devenir mousseux et crémeux.
-- **Mignonnette** : poivre concassé grossièrement.
-- **Beurre clarifié** : beurre fondu débarrassé de son petit-lait.
-- **Trancher** : se séparer.
+- **Réduction** : liquide aromatique concentré par évaporation.
+- **Mignonnette** : poivre concassé.
+- **Choron** : béarnaise tomatée.
+- **Paloise** : béarnaise à la menthe.
+
+## Voir aussi {.voir}
+
+- [La hollandaise](fiche:sauce-hollandaise) · [Comprendre les émulsions](fiche:comprendre-emulsions) · [Griller](fiche:griller)
+
+## À retenir {.retenir}
+
+| Point | À retenir |
+| --- | --- |
+| Réduction | Échalote, estragon, cerfeuil, vinaigre, réduits des deux tiers |
+| Proportion | 5 jaunes pour 170 g de beurre (Escoffier, 1907) |
+| Montage | Beurre fondu tiède peu à peu |
+| Finition | Herbes fraîches, cayenne |
+| Service | Tiède, vers 50 à 60 °C |
 
 ## Sources {.sources}
 
-- A. Escoffier, *Le Guide culinaire*, 1903 ; *A Guide to Modern Cookery*, Heinemann, 1907, chap. II, n° 62 (béarnaise) et n° 30 (hollandaise) ; Project Gutenberg n° 71395.
-- Référentiel du CAP Cuisine (Éduscol) : sauces émulsionnées chaudes, lier à base de jaunes d'œufs.
+- A. Escoffier, *Le Guide culinaire*, Paris, 1903 ; traduction anglaise abrégée *A Guide to Modern Cookery*, Londres, Heinemann, 1907, chapitre I (Project Gutenberg n° 71395), n° 62 (béarnaise) et n° 30 (hollandaise).
+- Référentiel du CAP Cuisine (Éduscol, annexe VI, liste des techniques) : réaliser des fonds blancs et bruns, des fumets, des court-bouillons, des glaces, des jus.
+- H. This (physico-chimiste, pas chef), *Les Secrets de la casserole* (Belin, 1993) et cours sur la sauce hollandaise : émulsions, rôle de l'eau et des protéines du jaune, comparaison des recettes du *Guide culinaire*, du *Répertoire de la cuisine* et du *Larousse gastronomique*.
+- H. McGee (auteur et chercheur, pas chef), *On Food and Cooking*, Scribner, 2004 : collagène et gélatine, extraction des os, clarté des fonds, réduction et glaces.

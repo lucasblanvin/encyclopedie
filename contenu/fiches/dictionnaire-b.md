@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 106 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -39,7 +39,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Baudroie** : Autre nom de la lotte de mer. → [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
 - **Bavarois** : Entremets à base de crème anglaise ou de purée de fruits, gélatine et crème fouettée. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses)
 - **Baveuse** : Encore crémeuse au centre. → [Omelettes et œufs brouillés](fiche:omelettes-oeufs-brouilles)
-- **Béarnaise** : Sauce émulsionnée chaude au beurre et aux jaunes, parfumée d'une réduction d'échalote, d'estragon et de vinaigre. → [La sauce béarnaise](fiche:sauce-bearnaise)
+- **Béarnaise** : Sauce émulsionnée chaude au beurre et aux jaunes, parfumée d'une réduction d'échalote, d'estragon et de vinaigre. → [La sauce béarnaise et ses dérivées](fiche:sauce-bearnaise)
 - **Bec** (en : *beak*) : Bouche dure au centre des bras. → [Les céphalopodes : seiche, calmar, encornet, poulpe](fiche:cephalopodes-produit)
 - **Bec d'oiseau** : Pointe recourbée d'une meringue bien montée. → [Les meringues (française, italienne, suisse)](fiche:meringues)
 - **Béchamel** : Sauce mère blanche : roux blanc mouillé au lait. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
@@ -48,11 +48,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Berthoud** : Plat chablaisien d'abondance fondu. → [L'abondance (AOP)](fiche:abondance)
 - **Beurrage** : Enfermer le beurre dans la détrempe. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Beurre blanc** : Réduction d'échalote, de vin blanc et de vinaigre, montée au beurre froid. → [Le beurre blanc](fiche:beurre-blanc)
-- **Beurre clarifié** (en : *clarified butter*) : Beurre fondu débarrassé de son petit-lait ; il supporte mieux la chaleur. → [Les roux (blanc, blond, brun)](fiche:roux), [La sauce béarnaise](fiche:sauce-bearnaise)
+- **Beurre clarifié** (en : *clarified butter*) : Beurre sans eau ni petit-lait. → [Les beurres composés, clarifiés et cuits](fiche:beurres-composes), [Les roux (blanc, blond, brun)](fiche:roux), [La sauce hollandaise et ses dérivées](fiche:sauce-hollandaise)
 - **Beurre clarifié** (en : *clarified butter*) ; **ghee** : Beurre clarifié cuit plus longuement, de la cuisine indienne. → [Le beurre et les matières grasses](fiche:beurre-matieres-grasses)
 - **Beurre de tonka** : Matière grasse de la fève. → [La fève tonka](fiche:feve-tonka)
 - **Beurre manié** : Beurre mélangé à froid avec de la farine, ajouté en fin de cuisson pour lier rapidement une sauce. → [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants), [Les roux (blanc, blond, brun)](fiche:roux)
-- **Beurre noisette** : Beurre cuit jusqu'à une couleur et une odeur de noisette. → [La sauge](fiche:sauge), [Sole meunière](fiche:sole-meuniere)
+- **Beurre nantais** : Beurre blanc à la crème. → [Le beurre blanc](fiche:beurre-blanc)
+- **Beurre noisette** : Beurre cuit jusqu'à couleur et odeur de noisette. → [Les beurres composés, clarifiés et cuits](fiche:beurres-composes), [La sauge](fiche:sauge), [Sole meunière](fiche:sole-meuniere)
+- **Beurre pommade** : Beurre ramolli, crémeux. → [Les beurres composés, clarifiés et cuits](fiche:beurres-composes)
+- **Beurre rouge** : Version au vin rouge. → [Le beurre blanc](fiche:beurre-blanc)
 - **Bhuna** : Faire revenir jusqu'à ce que l'huile se sépare. → [L'Inde](fiche:inde)
 - **Bigarade** (en : *bitter orange, Seville orange*) : Orange amère. → [Les agrumes](fiche:agrumes-produit)
 - **Bilig** : Grande crêpière bretonne en fonte. → [Pâtes à crêpes, à gaufres et à frire](fiche:pate-crepes-frire)

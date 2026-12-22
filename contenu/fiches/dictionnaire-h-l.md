@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 117 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 118 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -32,7 +32,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Hing** : Asa-fœtida. → [L'asa-fœtida](fiche:asa-foetida)
 - **Histamine** (en : *histamine*) : Substance toxique des poissons mal conservés. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Historier** : Découper un agrume en dents de loup. → [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
-- **Hollandaise** : Sauce émulsionnée chaude : jaunes d'œufs montés en sabayon puis beurre (clarifié ou non). → [La sauce hollandaise](fiche:sauce-hollandaise)
+- **Hollandaise** : Sauce émulsionnée chaude : jaunes d'œufs montés en sabayon puis beurre (clarifié ou non). → [La sauce hollandaise et ses dérivées](fiche:sauce-hollandaise)
 - **HT** : Hors taxes. **TTC** : toutes taxes comprises. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
 - **Huajiao** : Poivre de Sichuan. → [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
 - **Huile de finition** : Huile parfumée ajoutée à cru. → [Les huiles de noix, de noisette et autres huiles de finition](fiche:huiles-noix-noisette)
@@ -117,6 +117,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Lauréat** : Couronné de laurier. → [Le laurier](fiche:laurier)
 - **Lavette** : Chiffon de nettoyage. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
 - **Le Colonel** : Surnom du livarot, pour ses cinq galons. → [Le livarot (AOP)](fiche:livarot)
+- **Lécithine** : Émulsifiant du jaune d'œuf. → [Comprendre les émulsions : pourquoi une sauce tient, tranche et se rattrape](fiche:comprendre-emulsions)
 - **Lectine** (en : *lectin*) : Protéine toxique des haricots crus. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Lectines** (en : *lectins*) : Protéines végétales ; certaines, dans les haricots crus, sont toxiques et détruites par la cuisson. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Légume de garde** (en : *storage vegetable*) : Légume récolté à maturité et conservé plusieurs mois. → [Les légumes racines et tubercules](fiche:legumes-racines)

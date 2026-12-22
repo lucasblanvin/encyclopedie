@@ -7865,64 +7865,113 @@
      "titre": "Sauces émulsionnées",
      "fiches": [
       {
-       "id": "sauce-hollandaise",
-       "titre": "La sauce hollandaise",
-       "type": "technique",
+       "id": "comprendre-emulsions",
+       "titre": "Comprendre les émulsions : pourquoi une sauce tient, tranche et se rattrape",
+       "type": "article",
        "niveau": "CAP",
-       "resume": "Sauce émulsionnée chaude au beurre, montée sur des jaunes cuits en sabayon. Recette fidèle d'Escoffier et version CAP.",
+       "resume": "Ce qu'est une émulsion (gouttes de gras dans l'eau), les émulsifiants (jaune d'œuf, moutarde, protéines du lait, gélatine), émulsions froides et chaudes, stables et instables, les trois causes d'une sauce tranchée (température, vitesse, manque d'eau) et les gestes pour la rattraper.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 671,
+       "badges": [
+        "examen"
+       ],
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-22"
+      },
+      {
+       "id": "sauce-hollandaise",
+       "titre": "La sauce hollandaise et ses dérivées",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "L'émulsion chaude mère : réduction d'eau et de vinaigre à la mignonnette, sabayon de jaunes, beurre monté avec de l'eau froide ajoutée peu à peu, citron. Recette fidèle d'Escoffier (1903), la version au beurre clarifié et les dérivées (mousseline, maltaise, moutarde, noisette).",
        "saisons": [
         "toute-annee"
        ],
        "numero": 349,
-       "difficulte": 2,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "sauce-bearnaise",
-       "titre": "La sauce béarnaise",
-       "type": "technique",
+       "titre": "La sauce béarnaise et ses dérivées",
+       "type": "recette",
        "niveau": "CAP",
-       "resume": "Réduction d'échalote, d'estragon et de vinaigre, jaunes en sabayon, beurre ; la sœur de la hollandaise. Recette fidèle d'Escoffier, version CAP, sauces Choron, Foyot, paloise.",
+       "resume": "Réduction d'échalote, d'estragon, de cerfeuil et de vinaigre à la mignonnette, jaunes montés en sabayon, beurre fondu, herbes fraîches et cayenne : la grande sauce des grillades. Recette fidèle d'Escoffier (1907), avec les dérivées (Choron, Foyot, paloise).",
        "saisons": [
         "toute-annee"
        ],
        "numero": 347,
-       "difficulte": 2,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "beurre-blanc",
        "titre": "Le beurre blanc",
-       "type": "technique",
+       "type": "recette",
        "niveau": "CAP",
-       "resume": "Réduction d'échalotes grises, de vinaigre et de vin blanc, montée au beurre froid ; la sauce nantaise de Clémence Lefeuvre, et le beurre nantais à la crème.",
+       "resume": "La sauce du Pays nantais pour les poissons de Loire : réduction d'échalotes, de vin blanc et de vinaigre, montée au beurre froid. Recette de référence d'après Michel Roux Jr (avec un peu de crème, pour la stabilité), la version nantaise sans crème et le beurre rouge.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 24,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
+       "fidelite": "reference",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "sauce-mayonnaise",
        "titre": "La mayonnaise et ses dérivées",
-       "type": "technique",
+       "type": "recette",
        "niveau": "CAP",
-       "resume": "L'émulsion froide de jaunes et d'huile ; recette fidèle d'Escoffier, version CAP à un jaune, et les sauces rémoulade, tartare, cocktail, aïoli, verte.",
+       "resume": "L'émulsion froide mère : jaunes crus, sel, cayenne, vinaigre, un litre d'huile en filet, citron et eau bouillante pour la stabiliser. Recette fidèle d'Escoffier (1903), avec les dérivées (rémoulade, verte, tartare, aïoli, rouille) et la mayonnaise au mixeur.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 350,
-       "difficulte": 1,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       }
      ]
     },
@@ -7932,18 +7981,24 @@
      "fiches": [
       {
        "id": "beurres-composes",
-       "titre": "Les beurres composés et les beurres cuits",
+       "titre": "Les beurres composés, clarifiés et cuits",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Beurre maître d'hôtel, Bercy, d'escargot, colbert ; beurre clarifié, noisette, noir ; recettes d'Escoffier et usages.",
+       "resume": "Faire un beurre pommade et les beurres composés d'Escoffier (maître d'hôtel, Bercy, Colbert, Montpellier, noisette, de crustacés, d'écrevisses, rouge, manié), les beurres d'escargot et d'anchois ; clarifier un beurre ; faire un beurre noisette, noir, meunière ; ghee.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 26,
-       "difficulte": 1,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       }
      ]
     },
@@ -7953,18 +8008,43 @@
      "fiches": [
       {
        "id": "vinaigrette-sauces-froides",
-       "titre": "La vinaigrette et les sauces froides",
+       "titre": "La vinaigrette et les sauces froides du quotidien",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Vinaigrette (3 d'huile pour 1 de vinaigre), ravigote et gribiche d'Escoffier, vinaigrettes modernes, sauces au fromage blanc et au yaourt.",
+       "resume": "Faire une vinaigrette (3 volumes d'huile pour 1 de vinaigre, sel dissous dans le vinaigre, moutarde pour stabiliser), choisir huiles et acides, les vinaigrettes et leurs usages, la mignonnette pour les huîtres, les sauces froides au fromage blanc et au yaourt, pesto et salsa verde.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 412,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-22"
+      },
+      {
+       "id": "sauces-froides-classiques",
+       "titre": "Les sauces froides classiques : gribiche, ravigote, Cumberland, raifort",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les grandes sauces froides d'Escoffier hors mayonnaise : la gribiche aux jaunes durs, la ravigote aux câpres et aux herbes (tête de veau), la Cumberland à la gelée de groseille et au porto (gibier, jambon), la sauce raifort froide (bœuf bouilli, poissons fumés).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 672,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-22"
       }
      ]
     },
@@ -13445,7 +13525,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 100 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 101 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13456,7 +13536,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 106 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13467,7 +13547,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 199 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 201 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13500,7 +13580,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 167 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 168 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13511,7 +13591,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 117 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 118 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13544,7 +13624,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 175 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 176 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13555,7 +13635,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 79 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 81 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

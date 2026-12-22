@@ -38,9 +38,9 @@ basilic: {publie: 2026-12-19, revu: 2026-12-20}
 bavarois-mousses: {publie: avant-reprise}
 beaufort: {publie: avant-reprise, revu: 2026-12-18}
 berbere: {publie: 2026-12-19, revu: 2026-12-20}
-beurre-blanc: {publie: avant-reprise}
+beurre-blanc: {publie: avant-reprise, revu: 2026-12-22}
 beurre-matieres-grasses: {publie: avant-reprise, revu: 2026-12-17}
-beurres-composes: {publie: avant-reprise}
+beurres-composes: {publie: avant-reprise, revu: 2026-12-22}
 bibliographie: {publie: avant-reprise}
 biscuits: {publie: avant-reprise}
 bistronomie-naturalite: {publie: avant-reprise}
@@ -117,6 +117,7 @@ cocktail-negroni: {publie: avant-reprise}
 cocktail-old-fashioned: {publie: avant-reprise}
 cocktails-sans-alcool: {publie: avant-reprise}
 cognac-armagnac: {publie: avant-reprise}
+comprendre-emulsions: {publie: 2026-12-22}
 comte: {publie: avant-reprise, revu: 2026-12-18}
 condiments-asie: {publie: 2026-12-19, revu: 2026-12-20}
 condiments-du-monde: {publie: 2026-12-19, revu: 2026-12-20}
@@ -547,14 +548,15 @@ salers: {publie: 2026-12-18, revu: 2026-12-19}
 salmorejo-cordobes: {publie: avant-reprise}
 salsa-verde-cruda: {publie: avant-reprise}
 sarriette: {publie: 2026-12-19, revu: 2026-12-20}
-sauce-bearnaise: {publie: avant-reprise}
+sauce-bearnaise: {publie: avant-reprise, revu: 2026-12-22}
 sauce-bechamel: {publie: avant-reprise, revu: 2026-12-22}
-sauce-hollandaise: {publie: avant-reprise}
-sauce-mayonnaise: {publie: avant-reprise}
+sauce-hollandaise: {publie: avant-reprise, revu: 2026-12-22}
+sauce-mayonnaise: {publie: avant-reprise, revu: 2026-12-22}
 sauce-tomate: {publie: avant-reprise, revu: 2026-12-22}
 sauce-veloutee: {publie: avant-reprise, revu: 2026-12-22}
 sauce-vierge: {publie: avant-reprise}
 sauces-brunes: {publie: avant-reprise, revu: 2026-12-22}
+sauces-froides-classiques: {publie: 2026-12-22}
 sauces-poisson: {publie: avant-reprise, revu: 2026-12-22}
 saucisson-sec-etapes: {publie: avant-reprise}
 sauge: {publie: 2026-12-19, revu: 2026-12-20}
@@ -648,7 +650,7 @@ vinaigre-butternut-noma: {publie: avant-reprise}
 vinaigre-xeres: {publie: 2026-12-19, revu: 2026-12-20}
 vinaigres-asie: {publie: 2026-12-19, revu: 2026-12-20}
 vinaigres-vin-cidre: {publie: 2026-12-19, revu: 2026-12-20}
-vinaigrette-sauces-froides: {publie: avant-reprise}
+vinaigrette-sauces-froides: {publie: avant-reprise, revu: 2026-12-22}
 vinification: {publie: avant-reprise}
 vins-allemagne: {publie: avant-reprise}
 vins-alsace: {publie: avant-reprise}

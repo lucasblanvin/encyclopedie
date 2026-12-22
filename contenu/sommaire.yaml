@@ -534,13 +534,13 @@ livres:
       fiches: [sauce-bechamel, sauce-veloutee, sauces-brunes, sauce-tomate, sauces-poisson]
     - id: sauces-emulsionnees
       titre: Sauces émulsionnées
-      fiches: [sauce-hollandaise, sauce-bearnaise, beurre-blanc, sauce-mayonnaise]
+      fiches: [comprendre-emulsions, sauce-hollandaise, sauce-bearnaise, beurre-blanc, sauce-mayonnaise]
     - id: t-beurres-composes
       titre: Beurres composés
       fiches: [beurres-composes]
     - id: sauces-froides
       titre: Sauces froides et vinaigrettes
-      fiches: [vinaigrette-sauces-froides]
+      fiches: [vinaigrette-sauces-froides, sauces-froides-classiques]
     - id: sauces-modernes
       titre: Sauces modernes
       fiches: [sauce-vierge]
