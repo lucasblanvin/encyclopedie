@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 102 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -26,7 +26,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **À la bretonne** (en : *à la bretonne, with white beans*) : Garniture de haricots blancs. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **À la grecque** : Légumes cuits dans une nage à l'huile d'olive, citron et coriandre en grains. → [Les graines de coriandre](fiche:graines-coriandre), [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
 - **À la nappe** : Cuite jusqu'à napper la spatule. → [Crème anglaise](fiche:creme-anglaise)
+- **À la parisienne** : De pâte à choux. → [Les gnocchis : pommes de terre, à la romaine, à la parisienne](fiche:gnocchis)
 - **A la plancha** : Cuit sur plaque très chaude. → [L'Espagne](fiche:espagne)
+- **À la romaine** : De semoule. → [Les gnocchis : pommes de terre, à la romaine, à la parisienne](fiche:gnocchis)
+- **Abaisse** : Pâte étalée. → [Faire des pâtes fraîches : pâte aux œufs, laminage, formes, raviolis](fiche:pates-fraiches)
 - **Abaisser** : Étaler une pâte au rouleau ([pâte brisée](fiche:pate-brisee)). → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Abats** : Parties comestibles d'un animal autres que la viande des muscles (foie, rognons, ris, langue, tripes…). → [Les abats](fiche:abats)
 - **Abats blancs** : Ris, cervelle, tête, pieds, tripes, amourettes. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
@@ -94,7 +97,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **AOP** (en : *PDO, protected designation of origin*) : Appellation d'origine protégée, signe européen qui lie un produit à son terroir et à un savoir-faire. → [Le piment d'Espelette](fiche:piment-espelette)
 - **AOT** : Autorisation d'occupation temporaire du domaine public. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Aponévrose** : Membrane nacrée qui entoure les muscles. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
-- **Appareil** : Mélange de plusieurs éléments prêt à être utilisé. → [Pâtes à crêpes, à gaufres et à frire](fiche:pate-crepes-frire)
+- **Appareil** : Mélange de plusieurs éléments prêt à être utilisé. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise), [Les appareils à croquettes, à soufflés et à beignets](fiche:appareils-croquettes-souffles), [Pâtes à crêpes, à gaufres et à frire](fiche:pate-crepes-frire)
 - **Appertisation** : Stérilisation en récipient fermé. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Les conserves et l'appertisation](fiche:conserves-appertisation), [Les procédés de conservation](fiche:procedes-conservation), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
 - **Appoint** : Degré de cuisson d'une viande ([modes de cuisson](fiche:modes-de-cuisson)). → [Contrôler la cuisson d'une viande : appoints, toucher, sonde, repos](fiche:controler-cuisson-viande), [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Apprêt** : Dernière pousse avant cuisson. → [Les levures et poudres levantes](fiche:levures-poudres-levantes), [Pâte à brioche](fiche:pate-brioche)

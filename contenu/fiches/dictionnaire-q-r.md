@@ -19,7 +19,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Quasi** (en : *rump of veal*) : Morceau tendre du haut du cuisseau, à rôtir ou à poêler. → [Le veau](fiche:veau)
 - **¡Que aproveche!** : Bon appétit. → [L'Espagne](fiche:espagne)
 - **Queijo** : Fromage (portugais). → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
-- **Quenelle** (en : *quenelle*) : Farce moulée à la cuillère et pochée. → [Les farces](fiche:farces), [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
+- **Quenelle** (en : *quenelle*) : Farce fine moulée et pochée. → [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit), [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
 - **Queso azul** : Fromage bleu. → [Le cabrales (AOP)](fiche:cabrales)
 ## R
 
@@ -96,7 +96,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Roux** (en : *roux*) : Mélange de matière grasse et de farine cuit ensemble, blanc, blond ou brun, pour lier un liquide. → [Les roux (blanc, blond, brun)](fiche:roux)
 - **Roux blanc** : Beurre et farine cuits sans coloration. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Roux blond** : Beurre et farine cuits jusqu'à une légère couleur. → [Le velouté et les sauces blanches dérivées](fiche:sauce-veloutee)
-- **Royale** : Crème prise taillée en dés. → [Le consommé blanc et le consommé clarifié](fiche:consomme)
+- **Royale** : Crème prise au consommé, en garniture. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise), [Le consommé blanc et le consommé clarifié](fiche:consomme)
 - **Ruban** : Mélange monté qui tombe du fouet en formant un ruban qui se plie. → [Génoise](fiche:genoise)
 
 ## Sources {.sources}

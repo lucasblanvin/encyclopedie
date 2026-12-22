@@ -21,7 +21,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Badi elaichi** : La grande cardamome, noire. → [La cardamome](fiche:cardamome)
 - **Baharat** : Mot arabe qui signifie « épices » : mélange du Moyen-Orient à dominante de poivre, avec piment de la Jamaïque, cannelle et girofle. → [Le baharat](fiche:baharat), [Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (ras el hanout, za'atar, baharat, dukkah, berbéré…)](fiche:melanges-orient-maghreb)
 - **Baie** (en : *berry*) : Fruit charnu à pépins (raisin, groseille, myrtille). → [Les familles de fruits](fiche:fruits-familles)
-- **Bain-marie** : Cuisson dans un récipient posé dans de l'eau chaude. → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise)
+- **Bain-marie** : Cuisson dans un récipient posé dans l'eau chaude. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise)
 - **Ballottine** : Préparation proche, plus petite, servie chaude ou froide. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere)
 - **Baratter** (en : *to churn*) : Agiter la crème pour en séparer le beurre. → [Le beurre et les matières grasses](fiche:beurre-matieres-grasses)
 - **Barbes** : Frange grise autour de la noix. → [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)

@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 123 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 124 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -20,6 +20,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Saccharose** : Le sucre de table, fait de glucose et de fructose liés. → [Les sucres et produits sucrants](fiche:sucres)
 - **Safranière** : Champ de crocus à safran. → [Le safran](fiche:safran)
 - **Sahtein** : « Deux santés » : bon appétit. → [Le Liban](fiche:liban)
+- **Saindoux** : Graisse de porc fondue. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate)
 - **Saint-Germain** (en : *Saint-Germain, with peas*) : Appellation des apprêts aux pois. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Saisir** : Colorer rapidement à forte chaleur. → [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Saj** : Dôme métallique pour cuire le pain fin. → [Le Liban](fiche:liban)
@@ -29,7 +30,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Salicorne** (en : *samphire, sea bean*) : Plante comestible des prés salés (pas une algue). → [Les algues](fiche:les-algues)
 - **Saline** ou **salin** : Exploitation de sel marin. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
 - **Salmis** (en : *salmis*) : Ragoût de gibier à plume rôti puis fini en sauce avec la carcasse. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier), [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier)
-- **Salpicon** : Petits dés liés d'une sauce. → [Les taillages des légumes](fiche:taillages-legumes)
+- **Salpicon** : Dés d'éléments cuits liés d'une sauce. → [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin), [Les taillages des légumes](fiche:taillages-legumes)
 - **Salsa** : Sauce (souvent pimentée). → [Le Mexique](fiche:mexique)
 - **Saltimbocca** : « saute en bouche », escalope roulée au jambon et à la sauge. → [La sauge](fiche:sauge)
 - **Sambal** : Pâte de piments d'Asie du Sud-Est. → [Panorama des sauces du monde](fiche:sauces-du-monde-panorama)
@@ -58,12 +59,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Se relâcher** : Redevenir liquide. → [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon)
 - **Seitan** : Gluten de blé cuit, à la texture de viande. → [La cuisine végétale](fiche:cuisine-vegetale)
 - **Sel en flocons** : Sel en cristaux plats et minces. → [Les sels du monde (Maldon, sel rose, kala namak, sels fumés…)](fiche:sels-du-monde)
-- **Sel épicé** : Sel mêlé d'épices pour les farces. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [Le quatre-épices](fiche:quatre-epices)
+- **Sel épicé** : Sel mélangé de poivre et d'épices. → [Les farces : familles, règles et usages](fiche:farces), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [Le quatre-épices](fiche:quatre-epices)
 - **Sel gemme** : Sel extrait de la terre. → [Les sels](fiche:les-sels), [Les sels du monde (Maldon, sel rose, kala namak, sels fumés…)](fiche:sels-du-monde)
 - **Selle** : Partie entre le carré et le gigot (agneau). → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
 - **Semi-conserve** : Conserve à garder au froid. → [Les conserves et l'appertisation](fiche:conserves-appertisation)
 - **Semicotta** : Mi-cuite. → [La fontina (AOP)](fiche:fontina)
-- **Semola rimacinata** : Semoule de blé dur remoulue, très fine. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
 - **Semoule** (en : *semolina*) : Mouture granuleuse, surtout de blé dur. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Semoule de blé dur** (en : *durum wheat semolina*) : Farine grossière de blé dur. → [La cuisson des pâtes : al dente, eau, sel, finir dans la sauce](fiche:cuisson-pates), [Les pâtes sèches](fiche:pates-seches-produit)
 - **Sénevé** : Ancien nom de la graine de moutarde. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines), [Les graines de moutarde](fiche:graines-moutarde)
@@ -105,6 +105,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sot-l'y-laisse** : Petit muscle tendre sur le dos. → [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue)
 - **Sotolon** : Molécule à odeur de sirop d'érable. → [Le fenugrec](fiche:fenugrec)
 - **Souci** (en : *pot marigold, calendula*) : Fleur orange, pétales en salade. → [Les fleurs comestibles](fiche:fleurs-comestibles)
+- **Soufflé** : Appareil allégé de blancs montés, qui gonfle au four. → [Les appareils à croquettes, à soufflés et à beignets](fiche:appareils-croquettes-souffles)
 - **Soumbala** : Graines de néré fermentées. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Sous vide** : Cuisson en sachet étanche, à basse température précise. → [Thomas Keller](fiche:thomas-keller)
 - **Soutirage à la toile** : Sortie du caillé de la cuve dans une toile. → [L'abondance (AOP)](fiche:abondance)

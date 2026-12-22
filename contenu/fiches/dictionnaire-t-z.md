@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 145 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -22,6 +22,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Taeyangcho** : Piment séché au soleil. → [Le gochugaru](fiche:gochugaru)
 - **Tahini (tahiné)** : Purée de sésame. → [Le Liban](fiche:liban)
 - **Tailler** : Couper des légumes ou des fruits en formes et dimensions régulières (brunoise, julienne…). → [Les taillages des légumes](fiche:taillages-legumes)
+- **Tajarin** : Tagliolini piémontais aux jaunes. → [Faire des pâtes fraîches : pâte aux œufs, laminage, formes, raviolis](fiche:pates-fraiches)
 - **Tajine** : Plat en terre à couvercle conique, et le mets qu'on y cuit. → [Le Maroc](fiche:maroc), [Le ras el hanout](fiche:ras-el-hanout)
 - **Talon** (en : *rind end, heel*) : Partie de la lame la plus proche du manche. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux), [Le brie de Meaux (AOP)](fiche:brie-de-meaux), [Le brie de Melun (AOP)](fiche:brie-de-melun), [Le comté (AOP)](fiche:comte)
 - **Talon concave** : Bord creusé de la meule. → [Le beaufort (AOP)](fiche:beaufort)

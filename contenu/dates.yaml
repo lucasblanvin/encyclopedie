@@ -21,7 +21,8 @@ anne-sophie-pic: {publie: avant-reprise}
 annonces-service: {publie: avant-reprise}
 anti-gaspillage: {publie: avant-reprise}
 antonin-careme: {publie: avant-reprise}
-appareil-creme-prise: {publie: avant-reprise}
+appareil-creme-prise: {publie: avant-reprise, revu: 2026-12-22}
+appareils-croquettes-souffles: {publie: 2026-12-22}
 asa-foetida: {publie: 2026-12-19, revu: 2026-12-20}
 auguste-escoffier: {publie: avant-reprise}
 autres-coquillages: {publie: 2026-12-20, revu: 2026-12-22}
@@ -188,6 +189,7 @@ dictionnaire-q-r: {publie: avant-reprise}
 dictionnaire-s: {publie: avant-reprise}
 dictionnaire-t-z: {publie: avant-reprise}
 dukkah: {publie: 2026-12-19, revu: 2026-12-20}
+duxelles-farce-gratin: {publie: 2026-12-22}
 eclairs: {publie: avant-reprise}
 edam: {publie: 2026-12-18, revu: 2026-12-19}
 emmentaler: {publie: 2026-12-18, revu: 2026-12-19}
@@ -204,7 +206,7 @@ faire-glaces-sorbets: {publie: avant-reprise}
 faire-son-levain: {publie: avant-reprise}
 falafel-ottolenghi: {publie: avant-reprise}
 far-breton-pavoine: {publie: avant-reprise}
-farces: {publie: avant-reprise}
+farces: {publie: avant-reprise, revu: 2026-12-22}
 farines-cereales: {publie: avant-reprise, revu: 2026-12-17}
 fattouche: {publie: avant-reprise}
 fenugrec: {publie: 2026-12-19, revu: 2026-12-20}
@@ -258,7 +260,8 @@ gibier-poil-produit: {publie: 2026-12-17, revu: 2026-12-18}
 gingembre: {publie: 2026-12-19, revu: 2026-12-20}
 girofle-muscade: {publie: avant-reprise, revu: 2026-12-19}
 glace-demi-glace: {publie: avant-reprise, revu: 2026-12-22}
-gnocchis-keller: {publie: avant-reprise}
+gnocchis: {publie: 2026-12-22}
+gnocchis-keller: {publie: avant-reprise, revu: 2026-12-22}
 gochugaru: {publie: 2026-12-19, revu: 2026-12-20}
 gorgonzola: {publie: avant-reprise, revu: 2026-12-18}
 gouda: {publie: 2026-12-18, revu: 2026-12-19}
@@ -358,7 +361,7 @@ maniguette: {publie: 2026-12-19, revu: 2026-12-20}
 mapo-tofu: {publie: avant-reprise}
 marche-en-avant: {publie: avant-reprise}
 margarines: {publie: 2026-12-19, revu: 2026-12-20}
-marinades: {publie: avant-reprise}
+marinades: {publie: avant-reprise, revu: 2026-12-22}
 maroc: {publie: avant-reprise}
 maroilles: {publie: 2026-12-18, revu: 2026-12-19}
 masoor-dal: {publie: avant-reprise}
@@ -425,6 +428,7 @@ parmigiano-reggiano: {publie: avant-reprise, revu: 2026-12-18}
 pasteis-nata-van-der-kroft: {publie: avant-reprise}
 pasteuriser-sous-vide: {publie: 2026-12-22}
 pate-a-choux: {publie: avant-reprise}
+pate-a-pate: {publie: 2026-12-22}
 pate-brioche: {publie: avant-reprise}
 pate-brisee: {publie: avant-reprise}
 pate-crepes-frire: {publie: avant-reprise}
@@ -433,7 +437,7 @@ pate-de-campagne-blanc: {publie: avant-reprise}
 pate-feuilletee: {publie: avant-reprise}
 pate-grand-mere-verot: {publie: avant-reprise}
 pate-sucree-sablee: {publie: avant-reprise}
-pates-fraiches: {publie: avant-reprise}
+pates-fraiches: {publie: avant-reprise, revu: 2026-12-22}
 pates-seches-produit: {publie: 2026-12-17, revu: 2026-12-18}
 paul-bocuse: {publie: avant-reprise}
 paupiettes-roulades: {publie: 2026-12-20, revu: 2026-12-22}
@@ -512,6 +516,7 @@ puree-robuchon: {publie: avant-reprise}
 purees-legumes: {publie: 2026-12-22}
 quatorze-allergenes: {publie: avant-reprise}
 quatre-epices: {publie: 2026-12-19, revu: 2026-12-20}
+quenelles-mousselines: {publie: 2026-12-22}
 quiche-lorraine: {publie: avant-reprise}
 raclette-de-savoie: {publie: 2026-12-18, revu: 2026-12-19}
 raclette-du-valais: {publie: 2026-12-18, revu: 2026-12-19}

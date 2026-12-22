@@ -83,7 +83,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dulce, agridulce, picante** : Doux, mi-fort, fort. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 - **Dum** : Cuisson à l'étouffée dans un pot scellé. → [L'Inde](fiche:inde)
 - **Durée de vie** : Temps pendant lequel le produit reste sûr. → [Pasteuriser et refroidir sous vide : couples temps-température, durées de vie](fiche:pasteuriser-sous-vide)
-- **Duxelles** (en : *duxelles*) : Hachis de champignons et d'échalote cuit à sec. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit), [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons), [Les farces](fiche:farces)
+- **Duxelles** (en : *duxelles*) : Hachis de champignons et d'échalote cuit à sec. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit), [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin), [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons)
 
 ## Sources {.sources}
 

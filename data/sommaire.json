@@ -7122,25 +7122,6 @@
         "classique"
        ],
        "revu": "2026-12-22"
-      },
-      {
-       "id": "paner-enrober",
-       "titre": "Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura",
-       "type": "technique",
-       "niveau": "CAP",
-       "resume": "Protéger un aliment avant de le frire ou de le poêler : fariner, paner à l'anglaise (farine, anglaise, chapelure), à la milanaise (avec parmesan), panure fraîche ou japonaise (panko), pâte à frire (à la bière, aux blancs montés), tempura ; l'organisation du poste ; allergènes.",
-       "saisons": [
-        "toute-annee"
-       ],
-       "numero": 664,
-       "badges": [
-        "examen"
-       ],
-       "difficulte": 2,
-       "marques": [
-        "examen"
-       ],
-       "publie": "2026-12-22"
       }
      ]
     },
@@ -8284,18 +8265,64 @@
      "fiches": [
       {
        "id": "farces",
-       "titre": "Les farces",
+       "titre": "Les farces : familles, règles et usages",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Farce fine (mousseline) de volaille ou de poisson, farce à gratin, chair à saucisse, farce à légumes, duxelles ; proportions, émulsion au froid, test de pochage, hygiène.",
+       "resume": "Ce qu'est une farce, ses grandes familles (fines, de charcuterie, à gratin, de légumes, duxelles, panades), les farces de porc et de terrine d'Escoffier, la farce à légumes, les règles du froid, de l'assaisonnement et du test de pochage, la cuisson à cœur et l'hygiène.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 132,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 2,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-22"
+      },
+      {
+       "id": "quenelles-mousselines",
+       "titre": "Farces fines, panades, godiveau et quenelles",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les panades d'Escoffier (pain, farine, frangipane), les farces fines (à la panade et au beurre, à la frangipane et à la crème, mousseline), le godiveau, la farce de brochet lyonnaise, et les quatre façons de mouler et de pocher les quenelles ; le test de pochage et la méthode d'aujourd'hui au cutter.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 684,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-22"
+      },
+      {
+       "id": "duxelles-farce-gratin",
+       "titre": "La duxelles, la farce à gratin, la matignon et les salpicons",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les préparations de garniture d'Escoffier : duxelles sèche, duxelles tomatée et duxelles à farcir, farce à gratin, farces de poisson, matignon et mirepoix (ordinaire et bordelaise), salpicons ; gestes, usages et hygiène.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 681,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-22"
       }
      ]
     },
@@ -8305,40 +8332,93 @@
      "fiches": [
       {
        "id": "appareil-creme-prise",
-       "titre": "Les appareils à crème prise (crème caramel, flan, quiche)",
+       "titre": "Les appareils à crème prise : royale, quiche, flans, crème renversée",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Lait ou crème et œufs cuits au bain-marie ; crème renversée au caramel, petits pots, crème brûlée, flan pâtissier, quiche et flans salés.",
+       "resume": "Faire un appareil à crème prise salé ou sucré (lait ou crème et œufs qui coagulent à la cuisson) : la royale d'Escoffier, l'appareil à quiche, les flans de légumes, la crème renversée, la crème brûlée ; proportions repères, cuisson douce au bain-marie, cuisson à cœur et hygiène.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 15,
-       "difficulte": 1,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
+      },
+      {
+       "id": "appareils-croquettes-souffles",
+       "titre": "Les appareils à croquettes, à soufflés et à beignets",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les appareils de la cuisine chaude : appareil à croquettes de pommes de terre, dauphine, duchesse et marquise d'Escoffier, appareils à croquettes et cromesquis de viande ou de poisson (salpicon lié), appareils Maintenon et provençale, appareil à soufflé salé, pâtes à beignets d'Escoffier.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 680,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-22"
       },
       {
        "id": "marinades",
        "titre": "Les marinades et les saumures",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Marinade crue, cuite, instantanée ; ce qu'elles font vraiment, durées, saumures et salages ; hygiène au froid.",
+       "resume": "Les marinades d'Escoffier (cuite pour la venaison, crue pour les viandes de boucherie, au genièvre façon chevreuil, au vin rouge), la saumure à l'ancienne et la saumure d'aujourd'hui, les marinades instantanées et du monde (ceviche, tandoori, gravlax) ; ce que la marinade fait vraiment ; hygiène.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 225,
-       "difficulte": 1,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       }
      ]
     },
     {
      "id": "pates-frire-panures",
      "titre": "Pâtes à frire et panures",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "paner-enrober",
+       "titre": "Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Protéger un aliment avant de le frire ou de le poêler : fariner, paner à l'anglaise (farine, anglaise, chapelure), à la milanaise (avec parmesan), panure fraîche ou japonaise (panko), pâte à frire (à la bière, aux blancs montés), tempura ; l'organisation du poste ; allergènes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 664,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-22"
+      }
+     ]
     },
     {
      "id": "pates-fraiches-ch",
@@ -8346,18 +8426,66 @@
      "fiches": [
       {
        "id": "pates-fraiches",
-       "titre": "Faire des pâtes fraîches et des gnocchis",
+       "titre": "Faire des pâtes fraîches : pâte aux œufs, laminage, formes, raviolis",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "La pâte aux œufs (farine 00 ou semoule, œufs entiers ou jaunes), le pétrissage, le repos, le laminage, les formes (tagliatelle, lasagnes, raviolis), et les trois familles de gnocchis : de pommes de terre, à la parisienne, à la romaine.",
+       "resume": "La pâte aux œufs (farine 00 ou T45, semoule, œufs entiers ou jaunes), la pâte à nouilles d'Escoffier, pétrir, reposer, laminer, découper les formes (tagliatelle, pappardelle, lasagnes), façonner les raviolis et leurs farces d'Escoffier, cuire et conserver.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 281,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
        "marques": [
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
+      },
+      {
+       "id": "gnocchis",
+       "titre": "Les gnocchis : pommes de terre, à la romaine, à la parisienne",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les trois familles de gnocchis : de pommes de terre (Escoffier et Thomas Keller), à la romaine (semoule cuite au lait, détaillée et gratinée) et à la parisienne (pâte à choux pochée, gratinée à la Mornay) ; gestes, cuisson, service, conservation.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 682,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-22"
+      },
+      {
+       "id": "gnocchis-keller",
+       "titre": "Gnocchis de pommes de terre de Thomas Keller",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Pommes de terre farineuses cuites au four sur un lit de sel, passées chaudes au presse-purée, liées de très peu de farine et de jaunes, sans pétrir, façonnées à la planchette et pochées jusqu'à ce qu'elles remontent. Recette fidèle de Thomas Keller (The French Laundry, Per Se).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 166,
+       "badges": [
         "examen"
-       ]
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "tagliatelle-vigano",
@@ -8385,28 +8513,35 @@
        ],
        "numero": 385,
        "difficulte": 2
-      },
-      {
-       "id": "gnocchis-keller",
-       "titre": "Gnocchis de pommes de terre de Thomas Keller",
-       "type": "recette",
-       "niveau": "CAP",
-       "resume": "Gnocchis à l'italienne : pommes de terre cuites au four sur un lit de sel, passées chaudes au presse-purée, liées de très peu de farine et de jaunes d'œufs, sans pétrir, façonnés à la planchette et pochés jusqu'à ce qu'ils remontent. Recette fidèle de Thomas Keller (The French Laundry, Per Se).",
-       "saisons": [
-        "toute-annee"
-       ],
-       "numero": 166,
-       "difficulte": 2,
-       "marques": [
-        "examen"
-       ]
       }
      ]
     },
     {
      "id": "pates-salees",
      "titre": "Pâtes salées (à pâté, à foncer, levées)",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "pate-a-pate",
+       "titre": "La pâte à pâté d'Escoffier (au beurre ou au saindoux)",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La pâte ferme des pâtés en croûte, des tourtes et des timbales : farine, beurre ou saindoux, œuf, sel et eau, pétrie deux fois et reposée au frais. Recette fidèle d'Escoffier (1903), avec la version au saindoux et son usage pour un pâté en croûte.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 683,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "chefrec",
+        "classique"
+       ],
+       "publie": "2026-12-22"
+      }
+     ]
     }
    ]
   },
@@ -13652,7 +13787,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 102 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13674,7 +13809,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 201 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 206 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13707,7 +13842,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 168 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 173 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13718,7 +13853,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 119 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 118 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13751,7 +13886,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 182 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 186 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13773,7 +13908,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 123 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 124 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13784,7 +13919,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 145 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

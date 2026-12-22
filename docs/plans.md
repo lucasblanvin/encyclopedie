@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base, Poissons et fruits de mer, Viandes, volailles et gibier, Les cuissons : complètes ; en cours : Fonds, sauces et potages (inventaire du 22/12/2026) |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base, Poissons et fruits de mer, Viandes, volailles et gibier, Les cuissons, Fonds, sauces et potages, Farces, appareils et pâtes salées : complètes (sauf recettes de chefs en attente de portrait) ; le livre Les techniques est donc terminé ; prochain : le livre La pâtisserie et la boulangerie |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -285,6 +285,17 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Sauces du monde | Panorama des sauces du monde | Fait (22/12/2026) |
 | Les potages | Classification des potages ; Potages liés (purées, crèmes, veloutés) ; Consommés ; Soupes et potages taillés | Fait (22/12/2026) |
 
+**Les techniques › 6. Farces, appareils et pâtes salées** (inventaire du 22/12/2026)
+
+| Chapitre | Fiches | État |
+| --- | --- | --- |
+| Farces | Les farces (réécrire) ; Farces fines, panades, godiveau et quenelles ; Duxelles, farce à gratin, matignon et salpicons (créer) | Fait (22/12/2026) |
+| Appareils et marinades | Appareils à crème prise ; Marinades et saumures (réécrire) ; Appareils à croquettes, soufflés et beignets (créer) | Fait (22/12/2026) |
+| Pâtes à frire et panures | Paner et enrober (déjà reprise, déplacée depuis Les cuissons › Frire) | Fait (22/12/2026) |
+| Pâtes fraîches, gnocchis, quenelles | Faire des pâtes fraîches (réécrire) ; Les gnocchis (créer) ; Gnocchis de Thomas Keller (réécrire) | Fait (22/12/2026) |
+| Pâtes fraîches, gnocchis, quenelles | Tagliatelle de Marco Vigano ; Tagliatelles d'Irwin Durand | À réécrire (attendent les portraits des chefs) |
+| Pâtes salées | La pâte à pâté d'Escoffier (créer) ; pâte brisée et pâte feuilletée : dans Le livre de la pâtisserie | Fait (22/12/2026) |
+
 ## 2. Cahier des charges — le contenu
 
 | Domaine | Décision |
@@ -334,6 +345,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 22/12/2026 | 4 | Farces, appareils et pâtes salées : inventaire et lot unique (10 fiches) : Les farces, Appareils à crème prise, Marinades, Pâtes fraîches, Gnocchis de Thomas Keller refaits ; créés : Farces fines et quenelles, Duxelles et farce à gratin, Appareils à croquettes et soufflés, Les gnocchis, La pâte à pâté. Paner et enrober déplacée dans le chapitre Pâtes à frire et panures. Restent 2 recettes de chefs en attente de portrait |
 | 22/12/2026 | 4 | Fonds, sauces et potages, lot 4 (7 fiches créées) : Les potages (classement), Le consommé (Escoffier), Les potages liés, Soupes et potages taillés, Sauce américaine, Les sauces d'aujourd'hui, Panorama des sauces du monde. Restent 6 recettes de chefs (sauce vierge, 5 sauces du monde) : la charte exige le portrait du chef, à faire avec Le métier |
 | 22/12/2026 | 4 | Fonds, sauces et potages, lot 3 (8 fiches) : Hollandaise, Béarnaise, Mayonnaise (Escoffier), Beurre blanc (Michel Roux Jr), Beurres composés, Vinaigrette refaites ; créées : Comprendre les émulsions, Les sauces froides classiques |
 | 22/12/2026 | 4 | Fonds, sauces et potages, lot 2 (8 fiches) : Lier à l'amidon, Lier aux protéines, Réduire et monter au beurre, Béchamel, Velouté, Sauce tomate (recettes d'Escoffier), Sauces brunes, Sauces de poisson refaites |

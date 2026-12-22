@@ -1,86 +1,145 @@
 ---
 id: marinades
 type: technique
-titre: Les marinades et les saumures
+charte: 2
+titre: "Les marinades et les saumures"
 niveau: CAP
-difficulte: 1
-resume: Marinade crue, cuite, instantanée ; ce qu'elles font vraiment, durées, saumures et salages ; hygiène au froid.
+difficulte: 2
+badges: [examen, classique]
+resume: "Les marinades d'Escoffier (cuite pour la venaison, crue pour les viandes de boucherie, au genièvre façon chevreuil, au vin rouge), la saumure à l'ancienne et la saumure d'aujourd'hui, les marinades instantanées et du monde (ceviche, tandoori, gravlax) ; ce que la marinade fait vraiment ; hygiène."
 saisons: [toute-annee]
-allergenes: [sulfites]
-tags: [marinade, saumure, mariner, vin rouge, gibier, civet, examen]
+allergenes: [sulfites, celeri]
+tags: [marinade, saumure, gibier, ceviche, gravlax, examen]
 ---
-Une **marinade** est un liquide aromatique (vin, vinaigre, huile, jus d'agrumes, aromates) dans lequel on laisse tremper un produit cru avant de le cuire, pour le **parfumer**. Une **saumure** est une solution d'eau et de sel (souvent sucrée et aromatisée). « Réaliser une marinade » fait partie des techniques du CAP.
+Une **marinade** est un liquide aromatique (vin, vinaigre, huile, jus d'agrumes, aromates) où l'on laisse un produit cru avant de le cuire, pour le **parfumer**. Une **saumure** est une solution d'eau et de sel. « Réaliser une marinade » est une technique du CAP.
 
-## Les trois types de marinades
+## Pourquoi ça marche {.science}
 
-| Marinade | Composition | Pour | Durée indicative |
-| --- | --- | --- | --- |
-| **Crue** | Vin rouge (ou blanc), carotte, oignon, échalote, ail, bouquet garni, poivre en grains, genièvre, un peu d'huile, parfois cognac et vinaigre | Bœuf bourguignon, daube, gibier, civet | 12 à 24 h au froid |
-| **Cuite** | Les mêmes éléments, **cuits** puis **refroidis** avant d'y plonger la viande | Gibier (venaison), grosses pièces à mariner plusieurs jours | 1 à 3 jours au froid |
-| **Instantanée** (ou sèche) | Huile, citron, herbes, épices, ail ; ou épices frottées à sec | Grillades, brochettes, poissons, volailles | 30 min à quelques heures |
+- **Une marinade parfume surtout la surface** : les arômes pénètrent de quelques millimètres en une journée ; d'où l'intérêt de morceaux moyens (ragoûts).
+- **Elle attendrit peu** : l'acide agit en surface et peut rendre la chair sèche et farineuse si on marine trop longtemps ; c'est la cuisson longue qui attendrit un civet.
+- **Le sel pénètre mieux** que les arômes : c'est le principe de la saumure, qui rend la viande plus juteuse (les protéines retiennent mieux l'eau).
+- **Le vin de marinade** contient du sang et des protéines : on le fait bouillir et on l'écume avant de mouiller.
 
-La marinade **cuite** extrait mieux les arômes des légumes et, étant bouillie, elle est plus **sûre** pour une longue durée. Escoffier utilise une marinade de ce type pour sa sauce poivrade. Voir [les sauces brunes](fiche:sauces-brunes).
+## Les marinades d'Escoffier
 
-## Ce que fait vraiment une marinade {.science}
+Quantités de l'édition de 1907, converties.
 
-- Elle **parfume** surtout la **surface** : les arômes pénètrent très lentement (quelques millimètres en une journée). D'où l'intérêt des morceaux de taille moyenne (ragoût) plutôt que des très grosses pièces.
-- Elle **n'attendrit pas vraiment** la viande : l'acidité (vin, vinaigre, citron) agit en surface et peut même rendre la chair plus **sèche** et farineuse si on marine trop longtemps. Ce qui attendrit un bourguignon, c'est la **cuisson longue**.
-- Le **sel** pénètre mieux que les arômes : c'est le principe de la **saumure**.
-- Le vin de la marinade sert ensuite au **mouillement** et à la sauce : il faut le **faire bouillir** et l'**écumer** avant (il contient du sang et des protéines).
-
-## Marinades instantanées et cuisines du monde
-
-- **Ceviche** (Pérou) : poisson cru « cuit » par le jus de citron vert (l'acide coagule les protéines en surface) — le poisson doit avoir été **congelé** au préalable (anisakis). Voir [les poissons](fiche:les-poissons).
-- **Tandoori** (Inde) : yaourt et épices.
-- **Teriyaki**, **soja-gingembre** (Japon, Chine).
-- **Chermoula** (Maghreb) : herbes, ail, épices, citron, huile, pour les poissons.
-
-## Saumures et salages
-
-| Technique | Comment | Pour |
+| Marinade | Composition | Durée et usage |
 | --- | --- | --- |
-| **Saumure liquide** | Eau + sel (environ 5 à 10 %), parfois sucre et aromates ; immersion quelques heures au froid | Volailles, porc (plus juteux à la cuisson) |
-| **Salage à sec** | Sel (et sucre, épices) frotté sur la pièce | Gravlax, magret séché, poitrine, jambon |
-| **Gravlax** (Scandinavie) | Saumon couvert d'un mélange sel, sucre, aneth, 24 à 48 h au froid | Saumon mariné (poisson congelé au préalable) |
+| **Cuite pour la venaison** (n° 168, pour 5,7 L) | 225 g de carottes et 225 g d'oignons émincés colorés dans 28 cL d'huile ; 57 g d'échalotes, une gousse d'ail, bouquet (28 g de queues de persil, 2 brins de romarin, thym, 2 feuilles de laurier) ; 57 cL de vinaigre, 2 bouteilles de vin blanc, 3,4 L d'eau ; 20 min ; 57 g de sel, 14 g de poivre en grains, 115 g de cassonade ; 10 min ; passer, **refroidir** avant d'y mettre la viande | Grandes pièces de gibier ; en été, la refaire bouillir tous les 2 ou 3 jours |
+| **Crue** (n° 169) | Viande salée et poivrée, posée sur carottes, oignons, échalotes émincés, queues de persil, thym, laurier ; huile et moitié moins de vinaigre ; papier huilé ; retourner 3 ou 4 fois par jour | Environ 3 h pour une côtelette de chevreuil ; 4 jours au plus pour une selle ou un gigot |
+| **Façon chevreuil pour le mouton** (n° 170) | La marinade cuite, avec 28 g de baies de genièvre, romarin, serpolet, basilic, 2 gousses d'ail de plus, 1,15 L d'eau en moins | Gigot « en chevreuil » |
+| **Au vin rouge** (n° 171) | Vin rouge à la place du blanc, en quantité égale à l'eau, aromates un peu plus forts | Mouton, gibier |
 
-La saumure améliore la **jutosité** : le sel modifie les protéines du muscle, qui retiennent mieux l'eau à la cuisson. Les salaisons et conserves (jambons, saucissons, magret séché) sont traitées dans les fiches de **charcuterie**.
+## Les saumures
+
+**La saumure d'Escoffier** (n° 172, pour 57 L) : 25 kg de sel gris, 57 L d'eau, 2,7 kg de salpêtre, 1,6 kg de cassonade ; on vérifiait la concentration avec une pomme de terre épluchée qui devait flotter. Cette saumure au salpêtre appartient à l'histoire : les nitrates et nitrites sont aujourd'hui strictement réglementés (voir les fiches de charcuterie).
+
+**La saumure d'aujourd'hui** (repères du manuel) :
+
+| Saumure | Composition | Pour |
+| --- | --- | --- |
+| **Légère** | Environ 50 à 60 g de sel par litre d'eau, parfois sucre et aromates ; quelques heures au froid | Volailles, porc, crevettes (plus juteux) |
+| **Salage à sec** | Sel (et sucre, épices) frotté sur la pièce | Gravlax, magret séché, poitrine |
+| **Gravlax** | Saumon couvert de sel, sucre et aneth, 24 à 48 h au froid | Saumon mariné (poisson congelé au préalable) |
+
+## Matériel
+
+- **Récipients** inox, verre ou plastique alimentaire (jamais d'aluminium avec un acide).
+- **Film**, **étiquettes**, **casserole** pour la marinade cuite.
+- **Passoire**, **chinois**.
+
+## Les gestes pas à pas
+
+### Marinade crue au vin (bourguignon, civet)
+
+1. Tailler la viande ; l'assaisonner ; la mettre dans un récipient juste à sa taille.
+2. Ajouter garniture aromatique émincée, bouquet garni, poivre en grains, vin, un peu d'huile ; couvrir.
+3. Laisser au froid le temps voulu (souvent 12 à 24 h), en retournant.
+4. **Égoutter** la viande et la sécher avant de la saisir ; **faire bouillir et écumer** la marinade avant de mouiller.
+
+### Marinade cuite
+
+1. Colorer les légumes, ajouter aromates, vin et vinaigre ; cuire, saler et poivrer en fin de cuisson.
+2. **Refroidir complètement** avant d'y plonger la viande.
+
+### Marinades instantanées
+
+1. Huile, citron, ail, herbes, épices : 30 minutes à quelques heures, au froid.
+2. **Ceviche** (Pérou) : poisson cru « cuit » en surface par le citron vert ; poisson congelé au préalable.
+3. **Tandoori** (Inde) : yaourt et épices ; **teriyaki** (Japon) : soja, mirin, sucre.
+
+## Critères de réussite {.criteres}
+
+- **Viande** parfumée, ni farineuse ni trop acide.
+- **Marinade** bouillie et écumée avant usage.
+- **Saumure** : viande juteuse, pas trop salée.
 
 ## Hygiène {.hygiene}
 
-- Mariner **toujours au froid**, entre 0 et +3 °C, dans un récipient **non métallique** (inox, verre, plastique alimentaire), filmé, **étiqueté** (date).
-- **Ne jamais réutiliser** une marinade crue qui a contenu de la viande ou du poisson sans la faire bouillir.
-- Poisson mariné servi cru : **congélation préalable** (−20 °C, 24 h).
+- **Toujours au froid**, entre 0 et +3 °C, filmé, étiqueté (date).
+- **Jamais réutiliser** une marinade crue qui a contenu de la viande ou du poisson sans la faire bouillir.
+- **Poisson mariné servi cru** : congélation préalable (−20 °C pendant au moins 24 heures) contre l'anisakis (règlement (CE) n° 853/2004).
+- **Nitrites** : réservés aux usages autorisés, sel nitrité dosé.
+
+## Variantes et dérivés
+
+- **Marinades sèches** (rubs) au barbecue.
+- **Escabèche** : poisson ou volaille frits, puis marinés dans un vinaigre aromatisé.
+- **Saumure de pickles** : légumes au vinaigre (voir les fiches de conserves).
+
+## Recettes d'application {.application}
+
+- [Le bœuf bourguignon](fiche:boeuf-bourguignon) : marinade crue au vin.
+- [Préparer le gibier](fiche:preparer-gibier) : marinade de venaison.
+- [Les sauces brunes](fiche:sauces-brunes) : sauce poivrade à la marinade.
+- [La chermoula](fiche:chermoula-msouli) : marinade du Maghreb.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Chair farineuse | Trop longtemps dans un acide | Respecter les temps | — |
+| Viande qui ne colore pas | Mal égouttée | Égoutter et sécher | — |
+| Sauce trouble, goût de sang | Marinade pas bouillie | Bouillir et écumer | Passer |
+| Marinade tiède | Hors du froid | Au froid | Jeter |
 
 ## À savoir pour l'examen {.examen}
 
-- Savoir réaliser une **marinade crue** et une **marinade cuite** (refroidie avant usage).
-- Savoir **utiliser** la marinade : égoutter la viande, faire bouillir et écumer la marinade, l'utiliser pour mouiller.
+- Réaliser une **marinade crue** et une **marinade cuite** (refroidie avant usage).
+- **Utiliser** la marinade : égoutter la viande, faire bouillir et écumer la marinade, mouiller.
 
-## À retenir {.retenir}
+## Questions possibles du jury {.jury}
 
-| Point | Repère |
-| --- | --- |
-| Crue | Vin et aromates, 12 à 24 h au froid |
-| Cuite | Bouillie puis refroidie, 1 à 3 jours |
-| Instantanée | Huile, citron, épices, 30 min à quelques h |
-| Effet | Parfume la surface ; attendrit peu |
-| Utilisation | Faire bouillir et écumer avant de mouiller |
-
-## Erreurs à éviter
-
-- Mariner trop longtemps dans un liquide très acide (chair farineuse).
-- Mariner à température ambiante.
-- Verser la marinade crue dans la sauce sans la faire bouillir.
+- **Pourquoi refroidir une marinade cuite avant d'y mettre la viande ?** Une marinade chaude commencerait à cuire la viande et la placerait dans une zone de température dangereuse.
+- **Une marinade attendrit-elle la viande ?** Peu ; elle parfume surtout la surface.
+- **Que faire de la marinade avant de mouiller ?** La faire bouillir et l'écumer.
 
 ## Vocabulaire
 
 - **Mariner** : laisser tremper dans une marinade.
 - **Saumure** : solution salée.
 - **Venaison** : chair du grand gibier.
-- **Jutosité** : capacité d'une viande à rester juteuse.
+- **Escabèche** : marinade vinaigrée d'un produit déjà cuit.
+- **Ceviche** : poisson cru mariné au citron vert.
+
+## Voir aussi {.voir}
+
+- [Préparer le gibier](fiche:preparer-gibier) · [Les ragoûts](fiche:ragouts) · [Les sauces brunes](fiche:sauces-brunes) · [Le poisson cru](fiche:poisson-cru)
+
+## À retenir {.retenir}
+
+| Point | Repère |
+| --- | --- |
+| Crue | Vin, aromates, huile ; 12 à 24 h au froid |
+| Cuite | Bouillie puis refroidie ; longues durées |
+| Effet | Parfume la surface, attendrit peu |
+| Avant de mouiller | Bouillir et écumer |
+| Poisson cru | Congelé au préalable |
 
 ## Sources {.sources}
 
-- Référentiel du CAP Cuisine (liste des techniques, académie de Bordeaux) : fonds, sauces, jus et marinade.
-- A. Escoffier, *A Guide to Modern Cookery* (1907), n° 49 (sauce poivrade avec marinade) et chap. VI (marinades) ; Project Gutenberg n° 71395.
-- Règlement (CE) n° 853/2004 : congélation des produits de la pêche consommés crus ou marinés.
+- A. Escoffier, *Le Guide culinaire*, Paris, 1903 ; traduction anglaise abrégée *A Guide to Modern Cookery*, Londres, Heinemann, 1907, chapitre I (Project Gutenberg n° 71395), n° 168 à 172 (marinades et saumure).
+- Référentiel du CAP Cuisine (Éduscol, annexe VI) : réaliser des farces, des duxelles (maigre et à farcir), pocher des quenelles, réaliser des appareils (à crème prise, à croquettes, à soufflé), des marinades, des pâtes fraîches.
+- Règlement (CE) n° 853/2004, annexe III, section VIII : congélation des produits de la pêche consommés crus ou marinés.
+- H. McGee (auteur et chercheur, pas chef), *On Food and Cooking*, Scribner, 2004 : collagène et gélatine, extraction des os, clarté des fonds, réduction et glaces.

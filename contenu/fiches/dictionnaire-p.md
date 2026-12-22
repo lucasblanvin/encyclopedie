@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 182 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 186 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -25,10 +25,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Paloise** : Béarnaise à la menthe. → [La sauce béarnaise et ses dérivées](fiche:sauce-bearnaise)
 - **Palomino** : Cépage principal des vins de Jerez. → [Le vinaigre de Xérès (Vinagre de Jerez, AOP)](fiche:vinaigre-xeres)
 - **Paludier** : Récoltant de sel des marais de l'Atlantique. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
-- **Panade** : Liant à base de pain, farine ou pâte à choux. → [Les farces](fiche:farces), [Pâte à choux](fiche:pate-a-choux)
+- **Panade** : Mélange de liquide, beurre et farine desséché sur le feu. → [Pâte à choux](fiche:pate-a-choux), [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
 - **Panch phoron** : Mélange bengali de cinq graines. → [La nigelle](fiche:nigelle), [Le panch phoron](fiche:panch-phoron)
 - **Paneer** : Fromage frais indien pressé. → [Le paneer et les fromages frais du monde](fiche:paneer)
 - **Paner** : Enrober de farine, d'œuf battu (anglaise) puis de chapelure avant de cuire. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober), [Costoletta alla milanese](fiche:costoletta-milanese)
+- **Paner à l'anglaise** : Farine, œuf battu, chapelure. → [Les appareils à croquettes, à soufflés et à beignets](fiche:appareils-croquettes-souffles)
 - **Panko** : Chapelure japonaise en grosses miettes. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober)
 - **Papaïne** (en : *papain*) : Enzyme de la papaye. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Papillote** : Enveloppe de papier où cuit un aliment. → [Papillote, étuver et glacer : les cuissons à l'étouffée](fiche:papillote-etuver)
@@ -46,7 +47,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Passe** : Poste où les plats sont contrôlés avant d'aller en salle. → [Le service, les annonces et la mise en place](fiche:annonces-service), [Auguste Escoffier](fiche:auguste-escoffier), [La brigade de cuisine](fiche:brigade)
 - **Passer sans fouler** : Filtrer sans écraser les éléments, pour garder le fond clair. → [Fond blanc de veau](fiche:fond-blanc-veau)
 - **Passu** : Brocciu affiné. → [Le brocciu ou brocciu corse (AOP)](fiche:brocciu)
-- **Pasta all'uovo** : Pâte aux œufs. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
+- **Pasta all'uovo** : Pâte aux œufs. → [Faire des pâtes fraîches : pâte aux œufs, laminage, formes, raviolis](fiche:pates-fraiches)
 - **Pasta risottata** : Pâtes cuites comme un risotto. → [La cuisson des pâtes : al dente, eau, sel, finir dans la sauce](fiche:cuisson-pates)
 - **Pasteurisation** : Traitement thermique modéré qui réduit fortement le nombre de microbes. → [Pasteuriser et refroidir sous vide : couples temps-température, durées de vie](fiche:pasteuriser-sous-vide)
 - **Pasteuriser** (en : *to pasteurize*) : Chauffer modérément pour détruire les germes pathogènes. → [Le lait et les crèmes](fiche:lait-creme)
@@ -54,6 +55,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pastoreo** : Pâturage. → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Pâte à bombe** : Jaunes fouettés avec un sirop cuit. → [Crème au beurre](fiche:creme-au-beurre)
 - **Pâte à choux** : Panade d'eau ou de lait, de beurre et de farine, desséchée puis additionnée d'œufs ; elle gonfle et se creuse à la cuisson. → [Pâte à choux](fiche:pate-a-choux)
+- **Pâte à pâté** : Pâte ferme pour pâtés et tourtes. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate)
 - **Pâte brisée** : Pâte friable de farine, beurre, eau et sel, peu travaillée, pour tartes et quiches. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Pâte de cacao** : Fèves broyées, 100 % cacao. → [Le cacao : de la fève à la poudre](fiche:le-cacao)
 - **Pâte de coing** (en : *quince paste*) : Pâte de fruits épaisse au coing. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
@@ -129,6 +131,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Placenta** : Membrane blanche intérieure, la plus piquante. → [Les piments](fiche:les-piments), [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments)
 - **Plágano** : Érable sycomore (*Acer pseudoplatanus*). → [Le cabrales (AOP)](fiche:cabrales)
 - **Plancha** : Plaque de cuisson. → [L'halloumi (AOP de Chypre)](fiche:halloumi), [Wok et plancha : sauter à très haute température](fiche:wok-plancha)
+- **Planchette à gnocchis** : Petite planche striée. → [Gnocchis de pommes de terre de Thomas Keller](fiche:gnocchis-keller), [Les gnocchis : pommes de terre, à la romaine, à la parisienne](fiche:gnocchis)
 - **Plantain** (en : *plantain*) : Banane à cuire. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Plaque de caséine** (en : *casein label*) : Petite plaque comestible qui identifie un fromage. → [Le reblochon ou reblochon de Savoie (AOP)](fiche:reblochon)
 - **Plat signature** : Plat emblématique d'un chef. → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
@@ -182,6 +185,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Précuire** : Cuire partiellement à l'avance. → [La cuisson des pâtes : al dente, eau, sel, finir dans la sauce](fiche:cuisson-pates)
 - **Prédominance lactique** : Caillé obtenu surtout par l'acidification. → [Le soumaintrain (IGP)](fiche:soumaintrain)
 - **Prérequis** : Bonnes pratiques de base, sans lesquelles le plan HACCP ne tient pas. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
+- **Presse-purée** : Ustensile qui écrase en filaments. → [Gnocchis de pommes de terre de Thomas Keller](fiche:gnocchis-keller)
 - **Presse-tome** : Presse pour égoutter la tome. → [Le salers (AOP)](fiche:salers)
 - **Pression à froid** : Extraction mécanique sans chauffer. → [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
 - **Prête à cuire** (en : *oven-ready*) : Vidée, sans tête ni pattes. → [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles)

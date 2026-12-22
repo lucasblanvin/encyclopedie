@@ -499,7 +499,7 @@ livres:
       fiches: [braiser, ragouts, confire]
     - id: t-frire
       titre: Frire
-      fiches: [frire, paner-enrober]
+      fiches: [frire]
     - id: feu
       titre: Cuisine au feu
       fiches: [cuisine-au-feu, praires-feu-cadre, laitue-grillee-pierre]
@@ -557,19 +557,19 @@ livres:
     chapitres:
     - id: t-farces
       titre: Farces
-      fiches: [farces]
+      fiches: [farces, quenelles-mousselines, duxelles-farce-gratin]
     - id: appareils-marinades
       titre: Appareils et marinades
-      fiches: [appareil-creme-prise, marinades]
+      fiches: [appareil-creme-prise, appareils-croquettes-souffles, marinades]
     - id: pates-frire-panures
       titre: Pâtes à frire et panures
-      fiches: []
+      fiches: [paner-enrober]
     - id: pates-fraiches-ch
       titre: Pâtes fraîches, gnocchis, quenelles
-      fiches: [pates-fraiches, tagliatelle-vigano, tagliatelles-gambas-durand, gnocchis-keller]
+      fiches: [pates-fraiches, gnocchis, gnocchis-keller, tagliatelle-vigano, tagliatelles-gambas-durand]
     - id: pates-salees
       titre: Pâtes salées (à pâté, à foncer, levées)
-      fiches: []
+      fiches: [pate-a-pate]
   numero: 3
 - id: la-patisserie
   titre: La pâtisserie et la boulangerie

@@ -1,6 +1,15 @@
 {
- "version": "5915339a09",
+ "version": "b4bed120cb",
  "nouveautes": [
+  {
+   "date": "2026-12-22",
+   "titre": "Les techniques (25) : farces, appareils et pâtes salées",
+   "details": [
+    "Refaites : les farces, les appareils à crème prise, les marinades et saumures, les pâtes fraîches, les gnocchis de Thomas Keller",
+    "Nouvelles : farces fines, panades et quenelles ; duxelles, farce à gratin et salpicons ; appareils à croquettes, soufflés et beignets ; les gnocchis ; la pâte à pâté (toutes d'après Escoffier)",
+    "Paner et enrober a rejoint le chapitre Pâtes à frire et panures"
+   ]
+  },
   {
    "date": "2026-12-22",
    "titre": "Les techniques (24) : le nouveau chapitre des potages et la fin des sauces",
@@ -1646,5 +1655,5 @@
    ]
   }
  ],
- "fiches": 679
+ "fiches": 684
 }
