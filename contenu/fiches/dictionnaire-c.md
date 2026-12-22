@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 189 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 193 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -40,6 +40,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Carcasse** (en : *carcass*) : Squelette de la volaille après prélèvement des morceaux. → [Fond blanc de volaille](fiche:fond-blanc-volaille), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Carpaccio** : Tranches très fines de produit cru. → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
 - **Carré** : Série de côtes avec la noix. → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
+- **Cartouche** : Disque de papier sulfurisé posé sur une préparation. → [Papillote, étuver et glacer : les cuissons à l'étouffée](fiche:papillote-etuver)
 - **Carvacrol** : Molécule chaude et épicée de l'origan et de la sarriette. → [L'origan et la marjolaine](fiche:origan-marjolaine)
 - **Carvone** : Molécule du carvi. → [Le carvi](fiche:carvi)
 - **Casse** : Nom des cannelles autres que celle de Ceylan. → [La cannelle](fiche:cannelle), [Le cinq-épices chinois](fiche:cinq-epices)
@@ -75,6 +76,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Champagne humide** : Région naturelle argileuse du sud de la Champagne. → [Le chaource (AOP)](fiche:chaource)
 - **Champignon tourné** : Chapeau gravé de cannelures en spirale. → [Tourner et canneler un champignon](fiche:tourner-canneler-champignons)
 - **Chapa** : Plaque de fonte posée sur le feu. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
+- **Chapelure** : Pain émietté ou mixé. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober)
 - **Char siu** : Porc laqué cantonais. → [Le cinq-épices chinois](fiche:cinq-epices)
 - **Charcuterie** : Préparations à base de porc. → [Le quatre-épices](fiche:quatre-epices)
 - **Chasen** : Fouet en bambou du matcha. → [Le thé](fiche:le-the)
@@ -104,7 +106,6 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Christophine** : Chayote. → [Le curry en poudre et le colombo](fiche:curry-colombo)
 - **Chutney** : Condiment indien aigre-doux. → [Les condiments du monde : ketchup, Worcestershire, sauces piquantes, harissa, chutneys](fiche:condiments-du-monde)
 - **Ciseler** (en : *to finely slice*) : Tailler finement oignon, échalote ou herbes ([ciseler](fiche:ciseler-hacher-emincer)). → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [La ciboulette](fiche:ciboulette), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
-- **Ciseler un poisson** : Faire des entailles sur les flancs. → [Griller](fiche:griller)
 - **Citral** : Molécule au goût de citron. → [La verveine citronnelle et la mélisse](fiche:verveine-melisse)
 - **Citronellal** : Molécule à l'odeur citronnée et fleurie. → [Les feuilles de combava](fiche:feuilles-combava)
 - **Citronner** (en : *to brush with lemon juice*) : Arroser de jus de citron pour éviter le noircissement. → [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons), [Les familles de fruits](fiche:fruits-familles)
@@ -116,6 +117,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Clouter** : Piquer de clous de girofle. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
 - **Coagulation** : Prise des protéines sous l'effet de la chaleur ou d'un acide (œuf qui cuit, lait qui caille). → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise), [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Coaguler** : Passer de liquide à solide sous l'effet de la chaleur (protéines). → [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
+- **Cocotte** : Récipient épais à couvercle. → [Poêler : à couvert, au four, sur matignon](fiche:poeler)
 - **Codex Alimentarius** : Le recueil international de normes alimentaires (FAO et OMS). → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
 - **Coefficient** : Nombre par lequel on multiplie le coût matière pour obtenir le prix de vente. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
 - **Coffre** : Carapace de la tête et du thorax. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste)
@@ -127,14 +129,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Comal** : Plaque de cuisson ronde. → [Le Mexique](fiche:mexique)
 - **Commis** : Cuisinier débutant de la brigade, qui assiste un chef de partie. → [La brigade de cuisine](fiche:brigade)
 - **Compagnons du Devoir** : Association qui forme des artisans par le voyage (« tour de France ») et le travail en entreprise. → [Joël Robuchon](fiche:joel-robuchon)
-- **Composés polaires** : Produits de dégradation de l'huile. → [Frire](fiche:frire), [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
+- **Composés polaires** : Produits de dégradation de l'huile. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire), [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
 - **Compoter** (en : *to stew down*) : Cuire longuement à feu doux jusqu'à une texture fondante. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Concasser** (en : *to dice, concassé*) : Couper grossièrement ou en dés. → [Le dukkah](fiche:dukkah), [Les graines de coriandre](fiche:graines-coriandre), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
 - **Conchage** : Brassage long à chaud qui affine le chocolat. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
 - **Condiment** : Préparation qui relève un plat. → [Les condiments du monde : ketchup, Worcestershire, sauces piquantes, harissa, chutneys](fiche:condiments-du-monde), [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
 - **Cône** : « fruit » des conifères. → [Le genièvre](fiche:genievre)
-- **Confire** : Cuire lentement et conserver un aliment dans une matière grasse (confit de canard), du sucre (fruits confits) ou du sel (citrons confits). → [Cuisses de canard confites de Magali Martini](fiche:confit-canard-martini), [Citrons confits au sel](fiche:citrons-confits)
-- **Confit** : Viande cuite et conservée dans sa graisse. → [Préparer un canard : magrets, cuisses, aiguillettes, carcasse](fiche:preparer-canard)
+- **Confire** : Cuire lentement et conserver un aliment dans une matière grasse (confit de canard), du sucre (fruits confits) ou du sel (citrons confits). → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Cuisses de canard confites de Magali Martini](fiche:confit-canard-martini), [Citrons confits au sel](fiche:citrons-confits)
+- **Confit** : Viande cuite et gardée dans sa graisse. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Préparer un canard : magrets, cuisses, aiguillettes, carcasse](fiche:preparer-canard)
 - **Conformation** (en : *conformation*) : Développement musculaire de la carcasse. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Congélation assainissante** : Congélation qui tue les parasites. → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
 - **Contamination croisée** : Passage de microbes d'un aliment (souvent cru) à un autre (souvent cuit), par les mains, le matériel ou le contact. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
@@ -157,13 +159,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Courge d'été** (en : *summer squash*) : Courge cueillie jeune, à peau tendre (courgette, pâtisson). → [Les courges](fiche:courges-produit)
 - **Courge d'hiver** (en : *winter squash*) : Courge récoltée mûre, à peau dure, qui se conserve. → [Les courges](fiche:courges-produit)
 - **Couronne** : Deux carrés courbés et réunis. → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
+- **Court mouillement** : Liquide à mi-hauteur. → [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur)
 - **Court-bouillon** : Liquide aromatique (eau, vin ou vinaigre, légumes, aromates) pour pocher poissons et crustacés. → [Court-bouillons et nage](fiche:court-bouillon-nage)
 - **Couscoussier** (en : *couscoussier, couscous steamer*) : Marmite à deux étages pour cuire la semoule à la vapeur du bouillon. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Couteau à tourner** : Petit couteau à lame courbe. → [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
 - **Couvert** : Un client servi (on compte les couverts). → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
 - **Couverture** : Chocolat riche en beurre de cacao, pour enrober et mouler. → [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
 - **Cramaillotte** (en : *dandelion jelly*) : Gelée de fleurs de pissenlit. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
-- **Crapaudine** : Volaille ouverte et aplatie. → [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue), [Griller](fiche:griller)
+- **Crapaudine** : Volaille ouverte et aplatie. → [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue), [Griller : grille, gril strié, salamandre, braises](fiche:griller)
 - **Craquelin** : Fine pâte sucrée posée sur les choux avant cuisson. → [Pâte à choux](fiche:pate-a-choux), [Philippe Conticini](fiche:philippe-conticini)
 - **Crémage** : Mélanger beurre pommade et sucre avant d'ajouter les autres ingrédients. → [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
 - **Crème** : Mousse noisette à la surface de l'espresso. → [Le café](fiche:le-cafe)
@@ -196,6 +199,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cuisson à blanc** : Cuisson qui garde la blancheur (eau, beurre, citron). → [Tourner et canneler un champignon](fiche:tourner-canneler-champignons)
 - **Cuisson combinée** : Coloration puis cuisson humide. → [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Cul-de-poule** : Bassine ronde à fond arrondi, en inox, pour mélanger et fouetter. → [Le matériel de cuisine](fiche:materiel-cuisine)
+- **Culotter** : Créer une couche protectrice en chauffant de l'huile. → [Wok et plancha : sauter à très haute température](fiche:wok-plancha)
 - **Cumin des prés** : Le carvi. → [Le carvi](fiche:carvi), [Le cumin](fiche:cumin)
 - **Cuminaldéhyde** : Molécule aromatique du cumin. → [Le cumin](fiche:cumin)
 - **Curcumine** : Pigment jaune du curcuma (E100). → [Le curcuma](fiche:curcuma)

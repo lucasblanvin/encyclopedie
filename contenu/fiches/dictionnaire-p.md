@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 169 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 171 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -27,9 +27,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Panade** : Liant à base de pain, farine ou pâte à choux. → [Les farces](fiche:farces), [Pâte à choux](fiche:pate-a-choux)
 - **Panch phoron** : Mélange bengali de cinq graines. → [La nigelle](fiche:nigelle), [Le panch phoron](fiche:panch-phoron)
 - **Paneer** : Fromage frais indien pressé. → [Le paneer et les fromages frais du monde](fiche:paneer)
-- **Paner** : Enrober de farine, d'œuf battu (anglaise) puis de chapelure avant de cuire. → [Costoletta alla milanese](fiche:costoletta-milanese)
+- **Paner** : Enrober de farine, d'œuf battu (anglaise) puis de chapelure avant de cuire. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober), [Costoletta alla milanese](fiche:costoletta-milanese)
+- **Panko** : Chapelure japonaise en grosses miettes. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober)
 - **Papaïne** (en : *papain*) : Enzyme de la papaye. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
-- **Papillote** : Enveloppe de papier dans laquelle cuit un aliment. → [Pocher, cuire à la vapeur, en papillote](fiche:pocher-vapeur)
+- **Papillote** : Enveloppe de papier où cuit un aliment. → [Papillote, étuver et glacer : les cuissons à l'étouffée](fiche:papillote-etuver)
 - **Paquet hygiène** : Ensemble des règlements européens sur l'hygiène des aliments. → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Paradol** : Molécule piquante de la maniguette. → [La maniguette (graine de paradis)](fiche:maniguette)
 - **Paraffine** : Cire protectrice. → [L'édam (Edam Holland IGP)](fiche:edam)
@@ -79,6 +80,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Peralhièira** : Évier en pierre (occitan) qui a donné son nom au pérail. → [Le pérail (IGP)](fiche:perail)
 - **Perçage** (en : *piercing*) : Piquer la pâte pour faire entrer l'air. → [Le stilton (AOP)](fiche:stilton)
 - **Périgueux**, **périgourdine** (en : *Périgueux sauce, à la périgourdine*) : Sauce et apprêts à la truffe. → [Les truffes](fiche:truffes-produit)
+- **Perler** : Laisser apparaître des gouttes de jus en surface. → [Contrôler la cuisson d'une viande : appoints, toucher, sonde, repos](fiche:controler-cuisson-viande)
 - **Persillade** (en : *persillade*) : Ail et persil hachés. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [Le persil](fiche:persil)
 - **Persillé** (en : *marbling*) : Pâte veinée de moisissures, qui rappellent le persil haché. → [Le roquefort (AOP)](fiche:roquefort), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Pesto** : De *pestare*, piler. → [Le basilic](fiche:basilic)
@@ -108,7 +110,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pimento** : Piment de la Jamaïque (Jamaïque). → [Le piment de la Jamaïque (toute-épice)](fiche:piment-jamaique)
 - **Pimentón** : Paprika espagnol. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 - **Pince à arêtes** : Petite pince pour tirer les arêtes. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
-- **Pincer** : Faire colorer les sucs ou le concentré de tomate. → [Fond brun de veau](fiche:fond-brun-veau), [Rôtir](fiche:rotir)
+- **Pincer** : Faire colorer les sucs ou le concentré de tomate. → [Fond brun de veau](fiche:fond-brun-veau), [Rôtir au four et à la broche](fiche:rotir)
 - **Pinocamphone** : Cétone de l'hysope, toxique à forte dose. → [L'hysope](fiche:hysope)
 - **Piperade** (en : *piperade*) : Spécialité basque de piments et de tomates, souvent liée aux œufs. → [Le piment d'Espelette](fiche:piment-espelette)
 - **Pipérine** : Molécule piquante des poivres. → [Le poivre long et le cubèbe](fiche:poivre-long-cubebe), [Les poivres](fiche:poivres)
@@ -123,7 +125,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pithiviers** : Gâteau feuilleté rond à la crème d'amande, du nom de la ville du Loiret. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
 - **Placenta** : Membrane blanche intérieure, la plus piquante. → [Les piments](fiche:les-piments), [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments)
 - **Plágano** : Érable sycomore (*Acer pseudoplatanus*). → [Le cabrales (AOP)](fiche:cabrales)
-- **Plancha** : Plaque de cuisson. → [L'halloumi (AOP de Chypre)](fiche:halloumi)
+- **Plancha** : Plaque de cuisson. → [L'halloumi (AOP de Chypre)](fiche:halloumi), [Wok et plancha : sauter à très haute température](fiche:wok-plancha)
 - **Plantain** (en : *plantain*) : Banane à cuire. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Plaque de caséine** (en : *casein label*) : Petite plaque comestible qui identifie un fromage. → [Le reblochon ou reblochon de Savoie (AOP)](fiche:reblochon)
 - **Plat signature** : Plat emblématique d'un chef. → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
@@ -134,10 +136,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Plume** : Lame transparente interne du calamar. → [Préparer les céphalopodes : calamar, seiche, encre](fiche:preparer-cephalopodes)
 - **PNNS** : Programme national nutrition santé. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
 - **Poche à graviers** : Estomac, à retirer. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste)
-- **Pocher** (en : *to poach*) : Cuire dans un liquide frémissant. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Les familles de fruits](fiche:fruits-familles), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes), [Pocher, cuire à la vapeur, en papillote](fiche:pocher-vapeur)
+- **Pocher** (en : *to poach*) : Cuire dans un liquide frémissant. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Les familles de fruits](fiche:fruits-familles), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes), [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur)
 - **Pocher à court mouillement** : Cuire dans un peu de liquide, à couvert, au four. → [Les sauces de poisson](fiche:sauces-poisson)
-- **Poêler** : Cuire au four à couvert, au beurre, sur matignon. → [Poêler (cuisson en cocotte)](fiche:poeler)
-- **Point de fumée** : Température à laquelle une matière grasse commence à fumer et à se dégrader. → [Frire](fiche:frire), [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
+- **Poêler** : Cuire au four à couvert, au beurre, sur matignon. → [Poêler : à couvert, au four, sur matignon](fiche:poeler)
+- **Point de fumée** : Température où une graisse commence à fumer. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire), [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
 - **Pointage** : Première pousse de la pâte. → [Les levures et poudres levantes](fiche:levures-poudres-levantes), [Pâte à brioche](fiche:pate-brioche)
 - **Pointe de couteau** : Très petite quantité de poudre. → [Le piment de Cayenne](fiche:piment-cayenne)
 - **Poisson bleu** (en : *oily fish*) : Poisson gras de pleine eau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)

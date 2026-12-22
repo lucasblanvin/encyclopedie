@@ -487,19 +487,19 @@ livres:
       fiches: [modes-de-cuisson, reactions-cuisson]
     - id: eau-vapeur
       titre: À l'eau et à la vapeur
-      fiches: [pocher-vapeur, cuire-poissons]
+      fiches: [pocher-vapeur, cuire-poissons, blanchir-cuire-anglaise, papillote-etuver]
     - id: sauter-poeler
       titre: Sauter et poêler
-      fiches: [sauter, poeler]
+      fiches: [sauter, poeler, wok-plancha]
     - id: rotir-griller
       titre: Rôtir et griller
-      fiches: [rotir, griller]
+      fiches: [rotir, griller, controler-cuisson-viande]
     - id: braiser-ragouts
       titre: Braiser et ragoûts
-      fiches: [braiser, ragouts]
+      fiches: [braiser, ragouts, confire]
     - id: t-frire
       titre: Frire
-      fiches: [frire]
+      fiches: [frire, paner-enrober]
     - id: feu
       titre: Cuisine au feu
       fiches: [cuisine-au-feu, praires-feu-cadre, laitue-grillee-pierre]

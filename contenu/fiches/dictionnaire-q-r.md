@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -15,7 +15,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## Q
 
 - **Qahwa** : Café arabe, souvent parfumé à la cardamome. → [La cardamome](fiche:cardamome)
-- **Quadriller** : Marquer de stries croisées. → [Griller](fiche:griller), [Préparer les céphalopodes : calamar, seiche, encre](fiche:preparer-cephalopodes)
+- **Quadriller** : Marquer de stries croisées. → [Griller : grille, gril strié, salamandre, braises](fiche:griller), [Préparer les céphalopodes : calamar, seiche, encre](fiche:preparer-cephalopodes)
 - **Quasi** (en : *rump of veal*) : Morceau tendre du haut du cuisseau, à rôtir ou à poêler. → [Le veau](fiche:veau)
 - **¡Que aproveche!** : Bon appétit. → [L'Espagne](fiche:espagne)
 - **Queijo** : Fromage (portugais). → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
@@ -31,9 +31,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Radhuni** : Céleri sauvage. → [Le panch phoron](fiche:panch-phoron)
 - **Raffinage** : Traitement qui rend l'huile neutre. → [Les huiles : choisir, cuire, conserver](fiche:les-huiles), [Sucres de canne et de betterave : blancs, roux et complets](fiche:sucres-canne-betterave)
 - **Rafle** (en : *stalk, stem*) : Charpente de la grappe de raisin. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
-- **Rafraîchir** : Refroidir rapidement dans l'eau glacée. → [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
-- **Ragoût** : Pièces de viande cuites dans un liquide lié, à couvert ; brun (avec coloration) ou blanc. → [Les ragoûts (bruns et blancs)](fiche:ragouts)
-- **Raidir** : Saisir sans colorer pour raffermir. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
+- **Rafraîchir** : Refroidir rapidement dans l'eau glacée. → [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise), [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
+- **Ragoût** : Pièces de viande cuites dans un liquide lié, à couvert ; brun (avec coloration) ou blanc. → [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
+- **Raidir** : Saisir sans colorer pour raffermir. → [Cuire en ragoût : à brun et à blanc](fiche:ragouts), [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Raie** : Ligne de charbon végétal au cœur du morbier. → [Le morbier (AOP)](fiche:morbier)
 - **Raifort** : Racine piquante de la famille de la moutarde. → [Les condiments du monde : ketchup, Worcestershire, sauces piquantes, harissa, chutneys](fiche:condiments-du-monde)
 - **Rance** (en : *rancid*) : Goût âcre d'une graisse oxydée. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
@@ -55,6 +55,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Reinette** (en : *russet apple, reinette*) : Famille de pommes acidulées, souvent à peau rugueuse. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Remise en température** : Réchauffage d'un plat déjà cuit, sans nouvelle cuisson. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude)
 - **Remontante** (en : *everbearing*) : Variété qui produit plusieurs fois dans la saison. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
+- **Remontée en température** : Hausse de température au centre pendant le repos. → [Contrôler la cuisson d'une viande : appoints, toucher, sonde, repos](fiche:controler-cuisson-viande)
 - **Remoudou** : De *rimoude*, retraire (wallon). → [Le fromage de Herve (AOP)](fiche:herve)
 - **Rendement** : Part utilisable d'un produit. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets)
 - **Repassé** : Crottin très affiné, sec et dur. → [Le crottin de Chavignol ou chavignol (AOP)](fiche:crottin-de-chavignol)
@@ -73,7 +74,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rigotte** : Petit fromage rond du Lyonnais et du Pilat. → [La rigotte de Condrieu (AOP)](fiche:rigotte-de-condrieu)
 - **Ris** : Thymus du veau ou de l'agneau. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
 - **Riserva** : Réserve, affinage long. → [Le grana padano (AOP)](fiche:grana-padano)
-- **Rissoler** : Colorer dans un corps gras chaud. → [Jus de veau corsé et jus lié](fiche:jus-de-veau), [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons), [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
+- **Rissoler** : Colorer dans un corps gras chaud. → [Jus de veau corsé et jus lié](fiche:jus-de-veau), [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons), [Cuire en ragoût : à brun et à blanc](fiche:ragouts), [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
 - **Riz créole** (en : *boiled rice*) : Riz cuit à grande eau puis égoutté. → [Le riz](fiche:riz-produit)
 - **Riz étuvé** (en : *parboiled rice*) : Riz précuit à la vapeur avant décorticage. → [Le riz](fiche:riz-produit)
 - **Riz gluant** (en : *glutinous rice, sticky rice*) : Riz très collant, sans gluten malgré son nom. → [Le riz](fiche:riz-produit)
@@ -84,8 +85,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rondeau** : Grande casserole basse à deux anses, pour braiser et cuire en sauce. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Rooibos** : Arbuste sud-africain dont on infuse les feuilles oxydées. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **Rosette** : Copeau de fromage raclé en fleur. → [La tête de moine (AOP)](fiche:tete-de-moine)
-- **Rôtir** : Cuire au four ou à la broche, à feu vif, avec de la matière grasse, en arrosant. → [Rôtir](fiche:rotir)
-- **Rôtisseur** : Cuisinier spécialiste des rôtis (dans la brigade, le chef de partie rôtisseur). → [Alain Passard](fiche:alain-passard), [Rôtir](fiche:rotir)
+- **Rôtir** : Cuire au four ou à la broche, à feu vif, avec de la matière grasse, en arrosant. → [Rôtir au four et à la broche](fiche:rotir)
+- **Rôtisseur** : Cuisinier spécialiste des rôtis (dans la brigade, le chef de partie rôtisseur). → [Alain Passard](fiche:alain-passard), [Rôtir au four et à la broche](fiche:rotir)
 - **Rouissage** : Trempage qui fait pourrir la peau des baies pour faire le poivre blanc. → [Le poivre de Penja (IGP)](fiche:poivre-penja), [Les poivres](fiche:poivres)
 - **Roulade** : Grande pièce farcie et roulée. → [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)
 - **Roux** (en : *roux*) : Mélange de matière grasse et de farine cuit ensemble, blanc, blond ou brun, pour lier un liquide. → [Les roux (blanc, blond, brun)](fiche:roux)

@@ -1,93 +1,137 @@
 ---
 id: sauter
 type: technique
-titre: Sauter, sauter déglacer
+charte: 2
+titre: "Sauter et sauter-déglacer"
 niveau: CAP
 difficulte: 2
-resume: Cuire vivement à la poêle ou au sautoir dans peu de matière grasse ; sauter des pièces (tournedos, escalopes), déglacer, sauter des légumes ; le sauté de volaille.
+badges: [examen, classique]
+resume: "Cuire vivement dans peu de matière grasse de petites pièces tendres et des légumes ; choisir le récipient, sécher, ne pas bouger avant coloration, conduire la cuisson, arroser au beurre, reposer ; sauter-déglacer pour une sauce minute ; sauté de volaille ; sauter des légumes et des pommes de terre ; flamber en sécurité."
 saisons: [toute-annee]
-tags: [cuisson, sauter, déglacer, poêle, sautoir, tournedos, examen]
+allergenes: []
+tags: [cuisson, sauter, déglacer, sauce minute, flamber, sauté de volaille, examen]
 ---
-**Sauter**, c'est cuire **vivement**, à feu vif, dans **peu de matière grasse**, dans une poêle ou un sautoir, de petites pièces tendres ou des légumes taillés. On dit « sauter » parce qu'on fait **sauter** les petits morceaux d'un mouvement du poignet. Quand on fait ensuite une sauce avec les sucs, on parle de **sauter déglacer**. Le référentiel du CAP cite : sauter des pommes de terre, des champignons, des croûtons, sauter avec déglaçage (tournedos, noisettes, volailles).
+**Sauter**, c'est cuire **vivement**, à feu vif, dans **peu de matière grasse**, dans une poêle, un sautoir ou une sauteuse, de **petites pièces tendres** ou des légumes taillés. On dit « sauter » parce qu'on fait sauter les petits morceaux d'un mouvement du poignet. Quand on fait ensuite une sauce avec les sucs, on parle de **sauter-déglacer**. Ce sont des techniques du CAP. Le wok et la plancha sont dans [Wok et plancha](fiche:wok-plancha).
 
-## Les produits à sauter
+## Pourquoi ça marche {.science}
 
-| Famille | Exemples |
-| --- | --- |
-| Viandes rouges | Tournedos, pavé, entrecôte, noisettes d'agneau, médaillons |
-| Viandes blanches | Escalopes, côtes et grenadins de veau, médaillons de porc |
-| Volailles | Suprêmes, poulet découpé à cru (sauté de volaille) |
-| Abats | Rognons, foie de veau |
-| Poissons | Filets (meunière), Saint-Jacques |
-| Légumes | Pommes de terre, champignons, courgettes |
-| Autres | Croûtons, œufs (omelette) |
+- **Forte chaleur, surface sèche** : la graisse chaude permet de dépasser 100 °C en surface, d'où les réactions de Maillard et la croûte dorée (voir [Ce que la chaleur fait aux aliments](fiche:reactions-cuisson)).
+- **Récipient à la bonne taille** : trop grand, la graisse brûle entre les pièces ; trop petit ou trop chargé, la température chute et la viande bout dans son eau.
+- **Les sucs** (dépôts caramélisés au fond) sont riches en goût : on les dissout par le déglaçage.
 
-## Le geste : sauter une pièce de viande
+## Matériel
 
-1. **Choisir le récipient** à la bonne taille : trop grand, la graisse brûle ; trop petit, la viande bout dans son eau.
-2. Chauffer **huile** (ou huile + beurre, ou beurre clarifié) jusqu'à ce qu'elle soit bien chaude.
-3. Poser les pièces **assaisonnées** et sèches (épongées). Ne pas les bouger tant qu'elles n'ont pas coloré.
-4. Retourner une fois (pince ou spatule), colorer l'autre face.
-5. Baisser un peu le feu pour **conduire** la cuisson jusqu'à l'appoint ; arroser au beurre moussant en fin de cuisson (on dit **arroser** ou **nourrir**).
-6. Débarrasser sur une grille, au chaud : **repos** de quelques minutes.
+- **Sautoir** (bords droits), **sauteuse** (bords évasés), **poêle** en acier ou en fonte.
+- **Pince**, **spatule**, **grille** pour le repos.
+- **Louche**, **chinois** pour la sauce.
 
-## Sauter déglacer
+## Les gestes pas à pas
 
-C'est faire une sauce avec les sucs de cuisson, dans le même sautoir :
+### Sauter une pièce de viande
 
-1. **Dégraisser** le sautoir (retirer la graisse de cuisson, garder les sucs).
-2. Ajouter une échalote ciselée, la faire suer.
-3. **Déglacer** avec un liquide (vin, cognac flambé, vinaigre, fond) et gratter les sucs à la spatule.
+1. Sortir la viande un peu à l'avance, l'**éponger**, l'assaisonner au moment.
+2. Chauffer huile (ou huile et beurre, ou beurre clarifié) jusqu'à ce qu'elle soit bien chaude.
+3. Poser les pièces sans les serrer ; **ne pas les bouger** tant qu'elles n'ont pas coloré.
+4. Retourner une fois, colorer l'autre face.
+5. Baisser un peu le feu pour **conduire** la cuisson jusqu'à l'appoint ; **arroser** au beurre moussant en fin de cuisson (voir [Contrôler la cuisson d'une viande](fiche:controler-cuisson-viande)).
+6. Débarrasser sur une **grille** au chaud : repos de quelques minutes.
+
+### Sauter-déglacer (sauce minute)
+
+1. **Dégraisser** le sautoir en gardant les sucs.
+2. Faire suer une échalote ciselée.
+3. **Déglacer** (vin, cognac flambé, vinaigre, fond), gratter les sucs à la spatule.
 4. **Réduire**, mouiller au **fond brun** ou au jus, réduire encore.
-5. Finir : crème, beurre (monter au beurre), garniture (champignons, poivre vert). Ajouter le jus rendu par la viande au repos.
+5. Finir : crème, beurre (monter au beurre), garniture (champignons, poivre vert) ; ajouter le jus rendu par la viande au repos.
 
-Exemples : tournedos sauce au poivre, escalope de veau à la crème, steak au poivre flambé au cognac, noisettes d'agneau au jus d'estragon.
+### Le sauté de volaille
 
-## Le sauté de volaille
+1. Volaille découpée à cru en 8 (voir [Découper une volaille crue](fiche:decouper-volaille-crue)), morceaux épongés et assaisonnés.
+2. Colorer de tous côtés, cuisses d'abord.
+3. Finir **à couvert**, à feu doux ou au four, avec la garniture et peu de liquide ; retirer les blancs plus tôt que les cuisses.
+4. Dégraisser, déglacer, faire la sauce (chasseur, au vinaigre, basquaise).
 
-Volaille **découpée à cru** en morceaux, sautée et colorée, puis finie **à couvert**, au four ou à feu doux, avec peu de liquide (sauté chasseur, sauté au vinaigre, poulet basquaise). Les morceaux de **blanc** cuisent plus vite que les **cuisses** : on les retire plus tôt. Voir [la sauce chasseur](fiche:sauces-brunes).
+### Sauter des légumes
 
-## Sauter des légumes
+1. **Pommes de terre sautées** : crues ou cuites à l'anglaise, émincées, sautées à l'huile puis au beurre, persil (voir [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons)).
+2. **Champignons** : feu très vif, en petites quantités, pour qu'ils dorent au lieu de rendre leur eau.
+3. Faire sauter d'un coup de poignet plutôt que remuer à la spatule : les légumes ne s'écrasent pas.
 
-- **Pommes de terre sautées** : cuites à l'anglaise ou crues, émincées, sautées à l'huile puis au beurre, persil haché. Voir [les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons).
-- **Champignons** : feu très vif pour qu'ils ne rendent pas leur eau, ou laisser rendre puis évaporer et colorer.
-- Faire sauter d'un coup de poignet plutôt que remuer à la spatule : les légumes ne s'écrasent pas.
+### Flamber en sécurité
 
-## Hygiène et sécurité {.hygiene}
+1. Retirer le sautoir du feu pour verser l'alcool (jamais à la bouteille au-dessus de la flamme).
+2. Remettre sur le feu ou allumer à l'allumette, bras tendu, visage en retrait, hotte pas au maximum.
 
-- Flamber : **hors de la hotte** allumée en grand, casserole tirée hors du feu pour verser l'alcool, puis allumer ; manche tourné vers soi.
-- Volaille, porc, abats : cuisson complète.
+## Critères de réussite {.criteres}
+
+- **Croûte dorée** régulière, cuisson à l'appoint demandé.
+- **Repos** respecté, viande juteuse.
+- **Sauce** brillante, nappante, assaisonnée, sans gras en surface.
+
+## Hygiène {.hygiene}
+
+- **Volaille, porc, abats** : cuisson suffisante à cœur.
+- **Flamber** : manche tourné vers l'intérieur, extincteur et couverture anti-feu accessibles.
+- **Graisse chaude** : jamais d'eau dessus.
+
+## Variantes et dérivés
+
+- **Steak au poivre** flambé au cognac, **escalope à la crème**.
+- **Sauté de veau Marengo** (ragoût de veau à la tomate, démarré par un sauté).
+- **Pommes de terre sautées à cru**, **à la lyonnaise** (avec oignons).
+
+## Recettes d'application {.application}
+
+- [Le poulet sauté chasseur](fiche:poulet-saute-chasseur) : sauté de volaille.
+- [Le sauté de veau Marengo](fiche:saute-veau-marengo) : sauté de veau.
+- [Les sauces brunes](fiche:sauces-brunes) : sauces brunes.
+- [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons) : pommes de terre sautées.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Viande grise qui bout | Trop de pièces, poêle pas assez chaude | Cuire en plusieurs fois, poêle bien chaude | Égoutter, recommencer |
+| Pas de croûte | Viande humide | Éponger | — |
+| Sauce grasse | Déglacé sans dégraisser | Dégraisser d'abord | Dégraisser en surface |
+| Sucs brûlés | Feu trop fort trop longtemps | Conduire la cuisson | Ne pas déglacer des sucs brûlés |
 
 ## À savoir pour l'examen {.examen}
 
-- Savoir **sauter** une pièce à l'**appoint** demandé, la laisser reposer, **déglacer** et faire une sauce minute.
-- Savoir faire un **sauté de volaille** (découpe à cru, coloration, finition à couvert).
+- **Sauter** une pièce à l'**appoint** demandé, la laisser reposer, **déglacer** et faire une sauce minute.
+- Réaliser un **sauté de volaille**.
+- **Sauter** des pommes de terre, des champignons.
 
-## À retenir {.retenir}
+## Questions possibles du jury {.jury}
 
-| Étape | Clé |
-| --- | --- |
-| Récipient | À la taille des pièces |
-| Matière grasse | Peu, bien chaude |
-| Pièces | Sèches, ne pas les bouger avant coloration |
-| Déglacer | Dégraisser, échalote, liquide, gratter, réduire, mouiller, finir |
-| Repos | Quelques minutes sur grille |
-
-## Erreurs à éviter
-
-- Mettre trop de pièces à la fois : la température chute, la viande bout et grise.
-- Viande humide : elle ne colore pas.
-- Déglacer sans dégraisser : sauce grasse.
+- **Pourquoi éponger la viande ?** Une surface humide reste à 100 °C et ne colore pas.
+- **Qu'est-ce que déglacer ?** Dissoudre les sucs avec un liquide.
+- **Quelle différence entre sautoir et sauteuse ?** Bords droits pour le sautoir, évasés pour la sauteuse.
 
 ## Vocabulaire
 
-- **Sautoir** : récipient à bords droits, pour sauter et faire la sauce.
+- **Sautoir** : récipient à bords droits.
 - **Sauteuse** : récipient à bords évasés.
 - **Déglacer** : dissoudre les sucs avec un liquide.
-- **Nourrir** : arroser au beurre moussant en fin de cuisson.
+- **Arroser** (ou nourrir) : napper de beurre moussant en fin de cuisson.
+- **Conduire** une cuisson : régler le feu jusqu'à l'appoint.
+
+## Voir aussi {.voir}
+
+- [Wok et plancha](fiche:wok-plancha) · [Poêler](fiche:poeler) · [Contrôler la cuisson d'une viande](fiche:controler-cuisson-viande) · [Ce que la chaleur fait aux aliments](fiche:reactions-cuisson) · [Les sauces brunes](fiche:sauces-brunes)
+
+## À retenir {.retenir}
+
+| Point | Repère |
+| --- | --- |
+| Récipient | À la taille des pièces |
+| Matière grasse | Peu, bien chaude |
+| Pièces | Sèches, ne pas bouger avant coloration |
+| Déglacer | Dégraisser, liquide, gratter, réduire, mouiller, finir |
+| Repos | Quelques minutes sur grille |
 
 ## Sources {.sources}
 
-- Référentiel du CAP Cuisine (Éduscol) : sauter, sauter déglacer ; sauter avec déglaçage (tournedos, noisettes, volailles) ; sauter des pommes de terre, des champignons, des croûtons.
-- Académie de Versailles, « Analyse technique de la cuisson sauter » (appoints bleu, saignant, à point, bien cuit).
-- Cours et fiches, « Vocabulaire culinaire » : sauter, cuire à feu vif dans peu de matière grasse.
+- Référentiel du CAP Cuisine (Éduscol, annexe VI) : pocher des viandes et des volailles départ à froid ; pocher des œufs ; blanchir ; cuire à l'anglaise ; cuire à la vapeur ; cuire en papillote ; étuver ; glacer ; sauter, sauter déglacer ; poêler.
+- Académie de Versailles, « Analyse technique de la cuisson sauter » : appoints bleu, saignant, à point, bien cuit.
+- H. McGee, *On Food and Cooking* (2004) : chlorophylle et cuisson des légumes verts, enzymes inactivées par le blanchiment, protéines du poisson qui coagulent à basse température.

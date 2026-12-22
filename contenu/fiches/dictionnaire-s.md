@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 120 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 121 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -23,8 +23,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Saint-Germain** (en : *Saint-Germain, with peas*) : Appellation des apprêts aux pois. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Saisir** : Colorer rapidement à forte chaleur. → [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Saj** : Dôme métallique pour cuire le pain fin. → [Le Liban](fiche:liban)
+- **Salage à sec** : Couvrir de sel pendant quelques heures. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire)
 - **Salage dans la masse** : Sel mélangé au caillé avant moulage. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
-- **Salamandre** : Gril à chaleur venant du haut, pour gratiner et glacer. → [Le matériel de cuisine](fiche:materiel-cuisine)
+- **Salamandre** : Gril à chaleur venant du haut, pour gratiner et glacer. → [Griller : grille, gril strié, salamandre, braises](fiche:griller), [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Salicorne** (en : *samphire, sea bean*) : Plante comestible des prés salés (pas une algue). → [Les algues](fiche:les-algues)
 - **Saline** ou **salin** : Exploitation de sel marin. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
 - **Salmis** (en : *salmis*) : Ragoût de gibier à plume rôti puis fini en sauce avec la carcasse. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier), [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier)
@@ -45,10 +46,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Saumurer** (en : *to brine*) : Plonger un aliment dans une saumure (eau salée, parfois sucrée et aromatisée) pour le conserver ou l'assaisonner à cœur. → [Le porc](fiche:porc-produit), [Les marinades et les saumures](fiche:marinades)
 - **Saunerie** : Fabrication du sel par ébullition. → [Les sels du monde (Maldon, sel rose, kala namak, sels fumés…)](fiche:sels-du-monde)
 - **Saunf** : Fenouil (hindi). → [Les graines de fenouil](fiche:graines-fenouil)
-- **Sauté** : Ragoût de pièces de viande saisies puis cuites dans une sauce (sauté de veau) ; aussi : cuit à feu vif dans une sauteuse. → [Sauter, sauter déglacer](fiche:sauter)
+- **Sauté** : Ragoût de pièces de viande saisies puis cuites dans une sauce (sauté de veau) ; aussi : cuit à feu vif dans une sauteuse. → [Sauter et sauter-déglacer](fiche:sauter)
 - **Sauter** : Cuire vivement dans peu de matière grasse.
-- **Sauteuse** : Récipient à bords évasés. → [Sauter, sauter déglacer](fiche:sauter)
-- **Sautoir** : Récipient à bords droits, pour sauter et faire la sauce. → [Sauter, sauter déglacer](fiche:sauter)
+- **Sauteuse** : Récipient à bords évasés. → [Sauter et sauter-déglacer](fiche:sauter)
+- **Sautoir** : Récipient à bords droits. → [Sauter et sauter-déglacer](fiche:sauter)
 - **Savarin** : Couronne en hommage au gastronome Brillat-Savarin. → [Pâte à savarin et baba au rhum](fiche:savarin-baba)
 - **SBM** : Société des bains de mer de Monaco, propriétaire de l'Hôtel de Paris. → [Alain Ducasse](fiche:alain-ducasse)
 - **Scarpetta** : Le pain qu'on passe dans l'assiette pour saucer. → [L'Italie](fiche:italie)
@@ -81,12 +82,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Siero** : Lactosérum, petit-lait. → [La ricotta (et la ricotta romana AOP)](fiche:ricotta)
 - **Simmental française** : Race mixte lait et viande. → [Le laguiole (AOP)](fiche:laguiole)
 - **Simple biseau** : Lame aiguisée d'un seul côté. → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
-- **Singer** (en : *to dust with flour*) : Saupoudrer de farine. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon), [Les ragoûts (bruns et blancs)](fiche:ragouts), [Les roux (blanc, blond, brun)](fiche:roux), [Sauce tomate](fiche:sauce-tomate)
+- **Singer** (en : *to dust with flour*) : Saupoudrer de farine. → [Braiser à brun, à blanc, à court mouillement](fiche:braiser), [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon), [Cuire en ragoût : à brun et à blanc](fiche:ragouts), [Les roux (blanc, blond, brun)](fiche:roux)
 - **Sinigrine** : Molécule de la graine à l'origine du piquant. → [Les moutardes : Dijon, Bourgogne, à l'ancienne, Meaux, violette](fiche:les-moutardes)
 - **Siphon** : Appareil qui foisonne une crème avec du gaz. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
 - **Sirop de Liège** : Sirop de pommes et de poires. → [Le fromage de Herve (AOP)](fiche:herve)
 - **Smen** : Beurre salé fermenté et vieilli. → [Le Maroc](fiche:maroc)
-- **Snacker** : Saisir vivement sur plaque très chaude. → [Griller](fiche:griller), [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
+- **Snacker** : Saisir vivement sur plaque très chaude. → [Griller : grille, gril strié, salamandre, braises](fiche:griller), [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
 - **Soba** : Nouilles de sarrasin. → [Le shichimi tōgarashi](fiche:shichimi)
 - **Sobremesa** : Le temps passé à table après le repas. → [L'Espagne](fiche:espagne)
 - **Socarrat** (en : *socarrat*) : Riz légèrement grillé au fond de la paella. → [L'Espagne](fiche:espagne), [Le riz](fiche:riz-produit)
@@ -97,7 +98,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Solera** : Rangée du bas, la plus vieille, où l'on prélève. → [Le vinaigre de Xérès (Vinagre de Jerez, AOP)](fiche:vinaigre-xeres)
 - **Sommité fleurie** : Extrémité de la tige avec ses fleurs. → [L'hysope](fiche:hysope)
 - **Son** (en : *bran*) : Enveloppes du grain. → [Céréales, farines et amidons](fiche:farines-cereales)
-- **Sonde** : Thermomètre à pointe pour la température à cœur. → [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
+- **Sonde** : Thermomètre à pointe. → [Contrôler la cuisson d'une viande : appoints, toucher, sonde, repos](fiche:controler-cuisson-viande), [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Sorbais**, **mignon**, **quart** : Formats réduits du maroilles. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
 - **Sot-l'y-laisse** : Petit muscle tendre sur le dos. → [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue)
 - **Sotolon** : Molécule à odeur de sirop d'érable. → [Le fenugrec](fiche:fenugrec)

@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 141 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -41,7 +41,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tempérage** : Cristallisation contrôlée du beurre de cacao. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
 - **Température à cœur** : Température au centre du produit. → [Les températures réglementaires](fiche:temperatures-reglementaires)
 - **Tempérer** (en : *to temper*) : Réchauffer doucement (liaison) ; ou faire cristalliser le chocolat. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines)
+- **Tempura** : Friture japonaise en pâte légère. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober)
 - **Tendron** (en : *veal breast riblets*) : Morceau de la poitrine, avec des cartilages, à braiser ou à pocher. → [Le veau](fiche:veau)
+- **Teppanyaki** : Cuisson japonaise sur plaque. → [Wok et plancha : sauter à très haute température](fiche:wok-plancha)
 - **Termizzazione** : Thermisation du lait. → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Terroir** : Un lieu, ses produits et ses savoir-faire. → [Alain Chapel](fiche:alain-chapel)
 - **Tête** : Chapeau du champignon. → [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons)
@@ -107,7 +109,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tsoureki** : Brioche tressée grecque. → [Le mahaleb](fiche:mahaleb)
 - **Tubercule** (en : *tuber*) : Tige souterraine renflée de réserves (topinambour, pomme de terre). → [Les légumes racines et tubercules](fiche:legumes-racines), [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Tubes** (en : *tubes, pores*) : Partie spongieuse sous le chapeau des bolets. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
-- **Turbotière** (en : *turbot kettle*) : Poissonnière en losange. → [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit)
+- **Turbotière** (en : *turbot kettle*) : Récipient losange pour pocher le turbot. → [Cuire les poissons : nacré, meunière, pochés, rôtis, grillés](fiche:cuire-poissons), [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit)
 - **Turion** (en : *spear*) : Jeune pousse d'asperge que l'on récolte. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Tuyau** : Bâton de casse, fait d'une seule écorce épaisse. → [La cannelle](fiche:cannelle)
 ## U
@@ -117,6 +119,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Umami** (en : *umami*) : Goût savoureux du glutamate. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie), [Les algues](fiche:les-algues)
 - **Umeboshi** : Prune japonaise salée. → [Le shiso](fiche:shiso)
 - **Unilatéral** (en : *cooked on one side*) : Cuit seulement côté peau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
+- **Unilatérale** : Cuisson d'un seul côté. → [Cuire les poissons : nacré, meunière, pochés, rôtis, grillés](fiche:cuire-poissons)
 - **Usage unique** : Utilisé une seule fois puis jeté. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 - **Usuba** : Couteau à légumes japonais à simple biseau. → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
 ## V
@@ -143,6 +146,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## W
 
 - **Warqa** : Feuilles de pâte très fines. → [Le Maroc](fiche:maroc)
+- **Wok** : Poêle profonde à fond arrondi. → [Wok et plancha : sauter à très haute température](fiche:wok-plancha)
+- **Wok hei** : Arôme grillé d'un sauté au wok très chaud. → [Wok et plancha : sauter à très haute température](fiche:wok-plancha)
 - **Wot** : Ragoût éthiopien. → [Le berbéré](fiche:berbere)
 - **Wǔxiāng fěn** : Cinq-épices. → [Le cinq-épices chinois](fiche:cinq-epices)
 ## Y

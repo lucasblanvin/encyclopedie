@@ -243,16 +243,16 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | --- | --- | --- |
 | Principes | Les modes de cuisson | Fait (20/12/2026) |
 | Principes | Ce que la chaleur fait aux aliments (protéines, collagène, amidon, Maillard, caramel) | Fait (20/12/2026) |
-| À l'eau et à la vapeur | Pocher ; Cuire les poissons | À réécrire |
-| À l'eau et à la vapeur | Blanchir et cuire à l'anglaise ; Papillote et étuver | À créer |
-| Sauter et poêler | Sauter ; Poêler | À réécrire |
-| Sauter et poêler | Wok et plancha | À créer |
-| Rôtir et griller | Rôtir ; Griller | À réécrire |
-| Rôtir et griller | Contrôler la cuisson d'une viande (appoints, toucher, sonde, repos) | À créer |
-| Braiser et ragoûts | Braiser ; Les ragoûts | À réécrire |
-| Braiser et ragoûts | Confire | À créer |
-| Frire | Frire | À réécrire |
-| Frire | Paner et enrober (anglaise, milanaise, pâtes à frire, tempura) | À créer |
+| À l'eau et à la vapeur | Pocher ; Cuire les poissons | Fait (22/12/2026) |
+| À l'eau et à la vapeur | Blanchir et cuire à l'anglaise ; Papillote et étuver | Fait (22/12/2026) |
+| Sauter et poêler | Sauter ; Poêler | Fait (22/12/2026) |
+| Sauter et poêler | Wok et plancha | Fait (22/12/2026) |
+| Rôtir et griller | Rôtir ; Griller | Fait (22/12/2026) |
+| Rôtir et griller | Contrôler la cuisson d'une viande (appoints, toucher, sonde, repos) | Fait (22/12/2026) |
+| Braiser et ragoûts | Braiser ; Les ragoûts | Fait (22/12/2026) |
+| Braiser et ragoûts | Confire | Fait (22/12/2026) |
+| Frire | Frire | Fait (22/12/2026) |
+| Frire | Paner et enrober (anglaise, milanaise, pâtes à frire, tempura) | Fait (22/12/2026) |
 | Cuisine au feu | La cuisine au feu (les recettes du chapitre sont reprises avec le livre des recettes) | À réécrire |
 | Sous vide et basse température | Sous vide et basse température | À réécrire |
 | Sous vide et basse température | Pasteuriser et refroidir sous vide (sécurité, durées de vie) | À créer |
@@ -312,6 +312,8 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 22/12/2026 | 4 | Cuissons, lot 3 (5 fiches) : Braiser, Les ragoûts, Frire refaites ; créées : Confire, Paner et enrober |
+| 22/12/2026 | 4 | Cuissons, lot 2 (9 fiches) : Pocher et vapeur, Cuire les poissons, Sauter, Poêler, Rôtir, Griller refaites ; créées : Blanchir et cuire à l'anglaise, Papillote-étuver-glacer, Wok et plancha, Contrôler la cuisson d'une viande |
 | 20/12/2026 | 4 | Les cuissons : inventaire (28 fiches) ; lot 1 : Les modes de cuisson refaite ; créée : Ce que la chaleur fait aux aliments |
 | 20/12/2026 | 4 | Viandes, lot 7 (abats) : créées : Préparer les abats rouges, Préparer les abats blancs. Partie Viandes, volailles et gibier complète (16 fiches) |
 | 20/12/2026 | 4 | Viandes, lot 6 (désosser) : Désosser (épaule, gigot, selle) refaite ; créée : Désosser une volaille entière (galantine, ballottine) |

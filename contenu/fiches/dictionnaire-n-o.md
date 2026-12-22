@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 56 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 55 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -14,7 +14,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 ## N
 
-- **Nacré** : Cuit juste, brillant et légèrement translucide. → [Cuire les poissons](fiche:cuire-poissons), [Les frères Troisgros](fiche:freres-troisgros), [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson), [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
+- **Nacré** : Cuit juste, brillant, légèrement translucide. → [Cuire les poissons : nacré, meunière, pochés, rôtis, grillés](fiche:cuire-poissons), [Les frères Troisgros](fiche:freres-troisgros), [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson), [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
 - **Nacrer** (en : *to toast the rice in fat*) : Enrober le riz cru de matière grasse chaude. → [Cuire le riz, la semoule et les céréales](fiche:cuisson-riz), [Le riz](fiche:riz-produit)
 - **Nage** : Court-bouillon servi avec le produit. → [Court-bouillons et nage](fiche:court-bouillon-nage)
 - **Nakiri** : Couteau à légumes japonais à double biseau. → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
@@ -27,7 +27,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Nasi lemak** : Riz au lait de coco (Malaisie). → [Le pandan](fiche:pandan)
 - **Nationale 7** : La route des vacances de Paris à la Méditerranée, bordée de grandes tables (Pic, Point à Vienne). → [Anne-Sophie Pic](fiche:anne-sophie-pic)
 - **Naturalité** : Cuisine de Ducasse sans viande, autour des poissons, légumes et céréales. → [Alain Ducasse](fiche:alain-ducasse)
-- **Navarin** (en : *navarin, lamb stew*) : Ragoût d'agneau aux légumes. → [L'agneau et le mouton](fiche:agneau-produit), [Les ragoûts (bruns et blancs)](fiche:ragouts)
+- **Navarin** (en : *navarin, lamb stew*) : Ragoût d'agneau aux légumes. → [L'agneau et le mouton](fiche:agneau-produit)
 - **Nectar** : Liquide sucré des fleurs. → [Le miel](fiche:le-miel)
 - **Nikkei** : Cuisine des Japonais du Pérou. → [La cuisine fusion](fiche:cuisine-fusion)
 - **Nimono** : Mijoté japonais. → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
@@ -41,7 +41,6 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Norme de commercialisation** (en : *marketing standard*) : Règle européenne de qualité, de calibre et d'étiquetage des fruits et légumes. → [Les familles de légumes](fiche:legumes-familles)
 - **Nouet** : Sachet de mousseline où l'on enferme des épices. → [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
 - **Nougatine** : Caramel et fruits secs étalés et durcis. → [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)
-- **Nourrir** : Arroser au beurre moussant en fin de cuisson. → [Sauter, sauter déglacer](fiche:sauter)
 - **Nouvelle cuisine nordique** : Mouvement scandinave né au début des années 2000, fondé sur les produits locaux et les saisons. → [René Redzepi](fiche:rene-redzepi)
 - **Noyau libre**, **adhérent** (en : *freestone, clingstone*) : Chair qui se détache ou non du noyau. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Nuoc-mâm** : Sauce de poisson vietnamienne. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie)
