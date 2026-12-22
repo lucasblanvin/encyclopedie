@@ -1,97 +1,138 @@
 ---
 id: monter-au-beurre-reduire
 type: technique
-titre: Réduire, monter au beurre, lier à la crème
+charte: 2
+titre: "Réduire, monter au beurre, lier à la crème"
 niveau: CAP
 difficulte: 2
-resume: Lier par réduction, monter une sauce au beurre froid, lier à la crème ; les gestes des sauces modernes et du beurre blanc.
+badges: [examen]
+resume: "Lier une sauce sans farine ni œuf : réduire (de moitié, des trois quarts, à glace, à sec), monter au beurre froid en vannant, maintenir entre 50 et 60 °C, lier à la crème par réduction ; pourquoi l'émulsion casse et comment la rattraper."
 saisons: [toute-annee]
-tags: [liaison, réduction, monter au beurre, crème, beurre blanc, sauce moderne, examen]
+allergenes: [lait]
+tags: [liaison, réduction, monter au beurre, crème, émulsion, examen]
 ---
-Trois façons de lier une sauce **sans farine ni œuf** : par **réduction**, au **beurre**, à la **crème**. Ce sont les liaisons des **sauces modernes** et de la cuisine de restaurant. Le référentiel du CAP les nomme : « lier par réduction », « lier à base de matière grasse (beurre, crème) ».
+Trois façons de lier une sauce **sans farine ni œuf** : par **réduction**, au **beurre**, à la **crème**. Ce sont les liaisons des sauces modernes et de la cuisine de restaurant. Les liaisons à l'amidon et aux protéines ont leurs fiches : [lier à l'amidon](fiche:liaisons-amidon), [lier aux protéines](fiche:liaisons-proteines).
 
-## Réduire
+## Pourquoi ça marche {.science}
 
-**Réduire**, c'est faire **évaporer** une partie de l'eau d'un liquide pour le **concentrer** et l'**épaissir** naturellement.
+- **Réduire** évapore l'eau : goût, gélatine et sels se concentrent ; un fond gélatineux réduit devient nappant tout seul (voir [les glaces](fiche:glace-demi-glace)).
+- **Le beurre** (environ 82 % de matière grasse) fouetté dans un liquide chaud se divise en fines gouttes dispersées : c'est une **émulsion** ; ses protéines et la gélatine de la sauce la stabilisent.
+- **Trop chaud** (ébullition, ou longtemps au-delà d'environ 65 °C), l'émulsion casse : le gras se sépare. **Trop froid**, le beurre ne fond pas et la sauce devient terne et épaisse.
+- **La crème entière** (30 à 35 % de matière grasse) supporte l'ébullition et épaissit en réduisant ; une crème légère tranche, surtout avec un acide.
+
+## Réduire : les mots
 
 | Expression | Ce qu'il reste |
 | --- | --- |
-| Réduire **de moitié** | La moitié du volume de départ |
+| Réduire **de moitié** | La moitié du volume |
 | Réduire **des trois quarts** | Un quart du volume |
-| Réduire **à glace** | Un liquide sirupeux et brillant |
-| Réduire **à sec** | Presque plus de liquide (pour une réduction d'échalotes au vin, par exemple) |
+| Réduire **à glace** | Un liquide sirupeux, brillant |
+| Réduire **à sec** | Presque plus de liquide (réduction d'échalotes au vin) |
 
-**Conseils** :
+## Matériel
 
-- Réduire à **découvert**, à feu vif, dans une casserole **large** : ça va plus vite.
-- **Dégraisser** avant : la graisse ne s'évapore pas.
-- **Saler à la fin** : le sel ne s'évapore pas, il se concentre.
+- **Casserole large** ou sautoir (réduction rapide).
+- **Fouet**, **spatule**, **louche**.
+- **Bain-marie**, **thermomètre**, **mixeur plongeant** (rattrapage).
 
-Une sauce réduite à partir d'un fond gélatineux devient naturellement **nappante** grâce à la gélatine : c'est le principe du [jus](fiche:jus-de-veau) et de la [glace](fiche:glace-demi-glace).
+## Les gestes pas à pas
 
-## Monter au beurre
+### Réduire
 
-**Monter au beurre**, c'est incorporer du **beurre froid** en petits morceaux dans une réduction ou une sauce chaude, **en fouettant ou en vannant** (faire tourner la casserole). Le beurre forme une **émulsion** : la sauce devient brillante, onctueuse et légèrement liée.
+1. **Dégraisser** avant : la graisse ne s'évapore pas.
+2. Réduire à découvert, à feu vif, dans une casserole large.
+3. **Saler à la fin** : le sel se concentre.
+
+### Monter au beurre
 
 1. Avoir une réduction ou une sauce **chaude mais pas bouillante**.
 2. Ajouter le beurre **bien froid**, en dés, **petit à petit**, hors du feu ou sur feu doux.
-3. Fouetter ou vanner sans arrêt jusqu'à ce que chaque morceau soit absorbé avant d'ajouter le suivant.
-4. Ne plus faire bouillir.
+3. Fouetter ou **vanner** (faire tourner la casserole) jusqu'à ce que chaque morceau soit absorbé avant le suivant.
+4. Ne plus faire bouillir ; maintenir au bain-marie tiède, entre **50 et 60 °C** environ (repère du manuel).
 
-**Exemples** : **beurre blanc** (réduction d'échalotes, vinaigre et vin blanc montée au beurre), beurre nantais, sauces vin blanc, jus de viande « monté au beurre » au moment du dressage, nage de crustacés.
+Exemples : [beurre blanc](fiche:beurre-blanc), sauce vin blanc, jus monté au beurre au dressage, nage de crustacés.
 
-## La science de l'émulsion {.science}
+### Lier à la crème
 
-- Le beurre contient environ **82 % de matière grasse**, de l'eau et des protéines du lait. Fouetté dans un liquide chaud, il se divise en **minuscules gouttes de gras** dispersées dans l'eau : c'est une **émulsion**, stabilisée par les protéines du beurre.
-- Si la sauce **bout** ou dépasse environ **65 °C** pendant longtemps, l'émulsion **casse** : le gras se sépare et flotte (la sauce « tourne », devient huileuse).
-- Si elle est **trop froide**, le beurre ne fond pas et la sauce devient épaisse et terne.
-- **Maintenir** un beurre blanc : au bain-marie tiède, entre **50 et 60 °C** environ.
+1. **Crème réduite** : ajouter de la crème entière dans un déglaçage ou une sauce et réduire jusqu'à ce qu'elle nappe.
+2. **Crème fouettée** incorporée à la fin : sauce mousseuse (sauce mousseline).
 
-**Rattraper une sauce tranchée** : la verser petit à petit, en fouettant, sur une cuillerée d'eau ou de crème chaude ; ou mixer au mixeur plongeant.
+### Rattraper une sauce montée qui a tranché
 
-## Lier à la crème
+1. La verser petit à petit, en fouettant, sur une cuillerée d'eau ou de crème chaude.
+2. Ou la mixer au mixeur plongeant.
 
-- **Crème réduite** : ajouter de la crème liquide (30 à 35 % de matière grasse) dans une sauce ou un déglaçage et **réduire** jusqu'à ce qu'elle nappe. Les crèmes riches en matière grasse supportent l'ébullition sans trancher.
-- **Crème montée** ou **crème fouettée** incorporée à la fin : sauce mousseuse (sauce mousseline).
-- La crème légère (15 %) **tranche** à l'ébullition, surtout avec un ingrédient acide : à éviter pour réduire.
+## Critères de réussite {.criteres}
 
-## Adaptations {.adaptations}
+- **Brillante**, nappante, homogène.
+- **Goût** concentré, sel juste.
+- **Aucune trace de gras** séparé.
 
-- **Sans lactose** : réduction seule, ou monter à l'huile d'olive en mixant (émulsion moins stable), ou crème végétale.
-- **Végétarien** : réduire un bouillon de légumes ou un jus de légumes rôtis.
+## Hygiène {.hygiene}
+
+- **Sauces au beurre** : préparées au dernier moment, maintenues tièdes 2 heures au plus (repère du manuel), jamais réchauffées.
+- **Crème** : gardée au froid jusqu'à l'emploi.
+
+## Variantes et dérivés
+
+- **Beurre nantais** : beurre blanc enrichi d'un peu de crème.
+- **Émulsions à l'huile d'olive** au mixeur (moins stables).
+- **Monter à la glace de viande** : jus minute corsé.
+
+## Recettes d'application {.application}
+
+- [Le beurre blanc](fiche:beurre-blanc) : monter au beurre.
+- [Le jus de veau](fiche:jus-de-veau) : réduire.
+- [Les sauces de poisson](fiche:sauces-poisson) : cuisson réduite, crème, beurre.
+- [Les glaces](fiche:glace-demi-glace) : réduire à glace.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Sauce trop salée | Salée avant réduction | Saler à la fin | Allonger de fond non salé |
+| Sauce huileuse | Ébullition après le beurre | 50 à 60 °C, ne plus bouillir | Fouetter sur un peu d'eau chaude, ou mixer |
+| Sauce terne, épaisse | Trop froide, beurre pas fondu | Chauffer doucement en vannant | — |
+| Crème qui tranche | Crème légère ou acide | Crème entière | Mixer |
 
 ## À savoir pour l'examen {.examen}
 
-- Savoir **réduire** (de moitié, à glace, à sec) et ne saler qu'à la fin.
-- Savoir **monter une sauce au beurre** froid sans la faire bouillir, et la maintenir au bain-marie tiède.
-- Savoir lier une sauce **à la crème** par réduction.
-- Classer beurre et crème parmi les **liaisons à base de matière grasse**.
+- **Réduire** (de moitié, à glace, à sec) et ne saler qu'à la fin.
+- **Monter au beurre** froid sans bouillir, maintenir au bain-marie tiède.
+- Lier à la **crème** par réduction.
 
-## À retenir {.retenir}
+## Questions possibles du jury {.jury}
 
-| Liaison | Clé |
-| --- | --- |
-| Réduction | À découvert, casserole large, saler à la fin |
-| Monter au beurre | Beurre froid en dés, petit à petit, ne pas bouillir |
-| Maintien beurre blanc | Bain-marie, 50 à 60 °C environ |
-| Crème | Crème entière, réduire jusqu'à napper |
-
-## Erreurs à éviter
-
-- Saler une sauce avant de la réduire.
-- Ajouter tout le beurre d'un coup.
-- Remettre une sauce montée au beurre à bouillir.
-- Réduire avec de la crème légère.
+- **Pourquoi saler à la fin d'une réduction ?** Le sel ne s'évapore pas : il se concentre.
+- **Pourquoi le beurre doit-il être froid ?** Il fond peu à peu et s'émulsionne au lieu de se séparer.
+- **Comment rattraper une sauce montée tranchée ?** La verser peu à peu sur un peu d'eau ou de crème chaude en fouettant.
 
 ## Vocabulaire
 
-- **Vanner** : remuer une sauce pour l'empêcher de faire une peau ou pour incorporer un beurre.
-- **Émulsion** : mélange stable de gras et d'eau.
-- **Tourner, trancher** : se séparer.
-- **Napper** : recouvrir d'une couche régulière ; une sauce « nappe » quand elle reste sur le dos de la cuillère.
+- **Réduire** : évaporer pour concentrer.
+- **Monter au beurre** : incorporer du beurre froid en émulsion.
+- **Vanner** : faire tourner une sauce pour la lisser ou incorporer un beurre.
+- **Émulsion** : gouttes de gras dispersées dans un liquide.
+- **Napper** : recouvrir d'une couche régulière.
+
+## Voir aussi {.voir}
+
+- [Lier à l'amidon](fiche:liaisons-amidon) · [Lier aux protéines](fiche:liaisons-proteines) · [Le beurre blanc](fiche:beurre-blanc) · [Les glaces](fiche:glace-demi-glace)
+
+## À retenir {.retenir}
+
+| Point | Repère |
+| --- | --- |
+| Réduire | À découvert, casserole large, saler à la fin |
+| Monter au beurre | Beurre froid en dés, petit à petit |
+| Maintien | Bain-marie, 50 à 60 °C environ |
+| Crème | Entière, réduite jusqu'à napper |
+| Rattraper | Sur un peu d'eau chaude, ou au mixeur |
 
 ## Sources {.sources}
 
-- Référentiel du CAP Cuisine (Éduscol, annexe VI) : lier à base de matière grasse, lier par réduction.
-- LP Condorcet (académie de Bordeaux), « Les liaisons », CAP Cuisine (2017) : liaison à la crème et au beurre, réduire le liquide.
-- Larousse gastronomique (2000), cité par l'Alimentarium : la nouvelle cuisine privilégie les liaisons au beurre et à la crème.
+- Référentiel du CAP Cuisine (Éduscol, annexe VI, liste des techniques) : réaliser des fonds blancs et bruns, des fumets, des court-bouillons, des glaces, des jus.
+- LP Condorcet (académie de Bordeaux), « Les liaisons » et « Enseignements expérimentaux : les liaisons », CAP Cuisine (2017) : classification des liaisons (amylacées, protidiques, matières grasses, gélifiants), beurre manié, fécule délayée à froid, liaison au sang, réduction.
+- École des métiers, fiche « Les liaisons » : liaisons à l'amidon (farines, fécules, légumes), aux protéines (œufs, sang, corail), à la matière grasse (beurre, crème).
+- *Larousse gastronomique* (2000), cité par l'Alimentarium : la nouvelle cuisine privilégie les liaisons au beurre et à la crème.
+- H. McGee (auteur et chercheur, pas chef), *On Food and Cooking*, Scribner, 2004 : collagène et gélatine, extraction des os, clarté des fonds, réduction et glaces.

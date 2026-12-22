@@ -1,137 +1,229 @@
 ---
 id: sauce-bechamel
 type: recette
-titre: Sauce béchamel et ses dérivées
+charte: 2
+titre: "Sauce béchamel et ses dérivées"
 niveau: CAP
-difficulte: 1
-resume: Lait lié au roux blanc ; la sauce mère blanche. Recette fidèle d'Escoffier, la version CAP en 15 minutes, et les sauces Mornay, Soubise, crème.
+difficulte: 2
+badges: [examen, classique]
+fidelite: fidele
+chef: auguste-escoffier
+resume: "Lait bouillant lié au roux blanc, parfumé au veau, à l'oignon et au thym, cuit une heure : la sauce mère blanche d'Escoffier (1903). Avec ses proportions par litre, la version rapide d'aujourd'hui et les dérivées (Mornay, Soubise, crème, Nantua)."
 saisons: [toute-annee]
 allergenes: [gluten, lait]
-classement: France › National › Cuisine classique › Toute l'année
-tags: [sauce, sauce mère, béchamel, roux, Mornay, Soubise, gratin, escoffier, examen]
+classement: "France › National › Cuisine classique › Toute l'année"
+tags: [sauce, sauce mère, béchamel, roux, Mornay, Escoffier, examen]
 recette:
-  rendement: {valeur: 4.5, unite: L}
+  rendement:
+    valeur: 4.5
+    unite: L
   grammage: environ 1 dL de sauce par personne en accompagnement
   temps_actif: 20
-  temps_total: 70
-  materiel: [Russe ou sautoir à fond épais, fouet, spatule, chinois étamine, bain-marie]
+  temps_total: 75
+  materiel:
+  - Russe ou sautoir à fond épais
+  - fouet
+  - spatule
+  - chinois étamine
+  - bain-marie
   ingredients:
-    - groupe: Roux blanc
-      items:
-        - {id: beurre, nom: Beurre, qte: 225, unite: g}
-        - {id: farine, nom: Farine, qte: 250, unite: g}
-    - groupe: Liquide et garniture
-      items:
-        - {id: lait, nom: Lait entier, qte: 5.1, unite: L}
-        - {id: veau, nom: Veau maigre en petits dés, qte: 225, unite: g, note: facultatif}
-        - {id: oignon, nom: Oignon émincé, qte: 1, unite: pièce}
-        - {id: beurre-veau, nom: Beurre (pour le veau), qte: 20, unite: g}
-        - {id: sel, nom: Sel fin, qte: 19, unite: g}
-        - {id: thym, nom: Brindille de thym, qte: 1, unite: pièce}
-        - {id: muscade, nom: "Muscade râpée, poivre mignonnette", unite: PM}
+  - groupe: Roux blanc
+    items:
+    - id: beurre
+      nom: Beurre
+      qte: 225
+      unite: g
+    - id: farine
+      nom: Farine
+      qte: 255
+      unite: g
+  - groupe: Liquide et garniture
+    items:
+    - id: lait
+      nom: Lait entier
+      qte: 5.1
+      unite: L
+    - id: veau
+      nom: Veau maigre en petits dés
+      qte: 225
+      unite: g
+      note: facultatif
+    - id: oignon
+      nom: Oignon émincé
+      qte: 1
+      unite: pièce
+    - id: beurre-veau
+      nom: Beurre (pour le veau)
+      qte: 20
+      unite: g
+      note: repère du manuel
+    - id: sel
+      nom: Sel fin
+      qte: 19
+      unite: g
+    - id: thym
+      nom: Brindille de thym
+      qte: 1
+      unite: pièce
+    - id: muscade
+      nom: Muscade râpée, poivre mignonnette
+      unite: PM
   phases:
-    - titre: Roux et lait
-      etapes:
-        - Faire un roux blanc avec [[beurre]] de beurre et [[farine]] de farine, cuit quelques minutes sans coloration ; le laisser presque refroidir.
-        - Faire bouillir [[lait]] de lait.
-        - Verser le lait bouillant sur le roux presque froid en fouettant vivement, pour éviter les grumeaux. Porter à ébullition en fouettant.
-    - titre: Garnir et cuire
-      etapes:
-        - Faire raidir au beurre, sans coloration, [[veau]] de veau maigre avec [[oignon]] oignon émincé ; les ajouter à la sauce avec [[sel]] de sel, [[thym]] brindille de thym, muscade et poivre.
-        - Cuire doucement environ 1 h au total, en remuant souvent et en raclant le fond.
-    - titre: Passer et réserver
-      etapes:
-        - Passer au chinois étamine.
-        - "Tamponner la surface avec un peu de beurre : il fond et empêche la formation d'une peau. Réserver au bain-marie (au moins +63 °C) ou refroidir rapidement."
+  - titre: Roux et lait
+    etapes:
+    - Faire un roux blanc avec [[beurre]] de beurre et [[farine]] de farine, cuit quelques minutes sans coloration ; le laisser presque refroidir.
+    - Faire bouillir [[lait]] de lait.
+    - Verser le lait bouillant sur le roux presque froid en fouettant vivement.
+    - Porter à ébullition en fouettant.
+  - titre: Garnir et cuire
+    etapes:
+    - Faire raidir [[veau]] de veau et [[oignon]] oignon émincé dans [[beurre-veau]] de beurre, sans coloration.
+    - Les ajouter à la sauce avec [[sel]] de sel, [[thym]] brindille de thym, la muscade et le poivre.
+    - Cuire doucement environ 1 h, en remuant souvent et en raclant le fond.
+  - titre: Passer et réserver
+    etapes:
+    - Passer au chinois étamine.
+    - Tamponner la surface de beurre pour éviter la peau.
+    - Maintenir au bain-marie à 63 °C au moins, ou refroidir rapidement.
+  progression:
+  - debut: 0
+    duree: 10
+    tache: Faire le roux blanc, le laisser refroidir ; chauffer le lait
+  - debut: 10
+    duree: 5
+    tache: Verser le lait bouillant sur le roux en fouettant, porter à ébullition
+  - debut: 15
+    duree: 5
+    tache: Raidir le veau et l'oignon au beurre ; les ajouter avec l'assaisonnement
+  - debut: 20
+    duree: 60
+    tache: Cuire doucement en remuant et en raclant le fond
+  - debut: 80
+    duree: 5
+    tache: Passer au chinois étamine, tamponner de beurre
 ---
-**Recette fidèle d'Auguste Escoffier**, *Le Guide culinaire* (1903), « Sauce béchamel ». Proportions converties en grammes et litres à partir de l'édition anglaise de 1907 (*A Guide to Modern Cookery*, n° 28), qui donne environ 4,5 L ; le texte est réécrit. Pour une petite quantité, utilise le bouton de rendement.
+**Recette fidèle d'Auguste Escoffier**, *Le Guide culinaire* (1903), « Béchamel » (n° 28 de l'édition anglaise de 1907). Les mesures sont converties ; le texte est réécrit.
 
-La béchamel est l'une des **sauces mères** de la cuisine française : une sauce **blanche** faite de **lait lié au roux blanc**. Elle sert de base aux gratins, aux soufflés, aux croquettes, aux lasagnes et à toute une famille de sauces.
+La **béchamel** est la sauce mère blanche : du **lait** lié au **roux blanc**. Elle nappe les légumes et les œufs, sert de base aux gratins (Mornay), aux appareils (soufflés, croquettes) et aux sauces dérivées. Le roux est dans [les roux](fiche:roux).
 
-## Ce qu'Escoffier demande, et pourquoi
+## Histoire {.histoire}
 
-- **Lait bouillant sur roux presque froid** : la règle « chaud sur froid » qui évite les grumeaux. Voir [les roux](fiche:roux).
-- **Veau et oignon raidis** : ils donnaient à sa béchamel un goût plus riche. Pour une béchamel « maigre » (sans viande), il les supprime.
-- **Méthode rapide** : il propose aussi de faire **infuser** l'oignon, le thym et les épices dans le lait bouillant couvert, puis de verser ce lait sur le roux et de cuire **15 minutes**.
-- **Beurrer la surface** : pas de peau.
+- **Le nom** est rattaché depuis le XVIIIe siècle à Louis de Béchameil, maître d'hôtel de Louis XIV ; l'attribution est une tradition, pas un fait établi.
+- **Carême** la range parmi les grandes sauces au XIXe siècle.
+- **Escoffier** la parfume encore de veau (supprimé les jours maigres) ; la béchamel d'aujourd'hui est le plus souvent un simple lait lié au roux, cuit 10 à 15 minutes.
 
-## La version CAP d'aujourd'hui {.critique}
+## Pourquoi ça marche {.science}
 
-| Point | Escoffier | En formation aujourd'hui |
+- **L'amidon** de la farine gonfle dans le lait chaud et forme un **empois** qui épaissit, franchement à l'ébullition.
+- **Roux froid, lait bouillant** (ou l'inverse) : la différence de température disperse les grains d'amidon, sans grumeaux.
+- **La caséine** du lait attache au fond : feu modéré, casserole épaisse, remuer en raclant.
+- **Le beurre en surface** fond et forme une pellicule qui empêche la peau.
+- **Refroidie**, la béchamel épaissit beaucoup (l'amidon se resserre) : on la détend au lait chaud.
+
+## Points critiques d'hygiène {.hygiene}
+
+| Point | Règle | Pourquoi et source |
 | --- | --- | --- |
-| Garniture | Veau maigre et oignon raidis | Aucune, ou un oignon clouté infusé |
-| Cuisson | 1 h (15 min avec infusion) | 10 à 15 min après ébullition |
-| Proportions | Environ 100 g de roux par litre | 50 g de beurre + 50 g de farine par litre (sauce nappante) |
-| Assaisonnement | Sel, mignonnette, muscade | Sel, poivre blanc, muscade |
+| Maintien au chaud | +63 °C au moins, au bain-marie, surface tamponnée de beurre ou filmée | Arrêté du 21 décembre 2009, annexe I |
+| Refroidissement | De +63 °C à moins de +10 °C en moins de 2 h | Arrêté du 21 décembre 2009, annexe IV |
+| Conservation | Entre 0 et +3 °C, filmée au contact, étiquetée ; 3 jours est un repère courant (repère du manuel) | Arrêté du 21 décembre 2009, annexe I |
+| Remise en température | Jusqu'à +63 °C en moins d'1 h, en remuant | Arrêté du 21 décembre 2009, annexe IV |
+| Restes du service | Une sauce maintenue chaude et non servie est jetée | Guides de bonnes pratiques (liaison chaude) |
 
-**Repères par litre de lait** : 40 + 40 g pour une béchamel fluide (lasagnes) ; 50 + 50 g pour une sauce nappante ; 80 à 100 g de chaque pour une béchamel épaisse (soufflés, croquettes, gratin de légumes qui rendent de l'eau).
+**Lait** : produit fragile ; la béchamel est un milieu favorable aux bactéries une fois tiède.
 
-## Les dérivées d'Escoffier
+## Critères de réussite {.criteres}
 
-| Sauce | Composition (édition de 1907, convertie) | Pour |
+- **Blanche**, lisse, brillante, nappante.
+- **Goût** de lait, sans goût de farine crue.
+- **Sans peau** ni grumeaux.
+
+## Dressage {.dressage}
+
+La béchamel ne se dresse pas seule : elle nappe des légumes (chou-fleur, endives), des œufs durs, des pâtes ; gratinée, elle devient Mornay ; épaisse, elle lie les croquettes et les soufflés.
+
+## Proportions par litre {.versions}
+
+| Consistance | Pour 1 L de lait | Usage |
 | --- | --- | --- |
-| **Mornay** | 57 cL de béchamel + 14 cL de fumet (poisson, volaille ou légumes), réduits d'un quart ; 57 g de gruyère, 57 g de parmesan ; hors du feu, 57 g de beurre | Gratins, œufs, poissons, légumes (chou-fleur, endives) |
-| **Soubise** | 900 g d'oignons émincés, blanchis 3 min et étuvés au beurre, + 28 cL de béchamel épaisse, sel, une cuillerée à café de sucre ; 30 min, passer ; finir avec un peu de crème et 57 g de beurre | Viandes blanches, côtes de veau, mouton |
-| **Crème** | Béchamel réduite avec de la crème, finie à la crème et au jus de citron | Légumes, poissons pochés, volailles |
+| **Escoffier** | Environ 44 g de beurre et 50 g de farine (450 g de roux pour 5,1 L) | Sauce de base |
+| **Plus épaisse** | Doubler le roux (repère du manuel) | Appareils, croquettes, soufflés |
 
-La **Mornay** de la cuisine d'aujourd'hui est souvent une béchamel liée au jaune d'œuf et au gruyère râpé, pour gratiner.
+**Version rapide d'aujourd'hui** : roux blanc, lait bouillant, sel, poivre, muscade, 10 à 15 minutes de cuisson en remuant, sans veau ni oignon (pratique d'école).
 
-## La science {.science}
+## Les dérivées d'Escoffier {.variantes}
 
-- L'**amidon** de la farine gonfle dans le lait chaud et forme un **empois** qui épaissit la sauce, franchement à l'ébullition.
-- La **caséine** du lait attache facilement au fond : remuer en raclant, feu modéré, casserole à fond épais.
-- Une béchamel **refroidie** épaissit beaucoup (l'amidon se resserre) : on la détend au lait chaud pour la réutiliser.
+| Sauce | Composition (convertie) | Pour |
+| --- | --- | --- |
+| **Mornay** (n° 91) | 57 cL de béchamel et 14 cL de fumet (poisson, volaille ou légumes), réduits d'un bon quart ; 57 g de gruyère et 57 g de parmesan fondus en fouettant ; hors du feu, 57 g de beurre | Gratins, œufs, poissons, légumes |
+| **Soubise** (n° 104) | 900 g d'oignons émincés blanchis 3 min et étuvés au beurre, 28 cL de béchamel épaisse, sel, une cuillerée à café de sucre ; 30 min, passer ; crème et 57 g de beurre | Côtes de veau, mouton |
+| **Nantua** (n° 95) | 57 cL de béchamel et 28 cL de crème réduits d'un tiers, passés ; 2 cuillerées de crème, 85 g de beurre d'écrevisses, une cuillerée de queues d'écrevisses | Quenelles, poissons |
+| **Crème** | Béchamel réduite avec de la crème, finie à la crème et au citron | Légumes, poissons, volailles |
 
-## Hygiène {.hygiene}
+La **Mornay** de la cuisine d'aujourd'hui est souvent une béchamel liée au jaune d'œuf et au gruyère, pour gratiner.
 
-- Une béchamel tiède est un **milieu idéal** pour les bactéries : la maintenir à **+63 °C** au moins au bain-marie, ou la refroidir **rapidement** (moins de +10 °C en moins de 2 h) et la stocker entre 0 et +3 °C, 24 à 48 h.
-- La filmer **au contact** pour éviter la peau et les contaminations.
+## Conservation {.conservation}
 
-## Températures {.temperatures}
-
-| Étape | Température |
-| --- | --- |
-| Maintien au chaud | +63 °C au moins |
-| Refroidissement | De +63 °C à moins de +10 °C en moins de 2 h |
-| Stockage | 0 à +3 °C |
+- Au frais entre 0 et 3 °C, filmée au contact, après refroidissement rapide.
+- Elle se congèle mal (elle rend de l'eau) ; mieux vaut la refaire (repère du manuel).
+- Remise en température en fouettant, détendue de lait chaud.
 
 ## Adaptations {.adaptations}
 
-- **Sans gluten** : roux à la farine de riz, ou lait lié à la maïzena (environ 40 g par litre, délayée à froid).
-- **Sans lactose** : lait sans lactose ou boisson végétale (avoine, soja) et margarine ; le goût est différent.
-- **Végétarien** : la version sans veau (version maigre) convient. **Halal** : idem.
+- **Sans gluten** : lier à la maïzena délayée dans un peu de lait froid (environ 40 g par litre, repère du manuel).
+- **Sans lactose** : lait sans lactose ou boisson végétale non sucrée, roux à l'huile ou au beurre sans lactose.
+- **Végétarienne** : supprimer le veau (comme Escoffier les jours maigres).
+
+## Rien ne se perd {.antigaspi}
+
+- **Reste de béchamel** : lier des croquettes, un gratin de pâtes, un croque-monsieur.
+- **Fanes, côtes et parures** de chou-fleur : gratin à la béchamel.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Grumeaux | Lait et roux à la même température | Roux froid, lait bouillant, fouetter | Passer au chinois ou mixer |
+| Goût de farine | Pas assez cuite | Au moins 10 min après ébullition | Cuire plus |
+| Sauce brûlée au fond | Feu trop fort, pas raclée | Casserole épaisse, racler | Changer de casserole sans gratter |
+| Peau en surface | Pas tamponnée | Beurre en surface ou film au contact | Passer |
 
 ## À savoir pour l'examen {.examen}
 
-- Savoir réaliser une béchamel **sans grumeaux** (chaud sur froid), la cuire 10 minutes au moins, l'assaisonner (sel, poivre blanc, muscade).
-- Connaître au moins **deux dérivées** (Mornay, Soubise, crème) et leurs utilisations.
-- Maintien à +63 °C ou refroidissement rapide.
+- **Réaliser une béchamel** : roux blanc, lait bouillant, cuire en remuant, assaisonner (sel, poivre, muscade).
+- Connaître la **Mornay** et ses usages (gratins).
 
-## À retenir {.retenir}
+## Questions possibles du jury {.jury}
 
-| Point | Repère |
-| --- | --- |
-| Composition | Lait + roux blanc |
-| Proportions nappantes | 50 g beurre + 50 g farine par litre |
-| Règle | Chaud sur froid |
-| Assaisonnement | Sel, poivre blanc, muscade |
-| Dérivées | Mornay (fromage), Soubise (oignons), crème |
-
-## Erreurs à éviter
-
-- Lait chaud sur roux chaud : grumeaux.
-- Feu trop fort : la sauce attache et prend un goût de brûlé.
-- Oublier de cuire après l'ébullition : goût de farine crue.
-- Laisser tiédir la béchamel sur le plan de travail.
+- **Comment éviter les grumeaux ?** Verser un liquide bouillant sur un roux froid, ou l'inverse, en fouettant.
+- **Qu'est-ce qu'une sauce Mornay ?** Une béchamel au fromage râpé, finie au beurre.
+- **Pourquoi tamponner la surface de beurre ?** Pour empêcher la formation d'une peau.
 
 ## Vocabulaire
 
-- **Sauce mère** : sauce de base dont on tire d'autres sauces (les dérivées).
-- **Raidir** : saisir légèrement un produit pour que sa surface se raffermisse, sans coloration.
-- **Tamponner** : passer un morceau de beurre à la surface d'une sauce.
+- **Sauce mère** : sauce de base dont on tire des dérivées.
+- **Roux blanc** : beurre et farine cuits sans coloration.
+- **Tamponner** : poser des noisettes de beurre à la surface d'une sauce.
+- **Mignonnette** : poivre concassé grossièrement.
+
+## Voir aussi {.voir}
+
+- [Les roux](fiche:roux) · [Le velouté](fiche:sauce-veloutee) · [Lier à l'amidon](fiche:liaisons-amidon) · [Auguste Escoffier](fiche:auguste-escoffier)
+
+## À retenir {.retenir}
+
+| Point | À retenir |
+| --- | --- |
+| Roux | Blanc, environ 94 g par litre de lait |
+| Méthode | Roux froid, lait bouillant |
+| Cuisson | 1 h chez Escoffier, 10 à 15 min aujourd'hui |
+| Mornay | Fumet, gruyère, parmesan, beurre |
+| Hygiène | Maintien à 63 °C ou refroidir vite |
 
 ## Sources {.sources}
 
-- A. Escoffier, *Le Guide culinaire*, 1903 ; *A Guide to Modern Cookery*, Heinemann, Londres, 1907, chap. II, n° 28 (béchamel), n° 91 (Mornay), n° 104 (Soubise) ; Project Gutenberg n° 71395.
-- Référentiel du CAP Cuisine (Éduscol) : lier à la farine, au roux ; sauces de base.
-- LP Condorcet (académie de Bordeaux), « Les liaisons », CAP Cuisine (2017) : roux, liquide bouillant sur roux.
+- A. Escoffier, *Le Guide culinaire*, Paris, 1903 ; traduction anglaise abrégée *A Guide to Modern Cookery*, Londres, Heinemann, 1907, chapitre I (Project Gutenberg n° 71395), n° 28 (béchamel : 1 livre de roux blanc, 4,5 quarts de lait bouillant, ½ livre de veau maigre, ⅔ once de sel, muscade, mignonnette, thym, oignon ; 1 heure), n° 91 (Mornay), n° 95 (Nantua), n° 104 (Soubise).
+- Référentiel du CAP Cuisine (Éduscol, annexe VI, liste des techniques) : réaliser des fonds blancs et bruns, des fumets, des court-bouillons, des glaces, des jus.
+- LP Condorcet (académie de Bordeaux), « Les liaisons » et « Enseignements expérimentaux : les liaisons », CAP Cuisine (2017) : classification des liaisons (amylacées, protidiques, matières grasses, gélifiants), beurre manié, fécule délayée à froid, liaison au sang, réduction.
+- Arrêté du 21 décembre 2009 (Légifrance), annexes I et IV : préparations culinaires élaborées à l'avance conservées à +3 °C au plus ; refroidissement de +63 °C à moins de +10 °C en moins de 2 heures ; remise en température jusqu'à +63 °C en moins d'une heure ; maintien au chaud à +63 °C au moins.
+- H. McGee (auteur et chercheur, pas chef), *On Food and Cooking*, Scribner, 2004 : collagène et gélatine, extraction des os, clarté des fonds, réduction et glaces.

@@ -1,92 +1,134 @@
 ---
 id: liaisons-proteines
 type: technique
-titre: Lier aux protéines (jaunes, crème, sang, corail)
+charte: 2
+titre: "Lier aux protéines : jaunes et crème, sang, corail, foie"
 niveau: CAP
-difficulte: 2
-resume: Lier une sauce aux jaunes d'œufs et à la crème, au sang, au corail ; tempérer, ne pas bouillir, les températures à respecter.
+difficulte: 3
+badges: [examen]
+resume: "Épaissir une sauce par la coagulation contrôlée des protéines : la liaison jaunes et crème (tempérer, ne pas bouillir, 80 à 85 °C au plus), la sauce allemande d'Escoffier, la liaison au sang des civets, le corail des crustacés, le foie ; hygiène des œufs et du sang."
 saisons: [toute-annee]
-tags: [liaison, jaunes d'œufs, crème, sang, civet, corail, blanquette, examen]
+allergenes: [oeufs, lait, crustaces]
+tags: [liaison, jaunes, sang, corail, civet, examen]
 ---
-Les **liaisons à base de protéines** épaississent une sauce grâce à la **coagulation** de protéines (celles du jaune d'œuf, du sang, du corail des crustacés). Elles donnent une sauce **onctueuse et veloutée**, mais **fragile** : si elle bout, elle **tranche** (des grumeaux se forment). « Lier à base de jaunes d'œufs » et « lier aux protéines » sont des techniques du CAP.
+Les **liaisons à base de protéines** épaississent une sauce grâce à la **coagulation** des protéines du jaune d'œuf, du sang, du corail ou du foie. Elles donnent une sauce onctueuse et veloutée, mais fragile : elles ne supportent pas l'ébullition. Les autres liaisons sont dans [lier à l'amidon](fiche:liaisons-amidon) et [réduire et monter au beurre](fiche:monter-au-beurre-reduire).
 
-## La liaison jaunes et crème
+## Pourquoi ça marche {.science}
 
-C'est la liaison de la **blanquette**, de la **fricassée**, de la sauce **allemande** ou **poulette**.
+- **Les protéines du jaune** commencent à coaguler vers 65 °C et épaississent la sauce entre 70 et 85 °C environ ; au-delà, elles se resserrent en grains : la sauce **tranche**.
+- **Tempérer** réchauffe les jaunes peu à peu : versés d'un coup dans une sauce bouillante, ils coaguleraient en grumeaux.
+- **L'amidon** d'un velouté (roux) s'intercale entre les protéines et les protège : un velouté lié aux jaunes supporte plus de chaleur qu'une crème anglaise.
+- **Le sang** contient des protéines qui coagulent vers 70 °C ; le vinaigre l'empêche de cailler pendant qu'on le garde.
+- **Le corail** des crustacés rougit et épaissit en cuisant.
 
-1. Mélanger les **jaunes** et la **crème** dans un bol (c'est la **liaison**).
-2. **Tempérer** : verser une louche de sauce chaude sur la liaison, en fouettant, pour la réchauffer doucement.
+## Matériel
+
+- **Cul-de-poule**, **fouet**, **louche**.
+- **Thermomètre** à sonde.
+- **Chinois étamine**, **bain-marie**.
+
+## Les gestes pas à pas
+
+### La liaison jaunes et crème
+
+C'est la liaison de [la blanquette](fiche:blanquette-de-veau), de [la fricassée](fiche:fricassee-volaille), des sauces allemande et poulette.
+
+1. Mélanger les **jaunes** et la **crème** dans un cul-de-poule : c'est la **liaison**.
+2. **Tempérer** : verser une louche de sauce chaude sur la liaison en fouettant.
 3. Reverser le tout dans la sauce, hors du feu ou sur feu doux, en remuant.
-4. Chauffer **sans bouillir**, jusqu'à ce que la sauce nappe la spatule, vers **80 à 85 °C** au plus.
-5. Servir sans attendre, ou maintenir au bain-marie sans dépasser cette température.
+4. Chauffer **sans bouillir** jusqu'à ce que la sauce nappe la spatule, **80 à 85 °C au plus**.
+5. Servir aussitôt, ou maintenir au bain-marie sans dépasser cette température.
 
-**Repère d'Escoffier** : pour la sauce allemande, **5 jaunes par litre** de velouté, avec du fond blanc froid, de la cuisson de champignons, du jus de citron et de la crème. Dans sa [blanquette](fiche:blanquette-de-veau) : 5 jaunes et 1 dL de crème pour environ 1,75 L de sauce.
+**La sauce allemande d'Escoffier** (n° 27), convertie : 5 jaunes, 57 cL de fond blanc froid, 1,1 L de velouté bien dépouillé, le jus d'un demi-citron, 14 cL de cuisson de champignons ; réduire à environ 1,1 L, ajouter 19 cL de crème, réduire quelques minutes, passer, vanner jusqu'à refroidissement ; le beurre seulement au dernier moment.
 
-## La science {.science}
+### La liaison au sang
 
-- Les protéines du jaune commencent à coaguler vers **65 °C** et épaississent la sauce entre 70 et 85 °C environ. Au-delà, elles se resserrent trop et forment des grains : la sauce **tranche**.
-- **Tempérer** évite le choc : les jaunes chauffés d'un coup coaguleraient en grumeaux.
-- La **crème** et l'**amidon** déjà présent dans un velouté (roux) protègent un peu les jaunes : un velouté lié aux jaunes supporte mieux la chaleur qu'une crème anglaise.
+C'est la liaison des plats **en civet** (lièvre), du coq au vin à l'ancienne, de la lamproie à la bordelaise.
 
-## La liaison au sang
+1. Recueillir le sang avec un peu de **vinaigre** ; le garder au froid.
+2. En fin de cuisson, hors du feu, le **tempérer** avec une louche de sauce chaude.
+3. Verser dans la sauce retirée du feu, en remuant ; **ne plus faire bouillir**.
 
-C'est la liaison des plats dits **« en civet »** et de certains plats au vin : **civet de lièvre**, **coq au vin** à l'ancienne, **lamproie à la bordelaise**.
+La sauce devient brun foncé, épaisse et brillante.
 
-1. Recueillir le sang de l'animal (lièvre, coq, porc) avec un peu de **vinaigre** pour l'empêcher de coaguler ; le garder au froid.
-2. En fin de cuisson, hors du feu, verser une louche de sauce chaude sur le sang pour le **tempérer**.
-3. Verser dans la sauce bouillante retirée du feu, en remuant ; **ne plus faire bouillir**.
+### Le corail, le foie, l'encre
 
-La sauce devient **brun foncé, épaisse et brillante**, avec un goût puissant.
+1. **Corail** de homard ou de Saint-Jacques écrasé avec du beurre, ajouté en fin de cuisson : il colore et lie (homard à l'américaine).
+2. **Foie** de volaille ou de lapin écrasé et passé : même principe que le sang.
+3. **Encre de seiche** : colore plus qu'elle ne lie.
 
-## Le corail et les autres
+## Critères de réussite {.criteres}
 
-- **Corail** de homard, de Saint-Jacques, d'oursin : écrasé avec du beurre, ajouté en fin de cuisson ; il colore (orange vif à la cuisson) et lie la sauce (homard à l'américaine).
-- **Foie** écrasé (volaille, lapin) : même principe que le sang.
-- **Encre de seiche** : colore plus qu'elle ne lie.
+- **Sauce lisse**, onctueuse, nappante.
+- **Aucun grain** d'œuf.
+- **Servie** chaude, sans avoir bouilli.
 
 ## Hygiène {.hygiene}
 
-- Œufs : vérifier la DLC, casser à part, ne jamais garder une liaison aux œufs à température ambiante. Une sauce liée aux jaunes se prépare **au dernier moment**.
-- Sang : réglementation stricte ; utiliser du sang **issu d'un abattoir agréé** ou acheté chez un fournisseur autorisé, maintenu au froid.
-- Voir [l'œuf](fiche:oeuf) et [les températures réglementaires](fiche:temperatures-reglementaires).
+- **Œufs** : DLC contrôlée, cassés à part ; une sauce liée aux jaunes se fait **au dernier moment**, jamais gardée tiède entre +10 et +63 °C.
+- **Sang** : issu d'un abattoir agréé ou d'un fournisseur autorisé, gardé au froid, utilisé vite.
+- **Personnes fragiles** : sauces bien chauffées ; voir [l'œuf](fiche:oeuf) et [les températures réglementaires](fiche:temperatures-reglementaires).
 
-## Adaptations {.adaptations}
+## Variantes et dérivés
 
-- **Sans œuf** : lier à la crème réduite, ou à la fécule (voir [les liaisons à l'amidon](fiche:liaisons-amidon)).
-- **Sans lactose** : jaunes seuls avec un peu de fond, ou crème végétale.
-- **Halal** : la liaison au sang n'est **pas autorisée** ; lier au foie de volaille halal ou à la fécule.
+- **Sauce poulette** : allemande, cuisson de champignons, citron, persil.
+- **Sauce suprême** : velouté de volaille réduit à la crème, fini au beurre (Escoffier n° 106a).
+- **Avgolemono** (Grèce) : bouillon lié aux œufs et au citron.
+- **Sauces émulsionnées aux jaunes** (hollandaise, béarnaise) : voir [la hollandaise](fiche:sauce-hollandaise).
+
+## Recettes d'application {.application}
+
+- [La blanquette de veau](fiche:blanquette-de-veau) : jaunes et crème.
+- [La fricassée de volaille](fiche:fricassee-volaille) : même liaison.
+- [Le velouté](fiche:sauce-veloutee) : sauce allemande.
+- [Homard et langouste](fiche:homard-langouste) : le corail.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Sauce qui tranche | Ébullition après la liaison | 80 à 85 °C au plus, thermomètre | Hors du feu, passer à l'étamine, mixer quelques secondes |
+| Grumeaux d'œuf | Jaunes versés dans le bouillant | Tempérer | Passer |
+| Civet qui caille | Sauce bouillie après le sang | Hors du feu, ne plus bouillir | — |
+| Liaison préparée trop tôt | Gardée tiède | Liaison au froid, au dernier moment | Jeter |
 
 ## À savoir pour l'examen {.examen}
 
-- Savoir **tempérer** et lier une sauce aux **jaunes et à la crème** sans la faire bouillir (blanquette, fricassée).
-- Savoir citer des plats **liés au sang** (civet, coq au vin) et la règle : ne plus bouillir.
-- Classer ces liaisons parmi les **liaisons protidiques**.
+- **Tempérer** et lier aux jaunes et à la crème sans bouillir (blanquette, fricassée).
+- Citer des plats **liés au sang** et la règle : ne plus bouillir.
 
-## À retenir {.retenir}
+## Questions possibles du jury {.jury}
 
-| Liaison | Clé |
-| --- | --- |
-| Jaunes + crème | Tempérer, ne pas bouillir, 80 à 85 °C au plus |
-| Sauce allemande (Escoffier) | 5 jaunes par litre de velouté |
-| Sang | Avec un peu de vinaigre, au froid ; tempérer, ne plus bouillir |
-| Corail | Écrasé au beurre, en fin de cuisson |
-
-## Erreurs à éviter
-
-- Verser les jaunes directement dans la sauce bouillante.
-- Faire bouillir après la liaison : la sauce tranche.
-- Préparer la liaison trop tôt et la laisser au chaud.
+- **Pourquoi tempérer une liaison ?** Pour réchauffer doucement les jaunes avant de les mélanger à la sauce chaude.
+- **À quelle température une sauce liée aux jaunes tranche-t-elle ?** Au-delà d'environ 85 °C, ou à l'ébullition.
+- **Que met-on dans le sang recueilli ?** Un peu de vinaigre, pour l'empêcher de coaguler.
 
 ## Vocabulaire
 
 - **Liaison** : ici, le mélange jaunes et crème.
-- **Tempérer** : réchauffer doucement en ajoutant un peu de liquide chaud.
-- **Trancher** : se séparer en grains (sauce, crème).
+- **Tempérer** : réchauffer doucement avec un peu de liquide chaud.
+- **Trancher** : se séparer en grains.
 - **Civet** : ragoût au vin lié au sang.
+- **Corail** : œufs et parties crémeuses des crustacés.
+
+## Voir aussi {.voir}
+
+- [Lier à l'amidon](fiche:liaisons-amidon) · [Réduire et monter au beurre](fiche:monter-au-beurre-reduire) · [Le velouté](fiche:sauce-veloutee) · [La blanquette](fiche:blanquette-de-veau)
+
+## À retenir {.retenir}
+
+| Point | Repère |
+| --- | --- |
+| Jaunes et crème | Tempérer, 80 à 85 °C au plus, ne pas bouillir |
+| Allemande | 5 jaunes pour 1,1 L de velouté |
+| Sang | Avec un peu de vinaigre ; ne plus bouillir |
+| Corail | Écrasé au beurre, en fin de cuisson |
+| Hygiène | Au dernier moment, jamais gardée tiède |
 
 ## Sources {.sources}
 
-- A. Escoffier, *A Guide to Modern Cookery* (1907), sauce allemande (5 jaunes pour un quart de velouté, soit environ 1,1 L) ; *Le Guide culinaire* (1903), blanquette de veau à l'ancienne ; Project Gutenberg n° 71395.
-- LP Condorcet (académie de Bordeaux), « Les liaisons », CAP Cuisine (2017) : liaisons protidiques, liaison au sang (civet de lièvre, coq au vin), ne plus faire bouillir.
-- École des métiers, fiche « Les liaisons » : œufs, crème, beurre, sang, corail, encre.
-- Référentiel du CAP Cuisine (Éduscol) : lier à base de jaunes d'œufs, lier aux protéines.
+- A. Escoffier, *Le Guide culinaire*, Paris, 1903 ; traduction anglaise abrégée *A Guide to Modern Cookery*, Londres, Heinemann, 1907, chapitre I (Project Gutenberg n° 71395), n° 27 (allemande), n° 106a (suprême) ; *Le Guide culinaire* (1903), blanquette de veau à l'ancienne.
+- LP Condorcet (académie de Bordeaux), « Les liaisons » et « Enseignements expérimentaux : les liaisons », CAP Cuisine (2017) : classification des liaisons (amylacées, protidiques, matières grasses, gélifiants), beurre manié, fécule délayée à froid, liaison au sang, réduction.
+- École des métiers, fiche « Les liaisons » : liaisons à l'amidon (farines, fécules, légumes), aux protéines (œufs, sang, corail), à la matière grasse (beurre, crème).
+- Référentiel du CAP Cuisine (Éduscol, annexe VI, liste des techniques) : réaliser des fonds blancs et bruns, des fumets, des court-bouillons, des glaces, des jus.
+- H. McGee (auteur et chercheur, pas chef), *On Food and Cooking*, Scribner, 2004 : collagène et gélatine, extraction des os, clarté des fonds, réduction et glaces.

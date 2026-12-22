@@ -14,7 +14,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 ## S
 
-- **Sabayon** : Jaunes fouettés et cuits jusqu'à devenir mousseux et crémeux. → [La sauce béarnaise](fiche:sauce-bearnaise), [La sauce hollandaise](fiche:sauce-hollandaise)
+- **Sabayon** : Jaunes fouettés et cuits jusqu'à devenir mousseux et crémeux. → [La sauce béarnaise](fiche:sauce-bearnaise), [La sauce hollandaise](fiche:sauce-hollandaise), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson)
 - **Sablage** : Frotter beurre froid et farine en un sable. → [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
 - **Sabzi** : Plat de légumes. → [L'Inde](fiche:inde)
 - **Saccharose** : Le sucre de table, fait de glucose et de fructose liés. → [Les sucres et produits sucrants](fiche:sucres)
@@ -39,7 +39,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sashimi** : Tranches de poisson cru (Japon). → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
 - **Saturé** : Acide gras stable, solide à froid. → [Les huiles du monde : sésame, moutarde, coco, palme, avocat, beurre de karité](fiche:huiles-du-monde)
 - **Sauce chien** : Sauce antillaise aux herbes, piment, citron vert. → [La coriandre longue](fiche:coriandre-longue)
-- **Sauce mère** : Sauce de base dont on tire d'autres sauces (les dérivées). → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
+- **Sauce mère** : Sauce de base dont on tire des dérivées. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Saucier** : Chef de partie chargé des sauces et des viandes en sauce. → [La brigade de cuisine](fiche:brigade)
 - **Sauerbraten** : Bœuf mariné et braisé allemand. → [Le genièvre](fiche:genievre)
 - **Saumure** : Eau salée et parfois vinaigrée pour conserver. → [Les graines d'aneth](fiche:graines-aneth), [Les sels](fiche:les-sels), [Les marinades et les saumures](fiche:marinades)
@@ -53,7 +53,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Savarin** : Couronne en hommage au gastronome Brillat-Savarin. → [Pâte à savarin et baba au rhum](fiche:savarin-baba)
 - **SBM** : Société des bains de mer de Monaco, propriétaire de l'Hôtel de Paris. → [Alain Ducasse](fiche:alain-ducasse)
 - **Scarpetta** : Le pain qu'on passe dans l'assiette pour saucer. → [L'Italie](fiche:italie)
-- **Se relâcher** : Redevenir liquide. → [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon)
+- **Se relâcher** : Redevenir liquide. → [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon)
 - **Seitan** : Gluten de blé cuit, à la texture de viande. → [La cuisine végétale](fiche:cuisine-vegetale)
 - **Sel en flocons** : Sel en cristaux plats et minces. → [Les sels du monde (Maldon, sel rose, kala namak, sels fumés…)](fiche:sels-du-monde)
 - **Sel épicé** : Sel mêlé d'épices pour les farces. → [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [Le quatre-épices](fiche:quatre-epices)
@@ -82,7 +82,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Siero** : Lactosérum, petit-lait. → [La ricotta (et la ricotta romana AOP)](fiche:ricotta)
 - **Simmental française** : Race mixte lait et viande. → [Le laguiole (AOP)](fiche:laguiole)
 - **Simple biseau** : Lame aiguisée d'un seul côté. → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
-- **Singer** (en : *to dust with flour*) : Saupoudrer de farine. → [Braiser à brun, à blanc, à court mouillement](fiche:braiser), [Lier à l'amidon (beurre manié, fécule, purée)](fiche:liaisons-amidon), [Cuire en ragoût : à brun et à blanc](fiche:ragouts), [Les roux (blanc, blond, brun)](fiche:roux)
+- **Singer** (en : *to dust with flour*) : Saupoudrer de farine. → [Braiser à brun, à blanc, à court mouillement](fiche:braiser), [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon), [Cuire en ragoût : à brun et à blanc](fiche:ragouts), [Les roux (blanc, blond, brun)](fiche:roux)
 - **Sinigrine** : Molécule de la graine à l'origine du piquant. → [Les moutardes : Dijon, Bourgogne, à l'ancienne, Meaux, violette](fiche:les-moutardes)
 - **Siphon** : Appareil qui foisonne une crème avec du gaz. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
 - **Sirop de Liège** : Sirop de pommes et de poires. → [Le fromage de Herve (AOP)](fiche:herve)

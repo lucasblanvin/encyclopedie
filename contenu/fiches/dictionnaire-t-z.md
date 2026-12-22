@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 145 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -41,7 +41,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tempérage** : Cristallisation contrôlée du beurre de cacao. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
 - **Température à cœur** : Température au centre du produit. → [Les températures réglementaires](fiche:temperatures-reglementaires)
 - **Température de consigne** : Température réglée sur l'appareil. → [Cuire sous vide et à basse température](fiche:sous-vide-basse-temperature)
-- **Tempérer** (en : *to temper*) : Réchauffer doucement (liaison) ; ou faire cristalliser le chocolat. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines)
+- **Tempérer** (en : *to temper*) : Réchauffer doucement (liaison) ; ou faire cristalliser le chocolat. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Lier aux protéines : jaunes et crème, sang, corail, foie](fiche:liaisons-proteines)
 - **Tempura** : Friture japonaise en pâte légère. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober)
 - **Tendron** (en : *veal breast riblets*) : Morceau de la poitrine, avec des cartilages, à braiser ou à pocher. → [Le veau](fiche:veau)
 - **Teppanyaki** : Cuisson japonaise sur plaque. → [Wok et plancha : sauter à très haute température](fiche:wok-plancha)
@@ -84,12 +84,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tourner** : Tailler en forme régulière ([tourner](fiche:tourner-legumes)). → [Le beurre blanc](fiche:beurre-blanc), [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
 - **Tourner un artichaut** (en : *to turn an artichoke*) : Le parer au couteau jusqu'au fond. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Tourner un champignon** (en : *to flute a mushroom*) : Le décorer de stries en spirale. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
-- **Tourner, trancher** : Se séparer. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire)
 - **Tourteau** : Ce qui reste après pressage du beurre. → [Le cacao : de la fève à la poudre](fiche:le-cacao), [Les crabes : tourteau, araignée, étrille](fiche:les-crabes)
 - **Toxine** : Poison produit par certaines bactéries ou moisissures. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires)
 - **Traçabilité** : Possibilité de retrouver l'origine d'un produit et son parcours (étiquettes, bons de livraison, registres). → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Tradition Salers** : Mention pour le fromage au lait de vaches de race Salers. → [Le salers (AOP)](fiche:salers)
-- **Trancher** : Se séparer en grains. → [Crème anglaise](fiche:creme-anglaise), [Lier aux protéines (jaunes, crème, sang, corail)](fiche:liaisons-proteines), [La sauce béarnaise](fiche:sauce-bearnaise), [La sauce hollandaise](fiche:sauce-hollandaise)
+- **Trancher** : Se séparer en grains. → [Crème anglaise](fiche:creme-anglaise), [Lier aux protéines : jaunes et crème, sang, corail, foie](fiche:liaisons-proteines), [La sauce béarnaise](fiche:sauce-bearnaise), [La sauce hollandaise](fiche:sauce-hollandaise)
 - **Transhumance** (en : *transhumance*) : Montée des troupeaux en montagne l'été. → [L'ossau-iraty (AOP)](fiche:ossau-iraty)
 - **Tréfilage** (en : *extrusion*) : Mise en forme de la pâte en la poussant à travers une filière. → [Les pâtes sèches](fiche:pates-seches-produit)
 - **Trempage** (en : *soaking*) : Réhydratation dans l'eau froide. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
@@ -130,10 +129,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Vacherin** : Nom de plusieurs fromages de vache de l'arc jurassien. → [Le mont d'or ou vacherin du Haut-Doubs (AOP)](fiche:mont-d-or)
 - **Valeur pasteurisatrice** : Temps équivalent à une température de référence. → [Pasteuriser et refroidir sous vide : couples temps-température, durées de vie](fiche:pasteuriser-sous-vide)
 - **Vanilline** : Principale molécule aromatique de la vanille. → [La vanille](fiche:vanille)
-- **Vanner** : Remuer une sauce qui refroidit. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Velouté et sauces blanches dérivées](fiche:sauce-veloutee)
+- **Vanner** : Remuer une sauce qui refroidit. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Le velouté et les sauces blanches dérivées](fiche:sauce-veloutee)
 - **Veau sous la mère** (en : *suckler-reared veal*) : Veau qui tète le lait au pis de sa mère jusqu'à l'abattage. → [Le veau](fiche:veau)
 - **Velho** : Vieux, affiné. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
-- **Velouté** : Sauce mère blanche à base de fond ; aussi un potage lié (velouté de légumes). → [Velouté et sauces blanches dérivées](fiche:sauce-veloutee)
+- **Velouté** : Fond blanc lié au roux. → [Le velouté et les sauces blanches dérivées](fiche:sauce-veloutee)
 - **Venaison** : Viande de grand gibier (cerf, chevreuil, sanglier). → [Les autres fonds bruns : volaille, agneau, gibier](fiche:fonds-bruns-volaille-gibier), [Les marinades et les saumures](fiche:marinades), [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier)
 - **Vénitienne** : Avec des oignons fondus. → [Préparer les abats rouges : foie, rognons, cœur, langue, joues](fiche:preparer-abats-rouges)
 - **Ventrêche** : Partie grasse du ventre (saumon, thon). → [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)

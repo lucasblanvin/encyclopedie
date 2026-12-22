@@ -339,9 +339,9 @@ les-volailles: {publie: avant-reprise, revu: 2026-12-17}
 les-whiskys: {publie: avant-reprise}
 lever-filets: {publie: avant-reprise, revu: 2026-12-20}
 levures-poudres-levantes: {publie: 2026-12-19, revu: 2026-12-20}
-liaisons-amidon: {publie: avant-reprise}
+liaisons-amidon: {publie: avant-reprise, revu: 2026-12-22}
 liaisons-froide-chaude: {publie: avant-reprise}
-liaisons-proteines: {publie: avant-reprise}
+liaisons-proteines: {publie: avant-reprise, revu: 2026-12-22}
 liban: {publie: avant-reprise}
 limonade-mcmahon: {publie: avant-reprise}
 liqueurs-aperitifs: {publie: avant-reprise}
@@ -374,7 +374,7 @@ miso-shiru: {publie: avant-reprise}
 modes-de-cuisson: {publie: avant-reprise, revu: 2026-12-20}
 moghrabie: {publie: avant-reprise}
 mont-d-or: {publie: 2026-12-18, revu: 2026-12-19}
-monter-au-beurre-reduire: {publie: avant-reprise}
+monter-au-beurre-reduire: {publie: avant-reprise, revu: 2026-12-22}
 moqueca-camarao-paim: {publie: avant-reprise}
 morbier: {publie: 2026-12-18, revu: 2026-12-19}
 mothais-sur-feuille: {publie: 2026-12-18, revu: 2026-12-19}
@@ -548,14 +548,14 @@ salmorejo-cordobes: {publie: avant-reprise}
 salsa-verde-cruda: {publie: avant-reprise}
 sarriette: {publie: 2026-12-19, revu: 2026-12-20}
 sauce-bearnaise: {publie: avant-reprise}
-sauce-bechamel: {publie: avant-reprise}
+sauce-bechamel: {publie: avant-reprise, revu: 2026-12-22}
 sauce-hollandaise: {publie: avant-reprise}
 sauce-mayonnaise: {publie: avant-reprise}
-sauce-tomate: {publie: avant-reprise}
-sauce-veloutee: {publie: avant-reprise}
+sauce-tomate: {publie: avant-reprise, revu: 2026-12-22}
+sauce-veloutee: {publie: avant-reprise, revu: 2026-12-22}
 sauce-vierge: {publie: avant-reprise}
-sauces-brunes: {publie: avant-reprise}
-sauces-poisson: {publie: avant-reprise}
+sauces-brunes: {publie: avant-reprise, revu: 2026-12-22}
+sauces-poisson: {publie: avant-reprise, revu: 2026-12-22}
 saucisson-sec-etapes: {publie: avant-reprise}
 sauge: {publie: 2026-12-19, revu: 2026-12-20}
 saumon-oseille-troisgros: {publie: avant-reprise}

@@ -7685,48 +7685,60 @@
       },
       {
        "id": "liaisons-amidon",
-       "titre": "Lier à l'amidon (beurre manié, fécule, purée)",
+       "titre": "Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Beurre manié, fécule, maïzena, crème de riz, arrow-root, purée de légumes ; comment et quand les utiliser, quelles quantités.",
+       "resume": "Épaissir un liquide avec l'amidon des farines, des fécules et des légumes : les trois familles de liaisons, le beurre manié d'Escoffier, la fécule délayée à froid (repères par litre), les purées de légumes, la mie de pain, le riz ; pourquoi une sauce se relâche.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 215,
-       "difficulte": 1,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "liaisons-proteines",
-       "titre": "Lier aux protéines (jaunes, crème, sang, corail)",
+       "titre": "Lier aux protéines : jaunes et crème, sang, corail, foie",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Lier une sauce aux jaunes d'œufs et à la crème, au sang, au corail ; tempérer, ne pas bouillir, les températures à respecter.",
+       "resume": "Épaissir une sauce par la coagulation contrôlée des protéines : la liaison jaunes et crème (tempérer, ne pas bouillir, 80 à 85 °C au plus), la sauce allemande d'Escoffier, la liaison au sang des civets, le corail des crustacés, le foie ; hygiène des œufs et du sang.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 217,
-       "difficulte": 2,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "monter-au-beurre-reduire",
        "titre": "Réduire, monter au beurre, lier à la crème",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Lier par réduction, monter une sauce au beurre froid, lier à la crème ; les gestes des sauces modernes et du beurre blanc.",
+       "resume": "Lier une sauce sans farine ni œuf : réduire (de moitié, des trois quarts, à glace, à sec), monter au beurre froid en vannant, maintenir entre 50 et 60 °C, lier à la crème par réduction ; pourquoi l'émulsion casse et comment la rattraper.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 239,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 2,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-22"
       }
      ]
     },
@@ -7739,75 +7751,112 @@
        "titre": "Sauce béchamel et ses dérivées",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Lait lié au roux blanc ; la sauce mère blanche. Recette fidèle d'Escoffier, la version CAP en 15 minutes, et les sauces Mornay, Soubise, crème.",
+       "resume": "Lait bouillant lié au roux blanc, parfumé au veau, à l'oignon et au thym, cuit une heure : la sauce mère blanche d'Escoffier (1903). Avec ses proportions par litre, la version rapide d'aujourd'hui et les dérivées (Mornay, Soubise, crème, Nantua).",
        "saisons": [
         "toute-annee"
        ],
        "numero": 348,
-       "difficulte": 1,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "sauce-veloutee",
-       "titre": "Velouté et sauces blanches dérivées",
+       "titre": "Le velouté et les sauces blanches dérivées",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Fond blanc lié au roux blond ; la sauce mère des volailles et des veaux. Recette fidèle d'Escoffier, et les sauces allemande, suprême, poulette.",
+       "resume": "Fond blanc lié au roux blond, cuit 2 heures en dépouillant : la sauce mère des volailles, du veau et des poissons. Recette fidèle d'Escoffier (1903), avec la version d'aujourd'hui et les dérivées (allemande, suprême, poulette, aurore, ravigote).",
        "saisons": [
         "toute-annee"
        ],
        "numero": 352,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "sauces-brunes",
-       "titre": "Sauce espagnole et sauces brunes",
+       "titre": "L'espagnole et les sauces brunes",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "L'espagnole d'Escoffier, la demi-glace, et les sauces brunes classiques (bordelaise, chasseur, Robert, piquante, madère, poivrade, diable, lyonnaise) ; la méthode moderne au fond réduit.",
+       "resume": "La sauce espagnole d'Escoffier et la demi-glace, les sauces brunes dérivées (bordelaise, chasseur, Robert, piquante, madère, Périgueux, lyonnaise, poivrade, diable) et la méthode d'aujourd'hui : réduction aromatique, fond brun ou jus, liaison légère, beurre.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 354,
-       "difficulte": 2,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "sauce-tomate",
-       "titre": "Sauce tomate",
+       "titre": "La sauce tomate d'Escoffier et ses dérivées",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "La sauce tomate classique d'Escoffier, liée à la farine et cuite au four, et la version d'aujourd'hui sans farine ; la tomate concassée et le coulis.",
+       "resume": "La sauce tomate classique d'Escoffier (1903) : poitrine salée, mirepoix, farine, tomates fraîches et fond blanc, cuits 1 h 30 au four puis passés. Avec la purée de tomate sans farine, la tomate concassée et la sauce tomate d'aujourd'hui.",
        "saisons": [
-        "toute-annee"
+        "ete",
+        "automne"
        ],
        "numero": 351,
-       "difficulte": 1,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "sauces-poisson",
-       "titre": "Les sauces de poisson",
+       "titre": "Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Velouté de poisson, sauce vin blanc, Bercy, normande, Dugléré ; la réduction de cuisson des poissons pochés montée au beurre.",
+       "resume": "Faire un velouté de poisson, les trois sauces vin blanc d'Escoffier (au velouté, montée aux jaunes, en hollandaise au fumet), la Bercy et la normande ; la méthode d'aujourd'hui sur la cuisson réduite des filets pochés ; glacer une sauce sous la salamandre.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 355,
-       "difficulte": 2,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       }
      ]
     },
@@ -13440,7 +13489,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 83 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 84 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13495,7 +13544,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 176 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 175 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13506,7 +13555,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 79 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13528,7 +13577,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 145 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

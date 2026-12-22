@@ -23,7 +23,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Nantua** : Sauce aux écrevisses. → [Préparer et cuire les crustacés : choisir, court-bouillon, décortiquer](fiche:preparer-crustaces)
 - **Nappant** (en : *coating*) : Se dit d'une sauce assez épaisse pour couvrir le dos d'une cuillère. → [Les roux (blanc, blond, brun)](fiche:roux)
 - **Nappe** : Consistance d'une sauce ou d'une crème qui recouvre le dos d'une cuillère (crème anglaise « à la nappe »). → [Crème anglaise](fiche:creme-anglaise)
-- **Napper** : Recouvrir d'une sauce. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Les sauces de poisson](fiche:sauces-poisson)
+- **Napper** : Recouvrir d'une sauce. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson)
 - **Nasi lemak** : Riz au lait de coco (Malaisie). → [Le pandan](fiche:pandan)
 - **Nationale 7** : La route des vacances de Paris à la Méditerranée, bordée de grandes tables (Pic, Point à Vienne). → [Anne-Sophie Pic](fiche:anne-sophie-pic)
 - **Naturalité** : Cuisine de Ducasse sans viande, autour des poissons, légumes et céréales. → [Alain Ducasse](fiche:alain-ducasse)

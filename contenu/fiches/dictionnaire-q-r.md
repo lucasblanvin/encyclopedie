@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 79 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -33,7 +33,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rafle** (en : *stalk, stem*) : Charpente de la grappe de raisin. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Rafraîchir** : Refroidir rapidement dans l'eau glacée. → [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise)
 - **Ragoût** : Pièces de viande cuites dans un liquide lié, à couvert ; brun (avec coloration) ou blanc. → [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
-- **Raidir** : Saisir sans colorer pour raffermir. → [Cuire en ragoût : à brun et à blanc](fiche:ragouts), [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
+- **Raidir** : Saisir sans colorer pour raffermir. → [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
 - **Raie** : Ligne de charbon végétal au cœur du morbier. → [Le morbier (AOP)](fiche:morbier)
 - **Raifort** : Racine piquante de la famille de la moutarde. → [Les condiments du monde : ketchup, Worcestershire, sauces piquantes, harissa, chutneys](fiche:condiments-du-monde)
 - **Rance** (en : *rancid*) : Goût âcre d'une graisse oxydée. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
@@ -48,8 +48,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Réactions de Maillard** : Brunissement par réaction entre sucres et acides aminés. → [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
 - **Recado rojo** : Pâte d'achiote du Yucatán. → [Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou), [Le roucou (achiote)](fiche:roucou)
 - **Rectifier** : Corriger l'assaisonnement après avoir goûté. → [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
-- **Réduction** : Liquide évaporé pour concentrer le goût. → [L'estragon](fiche:estragon), [Les vinaigres](fiche:les-vinaigres), [Sauce espagnole et sauces brunes](fiche:sauces-brunes)
-- **Réduire** : Faire évaporer pour concentrer. → [La mélasse de grenade](fiche:melasse-grenade)
+- **Réduction** : Liquide évaporé pour concentrer le goût. → [L'estragon](fiche:estragon), [Les vinaigres](fiche:les-vinaigres)
+- **Réduction aromatique** : Échalote et vin réduits, base de sauce. → [L'espagnole et les sauces brunes](fiche:sauces-brunes)
+- **Réduire** : Faire évaporer pour concentrer. → [La mélasse de grenade](fiche:melasse-grenade), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire)
 - **Référentiel** : Texte officiel qui décrit le diplôme, les compétences et les épreuves. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
 - **Refettorio** : Réfectoire ; ici, cantine solidaire de Food for Soul. → [Massimo Bottura](fiche:massimo-bottura)
 - **Reinette** (en : *russet apple, reinette*) : Famille de pommes acidulées, souvent à peau rugueuse. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
@@ -91,6 +92,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rouissage** : Trempage qui fait pourrir la peau des baies pour faire le poivre blanc. → [Le poivre de Penja (IGP)](fiche:poivre-penja), [Les poivres](fiche:poivres)
 - **Roulade** : Grande pièce farcie et roulée. → [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)
 - **Roux** (en : *roux*) : Mélange de matière grasse et de farine cuit ensemble, blanc, blond ou brun, pour lier un liquide. → [Les roux (blanc, blond, brun)](fiche:roux)
+- **Roux blanc** : Beurre et farine cuits sans coloration. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
+- **Roux blond** : Beurre et farine cuits jusqu'à une légère couleur. → [Le velouté et les sauces blanches dérivées](fiche:sauce-veloutee)
 - **Ruban** : Mélange monté qui tombe du fouet en formant un ruban qui se plie. → [Génoise](fiche:genoise)
 
 ## Sources {.sources}

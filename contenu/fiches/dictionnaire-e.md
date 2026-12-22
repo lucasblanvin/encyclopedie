@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 83 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 84 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -47,9 +47,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Émincer** : Couper en tranches fines. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Émondage** : Séparer les stigmates de la fleur. → [Le safran](fiche:safran)
 - **Émonder** : Retirer la peau d'un fruit ou d'un légume (tomate, amande, pêche) après un court passage à l'eau bouillante puis à l'eau glacée. → [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
-- **Empois** (en : *starch paste, gel*) : Amidon gonflé dans l'eau chaude. → [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants), [Céréales, farines et amidons](fiche:farines-cereales), [Les roux (blanc, blond, brun)](fiche:roux)
+- **Empois** (en : *starch paste, gel*) : Amidon gonflé dans l'eau chaude. → [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants), [Céréales, farines et amidons](fiche:farines-cereales), [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon), [Les roux (blanc, blond, brun)](fiche:roux)
 - **Émulsifiant** : Molécule qui stabilise une émulsion (lécithine du jaune). → [Sciences appliquées aux aliments](fiche:sciences-aliments)
-- **Émulsion** : Mélange stable de gras et d'eau. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [La sauce hollandaise](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
+- **Émulsion** : Gouttes de gras dispersées dans un liquide. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [La sauce hollandaise](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Émulsion instable** : Qui se sépare au repos. → [La vinaigrette et les sauces froides](fiche:vinaigrette-sauces-froides)
 - **En chemise** : Ail non épluché. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
 - **En papillon** : Ouvert à plat, les deux filets réunis par la peau du dos. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
@@ -76,6 +76,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Escalope** : Tranche fine en biais. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons)
 - **Escalope de poisson** : Tranche fine, taillée en biais ou dédoublée dans l'épaisseur. → [Les frères Troisgros](fiche:freres-troisgros)
 - **Escaloper** : Couper en tranches fines et larges, en biais (escalopes de viande, de poisson, de champignon). → [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons), [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
+- **Espagnole** : Fond brun lié au roux brun. → [L'espagnole et les sauces brunes](fiche:sauces-brunes)
 - **Espuma** : Écume légère obtenue au siphon. → [Ferran Adrià](fiche:ferran-adria)
 - **Essence** : Fond très réduit parfumé d'un aromate. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
 - **Essoreuse** (en : *salad spinner*) : Appareil qui chasse l'eau des salades par rotation. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)

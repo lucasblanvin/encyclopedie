@@ -271,8 +271,8 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Fonds, fumets, bouillons | Les autres fonds bruns (volaille, agneau, gibier) ; La gelée et la clarification (créer) | Fait (22/12/2026) |
 | Glaces, jus et réductions | Glaces, essences et demi-glace ; Jus de veau corsé et jus lié (réécrire) | Fait (22/12/2026) |
 | Liaisons | Les roux | Fait (déjà repris) |
-| Liaisons | Lier à l'amidon ; Lier aux protéines ; Réduire et monter au beurre | À réécrire |
-| Sauces mères et dérivées | Béchamel ; Velouté ; Espagnole et sauces brunes ; Sauce tomate ; Sauces de poisson | À réécrire |
+| Liaisons | Lier à l'amidon ; Lier aux protéines ; Réduire et monter au beurre | Fait (22/12/2026) |
+| Sauces mères et dérivées | Béchamel ; Velouté ; Espagnole et sauces brunes ; Sauce tomate ; Sauces de poisson | Fait (22/12/2026) |
 | Sauces mères et dérivées | Sauce américaine et coulis de crustacés | À créer |
 | Sauces émulsionnées | Hollandaise ; Béarnaise ; Beurre blanc ; Mayonnaise | À réécrire |
 | Sauces émulsionnées | Comprendre les émulsions (pourquoi elles tiennent, tranchent, se rattrapent) | À créer |
@@ -334,6 +334,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 22/12/2026 | 4 | Fonds, sauces et potages, lot 2 (8 fiches) : Lier à l'amidon, Lier aux protéines, Réduire et monter au beurre, Béchamel, Velouté, Sauce tomate (recettes d'Escoffier), Sauces brunes, Sauces de poisson refaites |
 | 22/12/2026 | 4 | Fonds, sauces et potages : inventaire (40 fiches) et lot 1 (10 fiches) : fonds blancs de veau et de volaille, fond brun de veau, fumet, court-bouillons, bouillon de légumes, glaces et demi-glace, jus de veau refaits ; créés : Les autres fonds bruns, La gelée et la clarification |
 | 22/12/2026 | 4 | Cuissons, lot 4 (11 fiches) : La cuisine au feu, Sous vide, Les cuissons des œufs, Les cuissons des légumes, Riz, Pâtes, Pommes de terre refaites ; créées : Pasteuriser et refroidir sous vide, Omelettes et œufs brouillés, Les purées de légumes, Cuire les céréales et les graines. Partie Les cuissons complète (28 fiches) |
 | 22/12/2026 | 4 | Cuissons, lot 3 (5 fiches) : Braiser, Les ragoûts, Frire refaites ; créées : Confire, Paner et enrober |
