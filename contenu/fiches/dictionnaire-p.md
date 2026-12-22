@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 174 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 176 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -43,6 +43,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Partie crémeuse** : Foie et gonades dans la carapace. → [Les crabes : tourteau, araignée, étrille](fiche:les-crabes)
 - **Parures** : Chutes de parage. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets), [Les taillages des légumes](fiche:taillages-legumes)
 - **Passe** : Poste où les plats sont contrôlés avant d'aller en salle. → [Le service, les annonces et la mise en place](fiche:annonces-service), [Auguste Escoffier](fiche:auguste-escoffier), [La brigade de cuisine](fiche:brigade)
+- **Passer sans fouler** : Filtrer sans écraser les éléments, pour garder le fond clair. → [Fond blanc de veau](fiche:fond-blanc-veau)
 - **Passu** : Brocciu affiné. → [Le brocciu ou brocciu corse (AOP)](fiche:brocciu)
 - **Pasta all'uovo** : Pâte aux œufs. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
 - **Pasta risottata** : Pâtes cuites comme un risotto. → [La cuisson des pâtes : al dente, eau, sel, finir dans la sauce](fiche:cuisson-pates)
@@ -66,7 +67,6 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pays d'Auge** : Région herbagère de Normandie. → [Le pont-l'évêque (AOP)](fiche:pont-l-eveque)
 - **Pays de Bray** (en : *Pays de Bray*) : Région d'élevage de Haute-Normandie. → [Le neufchâtel (AOP)](fiche:neufchatel)
 - **Pays mothais** : Région de La Mothe-Saint-Héray. → [Le mothais sur feuille (AOP)](fiche:mothais-sur-feuille)
-- **Paysanne** : Taillage en fines lamelles. Voir [les taillages](fiche:taillages-legumes). → [Bouillon de légumes](fiche:bouillon-legumes)
 - **PCEA** : Préparation culinaire élaborée à l'avance. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
 - **Pecorino** : Fromage de brebis (de *pecora*, brebis). → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Pectine** (en : *pectin*) : Colle naturelle entre les cellules végétales. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes), [Les familles de fruits](fiche:fruits-familles)
@@ -111,7 +111,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pimento** : Piment de la Jamaïque (Jamaïque). → [Le piment de la Jamaïque (toute-épice)](fiche:piment-jamaique)
 - **Pimentón** : Paprika espagnol. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 - **Pince à arêtes** : Petite pince pour tirer les arêtes. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
-- **Pincer** : Faire colorer les sucs ou le concentré de tomate. → [Fond brun de veau](fiche:fond-brun-veau), [Rôtir au four et à la broche](fiche:rotir)
+- **Pincer** (en : *to brown*) : Faire colorer les sucs ou le concentré de tomate. → [Fond brun de veau](fiche:fond-brun-veau), [Rôtir au four et à la broche](fiche:rotir)
 - **Pinocamphone** : Cétone de l'hysope, toxique à forte dose. → [L'hysope](fiche:hysope)
 - **Pipérade** (en : *piperade*) : Poivrons, tomates, œufs brouillés (Pays basque). → [Omelettes et œufs brouillés](fiche:omelettes-oeufs-brouilles), [Le piment d'Espelette](fiche:piment-espelette)
 - **Pipérine** : Molécule piquante des poivres. → [Le poivre long et le cubèbe](fiche:poivre-long-cubebe), [Les poivres](fiche:poivres)
@@ -137,7 +137,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Plume** : Lame transparente interne du calamar. → [Préparer les céphalopodes : calamar, seiche, encre](fiche:preparer-cephalopodes)
 - **PNNS** : Programme national nutrition santé. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
 - **Poche à graviers** : Estomac, à retirer. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste)
-- **Pocher** (en : *to poach*) : Cuire dans un liquide frémissant. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Les familles de fruits](fiche:fruits-familles), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes), [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur)
+- **Pocher** (en : *to poach*) : Cuire dans un liquide frémissant. → [Les familles de fruits](fiche:fruits-familles), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes), [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur)
 - **Pocher à court mouillement** : Cuire dans un peu de liquide, à couvert, au four. → [Les sauces de poisson](fiche:sauces-poisson)
 - **Poêler** : Cuire au four à couvert, au beurre, sur matignon. → [Poêler : à couvert, au four, sur matignon](fiche:poeler)
 - **Point de fumée** : Température où une graisse commence à fumer. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire), [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
@@ -146,8 +146,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Poisson bleu** (en : *oily fish*) : Poisson gras de pleine eau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Poisson plat** (en : *flatfish*) : Poisson à quatre filets. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Poisson rond** (en : *roundfish*) : Poisson à deux filets. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
+- **Poissonnière** : Marmite longue à grille pour pocher un poisson entier. → [Les court-bouillons et la nage](fiche:court-bouillon-nage)
 - **Poivrade** : Sauce brune au poivre pour le gibier. → [Les poivres](fiche:poivres), [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Poivre d'âne** : Sarriette (Provence) ; aussi un fromage de chèvre qui en est couvert. → [La sarriette](fiche:sarriette)
+- **Poivre de Timut** : Baie népalaise au parfum de pamplemousse. → [Bouillon de légumes aromatique](fiche:bouillon-legumes)
 - **Polenta** (en : *polenta*) : Semoule de maïs cuite. → [Cuire les céréales et les graines : couscous, boulgour, quinoa, polenta, sarrasin, épeautre](fiche:cereales-graines-cuisson), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Pollen de fenouil** : Fleurs séchées du fenouil. → [Les graines de fenouil](fiche:graines-fenouil)
 - **Polvilho doce / azedo** : Fécule de manioc non fermentée / fermentée. → [Le Brésil](fiche:bresil)

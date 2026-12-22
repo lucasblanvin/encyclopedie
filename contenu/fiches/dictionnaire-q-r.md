@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -49,7 +49,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Recado rojo** : Pâte d'achiote du Yucatán. → [Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou), [Le roucou (achiote)](fiche:roucou)
 - **Rectifier** : Corriger l'assaisonnement après avoir goûté. → [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
 - **Réduction** : Liquide évaporé pour concentrer le goût. → [L'estragon](fiche:estragon), [Les vinaigres](fiche:les-vinaigres), [Sauce espagnole et sauces brunes](fiche:sauces-brunes)
-- **Réduire** : Faire évaporer pour concentrer. → [Glaces et demi-glace](fiche:glace-demi-glace), [La mélasse de grenade](fiche:melasse-grenade)
+- **Réduire** : Faire évaporer pour concentrer. → [La mélasse de grenade](fiche:melasse-grenade)
 - **Référentiel** : Texte officiel qui décrit le diplôme, les compétences et les épreuves. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
 - **Refettorio** : Réfectoire ; ici, cantine solidaire de Food for Soul. → [Massimo Bottura](fiche:massimo-bottura)
 - **Reinette** (en : *russet apple, reinette*) : Famille de pommes acidulées, souvent à peau rugueuse. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
@@ -57,6 +57,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Remontante** (en : *everbearing*) : Variété qui produit plusieurs fois dans la saison. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Remontée en température** : Hausse de température au centre pendant le repos. → [Contrôler la cuisson d'une viande : appoints, toucher, sonde, repos](fiche:controler-cuisson-viande)
 - **Remoudou** : De *rimoude*, retraire (wallon). → [Le fromage de Herve (AOP)](fiche:herve)
+- **Remouillage** : Second fond obtenu en recuisant les os. → [Fond brun de veau](fiche:fond-brun-veau)
 - **Rendement** : Part utilisable d'un produit. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets)
 - **Repassé** : Crottin très affiné, sec et dur. → [Le crottin de Chavignol ou chavignol (AOP)](fiche:crottin-de-chavignol)
 - **Repos** : Temps d'attente après cuisson. → [Découper une volaille cuite : poulet rôti, canard, en cuisine ou en salle](fiche:decouper-volaille-cuite)
@@ -74,7 +75,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rigotte** : Petit fromage rond du Lyonnais et du Pilat. → [La rigotte de Condrieu (AOP)](fiche:rigotte-de-condrieu)
 - **Ris** : Thymus du veau ou de l'agneau. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
 - **Riserva** : Réserve, affinage long. → [Le grana padano (AOP)](fiche:grana-padano)
-- **Rissoler** : Colorer dans un corps gras chaud. → [Jus de veau corsé et jus lié](fiche:jus-de-veau), [Les cuissons des pommes de terre : anglaise, purées, duchesse, sautées, tournées, gratins](fiche:pommes-de-terre-cuissons), [Cuire en ragoût : à brun et à blanc](fiche:ragouts), [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
+- **Rissoler** : Colorer dans un corps gras chaud. → [Les cuissons des pommes de terre : anglaise, purées, duchesse, sautées, tournées, gratins](fiche:pommes-de-terre-cuissons), [Cuire en ragoût : à brun et à blanc](fiche:ragouts), [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
 - **Riz créole** (en : *boiled rice*) : Riz cuit à grande eau puis égoutté. → [Le riz](fiche:riz-produit)
 - **Riz étuvé** (en : *parboiled rice*) : Riz précuit à la vapeur avant décorticage. → [Le riz](fiche:riz-produit)
 - **Riz gluant** (en : *glutinous rice, sticky rice*) : Riz très collant, sans gluten malgré son nom. → [Le riz](fiche:riz-produit)

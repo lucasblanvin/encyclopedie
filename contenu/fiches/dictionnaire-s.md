@@ -125,7 +125,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sucre perlé** : Gros grains qui ne fondent pas au four. → [Sucres de canne et de betterave : blancs, roux et complets](fiche:sucres-canne-betterave)
 - **Sucre tiré** : Sucre cuit étiré pour des décors satinés. → [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)
 - **Sucres libres** : Sucres ajoutés, miel, sirops, jus de fruits. → [Les sucres et produits sucrants](fiche:sucres)
-- **Suer** (en : *to sweat*) : Cuire doucement sans coloration pour faire rendre l'eau. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [Bouillon de légumes](fiche:bouillon-legumes), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
+- **Suer** (en : *to sweat*) : Cuire doucement sans coloration pour faire rendre l'eau. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [Fumet de poisson](fiche:fumet-poisson)
 - **Sugo, ragù** : Sauce ; sauce à la viande longuement mijotée. → [L'Italie](fiche:italie)
 - **Suint** (en : *suint, wool grease*) : Matières grasses de la peau des brebis mêlées à la laine. → [Le pérail (IGP)](fiche:perail)
 - **Sumac** : Baie rouge acidulée, moulue. → [Le Liban](fiche:liban), [Le za'atar](fiche:zaatar)

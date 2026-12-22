@@ -7446,87 +7446,166 @@
        "titre": "Fond blanc de veau",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Le fond clair et gélatineux qui mouille les blanquettes, veloutés et sauces blanches. Recette fidèle d'Escoffier, avec la version CAP en 3 à 4 heures.",
+       "resume": "Le fond clair et gélatineux qui mouille les blanquettes, les veloutés et les sauces blanches. Recette fidèle d'Escoffier (1903) : os concassés cuits 5 heures, puis viande et garniture 3 heures ; la version de formation en 3 à 4 heures.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 141,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "fond-blanc-volaille",
        "titre": "Fond blanc de volaille",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Le fond de base le plus utilisé au CAP, à partir de carcasses de volaille ; rapide, clair, pour les veloutés, les riz et les volailles pochées.",
+       "resume": "Le fond blanc le plus utilisé en cuisine d'aujourd'hui : carcasses de volaille blanchies, cuites 1 h 30 à frémissement avec la garniture aromatique. Recette de référence croisée entre Escoffier, l'école et le Guide Michelin.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 142,
-       "difficulte": 1,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "reference",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "fond-brun-veau",
        "titre": "Fond brun de veau",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Os pincés au four, garniture colorée, tomate, longue cuisson ; la base des sauces brunes, des jus et des braisés.",
+       "resume": "Le fond coloré qui sert de base aux jus, aux sauces brunes et à la demi-glace : os de veau pincés au four, garniture colorée, concentré de tomate, déglaçage, 3 heures à frémissement. Recette de référence croisée entre l'académie de Versailles et Escoffier.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 143,
-       "difficulte": 2,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
+       "fidelite": "reference",
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
+      },
+      {
+       "id": "fonds-bruns-volaille-gibier",
+       "titre": "Les autres fonds bruns : volaille, agneau, gibier",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Faire un fond brun de volaille, d'agneau ou de gibier sur le modèle du fond brun de veau : os et parures pincés, garniture colorée, déglaçage, mouillement ; le fond de gibier d'Escoffier (venaison, lièvre, faisan), les aromates propres à chaque fond, les temps de cuisson.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 669,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
        "marques": [
         "examen"
-       ]
+       ],
+       "publie": "2026-12-22"
       },
       {
        "id": "fumet-poisson",
        "titre": "Fumet de poisson",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Arêtes de poissons blancs, oignon, persil, vin blanc et citron, 20 minutes de cuisson. Recette fidèle d'Escoffier, avec la méthode CAP (arêtes suées).",
+       "resume": "Le fond blanc de poisson, base des sauces vin blanc, des veloutés de poisson et des pochages : arêtes de sole ou de merlan suées avec oignon et persil, vin blanc réduit, eau froide, 20 minutes seulement. Recette fidèle d'Escoffier (1903).",
        "saisons": [
         "toute-annee"
        ],
        "numero": 153,
-       "difficulte": 1,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "court-bouillon-nage",
-       "titre": "Court-bouillons et nage",
+       "titre": "Les court-bouillons et la nage",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Les liquides aromatiques pour pocher poissons et crustacés ; les trois court-bouillons d'Escoffier, le court-bouillon blanc au lait et la nage.",
+       "resume": "Préparer les court-bouillons d'Escoffier (au vinaigre, au vin blanc, au vin rouge, au lait et au citron, le blanc), choisir le bon pour chaque produit, départ à froid ou à chaud, et servir à la nage : le court-bouillon devient la sauce.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 78,
-       "difficulte": 1,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "bouillon-legumes",
-       "titre": "Bouillon de légumes",
+       "titre": "Bouillon de légumes aromatique",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Le fond végétal de base, en 45 minutes ; pour les risottos, potages, cuissons de légumes et toutes les adaptations végétariennes.",
+       "resume": "Un bouillon de légumes sans viande, parfumé (citronnelle, gingembre, combawa, anis étoilé, poivre de Timut) : légumes suées à l'huile d'olive, 1 h 30 à frémissement, 30 minutes d'infusion à couvert. Recette d'atelier de l'académie de Bordeaux (2021), avec la version classique.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 35,
-       "difficulte": 1
+       "difficulte": 1,
+       "fidelite": "traditionnelle",
+       "revu": "2026-12-22"
+      },
+      {
+       "id": "gelees-clarification",
+       "titre": "La gelée ordinaire et la clarification",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Faire une gelée (aspic) naturellement prise, sans ou presque sans gélatine ajoutée, puis la clarifier au bœuf haché et au blanc d'œuf pour qu'elle soit limpide ; parfum au madère, au porto ou au champagne. Recette fidèle d'Escoffier (1903), base des chauds-froids, des pièces en gelée et des consommés.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 670,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 4,
+       "fidelite": "fidele",
+       "marques": [
+        "chefrec",
+        "classique",
+        "BP"
+       ],
+       "publie": "2026-12-22"
       }
      ]
     },
@@ -7536,27 +7615,46 @@
      "fiches": [
       {
        "id": "glace-demi-glace",
-       "titre": "Glaces et demi-glace",
+       "titre": "Les glaces, les essences et la demi-glace",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Réduire un fond jusqu'à la glace de viande, de volaille ou de poisson ; la demi-glace d'Escoffier et celle d'aujourd'hui.",
+       "resume": "Réduire un fond jusqu'à la glace (viande, volaille, gibier, poisson), connaître les essences, et faire la demi-glace classique d'Escoffier (espagnole et fond brun réduits, finis au xérès) ; usages, conservation, alternatives modernes.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 165,
-       "difficulte": 2
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "jus-de-veau",
        "titre": "Jus de veau corsé et jus lié",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Parures de veau rissolées, déglacées, mouillées au fond brun et réduites ; le jus court et brillant de la cuisine d'aujourd'hui, et le jus lié d'Escoffier.",
+       "resume": "Le jus court et brillant de la cuisine d'aujourd'hui : tendrons de veau rissolés, déglaçages successifs, mouillés au fond brun, 2 h 30 de frémissement, repos, passage à l'étamine et réduction ; plus le jus lié d'Escoffier, à la fécule.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 189,
-       "difficulte": 2
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
+       "fidelite": "reference",
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       }
      ]
     },
@@ -13298,7 +13396,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 100 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13309,7 +13407,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 102 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13320,7 +13418,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 195 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 199 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13342,7 +13440,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 83 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13353,7 +13451,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 164 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 167 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13364,7 +13462,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 114 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 117 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13397,7 +13495,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 174 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 176 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13408,7 +13506,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13430,7 +13528,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 146 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 145 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

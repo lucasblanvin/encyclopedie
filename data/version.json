@@ -1,6 +1,15 @@
 {
- "version": "b108738b71",
+ "version": "a5e3557dbe",
  "nouveautes": [
+  {
+   "date": "2026-12-22",
+   "titre": "Les techniques (21) : les fonds, fumets, glaces et jus repris",
+   "details": [
+    "Refaits : fonds blancs de veau et de volaille, fond brun de veau, fumet de poisson (recettes d'Escoffier converties), court-bouillons, bouillon de légumes, glaces et demi-glace, jus de veau",
+    "Nouveaux : les autres fonds bruns (volaille, agneau, gibier) ; la gelée et la clarification (Escoffier)",
+    "Inventaire de la partie Fonds, sauces et potages : 40 fiches prévues, dont un nouveau chapitre sur les potages"
+   ]
+  },
   {
    "date": "2026-12-22",
    "titre": "Les techniques (20) : la partie Les cuissons est terminée",
@@ -1613,5 +1622,5 @@
    ]
   }
  ],
- "fiches": 668
+ "fiches": 670
 }

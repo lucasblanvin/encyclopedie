@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 102 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -66,9 +66,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bivalve** : Mollusque à deux coquilles. → [Préparer les coquillages : huîtres, moules, palourdes, coques](fiche:preparer-coquillages)
 - **Bixine** : Pigment orange du roucou. → [Le roucou (achiote)](fiche:roucou)
 - **Blaff** : Poisson poché dans un bouillon citronné et pimenté (Antilles). → [La coriandre longue](fiche:coriandre-longue)
-- **Blanc** (en : *blanc, flour and lemon cooking liquid*) : Eau, farine, citron, pour cuire sans noircir. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes), [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Les légumes racines et tubercules](fiche:legumes-racines), [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
+- **Blanc** (en : *blanc, flour and lemon cooking liquid*) : Eau, farine, citron, pour cuire sans noircir. → [Les court-bouillons et la nage](fiche:court-bouillon-nage), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes), [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Blanchiment** : Voile blanc gras ou sucré. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
-- **Blanchir** (en : *to whisk until pale*) : Plonger dans l'eau bouillante (ou départ à froid) puis rafraîchir ; ou fouetter jaunes et sucre. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits), [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise), [Crème pâtissière et ses dérivées](fiche:creme-patissiere), [Fond blanc de volaille](fiche:fond-blanc-volaille)
+- **Blanchir** (en : *to blanch*) : Plonger dans l'eau bouillante (ou départ à froid) puis rafraîchir ; ou fouetter jaunes et sucre. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits), [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise), [Crème pâtissière et ses dérivées](fiche:creme-patissiere), [Fond blanc de volaille](fiche:fond-blanc-volaille)
 - **Blanquette** : Ragoût blanc : viande cuite dans un fond blanc, sans coloration, liée à la crème et aux jaunes. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
 - **Bloom** : Mesure de la force d'une gélatine. → [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants)
 - **Blue Stilton** / **White Stilton** : Bleu / non persillé. → [Le stilton (AOP)](fiche:stilton)
@@ -82,6 +82,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bordelaise** (en : *à la bordelaise*) : Cèpes sautés à l'échalote ou à l'ail et au persil. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Botteler** (en : *to bundle*) : Lier en botte (asperges, herbes). → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Botulisme** : Intoxication grave par la toxine d'une bactérie qui se développe sans air. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Les procédés de conservation](fiche:procedes-conservation)
+- **Bouillon** (en : *broth*) : Liquide de cuisson aromatique, souvent servi tel quel. → [Bouillon de légumes aromatique](fiche:bouillon-legumes)
 - **Boulgour** (en : *bulgur*) : Blé concassé précuit. → [Cuire les céréales et les graines : couscous, boulgour, quinoa, polenta, sarrasin, épeautre](fiche:cereales-graines-cuisson), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Bouquet garni** : Fagot d'herbes ficelé. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france)
 - **Bouquet**, **sommité** (en : *floret*) : Petite partie de la tête d'un chou-fleur ou d'un brocoli. → [Les choux](fiche:choux)

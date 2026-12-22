@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 83 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -51,6 +51,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Émulsifiant** : Molécule qui stabilise une émulsion (lécithine du jaune). → [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Émulsion** : Mélange stable de gras et d'eau. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [La sauce hollandaise](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Émulsion instable** : Qui se sépare au repos. → [La vinaigrette et les sauces froides](fiche:vinaigrette-sauces-froides)
+- **En chemise** : Ail non épluché. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
 - **En papillon** : Ouvert à plat, les deux filets réunis par la peau du dos. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
 - **En portefeuille** : Ouvert par le dos, arête retirée. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
 - **Enceinte froide** : Chambre froide, armoire réfrigérée, frigo. → [Les températures réglementaires](fiche:temperatures-reglementaires)
@@ -75,12 +76,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Escalope** : Tranche fine en biais. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons)
 - **Escalope de poisson** : Tranche fine, taillée en biais ou dédoublée dans l'épaisseur. → [Les frères Troisgros](fiche:freres-troisgros)
 - **Escaloper** : Couper en tranches fines et larges, en biais (escalopes de viande, de poisson, de champignon). → [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons), [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
-- **Espagnole** : Sauce mère brune liée au roux brun. → [Glaces et demi-glace](fiche:glace-demi-glace)
 - **Espuma** : Écume légère obtenue au siphon. → [Ferran Adrià](fiche:ferran-adria)
+- **Essence** : Fond très réduit parfumé d'un aromate. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
 - **Essoreuse** (en : *salad spinner*) : Appareil qui chasse l'eau des salades par rotation. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Estampille sanitaire** : Marque ovale qui identifie l'établissement agréé ayant produit une denrée animale. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Estive** (en : *summer mountain pasture*) : Pâturage d'altitude d'été. → [L'ossau-iraty (AOP)](fiche:ossau-iraty)
-- **Estouffade** : Nom ancien du fond brun. → [Fond brun de veau](fiche:fond-brun-veau)
+- **Estouffade** : Fond brun de bœuf et de veau d'Escoffier. → [Fond brun de veau](fiche:fond-brun-veau)
 - **Étamine** : Tissu fin (ou chinois très fin) pour passer une sauce. → [La sauce hollandaise](fiche:sauce-hollandaise)
 - **Éthylène** (en : *ethylene*) : Gaz produit par les fruits, qui déclenche leur maturation. → [Les familles de fruits](fiche:fruits-familles), [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Étoile verte** : Distinction du guide Michelin pour les restaurants engagés dans une gastronomie durable. → [Massimo Bottura](fiche:massimo-bottura)

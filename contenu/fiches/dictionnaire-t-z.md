@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 146 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 145 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -67,7 +67,6 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tom yum** : Soupe aigre et piquante thaïe. → [La citronnelle](fiche:citronnelle)
 - **Tomalley** : Foie crémeux du homard. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste)
 - **Tomber** : Faire cuire à couvert, sans coloration, des légumes riches en eau jusqu'à ce qu'ils perdent leur volume (faire tomber des épinards) ; tomber à glace : réduire jusqu'à consistance sirupeuse. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
-- **Tomber à glace** : Réduire jusqu'à ce que le liquide devienne sirupeux et attache. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
 - **Tome** : Caillé pressé une première fois, avant broyage. → [Le cantal ou fourme de Cantal (AOP)](fiche:cantal)
 - **Tome fraîche** : Caillé pressé non salé, non affiné. → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
 - **Tome**, **tomme** : Fromage de montagne, souvent de taille moyenne. → [La tome des Bauges (AOP)](fiche:tome-des-bauges)
@@ -104,7 +103,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Trognon** (en : *core*) : Partie centrale dure du chou. → [Les choux](fiche:choux), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Trompe-l'œil** : Création qui imite parfaitement un autre objet (ici un fruit). → [Cédric Grolet](fiche:cedric-grolet)
 - **Trompette-de-la-mort** (en : *black trumpet, horn of plenty*) : Champignon noir en entonnoir. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
-- **Tronçon** (en : *tronçon, cross-section of flatfish*) : Tranche d'un gros poisson plat, avec l'arête. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons), [Les taillages des légumes](fiche:taillages-legumes)
+- **Tronçon** (en : *tronçon, cross-section of flatfish*) : Morceau de gros poisson plat avec l'arête. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons), [Les taillages des légumes](fiche:taillages-legumes)
 - **Truffade** : Pommes de terre à la tome fondue (Auvergne). → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
 - **Truffé** (en : *truffled*) : Garni ou parfumé de truffe. → [Les truffes](fiche:truffes-produit)
 - **Trufficulture** (en : *truffle farming*) : Culture de la truffe. → [Les truffes](fiche:truffes-produit)
@@ -135,7 +134,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Veau sous la mère** (en : *suckler-reared veal*) : Veau qui tète le lait au pis de sa mère jusqu'à l'abattage. → [Le veau](fiche:veau)
 - **Velho** : Vieux, affiné. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
 - **Velouté** : Sauce mère blanche à base de fond ; aussi un potage lié (velouté de légumes). → [Velouté et sauces blanches dérivées](fiche:sauce-veloutee)
-- **Venaison** : Chair du grand gibier. → [Les marinades et les saumures](fiche:marinades), [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier)
+- **Venaison** : Viande de grand gibier (cerf, chevreuil, sanglier). → [Les autres fonds bruns : volaille, agneau, gibier](fiche:fonds-bruns-volaille-gibier), [Les marinades et les saumures](fiche:marinades), [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier)
 - **Vénitienne** : Avec des oignons fondus. → [Préparer les abats rouges : foie, rognons, cœur, langue, joues](fiche:preparer-abats-rouges)
 - **Ventrêche** : Partie grasse du ventre (saumon, thon). → [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
 - **Vercors** : Massif des Préalpes entre Isère et Drôme. → [Le bleu du Vercors-Sassenage (AOP)](fiche:bleu-du-vercors-sassenage)

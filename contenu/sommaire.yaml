@@ -522,7 +522,7 @@ livres:
     chapitres:
     - id: fonds
       titre: Fonds, fumets, bouillons
-      fiches: [fond-blanc-veau, fond-blanc-volaille, fond-brun-veau, fumet-poisson, court-bouillon-nage, bouillon-legumes]
+      fiches: [fond-blanc-veau, fond-blanc-volaille, fond-brun-veau, fonds-bruns-volaille-gibier, fumet-poisson, court-bouillon-nage, bouillon-legumes, gelees-clarification]
     - id: glaces-jus
       titre: Glaces, jus et réductions
       fiches: [glace-demi-glace, jus-de-veau]

@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 164 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 167 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -68,9 +68,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Foin** (en : *choke*) : Partie poilue au centre de l'artichaut. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Foisonner** (en : *to aerate, to whip*) : Incorporer de l'air pour augmenter le volume. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly), [Le lait et les crèmes](fiche:lait-creme)
 - **Foncer** : Garnir un moule de pâte. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
-- **Fond** : Bouillon de base, blanc ou brun, obtenu en cuisant os, parures et garniture aromatique ; il sert à mouiller et à faire les sauces. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond brun de veau](fiche:fond-brun-veau)
-- **Fond blanc** : Fond cuit sans coloration préalable des os et de la garniture. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond blanc de volaille](fiche:fond-blanc-volaille)
-- **Fond brun** : Fond dont les os et la garniture sont d'abord colorés au four ou au sautoir. → [Fond brun de veau](fiche:fond-brun-veau)
+- **Fond** (en : *stock*) : Bouillon de base, blanc ou brun, obtenu en cuisant os, parures et garniture aromatique ; il sert à mouiller et à faire les sauces. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond brun de veau](fiche:fond-brun-veau)
+- **Fond blanc** (en : *white stock*) : Fond cuit sans coloration préalable des os et de la garniture. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond blanc de volaille](fiche:fond-blanc-volaille)
+- **Fond brun** (en : *brown stock*) : Fond dont les os et la garniture sont d'abord colorés au four ou au sautoir. → [Fond brun de veau](fiche:fond-brun-veau)
 - **Fond d'artichaut** : Base charnue, sans feuilles ni foin. → [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Fond de poêlage** : Sauce faite avec les sucs et la matignon. → [Poêler : à couvert, au four, sur matignon](fiche:poeler)
 - **Fondantes** : Cuites au four dans du fond. → [Les cuissons des pommes de terre : anglaise, purées, duchesse, sautées, tournées, gratins](fiche:pommes-de-terre-cuissons)
@@ -78,7 +78,6 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fontaine** : Farine disposée en cercle, avec un creux au centre où l'on verse les liquides avant de mélanger. → [Le langres (AOP)](fiche:langres), [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Food truck** : Camion-cuisine. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Forestière** (en : *forestière, with mushrooms*) : Garniture aux champignons. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
-- **Fouler** : Presser dans le chinois (à éviter pour un fond clair). → [Fond blanc de veau](fiche:fond-blanc-veau)
 - **Four à raclette** : Appareil qui chauffe la demi-meule. → [La raclette du Valais (AOP)](fiche:raclette-du-valais)
 - **Four mixte** : Four combinant chaleur sèche et vapeur. → [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur)
 - **Fourchette à découper** : Grande fourchette à deux dents. → [Découper une volaille cuite : poulet rôti, canard, en cuisine ou en salle](fiche:decouper-volaille-cuite)
@@ -100,7 +99,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fruité** : Arôme d'olive fraîche de l'huile. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
 - **Fruitière** : Fromagerie de village où les éleveurs mettent leur lait en commun. → [Le comté (AOP)](fiche:comte)
 - **Fumer** : Exposer un aliment à la fumée d'un bois, à froid ou à chaud, pour le parfumer et aider à sa conservation. → [Fumer à froid et à chaud](fiche:fumage)
-- **Fumet** : Fond court de poisson (ou de champignons, de gibier). → [Fumet de poisson](fiche:fumet-poisson)
+- **Fumet** (en : *fish stock, fumet*) : Fond blanc de poisson. → [Fumet de poisson](fiche:fumet-poisson)
+- **Fumet de gibier** : Fond de gibier très réduit. → [Les autres fonds bruns : volaille, agneau, gibier](fiche:fonds-bruns-volaille-gibier)
 - **Fusil** : Tige qui redresse le fil. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux)
 ## G
 
@@ -123,7 +123,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gaufrette** : Rondelle quadrillée à la mandoline. → [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
 - **Gavage** : Engraissement des canards et des oies pour le foie gras. → [Déveiner un foie gras et le préparer : terrine, escalopes poêlées](fiche:deveiner-foie-gras)
 - **Gélatinisation** : Gonflement de l'amidon dans l'eau chaude. → [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
+- **Gelée** ou **aspic** (en : *aspic jelly*) : Fond riche en gélatine, clarifié. → [La gelée ordinaire et la clarification](fiche:gelees-clarification)
 - **Genévrier** : Arbuste qui donne le genièvre. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines), [Le genièvre](fiche:genievre)
+- **Genièvre** : Baie d'un conifère, aromate du gibier. → [Les autres fonds bruns : volaille, agneau, gibier](fiche:fonds-bruns-volaille-gibier)
 - **Génoise** : Biscuit léger d'œufs entiers et de sucre montés au bain-marie, puis de farine. → [Génoise](fiche:genoise)
 - **Geotrichum** : Levure qui forme la croûte de nombreux fromages lactiques. → [Le pérail (IGP)](fiche:perail)
 - **Gerle** : Cuve en bois où l'on reçoit et caille le lait. → [Le salers (AOP)](fiche:salers)
@@ -141,7 +143,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Giraumon** : Potiron des Antilles. → [Le curry en poudre et le colombo](fiche:curry-colombo)
 - **Girolle** (en : *chanterelle, girolle*) : Champignon jaune à plis. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit), [La tête de moine (AOP)](fiche:tete-de-moine)
 - **Givre** : Cristaux de vanilline sur la gousse. → [La vanille](fiche:vanille)
-- **Glace de viande** : Fond brun réduit jusqu'à une consistance sirupeuse, qui se fige en refroidissant. → [Glaces et demi-glace](fiche:glace-demi-glace)
+- **Glace** (en : *glaze*) : Fond réduit sirupeux. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
+- **Glace de viande** : Fond brun réduit jusqu'à une consistance sirupeuse, qui se fige en refroidissant. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
 - **Glacer** : Rendre brillant (légumes, viande, sauce dorée à la salamandre, glaçage). → [Papillote, étuver et glacer : les cuissons à l'étouffée](fiche:papillote-etuver), [Les sauces de poisson](fiche:sauces-poisson), [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
 - **Glacer à blanc** (en : *to glaze without colouring*) : Cuire des légumes avec un peu d'eau, de beurre et de sucre jusqu'à évaporation, pour les enrober d'une pellicule brillante sans coloration. → [Les légumes racines et tubercules](fiche:legumes-racines), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
 - **Glacer à brun** : Comme glacer à blanc, mais en poursuivant jusqu'à une légère coloration caramélisée. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)

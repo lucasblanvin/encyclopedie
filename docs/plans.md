@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base, Poissons et fruits de mer, Viandes, volailles et gibier, Les cuissons : complètes ; prochain : Fonds et sauces (inventaire) |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base, Poissons et fruits de mer, Viandes, volailles et gibier, Les cuissons : complètes ; en cours : Fonds, sauces et potages (inventaire du 22/12/2026) |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -263,6 +263,28 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Riz, pâtes, céréales et pommes de terre | La cuisson du riz ; La cuisson des pâtes ; Les cuissons des pommes de terre | Fait (22/12/2026) |
 | Riz, pâtes, céréales et pommes de terre | Cuire les céréales et les graines (semoule, couscous, boulgour, quinoa, polenta, sarrasin) | Fait (22/12/2026) |
 
+**Les techniques › 5. Fonds, sauces et potages** (inventaire du 22/12/2026)
+
+| Chapitre | Fiches | État |
+| --- | --- | --- |
+| Fonds, fumets, bouillons | Fond blanc de veau ; Fond blanc de volaille ; Fond brun de veau ; Fumet de poisson ; Court-bouillons et nage ; Bouillon de légumes (réécrire) | Fait (22/12/2026) |
+| Fonds, fumets, bouillons | Les autres fonds bruns (volaille, agneau, gibier) ; La gelée et la clarification (créer) | Fait (22/12/2026) |
+| Glaces, jus et réductions | Glaces, essences et demi-glace ; Jus de veau corsé et jus lié (réécrire) | Fait (22/12/2026) |
+| Liaisons | Les roux | Fait (déjà repris) |
+| Liaisons | Lier à l'amidon ; Lier aux protéines ; Réduire et monter au beurre | À réécrire |
+| Sauces mères et dérivées | Béchamel ; Velouté ; Espagnole et sauces brunes ; Sauce tomate ; Sauces de poisson | À réécrire |
+| Sauces mères et dérivées | Sauce américaine et coulis de crustacés | À créer |
+| Sauces émulsionnées | Hollandaise ; Béarnaise ; Beurre blanc ; Mayonnaise | À réécrire |
+| Sauces émulsionnées | Comprendre les émulsions (pourquoi elles tiennent, tranchent, se rattrapent) | À créer |
+| Beurres composés | Les beurres composés et les beurres cuits | À réécrire |
+| Sauces froides et vinaigrettes | La vinaigrette et les sauces froides | À réécrire |
+| Sauces froides et vinaigrettes | Les sauces froides classiques (gribiche, ravigote, verte, Cumberland, raifort) | À créer |
+| Sauces modernes | Sauce vierge | À réécrire |
+| Sauces modernes | Les sauces d'aujourd'hui (jus, émulsions, huiles, beurres montés) | À créer |
+| Sauces du monde | Chimichurri ; Romesco ; Nuoc cham ; Toum ; Chermoula | À réécrire |
+| Sauces du monde | Panorama des sauces du monde | À créer |
+| Les potages | Classification des potages ; Potages liés (purées, crèmes, veloutés) ; Consommés ; Soupes et potages taillés | À créer |
+
 ## 2. Cahier des charges — le contenu
 
 | Domaine | Décision |
@@ -312,6 +334,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 22/12/2026 | 4 | Fonds, sauces et potages : inventaire (40 fiches) et lot 1 (10 fiches) : fonds blancs de veau et de volaille, fond brun de veau, fumet, court-bouillons, bouillon de légumes, glaces et demi-glace, jus de veau refaits ; créés : Les autres fonds bruns, La gelée et la clarification |
 | 22/12/2026 | 4 | Cuissons, lot 4 (11 fiches) : La cuisine au feu, Sous vide, Les cuissons des œufs, Les cuissons des légumes, Riz, Pâtes, Pommes de terre refaites ; créées : Pasteuriser et refroidir sous vide, Omelettes et œufs brouillés, Les purées de légumes, Cuire les céréales et les graines. Partie Les cuissons complète (28 fiches) |
 | 22/12/2026 | 4 | Cuissons, lot 3 (5 fiches) : Braiser, Les ragoûts, Frire refaites ; créées : Confire, Paner et enrober |
 | 22/12/2026 | 4 | Cuissons, lot 2 (9 fiches) : Pocher et vapeur, Cuire les poissons, Sauter, Poêler, Rôtir, Griller refaites ; créées : Blanchir et cuire à l'anglaise, Papillote-étuver-glacer, Wok et plancha, Contrôler la cuisson d'une viande |
