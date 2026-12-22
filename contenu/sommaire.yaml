@@ -505,16 +505,16 @@ livres:
       fiches: [cuisine-au-feu, praires-feu-cadre, laitue-grillee-pierre]
     - id: sous-vide
       titre: Sous vide et basse température
-      fiches: [sous-vide-basse-temperature]
+      fiches: [sous-vide-basse-temperature, pasteuriser-sous-vide]
     - id: cuissons-oeufs
       titre: Cuissons des œufs
-      fiches: [oeufs-cuissons]
+      fiches: [oeufs-cuissons, omelettes-oeufs-brouilles]
     - id: t-cuissons-legumes
       titre: Cuissons des légumes
-      fiches: [cuissons-legumes]
+      fiches: [cuissons-legumes, purees-legumes]
     - id: feculents
       titre: Riz, pâtes, céréales et pommes de terre
-      fiches: [cuisson-riz, cuisson-pates, pommes-de-terre-cuissons]
+      fiches: [cuisson-riz, cuisson-pates, pommes-de-terre-cuissons, cereales-graines-cuisson]
   - id: fonds-sauces
     titre: Fonds, sauces et potages
     icone: techniques

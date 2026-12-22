@@ -85,6 +85,7 @@ cedric-grolet: {publie: avant-reprise}
 cepages-blancs: {publie: avant-reprise}
 cepages-rouges: {publie: avant-reprise}
 cephalopodes-produit: {publie: 2026-12-17, revu: 2026-12-18}
+cereales-graines-cuisson: {publie: 2026-12-22}
 cerfeuil: {publie: 2026-12-19, revu: 2026-12-20}
 chabichou-du-poitou: {publie: 2026-12-18, revu: 2026-12-19}
 champignons-produit: {publie: avant-reprise, revu: 2026-12-17}
@@ -145,15 +146,15 @@ croissant-kayser: {publie: avant-reprise}
 croque-monsieur-brahimi: {publie: avant-reprise}
 crottin-de-chavignol: {publie: avant-reprise, revu: 2026-12-18}
 cuire-poissons: {publie: avant-reprise, revu: 2026-12-22}
-cuisine-au-feu: {publie: avant-reprise}
+cuisine-au-feu: {publie: avant-reprise, revu: 2026-12-22}
 cuisine-bourgeoise: {publie: avant-reprise}
 cuisine-fusion: {publie: avant-reprise}
 cuisine-sante: {publie: avant-reprise}
 cuisine-vegetale: {publie: avant-reprise}
 cuisiner-avec-les-alcools: {publie: avant-reprise}
-cuisson-pates: {publie: avant-reprise}
-cuisson-riz: {publie: avant-reprise}
-cuissons-legumes: {publie: avant-reprise}
+cuisson-pates: {publie: avant-reprise, revu: 2026-12-22}
+cuisson-riz: {publie: avant-reprise, revu: 2026-12-22}
+cuissons-legumes: {publie: avant-reprise, revu: 2026-12-22}
 cumin: {publie: 2026-12-19, revu: 2026-12-20}
 curcuma: {publie: 2026-12-19, revu: 2026-12-20}
 curry-colombo: {publie: 2026-12-19, revu: 2026-12-20}
@@ -390,9 +391,10 @@ nutrition-bases: {publie: avant-reprise}
 oeuf: {publie: avant-reprise, revu: 2026-12-17}
 oeuf-mollet-habit-vert-guerard: {publie: avant-reprise}
 oeufs-autres-especes: {publie: 2026-12-17, revu: 2026-12-18}
-oeufs-cuissons: {publie: avant-reprise}
+oeufs-cuissons: {publie: avant-reprise, revu: 2026-12-22}
 oeufs-en-meurette: {publie: avant-reprise}
 oeufs-poisson-produit: {publie: 2026-12-17, revu: 2026-12-18}
+omelettes-oeufs-brouilles: {publie: 2026-12-22}
 onigiri: {publie: avant-reprise}
 organisation-poste: {publie: avant-reprise}
 origan-marjolaine: {publie: 2026-12-19, revu: 2026-12-20}
@@ -417,6 +419,7 @@ paris-brest-conticini: {publie: avant-reprise}
 parmentier-cochon-miso-bauduret: {publie: avant-reprise}
 parmigiano-reggiano: {publie: avant-reprise, revu: 2026-12-18}
 pasteis-nata-van-der-kroft: {publie: avant-reprise}
+pasteuriser-sous-vide: {publie: 2026-12-22}
 pate-a-choux: {publie: avant-reprise}
 pate-brioche: {publie: avant-reprise}
 pate-brisee: {publie: avant-reprise}
@@ -466,7 +469,7 @@ poivre-selim: {publie: 2026-12-19, revu: 2026-12-20}
 poivre-sichuan: {publie: 2026-12-19, revu: 2026-12-20}
 poivres: {publie: avant-reprise, revu: 2026-12-19}
 pomme-de-terre-produit: {publie: avant-reprise, revu: 2026-12-17}
-pommes-de-terre-cuissons: {publie: avant-reprise}
+pommes-de-terre-cuissons: {publie: avant-reprise, revu: 2026-12-22}
 pont-l-eveque: {publie: 2026-12-18, revu: 2026-12-19}
 porc-braise-rouge: {publie: avant-reprise}
 porc-produit: {publie: 2026-12-17, revu: 2026-12-18}
@@ -500,6 +503,7 @@ procedes-conservation: {publie: avant-reprise}
 produits-semi-elabores: {publie: avant-reprise, revu: 2026-12-19}
 pulpo-a-feira: {publie: avant-reprise}
 puree-robuchon: {publie: avant-reprise}
+purees-legumes: {publie: 2026-12-22}
 quatorze-allergenes: {publie: avant-reprise}
 quatre-epices: {publie: 2026-12-19, revu: 2026-12-20}
 quiche-lorraine: {publie: avant-reprise}
@@ -579,7 +583,7 @@ sorbet-chocolat-herme: {publie: avant-reprise}
 sorbet-citron-vert-basilic-herme: {publie: avant-reprise}
 soumaintrain: {publie: 2026-12-18, revu: 2026-12-19}
 soupe-vge-bocuse: {publie: avant-reprise}
-sous-vide-basse-temperature: {publie: avant-reprise}
+sous-vide-basse-temperature: {publie: avant-reprise, revu: 2026-12-22}
 spaghetti-amatriciana: {publie: avant-reprise}
 spaghetti-carbonara: {publie: avant-reprise}
 stilton: {publie: avant-reprise, revu: 2026-12-18}

@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -20,6 +20,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Daqu** : Levain de céréales chinois. → [Les vinaigres d'Asie : riz, Zhenjiang, Shanxi, Sichuan](fiche:vinaigres-asie)
 - **Darne** (en : *steak, cross-section cut*) : Tranche épaisse d'un gros poisson rond, coupée perpendiculairement à l'arête. → [Court-bouillons et nage](fiche:court-bouillon-nage), [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Dashi** (en : *dashi*) : Bouillon japonais de kombu et de bonite. → [Les algues](fiche:les-algues)
+- **Dauphine** : Duchesse et pâte à choux, frite. → [Les cuissons des pommes de terre : anglaise, purées, duchesse, sautées, tournées, gratins](fiche:pommes-de-terre-cuissons)
 - **DDM** : Date de durabilité minimale. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage)
 - **DDPP** : Direction départementale de la protection des populations, qui contrôle les restaurants. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp), [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Débarrasser** : Transvaser dans un récipient de stockage.
@@ -52,7 +53,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Désarêter** : Retirer les arêtes. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
 - **Désosser** : Retirer les os d'une pièce de viande ou de volaille sans abîmer la chair. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
 - **Dessaler** (en : *to desalt*) : Faire tremper pour retirer le sel. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles), [Les algues](fiche:les-algues), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
-- **Dessécher** : Évaporer l'eau sur le feu (panade, purée). → [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons)
+- **Dessécher** : Évaporer l'eau sur le feu (panade, purée). → [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
 - **Détailler** : Couper en morceaux ou en portions. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Détalonné** : Aux bords légèrement arrondis. → [Le saint-nectaire (AOP)](fiche:saint-nectaire)
 - **Détendre** : Rendre une préparation plus souple ou plus fluide en ajoutant un liquide (lait, fond, crème). → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
@@ -76,10 +77,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Drupe** (en : *drupe, stone fruit*) : Fruit à noyau. → [Les familles de fruits](fiche:fruits-familles), [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Dry aged** (en : *dry-aged*) : Maturé à sec, à l'air. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Du Barry** (en : *Du Barry, with cauliflower*) : Appellation des plats au chou-fleur. → [Les choux](fiche:choux)
+- **Duchesse** : Purée liée au jaune, dressée à la poche. → [Les cuissons des pommes de terre : anglaise, purées, duchesse, sautées, tournées, gratins](fiche:pommes-de-terre-cuissons)
 - **DUERP** : Document unique d'évaluation des risques professionnels. → [La sécurité au travail en cuisine](fiche:securite-cuisine)
 - **Dukkah** : Mélange égyptien (le nom vient du verbe « piler ») de noisettes, sésame, coriandre et cumin grillés, concassés grossièrement. → [Le dukkah](fiche:dukkah), [Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (ras el hanout, za'atar, baharat, dukkah, berbéré…)](fiche:melanges-orient-maghreb)
 - **Dulce, agridulce, picante** : Doux, mi-fort, fort. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 - **Dum** : Cuisson à l'étouffée dans un pot scellé. → [L'Inde](fiche:inde)
+- **Durée de vie** : Temps pendant lequel le produit reste sûr. → [Pasteuriser et refroidir sous vide : couples temps-température, durées de vie](fiche:pasteuriser-sous-vide)
 - **Duxelles** (en : *duxelles*) : Hachis de champignons et d'échalote cuit à sec. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit), [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons), [Les farces](fiche:farces)
 
 ## Sources {.sources}

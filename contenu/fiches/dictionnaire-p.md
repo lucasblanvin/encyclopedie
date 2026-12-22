@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 171 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 174 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -38,14 +38,15 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Parer** : Retirer les parties inutiles. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets), [Les taillages des légumes](fiche:taillages-legumes)
 - **Parmentier** (en : *Parmentier, with potatoes*) : Se dit d'un apprêt à base de pommes de terre. → [La pomme de terre](fiche:pomme-de-terre-produit), [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
 - **Parmesan** (en : *Parmesan*) : Traduction protégée dans l'Union européenne. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
-- **Parrilla** : Gril argentin ; **asado** : le repas de viandes grillées. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
+- **Parrilla** : Gril argentin ; **asado** : repas de viandes grillées. → [La cuisine au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Partie** : Poste de travail spécialisé. → [La brigade de cuisine](fiche:brigade)
 - **Partie crémeuse** : Foie et gonades dans la carapace. → [Les crabes : tourteau, araignée, étrille](fiche:les-crabes)
 - **Parures** : Chutes de parage. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets), [Les taillages des légumes](fiche:taillages-legumes)
 - **Passe** : Poste où les plats sont contrôlés avant d'aller en salle. → [Le service, les annonces et la mise en place](fiche:annonces-service), [Auguste Escoffier](fiche:auguste-escoffier), [La brigade de cuisine](fiche:brigade)
 - **Passu** : Brocciu affiné. → [Le brocciu ou brocciu corse (AOP)](fiche:brocciu)
 - **Pasta all'uovo** : Pâte aux œufs. → [Faire des pâtes fraîches et des gnocchis](fiche:pates-fraiches)
-- **Pasteurisation** : Traitement thermique modéré qui réduit fortement le nombre de microbes. → [Cuisson sous vide et à basse température](fiche:sous-vide-basse-temperature)
+- **Pasta risottata** : Pâtes cuites comme un risotto. → [La cuisson des pâtes : al dente, eau, sel, finir dans la sauce](fiche:cuisson-pates)
+- **Pasteurisation** : Traitement thermique modéré qui réduit fortement le nombre de microbes. → [Pasteuriser et refroidir sous vide : couples temps-température, durées de vie](fiche:pasteuriser-sous-vide)
 - **Pasteuriser** (en : *to pasteurize*) : Chauffer modérément pour détruire les germes pathogènes. → [Le lait et les crèmes](fiche:lait-creme)
 - **Pastillage** : Pâte de sucre glace et de gélatine (ou gomme), qui durcit en séchant ; sert aux décors. → [Antonin Carême](fiche:antonin-careme)
 - **Pastoreo** : Pâturage. → [L'idiazabal (AOP)](fiche:idiazabal)
@@ -68,7 +69,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Paysanne** : Taillage en fines lamelles. Voir [les taillages](fiche:taillages-legumes). → [Bouillon de légumes](fiche:bouillon-legumes)
 - **PCEA** : Préparation culinaire élaborée à l'avance. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
 - **Pecorino** : Fromage de brebis (de *pecora*, brebis). → [Le pecorino romano (AOP)](fiche:pecorino-romano)
-- **Pectine** (en : *pectin*) : Substance des parois des fruits qui gélifie avec le sucre et l'acide. → [Les familles de fruits](fiche:fruits-familles)
+- **Pectine** (en : *pectin*) : Colle naturelle entre les cellules végétales. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes), [Les familles de fruits](fiche:fruits-familles)
 - **Pectinidés** : Famille de la Saint-Jacques et des pétoncles. → [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
 - **Pédoncule** : Petite queue qui relie le fruit à la plante. → [Le poivre long et le cubèbe](fiche:poivre-long-cubebe), [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments)
 - **Pedro Ximénez (PX)** : Cépage de vins très doux. → [Le vinaigre de Xérès (Vinagre de Jerez, AOP)](fiche:vinaigre-xeres)
@@ -112,7 +113,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pince à arêtes** : Petite pince pour tirer les arêtes. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
 - **Pincer** : Faire colorer les sucs ou le concentré de tomate. → [Fond brun de veau](fiche:fond-brun-veau), [Rôtir au four et à la broche](fiche:rotir)
 - **Pinocamphone** : Cétone de l'hysope, toxique à forte dose. → [L'hysope](fiche:hysope)
-- **Piperade** (en : *piperade*) : Spécialité basque de piments et de tomates, souvent liée aux œufs. → [Le piment d'Espelette](fiche:piment-espelette)
+- **Pipérade** (en : *piperade*) : Poivrons, tomates, œufs brouillés (Pays basque). → [Omelettes et œufs brouillés](fiche:omelettes-oeufs-brouilles), [Le piment d'Espelette](fiche:piment-espelette)
 - **Pipérine** : Molécule piquante des poivres. → [Le poivre long et le cubèbe](fiche:poivre-long-cubebe), [Les poivres](fiche:poivres)
 - **Pippali** : Poivre long (sanskrit). → [Le poivre long et le cubèbe](fiche:poivre-long-cubebe)
 - **Piquage** : Perçage des fromages pour aérer la pâte. → [Le bleu d'Auvergne (AOP)](fiche:bleu-d-auvergne), [La fourme d'Ambert (AOP)](fiche:fourme-d-ambert), [Le roquefort (AOP)](fiche:roquefort)
@@ -147,7 +148,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Poisson rond** (en : *roundfish*) : Poisson à deux filets. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Poivrade** : Sauce brune au poivre pour le gibier. → [Les poivres](fiche:poivres), [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Poivre d'âne** : Sarriette (Provence) ; aussi un fromage de chèvre qui en est couvert. → [La sarriette](fiche:sarriette)
-- **Polenta** (en : *polenta*) : Semoule de maïs cuite. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
+- **Polenta** (en : *polenta*) : Semoule de maïs cuite. → [Cuire les céréales et les graines : couscous, boulgour, quinoa, polenta, sarrasin, épeautre](fiche:cereales-graines-cuisson), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Pollen de fenouil** : Fleurs séchées du fenouil. → [Les graines de fenouil](fiche:graines-fenouil)
 - **Polvilho doce / azedo** : Fécule de manioc non fermentée / fermentée. → [Le Brésil](fiche:bresil)
 - **Polyinsaturé** : Acide gras fragile à plusieurs doubles liaisons. → [Les huiles de noix, de noisette et autres huiles de finition](fiche:huiles-noix-noisette)
@@ -170,6 +171,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Poudrer** : Saupoudrer de sucre glace. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits)
 - **Poutargue**, **boutargue** (en : *bottarga*) : Œufs de mulet séchés. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Praliné** (en : *praline paste*) : Fruits secs caramélisés puis broyés. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)
+- **Précuire** : Cuire partiellement à l'avance. → [La cuisson des pâtes : al dente, eau, sel, finir dans la sauce](fiche:cuisson-pates)
 - **Prédominance lactique** : Caillé obtenu surtout par l'acidification. → [Le soumaintrain (IGP)](fiche:soumaintrain)
 - **Prérequis** : Bonnes pratiques de base, sans lesquelles le plan HACCP ne tient pas. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
 - **Presse-tome** : Presse pour égoutter la tome. → [Le salers (AOP)](fiche:salers)
@@ -184,6 +186,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pul biber** : Piment en flocons (turc). → [Les piments turcs et d'Alep](fiche:piments-turcs-alep)
 - **Pulpo a feira** : Poulpe « à la foire », à la galicienne. → [Le poulpe : attendrir et cuire](fiche:le-poulpe)
 - **Puncher** : Imbiber de sirop.
+- **Purée** : Légume cuit écrasé ou mixé. → [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
 - **Pyramide tronquée** : Pyramide dont on a coupé la pointe. → [Le valençay (AOP)](fiche:valencay)
 
 ## Sources {.sources}

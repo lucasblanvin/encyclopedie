@@ -1,34 +1,54 @@
 ---
 id: cuisson-pates
 type: technique
-titre: Cuire les pâtes
+charte: 2
+titre: "La cuisson des pâtes : al dente, eau, sel, finir dans la sauce"
 niveau: CAP
 difficulte: 1
-resume: Les pâtes sèches et fraîches, la règle 1-10-100, al dente, lier à la sauce avec l'eau de cuisson, garder au chaud.
+badges: [examen]
+resume: "Cuire les pâtes sèches et fraîches : la règle 1-10-100, pas d'huile, remuer au début, goûter, garder l'eau de cuisson, finir dans la sauce ; temps repères ; précuire et remettre en température en service ; pâtes sans gluten ; accords pâtes et sauces."
 saisons: [toute-annee]
 allergenes: [gluten, oeufs]
-tags: [cuisson, pâtes, al dente, féculents, examen]
+tags: [pâtes, al dente, eau de cuisson, précuire, sans gluten, examen]
 ---
-Les pâtes alimentaires sont faites de **semoule de blé dur** et d'eau (pâtes sèches), ou de **farine et d'œufs** (pâtes fraîches, nouilles). Bien cuites, elles sont **al dente** : tendres mais encore fermes sous la dent. Pour la fabrication des pâtes fraîches, voir le chapitre « Pâtes fraîches et gnocchis ».
+Les pâtes alimentaires sont faites de **semoule de blé dur** et d'eau (pâtes sèches), ou de **farine et d'œufs** (pâtes fraîches). Bien cuites, elles sont **al dente** : tendres mais encore fermes sous la dent. La fabrication des pâtes fraîches est dans [Les pâtes fraîches](fiche:pates-fraiches).
 
-## La règle 1-10-100
+## Pourquoi ça marche {.science}
+
+- **L'amidon** gonfle en absorbant l'eau ; le **gluten** du blé dur forme un réseau qui garde la pâte ferme : c'est pourquoi des pâtes de blé dur restent al dente.
+- **Beaucoup d'eau** : la température redescend peu, l'amidon libéré est dilué, les pâtes collent moins.
+- **L'eau de cuisson** est chargée d'amidon : ajoutée à la sauce, elle la lie et la fait adhérer aux pâtes.
+- **L'huile dans l'eau** flotte et n'empêche rien ; elle empêche ensuite la sauce d'accrocher.
+
+## Matériel
+
+- **Grande marmite**, **passoire** ou panier à pâtes.
+- **Pince** ou fourchette à spaghetti, **louche** pour l'eau de cuisson.
+- **Bac d'eau glacée** pour précuire.
+
+## Les gestes pas à pas
+
+### La règle 1-10-100
 
 Pour **100 g** de pâtes : **1 litre** d'eau et **10 g** de sel.
 
-- **Beaucoup d'eau** : la température redescend peu, les pâtes ne collent pas.
-- **Sel** : dans l'eau bouillante, juste avant les pâtes (les pâtes absorbent l'eau et son sel ; on ne peut pas les saler après).
-- **Pas d'huile** dans l'eau : elle flotte et n'empêche rien de coller ; elle empêche ensuite la sauce d'accrocher.
-
-## Le geste
+### Cuire
 
 1. Porter l'eau à **ébullition franche**, saler.
 2. Plonger les pâtes d'un coup, **remuer** la première minute (c'est là qu'elles collent).
-3. Cuire à ébullition, **sans couvercle**, le temps indiqué sur le paquet ; **goûter** une à deux minutes avant.
-4. Garder une louche d'**eau de cuisson** (chargée d'amidon) avant d'égoutter.
+3. Cuire à ébullition, **sans couvercle**, le temps indiqué ; **goûter** 1 à 2 minutes avant.
+4. Garder une louche d'**eau de cuisson**.
 5. Égoutter sans rincer (sauf pour une salade).
-6. Finir **dans la sauce** une à deux minutes, en ajoutant un peu d'eau de cuisson : l'amidon lie la sauce et la fait adhérer aux pâtes.
+6. **Finir dans la sauce** 1 à 2 minutes, avec un peu d'eau de cuisson.
 
-## Temps de cuisson repères
+### Précuire en service
+
+1. Cuire 2 minutes de moins que le temps indiqué.
+2. **Rafraîchir** aussitôt dans l'eau glacée, égoutter.
+3. Enrober d'un filet d'huile, filmer, stocker au froid.
+4. Au service : 30 secondes à 1 minute dans l'eau bouillante salée, puis finir dans la sauce.
+
+## Temps repères
 
 | Pâtes | Temps |
 | --- | --- |
@@ -38,43 +58,72 @@ Pour **100 g** de pâtes : **1 litre** d'eau et **10 g** de sel.
 | Sèches épaisses (penne, rigatoni) | 11 à 14 min |
 | Lasagnes | Précuites ou non selon le produit, finies au four |
 
-## Pâtes en restauration : précuire et remettre en température
+Ce sont des repères du manuel : le paquet et le goût décident.
 
-En service, on précuit souvent les pâtes :
+## Critères de réussite {.criteres}
 
-1. Cuire **un peu moins** que le temps indiqué (environ 2 minutes de moins).
-2. **Rafraîchir** aussitôt dans l'eau glacée, égoutter.
-3. Enrober d'un **filet d'huile** pour qu'elles ne collent pas, filmer, stocker au froid.
-4. Au service : plonger 30 secondes à 1 minute dans l'eau bouillante salée, puis finir dans la sauce.
+- **Al dente** : tendres, encore fermes au centre.
+- **Pâtes nappées** d'une sauce liée, brillante, qui ne reste pas au fond de l'assiette.
+- **Pas de pâtes collées** en paquets.
 
-## La science {.science}
+## Hygiène {.hygiene}
 
-- L'**amidon** gonfle en absorbant l'eau ; le **gluten** (protéines du blé dur) forme un réseau qui garde la pâte ferme : c'est pourquoi des pâtes de blé dur restent al dente.
-- Les pâtes **trop cuites** perdent leur structure, deviennent molles et collantes.
+- **Pâtes précuites** : refroidissement rapide, stockage entre 0 et +3 °C, 48 heures au plus (repère du manuel), remise en température à cœur.
+- **Pâtes fraîches aux œufs** : au froid, DLC courte.
+- **Allergènes** : gluten, œufs (pâtes fraîches) ; pâtes sans gluten cuites dans une eau à part.
 
-## Accords classiques
+## Variantes et dérivés
+
+- **Pâtes sans gluten** (riz, maïs, sarrasin, légumineuses) : cuisent plus vite, se tiennent moins.
+- **Nouilles asiatiques** (soba, udon, nouilles de riz) : temps et rinçage propres à chacune.
+- **Pasta risottata** : pâtes cuites comme un risotto, dans le bouillon.
+
+## Accords pâtes et sauces
 
 | Pâtes | Sauces |
 | --- | --- |
 | Longues et fines | Sauces à l'huile, tomate légère, carbonara, aglio e olio |
-| Larges (tagliatelles, pappardelle) | Sauces à la crème, ragù, champignons |
+| Larges (tagliatelles, pappardelle) | Crème, ragù, champignons |
 | Courtes à rainures (penne, rigatoni) | Sauces épaisses, gratins |
 | Petites (coquillettes) | Gratins, potages |
 
-## Hygiène {.hygiene}
+## Recettes d'application {.application}
 
-- Pâtes précuites : refroidissement rapide, stockage entre 0 et +3 °C, 48 h au plus, remise en température à cœur.
-- Pâtes fraîches aux œufs : au froid, DLC courte.
+- [Les pâtes fraîches](fiche:pates-fraiches) : les pâtes fraîches.
+- [Le pad thaï](fiche:pad-thai) : nouilles de riz.
+- [La cuisson du riz](fiche:cuisson-riz) : autre féculent.
+- [Les gnocchis](fiche:gnocchis-keller) : gnocchis.
 
-## Adaptations {.adaptations}
+## Erreurs fréquentes {.erreurs}
 
-- **Sans gluten** : pâtes de riz, de maïs, de sarrasin (soba 100 %), de légumineuses (lentilles, pois chiches) ; elles cuisent plus vite et se tiennent moins.
-- **Sans œuf** : la plupart des pâtes sèches de blé dur n'en contiennent pas.
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Pâtes collées | Pas assez d'eau, pas remuées au début | 1 L pour 100 g, remuer la première minute | — |
+| Pâtes fades | Eau pas salée | 10 g de sel par litre | — |
+| Sauce qui glisse | Pâtes rincées ou huilées | Ne pas rincer, eau de cuisson dans la sauce | — |
+| Pâtes molles | Trop cuites | Goûter avant la fin | — |
 
 ## À savoir pour l'examen {.examen}
 
 - Règle **1-10-100**, cuisson **al dente**, finir dans la sauce avec l'eau de cuisson.
 - Savoir **précuire, rafraîchir** et remettre en température.
+
+## Questions possibles du jury {.jury}
+
+- **Pourquoi ne pas mettre d'huile dans l'eau ?** Elle flotte et empêche ensuite la sauce d'accrocher.
+- **À quoi sert l'eau de cuisson ?** Son amidon lie la sauce.
+- **Qu'est-ce que la règle 1-10-100 ?** 1 litre d'eau et 10 g de sel pour 100 g de pâtes.
+
+## Vocabulaire
+
+- **Al dente** : ferme sous la dent.
+- **Semoule de blé dur** : farine grossière de blé dur.
+- **Précuire** : cuire partiellement à l'avance.
+- **Pasta risottata** : pâtes cuites comme un risotto.
+
+## Voir aussi {.voir}
+
+- [Les pâtes fraîches](fiche:pates-fraiches) · [La cuisson du riz](fiche:cuisson-riz) · [Cuire les céréales et les graines](fiche:cereales-graines-cuisson)
 
 ## À retenir {.retenir}
 
@@ -84,20 +133,9 @@ En service, on précuit souvent les pâtes :
 | Sel | 10 g par litre |
 | Huile | Pas dans l'eau |
 | Cuisson | Al dente, goûter |
-| Finition | Dans la sauce, avec l'eau de cuisson |
-
-## Erreurs à éviter
-
-- Trop peu d'eau : pâtes collantes.
-- Rincer les pâtes chaudes pour un plat en sauce.
-- Saler après cuisson.
-
-## Vocabulaire
-
-- **Al dente** : « à la dent », cuit mais encore ferme.
-- **Semoule de blé dur** : farine granuleuse de blé dur, riche en gluten.
+| Finition | Dans la sauce, eau de cuisson |
 
 ## Sources {.sources}
 
-- Référentiel du CAP Cuisine (Éduscol) : cuire des féculents ; réaliser de la pâte à nouilles.
-- Académie de Versailles, « Fiche de synthèse : cuisson par immersion » : féculents cuits dans un récipient haut, grande quantité d'eau bouillante.
+- Référentiel du CAP Cuisine (Éduscol, annexe VI) : cuire des œufs (sauf œufs frits), pocher, cuire au plat, sauter des œufs, omelettes plates et roulées ; blanchir, étuver, glacer, cuire à blanc, braiser, griller des légumes ; cuire du riz, de la semoule, des céréales ; cuissons des pommes de terre.
+- H. McGee, *On Food and Cooking* (2004) : coagulation du blanc (vers 62-65 °C) et du jaune (vers 65-70 °C), œuf très frais pour pocher ; pigments des légumes (chlorophylle, carotène, anthocyanes, flavones) ; amylose et amylopectine du riz ; cellules des pommes de terre farineuses et fermes ; gluten des pâtes.

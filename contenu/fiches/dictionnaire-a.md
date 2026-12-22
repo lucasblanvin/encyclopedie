@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -22,7 +22,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **À blanc** (en : *without colouring*) : Cuit sans aucune coloration. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - **À cœur** (en : *ripe to the centre*) : Affiné jusqu'au centre. → [Le camembert de Normandie (AOP)](fiche:camembert-de-normandie)
 - **À l'ancienne** : Moutarde à grains. → [Les moutardes : Dijon, Bourgogne, à l'ancienne, Meaux, violette](fiche:les-moutardes)
-- **À l'anglaise** : Cuisson à l'eau bouillante salée (légumes) ; panure à l'anglaise : farine, œuf battu, chapelure. → [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise), [Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)](fiche:cuissons-legumes)
+- **À l'anglaise** : Cuisson à l'eau bouillante salée (légumes) ; panure à l'anglaise : farine, œuf battu, chapelure. → [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
 - **À la bretonne** (en : *à la bretonne, with white beans*) : Garniture de haricots blancs. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **À la grecque** : Légumes cuits dans une nage à l'huile d'olive, citron et coriandre en grains. → [Les graines de coriandre](fiche:graines-coriandre), [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
 - **À la nappe** : Cuite jusqu'à napper la spatule. → [Crème anglaise](fiche:creme-anglaise)
@@ -54,13 +54,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ajwain** : Ajowan. → [L'ajowan](fiche:ajowan)
 - **Akvavit** : Eau-de-vie scandinave au carvi ou à l'aneth. → [Le carvi](fiche:carvi)
 - **Al ajillo** : À l'ail (dans l'huile chaude). → [L'Espagne](fiche:espagne)
-- **Al dente** (en : *al dente*) : « à la dent », cuit mais encore ferme. → [Cuire les pâtes](fiche:cuisson-pates), [L'Italie](fiche:italie), [Les pâtes sèches](fiche:pates-seches-produit)
+- **Al dente** (en : *al dente*) : Ferme sous la dent. → [La cuisson des pâtes : al dente, eau, sel, finir dans la sauce](fiche:cuisson-pates), [L'Italie](fiche:italie), [Les pâtes sèches](fiche:pates-seches-produit)
 - **Albacore**, **thon jaune** (en : *yellowfin tuna*) : Thon à chair rouge. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Albédo**, **ziste** (en : *pith*) : Peau blanche amère sous le zeste. → [Les agrumes](fiche:agrumes-produit)
 - **Albumen** (en : *albumen*) : Le blanc. → [L'œuf de poule](fiche:oeuf)
 - **Alcaliniser** : Traiter à l'alcali (cacao « hollandais »). → [Le cacao : de la fève à la poudre](fiche:le-cacao)
 - **Aldéhyde** : Famille de molécules odorantes. → [La coriandre (feuilles)](fiche:coriandre)
 - **Aligot** : Purée de pommes de terre filée à la tome fraîche. → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
+- **All'onda** : Risotto ondulant, souple. → [La cuisson du riz : créole, pilaf, risotto, riz japonais, riz au lait](fiche:cuisson-riz)
 - **Aller-retour** : Saisi très brièvement de chaque côté. → [La viande hachée et le tartare : hacher, sécurité, steak, tartare au couteau](fiche:viande-hachee-tartare)
 - **Allergène** : Substance qui déclenche une allergie. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Alliacées** (en : *alliums*) : Plantes du genre *Allium* (oignon, ail, échalote, poireau). → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [La ciboulette](fiche:ciboulette)
@@ -82,6 +83,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Anisakis** (en : *anisakis, herring worm*) : Ver parasite des poissons de mer. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons), [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
 - **Anisette** : Liqueur à l'anis. → [L'anis vert](fiche:anis-vert)
 - **Annonacées** : Famille de l'anone. → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
+- **Anthocyanes** : Pigments rouges et violets. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
 - **Antiagglomérant** : Additif qui empêche le sel de prendre en bloc. → [Les sels](fiche:les-sels)
 - **Anticristallisant** : Produit qui empêche de masser. → [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)
 - **Antojitos** : « Petites envies » : en-cas à base de maïs (tacos, sopes, quesadillas). → [Le Mexique](fiche:mexique)

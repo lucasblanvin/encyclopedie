@@ -1,110 +1,137 @@
 ---
 id: cuissons-legumes
 type: technique
-titre: Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)
+charte: 2
+titre: "Les cuissons des légumes : choisir la cuisson, garder couleur et goût"
 niveau: CAP
-difficulte: 1
-resume: Les cuissons propres aux légumes ; garder les légumes verts bien verts, glacer carottes et petits oignons, étuver, cuire à blanc les artichauts et champignons.
+difficulte: 2
+badges: [examen]
+resume: "Choisir la cuisson d'un légume (à l'anglaise, vapeur, étuvé, glacé, à blanc, braisé, sauté, grillé, rôti, frit, en purée) ; les pigments et la couleur (chlorophylle, carotène, anthocyanes, flavones) ; cuire à blanc ; remise en température ; hygiène."
 saisons: [toute-annee]
-tags: [cuisson, légumes, anglaise, blanchir, étuver, glacer, cuire à blanc, examen]
+allergenes: []
+tags: [légumes, cuisson, chlorophylle, à blanc, glacer, étuver, examen]
 ---
-Les légumes ont leurs propres cuissons, qui visent à garder leur **couleur**, leur **goût** et leur **texture**. Le référentiel du CAP cite : blanchir, étuver, glacer, cuire à blanc, cuire à la vapeur, braiser des légumes, griller des légumes, sauter des pommes de terre et des champignons.
+Les légumes ont leurs propres cuissons, qui visent à garder leur **couleur**, leur **goût** et leur **texture**. Cette fiche aide à choisir et explique la couleur ; les gestes sont dans les fiches de chaque cuisson : [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise), [Papillote, étuver, glacer](fiche:papillote-etuver), [Braiser](fiche:braiser), [Les purées de légumes](fiche:purees-legumes).
 
-Pour les légumes racines (carottes, navets, céleri, salsifis), voir aussi [les légumes racines et tubercules](fiche:legumes-racines).
+## Pourquoi ça marche {.science}
 
-## Cuire à l'anglaise
+- **Chlorophylle** (légumes verts) : virée au vert kaki par l'acidité et les cuissons longues ; eau abondante, bouillante, sans couvercle et cuisson courte la protègent.
+- **Carotène** (carottes, potiron) : stable, soluble dans les graisses ; on cuit volontiers les carottes avec du beurre.
+- **Anthocyanes** (chou rouge, betterave) : virent au bleu en milieu basique, restent rouges en milieu acide : chou rouge cuit avec vinaigre ou pomme.
+- **Flavones** (chou-fleur, oignon blanc) : jaunissent en milieu basique ; un peu de lait ou de citron les garde blancs.
+- **La texture** : la chaleur défait la pectine qui soude les cellules ; l'acide la ralentit, le bicarbonate l'accélère.
 
-Cuire dans une **grande quantité d'eau bouillante salée** (environ 10 g de sel par litre), **sans couvercle**, puis **rafraîchir** dans l'eau glacée (pour les légumes verts) ou servir aussitôt.
+## Choisir la cuisson
 
-- Pour : haricots verts, petits pois, brocolis, épinards, asperges, pois gourmands, fèves.
-- **Pourquoi beaucoup d'eau** : la température redescend peu quand on plonge les légumes, la cuisson est rapide.
-- **Pourquoi sans couvercle** : les acides volatils des légumes s'échappent ; couverts, ils retombent dans l'eau et font virer la chlorophylle au **vert kaki**.
-- **Rafraîchir** : stoppe la cuisson et fixe la couleur. On réchauffe ensuite au beurre au moment du service.
-
-Les **pommes de terre à l'anglaise**, elles, partent à **froid**. Voir [les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons).
-
-## Blanchir
-
-Plonger brièvement dans l'eau bouillante (ou partir à froid jusqu'à ébullition, pour les os et les lardons), puis rafraîchir. Pour : précuire, attendrir (chou), retirer l'âcreté (oignons pour le fumet), faciliter l'épluchage (monder les tomates), fixer la couleur avant congélation.
-
-## Étuver
-
-Cuire **doucement, à couvert**, avec un **corps gras** et **très peu de liquide** (ou seulement l'eau du légume), sans coloration. Le légume cuit dans sa propre vapeur et garde tout son goût.
-
-- Pour : fondue de poireaux, d'oignons, d'endives, champignons, épinards, courgettes, légumes en julienne.
-- Repère : beurre, sel, une pincée de sucre, couvercle ou papier sulfurisé, feu doux.
-
-## Glacer
-
-Cuire avec **un peu d'eau** (à hauteur ou à mi-hauteur), du **beurre**, du **sel** et du **sucre**, sous un **papier sulfurisé** (ou à découvert), jusqu'à ce que le liquide se soit **évaporé** et forme un sirop brillant qui enrobe le légume.
-
-| Glaçage | Comment | Pour |
+| Cuisson | Légumes | Fiche |
 | --- | --- | --- |
-| **À blanc** | On arrête dès que le légume est enrobé, sans coloration | Petits oignons, carottes, navets tournés (navarin, blanquette) |
-| **À brun** | On laisse le sirop caraméliser légèrement en roulant les légumes | Petits oignons (garniture bourguignonne), navets |
-
-Les légumes doivent être **taillés** ou **tournés** de même taille. Voir [tourner les légumes](fiche:tourner-legumes).
-
-## Cuire à blanc
-
-Cuire certains légumes **dans un blanc** (eau, un peu de farine délayée, jus de citron, sel, parfois un peu d'huile) pour qu'ils ne **noircissent** pas.
-
-- Pour : **fonds d'artichauts**, salsifis, cardons, céleri-rave.
-- Les **champignons cuits à blanc** : beurre, jus de citron, un fond d'eau, sel, à couvert quelques minutes (comme dans la blanquette).
-
-## Les autres cuissons des légumes
-
-| Cuisson | Exemples | Fiche |
-| --- | --- | --- |
-| Vapeur | Tous les légumes fragiles | [Pocher, vapeur](fiche:pocher-vapeur) |
+| À l'anglaise | Haricots verts, petits pois, brocolis, épinards, asperges | [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise) |
+| Vapeur | Légumes fragiles, pommes de terre | [Pocher et vapeur](fiche:pocher-vapeur) |
+| Étuver | Poireaux, endives, champignons, julienne | [Papillote, étuver, glacer](fiche:papillote-etuver) |
+| Glacer | Carottes, navets, petits oignons tournés | [Papillote, étuver, glacer](fiche:papillote-etuver) |
+| À blanc | Artichauts, salsifis, cardons, céleri-rave | Cette fiche |
 | Braiser | Endives, céleri, fenouil, laitue | [Braiser](fiche:braiser) |
 | Sauter | Champignons, courgettes, pommes de terre | [Sauter](fiche:sauter) |
 | Griller | Courgettes, aubergines, poivrons | [Griller](fiche:griller) |
-| Rôtir | Légumes racines, courges, tomates confites | [Rôtir](fiche:rotir) |
+| Rôtir | Racines, courges, tomates | [Rôtir](fiche:rotir) |
 | Frire | Beignets, chips de légumes | [Frire](fiche:frire) |
-| Purées | Pommes de terre, céleri, carottes | Liaison à la purée |
+| Purée | Pommes de terre, céleri, carottes, petits pois | [Les purées de légumes](fiche:purees-legumes) |
 
-## La science {.science}
+## Matériel
 
-- **Chlorophylle** (légumes verts) : virée au kaki par l'acidité et les cuissons longues ; une eau abondante, bouillante, sans couvercle et une cuisson courte la protègent.
-- **Carotène** (carottes, potiron) : stable, soluble dans les graisses : on cuit volontiers les carottes avec du beurre.
-- **Anthocyanes** (chou rouge, betterave) : virent au bleu en milieu basique et restent rouges en milieu acide : on cuit le chou rouge avec du vinaigre ou de la pomme.
-- **Flavones** (chou-fleur, oignon blanc) : jaunissent en milieu basique ; un peu de lait ou de citron les garde blancs.
+- **Marmites**, **sautoirs**, **cocotte**, **panier vapeur**.
+- **Bac d'eau glacée**, **cartouches** de papier sulfurisé.
+- **Mandoline**, couteaux pour des tailles régulières.
+
+## Les gestes pas à pas
+
+### Cuire à blanc
+
+1. Préparer un **blanc** : eau froide, un peu de farine délayée, jus de citron, sel (parfois un filet d'huile qui forme une couche protectrice).
+2. Porter à ébullition en remuant, plonger les légumes (fonds d'artichauts, salsifis, cardons).
+3. Cuire à frémissement, couvert d'un papier pour qu'ils restent immergés, jusqu'à ce qu'une lame entre sans résistance ; garder dans le blanc (voir [Tourner un artichaut](fiche:tourner-artichauts)).
+
+### Champignons à blanc
+
+1. Champignons, beurre, jus de citron, un fond d'eau, sel.
+2. Cuire à couvert quelques minutes : ils restent blancs (garniture de blanquette).
+
+### Respecter les tailles
+
+1. Tailler ou tourner les légumes de même taille pour une cuisson égale (voir [Tourner les légumes](fiche:tourner-legumes)).
+2. Cuire séparément les légumes de temps de cuisson différents, puis les réunir.
+
+### Remettre en température
+
+1. Légumes cuits et rafraîchis : au moment, au beurre, à la vapeur ou dans l'eau bouillante salée, jusqu'à +63 °C au moins.
+
+## Critères de réussite {.criteres}
+
+- **Couleur** franche (verts bien verts, blancs bien blancs).
+- **Texture** voulue (croquant ou fondant), tailles régulières.
+- **Assaisonnement** juste.
 
 ## Hygiène {.hygiene}
 
-- Légumes rafraîchis : égoutter, filmer, étiqueter, stocker entre 0 et +3 °C, utiliser dans les 24 à 48 h.
-- Légumes réchauffés pour le service : au moins +63 °C.
+- **Légumes rafraîchis** : égouttés, filmés, étiquetés, stockés entre 0 et +3 °C, utilisés dans les 24 à 48 heures (repère du manuel).
+- **Remise en température** à +63 °C au moins.
+- **Légumes lavés** soigneusement avant épluchage (terre).
+
+## Variantes et dérivés
+
+- **Légumes rôtis** au four (racines, courges).
+- **Légumes confits** à l'huile, à basse température.
+- **Légumes crus** : taillés fin, assaisonnés (carpaccio, tartare de légumes).
+
+## Recettes d'application {.application}
+
+- [Tourner les légumes](fiche:tourner-legumes) : légumes tournés et glacés.
+- [Le navarin printanier](fiche:navarin-printanier) : garniture de légumes.
+- [Les légumes racines](fiche:legumes-racines) : les légumes racines.
+- [Les purées de légumes](fiche:purees-legumes) : purées.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Légumes verts kaki | Couvercle, cuisson longue, acide | Découvert, court, eau glacée | — |
+| Artichauts noircis | Cuits à l'eau seule | Cuire dans un blanc | — |
+| Chou rouge bleuâtre | Milieu pas assez acide | Vinaigre ou pomme | Ajouter un peu d'acide |
+| Cuissons inégales | Tailles différentes | Tailler régulier, cuire séparément | Trier |
 
 ## À savoir pour l'examen {.examen}
 
-- Savoir **cuire à l'anglaise** et **rafraîchir** des légumes verts.
-- Savoir **glacer à blanc et à brun** des légumes tournés.
-- Savoir **étuver** et **cuire à blanc** (artichauts, champignons).
+- Choisir une cuisson adaptée à chaque légume.
+- **Cuire à blanc** (artichauts, champignons) et expliquer la couleur des légumes verts.
 
-## À retenir {.retenir}
+## Questions possibles du jury {.jury}
 
-| Cuisson | Clé |
-| --- | --- |
-| Anglaise | Beaucoup d'eau bouillante salée, sans couvercle, rafraîchir |
-| Étuver | Couvert, corps gras, très peu de liquide, sans coloration |
-| Glacer | Eau, beurre, sel, sucre, évaporer jusqu'au sirop |
-| À blanc | Eau, farine, citron : légumes qui noircissent |
-
-## Erreurs à éviter
-
-- Couvrir les légumes verts à la cuisson.
-- Mettre trop de légumes dans trop peu d'eau.
-- Glacer des légumes de tailles différentes.
+- **Pourquoi cuire les artichauts dans un blanc ?** Pour qu'ils ne noircissent pas.
+- **Pourquoi met-on du vinaigre avec le chou rouge ?** Ses pigments restent rouges en milieu acide.
+- **Pourquoi cuire les carottes avec du beurre ?** Leur pigment, le carotène, se dissout dans les graisses.
 
 ## Vocabulaire
 
-- **Rafraîchir** : plonger dans l'eau glacée pour stopper la cuisson.
-- **Blanc** (de cuisson) : eau légèrement farinée et citronnée.
-- **Étuver** : cuire à couvert dans sa propre eau.
+- **Blanc** : eau, farine, citron, pour cuire sans noircir.
+- **Chlorophylle** : pigment vert.
+- **Anthocyanes** : pigments rouges et violets.
+- **Pectine** : colle naturelle entre les cellules végétales.
+
+## Voir aussi {.voir}
+
+- [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise) · [Papillote, étuver, glacer](fiche:papillote-etuver) · [Braiser](fiche:braiser) · [Les purées de légumes](fiche:purees-legumes) · [Tourner les légumes](fiche:tourner-legumes) · [Les légumes racines](fiche:legumes-racines)
+
+## À retenir {.retenir}
+
+| Point | Repère |
+| --- | --- |
+| Verts | Découvert, court, eau glacée |
+| À blanc | Eau, farine, citron |
+| Chou rouge | Un acide |
+| Carottes | Avec du beurre |
+| Remise en température | +63 °C au moins |
 
 ## Sources {.sources}
 
-- Référentiel du CAP Cuisine (Éduscol, annexe VI) : blanchir ; étuver, glacer, cuire à blanc ; cuire à la vapeur ; braiser, griller, sauter des légumes.
-- Académie de Versailles, « Fiche de synthèse : cuisson par immersion » : cuire à l'anglaise, blanchir.
-- LP (académie de Bordeaux), « Les cuissons : généralités » (2017) : effet de la chaleur sur la cellulose et les vitamines.
+- Référentiel du CAP Cuisine (Éduscol, annexe VI) : cuire des œufs (sauf œufs frits), pocher, cuire au plat, sauter des œufs, omelettes plates et roulées ; blanchir, étuver, glacer, cuire à blanc, braiser, griller des légumes ; cuire du riz, de la semoule, des céréales ; cuissons des pommes de terre.
+- H. McGee, *On Food and Cooking* (2004) : coagulation du blanc (vers 62-65 °C) et du jaune (vers 65-70 °C), œuf très frais pour pocher ; pigments des légumes (chlorophylle, carotène, anthocyanes, flavones) ; amylose et amylopectine du riz ; cellules des pommes de terre farineuses et fermes ; gluten des pâtes.

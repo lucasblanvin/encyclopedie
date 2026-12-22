@@ -7150,20 +7150,22 @@
      "fiches": [
       {
        "id": "cuisine-au-feu",
-       "titre": "Cuisiner au feu de bois et à la braise",
+       "titre": "La cuisine au feu de bois et à la braise",
        "type": "technique",
-       "niveau": "BP",
-       "resume": "Allumer et conduire un feu, les deux zones de chaleur, la braise et non la flamme, le fumage au couvercle, les températures à cœur et le repos ; les « sept feux » de Francis Mallmann (parrilla, chapa, infiernillo, four de terre, rescoldo, asador, chaudron) ; et les règles de l'Anses pour limiter les composés cancérigènes.",
+       "niveau": "CAP",
+       "resume": "Cuire au feu de bois et à la braise : choisir le bois et le charbon, conduire le feu (braise blanche, deux zones, feu « mère », hauteur, vent), les sept feux de Francis Mallmann, fumer au couvercle, températures et repos, légumes et produits de la mer au feu, limiter les HAP (ANSES), hygiène et sécurité.",
        "saisons": [
-        "printemps",
-        "ete",
-        "automne"
+        "toute-annee"
        ],
        "numero": 93,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 3,
        "marques": [
-        "BP"
-       ]
+        "examen"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "praires-feu-cadre",
@@ -7206,15 +7208,38 @@
      "fiches": [
       {
        "id": "sous-vide-basse-temperature",
-       "titre": "Cuisson sous vide et à basse température",
+       "titre": "Cuire sous vide et à basse température",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Cuire à température précise et basse, au four ou au bain-marie, en sac sous vide ou non ; principes, repères de température, hygiène stricte.",
+       "resume": "Cuire à une température proche de la température à cœur voulue, au four ou sous vide au bain-marie : principe, avantages et limites, matériel (machine à cloche, sachets, thermoplongeur, four mixte, sonde), mettre sous vide, saisir avant ou après, repères de cuisson au four, règles d'hygiène.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 375,
-       "difficulte": 2
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-22"
+      },
+      {
+       "id": "pasteuriser-sous-vide",
+       "titre": "Pasteuriser et refroidir sous vide : couples temps-température, durées de vie",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "La sécurité des cuissons sous vide et à basse température en restauration : valeur cuisatrice et valeur pasteurisatrice, couples temps-température équivalents (60 °C 45 min à 80 °C 6 s), épaisseur et montée en température, refroidissement rapide, stockage, remise en température, durées de vie à valider, traçabilité.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 667,
+       "difficulte": 4,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-22"
       }
      ]
     },
@@ -7224,18 +7249,45 @@
      "fiches": [
       {
        "id": "oeufs-cuissons",
-       "titre": "Les cuissons des œufs",
+       "titre": "Les cuissons des œufs : coque, mollet, dur, poché, cocotte, au plat",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Œufs coque, mollets, durs, pochés, cocotte, au plat, brouillés, omelettes plates et roulées ; temps, gestes et températures.",
+       "resume": "Cuire les œufs : coque, mollet, dur (temps, eau glacée, cercle vert), poché (eau frémissante vinaigrée sans sel, ébarber), cocotte au bain-marie, au plat et miroir, œuf frit, œuf à basse température ; pourquoi le blanc et le jaune prennent à des températures différentes ; hygiène.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 252,
-       "difficulte": 1,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
+      },
+      {
+       "id": "omelettes-oeufs-brouilles",
+       "titre": "Omelettes et œufs brouillés",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Réussir une omelette roulée baveuse sans coloration, une omelette plate (paysanne, tortilla, frittata), fourrée, soufflée ; des œufs brouillés crémeux au bain-marie ou à feu très doux ; la poêle à omelette, le geste du poignet, le juste degré de cuisson.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 666,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-22"
       }
      ]
     },
@@ -7245,18 +7297,43 @@
      "fiches": [
       {
        "id": "cuissons-legumes",
-       "titre": "Cuire les légumes (anglaise, blanchir, étuver, glacer, à blanc)",
+       "titre": "Les cuissons des légumes : choisir la cuisson, garder couleur et goût",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Les cuissons propres aux légumes ; garder les légumes verts bien verts, glacer carottes et petits oignons, étuver, cuire à blanc les artichauts et champignons.",
+       "resume": "Choisir la cuisson d'un légume (à l'anglaise, vapeur, étuvé, glacé, à blanc, braisé, sauté, grillé, rôti, frit, en purée) ; les pigments et la couleur (chlorophylle, carotène, anthocyanes, flavones) ; cuire à blanc ; remise en température ; hygiène.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 101,
-       "difficulte": 1,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-22"
+      },
+      {
+       "id": "purees-legumes",
+       "titre": "Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Réussir une purée : choisir le légume, cuire (anglaise, vapeur, lait), dessécher, passer au moulin, au tamis ou au mixeur selon le légume, monter au beurre et au lait ou à la crème ; purée de pommes de terre (pourquoi jamais au mixeur), céleri, carotte, petits pois, panais, potiron ; mousselines et émulsions.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 668,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-22"
       }
      ]
     },
@@ -7266,48 +7343,83 @@
      "fiches": [
       {
        "id": "cuisson-riz",
-       "titre": "Cuire le riz, la semoule et les céréales",
+       "titre": "La cuisson du riz : créole, pilaf, risotto, riz japonais, riz au lait",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Riz créole, pilaf, risotto, riz au lait ; semoule de couscous, boulgour, quinoa ; quantités, liquides et temps.",
+       "resume": "Choisir le riz (long, rond, japonais, complet), le cuire à la créole, en pilaf (suer, nacrer, mouiller bouillant, couvrir, four, égrainer), en risotto (nacrer, mouiller louche après louche, mantecare), à la japonaise (rincer, tremper, absorption), au lait ; amylose et amylopectine ; Bacillus cereus.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 100,
-       "difficulte": 1,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "cuisson-pates",
-       "titre": "Cuire les pâtes",
+       "titre": "La cuisson des pâtes : al dente, eau, sel, finir dans la sauce",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Les pâtes sèches et fraîches, la règle 1-10-100, al dente, lier à la sauce avec l'eau de cuisson, garder au chaud.",
+       "resume": "Cuire les pâtes sèches et fraîches : la règle 1-10-100, pas d'huile, remuer au début, goûter, garder l'eau de cuisson, finir dans la sauce ; temps repères ; précuire et remettre en température en service ; pâtes sans gluten ; accords pâtes et sauces.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 99,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-22"
       },
       {
        "id": "pommes-de-terre-cuissons",
-       "titre": "Les cuissons des pommes de terre",
+       "titre": "Les cuissons des pommes de terre : anglaise, purées, duchesse, sautées, tournées, gratins",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Choisir la variété, puis à l'anglaise, vapeur, purée, duchesse, dauphine, sautées, rissolées, château, fondantes, frites, gratin dauphinois, Anna, boulangère.",
+       "resume": "Choisir la variété (chair ferme ou farineuse), cuissons de base (anglaise départ à froid, vapeur, robe des champs), purée et dérivés (duchesse, dauphine, croquettes, macaire), sautées et rissolées, tournées (cocotte, château, fondantes), frites, gratins (dauphinois, savoyard, boulangère, Anna) ; solanine, stockage.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 299,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-22"
+      },
+      {
+       "id": "cereales-graines-cuisson",
+       "titre": "Cuire les céréales et les graines : couscous, boulgour, quinoa, polenta, sarrasin, épeautre",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Cuire la semoule de couscous (à la vapeur au couscoussier, roulée à la main, ou par absorption), le boulgour, le quinoa (rincer), la polenta (en pluie, fouetter), le sarrasin (kasha), l'épeautre, l'orge, le freekeh ; quantités de liquide, temps, rincer ou non ; hygiène des féculents cuits ; sans gluten.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 665,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 2,
        "marques": [
         "examen"
-       ]
+       ],
+       "publie": "2026-12-22"
       }
      ]
     }
@@ -13186,7 +13298,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13197,7 +13309,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 101 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 102 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13208,7 +13320,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 193 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 195 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13219,7 +13331,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 67 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13241,7 +13353,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 162 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 164 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13263,7 +13375,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 114 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13274,7 +13386,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 55 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 56 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13285,7 +13397,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 171 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 174 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13318,7 +13430,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 141 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 146 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

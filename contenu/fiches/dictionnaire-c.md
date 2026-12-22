@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 193 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 195 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -50,7 +50,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cave chaude** : Cave d'affinage vers 20 °C où se forment les trous (repère du manuel pour la température). → [Les emmentals : emmental de Savoie et emmental français est-central (IGP)](fiche:emmentals)
 - **Caviar** (en : *caviar*) : Œufs d'esturgeon salés. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **CCF** : Contrôle en cours de formation. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
-- **Cellule de refroidissement** : Appareil qui fait descendre très vite la température des préparations chaudes. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude)
+- **Cellule de refroidissement** : Appareil qui fait descendre très vite la température des préparations chaudes. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Cuire sous vide et à basse température](fiche:sous-vide-basse-temperature)
 - **Cellule de surgélation** : Appareil qui fait descendre très vite à −18 °C à cœur. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation)
 - **Cendrage** : Saupoudrage de charbon de bois salé. → [Le selles-sur-cher (AOP)](fiche:selles-sur-cher)
 - **Cendré** : Couvert de poudre de charbon végétal salé. → [Le valençay (AOP)](fiche:valencay)
@@ -72,10 +72,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chair ferme** (en : *waxy*) : Se dit d'une pomme de terre qui se tient à la cuisson. → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Chalazes** (en : *chalazae*) : Cordons qui tiennent le jaune au centre. → [L'œuf de poule](fiche:oeuf)
 - **Chalet d'alpage** : Beaufort fabriqué en altitude, deux fois par jour, avec le lait d'un seul troupeau. → [Le beaufort (AOP)](fiche:beaufort)
-- **Chaleur directe / indirecte** : Au-dessus des braises / à côté. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
+- **Chaleur directe / indirecte** : Au-dessus des braises / à côté. → [La cuisine au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Champagne humide** : Région naturelle argileuse du sud de la Champagne. → [Le chaource (AOP)](fiche:chaource)
 - **Champignon tourné** : Chapeau gravé de cannelures en spirale. → [Tourner et canneler un champignon](fiche:tourner-canneler-champignons)
-- **Chapa** : Plaque de fonte posée sur le feu. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
+- **Chapa** : Plaque de fonte sur le feu. → [La cuisine au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Chapelure** : Pain émietté ou mixé. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober)
 - **Char siu** : Porc laqué cantonais. → [Le cinq-épices chinois](fiche:cinq-epices)
 - **Charcuterie** : Préparations à base de porc. → [Le quatre-épices](fiche:quatre-epices)
@@ -99,6 +99,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chinoiser** : Passer au chinois.
 - **Chipiron** : Petit calamar (Pays basque). → [Préparer les céphalopodes : calamar, seiche, encre](fiche:preparer-cephalopodes)
 - **Chipiron**, **supion** (en : *baby squid, baby cuttlefish*) : Noms régionaux des petits calmars et seiches. → [Les céphalopodes : seiche, calmar, encornet, poulpe](fiche:cephalopodes-produit)
+- **Chlorophylle** : Pigment vert. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
 - **Chlorure de sodium** : Le sel de cuisine. → [Les sels](fiche:les-sels)
 - **Chocolat de couverture** : Chocolat riche en beurre de cacao, pour la pâtisserie. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Chou cabus** (en : *white cabbage*) : Chou pommé lisse et serré. → [Les choux](fiche:choux)
@@ -161,7 +162,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Couronne** : Deux carrés courbés et réunis. → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
 - **Court mouillement** : Liquide à mi-hauteur. → [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur)
 - **Court-bouillon** : Liquide aromatique (eau, vin ou vinaigre, légumes, aromates) pour pocher poissons et crustacés. → [Court-bouillons et nage](fiche:court-bouillon-nage)
-- **Couscoussier** (en : *couscoussier, couscous steamer*) : Marmite à deux étages pour cuire la semoule à la vapeur du bouillon. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
+- **Couscoussier** (en : *couscoussier, couscous steamer*) : Marmite surmontée d'un panier vapeur. → [Cuire les céréales et les graines : couscous, boulgour, quinoa, polenta, sarrasin, épeautre](fiche:cereales-graines-cuisson), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Couteau à tourner** : Petit couteau à lame courbe. → [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
 - **Couvert** : Un client servi (on compte les couverts). → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
 - **Couverture** : Chocolat riche en beurre de cacao, pour enrober et mouler. → [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
@@ -175,6 +176,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Crème pâtissière** : Crème de lait, jaunes, sucre et amidon (farine ou poudre à crème), cuite jusqu'à ébullition. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Crème prise** : Crème qui se solidifie à la cuisson grâce aux œufs. → [Les appareils à crème prise (crème caramel, flan, quiche)](fiche:appareil-creme-prise)
 - **Crémer** : Travailler beurre et sucre jusqu'à obtenir une texture lisse et légère, comme une crème ; aussi : ajouter de la crème. → [Crème au beurre](fiche:creme-au-beurre)
+- **Créole** : Riz cuit à grande eau. → [La cuisson du riz : créole, pilaf, risotto, riz japonais, riz au lait](fiche:cuisson-riz)
 - **Crépine** : Membrane graisseuse en dentelle (porc). → [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)
 - **Crépinette** : Galette de farce enveloppée de crépine. → [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)
 - **Criaderas** : Rangées de fûts au-dessus de la solera. → [Le vinaigre de Xérès (Vinagre de Jerez, AOP)](fiche:vinaigre-xeres)

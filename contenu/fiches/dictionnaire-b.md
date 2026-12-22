@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 101 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 102 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -31,13 +31,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Barigoule** : Préparation provençale d'artichauts braisés. → [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Barista** : Spécialiste de la préparation du café. → [Le café](fiche:le-cafe)
 - **Baserrikoa** : De ferme (basque). → [L'idiazabal (AOP)](fiche:idiazabal)
+- **Basse température** : Cuisson proche de la température à cœur voulue. → [Cuire sous vide et à basse température](fiche:sous-vide-basse-temperature)
 - **Bâtonnets** : Taillage en petites baguettes ; la jardinière mesure 4 à 5 mm d'épaisseur et 3,5 à 5 cm de long. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Batterie** : Ensemble des ustensiles de cuisson. → [La brigade de cuisine](fiche:brigade), [Le matériel de cuisine](fiche:materiel-cuisine), [Le vinaigre balsamique : Modène et Reggio Emilia (IGP et AOP)](fiche:vinaigre-balsamique)
 - **Battitura** : L'expertise des meules au petit marteau. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Battuto** : En Italie, hachis aromatique cru (oignon, carotte, céleri, parfois ail ou pancetta) ; cuit doucement dans la matière grasse, il devient le soffritto. → [L'Italie](fiche:italie)
 - **Baudroie** : Autre nom de la lotte de mer. → [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
 - **Bavarois** : Entremets à base de crème anglaise ou de purée de fruits, gélatine et crème fouettée. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses)
-- **Baveuse** : Omelette encore crémeuse au centre. → [Les cuissons des œufs](fiche:oeufs-cuissons)
+- **Baveuse** : Encore crémeuse au centre. → [Omelettes et œufs brouillés](fiche:omelettes-oeufs-brouilles)
 - **Béarnaise** : Sauce émulsionnée chaude au beurre et aux jaunes, parfumée d'une réduction d'échalote, d'estragon et de vinaigre. → [La sauce béarnaise](fiche:sauce-bearnaise)
 - **Bec** (en : *beak*) : Bouche dure au centre des bras. → [Les céphalopodes : seiche, calmar, encornet, poulpe](fiche:cephalopodes-produit)
 - **Bec d'oiseau** : Pointe recourbée d'une meringue bien montée. → [Les meringues (française, italienne, suisse)](fiche:meringues)
@@ -65,7 +66,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bivalve** : Mollusque à deux coquilles. → [Préparer les coquillages : huîtres, moules, palourdes, coques](fiche:preparer-coquillages)
 - **Bixine** : Pigment orange du roucou. → [Le roucou (achiote)](fiche:roucou)
 - **Blaff** : Poisson poché dans un bouillon citronné et pimenté (Antilles). → [La coriandre longue](fiche:coriandre-longue)
-- **Blanc** (en : *blanc, flour and lemon cooking liquid*) : Eau, farine et citron pour cuire sans noircir. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Les légumes racines et tubercules](fiche:legumes-racines), [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits), [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
+- **Blanc** (en : *blanc, flour and lemon cooking liquid*) : Eau, farine, citron, pour cuire sans noircir. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes), [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Les légumes racines et tubercules](fiche:legumes-racines), [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
 - **Blanchiment** : Voile blanc gras ou sucré. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
 - **Blanchir** (en : *to whisk until pale*) : Plonger dans l'eau bouillante (ou départ à froid) puis rafraîchir ; ou fouetter jaunes et sucre. → [Biscuit à la cuillère, de Savoie et biscuit roulé](fiche:biscuits), [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise), [Crème pâtissière et ses dérivées](fiche:creme-patissiere), [Fond blanc de volaille](fiche:fond-blanc-volaille)
 - **Blanquette** : Ragoût blanc : viande cuite dans un fond blanc, sans coloration, liée à la crème et aux jaunes. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
@@ -81,7 +82,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bordelaise** (en : *à la bordelaise*) : Cèpes sautés à l'échalote ou à l'ail et au persil. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Botteler** (en : *to bundle*) : Lier en botte (asperges, herbes). → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Botulisme** : Intoxication grave par la toxine d'une bactérie qui se développe sans air. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Les procédés de conservation](fiche:procedes-conservation)
-- **Boulgour** (en : *bulgur*) : Blé dur précuit concassé. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
+- **Boulgour** (en : *bulgur*) : Blé concassé précuit. → [Cuire les céréales et les graines : couscous, boulgour, quinoa, polenta, sarrasin, épeautre](fiche:cereales-graines-cuisson), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Bouquet garni** : Fagot d'herbes ficelé. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france)
 - **Bouquet**, **sommité** (en : *floret*) : Petite partie de la tête d'un chou-fleur ou d'un brocoli. → [Les choux](fiche:choux)
 - **Bourrache** (en : *borage*) : Fleur bleue au goût d'huître et de concombre. → [Les fleurs comestibles](fiche:fleurs-comestibles)
@@ -89,7 +90,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bout terreux** : Base du pied, à couper. → [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons)
 - **Boyau** : Intestin des crustacés. → [Préparer et cuire les crustacés : choisir, court-bouillon, décortiquer](fiche:preparer-crustaces)
 - **Bractée** : Feuille modifiée à la base des fleurs du tilleul. → [Les infusions et tisanes](fiche:infusions-tisanes)
-- **Braise** : Bois ou charbon incandescent, sans flamme. → [Cuisiner au feu de bois et à la braise](fiche:cuisine-au-feu)
+- **Braise** : Bois ou charbon incandescent, sans flamme. → [La cuisine au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Braiser** : Cuire longuement, à couvert, avec peu de liquide ([braiser](fiche:braiser)). → [Braiser à brun, à blanc, à court mouillement](fiche:braiser)
 - **Braisière** : Récipient à couvercle pour braiser. → [Braiser à brun, à blanc, à court mouillement](fiche:braiser)
 - **Brandade** (en : *brandade*) : Morue pilée à l'huile d'olive et au lait. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)

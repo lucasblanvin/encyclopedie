@@ -1,6 +1,15 @@
 {
- "version": "d17d487ff1",
+ "version": "b108738b71",
  "nouveautes": [
+  {
+   "date": "2026-12-22",
+   "titre": "Les techniques (20) : la partie Les cuissons est terminée",
+   "details": [
+    "Refaites : la cuisine au feu, sous vide et basse température, les cuissons des œufs, des légumes, du riz, des pâtes, des pommes de terre",
+    "Nouvelles : pasteuriser et refroidir sous vide ; omelettes et œufs brouillés ; les purées de légumes ; cuire les céréales et les graines (couscous, boulgour, quinoa, polenta, sarrasin)",
+    "Les 28 fiches de la partie Les cuissons sont reprises"
+   ]
+  },
   {
    "date": "2026-12-22",
    "titre": "Les techniques (19) : braiser, ragoûts, confire, frire, paner",
@@ -1604,5 +1613,5 @@
    ]
   }
  ],
- "fiches": 664
+ "fiches": 668
 }

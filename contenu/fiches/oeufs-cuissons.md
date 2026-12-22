@@ -1,15 +1,24 @@
 ---
 id: oeufs-cuissons
 type: technique
-titre: Les cuissons des œufs
+charte: 2
+titre: "Les cuissons des œufs : coque, mollet, dur, poché, cocotte, au plat"
 niveau: CAP
-difficulte: 1
-resume: Œufs coque, mollets, durs, pochés, cocotte, au plat, brouillés, omelettes plates et roulées ; temps, gestes et températures.
+difficulte: 2
+badges: [examen, classique]
+resume: "Cuire les œufs : coque, mollet, dur (temps, eau glacée, cercle vert), poché (eau frémissante vinaigrée sans sel, ébarber), cocotte au bain-marie, au plat et miroir, œuf frit, œuf à basse température ; pourquoi le blanc et le jaune prennent à des températures différentes ; hygiène."
 saisons: [toute-annee]
-allergenes: [oeufs, lait]
-tags: [œufs, cuisson, omelette, œuf poché, œufs brouillés, œuf cocotte, examen]
+allergenes: [oeufs]
+tags: [œufs, œuf poché, œuf mollet, œuf cocotte, œuf au plat, examen]
 ---
-Les œufs sont un classique de l'examen : le référentiel du CAP cite « cuire des œufs (sauf œufs frits) », pocher des œufs, cuire des œufs au plat, sauter des œufs, cuire des omelettes plates et roulées. Pour le produit lui-même (marquage, calibres, fraîcheur, hygiène), voir [l'œuf](fiche:oeuf).
+Les œufs sont un classique de l'examen : le référentiel du CAP cite la cuisson des œufs (sauf frits), le pochage, les œufs au plat, sautés, et les omelettes. Toutes les cuissons jouent sur un même écart : le **blanc** et le **jaune** ne prennent pas à la même température. Les omelettes et les œufs brouillés ont leur fiche : [Omelettes et œufs brouillés](fiche:omelettes-oeufs-brouilles). Le produit (marquage, calibres, fraîcheur) est dans [L'œuf](fiche:oeuf).
+
+## Pourquoi ça marche {.science}
+
+- **Le blanc** commence à prendre vers 62 °C et devient ferme vers 80 °C ; **le jaune** épaissit vers 65 °C et prend vers 70 °C : on peut obtenir un blanc pris et un jaune coulant (mollet, poché).
+- **Le vinaigre** accélère la prise du blanc (œuf poché) ; le sel le disperse en surface.
+- **Un œuf très frais** a un blanc épais qui reste groupé autour du jaune : indispensable pour pocher ; plus âgé, le blanc devient liquide et s'étale.
+- **Le cercle vert** autour du jaune d'un œuf trop cuit vient du fer du jaune et du soufre du blanc (sulfure de fer).
 
 ## Les cuissons dans la coquille
 
@@ -21,90 +30,111 @@ Les œufs sont un classique de l'examen : le référentiel du CAP cite « cuire 
 | **Mollet** | 6 min | Blanc pris, jaune coulant | Eau glacée, écaler délicatement |
 | **Dur** | 9 à 10 min | Blanc et jaune pris | Eau glacée, écaler |
 
-Les temps varient selon le calibre et la température de départ : faire un essai. Un œuf dur trop cuit a un **cercle vert** autour du jaune (sulfure de fer) et un blanc caoutchouteux.
+Les temps varient selon le calibre et la température de départ (repères du manuel) : faire un essai.
 
-## L'œuf poché
+## Matériel
 
-1. Eau **frémissante** (pas bouillante), **vinaigrée** (environ 10 cL de vinaigre d'alcool par litre), **sans sel** (le sel disperse le blanc).
-2. Casser l'œuf **très frais** dans un ramequin.
-3. Créer un léger tourbillon, faire glisser l'œuf au centre.
-4. Rabattre le blanc sur le jaune à la cuillère, cuire **3 minutes**.
-5. Égoutter à l'écumoire, plonger dans l'eau froide si on les prépare à l'avance, **ébarber** (couper les filaments de blanc).
-6. Réchauffer quelques secondes dans l'eau chaude salée au moment du service.
+- **Casserole** d'eau, **écumoire**, **bac d'eau glacée**.
+- **Ramequins** (pochés, cocottes), **plat à œufs**, **poêle** antiadhésive.
+- **Bain-marie**, **thermoplongeur** pour l'œuf à basse température.
 
-Plats : œufs Bénédicte (sauce hollandaise), œufs en meurette (sauce au vin rouge), sur épinards (florentine).
+## Les gestes pas à pas
 
-## L'œuf cocotte
+### L'œuf poché
 
-Œuf cassé dans un ramequin beurré (avec crème, garniture), cuit **au bain-marie** au four (environ 160 à 180 °C) ou sur le feu, couvert, **6 à 8 minutes** : blanc pris, jaune coulant.
+1. Eau **frémissante**, **vinaigrée** (environ 10 cL de vinaigre d'alcool par litre, repère du manuel), **sans sel**.
+2. Casser l'œuf très frais dans un ramequin.
+3. Créer un léger tourbillon, faire glisser l'œuf au centre ; rabattre le blanc sur le jaune.
+4. Cuire **3 minutes**, égoutter à l'écumoire.
+5. Pour l'avance : plonger dans l'eau glacée, **ébarber** (couper les filaments), réchauffer quelques secondes dans l'eau chaude salée au service.
 
-## L'œuf au plat (ou sur le plat)
+### L'œuf cocotte
 
-Dans un plat ou une poêle beurrés, **feu doux** : le blanc prend sans bouillonner ni dorer, le jaune reste brillant. On peut finir au four ou sous la salamandre. Le **miroir** : arroser le jaune de beurre fondu pour le voiler.
+1. Ramequin beurré, garniture et crème si on veut, œuf cassé dessus.
+2. Cuire au **bain-marie** au four (environ 160 à 180 °C) ou sur le feu, couvert, **6 à 8 minutes** : blanc pris, jaune coulant.
 
-## Les œufs brouillés
+### L'œuf au plat
 
-1. Battre les œufs légèrement, assaisonner.
-2. Cuire au **bain-marie** ou à **feu très doux**, dans une casserole beurrée, en remuant **sans arrêt** à la spatule ou au fouet.
-3. Les œufs épaississent en une crème fine, sans grumeaux (vers 70 °C).
-4. **Arrêter** la cuisson hors du feu avec un peu de crème froide ou de beurre.
-5. Servir aussitôt (ils continuent de cuire).
+1. Plat ou poêle beurrés, **feu doux** : le blanc prend sans bouillonner ni dorer, le jaune reste brillant.
+2. Finir au four ou sous la salamandre si besoin ; **miroir** : arroser le jaune de beurre fondu pour le voiler.
 
-## Les omelettes
+### L'œuf frit
 
-| Omelette | Comment |
-| --- | --- |
-| **Roulée** (ou baveuse) | Poêle à omelette chaude, beurre moussant, œufs battus ; remuer vivement à la fourchette en secouant la poêle ; quand elles sont prises mais encore baveuses, rouler en trois en inclinant la poêle, renverser sur l'assiette. Lisse, sans coloration, baveuse au centre. Lustrer au beurre. |
-| **Plate** | Œufs mélangés à la garniture (pommes de terre, oignons, lardons : omelette paysanne, parmentier ; à l'espagnole), cuits à feu moyen sans remuer à la fin, retournée comme une crêpe ou finie au four |
-| **Fourrée** | Omelette roulée avec une garniture à l'intérieur, ou entaillée et garnie |
-| **Soufflée** | Jaunes et blancs montés séparément ; plutôt sucrée |
+1. Dans un peu d'huile très chaude, à la cuillère : le blanc gonfle et dore en dentelle, le jaune reste coulant (œuf frit à l'espagnole).
 
-Repère : **2 à 3 œufs** par omelette individuelle.
+### L'œuf à basse température
 
-## La science {.science}
+1. Œuf dans sa coquille, bain à 64-65 °C pendant 45 minutes à 1 heure (repère du manuel) : blanc à peine pris, jaune fondant comme une crème.
 
-- Le **blanc** commence à prendre vers 62 °C et devient ferme vers 80 °C ; le **jaune** épaissit vers 65 °C et prend vers 70 °C. Toutes les cuissons jouent sur cet écart.
-- Le **vinaigre** accélère la coagulation du blanc (œuf poché) ; le **sel** la ralentit en surface et le disperse.
-- Un œuf **très frais** a un blanc épais qui reste groupé autour du jaune : indispensable pour pocher.
+## Critères de réussite {.criteres}
+
+- **Temps justes** : jaune coulant pour un mollet, pris sans cercle vert pour un dur.
+- **Œuf poché** bien formé, blanc enveloppant, sans filaments.
+- **Œuf au plat** blanc pris sans coloration, jaune brillant.
 
 ## Hygiène {.hygiene}
 
-- Œufs : stockés au froid en restauration, coquilles propres, **cassés à part**, jamais lavés ; se laver les mains après manipulation.
-- Œufs brouillés ou baveux pour des personnes fragiles : cuisson plus poussée ou œufs pasteurisés.
-- Voir [l'œuf](fiche:oeuf) et [les dangers alimentaires](fiche:dangers-alimentaires).
+- **Œufs** au froid en restauration, coquilles propres, **jamais lavés**, cassés à part ; se laver les mains après manipulation.
+- **Personnes fragiles** (femmes enceintes, jeunes enfants, personnes âgées) : jaune pris, ou œufs pasteurisés.
+- **Œufs pochés à l'avance** : refroidis aussitôt, gardés au froid, utilisés dans le service.
+
+## Variantes et dérivés
+
+- **Œufs Bénédicte** (pochés, muffin, jambon, hollandaise), **en meurette** (sauce au vin rouge), **florentine** (épinards).
+- **Œufs mimosa**, **œufs en gelée**.
+- **Ramen tamago** (Japon) : œuf mollet mariné au soja.
+
+## Recettes d'application {.application}
+
+- [La hollandaise](fiche:sauce-hollandaise) : œufs Bénédicte.
+- [Omelettes et œufs brouillés](fiche:omelettes-oeufs-brouilles) : omelettes et œufs brouillés.
+- [Pocher](fiche:pocher-vapeur) : le pochage.
+- [Lier aux protéines](fiche:liaisons-proteines) : liaisons aux jaunes.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Cercle vert, blanc caoutchouteux | Œuf dur trop cuit | 9 à 10 min, eau glacée | — |
+| Œuf poché qui s'étale | Œuf pas assez frais, eau salée ou bouillante | Œuf très frais, eau vinaigrée frémissante | Ébarber |
+| Œuf mollet impossible à écaler | Œuf trop frais, pas refroidi | Eau glacée, écaler sous un filet d'eau | — |
+| Blanc d'œuf au plat soufflé et doré | Feu trop fort | Feu doux | — |
 
 ## À savoir pour l'examen {.examen}
 
 - Connaître les **temps** coque, mollet, dur, poché.
-- Savoir **pocher** un œuf (eau vinaigrée, sans sel, frémissante) et faire une **omelette roulée** baveuse sans coloration.
-- Savoir faire des **œufs brouillés** crémeux.
+- **Pocher** un œuf (eau vinaigrée, sans sel, frémissante), faire un œuf **cocotte** et un œuf **au plat**.
 
-## À retenir {.retenir}
+## Questions possibles du jury {.jury}
 
-| Cuisson | Repère |
-| --- | --- |
-| Coque | 3 min |
-| Mollet | 6 min, eau glacée |
-| Dur | 9 à 10 min, eau glacée |
-| Poché | Eau frémissante vinaigrée, sans sel, 3 min |
-| Cocotte | Bain-marie, 6 à 8 min |
-| Omelette roulée | Beurre moussant, baveuse, sans coloration |
-
-## Erreurs à éviter
-
-- Saler l'eau des œufs pochés.
-- Cuire les œufs brouillés à feu vif : ils grainent.
-- Colorer une omelette roulée.
-- Oublier l'eau glacée après un œuf dur (cercle vert, écalage difficile).
+- **Pourquoi ne pas saler l'eau des œufs pochés ?** Le sel disperse le blanc ; le vinaigre le fait prendre.
+- **D'où vient le cercle vert d'un œuf dur ?** D'une cuisson trop longue : sulfure de fer entre jaune et blanc.
+- **Combien de temps pour un œuf mollet ?** Environ 6 minutes à l'eau bouillante, puis eau glacée.
 
 ## Vocabulaire
 
+- **Mollet** : blanc pris, jaune coulant.
 - **Écaler** : retirer la coquille.
-- **Ébarber** : couper les filaments irréguliers d'un œuf poché.
-- **Baveuse** : omelette encore crémeuse au centre.
-- **Miroir** : œuf au plat dont le jaune est voilé de beurre.
+- **Ébarber** : couper les filaments d'un œuf poché.
+- **Miroir** : œuf au plat au jaune voilé de beurre.
+- **Œuf cocotte** : œuf cuit en ramequin au bain-marie.
+
+## Voir aussi {.voir}
+
+- [Omelettes et œufs brouillés](fiche:omelettes-oeufs-brouilles) · [L'œuf](fiche:oeuf) · [Pocher](fiche:pocher-vapeur) · [La hollandaise](fiche:sauce-hollandaise)
+
+## À retenir {.retenir}
+
+| Point | Repère |
+| --- | --- |
+| Coque | 3 min |
+| Mollet | 6 min, eau glacée |
+| Dur | 9 à 10 min |
+| Poché | Eau frémissante vinaigrée, sans sel, 3 min |
+| Cocotte | Bain-marie, 6 à 8 min |
 
 ## Sources {.sources}
 
-- Référentiel du CAP Cuisine (Éduscol) : cuire des œufs ; pocher des œufs ; sauter des œufs ; cuire des œufs au plat ; cuire des omelettes plates et roulées.
-- Fiche [L'œuf](fiche:oeuf) du manuel, et ses sources réglementaires.
+- Référentiel du CAP Cuisine (Éduscol, annexe VI) : cuire des œufs (sauf œufs frits), pocher, cuire au plat, sauter des œufs, omelettes plates et roulées ; blanchir, étuver, glacer, cuire à blanc, braiser, griller des légumes ; cuire du riz, de la semoule, des céréales ; cuissons des pommes de terre.
+- H. McGee, *On Food and Cooking* (2004) : coagulation du blanc (vers 62-65 °C) et du jaune (vers 65-70 °C), œuf très frais pour pocher ; pigments des légumes (chlorophylle, carotène, anthocyanes, flavones) ; amylose et amylopectine du riz ; cellules des pommes de terre farineuses et fermes ; gluten des pâtes.
+- H. This, *Les Secrets de la casserole* (Belin, 1993) et travaux de gastronomie moléculaire : l'œuf cuit à 65 °C, blanc à peine pris et jaune fondant.
