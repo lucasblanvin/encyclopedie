@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 176 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 182 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -68,6 +68,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pays d'Auge** : Région herbagère de Normandie. → [Le pont-l'évêque (AOP)](fiche:pont-l-eveque)
 - **Pays de Bray** (en : *Pays de Bray*) : Région d'élevage de Haute-Normandie. → [Le neufchâtel (AOP)](fiche:neufchatel)
 - **Pays mothais** : Région de La Mothe-Saint-Héray. → [Le mothais sur feuille (AOP)](fiche:mothais-sur-feuille)
+- **Paysanne** : Taille en fines lamelles d'environ 1 cm. → [Les soupes et potages taillés : paysanne, cultivateur, soupe à l'oignon](fiche:soupes-potages-tailles)
 - **PCEA** : Préparation culinaire élaborée à l'avance. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
 - **Pecorino** : Fromage de brebis (de *pecora*, brebis). → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Pectine** (en : *pectin*) : Colle naturelle entre les cellules végétales. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes), [Les familles de fruits](fiche:fruits-familles)
@@ -137,6 +138,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pluches** (en : *chervil sprigs*) : Feuilles détachées pour le décor. → [Le cerfeuil](fiche:cerfeuil), [Les herbes aromatiques](fiche:herbes-aromatiques), [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro), [Le persil](fiche:persil)
 - **Plume** : Lame transparente interne du calamar. → [Préparer les céphalopodes : calamar, seiche, encre](fiche:preparer-cephalopodes)
 - **PNNS** : Programme national nutrition santé. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
+- **Poche à gravier** : Estomac du homard, à retirer. → [La sauce américaine et les coulis de crustacés](fiche:sauce-americaine)
 - **Poche à graviers** : Estomac, à retirer. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste)
 - **Pocher** (en : *to poach*) : Cuire dans un liquide frémissant. → [Les familles de fruits](fiche:fruits-familles), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes), [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur)
 - **Poêler** : Cuire au four à couvert, au beurre, sur matignon. → [Poêler : à couvert, au four, sur matignon](fiche:poeler)
@@ -158,6 +160,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pommade** : Beurre ramolli, souple, non fondu. → [Crème au beurre](fiche:creme-au-beurre), [Pâte sucrée et pâte sablée](fiche:pate-sucree-sablee)
 - **Pommes tournées** (en : *turned potatoes*) : Pommes de terre taillées en forme de petits tonneaux réguliers (cocotte, château, anglaise). → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Pont-neuf** : Gros bâtonnets de pomme de terre frits. → [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
+- **Ponzu** : Sauce japonaise au soja et aux agrumes. → [Panorama des sauces du monde](fiche:sauces-du-monde-panorama)
 - **Poolish** : Pré-ferment liquide à la levure. → [Les levures et poudres levantes](fiche:levures-poudres-levantes)
 - **Porc charcutier** (en : *pig for slaughter*) : Porc élevé pour sa viande. → [Le porc](fiche:porc-produit)
 - **Porchetta** : Porc désossé, roulé et rôti (Italie). → [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)
@@ -166,6 +169,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Porte-greffe** : Arbre sur lequel on greffe une variété. → [Le mahaleb](fiche:mahaleb)
 - **Portefeuille** : Pièce ouverte en deux comme un livre. → [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)
 - **Porteur sain** : Personne qui porte un microbe sans être malade et peut le transmettre. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
+- **Potage** : Mets liquide du début du repas. → [Les potages : familles, règles et service](fiche:potages-classification)
+- **Potage lié** : Potage épaissi par une liaison. → [Les potages liés : purées, coulis, bisques, veloutés, crèmes](fiche:potages-lies)
+- **Potage taillé** : Potage aux légumes en morceaux, non mixé. → [Les soupes et potages taillés : paysanne, cultivateur, soupe à l'oignon](fiche:soupes-potages-tailles)
 - **Potager** : Jardin de légumes. → [Alain Passard](fiche:alain-passard)
 - **Potiron** (en : *winter squash, pumpkin*) : Courge aplatie de l'espèce *Cucurbita maxima*. → [Les courges](fiche:courges-produit)
 - **Poudre à crème** : Amidon de maïs aromatisé et coloré. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
@@ -188,7 +194,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pul biber** : Piment en flocons (turc). → [Les piments turcs et d'Alep](fiche:piments-turcs-alep)
 - **Pulpo a feira** : Poulpe « à la foire », à la galicienne. → [Le poulpe : attendrir et cuire](fiche:le-poulpe)
 - **Puncher** : Imbiber de sirop.
-- **Purée** : Légume cuit écrasé ou mixé. → [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
+- **Purée** : Potage de légumes passés. → [Les potages : familles, règles et service](fiche:potages-classification), [Les potages liés : purées, coulis, bisques, veloutés, crèmes](fiche:potages-lies), [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
 - **Pyramide tronquée** : Pyramide dont on a coupé la pointe. → [Le valençay (AOP)](fiche:valencay)
 
 ## Sources {.sources}

@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 121 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 123 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -32,6 +32,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Salpicon** : Petits dés liés d'une sauce. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Salsa** : Sauce (souvent pimentée). → [Le Mexique](fiche:mexique)
 - **Saltimbocca** : « saute en bouche », escalope roulée au jambon et à la sauge. → [La sauge](fiche:sauge)
+- **Sambal** : Pâte de piments d'Asie du Sud-Est. → [Panorama des sauces du monde](fiche:sauces-du-monde-panorama)
 - **Sambar** : Ragoût de lentilles et de légumes au tamarin. → [Les feuilles de curry](fiche:feuilles-curry)
 - **Sanshō** : Poivre japonais. → [Le shichimi tōgarashi](fiche:shichimi)
 - **Sanshool** : Molécule du fourmillement. → [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
@@ -40,6 +41,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Saturé** : Acide gras stable, solide à froid. → [Les huiles du monde : sésame, moutarde, coco, palme, avocat, beurre de karité](fiche:huiles-du-monde)
 - **Sauce chien** : Sauce antillaise aux herbes, piment, citron vert. → [La coriandre longue](fiche:coriandre-longue)
 - **Sauce mère** : Sauce de base dont on tire des dérivées. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
+- **Sauce minute** : Sauce faite au moment du service sur les sucs de cuisson. → [Les sauces d'aujourd'hui : jus, émulsions légères, huiles, beurres montés](fiche:sauces-aujourdhui)
 - **Saucier** : Chef de partie chargé des sauces et des viandes en sauce. → [La brigade de cuisine](fiche:brigade)
 - **Sauerbraten** : Bœuf mariné et braisé allemand. → [Le genièvre](fiche:genievre)
 - **Saumure** : Eau salée et parfois vinaigrée pour conserver. → [Les graines d'aneth](fiche:graines-aneth), [Les sels](fiche:les-sels), [Les marinades et les saumures](fiche:marinades)
@@ -125,7 +127,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sucre perlé** : Gros grains qui ne fondent pas au four. → [Sucres de canne et de betterave : blancs, roux et complets](fiche:sucres-canne-betterave)
 - **Sucre tiré** : Sucre cuit étiré pour des décors satinés. → [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)
 - **Sucres libres** : Sucres ajoutés, miel, sirops, jus de fruits. → [Les sucres et produits sucrants](fiche:sucres)
-- **Suer** (en : *to sweat*) : Cuire doucement sans coloration pour faire rendre l'eau. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [Fumet de poisson](fiche:fumet-poisson)
+- **Suer** (en : *to sweat*) : Cuire doucement sans coloration pour faire rendre l'eau. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [Fumet de poisson](fiche:fumet-poisson), [Les potages liés : purées, coulis, bisques, veloutés, crèmes](fiche:potages-lies)
 - **Sugo, ragù** : Sauce ; sauce à la viande longuement mijotée. → [L'Italie](fiche:italie)
 - **Suint** (en : *suint, wool grease*) : Matières grasses de la peau des brebis mêlées à la laine. → [Le pérail (IGP)](fiche:perail)
 - **Sumac** : Baie rouge acidulée, moulue. → [Le Liban](fiche:liban), [Le za'atar](fiche:zaatar)

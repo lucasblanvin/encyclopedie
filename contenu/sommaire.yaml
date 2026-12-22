@@ -531,7 +531,7 @@ livres:
       fiches: [roux, liaisons-amidon, liaisons-proteines, monter-au-beurre-reduire]
     - id: sauces-meres
       titre: Sauces mères et dérivées
-      fiches: [sauce-bechamel, sauce-veloutee, sauces-brunes, sauce-tomate, sauces-poisson]
+      fiches: [sauce-bechamel, sauce-veloutee, sauces-brunes, sauce-tomate, sauces-poisson, sauce-americaine]
     - id: sauces-emulsionnees
       titre: Sauces émulsionnées
       fiches: [comprendre-emulsions, sauce-hollandaise, sauce-bearnaise, beurre-blanc, sauce-mayonnaise]
@@ -543,13 +543,13 @@ livres:
       fiches: [vinaigrette-sauces-froides, sauces-froides-classiques]
     - id: sauces-modernes
       titre: Sauces modernes
-      fiches: [sauce-vierge]
+      fiches: [sauces-aujourdhui, sauce-vierge]
     - id: sauces-monde
       titre: Sauces du monde
-      fiches: [chimichurri-mallmann, romesco-andres, nuoc-cham-nguyen, toum-abood, chermoula-msouli]
+      fiches: [sauces-du-monde-panorama, chimichurri-mallmann, romesco-andres, nuoc-cham-nguyen, toum-abood, chermoula-msouli]
     - id: potages
       titre: Les potages
-      fiches: []
+      fiches: [potages-classification, consomme, potages-lies, soupes-potages-tailles]
   - id: farces-appareils
     titre: Farces, appareils et pâtes salées
     icone: techniques

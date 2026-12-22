@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 101 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 102 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -74,6 +74,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Alpine** : Race de chèvre laitière des Alpes. → [Le chevrotin (AOP)](fiche:chevrotin)
 - **Amanteigado** : Beurré, crémeux. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
 - **Amchur** : Poudre de mangue verte. → [L'amchur (poudre de mangue verte)](fiche:amchur)
+- **Américaine** : Sauce de crustacés au vin blanc, cognac et tomate. → [La sauce américaine et les coulis de crustacés](fiche:sauce-americaine)
 - **Amlou** : Pâte marocaine d'amandes, miel et huile d'argan. → [Les huiles de noix, de noisette et autres huiles de finition](fiche:huiles-noix-noisette)
 - **Amourettes** : Moelle épinière (de veau ou d'agneau, selon la réglementation). → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
 - **Amylose** (en : *amylose*) : Molécule d'amidon qui rend les grains fermes et séparés. → [Le riz](fiche:riz-produit)

@@ -85,7 +85,7 @@ Sans cet ajout, une sauce au roux colore mal.
 
 - **Sauce Nantua** (crème et beurre d'écrevisses) : quenelles de brochet.
 - **Sauce au cidre** (Normandie) : cuisson au cidre, crème, beurre.
-- **Sauce américaine** : homard et crustacés.
+- **Sauce américaine** : homard et crustacés (voir [la sauce américaine](fiche:sauce-americaine)).
 
 ## Recettes d'application {.application}
 

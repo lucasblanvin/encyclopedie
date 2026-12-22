@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 84 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 85 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -52,6 +52,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Émulsion** (en : *emulsion*) : Gouttes d'un liquide dispersées dans un autre. → [Comprendre les émulsions : pourquoi une sauce tient, tranche et se rattrape](fiche:comprendre-emulsions), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire)
 - **Émulsion froide** : Gouttes d'huile dans des jaunes crus. → [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Émulsion instable** : Qui se sépare au repos. → [La vinaigrette et les sauces froides du quotidien](fiche:vinaigrette-sauces-froides)
+- **Émulsion légère** : Sauce mousseuse au mixeur. → [Les sauces d'aujourd'hui : jus, émulsions légères, huiles, beurres montés](fiche:sauces-aujourdhui)
 - **En chemise** : Ail non épluché. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
 - **En papillon** : Ouvert à plat, les deux filets réunis par la peau du dos. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
 - **En portefeuille** : Ouvert par le dos, arête retirée. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
@@ -88,7 +89,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Étoile verte** : Distinction du guide Michelin pour les restaurants engagés dans une gastronomie durable. → [Massimo Bottura](fiche:massimo-bottura)
 - **Étouffée** : Cuisson à l'étouffée : à couvert, à feu doux, presque sans liquide, l'aliment cuisant dans sa propre vapeur. → [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments), [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Étrille** : Petit crabe nageur. → [Les crabes : tourteau, araignée, étrille](fiche:les-crabes)
-- **Étuver** : Cuire à couvert dans sa propre eau. → [Papillote, étuver et glacer : les cuissons à l'étouffée](fiche:papillote-etuver)
+- **Étuver** : Cuire à couvert dans sa propre eau. → [Papillote, étuver et glacer : les cuissons à l'étouffée](fiche:papillote-etuver), [Les soupes et potages taillés : paysanne, cultivateur, soupe à l'oignon](fiche:soupes-potages-tailles)
 - **Eugénol** : Molécule aromatique du girofle. → [Le clou de girofle](fiche:clou-de-girofle), [Le girofle, la muscade et le macis](fiche:girofle-muscade), [Le piment de la Jamaïque (toute-épice)](fiche:piment-jamaique)
 - **Éveiner** (en : *to devein*) : Retirer les veines du foie. → [Le foie gras](fiche:foie-gras-produit)
 - **Éventée** : Qui a perdu son piquant. → [Les moutardes : Dijon, Bourgogne, à l'ancienne, Meaux, violette](fiche:les-moutardes)

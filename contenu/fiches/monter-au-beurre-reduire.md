@@ -117,7 +117,7 @@ Exemples : [beurre blanc](fiche:beurre-blanc), sauce vin blanc, jus monté au be
 
 ## Voir aussi {.voir}
 
-- [Lier à l'amidon](fiche:liaisons-amidon) · [Lier aux protéines](fiche:liaisons-proteines) · [Le beurre blanc](fiche:beurre-blanc) · [Les glaces](fiche:glace-demi-glace)
+- [Lier à l'amidon](fiche:liaisons-amidon) · [Lier aux protéines](fiche:liaisons-proteines) · [Le beurre blanc](fiche:beurre-blanc) · [Les glaces](fiche:glace-demi-glace) · [Les sauces d'aujourd'hui](fiche:sauces-aujourdhui)
 
 ## À retenir {.retenir}
 

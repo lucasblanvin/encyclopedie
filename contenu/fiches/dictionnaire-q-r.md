@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 81 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -96,6 +96,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Roux** (en : *roux*) : Mélange de matière grasse et de farine cuit ensemble, blanc, blond ou brun, pour lier un liquide. → [Les roux (blanc, blond, brun)](fiche:roux)
 - **Roux blanc** : Beurre et farine cuits sans coloration. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Roux blond** : Beurre et farine cuits jusqu'à une légère couleur. → [Le velouté et les sauces blanches dérivées](fiche:sauce-veloutee)
+- **Royale** : Crème prise taillée en dés. → [Le consommé blanc et le consommé clarifié](fiche:consomme)
 - **Ruban** : Mélange monté qui tombe du fouet en formant un ruban qui se plie. → [Génoise](fiche:genoise)
 
 ## Sources {.sources}

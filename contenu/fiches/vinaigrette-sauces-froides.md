@@ -116,7 +116,7 @@ Repère pour une salade : environ une cuillerée à soupe de vinaigrette par per
 
 ## Voir aussi {.voir}
 
-- [Les sauces froides classiques](fiche:sauces-froides-classiques) · [La mayonnaise](fiche:sauce-mayonnaise) · [Comprendre les émulsions](fiche:comprendre-emulsions) · [La sauce vierge](fiche:sauce-vierge)
+- [Les sauces froides classiques](fiche:sauces-froides-classiques) · [La mayonnaise](fiche:sauce-mayonnaise) · [Comprendre les émulsions](fiche:comprendre-emulsions) · [La sauce vierge](fiche:sauce-vierge) · [Les sauces du monde](fiche:sauces-du-monde-panorama)
 
 ## À retenir {.retenir}
 

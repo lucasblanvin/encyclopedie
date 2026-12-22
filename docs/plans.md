@@ -273,17 +273,17 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Liaisons | Les roux | Fait (déjà repris) |
 | Liaisons | Lier à l'amidon ; Lier aux protéines ; Réduire et monter au beurre | Fait (22/12/2026) |
 | Sauces mères et dérivées | Béchamel ; Velouté ; Espagnole et sauces brunes ; Sauce tomate ; Sauces de poisson | Fait (22/12/2026) |
-| Sauces mères et dérivées | Sauce américaine et coulis de crustacés | À créer |
+| Sauces mères et dérivées | Sauce américaine et coulis de crustacés | Fait (22/12/2026) |
 | Sauces émulsionnées | Hollandaise ; Béarnaise ; Beurre blanc ; Mayonnaise | Fait (22/12/2026) |
 | Sauces émulsionnées | Comprendre les émulsions (pourquoi elles tiennent, tranchent, se rattrapent) | Fait (22/12/2026) |
 | Beurres composés | Les beurres composés et les beurres cuits | Fait (22/12/2026) |
 | Sauces froides et vinaigrettes | La vinaigrette et les sauces froides | Fait (22/12/2026) |
 | Sauces froides et vinaigrettes | Les sauces froides classiques (gribiche, ravigote, verte, Cumberland, raifort) | Fait (22/12/2026) |
-| Sauces modernes | Sauce vierge | À réécrire |
-| Sauces modernes | Les sauces d'aujourd'hui (jus, émulsions, huiles, beurres montés) | À créer |
-| Sauces du monde | Chimichurri ; Romesco ; Nuoc cham ; Toum ; Chermoula | À réécrire |
-| Sauces du monde | Panorama des sauces du monde | À créer |
-| Les potages | Classification des potages ; Potages liés (purées, crèmes, veloutés) ; Consommés ; Soupes et potages taillés | À créer |
+| Sauces modernes | Sauce vierge | À réécrire (attend le portrait de chef : recette fidèle) |
+| Sauces modernes | Les sauces d'aujourd'hui (jus, émulsions, huiles, beurres montés) | Fait (22/12/2026) |
+| Sauces du monde | Chimichurri ; Romesco ; Nuoc cham ; Toum ; Chermoula | À réécrire (attendent les portraits de Mallmann, Andrés, Nguyen, Abood et M'Souli, avec Le métier) |
+| Sauces du monde | Panorama des sauces du monde | Fait (22/12/2026) |
+| Les potages | Classification des potages ; Potages liés (purées, crèmes, veloutés) ; Consommés ; Soupes et potages taillés | Fait (22/12/2026) |
 
 ## 2. Cahier des charges — le contenu
 
@@ -334,6 +334,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 22/12/2026 | 4 | Fonds, sauces et potages, lot 4 (7 fiches créées) : Les potages (classement), Le consommé (Escoffier), Les potages liés, Soupes et potages taillés, Sauce américaine, Les sauces d'aujourd'hui, Panorama des sauces du monde. Restent 6 recettes de chefs (sauce vierge, 5 sauces du monde) : la charte exige le portrait du chef, à faire avec Le métier |
 | 22/12/2026 | 4 | Fonds, sauces et potages, lot 3 (8 fiches) : Hollandaise, Béarnaise, Mayonnaise (Escoffier), Beurre blanc (Michel Roux Jr), Beurres composés, Vinaigrette refaites ; créées : Comprendre les émulsions, Les sauces froides classiques |
 | 22/12/2026 | 4 | Fonds, sauces et potages, lot 2 (8 fiches) : Lier à l'amidon, Lier aux protéines, Réduire et monter au beurre, Béchamel, Velouté, Sauce tomate (recettes d'Escoffier), Sauces brunes, Sauces de poisson refaites |
 | 22/12/2026 | 4 | Fonds, sauces et potages : inventaire (40 fiches) et lot 1 (10 fiches) : fonds blancs de veau et de volaille, fond brun de veau, fumet, court-bouillons, bouillon de légumes, glaces et demi-glace, jus de veau refaits ; créés : Les autres fonds bruns, La gelée et la clarification |

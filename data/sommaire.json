@@ -7857,6 +7857,26 @@
         "classique"
        ],
        "revu": "2026-12-22"
+      },
+      {
+       "id": "sauce-americaine",
+       "titre": "La sauce américaine et les coulis de crustacés",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Le homard à l'américaine d'Escoffier et sa sauce (crustacé saisi à l'huile et au beurre, échalote, ail, vin blanc, fumet, cognac flambé, glace de viande, tomate, cayenne ; cuit au four, sauce réduite, liée au corail et montée au beurre) ; la sauce américaine de base sur carapaces, la bisque et le coulis de crustacés.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 677,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 4,
+       "marques": [
+        "classique",
+        "BP"
+       ],
+       "publie": "2026-12-22"
       }
      ]
     },
@@ -8053,6 +8073,18 @@
      "titre": "Sauces modernes",
      "fiches": [
       {
+       "id": "sauces-aujourdhui",
+       "titre": "Les sauces d'aujourd'hui : jus, émulsions légères, huiles, beurres montés",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Comment la cuisine est passée des grandes sauces liées à la farine aux jus réduits, aux beurres montés, aux émulsions légères, aux vinaigrettes tièdes, aux huiles d'herbes et aux jus de légumes ; ce qu'Escoffier annonçait déjà, la nouvelle cuisine, et les gestes pour faire une sauce minute.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 678,
+       "publie": "2026-12-22"
+      },
+      {
        "id": "sauce-vierge",
        "titre": "Sauce vierge, dans l'esprit de Michel Guérard",
        "type": "recette",
@@ -8070,6 +8102,18 @@
      "id": "sauces-monde",
      "titre": "Sauces du monde",
      "fiches": [
+      {
+       "id": "sauces-du-monde-panorama",
+       "titre": "Panorama des sauces du monde",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Les grandes familles de sauces hors de la cuisine française, région par région : Amériques (chimichurri, salsas, mole), Espagne et Méditerranée (romesco, pesto, tzatziki, aïoli), Moyen-Orient et Afrique du Nord (toum, tahini, harissa, chermoula), Afrique, Asie (nuoc cham, sauces soja et fermentées, pâtes de curry, sambal) ; ce qu'elles ont en commun et comment les utiliser.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 679,
+       "publie": "2026-12-22"
+      },
       {
        "id": "chimichurri-mallmann",
        "titre": "Chimichurri de Francis Mallmann",
@@ -8135,7 +8179,90 @@
     {
      "id": "potages",
      "titre": "Les potages",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "potages-classification",
+       "titre": "Les potages : familles, règles et service",
+       "type": "article",
+       "niveau": "CAP",
+       "resume": "Le classement des potages d'Escoffier (potages clairs, potages liés : purées, coulis, bisques, veloutés, crèmes ; potages spéciaux, potages de légumes, potages étrangers), les soupes et potages froids, les quantités par personne, les règles de service et d'hygiène.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 674,
+       "badges": [
+        "examen"
+       ],
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-22"
+      },
+      {
+       "id": "consomme",
+       "titre": "Le consommé blanc et le consommé clarifié",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le bouillon de bœuf et de volaille cuit 4 à 5 heures, puis clarifié au bœuf maigre haché, au blanc d'œuf et à la carcasse rôtie : limpide, ambré, servi très chaud avec une garniture fine. Recette fidèle d'Escoffier (1903), avec le consommé de volaille, le consommé de poisson et les garnitures classiques.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 673,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 4,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "publie": "2026-12-22"
+      },
+      {
+       "id": "potages-lies",
+       "titre": "Les potages liés : purées, coulis, bisques, veloutés, crèmes",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Faire un potage purée (liaison au légume, au riz, à la pomme de terre ou au pain), un coulis, une bisque, un velouté (velouté, purée, consommé, liaison jaunes et crème, beurre) et une crème (béchamel claire, lait, crème) : les proportions d'Escoffier par litre, les potages classiques (Parmentier, Crécy, Saint-Germain, Du Barry, vichyssoise) et les gestes d'aujourd'hui.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 675,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-22"
+      },
+      {
+       "id": "soupes-potages-tailles",
+       "titre": "Les soupes et potages taillés : paysanne, cultivateur, soupe à l'oignon",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Faire un potage taillé : tailler les légumes en paysanne, les étuver longuement au beurre, mouiller, cuire, garnir (pain, pâtes, riz, lard) ; le potage paysanne et le cultivateur, la soupe à l'oignon, le minestrone et les grandes soupes du monde ; le service.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 676,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-22"
+      }
+     ]
     }
    ]
   },
@@ -13525,7 +13652,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 101 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 102 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13569,7 +13696,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 84 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 85 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13591,7 +13718,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 118 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 119 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13613,7 +13740,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 56 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13624,7 +13751,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 176 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 182 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13635,7 +13762,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 81 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13646,7 +13773,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 121 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 123 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

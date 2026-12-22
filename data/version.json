@@ -1,6 +1,14 @@
 {
- "version": "b665f57068",
+ "version": "5915339a09",
  "nouveautes": [
+  {
+   "date": "2026-12-22",
+   "titre": "Les techniques (24) : le nouveau chapitre des potages et la fin des sauces",
+   "details": [
+    "Nouveau chapitre Les potages : le classement des potages, le consommé blanc et clarifié d'Escoffier, les potages liés (purées, veloutés, crèmes, bisques), les soupes et potages taillés",
+    "Nouvelles : la sauce américaine (homard à l'américaine d'Escoffier), les sauces d'aujourd'hui, le panorama des sauces du monde"
+   ]
+  },
   {
    "date": "2026-12-22",
    "titre": "Les techniques (23) : sauces émulsionnées, beurres et sauces froides",
@@ -1638,5 +1646,5 @@
    ]
   }
  ],
- "fiches": 672
+ "fiches": 679
 }

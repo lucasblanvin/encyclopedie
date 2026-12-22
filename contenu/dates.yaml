@@ -125,6 +125,7 @@ confire: {publie: 2026-12-22}
 confit-canard-martini: {publie: avant-reprise}
 congelation-decongelation: {publie: avant-reprise}
 conserves-appertisation: {publie: 2026-12-19, revu: 2026-12-20}
+consomme: {publie: 2026-12-22}
 controler-cuisson-viande: {publie: 2026-12-22}
 coriandre: {publie: 2026-12-19, revu: 2026-12-20}
 coriandre-longue: {publie: 2026-12-19, revu: 2026-12-20}
@@ -478,6 +479,8 @@ porc-braise-rouge: {publie: avant-reprise}
 porc-produit: {publie: 2026-12-17, revu: 2026-12-18}
 pot-au-feu: {publie: avant-reprise}
 potage-parmentier: {publie: avant-reprise}
+potages-classification: {publie: 2026-12-22}
+potages-lies: {publie: 2026-12-22}
 poulet-au-beurre: {publie: avant-reprise}
 poulet-au-vinaigre: {publie: avant-reprise}
 poulet-bonne-femme: {publie: avant-reprise}
@@ -548,6 +551,7 @@ salers: {publie: 2026-12-18, revu: 2026-12-19}
 salmorejo-cordobes: {publie: avant-reprise}
 salsa-verde-cruda: {publie: avant-reprise}
 sarriette: {publie: 2026-12-19, revu: 2026-12-20}
+sauce-americaine: {publie: 2026-12-22}
 sauce-bearnaise: {publie: avant-reprise, revu: 2026-12-22}
 sauce-bechamel: {publie: avant-reprise, revu: 2026-12-22}
 sauce-hollandaise: {publie: avant-reprise, revu: 2026-12-22}
@@ -555,7 +559,9 @@ sauce-mayonnaise: {publie: avant-reprise, revu: 2026-12-22}
 sauce-tomate: {publie: avant-reprise, revu: 2026-12-22}
 sauce-veloutee: {publie: avant-reprise, revu: 2026-12-22}
 sauce-vierge: {publie: avant-reprise}
+sauces-aujourdhui: {publie: 2026-12-22}
 sauces-brunes: {publie: avant-reprise, revu: 2026-12-22}
+sauces-du-monde-panorama: {publie: 2026-12-22}
 sauces-froides-classiques: {publie: 2026-12-22}
 sauces-poisson: {publie: avant-reprise, revu: 2026-12-22}
 saucisson-sec-etapes: {publie: avant-reprise}
@@ -587,6 +593,7 @@ sorbet-chocolat-herme: {publie: avant-reprise}
 sorbet-citron-vert-basilic-herme: {publie: avant-reprise}
 soumaintrain: {publie: 2026-12-18, revu: 2026-12-19}
 soupe-vge-bocuse: {publie: avant-reprise}
+soupes-potages-tailles: {publie: 2026-12-22}
 sous-vide-basse-temperature: {publie: avant-reprise, revu: 2026-12-22}
 spaghetti-amatriciana: {publie: avant-reprise}
 spaghetti-carbonara: {publie: avant-reprise}
