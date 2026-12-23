@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 126 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 128 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -94,6 +94,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Soba** : Nouilles de sarrasin. → [Le shichimi tōgarashi](fiche:shichimi)
 - **Sobremesa** : Le temps passé à table après le repas. → [L'Espagne](fiche:espagne)
 - **Socarrat** (en : *socarrat*) : Riz légèrement grillé au fond de la paella. → [L'Espagne](fiche:espagne), [Le riz](fiche:riz-produit)
+- **Socle** : Base épaisse d'une pièce. → [Les pièces artistiques en chocolat](fiche:pieces-chocolat-artistiques)
 - **Soffritto** : Base aromatique d'oignon, carotte, céleri. → [L'Italie](fiche:italie)
 - **Sofrito** : Base d'oignon, ail, poivron, tomate cuits à l'huile. → [L'Espagne](fiche:espagne)
 - **Solanacées** (en : *nightshades*) : Famille de la tomate, de l'aubergine, du poivron, de la pomme de terre. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
@@ -127,6 +128,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Style** : Partie pâle qui relie les stigmates à la fleur. → [Le safran](fiche:safran)
 - **Succédané de caviar** (en : *caviar substitute*) : Œufs d'autres poissons préparés comme du caviar. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Succès** : Biscuit meringué séché. → [Biscuit Joconde, dacquoise et biscuits meringués](fiche:biscuits-joconde-dacquoise)
+- **Sucre inverti** : Sucre liquide qui retient l'eau et empêche la cristallisation. → [Les ganaches : de pâtisserie et de confiserie](fiche:ganache-chocolat)
 - **Sucre perlé** : Gros grains qui ne fondent pas au four. → [Sucres de canne et de betterave : blancs, roux et complets](fiche:sucres-canne-betterave)
 - **Sucre tiré** : Sucre cuit étiré pour des décors satinés. → [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)
 - **Sucres libres** : Sucres ajoutés, miel, sirops, jus de fruits. → [Les sucres et produits sucrants](fiche:sucres)

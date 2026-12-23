@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 178 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 182 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -39,6 +39,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ferments du rouge** (en : *red smear bacteria*) : Bactéries qui colorent les croûtes lavées. → [Le munster ou munster-géromé (AOP)](fiche:munster)
 - **Feta** : « tranche ». → [La feta (AOP)](fiche:feta)
 - **Feuille bifoliée** : Feuille en deux parties. → [Les feuilles de combava](fiche:feuilles-combava)
+- **Feuille de transfert** : Feuille imprimée de beurre de cacao coloré. → [Les décors en chocolat](fiche:decors-en-chocolat)
 - **Fiadone** : Gâteau corse au brocciu. → [Le brocciu ou brocciu corse (AOP)](fiche:brocciu)
 - **Ficeler** : Maintenir une pièce avec de la ficelle de cuisine pour qu'elle garde sa forme à la cuisson. → [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
 - **Fiche de données de sécurité (FDS)** : Document du fabricant qui décrit les dangers d'un produit et les précautions. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
@@ -109,13 +110,15 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fusil** : Tige qui redresse le fil. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux)
 ## G
 
+- **Gabarit** : Modèle découpé pour tailler les plaques. → [Les pièces artistiques en chocolat](fiche:pieces-chocolat-artistiques)
 - **Gabelle** : Ancien impôt sur le sel. → [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
 - **Gaeng** : Curry, plat en sauce. → [La Thaïlande](fiche:thailande)
 - **Gaiwan** : Tasse chinoise à couvercle pour infuser. → [Le thé](fiche:le-the)
 - **Galantine** : Volaille désossée, farcie, roulée, pochée, servie froide. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere), [Les farces : familles, règles et usages](fiche:farces)
 - **Galette** : Crêpe de sarrasin, salée. → [Pâtes à crêpes, à gaufres, à beignets et à frire](fiche:pate-crepes-frire)
 - **Gamme** (en : *product range by processing level*) : Degré de préparation d'un produit vendu (frais, conserve, surgelé, prêt à l'emploi, cuit). → [Les familles de légumes](fiche:legumes-familles)
-- **Ganache** : Émulsion de chocolat et de crème (parfois de beurre). → [Chocolat, ganache et tempérage](fiche:ganache-chocolat)
+- **Ganache** : Émulsion de chocolat et de crème (parfois de beurre). → [Les ganaches : de pâtisserie et de confiserie](fiche:ganache-chocolat)
+- **Ganache montée** : Ganache allongée de crème froide, cristallisée au froid puis fouettée. → [Ganaches montées et crémeux au chocolat](fiche:ganaches-montees-cremeux)
 - **Ganglion** : Petite boule grasse du gigot, à retirer. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
 - **Garam masala** : Mélange d'épices « chaudes », sans piment. → [Garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey), [L'Inde](fiche:inde), [Madhur Jaffrey](fiche:madhur-jaffrey)
 - **Garde-manger** : Poste de la brigade chargé des préparations froides ; aussi : le local froid où l'on stocke. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere), [Tourner et canneler un champignon](fiche:tourner-canneler-champignons), [La brigade de cuisine](fiche:brigade)
@@ -189,10 +192,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gros boulé** : Stade du sucre vers 118 à 121 °C. → [Les meringues : française, italienne, suisse](fiche:meringues)
 - **Gros bovin** (en : *adult bovine*) : Bovin de 8 mois et plus. → [Le bœuf](fiche:boeuf-produit)
 - **Gruau** (en : *strong flour, high-protein flour*) : Farine riche en gluten. → [Céréales, farines et amidons](fiche:farines-cereales)
-- **Grué** : Éclats de fèves torréfiées. → [Le cacao : de la fève à la poudre](fiche:le-cacao)
+- **Grué** : Éclats de fèves de cacao torréfiées. → [Les bonbons de chocolat : moulés et enrobés](fiche:bonbons-chocolat), [Le cacao : de la fève à la poudre](fiche:le-cacao)
 - **Gruyère d'alpage** : Fabriqué l'été sur les alpages. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere)
 - **Gsaa** : Grand plat pour rouler le couscous. → [Le Maroc](fiche:maroc)
 - **Guéridon** : Petite table de service en salle. → [Découper une volaille cuite : poulet rôti, canard, en cuisine ou en salle](fiche:decouper-volaille-cuite)
+- **Guitare** : Appareil à fils tendus pour découper les cadres. → [Les bonbons de chocolat : moulés et enrobés](fiche:bonbons-chocolat)
 - **Gulyás** : Goulasch ; **pörkölt** : ragoût. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 
 ## Sources {.sources}

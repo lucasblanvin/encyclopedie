@@ -9040,28 +9040,96 @@
      "titre": "Le travail du chocolat",
      "fiches": [
       {
-       "id": "ganache-chocolat",
-       "titre": "Chocolat, ganache et tempérage",
+       "id": "temperer-chocolat",
+       "titre": "Tempérer le chocolat : tablage, ensemencement, bain-marie",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Les chocolats et leurs pourcentages, fondre sans brûler, ganaches (tarte, enrobage, montée), glaçage, tempérage (principe et courbes repères).",
+       "resume": "Pourquoi tempérer (les six formes de cristaux du beurre de cacao, seule la forme V donne brillant et cassant), les courbes des chocolats noir, lait et blanc, les méthodes par tablage, par ensemencement, au bain-marie et au beurre de cacao, le test de la lame, les températures de la pièce, du moule et du stockage, et les défauts (blanchiment gras ou sucrier, chocolat terne, qui ne démoule pas).",
        "saisons": [
         "toute-annee"
        ],
-       "numero": 156,
-       "difficulte": 2
+       "numero": 695,
+       "difficulte": 3,
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "mouler-enrober-chocolat",
+       "titre": "Mouler, tremper et enrober au chocolat",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Les gestes du chocolatier avec un chocolat tempéré : préparer le moule, chemiser une coque de bonbon, garnir et obturer, mouler une tablette et un sujet creux (moule simple ou double), tremper un intérieur à la fourchette (méthodes glissée et retournée), enrober à la louche, chablonner une ganache, refroidir et démouler.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 692,
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-23"
       }
      ]
     },
     {
      "id": "ganaches",
      "titre": "Ganaches",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "ganache-chocolat",
+       "titre": "Les ganaches : de pâtisserie et de confiserie",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Une émulsion de chocolat et d'un liquide (crème le plus souvent) : la méthode Valrhona en trois ou quatre fois au-dessus de 35 °C, les proportions repères pour noir, lait et blanc, la ganache de pâtisserie (tarte, macarons, glaçage) et la ganache de confiserie cadrée (Callebaut, Valrhona), le rôle des sucres et du beurre, l'activité de l'eau, et comment rattraper une ganache qui tranche.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 156,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-23"
+      },
+      {
+       "id": "ganaches-montees-cremeux",
+       "titre": "Ganaches montées et crémeux au chocolat",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "La ganache montée (une ganache allongée de crème froide, une nuit au froid, fouettée : la recette Essentials de Valrhona, 340 g de chocolat pour 450 g de crème, et la version Ivoire) et le crémeux (une crème anglaise à 82 °C versée en trois fois sur le chocolat, tenue par un peu de gélatine : crémeux Guanaja 70 %), leurs usages en entremets et desserts à l'assiette.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 691,
+       "difficulte": 2,
+       "publie": "2026-12-23"
+      }
+     ]
     },
     {
      "id": "bonbons",
      "titre": "Bonbons et confiserie de chocolat",
      "fiches": [
+      {
+       "id": "bonbons-chocolat",
+       "titre": "Les bonbons de chocolat : moulés et enrobés",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Les familles de bonbons (ganache, praliné, gianduja, caramel, pâte de fruits), la fabrication d'un bonbon enrobé (ganache cadrée, chablonnée, découpée en 2 × 2 cm, trempée) et d'un bonbon moulé (coque, garniture à 28 °C au plus, obturation), la cristallisation, la conservation à 15-18 °C et les défauts ; les épreuves du CAP Chocolaterie-confiserie.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 689,
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-23"
+      },
       {
        "id": "truffes-cacao-rey",
        "titre": "Truffes au cacao de Fanny Rey",
@@ -9073,18 +9141,62 @@
        ],
        "numero": 406,
        "difficulte": 1
+      },
+      {
+       "id": "rochers-mendiants-orangettes",
+       "titre": "Rochers, roses des sables, mendiants et orangettes",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les petites confiseries de chocolat sans moule ni cadre : roses des sables et rochers (Valrhona : praliné, chocolat Manjari 64 % et corn flakes ; amandes caramélisées, oranges confites et Jivara 40 %), mendiants (disques de chocolat aux quatre fruits secs des ordres mendiants) et orangettes (écorces d'orange confites trempées), avec un chocolat tempéré.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 694,
+       "difficulte": 1,
+       "publie": "2026-12-23"
       }
      ]
     },
     {
      "id": "decors-chocolat",
      "titre": "Décors",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "decors-en-chocolat",
+       "titre": "Les décors en chocolat",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Copeaux et cigarettes au marbre, plaquettes et disques sur feuille guitare, copeaux au peigne roulés en gouttière, grilles, décors pochés au cornet, feuilles de transfert, beurre de cacao coloré dans les moules, pistolet (mélange chocolat et beurre de cacao 60/40 à 50 °C, effet velours) ; avec un chocolat tempéré.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 690,
+       "difficulte": 2,
+       "publie": "2026-12-23"
+      }
+     ]
     },
     {
      "id": "pieces-chocolat",
      "titre": "Pièces artistiques",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "pieces-chocolat-artistiques",
+       "titre": "Les pièces artistiques en chocolat",
+       "type": "technique",
+       "niveau": "Chef",
+       "resume": "Monter une pièce en chocolat : dessin et plan, éléments moulés (demi-sphères, sujets) et coulés (plaques, socles), coller au chocolat tempéré et à la bombe de froid, peindre au pistolet, textures ; les épreuves de pièce commerciale du CAP Chocolaterie-confiserie (300 à 400 grammes) et les pièces de concours.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 693,
+       "difficulte": 3,
+       "marques": [
+        "Chef"
+       ],
+       "publie": "2026-12-23"
+      }
+     ]
     }
    ]
   },
@@ -14011,7 +14123,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14022,7 +14134,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 212 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 214 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14033,7 +14145,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 73 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14044,7 +14156,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 85 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 87 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14055,7 +14167,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 178 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 182 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14066,7 +14178,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 119 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 120 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14077,7 +14189,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14088,7 +14200,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 58 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 60 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14099,7 +14211,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 188 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 191 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14110,7 +14222,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 84 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14121,7 +14233,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 126 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 128 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14132,7 +14244,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 147 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

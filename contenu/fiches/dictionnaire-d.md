@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 73 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -25,6 +25,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **DDM** : Date de durabilité minimale. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage)
 - **DDPP** : Direction départementale de la protection des populations, qui contrôle les restaurants. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp), [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Débarrasser** : Transvaser dans un récipient de stockage.
+- **Décadrer** : Retirer le cadre. → [Les bonbons de chocolat : moulés et enrobés](fiche:bonbons-chocolat)
 - **Décanter** : Laisser reposer un liquide pour que les impuretés tombent au fond, puis le verser doucement sans les reprendre. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
 - **Décoction** : Plante bouillie dans l'eau. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **Déconditionnement** : Retrait de l'emballage extérieur (carton) avant d'entrer en zone propre. → [La marche en avant et l'organisation des locaux](fiche:marche-en-avant)

@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 212 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 214 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -20,6 +20,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cacao en poudre** : Cacao dégraissé et moulu, sans sucre. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Cachelos** : Pommes de terre cuites servies avec le poulpe en Galice. → [Le poulpe : attendrir et cuire](fiche:le-poulpe)
 - **Cacio e pepe** : Pâtes au pecorino et au poivre, plat romain. → [Le pecorino romano (AOP)](fiche:pecorino-romano)
+- **Cadrer** : Couler une masse dans un cadre pour la découper. → [Les ganaches : de pâtisserie et de confiserie](fiche:ganache-chocolat)
 - **Café Touba** : Café sénégalais au poivre de Selim. → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
 - **Caïeu** ou **gousse d'ail** (en : *clove*) : Chacune des parties d'une tête d'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Caillage acide** : Coagulation par un acide, sans présure. → [Le paneer et les fromages frais du monde](fiche:paneer)
@@ -65,7 +66,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ceviche** : Poisson cru mariné au citron vert. → [Les marinades et les saumures](fiche:marinades)
 - **Chaat** : En-cas épicés de la rue indienne. → [L'amchur (poudre de mangue verte)](fiche:amchur)
 - **Chabi** : Ancien nom du fromage de chèvre poitevin. → [Le chabichou du Poitou (AOP)](fiche:chabichou-du-poitou)
-- **Chablonner** : Étaler une fine couche de chocolat fondu sur un biscuit ou une pâte pour l'imperméabiliser ou faciliter le démoulage.
+- **Chablonner** : Étaler une fine couche de chocolat fondu sur un biscuit ou une pâte pour l'imperméabiliser ou faciliter le démoulage. → [Mouler, tremper et enrober au chocolat](fiche:mouler-enrober-chocolat)
 - **Chadon béni** : Nom antillais. → [La coriandre longue](fiche:coriandre-longue)
 - **Chai** : Thé au lait et aux épices. → [L'Inde](fiche:inde)
 - **Chaîne du froid** : Maintien continu d'un produit à sa température, de la fabrication à la consommation. → [Les températures réglementaires](fiche:temperatures-reglementaires)
@@ -91,7 +92,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cheddaring** : Empilage et retournement des blocs de caillé. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier)
 - **Cheminée** : Trou dans le couvercle d'un pâté, pour la vapeur et la gelée. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate)
-- **Chemiser** : Tapisser un moule d'une couche de gelée. → [La gelée ordinaire et la clarification](fiche:gelees-clarification)
+- **Chemiser** : Tapisser un moule d'une couche de gelée. → [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Mouler, tremper et enrober au chocolat](fiche:mouler-enrober-chocolat)
 - **Chéneau** : Gouttière, ici en bois d'épicéa, où s'égouttent les fourmes. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
 - **Chermoula** : Marinade maghrébine aux herbes et aux épices. → [La coriandre (feuilles)](fiche:coriandre)
 - **Chhena** : Caillé frais non pressé. → [Le paneer et les fromages frais du monde](fiche:paneer)
@@ -160,7 +161,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cordon** : Filet de sauce autour d'un élément. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
 - **Corme** : Bulbe du crocus. → [Le safran](fiche:safran)
 - **Corne** : Raclette souple. → [Gnocchis de pommes de terre de Thomas Keller](fiche:gnocchis-keller), [Tenir son couteau et sa planche : la base de tous les taillages](fiche:tenue-couteau-planche)
-- **Cornet** : Petit moule conique percé. → [La brousse du Rove (AOP)](fiche:brousse-du-rove)
+- **Cornet** : Petit moule conique percé. → [La brousse du Rove (AOP)](fiche:brousse-du-rove), [Les décors en chocolat](fiche:decors-en-chocolat)
 - **Cossettes** : Lamelles de betterave. → [Sucres de canne et de betterave : blancs, roux et complets](fiche:sucres-canne-betterave)
 - **Côtes de collet** (en : *neck end*) : Morceau du cou du veau, avec os, à chair goûteuse. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - **Coucher** : Déposer à la poche. → [Les biscuits à œufs séparés : à la cuillère, de Savoie, roulé](fiche:biscuits), [Pâte à choux](fiche:pate-a-choux)
@@ -177,7 +178,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Couscoussier** (en : *couscoussier, couscous steamer*) : Marmite surmontée d'un panier vapeur. → [Cuire les céréales et les graines : couscous, boulgour, quinoa, polenta, sarrasin, épeautre](fiche:cereales-graines-cuisson), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Couteau à tourner** : Petit couteau à lame courbe. → [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
 - **Couvert** : Un client servi (on compte les couverts). → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
-- **Couverture** : Chocolat riche en beurre de cacao, pour enrober et mouler. → [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
+- **Couverture** : Chocolat riche en beurre de cacao. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat), [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
 - **Cramaillotte** (en : *dandelion jelly*) : Gelée de fleurs de pissenlit. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Crapaudine** : Volaille ouverte et aplatie. → [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue), [Griller : grille, gril strié, salamandre, braises](fiche:griller)
 - **Craquelin** : Rondelle sucrée posée sur le chou. → [Pâte à choux](fiche:pate-a-choux), [Philippe Conticini](fiche:philippe-conticini)
@@ -190,6 +191,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Crème pâtissière** : Crème de lait, jaunes, sucre et amidon (farine ou poudre à crème), cuite jusqu'à ébullition. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Crème prise** : Liquide et œufs coagulés à la cuisson. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise)
 - **Crémer** : Travailler beurre et sucre jusqu'à obtenir une texture lisse et légère, comme une crème ; aussi : ajouter de la crème. → [La crème au beurre](fiche:creme-au-beurre)
+- **Crémeux** : Crème anglaise émulsionnée avec du chocolat, parfois gélifiée. → [Ganaches montées et crémeux au chocolat](fiche:ganaches-montees-cremeux)
 - **Créole** : Riz cuit à grande eau. → [La cuisson du riz : créole, pilaf, risotto, riz japonais, riz au lait](fiche:cuisson-riz)
 - **Crépine** : Membrane graisseuse en dentelle (porc). → [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)
 - **Crépinette** : Galette de farce enveloppée de crépine. → [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)

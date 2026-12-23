@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 147 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -14,7 +14,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 ## T
 
-- **Tablage** : Tempérage sur marbre. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
+- **Tablage** : Tempérage sur marbre. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat), [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
 - **Tablard** : Planche d'épicéa de la cave d'affinage. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere)
 - **Tablier** : Queue repliée sous le crabe. → [Les crabes : tourteau, araignée, étrille](fiche:les-crabes)
 - **Tadka** : Épices frites dans le gras, versées sur un plat. → [L'asa-fœtida](fiche:asa-foetida), [Le cumin](fiche:cumin), [Les épices de base du cuisinier](fiche:epices-bases), [Les feuilles de curry](fiche:feuilles-curry)
@@ -43,7 +43,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tempérage** : Cristallisation contrôlée du beurre de cacao. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
 - **Température à cœur** : Température au centre du produit. → [Les températures réglementaires](fiche:temperatures-reglementaires)
 - **Température de consigne** : Température réglée sur l'appareil. → [Cuire sous vide et à basse température](fiche:sous-vide-basse-temperature)
-- **Tempérer** (en : *to temper*) : Réchauffer doucement (liaison) ; ou faire cristalliser le chocolat. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Chocolat, ganache et tempérage](fiche:ganache-chocolat), [Lier aux protéines : jaunes et crème, sang, corail, foie](fiche:liaisons-proteines)
+- **Tempérer** (en : *to temper*) : Réchauffer doucement (liaison) ; ou faire cristalliser le chocolat. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Lier aux protéines : jaunes et crème, sang, corail, foie](fiche:liaisons-proteines)
+- **Tempérer**, **mettre au point**, **pré-cristalliser** (en : *to temper*) : Faire cristalliser le chocolat sous sa forme stable. → [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
 - **Tempura** : Friture japonaise en pâte légère. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober)
 - **Tendron** (en : *veal breast riblets*) : Morceau de la poitrine, avec des cartilages, à braiser ou à pocher. → [Le veau](fiche:veau)
 - **Teppanyaki** : Cuisson japonaise sur plaque. → [Wok et plancha : sauter à très haute température](fiche:wok-plancha)
@@ -91,10 +92,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Toxine** : Poison produit par certaines bactéries ou moisissures. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires)
 - **Traçabilité** : Possibilité de retrouver l'origine d'un produit et son parcours (étiquettes, bons de livraison, registres). → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Tradition Salers** : Mention pour le fromage au lait de vaches de race Salers. → [Le salers (AOP)](fiche:salers)
-- **Trancher** (en : *to split*) : Se séparer. → [Comprendre les émulsions : pourquoi une sauce tient, tranche et se rattrape](fiche:comprendre-emulsions), [Crème anglaise](fiche:creme-anglaise), [Lier aux protéines : jaunes et crème, sang, corail, foie](fiche:liaisons-proteines)
+- **Trancher** (en : *to split*) : Se séparer. → [Comprendre les émulsions : pourquoi une sauce tient, tranche et se rattrape](fiche:comprendre-emulsions), [Crème anglaise](fiche:creme-anglaise), [Les ganaches : de pâtisserie et de confiserie](fiche:ganache-chocolat), [Lier aux protéines : jaunes et crème, sang, corail, foie](fiche:liaisons-proteines)
 - **Transhumance** (en : *transhumance*) : Montée des troupeaux en montagne l'été. → [L'ossau-iraty (AOP)](fiche:ossau-iraty)
 - **Tréfilage** (en : *extrusion*) : Mise en forme de la pâte en la poussant à travers une filière. → [Les pâtes sèches](fiche:pates-seches-produit)
 - **Trempage** (en : *soaking*) : Réhydratation dans l'eau froide. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
+- **Tremper** : Enrober à la fourchette un intérieur. → [Mouler, tremper et enrober au chocolat](fiche:mouler-enrober-chocolat)
 - **Trentingrana** : Grana padano du Trentin, sans lysozyme. → [Le grana padano (AOP)](fiche:grana-padano)
 - **Trichine** (en : *Trichinella*) : Ver parasite. → [Le porc](fiche:porc-produit), [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier)
 - **Trier** : Retirer les parties abîmées. → [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro)
@@ -133,6 +135,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Valeur pasteurisatrice** : Temps équivalent à une température de référence. → [Pasteuriser et refroidir sous vide : couples temps-température, durées de vie](fiche:pasteuriser-sous-vide)
 - **Vanilline** : Principale molécule aromatique de la vanille. → [La vanille](fiche:vanille)
 - **Vanner** : Remuer une sauce qui refroidit. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Le velouté et les sauces blanches dérivées](fiche:sauce-veloutee)
+- **Vaseliner** : Épaissir à cause d'un excès de cristaux. → [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
 - **Veau sous la mère** (en : *suckler-reared veal*) : Veau qui tète le lait au pis de sa mère jusqu'à l'abattage. → [Le veau](fiche:veau)
 - **Velho** : Vieux, affiné. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
 - **Velouté** : Potage lié aux jaunes et à la crème. → [Les potages : familles, règles et service](fiche:potages-classification), [Le velouté et les sauces blanches dérivées](fiche:sauce-veloutee)

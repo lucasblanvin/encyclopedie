@@ -605,19 +605,19 @@ livres:
     chapitres:
     - id: temperage
       titre: Le travail du chocolat
-      fiches: [ganache-chocolat]
+      fiches: [temperer-chocolat, mouler-enrober-chocolat]
     - id: ganaches
       titre: Ganaches
-      fiches: []
+      fiches: [ganache-chocolat, ganaches-montees-cremeux]
     - id: bonbons
       titre: Bonbons et confiserie de chocolat
-      fiches: [truffes-cacao-rey]
+      fiches: [bonbons-chocolat, truffes-cacao-rey, rochers-mendiants-orangettes]
     - id: decors-chocolat
       titre: Décors
-      fiches: []
+      fiches: [decors-en-chocolat]
     - id: pieces-chocolat
       titre: Pièces artistiques
-      fiches: []
+      fiches: [pieces-chocolat-artistiques]
   - id: confiserie
     titre: Sucre et confiserie
     icone: patisserie

@@ -1,6 +1,14 @@
 {
- "version": "67b50a984f",
+ "version": "36cd8a6854",
  "nouveautes": [
+  {
+   "date": "2026-12-23",
+   "titre": "La pâtisserie (4) : la partie Le chocolat",
+   "details": [
+    "Nouvelles : tempérer le chocolat (tablage, ensemencement, courbes), mouler-tremper-enrober, ganaches montées et crémeux, bonbons de chocolat, rochers-mendiants-orangettes, décors, pièces artistiques",
+    "Refaite : les ganaches (méthode Valrhona, ganaches de confiserie, activité de l'eau)"
+   ]
+  },
   {
    "date": "2026-12-23",
    "titre": "La pâtisserie (3) : la partie Les bases est terminée",
@@ -1678,5 +1686,5 @@
    ]
   }
  ],
- "fiches": 688
+ "fiches": 695
 }

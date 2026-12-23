@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -71,7 +71,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bixine** : Pigment orange du roucou. → [Le roucou (achiote)](fiche:roucou)
 - **Blaff** : Poisson poché dans un bouillon citronné et pimenté (Antilles). → [La coriandre longue](fiche:coriandre-longue)
 - **Blanc** (en : *blanc, flour and lemon cooking liquid*) : Eau, farine, citron, pour cuire sans noircir. → [Les court-bouillons et la nage](fiche:court-bouillon-nage), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes), [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Les légumes racines et tubercules](fiche:legumes-racines)
-- **Blanchiment** : Voile blanc gras ou sucré. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
+- **Blanchiment** : Voile blanc gras ou sucré. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat), [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
 - **Blanchir** (en : *to blanch*) : Plonger dans l'eau bouillante (ou départ à froid) puis rafraîchir ; ou fouetter jaunes et sucre. → [Les biscuits à œufs séparés : à la cuillère, de Savoie, roulé](fiche:biscuits), [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise), [Crème pâtissière et ses dérivées](fiche:creme-patissiere), [Fond blanc de volaille](fiche:fond-blanc-volaille)
 - **Blanquette** : Ragoût blanc : viande cuite dans un fond blanc, sans coloration, liée à la crème et aux jaunes. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
 - **Bloom** : Mesure de la force d'une gélatine. → [Les crèmes légères : mousseline, diplomate, chiboust](fiche:cremes-legeres), [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants)
@@ -79,9 +79,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Boerenkaas** : Fromage de ferme au lait cru. → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
 - **Boîte chaude** : Mont d'or cuit au four dans sa boîte. → [Le mont d'or ou vacherin du Haut-Doubs (AOP)](fiche:mont-d-or)
 - **Bol** : Boule. → [L'édam (Edam Holland IGP)](fiche:edam)
+- **Bombe de froid** : Spray réfrigérant qui fige le chocolat instantanément. → [Les pièces artistiques en chocolat](fiche:pieces-chocolat-artistiques)
 - **Bon** : Ticket de commande. → [Le service, les annonces et la mise en place](fiche:annonces-service)
 - **Bon de commande** : Document qui passe commande des marchandises au fournisseur ou à l'économat. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
 - **Bon de livraison** : Document qui accompagne la marchandise. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
+- **Bonbon enrobé** : Intérieur trempé dans le chocolat. → [Les bonbons de chocolat : moulés et enrobés](fiche:bonbons-chocolat)
+- **Bonbon moulé** : Coque de chocolat garnie et fermée. → [Les bonbons de chocolat : moulés et enrobés](fiche:bonbons-chocolat)
+- **Bonbonnière** : Boîte en chocolat. → [Les pièces artistiques en chocolat](fiche:pieces-chocolat-artistiques)
 - **Bonde** : Bouchon de tonneau ; forme de petit tronc de cône. → [Le chabichou du Poitou (AOP)](fiche:chabichou-du-poitou), [Le neufchâtel (AOP)](fiche:neufchatel)
 - **Bordelaise** (en : *à la bordelaise*) : Cèpes sautés à l'échalote ou à l'ail et au persil. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Botteler** (en : *to bundle*) : Lier en botte (asperges, herbes). → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)

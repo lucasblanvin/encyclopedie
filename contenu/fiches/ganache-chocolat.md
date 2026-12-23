@@ -1,117 +1,168 @@
 ---
 id: ganache-chocolat
 type: technique
-titre: Chocolat, ganache et tempérage
+charte: 2
+titre: "Les ganaches : de pâtisserie et de confiserie"
 niveau: CAP
 difficulte: 2
-resume: Les chocolats et leurs pourcentages, fondre sans brûler, ganaches (tarte, enrobage, montée), glaçage, tempérage (principe et courbes repères).
+badges: [examen, classique]
+resume: "Une émulsion de chocolat et d'un liquide (crème le plus souvent) : la méthode Valrhona en trois ou quatre fois au-dessus de 35 °C, les proportions repères pour noir, lait et blanc, la ganache de pâtisserie (tarte, macarons, glaçage) et la ganache de confiserie cadrée (Callebaut, Valrhona), le rôle des sucres et du beurre, l'activité de l'eau, et comment rattraper une ganache qui tranche."
 saisons: [toute-annee]
 allergenes: [lait, soja]
-tags: [chocolat, ganache, tempérage, glaçage, tarte au chocolat]
+tags: [chocolat, ganache, émulsion, tarte au chocolat, bonbons, cadre, examen]
 ---
-Le **chocolat** est fait de **pâte de cacao** (ou masse de cacao), de **beurre de cacao**, de **sucre**, et de lait pour le chocolat au lait. Le pourcentage indiqué (70 %, 64 %…) correspond à la part de **cacao** (pâte et beurre de cacao) : plus il est élevé, moins il y a de sucre.
+Une **ganache** est une **émulsion** : les gouttes de beurre de cacao (et de matière grasse de la crème) sont dispersées dans l'eau de la crème, tenues par les protéines du lait et la lécithine du chocolat. Selon la proportion de chocolat, elle est **coulante** (sauce, tarte), **crémeuse** (garniture, macarons) ou **ferme** (truffes, bonbons). Le chocolat n'a pas besoin d'être tempéré. Les versions aérées sont dans [Ganaches montées et crémeux](fiche:ganaches-montees-cremeux).
 
-## Les chocolats
+## Pourquoi ça marche {.science}
 
-| Chocolat | Composition | Usage |
+- **Au-dessus de 35 °C**, le beurre de cacao est entièrement fondu : on peut l'émulsionner. En dessous, il commence à figer et la ganache prend un aspect granuleux (Valrhona).
+- **Verser le liquide en plusieurs fois** : les premiers ajouts forment un **noyau élastique et brillant**, signe que l'émulsion démarre ; on garde cette texture jusqu'au bout (Valrhona).
+- **Le mixeur** affine les gouttes : la ganache est plus lisse et se conserve mieux.
+- **Le beurre** ajouté entre 35 et 40 °C donne une texture plus fondante (Valrhona).
+- **Les sucres** (sirop de glucose, sucre inverti, miel) retiennent l'eau : la ganache se dessèche moins et se garde plus longtemps ; jusqu'à 5 % évitent qu'elle craquelle (INBP).
+- **Plus le chocolat est sucré** (lait, blanc), moins il faut de liquide pour une même tenue.
+
+## Les proportions repères
+
+| Ganache | Crème pour chocolat | Usage |
 | --- | --- | --- |
-| **Noir** | 50 à 80 % de cacao et plus, sucre | Ganaches, mousses, glaçages, fondants |
-| **Au lait** | Environ 30 à 45 % de cacao, poudre de lait, sucre | Ganaches douces, bonbons |
-| **Blanc** | Beurre de cacao, lait, sucre (pas de pâte de cacao) | Ganaches, décors, mousses |
-| **De couverture** | Riche en beurre de cacao (au moins 31 %) | Tempérage, enrobage, moulage : fluide et brillant |
+| **Noir, souple** | 1 pour 1 environ (Callebaut) | Tarte, glaçage, garniture |
+| **Noir, ferme** | 1 pour 1,5 à 2 (repère du manuel) | Truffes, bonbons |
+| **Lait** | 1 pour 1,5 à 2 (repère du manuel) | Garnitures, macarons |
+| **Blanc** | 1 pour 2 à 2,5 (repère du manuel) | Garnitures, macarons |
+| **Sauce, nappage** | 2 pour 1 (repère du manuel) | Sauce chocolat |
 
-## Faire fondre le chocolat
+Ces rapports dépendent du pourcentage de cacao : un chocolat à 70 % absorbe plus de liquide qu'un 55 %.
 
-- Le **hacher** ou utiliser des pistoles.
-- Au **bain-marie** (eau frémissante, le bol ne touche pas l'eau) ou au **micro-ondes** par courtes périodes en remuant.
-- Ne pas dépasser environ **50 à 55 °C** pour le noir, **45 °C** pour le lait et le blanc (le chocolat brûle et devient granuleux).
-- **Pas une goutte d'eau** : le chocolat **masse** (devient épais et granuleux).
+## La ganache classique de Valrhona
 
-## La ganache
+Pour 400 g de crème, 100 g de sucre, 450 g de chocolat noir (Guanaja 70 %) et, si on veut, 50 g de beurre.
 
-Une **émulsion** de **crème** (chaude) et de **chocolat**. Ses proportions changent sa texture :
+1. **Bouillir** la crème avec le sucre ; pendant ce temps, faire fondre à moitié le chocolat.
+2. **Verser un quart** de la crème chaude sur le chocolat et mélanger pour lier. Vérifier que le mélange dépasse 35 °C ; sinon, le chauffer.
+3. **Répéter** avec le deuxième et le troisième quart ; pour le dernier, **mixer** pour parfaire l'émulsion.
+4. **Contrôler** : entre 35 et 40 °C, ajouter le beurre en morceaux, mixer.
+5. Selon l'usage, **laisser cristalliser**.
 
-| Ganache | Proportion repère (crème : chocolat noir) | Usage |
+## Les ganaches de confiserie
+
+| Exemple | Composition | Méthode |
 | --- | --- | --- |
-| **Fluide** (sauce, glaçage) | 1 : 1 ou un peu plus de crème | Sauce chocolat, glaçage d'entremets |
-| **Tarte au chocolat** | Environ 1 : 1, parfois avec beurre et œufs | Tarte au chocolat cuite ou crue |
-| **Ferme** (bonbons, truffes) | 1 : 2 | Truffes, bonbons, intérieur de macarons |
-| **Montée** | Ganache à base de crème plus abondante (environ 2 à 3 : 1), refroidie une nuit puis fouettée | Garniture de choux, tartes, entremets |
+| **Ganache cadrée de Callebaut** (pour 1 kg) | 269 g de crème à 36 %, 88 g de sirop de glucose DE 40, 88 g de sucre inverti, 2,3 g de sel, 38 g de beurre clarifié, 499 g de chocolat noir à 66 %, 15 g de beurre de cacao | Coulée en cadre, découpée, enrobée |
+| **Ganache de pâtisserie de Callebaut** (pour 1 kg) | 200 g de lait, 200 g de crème, 200 g de sirop de glucose, 400 g de chocolat noir à 66 % | Garniture pochée, glaçage |
 
-Avec du chocolat **au lait** ou **blanc** (moins de cacao), il faut **plus de chocolat** pour la même tenue.
+**Le cadrage selon Valrhona** : ajouter le beurre (vers 18 °C) entre 35 et 40 °C, mixer ; **couler vers 34-36 °C** dans un cadre (34 × 34 cm, 8 à 10 mm de haut) posé sur une feuille guitare chablonnée ; laisser **cristalliser 24 à 48 heures à 16-18 °C et 60 % d'humidité** ; décadrer, chablonner l'autre face, découper (à la guitare ou au couteau), puis tremper (voir [Les bonbons de chocolat](fiche:bonbons-chocolat)).
 
-### Faire une ganache
+**L'eau fait la durée de vie** : une ganache contient 18 à 25 % d'eau ; pour se garder 4, 6 ou 8 semaines, son activité de l'eau doit être d'environ 0,87-0,89, 0,84-0,86 ou 0,80-0,83 (INBP). On la baisse avec les sucres, le beurre, moins de crème.
 
-1. Porter la **crème** à ébullition.
-2. La verser **en trois fois** sur le chocolat haché, en mélangeant au centre avec une maryse, en petits cercles, pour créer une **émulsion** lisse et brillante (ou mixer au mixeur plongeant sans incorporer d'air).
-3. Ajouter éventuellement du **beurre** (vers 35 à 40 °C) pour l'onctuosité.
-4. Filmer au contact et laisser cristalliser.
+## Matériel
 
-## Le tempérage
+- **Casserole**, **cul-de-poule**, **maryse**.
+- **Mixeur plongeant**, tenu au fond pour ne pas incorporer d'air.
+- **Thermomètre**.
+- **Cadre** et **feuilles guitare** pour la confiserie.
+- **Film** alimentaire.
 
-**Tempérer** un chocolat de couverture, c'est le faire passer par une **courbe de températures** précise pour que le beurre de cacao cristallise sous sa **bonne forme**. Résultat : un chocolat **brillant**, qui **casse net** (snap), se **démoule** facilement et ne blanchit pas.
+## Les gestes pas à pas
 
-Courbes **repères** courantes (la courbe exacte est indiquée sur l'emballage de chaque chocolat) :
+### Une ganache de pâtisserie (tarte au chocolat)
 
-| Chocolat | Fondre à | Refroidir à | Remonter et travailler à |
-| --- | --- | --- | --- |
-| Noir | 50 à 55 °C | 27 à 28 °C | 31 à 32 °C |
-| Au lait | 45 à 50 °C | 26 à 27 °C | 29 à 30 °C |
-| Blanc | 40 à 45 °C | 25 à 26 °C | 28 à 29 °C |
+1. Hacher le chocolat (ou utiliser des pistoles), le faire fondre à moitié.
+2. Bouillir la crème (avec le sucre inverti ou le glucose s'il y en a).
+3. Verser en trois fois en mélangeant au centre à la maryse ; obtenir le noyau brillant et élastique.
+4. Mixer ; ajouter le beurre vers 35-40 °C.
+5. Couler aussitôt dans le fond de tarte cuit, ou filmer au contact et laisser prendre.
 
-**Méthodes** : sur **marbre** (on étale les deux tiers du chocolat fondu pour le refroidir), par **ensemencement** (on ajoute au chocolat fondu un tiers de pistoles déjà tempérées), au **bain-marie** avec un thermomètre, ou avec du **beurre de cacao en poudre** (environ 1 % du poids).
+### Infuser
 
-**Test** : tremper la pointe d'un couteau ; le chocolat doit durcir en quelques minutes, **brillant** et sans traces.
+Faire infuser dans la crème chaude, à couvert, puis filtrer et repeser la crème (on complète ce qui a été perdu) : vanille, café, thé, épices, zestes, herbes (repère du manuel).
 
-## Les glaçages
+## Critères de réussite {.criteres}
 
-- **Glaçage ganache** : crème et chocolat, parfois sirop de glucose (brillance), coulé tiède (environ 30 à 35 °C) sur l'entremets bien froid.
-- **Glaçage miroir** : sucre, eau, glucose, lait concentré, chocolat, gélatine, coulé vers 30 à 35 °C.
-
-## La science {.science}
-
-- Le **beurre de cacao** peut cristalliser sous plusieurs formes ; une seule (la forme dite « V », ou bêta) donne brillance et cassant. Le tempérage sert à n'obtenir **que** celle-là.
-- Un chocolat mal tempéré **blanchit** (traces grises : le gras ou le sucre remonte en surface), reste mou et ne se démoule pas.
-- La ganache tranche si l'**émulsion** est mal faite (crème trop chaude ou trop froide, trop d'alcool, chocolat trop riche en beurre de cacao) : la rattraper avec un peu de crème tiède en mixant.
+- **Lisse**, brillante, homogène.
+- **Texture** adaptée à l'usage (coulante, crémeuse, ferme).
+- **Goût** franc du chocolat et du parfum.
 
 ## Hygiène {.hygiene}
 
-- Ganaches : au froid si elles contiennent beaucoup de crème, une à deux semaines selon la recette ; les bonbons de chocolat se gardent à environ 15 à 18 °C, au sec.
-- Allergènes possibles : **lait**, **soja** (lécithine), **fruits à coque** (pralinés).
+| Point | Règle | Pourquoi et source |
+| --- | --- | --- |
+| Crème | Bouillie, utilisée aussitôt ; ganache refroidie sans traîner | Produit laitier : milieu favorable aux bactéries |
+| Ganache de pâtisserie | Au froid entre 0 et +3 °C, filmée au contact ; 3 jours environ pour une ganache montée (Valrhona) | Arrêté du 21 décembre 2009, annexe I |
+| Ganache de confiserie | Cristallisée à 16-18 °C ; durée de vie selon son activité de l'eau (aw) | INBP : aw 0,87-0,89 pour 4 semaines, 0,84-0,86 pour 6, 0,80-0,83 pour 8 |
+| Intérieurs avant enrobage | Jamais passés au froid juste avant d'être enrobés | Condensation : moisissures, fermentation (INBP) |
+| Allergènes | Lait, soja ; fruits à coque, alcool selon les parfums | Règlement (UE) n° 1169/2011 |
 
-## Adaptations {.adaptations}
+## Variantes et dérivés
 
-- **Sans lactose** : ganache à la crème de coco ou à l'eau (ganache « à l'eau », recette de chef possible avec un chocolat noir de qualité), chocolat noir sans lait.
+- **Ganache à l'eau** ou **aux purées de fruits** : le liquide n'est pas forcément de la crème (sans lactose si le chocolat est noir et sans lait).
+- **Ganache alcoolisée** : alcool ajouté en fin de mélange, vers 35 °C.
+- **Glaçage ganache** : voir [Glaçages et nappages](fiche:glacages-nappages).
+- **Truffes** : ganache ferme façonnée, roulée dans le cacao (voir [Les truffes au cacao](fiche:truffes-cacao-rey)).
+
+## Recettes d'application {.application}
+
+- [Les truffes au cacao](fiche:truffes-cacao-rey) : truffes.
+- [Les bonbons de chocolat](fiche:bonbons-chocolat) : bonbons à la ganache.
+- [Ganaches montées et crémeux](fiche:ganaches-montees-cremeux) : ganaches montées et crémeux.
+- [Glaçages et nappages](fiche:glacages-nappages) : glaçages.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Ganache qui tranche (grasse, granuleuse) | Température hors de 30 à 40 °C, trop de gras, liquide versé d'un coup | Verser en plusieurs fois, contrôler la température | Mixer avec un peu de liquide chaud (ou de crème froide si elle est trop chaude) jusqu'à retrouver le noyau brillant (INBP) |
+| Ganache trop liquide | Trop de crème | Respecter les rapports | Laisser refroidir ; sinon la chauffer au bain-marie et ajouter du chocolat (Valrhona) |
+| Ganache qui craquelle, se dessèche | Évaporation de l'eau | Jusqu'à 5 % de sucres qui retiennent l'eau ; protéger | — |
+| Bulles | Mixeur sorti de la masse | Mixer au fond, incliné | Taper le récipient, filmer au contact |
+| Moisissures sur les bonbons | Activité de l'eau trop haute, condensation | Doser l'eau, ne pas refroidir les intérieurs avant enrobage | — |
 
 ## À savoir pour l'examen {.examen}
 
-- Savoir **fondre** le chocolat sans le brûler, faire une **ganache** lisse et connaître le principe du **tempérage**.
+- Réaliser une **ganache** : verser la crème bouillante **en plusieurs fois** sur le chocolat, obtenir une émulsion lisse et brillante.
+- Savoir **rattraper** une ganache qui tranche.
+- Connaître les usages : tarte au chocolat, garnitures, glaçage, truffes.
+
+## Questions possibles du jury {.jury}
+
+- **Qu'est-ce qu'une ganache ?** Une émulsion de chocolat et de crème (ou d'un autre liquide).
+- **Pourquoi verser la crème en plusieurs fois ?** Pour démarrer l'émulsion et obtenir un noyau élastique et brillant.
+- **Pourquoi faut-il plus de chocolat avec du chocolat blanc ?** Il contient moins de cacao et plus de sucre : il épaissit moins.
+- **Comment rattraper une ganache tranchée ?** La ramener vers 35 °C et la mixer avec un peu de liquide.
+
+## Niveau BP {.bp}
+
+- Formuler une ganache de confiserie selon sa **durée de vie** visée (activité de l'eau, sucres, beurre).
+- Cadrer, chablonner, découper au cadre guitare.
+
+## Vocabulaire
+
+- **Ganache** : émulsion de chocolat et de crème (parfois de beurre).
+- **Émulsion** : mélange stable de deux liquides qui ne se mélangent pas.
+- **Trancher** : se séparer (gras d'un côté, liquide de l'autre).
+- **Sucre inverti** : sucre liquide qui retient l'eau et empêche la cristallisation.
+- **Cadrer** : couler une masse dans un cadre pour la découper.
+- **Activité de l'eau** (aw) : part de l'eau disponible pour les microbes.
+
+## Voir aussi {.voir}
+
+- [Ganaches montées et crémeux](fiche:ganaches-montees-cremeux) · [Les bonbons de chocolat](fiche:bonbons-chocolat) · [Les truffes au cacao](fiche:truffes-cacao-rey) · [Glaçages et nappages](fiche:glacages-nappages) · [Le chocolat (produit)](fiche:le-chocolat) · [Comprendre les émulsions](fiche:comprendre-emulsions)
 
 ## À retenir {.retenir}
 
 | Point | Repère |
 | --- | --- |
-| Fondre | Bain-marie, sans eau, noir 50 à 55 °C max |
-| Ganache tarte | Environ 1 crème pour 1 chocolat noir |
-| Ganache ferme | 1 crème pour 2 chocolat |
-| Tempérage noir | 50-55 → 27-28 → 31-32 °C |
-| Couverture | Au moins 31 % de beurre de cacao |
-
-## Erreurs à éviter
-
-- Une goutte d'eau dans le chocolat fondu.
-- Chocolat surchauffé.
-- Verser toute la crème d'un coup sans émulsionner.
-
-## Vocabulaire
-
-- **Couverture** : chocolat riche en beurre de cacao, pour enrober et mouler.
-- **Tempérer** : faire cristalliser le chocolat sous sa forme stable.
-- **Masser** : devenir épais et granuleux (au contact de l'eau ou par surchauffe).
-- **Pistoles** : pastilles de chocolat.
+| Principe | Émulsion au-dessus de 35 °C |
+| Méthode | Crème en 3 ou 4 fois, mixer, beurre à 35-40 °C |
+| Noir | 1 crème pour 1 chocolat (souple) |
+| Lait, blanc | Plus de chocolat |
+| Confiserie | Coulée à 34-36 °C, cristallisée 24-48 h à 16-18 °C |
+| Tranchée | Revenir vers 35 °C, mixer |
 
 ## Sources {.sources}
 
-- Directive 2000/36/CE et décret n° 2003-702 du 29 juillet 2003 relatifs aux produits de cacao et de chocolat : dénominations, chocolat de couverture (au moins 31 % de beurre de cacao).
-- Courbes de tempérage : repères usuels des fabricants de chocolat de couverture (se référer à l'emballage).
-- Référentiel du CAP Cuisine (Éduscol) : réaliser une sauce chocolat ; entremets.
+- L'École Valrhona, lexique « Chocolate ganache » (ganache classique et ganache montée) et fiche *Essentials* « Whipped ganache » (340 g de chocolat, 450 g de crème, 50 g de glucose, 50 g de sucre inverti ; 3 jours entre 2 et 4 °C).
+- Callebaut, « Types of ganache and their ingredient ratios » : ganache de pâtisserie et ganache de confiserie, exemples chiffrés.
+- L'École Valrhona, fiches *Essentials* Chocolatiers (ganache cadrée : beurre ajouté entre 35 et 40 °C, coulée vers 34-36 °C, cristallisation 24 à 48 h à 16-18 °C et 60 % d'humidité).
+- INBP (Institut national de la boulangerie-pâtisserie), encart technique « Fabrications en chocolaterie : problèmes, solutions », n° 970, 15 décembre 2018 : définitions réglementaires (directive 2000/36/CE, décret n° 2003-702), courbes, blanchiment gras et sucrier, collage, traces, ganaches qui tranchent ou se dessèchent, activité de l'eau.
+- Référentiel du CAP Cuisine (Éduscol, annexe VI) : pâtes de base (brisée, sucrée, feuilletée, à choux, levée), biscuits et génoise, cuire à blanc un fond de tarte.

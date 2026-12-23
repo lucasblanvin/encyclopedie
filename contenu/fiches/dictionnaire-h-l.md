@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 119 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 120 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -50,7 +50,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Indice de remplissage** (en : *meat index*) : Rapport entre le poids de chair et le poids total. → [Les huîtres](fiche:les-huitres)
 - **Infuser** (en : *to infuse*) : Laisser des aromates dans un liquide chaud hors du feu. → [Bouillon de légumes aromatique](fiche:bouillon-legumes)
 - **Injera** : Galette de teff fermentée. → [Le berbéré](fiche:berbere)
-- **Insert** : Élément placé au cœur d'un entremets. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses), [Philippe Conticini](fiche:philippe-conticini)
+- **Insert** : Élément placé au cœur d'un entremets. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses), [Ganaches montées et crémeux au chocolat](fiche:ganaches-montees-cremeux), [Philippe Conticini](fiche:philippe-conticini)
+- **Intérieur** : Centre d'un bonbon. → [Les bonbons de chocolat : moulés et enrobés](fiche:bonbons-chocolat)
 - **Inuline** (en : *inulin*) : Sucre de réserve du topinambour et du salsifis, que l'intestin ne digère pas. → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Invecchiato** : Vieilli (IGP, au moins 3 ans). → [Le vinaigre balsamique : Modène et Reggio Emilia (IGP et AOP)](fiche:vinaigre-balsamique)
 - **Inventaire** : Comptage des stocks. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)

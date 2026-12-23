@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 58 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 60 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -50,6 +50,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## O
 
 - **OAPI** : Organisation africaine de la propriété intellectuelle. → [Le poivre de Penja (IGP)](fiche:poivre-penja)
+- **Obturer** : Fermer les bonbons moulés par une couche de chocolat. → [Mouler, tremper et enrober au chocolat](fiche:mouler-enrober-chocolat)
 - **Oignon clouté** : Oignon piqué de clous de girofle. → [Le clou de girofle](fiche:clou-de-girofle), [Le girofle, la muscade et le macis](fiche:girofle-muscade)
 - **Oléagineux** (en : *oilseed, nut*) : Riche en huile. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Oléique** : Riche en acide oléique, plus stable à la chaleur. → [Les huiles de graines : tournesol, colza, arachide, pépins de raisin, maïs](fiche:huiles-graines)
@@ -61,6 +62,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Oméga-3** (en : *omega-3 fatty acids*) : Acides gras polyinsaturés. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Omelette roulée** : Repliée en trois. → [Omelettes et œufs brouillés](fiche:omelettes-oeufs-brouilles)
 - **Omoplate** : Os plat de l'épaule. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
+- **Orangette** : Bâtonnet d'écorce d'orange confite enrobé de chocolat. → [Rochers, roses des sables, mendiants et orangettes](fiche:rochers-mendiants-orangettes)
 - **Ordonnancement** : Organisation des tâches dans le temps. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine), [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat), [Organiser son poste de travail](fiche:organisation-poste), [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
 - **Origanum syriacum** : Herbe za'atar. → [Le za'atar](fiche:zaatar)
 - **Ortie** (en : *nettle*) : Plante piquante comestible cuite. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)

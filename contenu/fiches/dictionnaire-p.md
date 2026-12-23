@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 188 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 191 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -79,6 +79,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pectinidés** : Famille de la Saint-Jacques et des pétoncles. → [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
 - **Pédoncule** : Petite queue qui relie le fruit à la plante. → [Le poivre long et le cubèbe](fiche:poivre-long-cubebe), [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments)
 - **Pedro Ximénez (PX)** : Cépage de vins très doux. → [Le vinaigre de Xérès (Vinagre de Jerez, AOP)](fiche:vinaigre-xeres)
+- **Peigne** : Spatule dentée pour faire des stries. → [Les décors en chocolat](fiche:decors-en-chocolat)
 - **Peler** (en : *to skin*) : Retirer la peau. → [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit)
 - **Peler à vif** (en : *to peel to the flesh*) : Retirer écorce et peau blanche au couteau. → [Les agrumes](fiche:agrumes-produit)
 - **Pelle à brie** (en : *brie shovel*) : Grande pelle perforée pour mouler le caillé. → [Le brie de Meaux (AOP)](fiche:brie-de-meaux)
@@ -108,7 +109,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Piccata** (en : *piccata*) : Petite escalope fine, vite sautée. → [Le veau](fiche:veau)
 - **Pickles** : Légumes conservés au vinaigre ou en saumure. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles)
 - **Pico de gallo** : Salsa crue mexicaine. → [La coriandre (feuilles)](fiche:coriandre)
+- **Pièce artistique** : Construction décorative en chocolat. → [Les pièces artistiques en chocolat](fiche:pieces-chocolat-artistiques)
 - **Pièce montée** : Grande construction décorative en pâtisserie et en sucre (aujourd'hui, surtout la pyramide de choux des mariages). → [Antonin Carême](fiche:antonin-careme)
+- **Pied** : Flaque de chocolat autour de la base d'un bonbon. → [Mouler, tremper et enrober au chocolat](fiche:mouler-enrober-chocolat)
 - **Pieuvre** : Autre nom du poulpe. → [Le poulpe : attendrir et cuire](fiche:le-poulpe)
 - **Pilaf** (en : *pilaf, pilau*) : Riz nacré puis cuit à couvert dans un bouillon mesuré. → [Le riz](fiche:riz-produit)
 - **Pilat** : Massif au sud de Saint-Étienne. → [La rigotte de Condrieu (AOP)](fiche:rigotte-de-condrieu)
@@ -126,7 +129,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Piquer** : Introduire de petits lardons en surface. → [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
 - **Pirão** : Bouillie de farine de manioc cuite dans un bouillon de poisson. → [Le Brésil](fiche:bresil)
 - **Pissenlit** (en : *dandelion*) : Feuilles amères de printemps. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
-- **Pistoles** : Pastilles de chocolat. → [Chocolat, ganache et tempérage](fiche:ganache-chocolat)
+- **Pistoles**, **callets** : Pastilles de chocolat. → [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
 - **Pistou** : Sauce provençale au basilic, sans pignons. → [Le basilic](fiche:basilic)
 - **Pithiviers** : Feuilleté rond garni de crème d'amande. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
 - **Placenta** : Membrane blanche intérieure, la plus piquante. → [Les piments](fiche:les-piments), [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments)
