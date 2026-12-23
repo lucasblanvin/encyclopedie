@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 104 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -35,7 +35,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Abats blancs** : Ris, cervelle, tête, pieds, tripes, amourettes. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
 - **Abats rouges** : Foie, rognons, cœur, langue, joues, mou. → [Préparer les abats rouges : foie, rognons, cœur, langue, joues](fiche:preparer-abats-rouges)
 - **Abattis** : Foie, cœur, gésier, cou, ailerons. → [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille)
-- **Abricoter** : Napper de nappage ou de confiture d'abricot. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes), [Pâte à savarin et pâte à baba](fiche:savarin-baba)
+- **Abricoter** : Napper de nappage ou de confiture d'abricot. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes), [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages), [Pâte à savarin et pâte à baba](fiche:savarin-baba)
 - **Achar** : Pickle (fruits ou légumes au sel, à l'huile et aux épices). → [L'Inde](fiche:inde)
 - **Achiote** : Roucou. → [Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou), [Le roucou (achiote)](fiche:roucou)
 - **Acide érucique** : Acide gras du colza ancien, réduit par sélection. → [Les huiles de graines : tournesol, colza, arachide, pépins de raisin, maïs](fiche:huiles-graines)
@@ -47,6 +47,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Affineur** : Celui qui fait vieillir les meules en cave. → [Le comté (AOP)](fiche:comte)
 - **Affleurement** : La crème remonte d'elle-même à la surface du lait au repos. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Aflatoxine** (en : *aflatoxin*) : Toxine de moisissure. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
+- **Agar-agar** : Gélifiant d'algue. → [Pâte à bombe, sabayon, bavarois et appareils à mousse](fiche:pate-bombe-appareils-mousse)
 - **Agrément sanitaire** : Autorisation spéciale pour certaines activités (cuisines centrales, ateliers de transformation). → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Ahumado** : Fumé. → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Aide culinaire** : Produit qui facilite une préparation (fond, roux). → [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)

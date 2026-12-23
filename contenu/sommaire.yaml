@@ -585,10 +585,10 @@ livres:
       fiches: [pate-brisee, pate-sucree-sablee, pate-feuilletee, pate-a-choux, savarin-baba, pate-crepes-frire]
     - id: p-biscuits
       titre: Biscuits
-      fiches: [genoise, biscuits]
+      fiches: [genoise, biscuits, biscuits-joconde-dacquoise]
     - id: p-cremes
       titre: Crèmes
-      fiches: [creme-patissiere, creme-anglaise, creme-chantilly, creme-amande-frangipane, creme-au-beurre]
+      fiches: [creme-patissiere, creme-anglaise, creme-chantilly, creme-amande-frangipane, creme-au-beurre, cremes-legeres]
     - id: p-meringues
       titre: Meringues
       fiches: [meringues]
@@ -597,7 +597,7 @@ livres:
       fiches: [sirops-caramel]
     - id: glacages
       titre: Appareils, glaçages et nappages
-      fiches: []
+      fiches: [glacages-nappages, pate-bombe-appareils-mousse]
   - id: chocolat
     titre: Le chocolat
     icone: patisserie

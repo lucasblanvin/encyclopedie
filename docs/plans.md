@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base, Poissons et fruits de mer, Viandes, volailles et gibier, Les cuissons, Fonds, sauces et potages, Farces, appareils et pâtes salées : complètes (sauf recettes de chefs en attente de portrait) ; le livre Les techniques est donc terminé ; La pâtisserie et la boulangerie › en cours : Les bases (inventaire du 22/12/2026) |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base, Poissons et fruits de mer, Viandes, volailles et gibier, Les cuissons, Fonds, sauces et potages, Farces, appareils et pâtes salées : complètes (sauf recettes de chefs en attente de portrait) ; le livre Les techniques est donc terminé ; La pâtisserie et la boulangerie › Les bases : complète ; prochain : la partie suivante de la pâtisserie |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -302,12 +302,12 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | --- | --- | --- |
 | Pâtes | Pâte brisée ; Pâte sucrée et sablée ; Pâte feuilletée ; Pâte à choux ; Savarin et baba ; Pâtes à crêpes, à gaufres et à frire (réécrire) | Fait (22/12/2026) |
 | Biscuits | Génoise ; Biscuits à œufs séparés (réécrire) | Fait (22/12/2026) |
-| Biscuits | Biscuit Joconde, dacquoise et succès (créer) | À créer |
+| Biscuits | Biscuit Joconde, dacquoise et succès (créer) | Fait (23/12/2026) |
 | Crèmes | Crème pâtissière ; Crème anglaise ; Crème fouettée et Chantilly ; Crème d'amande et frangipane ; Crème au beurre (réécrire) | Fait (22/12/2026) |
-| Crèmes | Crèmes légères : mousseline, diplomate, chiboust (créer) | À créer |
+| Crèmes | Crèmes légères : mousseline, diplomate, chiboust (créer) | Fait (23/12/2026) |
 | Meringues | Les meringues (réécrire) | Fait (22/12/2026) |
 | Sucre cuit et caramel | Sirops, cuisson du sucre et caramel (réécrire) | Fait (22/12/2026) |
-| Appareils, glaçages et nappages | Glaçages (fondant, glace royale, glaçage miroir) ; Nappages, sirops d'imbibage et sauces de dessert ; Pâte à bombe, sabayon et appareils à mousse (créer) | À créer |
+| Appareils, glaçages et nappages | Glaçages, nappages et sauces de dessert ; Pâte à bombe, sabayon, bavarois et appareils à mousse (créer ; les sirops d'imbibage sont dans Sirops et caramel) | Fait (23/12/2026) |
 
 ## 2. Cahier des charges — le contenu
 
@@ -358,6 +358,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 23/12/2026 | 4 | Pâtisserie › Les bases, lot 3 (4 fiches créées) : Biscuit Joconde et dacquoise, Crèmes légères, Glaçages et nappages, Pâte à bombe et appareils à mousse (sources : académies de Versailles et de Bordeaux, Lactalis, Delagrave, Callebaut, Escoffier). Partie Les bases complète (19 fiches) |
 | 22/12/2026 | 4 | Pâtisserie › Les bases, lot 2 (7 fiches) : crème pâtissière, crème anglaise, Chantilly, crème d'amande et frangipane, crème au beurre, meringues, sirops et caramel refaits |
 | 22/12/2026 | 4 | Pâtisserie › Les bases : inventaire (21 fiches) et lot 1 (8 fiches) : pâte brisée, pâte sucrée et sablée, pâte feuilletée, pâte à choux, savarin et baba, pâtes à crêpes et à frire, génoise, biscuits refaits (Escoffier) |
 | 22/12/2026 | 4 | Farces, appareils et pâtes salées : inventaire et lot unique (10 fiches) : Les farces, Appareils à crème prise, Marinades, Pâtes fraîches, Gnocchis de Thomas Keller refaits ; créés : Farces fines et quenelles, Duxelles et farce à gratin, Appareils à croquettes et soufflés, Les gnocchis, La pâte à pâté. Paner et enrober déplacée dans le chapitre Pâtes à frire et panures. Restent 2 recettes de chefs en attente de portrait |

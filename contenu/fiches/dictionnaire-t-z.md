@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 146 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 147 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -29,6 +29,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tamiser** (en : *to sift*) : Passer au tamis. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Tamponner** (en : *to dot with butter*) : Passer du beurre sur une sauce pour éviter la peau. → [Les roux (blanc, blond, brun)](fiche:roux), [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Tanin** : Molécule astringente qui servait à tanner les cuirs. → [Le sumac](fiche:sumac)
+- **Tant pour tant** : Poids égal de poudre d'amande et de sucre glace. → [Biscuit Joconde, dacquoise et biscuits meringués](fiche:biscuits-joconde-dacquoise)
 - **Tapa, pintxo, ración** : Petite portion ; bouchée sur pain (Pays basque) ; portion à partager. → [L'Espagne](fiche:espagne)
 - **Taquería** : Échoppe de tacos. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Tarama** (en : *taramasalata*) : Crème d'œufs de cabillaud. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)

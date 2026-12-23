@@ -180,7 +180,7 @@ Les proportions des crèmes mousseline et diplomate sont des repères du manuel.
 
 ## Voir aussi {.voir}
 
-- [La crème anglaise](fiche:creme-anglaise) · [La pâte à choux](fiche:pate-a-choux) · [La pâte feuilletée](fiche:pate-feuilletee) · [Les meringues](fiche:meringues) · [La Chantilly](fiche:creme-chantilly)
+- [La crème anglaise](fiche:creme-anglaise) · [Les crèmes légères](fiche:cremes-legeres) · [La pâte à choux](fiche:pate-a-choux) · [La pâte feuilletée](fiche:pate-feuilletee) · [Les meringues](fiche:meringues) · [La Chantilly](fiche:creme-chantilly)
 
 ## À retenir {.retenir}
 

@@ -1,6 +1,13 @@
 {
- "version": "aadf151a88",
+ "version": "67b50a984f",
  "nouveautes": [
+  {
+   "date": "2026-12-23",
+   "titre": "La pâtisserie (3) : la partie Les bases est terminée",
+   "details": [
+    "Nouvelles : biscuit Joconde, dacquoise et biscuits meringués ; crèmes légères (mousseline, diplomate, chiboust) ; glaçages, nappages et sauces de dessert ; pâte à bombe, sabayon, bavarois et mousses"
+   ]
+  },
   {
    "date": "2026-12-22",
    "titre": "La pâtisserie (2) : les crèmes, les meringues et le sucre cuit repris",
@@ -1671,5 +1678,5 @@
    ]
   }
  ],
- "fiches": 684
+ "fiches": 688
 }

@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 58 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -21,6 +21,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Nam pla** : Sauce de poisson. → [La Thaïlande](fiche:thailande)
 - **Œnanthe safranée** (en : *hemlock water dropwort*) : Plante mortelle confondue avec la carotte sauvage. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Nantua** : Sauce aux écrevisses. → [Préparer et cuire les crustacés : choisir, court-bouillon, décortiquer](fiche:preparer-crustaces)
+- **Nappage** : Gelée brillante de finition. → [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages)
 - **Nappant** (en : *coating*) : Se dit d'une sauce assez épaisse pour couvrir le dos d'une cuillère. → [Les roux (blanc, blond, brun)](fiche:roux)
 - **Nappe** : Consistance d'une sauce ou d'une crème qui recouvre le dos d'une cuillère (crème anglaise « à la nappe »). → [Crème anglaise](fiche:creme-anglaise)
 - **Napper** : Recouvrir d'une sauce. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson)

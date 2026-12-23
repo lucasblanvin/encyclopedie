@@ -125,7 +125,7 @@ Repère : 200 g de sucre, 20 cL de crème, 60 à 80 g de beurre demi-sel (repèr
 
 ## Voir aussi {.voir}
 
-- [Les meringues](fiche:meringues) · [La crème caramel](fiche:creme-caramel) · [Savarin et baba](fiche:savarin-baba) · [Ce que la chaleur fait aux aliments](fiche:reactions-cuisson)
+- [Les meringues](fiche:meringues) · [Glaçages et nappages](fiche:glacages-nappages) · [La crème caramel](fiche:creme-caramel) · [Savarin et baba](fiche:savarin-baba) · [Ce que la chaleur fait aux aliments](fiche:reactions-cuisson)
 
 ## À retenir {.retenir}
 

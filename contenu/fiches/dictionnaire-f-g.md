@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 176 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 178 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -75,7 +75,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fond brun** (en : *brown stock*) : Fond dont les os et la garniture sont d'abord colorés au four ou au sautoir. → [Fond brun de veau](fiche:fond-brun-veau)
 - **Fond d'artichaut** : Base charnue, sans feuilles ni foin. → [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Fond de poêlage** : Sauce faite avec les sucs et la matignon. → [Poêler : à couvert, au four, sur matignon](fiche:poeler)
-- **Fondant** : Sucre cuit travaillé jusqu'à blanchir. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
+- **Fondant** : Sucre cuit travaillé jusqu'à blanchir. → [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Fondantes** : Cuites au four dans du fond. → [Les cuissons des pommes de terre : anglaise, purées, duchesse, sautées, tournées, gratins](fiche:pommes-de-terre-cuissons)
 - **Fonduta** : Fondue valdôtaine liée aux jaunes d'œufs. → [La fontina (AOP)](fiche:fontina)
 - **Fontaine** : Farine disposée en cercle, avec un creux au centre où l'on verse les liquides avant de mélanger. → [Le langres (AOP)](fiche:langres), [Faire des pâtes fraîches : pâte aux œufs, laminage, formes, raviolis](fiche:pates-fraiches), [Pâte brisée et pâte à foncer](fiche:pate-brisee)
@@ -149,8 +149,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Giraumon** : Potiron des Antilles. → [Le curry en poudre et le colombo](fiche:curry-colombo)
 - **Girolle** (en : *chanterelle, girolle*) : Champignon jaune à plis. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit), [La tête de moine (AOP)](fiche:tete-de-moine)
 - **Givre** : Cristaux de vanilline sur la gousse. → [La vanille](fiche:vanille)
+- **Glaçage miroir** : Glaçage brillant à la gélatine. → [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages)
 - **Glace** (en : *glaze*) : Fond réduit sirupeux. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
 - **Glace de viande** : Fond brun réduit jusqu'à une consistance sirupeuse, qui se fige en refroidissant. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
+- **Glace royale** : Blanc d'œuf et sucre glace. → [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages)
 - **Glacer** : Rendre brillant (légumes, viande, sauce dorée à la salamandre, glaçage). → [Papillote, étuver et glacer : les cuissons à l'étouffée](fiche:papillote-etuver), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson), [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
 - **Glacer à blanc** (en : *to glaze without colouring*) : Cuire des légumes avec un peu d'eau, de beurre et de sucre jusqu'à évaporation, pour les enrober d'une pellicule brillante sans coloration. → [Les légumes racines et tubercules](fiche:legumes-racines), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
 - **Glacer à brun** : Comme glacer à blanc, mais en poursuivant jusqu'à une légère coloration caramélisée. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)

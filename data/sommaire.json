@@ -6880,7 +6880,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       },
       {
        "id": "papillote-etuver",
@@ -6899,7 +6900,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -6960,7 +6962,8 @@
        ],
        "numero": 662,
        "difficulte": 3,
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -7027,7 +7030,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -7094,7 +7098,8 @@
        "marques": [
         "classique"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -7220,7 +7225,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -7268,7 +7274,8 @@
         "examen",
         "classique"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -7314,7 +7321,8 @@
         "examen",
         "classique"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -7400,7 +7408,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       }
      ]
     }
@@ -7506,7 +7515,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       },
       {
        "id": "fumet-poisson",
@@ -7586,7 +7596,8 @@
         "classique",
         "BP"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -7857,7 +7868,8 @@
         "classique",
         "BP"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -7881,7 +7893,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       },
       {
        "id": "sauce-hollandaise",
@@ -8045,7 +8058,8 @@
         "examen",
         "classique"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -8063,7 +8077,8 @@
         "toute-annee"
        ],
        "numero": 678,
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       },
       {
        "id": "sauce-vierge",
@@ -8093,7 +8108,8 @@
         "toute-annee"
        ],
        "numero": 679,
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       },
       {
        "id": "chimichurri-mallmann",
@@ -8177,7 +8193,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       },
       {
        "id": "consomme",
@@ -8201,7 +8218,8 @@
         "chefrec",
         "classique"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       },
       {
        "id": "potages-lies",
@@ -8222,7 +8240,8 @@
         "examen",
         "classique"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       },
       {
        "id": "soupes-potages-tailles",
@@ -8241,7 +8260,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       }
      ]
     }
@@ -8301,7 +8321,8 @@
         "examen",
         "classique"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       },
       {
        "id": "duxelles-farce-gratin",
@@ -8322,7 +8343,8 @@
         "examen",
         "classique"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -8370,7 +8392,8 @@
         "examen",
         "classique"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       },
       {
        "id": "marinades",
@@ -8416,7 +8439,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -8464,7 +8488,8 @@
         "examen",
         "classique"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       },
       {
        "id": "gnocchis-keller",
@@ -8539,7 +8564,8 @@
         "chefrec",
         "classique"
        ],
-       "publie": "2026-12-22"
+       "publie": "2026-12-22",
+       "revu": "2026-12-23"
       }
      ]
     }
@@ -8740,6 +8766,26 @@
         "classique"
        ],
        "revu": "2026-12-22"
+      },
+      {
+       "id": "biscuits-joconde-dacquoise",
+       "titre": "Biscuit Joconde, dacquoise et biscuits meringués",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Les biscuits aux poudres de fruits secs : le biscuit Joconde (tant pour tant, œufs entiers, blancs, beurre) de l'opéra et des bûches, la dacquoise et le biscuit moelleux amande, les biscuits meringués séchés (succès, progrès, japonais) ; gestes, cuissons, usages.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 685,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "classique",
+        "BP"
+       ],
+       "publie": "2026-12-23"
       }
      ]
     },
@@ -8854,6 +8900,25 @@
         "classique"
        ],
        "revu": "2026-12-22"
+      },
+      {
+       "id": "cremes-legeres",
+       "titre": "Les crèmes légères : mousseline, diplomate, chiboust",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les crèmes dérivées de la crème pâtissière : la mousseline (émulsionnée au beurre), la diplomate (allégée de crème fouettée, gélifiée), la chiboust (allégée de meringue italienne, héritière de la crème Saint-Honoré d'Escoffier) ; proportions, gestes, températures, usages et hygiène.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 686,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "classique"
+       ],
+       "publie": "2026-12-23"
       }
      ]
     },
@@ -8914,7 +8979,47 @@
     {
      "id": "glacages",
      "titre": "Appareils, glaçages et nappages",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "glacages-nappages",
+       "titre": "Glaçages, nappages et sauces de dessert",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les finitions de la pâtisserie : le fondant d'Escoffier et son emploi, la glace royale, le glaçage au sucre glace, le glaçage miroir au chocolat d'un chocolatier professionnel, les nappages (abricot d'Escoffier, groseille, nappage neutre) et les sauces de dessert (sauce abricot, coulis).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 687,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "classique"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "pate-bombe-appareils-mousse",
+       "titre": "Pâte à bombe, sabayon, bavarois et appareils à mousse",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Les bases aérées des entremets et desserts glacés : la pâte à bombe (jaunes et sirop cuit), le sabayon, le bavarois d'Escoffier (crème anglaise, gélatine, crème fouettée), les mousses (base, gélifiant, crème fouettée ou meringue), les parfaits glacés ; la gélatine et ses règles.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 688,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "classique",
+        "BP"
+       ],
+       "publie": "2026-12-23"
+      }
+     ]
     }
    ]
   },
@@ -13895,7 +14000,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 104 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13917,7 +14022,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 211 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 212 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13928,7 +14033,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13950,7 +14055,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 176 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 178 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13961,7 +14066,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 118 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 119 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13983,7 +14088,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 57 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 58 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -13994,7 +14099,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 187 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 188 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14016,7 +14121,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 125 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 126 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14027,7 +14132,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 146 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 147 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

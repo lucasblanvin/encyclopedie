@@ -109,7 +109,7 @@ Moule beurré et poudré de sucre ou de fécule ; four doux (environ 160 à 170 
 
 ## Voir aussi {.voir}
 
-- [La génoise](fiche:genoise) · [Les meringues](fiche:meringues) · [La crème anglaise](fiche:creme-anglaise) · [La crème au beurre](fiche:creme-au-beurre)
+- [La génoise](fiche:genoise) · [Joconde et dacquoise](fiche:biscuits-joconde-dacquoise) · [Les meringues](fiche:meringues) · [La crème anglaise](fiche:creme-anglaise) · [La crème au beurre](fiche:creme-au-beurre)
 
 ## À retenir {.retenir}
 
