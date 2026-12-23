@@ -56,6 +56,7 @@ bleu-des-causses: {publie: 2026-12-18, revu: 2026-12-19}
 bleu-du-vercors-sassenage: {publie: 2026-12-18, revu: 2026-12-19}
 boeuf-bourguignon: {publie: avant-reprise}
 boeuf-produit: {publie: 2026-12-17, revu: 2026-12-18}
+bombes-parfaits-glaces: {publie: 2026-12-23}
 bonbons-chocolat: {publie: 2026-12-23}
 bouillabaisse-passedat: {publie: avant-reprise}
 bouillon-legumes: {publie: avant-reprise, revu: 2026-12-22}
@@ -136,6 +137,7 @@ coriandre-longue: {publie: 2026-12-19, revu: 2026-12-20}
 costoletta-milanese: {publie: avant-reprise}
 cote-porc-charcutiere: {publie: avant-reprise}
 coulis-compotes: {publie: avant-reprise}
+coupes-peche-melba: {publie: 2026-12-23}
 courges-produit: {publie: 2026-12-17, revu: 2026-12-18}
 court-bouillon-nage: {publie: avant-reprise, revu: 2026-12-22}
 couscous-medfoun: {publie: avant-reprise}
@@ -148,6 +150,7 @@ creme-caramel: {publie: avant-reprise}
 creme-chantilly: {publie: avant-reprise, revu: 2026-12-22}
 creme-glacee-vanille-gaudin: {publie: avant-reprise}
 creme-patissiere: {publie: avant-reprise, revu: 2026-12-22}
+cremes-glacees: {publie: 2026-12-23}
 cremes-legeres: {publie: 2026-12-23}
 croissant-kayser: {publie: avant-reprise}
 croque-monsieur-brahimi: {publie: avant-reprise}
@@ -203,11 +206,12 @@ epaississants-gelifiants: {publie: 2026-12-19, revu: 2026-12-20}
 epices-afrique: {publie: avant-reprise, revu: 2026-12-19}
 epices-bases: {publie: avant-reprise, revu: 2026-12-19}
 epoisses: {publie: avant-reprise, revu: 2026-12-18}
+equilibrer-glaces: {publie: 2026-12-23}
 escaloper-emincer-champignons: {publie: 2026-12-20, revu: 2026-12-22}
 espagne: {publie: avant-reprise}
 estragon: {publie: 2026-12-19, revu: 2026-12-20}
 examen-cap-cuisine: {publie: avant-reprise}
-faire-glaces-sorbets: {publie: avant-reprise}
+faire-glaces-sorbets: {publie: avant-reprise, revu: 2026-12-23}
 faire-son-levain: {publie: avant-reprise}
 falafel-ottolenghi: {publie: avant-reprise}
 far-breton-pavoine: {publie: avant-reprise}
@@ -611,8 +615,9 @@ sirops-caramel: {publie: avant-reprise, revu: 2026-12-22}
 sole-bonne-femme: {publie: avant-reprise}
 sole-meuniere: {publie: avant-reprise}
 som-tam: {publie: avant-reprise}
-sorbet-chocolat-herme: {publie: avant-reprise}
+sorbet-chocolat-herme: {publie: avant-reprise, revu: 2026-12-23}
 sorbet-citron-vert-basilic-herme: {publie: avant-reprise}
+sorbets-granites: {publie: 2026-12-23}
 soumaintrain: {publie: 2026-12-18, revu: 2026-12-19}
 soupe-vge-bocuse: {publie: avant-reprise}
 soupes-potages-tailles: {publie: 2026-12-22, revu: 2026-12-23}

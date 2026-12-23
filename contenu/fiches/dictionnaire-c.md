@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 218 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 220 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -94,7 +94,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cheddaring** : Empilage et retournement des blocs de caillé. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier)
 - **Cheminée** : Trou dans le couvercle d'un pâté, pour la vapeur et la gelée. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate)
-- **Chemiser** : Tapisser un moule d'une couche de gelée. → [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Mouler, tremper et enrober au chocolat](fiche:mouler-enrober-chocolat)
+- **Chemiser** : Tapisser un moule. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Mouler, tremper et enrober au chocolat](fiche:mouler-enrober-chocolat)
 - **Chéneau** : Gouttière, ici en bois d'épicéa, où s'égouttent les fourmes. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
 - **Chermoula** : Marinade maghrébine aux herbes et aux épices. → [La coriandre (feuilles)](fiche:coriandre)
 - **Chhena** : Caillé frais non pressé. → [Le paneer et les fromages frais du monde](fiche:paneer)
@@ -107,7 +107,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chili powder** : Mélange américain (piment, cumin, origan). → [Le piment de Cayenne](fiche:piment-cayenne)
 - **Chinois** : Passoire conique à maille fine, pour filtrer fonds et sauces. → [La verveine citronnelle et la mélisse](fiche:verveine-melisse), [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Chinois étamine** (en : *fine conical strainer*) : Passoire conique à maille très fine. → [Fond blanc de veau](fiche:fond-blanc-veau)
-- **Chinoiser** : Passer au chinois.
+- **Chinoiser** : Passer au chinois. → [Les crèmes glacées : vanille, chocolat, café, pistache, praliné](fiche:cremes-glacees)
 - **Chipiron** : Petit calamar (Pays basque). → [Préparer les céphalopodes : calamar, seiche, encre](fiche:preparer-cephalopodes)
 - **Chipiron**, **supion** (en : *baby squid, baby cuttlefish*) : Noms régionaux des petits calmars et seiches. → [Les céphalopodes : seiche, calmar, encornet, poulpe](fiche:cephalopodes-produit)
 - **Chlorophylle** : Pigment vert. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
@@ -173,6 +173,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Coumarine** : Molécule odorante de la casse, à limiter. → [La cannelle](fiche:cannelle), [La fève tonka](fiche:feve-tonka), [Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou)
 - **Coumarou** : Autre nom de la tonka. → [La fève tonka](fiche:feve-tonka)
 - **Coup de feu** : Pointe du service. → [Le service, les annonces et la mise en place](fiche:annonces-service), [La sécurité au travail en cuisine](fiche:securite-cuisine)
+- **Coupe glacée** : Dessert de glace, fruits et sauce servi en coupe. → [Coupes glacées : pêche Melba, poire Hélène, Dame blanche](fiche:coupes-peche-melba)
 - **Courge d'été** (en : *summer squash*) : Courge cueillie jeune, à peau tendre (courgette, pâtisson). → [Les courges](fiche:courges-produit)
 - **Courge d'hiver** (en : *winter squash*) : Courge récoltée mûre, à peau dure, qui se conserve. → [Les courges](fiche:courges-produit)
 - **Couronne** : Deux carrés courbés et réunis. → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
@@ -215,6 +216,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cueillette** (en : *foraging*) : Ramassage des plantes sauvages. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Cueva** : Grotte. → [Le cabrales (AOP)](fiche:cabrales)
 - **Cuire à blanc** (en : *to cook à blanc, without colour*) : Cuire sans coloration (beurre, citron, eau). → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit), [Pâte brisée et pâte à foncer](fiche:pate-brisee)
+- **Cuire à la nappe** : Cuire une crème jusqu'à ce qu'elle nappe la spatule. → [Les crèmes glacées : vanille, chocolat, café, pistache, praliné](fiche:cremes-glacees)
 - **Cuisine d'auteur** : Cuisine très personnelle, signée par son chef. → [Pierre Gagnaire](fiche:pierre-gagnaire)
 - **Cuisine gourmande** : Sa cuisine généreuse, pour le plaisir. → [Michel Guérard](fiche:michel-guerard)
 - **Cuisine minceur** : Cuisine pauvre en graisses et en sucres, inventée par Guérard. → [Michel Guérard](fiche:michel-guerard)

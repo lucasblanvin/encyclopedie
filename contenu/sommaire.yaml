@@ -636,16 +636,16 @@ livres:
     chapitres:
     - id: equilibrer-glace
       titre: Équilibrer une glace
-      fiches: [faire-glaces-sorbets]
+      fiches: [faire-glaces-sorbets, equilibrer-glaces]
     - id: cremes-glacees
       titre: Crèmes glacées
-      fiches: [creme-glacee-vanille-gaudin]
+      fiches: [cremes-glacees, creme-glacee-vanille-gaudin]
     - id: sorbets
       titre: Sorbets
-      fiches: [sorbet-chocolat-herme, sorbet-citron-vert-basilic-herme]
+      fiches: [sorbets-granites, sorbet-chocolat-herme, sorbet-citron-vert-basilic-herme]
     - id: desserts-glaces
       titre: Desserts glacés
-      fiches: []
+      fiches: [bombes-parfaits-glaces, coupes-peche-melba]
   - id: entremets
     titre: Entremets
     icone: patisserie

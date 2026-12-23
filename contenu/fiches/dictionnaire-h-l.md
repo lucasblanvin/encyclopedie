@@ -49,7 +49,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Œillet** : Bassin d'argile où le sel cristallise. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
 - **Imbiber** : Humecter de sirop. → [Génoise](fiche:genoise), [Pâte à savarin et pâte à baba](fiche:savarin-baba)
 - **Indice de remplissage** (en : *meat index*) : Rapport entre le poids de chair et le poids total. → [Les huîtres](fiche:les-huitres)
-- **Infuser** (en : *to infuse*) : Laisser des aromates dans un liquide chaud hors du feu. → [Bouillon de légumes aromatique](fiche:bouillon-legumes)
+- **Infuser** (en : *to infuse*) : Laisser des aromates dans un liquide chaud hors du feu. → [Bouillon de légumes aromatique](fiche:bouillon-legumes), [Les crèmes glacées : vanille, chocolat, café, pistache, praliné](fiche:cremes-glacees)
 - **Injera** : Galette de teff fermentée. → [Le berbéré](fiche:berbere)
 - **Insert** : Élément placé au cœur d'un entremets. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses), [Ganaches montées et crémeux au chocolat](fiche:ganaches-montees-cremeux), [Philippe Conticini](fiche:philippe-conticini)
 - **Intérieur** : Centre d'un bonbon. → [Les bonbons de chocolat : moulés et enrobés](fiche:bonbons-chocolat)

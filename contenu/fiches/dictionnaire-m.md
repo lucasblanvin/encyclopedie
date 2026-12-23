@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 117 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 119 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -60,6 +60,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mastic** : Résine du pistachier lentisque de Chios. → [Le mahaleb](fiche:mahaleb)
 - **Matelote** (en : *matelote, fish stew in wine*) : Poissons de rivière cuits au vin. → [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit), [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
 - **Matignon** : Légumes émincés fondus au beurre. → [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin), [Poêler : à couvert, au four, sur matignon](fiche:poeler), [Les taillages des légumes](fiche:taillages-legumes)
+- **Maturation** : Repos du mix au froid avant turbinage. → [Faire des glaces et des sorbets](fiche:faire-glaces-sorbets)
 - **Maturation**, **rassis** (en : *ageing*) : Attendrissement naturel de la viande au froid. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Mature**, **extra mature**, **vintage** : De plus en plus affiné (repère du manuel). → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Mayonnaise** : Sauce émulsionnée froide : huile montée sur jaune d'œuf, moutarde et vinaigre ou citron. → [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
@@ -90,6 +91,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Miroir** : Œuf au plat au jaune voilé de beurre. → [Les cuissons des œufs : coque, mollet, dur, poché, cocotte, au plat](fiche:oeufs-cuissons)
 - **Mise en demeure** : Obligation officielle de corriger dans un délai. → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Mise en place** : Préparation de tout ce qui est nécessaire avant de produire. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat), [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro), [Organiser son poste de travail](fiche:organisation-poste)
+- **Mix** : Mélange liquide avant turbinage. → [Faire des glaces et des sorbets](fiche:faire-glaces-sorbets)
 - **Moelle** : Graisse de l'intérieur des os à moelle. → [L'espagnole et les sauces brunes](fiche:sauces-brunes)
 - **MOF** : Meilleur Ouvrier de France, titre décerné par un concours d'excellence professionnelle. → [Paul Bocuse](fiche:paul-bocuse)
 - **Moitié-moitié** : Fondue gruyère et vacherin fribourgeois. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere), [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
@@ -98,7 +100,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Molinillo** : Moussoir mexicain en bois. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Mollet** : Blanc pris, jaune coulant. → [Les cuissons des œufs : coque, mollet, dur, poché, cocotte, au plat](fiche:oeufs-cuissons)
 - **Monascus** : Moisissure qui colore le riz en rouge. → [Les vinaigres d'Asie : riz, Zhenjiang, Shanxi, Sichuan](fiche:vinaigres-asie)
-- **Monder** (en : *to peel, to skin*) : Retirer la peau après un passage dans l'eau bouillante. → [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise), [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit), [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
+- **Monder** (en : *to peel, to skin*) : Retirer la peau après un passage dans l'eau bouillante. → [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise), [Coupes glacées : pêche Melba, poire Hélène, Dame blanche](fiche:coupes-peche-melba), [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit), [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Monofloral** : Issu surtout d'une plante. → [Le miel](fiche:le-miel)
 - **Montbéliarde** : Race laitière de l'Est de la France. → [Le morbier (AOP)](fiche:morbier)
 - **Monter** : Fouetter pour incorporer de l'air ; ou incorporer du beurre. → [La sauce hollandaise et ses dérivées](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)

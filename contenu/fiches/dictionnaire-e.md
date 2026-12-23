@@ -100,7 +100,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Examen initial** : Contrôle de la carcasse par un chasseur formé. → [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier)
 - **Exsudat** (en : *drip loss, purge*) : Liquide rendu par un produit qui décongèle. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Extraction** : Passage des arômes et des matières du café dans l'eau. → [Le café](fiche:le-cafe)
-- **Extrait sec** (en : *dry matter*) : Ce qui reste du fromage sans son eau. → [Le brillat-savarin (IGP)](fiche:brillat-savarin), [Les pâtes de fruits](fiche:pates-de-fruits)
+- **Extrait sec** (en : *dry matter*) : Ce qui reste du fromage sans son eau. → [Le brillat-savarin (IGP)](fiche:brillat-savarin), [Équilibrer une glace : sucres, extrait sec, PAC et POD](fiche:equilibrer-glaces), [Les pâtes de fruits](fiche:pates-de-fruits)
 - **Extravecchio** : Traditionnel de plus de 25 ans. → [Le vinaigre balsamique : Modène et Reggio Emilia (IGP et AOP)](fiche:vinaigre-balsamique)
 
 ## Sources {.sources}

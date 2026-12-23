@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 194 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 198 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -14,6 +14,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 ## P
 
+- **PAC** : Pouvoir anticongélant (saccharose = 100). → [Équilibrer une glace : sucres, extrait sec, PAC et POD](fiche:equilibrer-glaces)
 - **Pacific Rim** : Cuisine du Pacifique mêlant Asie, Amériques et Océanie. → [La cuisine fusion](fiche:cuisine-fusion)
 - **Pad** : Sauté. → [La Thaïlande](fiche:thailande)
 - **Padano** : De la plaine du Pô. → [Le grana padano (AOP)](fiche:grana-padano)
@@ -39,7 +40,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Paraffine** : Cire protectrice. → [L'édam (Edam Holland IGP)](fiche:edam)
 - **Paratha** : Pain feuilleté indien. → [L'ajowan](fiche:ajowan)
 - **Parer** : Retirer les parties inutiles. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets), [Les taillages des légumes](fiche:taillages-legumes)
-- **Parfait** : Dessert glacé non turbiné. → [Pâte à bombe, sabayon, bavarois et appareils à mousse](fiche:pate-bombe-appareils-mousse)
+- **Parfait** : Entremets glacé à base de jaunes, sirop et crème fouettée. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces), [Pâte à bombe, sabayon, bavarois et appareils à mousse](fiche:pate-bombe-appareils-mousse)
 - **Parmentier** (en : *Parmentier, with potatoes*) : Se dit d'un apprêt à base de pommes de terre. → [La pomme de terre](fiche:pomme-de-terre-produit), [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
 - **Parmesan** (en : *Parmesan*) : Traduction protégée dans l'Union européenne. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Parrilla** : Gril argentin ; **asado** : repas de viandes grillées. → [La cuisine au feu de bois et à la braise](fiche:cuisine-au-feu)
@@ -52,7 +53,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pasta all'uovo** : Pâte aux œufs. → [Faire des pâtes fraîches : pâte aux œufs, laminage, formes, raviolis](fiche:pates-fraiches)
 - **Pasta risottata** : Pâtes cuites comme un risotto. → [La cuisson des pâtes : al dente, eau, sel, finir dans la sauce](fiche:cuisson-pates)
 - **Pasteurisation** : Traitement thermique modéré qui réduit fortement le nombre de microbes. → [Pasteuriser et refroidir sous vide : couples temps-température, durées de vie](fiche:pasteuriser-sous-vide)
-- **Pasteuriser** (en : *to pasteurize*) : Chauffer modérément pour détruire les germes pathogènes. → [Le lait et les crèmes](fiche:lait-creme)
+- **Pasteuriser** (en : *to pasteurize*) : Chauffer pour détruire les microbes sans cuire. → [Faire des glaces et des sorbets](fiche:faire-glaces-sorbets), [Le lait et les crèmes](fiche:lait-creme)
 - **Pastillage** : Pâte de sucre glace et de gélatine (ou gomme), qui durcit en séchant ; sert aux décors. → [Antonin Carême](fiche:antonin-careme), [Pastillage et décors en sucre (filé, caramel, croquembouche)](fiche:pastillage-decors-sucre)
 - **Pastoreo** : Pâturage. → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Pâte à bombe** : Jaunes montés avec un sirop cuit. → [La crème au beurre](fiche:creme-au-beurre), [Pâte à bombe, sabayon, bavarois et appareils à mousse](fiche:pate-bombe-appareils-mousse)
@@ -93,6 +94,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Perler** : Laisser apparaître des gouttes de jus en surface. → [Contrôler la cuisson d'une viande : appoints, toucher, sonde, repos](fiche:controler-cuisson-viande)
 - **Persillade** (en : *persillade*) : Ail et persil hachés. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [Le persil](fiche:persil)
 - **Persillé** (en : *marbling*) : Pâte veinée de moisissures, qui rappellent le persil haché. → [Le roquefort (AOP)](fiche:roquefort), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
+- **Pèse-sirop**, **densimètre** : Mesure la concentration d'un sirop (degrés Baumé). → [Sorbets, granités, marquises et spooms](fiche:sorbets-granites)
 - **Pesto** : De *pestare*, piler. → [Le basilic](fiche:basilic)
 - **Pétale de tomate** (en : *tomato petal*) : Quartier de tomate mondé et épépiné. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
 - **Petisco** : Petite assiette à partager. → [Le Brésil](fiche:bresil)
@@ -150,7 +152,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **PNNS** : Programme national nutrition santé. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
 - **Poche à gravier** : Estomac du homard, à retirer. → [La sauce américaine et les coulis de crustacés](fiche:sauce-americaine)
 - **Poche à graviers** : Estomac, à retirer. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste)
-- **Pocher** (en : *to poach*) : Cuire dans un liquide frémissant. → [Les familles de fruits](fiche:fruits-familles), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes), [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur)
+- **Pocher** (en : *to poach*) : Cuire dans un liquide frémissant. → [Coupes glacées : pêche Melba, poire Hélène, Dame blanche](fiche:coupes-peche-melba), [Les familles de fruits](fiche:fruits-familles), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes), [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur)
+- **POD** : Pouvoir sucrant (saccharose = 100). → [Équilibrer une glace : sucres, extrait sec, PAC et POD](fiche:equilibrer-glaces)
 - **Poêler** : Cuire au four à couvert, au beurre, sur matignon. → [Poêler : à couvert, au four, sur matignon](fiche:poeler)
 - **Point de fumée** : Température où une graisse commence à fumer. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire), [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
 - **Pointage** : Première pousse de la pâte. → [Les levures et poudres levantes](fiche:levures-poudres-levantes), [Pâte à brioche](fiche:pate-brioche)
@@ -188,6 +191,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Poudrer** : Saupoudrer de sucre glace. → [Les biscuits à œufs séparés : à la cuillère, de Savoie, roulé](fiche:biscuits)
 - **Pousse** : Fermentation qui fait lever la pâte. → [Pâte à savarin et pâte à baba](fiche:savarin-baba)
 - **Poutargue**, **boutargue** (en : *bottarga*) : Œufs de mulet séchés. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
+- **Pralin** : Amandes caramélisées broyées. → [Les crèmes glacées : vanille, chocolat, café, pistache, praliné](fiche:cremes-glacees)
 - **Praliné** (en : *praline paste*) : Fruits secs caramélisés puis broyés. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)
 - **Précuire** : Cuire partiellement à l'avance. → [La cuisson des pâtes : al dente, eau, sel, finir dans la sauce](fiche:cuisson-pates)
 - **Prédominance lactique** : Caillé obtenu surtout par l'acidification. → [Le soumaintrain (IGP)](fiche:soumaintrain)

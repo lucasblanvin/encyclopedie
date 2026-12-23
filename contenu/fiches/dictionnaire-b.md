@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -63,6 +63,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Biodéchets** : Déchets alimentaires et végétaux biodégradables. → [Anti-gaspillage, déchets et cuisine durable](fiche:anti-gaspillage)
 - **Bird's eye** : Piment oiseau. → [Les piments d'Asie et du Cachemire](fiche:piments-asie-cachemire)
 - **Biscuit** : Pâte à œufs séparés. → [Les biscuits à œufs séparés : à la cuillère, de Savoie, roulé](fiche:biscuits)
+- **Biscuit glacé** : Entremets glacé en brique, coupé en tranches. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces)
 - **Biseauté** : Aux bords taillés en pente. → [Le selles-sur-cher (AOP)](fiche:selles-sur-cher)
 - **Bismillah** : « Au nom de Dieu », dit avant de manger. → [Le Maroc](fiche:maroc)
 - **Bisque** (en : *bisque*) : Potage de crustacés. → [Les crustacés (le produit)](fiche:les-crustaces), [Les potages : familles, règles et service](fiche:potages-classification), [Les potages liés : purées, coulis, bisques, veloutés, crèmes](fiche:potages-lies), [Préparer et cuire les crustacés : choisir, court-bouillon, décortiquer](fiche:preparer-crustaces)
@@ -79,6 +80,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Boerenkaas** : Fromage de ferme au lait cru. → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
 - **Boîte chaude** : Mont d'or cuit au four dans sa boîte. → [Le mont d'or ou vacherin du Haut-Doubs (AOP)](fiche:mont-d-or)
 - **Bol** : Boule. → [L'édam (Edam Holland IGP)](fiche:edam)
+- **Bombe** : Entremets glacé en dôme, chemisé de glace. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces)
 - **Bombe de froid** : Spray réfrigérant qui fige le chocolat instantanément. → [Les pièces artistiques en chocolat](fiche:pieces-chocolat-artistiques)
 - **Bon** : Ticket de commande. → [Le service, les annonces et la mise en place](fiche:annonces-service)
 - **Bon de commande** : Document qui passe commande des marchandises au fournisseur ou à l'économat. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)

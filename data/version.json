@@ -1,6 +1,14 @@
 {
- "version": "b0f583751d",
+ "version": "6f822a66da",
  "nouveautes": [
+  {
+   "date": "2026-12-23",
+   "titre": "La pâtisserie (6) : glaces et desserts glacés",
+   "details": [
+    "Refaites : faire des glaces et des sorbets ; le sorbet au chocolat de Pierre Hermé",
+    "Nouvelles : équilibrer une glace (PAC, POD), crèmes glacées et sorbets d'Escoffier, bombes, parfaits et soufflés glacés, pêche Melba et coupes glacées"
+   ]
+  },
   {
    "date": "2026-12-23",
    "titre": "La pâtisserie (5) : sucre et confiserie",
@@ -1694,5 +1702,5 @@
    ]
   }
  ],
- "fiches": 703
+ "fiches": 708
 }

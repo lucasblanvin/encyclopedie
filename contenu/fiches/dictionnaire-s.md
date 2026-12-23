@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 132 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -105,18 +105,22 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Son** (en : *bran*) : Enveloppes du grain. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Sonde** : Thermomètre à pointe. → [Contrôler la cuisson d'une viande : appoints, toucher, sonde, repos](fiche:controler-cuisson-viande), [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Sorbais**, **mignon**, **quart** : Formats réduits du maroilles. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
+- **Sorbet** : Glace sans produits laitiers. → [Sorbet au chocolat de Pierre Hermé](fiche:sorbet-chocolat-herme), [Sorbets, granités, marquises et spooms](fiche:sorbets-granites)
 - **Sot-l'y-laisse** : Petit muscle tendre sur le dos. → [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue)
 - **Sotolon** : Molécule à odeur de sirop d'érable. → [Le fenugrec](fiche:fenugrec)
 - **Souci** (en : *pot marigold, calendula*) : Fleur orange, pétales en salade. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Soufflé** : Appareil allégé de blancs montés, qui gonfle au four. → [Les appareils à croquettes, à soufflés et à beignets](fiche:appareils-croquettes-souffles)
+- **Soufflé glacé** : Appareil glacé qui dépasse de son moule. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces)
 - **Soumbala** : Graines de néré fermentées. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Sous vide** : Cuisson en sachet étanche, à basse température précise. → [Thomas Keller](fiche:thomas-keller)
 - **Soutirage à la toile** : Sortie du caillé de la cuve dans une toile. → [L'abondance (AOP)](fiche:abondance)
 - **Spanakopita** : Tourte grecque aux épinards et à la feta. → [La feta (AOP)](fiche:feta)
 - **Spécialité fromagère** : Produit à base de fromage dont la composition ne répond pas à la définition stricte d'un fromage (repère du manuel). → [La cancoillotte (IGP)](fiche:cancoillotte)
 - **Sphérification** : Technique qui enferme un liquide dans une fine membrane gélifiée (alginate et calcium). → [Ferran Adrià](fiche:ferran-adria)
+- **Spoom** : Sorbet très léger à la meringue. → [Sorbets, granités, marquises et spooms](fiche:sorbets-granites)
 - **Spore** : Forme très résistante d'une bactérie. → [Les conserves et l'appertisation](fiche:conserves-appertisation), [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [Pasteuriser et refroidir sous vide : couples temps-température, durées de vie](fiche:pasteuriser-sous-vide), [Les procédés de conservation](fiche:procedes-conservation)
 - **Sporophore** (en : *fruiting body*) : La partie visible du champignon, que l'on mange. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
+- **Stabilisant** : Produit qui retient l'eau libre. → [Équilibrer une glace : sucres, extrait sec, PAC et POD](fiche:equilibrer-glaces)
 - **Stagionatura** : Affinage. → [Le taleggio (AOP)](fiche:taleggio)
 - **STEC** : E. coli productrices de shigatoxines. → [La viande hachée et le tartare : hacher, sécurité, steak, tartare au couteau](fiche:viande-hachee-tartare)
 - **Stichelton** : Bleu au lait cru, sans droit au nom. → [Le stilton (AOP)](fiche:stilton)

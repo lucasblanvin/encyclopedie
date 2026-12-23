@@ -9363,12 +9363,35 @@
        "titre": "Faire des glaces et des sorbets",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "La différence entre crème glacée et sorbet, le rôle du sucre, de la matière grasse et des matières sèches, la base anglaise cuite à 82-85 °C, le refroidissement rapide, la maturation au froid, le turbinage, le stockage à -18 °C et les règles d'hygiène.",
+       "resume": "Les familles (crème glacée, glace aux œufs, sorbet, granité), le déroulé complet : préparer le mix (base anglaise à 82-85 °C ou sirop et fruit), pasteuriser, refroidir vite, maturer 12 h à +4 °C, turbiner, durcir, stocker à −18 °C, servir ; le rôle du sucre, de la matière grasse et de l'air, et les règles d'hygiène.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 128,
-       "difficulte": 2
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-23"
+      },
+      {
+       "id": "equilibrer-glaces",
+       "titre": "Équilibrer une glace : sucres, extrait sec, PAC et POD",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Comprendre et calculer une recette de glace : l'extrait sec, le pouvoir sucrant (POD) et le pouvoir anticongélant (PAC) de chaque sucre (saccharose, dextrose, sucre inverti, miel, glucoses), le rôle du lait en poudre et des stabilisants (0,2 à 0,5 %), le foisonnement, et la démarche pour corriger une glace trop dure, trop molle ou trop sucrée.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 707,
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-23"
       }
      ]
     },
@@ -9376,6 +9399,25 @@
      "id": "cremes-glacees",
      "titre": "Crèmes glacées",
      "fiches": [
+      {
+       "id": "cremes-glacees",
+       "titre": "Les crèmes glacées : vanille, chocolat, café, pistache, praliné",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "La base de crème glacée d'Escoffier (environ 300 g de sucre et 10 jaunes par litre de lait bouilli, cuite à la nappe) et ses parfums (vanille, chocolat, café, praliné, pistache, amande, noisette, thé), la base moderne avec crème (Benoît Charvet), les infusions, et le turbinage.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 706,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "classique"
+       ],
+       "publie": "2026-12-23"
+      },
       {
        "id": "creme-glacee-vanille-gaudin",
        "titre": "Crème glacée à la vanille de Taha'a d'Antoine Gaudin",
@@ -9395,16 +9437,34 @@
      "titre": "Sorbets",
      "fiches": [
       {
+       "id": "sorbets-granites",
+       "titre": "Sorbets, granités, marquises et spooms",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les glaces aux fruits d'Escoffier (sirop à 32 degrés au pèse-sirop, purée de fruit, jus de citron, réglées entre 16 et 22 degrés selon le fruit), le sorbet moderne au stabilisant (académie de Bordeaux), les sorbets d'Escoffier servis entre deux plats (sirop à 15 degrés, meringue italienne), le granité, la marquise, le spoom, et la mesure au pèse-sirop ou au réfractomètre.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 708,
+       "difficulte": 2,
+       "publie": "2026-12-23"
+      },
+      {
        "id": "sorbet-chocolat-herme",
        "titre": "Sorbet au chocolat de Pierre Hermé",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Chocolat noir, sucre et eau portés doucement à ébullition puis cuits 2 minutes, mixés, refroidis sur glace, turbinés et pris 3 heures au congélateur ; sans œufs ni crème, servi avec quelques cristaux de sel. Recette fidèle de Pierre Hermé.",
+       "resume": "Chocolat noir, sucre et eau portés doucement à ébullition puis cuits 2 minutes, mixés, refroidis sur glace, turbinés et pris 3 heures au congélateur ; sans œufs ni crème, servi avec quelques cristaux de fleur de sel. Recette fidèle de Pierre Hermé.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 372,
-       "difficulte": 1
+       "difficulte": 1,
+       "fidelite": "fidele",
+       "marques": [
+        "chefrec"
+       ],
+       "revu": "2026-12-23"
       },
       {
        "id": "sorbet-citron-vert-basilic-herme",
@@ -9423,7 +9483,47 @@
     {
      "id": "desserts-glaces",
      "titre": "Desserts glacés",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "bombes-parfaits-glaces",
+       "titre": "Bombes, parfaits, biscuits et soufflés glacés",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Les entremets glacés moulés sans turbine d'Escoffier : l'appareil à bombe (jaunes et sirop à 28 degrés fouettés comme une génoise, puis crème fouettée), le moule chemisé de glace, le parfait (jaunes et sirop, crème fouettée, alcool), le biscuit glacé, la mousse glacée, le soufflé glacé dépassant du moule, et les dérivés modernes (nougat glacé, vacherin).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 704,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "classique",
+        "BP"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "coupes-peche-melba",
+       "titre": "Coupes glacées : pêche Melba, poire Hélène, Dame blanche",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les grands desserts glacés d'Escoffier, simples et précis : la pêche Melba (pêches pochées au sirop vanillé sur glace vanille, nappées de purée de framboise, créée en 1893 au Savoy pour Nellie Melba), la poire Hélène (poires pochées sur glace vanille, violettes cristallisées, sauce chocolat chaude à part), la coupe Dame blanche, et les règles d'une coupe glacée.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 705,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "classique"
+       ],
+       "publie": "2026-12-23"
+      }
+     ]
     }
    ]
   },
@@ -14241,7 +14341,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14252,7 +14352,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 218 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 220 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14263,7 +14363,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14285,7 +14385,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 185 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 187 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14307,7 +14407,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 117 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 119 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14329,7 +14429,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 194 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 198 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14351,7 +14451,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 132 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14362,7 +14462,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 151 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 154 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

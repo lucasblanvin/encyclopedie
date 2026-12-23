@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base, Poissons et fruits de mer, Viandes, volailles et gibier, Les cuissons, Fonds, sauces et potages, Farces, appareils et pâtes salées : complètes (sauf recettes de chefs en attente de portrait) ; le livre Les techniques est donc terminé ; La pâtisserie et la boulangerie › Les bases, Le chocolat, Sucre et confiserie : complètes (sauf la recette de chef en attente de portrait) ; prochain : Glaces et desserts glacés |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base, Poissons et fruits de mer, Viandes, volailles et gibier, Les cuissons, Fonds, sauces et potages, Farces, appareils et pâtes salées : complètes (sauf recettes de chefs en attente de portrait) ; le livre Les techniques est donc terminé ; La pâtisserie et la boulangerie › Les bases, Le chocolat, Sucre et confiserie, Glaces et desserts glacés : complètes (sauf recettes de chefs en attente de portrait ou de source) ; prochain : Entremets |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -327,6 +327,17 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Confiserie | Les caramels ; Nougats et nougatine ; Les pâtes de fruits ; Les guimauves ; Fruits et écorces confits ; Pâte d'amande et massepain (créer ; fondant et stades du sucre restent dans Sirops et caramel, pralinés dans Pralinés et gianduja) | Fait (23/12/2026) |
 | Sucre artistique | Pastillage et décors en sucre (filé, caramel, croquembouche) ; Le sucre d'art : coulé, tiré, soufflé, isomalt (créer) | Fait (23/12/2026) |
 
+**La pâtisserie et la boulangerie › 4. Glaces et desserts glacés** (inventaire du 23/12/2026)
+
+| Chapitre | Fiches | État |
+| --- | --- | --- |
+| Équilibrer une glace | Faire des glaces et des sorbets (réécrire) ; Équilibrer une glace : sucres, PAC et POD (créer) | Fait (23/12/2026) |
+| Crèmes glacées | Les crèmes glacées d'Escoffier et modernes (créer) | Fait (23/12/2026) |
+| Crèmes glacées | Crème glacée à la vanille d'Antoine Gaudin (réécrire) | À réécrire (attend le portrait du chef : recette fidèle) |
+| Sorbets | Sorbets, granités, marquises et spooms (créer) ; Sorbet au chocolat de Pierre Hermé (réécrire) | Fait (23/12/2026) |
+| Sorbets | Sorbet citron vert et basilic de Pierre Hermé (réécrire) | À réécrire (seul un blog relaie la recette du livre : trouver une source vérifiable ou la remplacer) |
+| Desserts glacés | Bombes, parfaits, biscuits et soufflés glacés ; Coupes glacées : pêche Melba, poire Hélène, Dame blanche (créer) | Fait (23/12/2026) |
+
 ## 2. Cahier des charges — le contenu
 
 | Domaine | Décision |
@@ -376,6 +387,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 23/12/2026 | 4 | Pâtisserie › Glaces et desserts glacés : inventaire (9 fiches) et 7 fiches : Faire des glaces et des sorbets (refaite), Équilibrer une glace, Les crèmes glacées, Sorbets et granités, Sorbet au chocolat de Pierre Hermé (refaite, recette fidèle), Bombes et parfaits, Coupes glacées (sources : Escoffier, Valrhona, Guide Michelin, académie de Bordeaux, Reporter Gourmet). En attente : la glace vanille de Gaudin (portrait) et le sorbet citron vert-basilic (source) |
 | 23/12/2026 | 4 | Pâtisserie › Sucre et confiserie : inventaire et 8 fiches créées : caramels, nougats et nougatine, pâtes de fruits, guimauves, fruits et écorces confits, pâte d'amande, pastillage et décors en sucre, sucre d'art (sources : codes d'usages de la confiserie, INAO, Valrhona, Louis François, Boiron, ministère de la Culture, INRAE, Escoffier, académie de Versailles). Partie complète |
 | 23/12/2026 | 4 | Pâtisserie › Le chocolat : inventaire (9 fiches) et 8 fiches : Tempérer le chocolat, Mouler-tremper-enrober, Les ganaches (refaite), Ganaches montées et crémeux, Les bonbons de chocolat, Rochers-mendiants-orangettes, Les décors, Les pièces artistiques (sources : Valrhona, Callebaut, INBP, académie de Versailles, référentiel du CAP Chocolaterie-confiserie). Partie complète sauf les truffes de Fanny Rey (attendent son portrait) |
 | 23/12/2026 | 4 | Pâtisserie › Les bases, lot 3 (4 fiches créées) : Biscuit Joconde et dacquoise, Crèmes légères, Glaçages et nappages, Pâte à bombe et appareils à mousse (sources : académies de Versailles et de Bordeaux, Lactalis, Delagrave, Callebaut, Escoffier). Partie Les bases complète (19 fiches) |
