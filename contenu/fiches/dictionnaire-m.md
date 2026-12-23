@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 123 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 124 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -16,9 +16,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Macaron** : Petit gâteau de meringue aux amandes, en deux coques garnies. → [Pierre Hermé](fiche:pierre-herme)
 - **Macaronner** : Faire retomber la pâte à la maryse. → [Macaron Infiniment chocolat de Pierre Hermé](fiche:macaron-infiniment-chocolat-herme)
-- **Macédoine** : Dés de 4 à 5 mm de côté ; aussi le mélange de légumes taillés ainsi. → [Les taillages des légumes](fiche:taillages-legumes)
+- **Macédoine** : Dés de 4 à 5 mm de côté ; aussi le mélange de légumes taillés ainsi. → [Les desserts de fruits : macédoine, fruits au four, Mont-Blanc](fiche:desserts-de-fruits), [Les taillages des légumes](fiche:taillages-legumes)
 - **Macération** : Plante trempée à froid. → [Les infusions et tisanes](fiche:infusions-tisanes)
-- **Macérer** : Laisser tremper un aliment (souvent des fruits) dans un liquide aromatique (alcool, sirop) pour le parfumer. → [Pâtes à crêpes, à gaufres, à beignets et à frire](fiche:pate-crepes-frire), [Cuisiner avec les alcools](fiche:cuisiner-avec-les-alcools)
+- **Macérer** : Laisser tremper un aliment (souvent des fruits) dans un liquide aromatique (alcool, sirop) pour le parfumer. → [Les desserts de fruits : macédoine, fruits au four, Mont-Blanc](fiche:desserts-de-fruits), [Pâtes à crêpes, à gaufres, à beignets et à frire](fiche:pate-crepes-frire), [Cuisiner avec les alcools](fiche:cuisiner-avec-les-alcools)
 - **Machboos**, **kabsa** : Riz épicés du Golfe. → [Le citron noir](fiche:citron-noir)
 - **Macis** : Arille de la muscade. → [Le girofle, la muscade et le macis](fiche:girofle-muscade), [La noix de muscade et le macis](fiche:muscade-macis)
 - **Mâconnais** : Région viticole du sud de la Bourgogne. → [Le mâconnais (AOP)](fiche:maconnais)
@@ -50,7 +50,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Marque de caséine** : Plaque d'identification posée sur la meule. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere)
 - **Marquer** : Préparer une cuisson (marquer en cuisson) : mettre en place la pièce, la garniture et le liquide dans le récipient. → [Braiser à brun, à blanc, à court mouillement](fiche:braiser)
 - **Marquer en cuisson** : Mettre un produit à cuire. → [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
-- **Maryse** : Spatule souple. → [Génoise](fiche:genoise)
+- **Maryse** : Spatule souple. → [Génoise](fiche:genoise), [Mousse au chocolat](fiche:mousse-au-chocolat)
 - **Masa** : Pâte de maïs nixtamalisé. → [Le Mexique](fiche:mexique)
 - **Masala** : Mélange d'épices. → [Garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey), [L'Inde](fiche:inde), [Madhur Jaffrey](fiche:madhur-jaffrey), [Les mélanges d'épices d'Asie (garam masala, curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
 - **Masquer** : Recouvrir entièrement un aliment ou un gâteau d'une couche de sauce, de crème ou de glaçage. → [La crème au beurre](fiche:creme-au-beurre), [La forêt-noire](fiche:foret-noire)
@@ -74,7 +74,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mère de vinaigre** : Voile de bactéries à la surface. → [Les vinaigres](fiche:les-vinaigres)
 - **Merina** : Race de brebis espagnole. → [La torta del Casar (AOP)](fiche:torta-del-casar)
 - **Meringue** : Blancs d'œufs montés et sucrés ; française, italienne ou suisse selon la façon d'ajouter le sucre. → [Les meringues : française, italienne, suisse](fiche:meringues)
-- **Meringue italienne** : Blancs montés au sucre cuit. → [Tarte au citron meringuée](fiche:tarte-citron-meringuee)
+- **Meringue italienne** : Blancs montés avec un sucre cuit à 118-121 °C. → [Mousse au chocolat](fiche:mousse-au-chocolat), [Tarte au citron meringuée](fiche:tarte-citron-meringuee)
 - **Méthanisation** : Transformation des biodéchets en biogaz. → [Anti-gaspillage, déchets et cuisine durable](fiche:anti-gaspillage)
 - **Méthi** : Fenugrec (hindi). → [Le fenugrec](fiche:fenugrec), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Méthode d'Orléans** : Fermentation lente en surface, en tonneau. → [Les vinaigres de vin et de cidre, et la méthode d'Orléans](fiche:vinaigres-vin-cidre)
@@ -105,6 +105,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Monascus** : Moisissure qui colore le riz en rouge. → [Les vinaigres d'Asie : riz, Zhenjiang, Shanxi, Sichuan](fiche:vinaigres-asie)
 - **Monder** (en : *to peel, to skin*) : Retirer la peau après un passage dans l'eau bouillante. → [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise), [Coupes glacées : pêche Melba, poire Hélène, Dame blanche](fiche:coupes-peche-melba), [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit), [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Monofloral** : Issu surtout d'une plante. → [Le miel](fiche:le-miel)
+- **Mont-Blanc** : Purée de marrons en vermicelles et Chantilly. → [Les desserts de fruits : macédoine, fruits au four, Mont-Blanc](fiche:desserts-de-fruits)
 - **Montbéliarde** : Race laitière de l'Est de la France. → [Le morbier (AOP)](fiche:morbier)
 - **Monter** : Fouetter pour incorporer de l'air ; ou incorporer du beurre. → [La sauce hollandaise et ses dérivées](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Monter au beurre** : Incorporer du beurre froid en émulsion. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire)

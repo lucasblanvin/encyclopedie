@@ -151,7 +151,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Vermiculé** : Marqué de fines rides sinueuses. → [Le mothais sur feuille (AOP)](fiche:mothais-sur-feuille)
 - **Verrine** : Préparation servie en couches dans un verre. → [Philippe Conticini](fiche:philippe-conticini)
 - **Vestiaire** : Local où l'on se change, séparé de la cuisine. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
-- **Vide-pomme** (en : *apple corer*) : Ustensile pour évider une pomme entière. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
+- **Vide-pomme** (en : *apple corer*) : Outil qui retire le cœur. → [Les desserts de fruits : macédoine, fruits au four, Mont-Blanc](fiche:desserts-de-fruits), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Vider** : Retirer les viscères. → [Habiller un poisson : ébarber, écailler, vider, laver](fiche:habiller-poissons)
 - **Vieil or** : Couleur d'un caramel blond foncé. → [Nougats et nougatine](fiche:nougats-nougatine)
 - **Villarde** : Race bovine du Vercors. → [Le bleu du Vercors-Sassenage (AOP)](fiche:bleu-du-vercors-sassenage)

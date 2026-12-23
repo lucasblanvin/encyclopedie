@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base, Poissons et fruits de mer, Viandes, volailles et gibier, Les cuissons, Fonds, sauces et potages, Farces, appareils et pâtes salées : complètes (sauf recettes de chefs en attente de portrait) ; le livre Les techniques est donc terminé ; La pâtisserie et la boulangerie › Les bases, Le chocolat, Sucre et confiserie, Glaces et desserts glacés, Entremets : complètes (sauf recettes de chefs en attente de portrait ou de source) ; Tartes, choux et gâteaux : complète ; prochain : Desserts |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (23/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; le livre Les techniques est terminé (sauf recettes de chefs en attente de portrait) ; La pâtisserie et la boulangerie › Les bases, Le chocolat, Sucre et confiserie, Glaces et desserts glacés, Entremets, Tartes, choux et gâteaux, Desserts : complètes (sauf recettes de chefs en attente de portrait ou de source) ; prochain : Boulangerie |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -357,6 +357,13 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Petits fours et mignardises | Petits fours secs ; macaron Infiniment chocolat de Pierre Hermé (petits moelleux : fiche madeleines-financiers) | Fait (23/12) |
 | Gâteaux de ménage | Gâteaux de famille (clafoutis, far, flaugnarde) ; quatre-quarts et marbré dans cakes-quatre-quarts | Fait (23/12) |
 
+**La pâtisserie et la boulangerie › 7. Desserts** (inventaire du 23/12/2026)
+
+| Chapitre | Fiches | État |
+| --- | --- | --- |
+| Desserts de cuisine | Coulis et compotes, crème renversée au caramel, œufs à la neige (réécrire) ; crème brûlée, mousse au chocolat, soufflés sucrés, crêpes et beignets, riz au lait et entremets de riz, desserts de fruits (créer) | Fait (23/12/2026) |
+| Desserts à l'assiette | Le dessert à l'assiette : composer, dresser, envoyer (créer) ; les desserts signés viendront avec les portraits de chefs | Fait (23/12/2026) |
+
 ## 2. Cahier des charges — le contenu
 
 | Domaine | Décision |
@@ -406,6 +413,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 23/12/2026 | 4 | Pâtisserie › Desserts terminée : coulis et compotes, crème caramel et œufs à la neige (Escoffier, fidèles), crème brûlée et mousse au chocolat (références), soufflés, crêpes et beignets, entremets de riz, desserts de fruits, dessert à l'assiette |
 | 23/12/2026 | 4 | Pâtisserie › Tartes, choux et gâteaux terminée : cakes et quatre-quarts, madeleines et financiers, petits fours secs, macaron Infiniment chocolat de Pierre Hermé (fidèle), gâteaux de famille |
 | 23/12/2026 | 4 | Pâtisserie › Tartes, choux et gâteaux, lot 1 : inventaire (14 fiches) et 9 fiches : Les tartes (technique), Tarte aux pommes et Tarte au citron meringuée (refaites, recettes de référence), Éclairs (refaite, proportions du CAP), Religieuses et autres choux, Paris-Brest (refait sans source interdite), Paris-Brest de Conticini et Financier roquette de Gagnaire (refaites, recettes fidèles) (sources : Meilleur du Chef, Éduscol, Delagrave, académie de Versailles, Gault&Millau, Guide Michelin, maison Conticini) |
 | 23/12/2026 | 4 | Pâtisserie › Entremets : inventaire et 8 fiches : Monter un entremets, Les finitions, Bavarois et mousses (refaite), Les charlottes, Le fraisier, La forêt-noire, L'opéra, Les entremets de pâtissiers modernes (sources : Escoffier, École Valrhona, Callebaut, Meilleur du Chef, Éduscol, Gault&Millau, code alimentaire allemand). Partie complète |

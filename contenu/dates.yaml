@@ -139,7 +139,7 @@ coriandre: {publie: 2026-12-19, revu: 2026-12-20}
 coriandre-longue: {publie: 2026-12-19, revu: 2026-12-20}
 costoletta-milanese: {publie: avant-reprise}
 cote-porc-charcutiere: {publie: avant-reprise}
-coulis-compotes: {publie: avant-reprise}
+coulis-compotes: {publie: avant-reprise, revu: 2026-12-23}
 coupes-peche-melba: {publie: 2026-12-23}
 courges-produit: {publie: 2026-12-17, revu: 2026-12-18}
 court-bouillon-nage: {publie: avant-reprise, revu: 2026-12-22}
@@ -149,12 +149,14 @@ crema-catalana: {publie: avant-reprise}
 creme-amande-frangipane: {publie: avant-reprise, revu: 2026-12-22}
 creme-anglaise: {publie: avant-reprise, revu: 2026-12-22}
 creme-au-beurre: {publie: avant-reprise, revu: 2026-12-22}
-creme-caramel: {publie: avant-reprise}
+creme-brulee: {publie: 2026-12-23}
+creme-caramel: {publie: avant-reprise, revu: 2026-12-23}
 creme-chantilly: {publie: avant-reprise, revu: 2026-12-22}
 creme-glacee-vanille-gaudin: {publie: avant-reprise}
 creme-patissiere: {publie: avant-reprise, revu: 2026-12-22}
 cremes-glacees: {publie: 2026-12-23}
 cremes-legeres: {publie: 2026-12-23}
+crepes-beignets-desserts-chauds: {publie: 2026-12-23}
 croissant-kayser: {publie: avant-reprise}
 croque-monsieur-brahimi: {publie: avant-reprise}
 crottin-de-chavignol: {publie: avant-reprise, revu: 2026-12-18}
@@ -184,6 +186,8 @@ decoupes-japonaises: {publie: 2026-12-20, revu: 2026-12-22}
 degustation-du-vin: {publie: avant-reprise}
 desosser: {publie: avant-reprise, revu: 2026-12-20}
 desosser-volaille-entiere: {publie: 2026-12-20, revu: 2026-12-22}
+dessert-a-l-assiette: {publie: 2026-12-23}
+desserts-de-fruits: {publie: 2026-12-23}
 detailler-poissons: {publie: 2026-12-20, revu: 2026-12-22}
 deveiner-foie-gras: {publie: 2026-12-20, revu: 2026-12-22}
 dictionnaire-a: {publie: avant-reprise}
@@ -316,7 +320,7 @@ hygiene-personnel: {publie: avant-reprise}
 hysope: {publie: 2026-12-19, revu: 2026-12-20}
 ichiban-dashi: {publie: avant-reprise}
 idiazabal: {publie: 2026-12-18, revu: 2026-12-19}
-iles-flottantes: {publie: avant-reprise}
+iles-flottantes: {publie: avant-reprise, revu: 2026-12-23}
 inde: {publie: avant-reprise}
 infusions-tisanes: {publie: avant-reprise}
 italie: {publie: avant-reprise}
@@ -409,6 +413,7 @@ morbier: {publie: 2026-12-18, revu: 2026-12-19}
 mothais-sur-feuille: {publie: 2026-12-18, revu: 2026-12-19}
 mouler-enrober-chocolat: {publie: 2026-12-23}
 moules-saint-jacques-coquillages: {publie: avant-reprise, revu: 2026-12-17}
+mousse-au-chocolat: {publie: 2026-12-23}
 mozzarella-di-bufala: {publie: avant-reprise, revu: 2026-12-18}
 munster: {publie: avant-reprise, revu: 2026-12-18}
 muscade-macis: {publie: 2026-12-19, revu: 2026-12-20}
@@ -567,6 +572,7 @@ ricotta: {publie: 2026-12-18, revu: 2026-12-19}
 rigotte-de-condrieu: {publie: 2026-12-18, revu: 2026-12-19}
 rillettes-esprit-nicolas: {publie: avant-reprise}
 risotto-champignons: {publie: avant-reprise}
+riz-entremets: {publie: 2026-12-23}
 riz-produit: {publie: 2026-12-17, revu: 2026-12-18}
 riz-saute-yangzhou: {publie: avant-reprise}
 rocamadour: {publie: 2026-12-18, revu: 2026-12-19}
@@ -631,6 +637,7 @@ som-tam: {publie: avant-reprise}
 sorbet-chocolat-herme: {publie: avant-reprise, revu: 2026-12-23}
 sorbet-citron-vert-basilic-herme: {publie: avant-reprise}
 sorbets-granites: {publie: 2026-12-23}
+souffles-sucres: {publie: 2026-12-23}
 soumaintrain: {publie: 2026-12-18, revu: 2026-12-19}
 soupe-vge-bocuse: {publie: avant-reprise}
 soupes-potages-tailles: {publie: 2026-12-22, revu: 2026-12-23}

@@ -10035,52 +10035,217 @@
        "titre": "Coulis, compotes, marmelades et fruits pochés",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Les préparations de fruits de base ; coulis cru et cuit, compote, marmelade, compotée, fruits pochés au sirop ou au vin, nappage.",
+       "resume": "Les préparations de fruits de base : coulis cru et cuit, compote, marmelade (compote desséchée pour garnir les tartes), compotée, fruits pochés au sirop ou au vin et refroidis dans le sirop, sauces de fruits et sirops liés d'Escoffier, nappage.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 77,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-23"
       },
       {
        "id": "creme-caramel",
        "titre": "Crème renversée au caramel",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Crème vanille aux œufs entiers et aux jaunes, cuite au bain-marie dans des moules chemisés de caramel, démoulée froide. Recette fidèle d'Escoffier.",
+       "resume": "Crème vanille aux œufs entiers et aux jaunes, cuite au bain-marie dans des moules chemisés de caramel, démoulée froide : le caramel devient sauce. Recette fidèle d'Escoffier (crème moulée à la vanille et crème au caramel).",
        "saisons": [
         "toute-annee"
        ],
        "numero": 85,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 1,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-23"
       },
       {
        "id": "iles-flottantes",
        "titre": "Œufs à la neige (îles flottantes)",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Meringue pochée dans le lait vanillé, puis crème anglaise faite avec ce lait, caramel. D'après Escoffier.",
+       "resume": "Meringue pochée dans le lait sucré et vanillé, puis crème anglaise faite avec ce lait et six jaunes, servie froide sous les meringues ; caramel filé en option. Recette fidèle d'Escoffier, aux proportions de sa meringue ordinaire et de sa crème anglaise.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 182,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-23"
+      },
+      {
+       "id": "creme-brulee",
+       "titre": "Crème brûlée",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Crème aux jaunes, à la crème et au lait, vanillée, cuite très doucement (100 °C, une heure environ) jusqu'à ce qu'elle tremble à peine, refroidie, couverte de cassonade caramélisée au chalumeau au moment de servir. Recette de référence du chef Philippe (Meilleur du Chef), comparée à celle de l'École Valrhona.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 723,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 1,
+       "fidelite": "reference",
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "mousse-au-chocolat",
+       "titre": "Mousse au chocolat",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Chocolat noir et beurre fondus, jaunes, puis une meringue italienne (sucre cuit à 118 °C versé sur les blancs) incorporée délicatement : une mousse légère et stable, prise une à deux heures au frais. Recette de référence du chef Philippe (Meilleur du Chef).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 727,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "reference",
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "souffles-sucres",
+       "titre": "Les soufflés sucrés et l'omelette norvégienne",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Le soufflé chaud de dessert d'Escoffier : un appareil à la crème (lait, sucre, farine, beurre, jaunes) ou aux fruits (sucre cuit et purée), allégé de blancs fermes, cuit dans un moule beurré et sucré à four moyen, poudré de sucre glace deux minutes avant la fin ; l'omelette soufflée et l'omelette norvégienne.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 729,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "crepes-beignets-desserts-chauds",
+       "titre": "Crêpes, beignets et desserts chauds",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les desserts chauds de cuisine d'après Escoffier : crêpes de dessert (pâte A : 450 g de farine, 170 g de sucre, 10 œufs, 1,14 L de lait), crêpes Suzette au curaçao et à la mandarine, crêpes normandes, beignets de fruits macérés, charlotte de pommes, pommes bonne femme, sabayon.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 724,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "riz-entremets",
+       "titre": "Riz au lait et entremets de riz",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Le riz pour entremets d'Escoffier (riz blanchi, cuit doucement au four dans le lait sucré et vanillé avec du beurre, lié aux jaunes), le riz au lait de cuisine, le riz à l'Impératrice (riz vanillé, fruits confits, abricot, crème bavaroise ou anglaise et crème fouettée, moulé sur gelée de groseille), les poires à l'Impératrice et les gâteaux de riz.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 728,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "classique"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "desserts-de-fruits",
+       "titre": "Les desserts de fruits : macédoine, fruits au four, Mont-Blanc",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les desserts de cuisine à base de fruits d'après Escoffier : macédoine de fruits frais macérée au sirop et au kirsch ou au marasquin, pommes bonne femme, poires Bourdaloue, poires Hélène, Mont-Blanc aux marrons (purée en vermicelles et Chantilly), et le choix des fruits de saison.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 726,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "classique"
+       ],
+       "publie": "2026-12-23"
       }
      ]
     },
     {
      "id": "desserts-assiette",
      "titre": "Desserts à l'assiette",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "dessert-a-l-assiette",
+       "titre": "Le dessert à l'assiette : composer, dresser, envoyer",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Le dessert de restaurant : des éléments préparés à l'avance (crème, biscuit, croustillant, glace, sauce, fruit) assemblés à la minute ; composer avec cinq critères (goût, texture, température, couleur, forme), organiser la mise en place et l'envoi, dresser proprement et en série, et le métier de pâtissier de restaurant.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 725,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen",
+        "BP"
+       ],
+       "publie": "2026-12-23"
+      }
+     ]
     }
    ]
   },
@@ -14640,7 +14805,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 106 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14662,7 +14827,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 232 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 237 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14673,7 +14838,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14706,7 +14871,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 125 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 126 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14717,7 +14882,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 123 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 124 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14728,7 +14893,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 64 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14739,7 +14904,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 203 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 205 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14750,7 +14915,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 87 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

@@ -58,7 +58,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fines herbes** : Persil, cerfeuil, ciboulette, estragon. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Le cerfeuil](fiche:cerfeuil), [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france)
 - **Finocchiona** : Salami toscan au fenouil. → [Les graines de fenouil](fiche:graines-fenouil)
 - **Fior di latte** : Mozzarella au lait de vache. → [La mozzarella di bufala campana (AOP)](fiche:mozzarella-di-bufala)
-- **Flamber** : Brûler le duvet d'une volaille ; ou enflammer un alcool. → [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [La sauce américaine et les coulis de crustacés](fiche:sauce-americaine)
+- **Flamber** : Brûler le duvet d'une volaille ; ou enflammer un alcool. → [Crêpes, beignets et desserts chauds](fiche:crepes-beignets-desserts-chauds), [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [La sauce américaine et les coulis de crustacés](fiche:sauce-americaine)
 - **Flamiche** : Tarte du Nord, aux poireaux ou au maroilles. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
 - **Flanchet** : Partie mince du ventre. → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
 - **Flanchets** : Bavettes de la selle. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)

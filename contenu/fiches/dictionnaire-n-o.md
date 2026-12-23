@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 64 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -61,6 +61,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ombellifères** : Ancien nom des Apiacées. → [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
 - **Oméga 3 / oméga 6** : Familles d'acides gras indispensables. → [Les huiles de graines : tournesol, colza, arachide, pépins de raisin, maïs](fiche:huiles-graines)
 - **Oméga-3** (en : *omega-3 fatty acids*) : Acides gras polyinsaturés. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
+- **Omelette norvégienne** : Glace sur génoise, couverte de meringue colorée. → [Les soufflés sucrés et l'omelette norvégienne](fiche:souffles-sucres)
 - **Omelette roulée** : Repliée en trois. → [Omelettes et œufs brouillés](fiche:omelettes-oeufs-brouilles)
 - **Omoplate** : Os plat de l'épaule. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
 - **Opéra** : Gâteau en cadre, Joconde, café, chocolat. → [L'opéra](fiche:opera)

@@ -66,7 +66,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Entre-deux** : Cantal d'affinage moyen. → [Le cantal ou fourme de Cantal (AOP)](fiche:cantal)
 - **Entremétier** : Chef de partie chargé des légumes, des potages, des œufs et des garnitures. → [La brigade de cuisine](fiche:brigade)
 - **Entremets** : Aujourd'hui, gâteau composé de plusieurs couches (biscuit, mousse, insert, glaçage). → [Gaston Lenôtre](fiche:gaston-lenotre), [Monter un entremets : à l'endroit, à l'envers, en cadre](fiche:monter-entremets)
-- **Envoi** : Le moment où l'assiette part au client (ici au jury). → [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
+- **Envoi** : Moment où l'assiette part en salle. → [Le dessert à l'assiette : composer, dresser, envoyer](fiche:dessert-a-l-assiette), [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
 - **Envoyer** : Faire partir un plat de la cuisine vers la salle, à l'annonce du chef (« Envoyez ! »). → [Le service, les annonces et la mise en place](fiche:annonces-service)
 - **Enzyme** : Protéine qui accélère une réaction. → [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Épaule** : Patte avant. → [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin)

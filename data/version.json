@@ -1,6 +1,14 @@
 {
- "version": "ad8408f02c",
+ "version": "463e366c96",
  "nouveautes": [
+  {
+   "date": "2026-12-23",
+   "titre": "La pâtisserie (10) : les desserts",
+   "details": [
+    "Nouvelles : crème brûlée, mousse au chocolat, soufflés sucrés et omelette norvégienne, crêpes Suzette et beignets, riz au lait et riz à l'Impératrice, desserts de fruits, le dessert à l'assiette",
+    "Refaites : coulis et compotes, crème renversée au caramel, œufs à la neige"
+   ]
+  },
   {
    "date": "2026-12-23",
    "titre": "La pâtisserie (9) : gâteaux de voyage et petits fours",
@@ -1726,5 +1734,5 @@
    ]
   }
  ],
- "fiches": 722
+ "fiches": 729
 }

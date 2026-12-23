@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 232 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 237 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -38,6 +38,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Capsaïcine** (en : *capsaicin*) : Molécule qui donne le piquant aux piments. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Les piments](fiche:les-piments), [Le piment d'Espelette](fiche:piment-espelette), [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments)
 - **Capucine** (en : *nasturtium*) : Fleur au goût poivré. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Caquelon** : Poêlon à fondue. → [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
+- **Caramel filé** : Caramel coulé en fils fins. → [Œufs à la neige (îles flottantes)](fiche:iles-flottantes)
 - **Caramélisation** : Brunissement des sucres sous l'effet de la chaleur. → [Les caramels : mous, au beurre salé, durs](fiche:caramels-confiserie), [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
 - **Caraméliser** : Cuire du sucre jusqu'à la couleur caramel ; par extension, colorer en surface un aliment sucré ou glacé. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Carcasse** (en : *carcass*) : Squelette de la volaille après découpe. → [Fond blanc de volaille](fiche:fond-blanc-volaille), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
@@ -47,6 +48,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Carvacrol** : Molécule chaude et épicée de l'origan et de la sarriette. → [L'origan et la marjolaine](fiche:origan-marjolaine)
 - **Carvone** : Molécule du carvi. → [Le carvi](fiche:carvi)
 - **Casse** : Nom des cannelles autres que celle de Ceylan. → [La cannelle](fiche:cannelle), [Le cinq-épices chinois](fiche:cinq-epices)
+- **Cassonade** : Sucre roux de canne. → [Crème brûlée](fiche:creme-brulee)
 - **Catégorie Extra** (en : *Extra class*) : La meilleure catégorie commerciale des fruits et légumes frais. → [Les familles de légumes](fiche:legumes-familles)
 - **Causses** : Plateaux calcaires du sud du Massif central. → [Le bleu des Causses (AOP)](fiche:bleu-des-causses)
 - **Cavage** (en : *truffle hunting*) : Recherche des truffes avec un chien ou un cochon. → [Les truffes](fiche:truffes-produit)
@@ -96,7 +98,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cheddaring** : Empilage et retournement des blocs de caillé. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier)
 - **Cheminée** : Trou dans le couvercle d'un pâté, pour la vapeur et la gelée. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate)
-- **Chemiser** : Tapisser un moule. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Monter un entremets : à l'endroit, à l'envers, en cadre](fiche:monter-entremets), [Mouler, tremper et enrober au chocolat](fiche:mouler-enrober-chocolat)
+- **Chemiser** : Tapisser un moule. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces), [Crème renversée au caramel](fiche:creme-caramel), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Monter un entremets : à l'endroit, à l'envers, en cadre](fiche:monter-entremets)
 - **Chéneau** : Gouttière, ici en bois d'épicéa, où s'égouttent les fourmes. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
 - **Chermoula** : Marinade maghrébine aux herbes et aux épices. → [La coriandre (feuilles)](fiche:coriandre)
 - **Chhena** : Caillé frais non pressé. → [Le paneer et les fromages frais du monde](fiche:paneer)
@@ -152,6 +154,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Compagnons du Devoir** : Association qui forme des artisans par le voyage (« tour de France ») et le travail en entreprise. → [Joël Robuchon](fiche:joel-robuchon)
 - **Composés polaires** : Produits de dégradation de l'huile. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire), [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
 - **Compote** : Fruits cuits avec du sucre jusqu'à fondre. → [Tarte aux pommes (façon CAP)](fiche:tarte-aux-pommes)
+- **Compotée** : Fruits cuits longuement, fondants, en morceaux. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes)
 - **Compoter** (en : *to stew down*) : Cuire longuement à feu doux jusqu'à une texture fondante. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Concasser** (en : *to dice, concassé*) : Couper grossièrement ou en dés. → [Le dukkah](fiche:dukkah), [Les graines de coriandre](fiche:graines-coriandre), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
 - **Conchage** : Brassage long à chaud qui affine le chocolat. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
@@ -198,12 +201,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Crème anglaise** : Crème cuite de lait, jaunes et sucre, cuite à la nappe, sans ébullition. → [Crème anglaise](fiche:creme-anglaise)
 - **Crème au beurre** : Beurre émulsionné avec une base sucrée aux œufs. → [La crème au beurre](fiche:creme-au-beurre)
 - **Crème au citron** : Crème d'œufs, de sucre, de citron et de beurre. → [Tarte au citron meringuée](fiche:tarte-citron-meringuee)
+- **Crème catalane** : Cousine espagnole liée à la fécule. → [Crème brûlée](fiche:creme-brulee)
 - **Crème d'amande** : Beurre, sucre, poudre d'amande et œufs. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
 - **Crème épaisse** (en : *thick cream, crème fraîche*) : Crème maturée par des ferments lactiques. → [Le lait et les crèmes](fiche:lait-creme)
 - **Crème mousseline** : Crème pâtissière enrichie de beurre. → [Le fraisier](fiche:fraisier)
 - **Crème mousseuse** : Crème fouettée souple. → [Bavarois et mousses](fiche:bavarois-mousses)
 - **Crème pâtissière** : Crème de lait, jaunes, sucre et amidon (farine ou poudre à crème), cuite jusqu'à ébullition. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Crème prise** : Liquide et œufs coagulés à la cuisson. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise)
+- **Crème renversée**, **crème moulée** : Crème prise démoulée. → [Crème renversée au caramel](fiche:creme-caramel)
 - **Crémer** : Travailler beurre et sucre jusqu'à obtenir une texture lisse et légère, comme une crème ; aussi : ajouter de la crème. → [Cakes et quatre-quarts : les pâtes crémées](fiche:cakes-quatre-quarts), [La crème au beurre](fiche:creme-au-beurre)
 - **Crémeux** : Crème anglaise émulsionnée avec du chocolat, parfois gélifiée. → [Ganaches montées et crémeux au chocolat](fiche:ganaches-montees-cremeux)
 - **Créole** : Riz cuit à grande eau. → [La cuisson du riz : créole, pilaf, risotto, riz japonais, riz au lait](fiche:cuisson-riz)
@@ -228,7 +233,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cueillette** (en : *foraging*) : Ramassage des plantes sauvages. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Cueva** : Grotte. → [Le cabrales (AOP)](fiche:cabrales)
 - **Cuire à blanc** (en : *to cook à blanc, without colour*) : Cuire sans coloration (beurre, citron, eau). → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit), [Pâte brisée et pâte à foncer](fiche:pate-brisee), [Les tartes : foncer, cuire, garnir](fiche:tartes-techniques)
-- **Cuire à la nappe** : Cuire une crème jusqu'à ce qu'elle nappe la spatule. → [Les crèmes glacées : vanille, chocolat, café, pistache, praliné](fiche:cremes-glacees)
+- **Cuire à la nappe** : Cuire une crème jusqu'à ce qu'elle nappe la spatule. → [Les crèmes glacées : vanille, chocolat, café, pistache, praliné](fiche:cremes-glacees), [Œufs à la neige (îles flottantes)](fiche:iles-flottantes)
 - **Cuisine d'auteur** : Cuisine très personnelle, signée par son chef. → [Pierre Gagnaire](fiche:pierre-gagnaire)
 - **Cuisine gourmande** : Sa cuisine généreuse, pour le plaisir. → [Michel Guérard](fiche:michel-guerard)
 - **Cuisine minceur** : Cuisine pauvre en graisses et en sucres, inventée par Guérard. → [Michel Guérard](fiche:michel-guerard)

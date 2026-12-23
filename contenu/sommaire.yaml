@@ -687,10 +687,10 @@ livres:
     chapitres:
     - id: desserts-cuisine
       titre: Desserts de cuisine
-      fiches: [coulis-compotes, creme-caramel, iles-flottantes]
+      fiches: [coulis-compotes, creme-caramel, iles-flottantes, creme-brulee, mousse-au-chocolat, souffles-sucres, crepes-beignets-desserts-chauds, riz-entremets, desserts-de-fruits]
     - id: desserts-assiette
       titre: Desserts à l'assiette
-      fiches: []
+      fiches: [dessert-a-l-assiette]
   - id: boulangerie
     titre: Boulangerie
     icone: patisserie

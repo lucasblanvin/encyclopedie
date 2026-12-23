@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 106 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -110,6 +110,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Armoricaine** : Autre nom de l'américaine. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste)
 - **Aroi** : Délicieux. → [La Thaïlande](fiche:thailande)
 - **Arroser** : Napper de la graisse de cuisson. → [Rôtir au four et à la broche](fiche:rotir)
+- **Arrow-root** : Fécule qui lie les sauces de fruits. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes)
 - **Artesano** : Fabriqué au lait cru. → [Le queso manchego (AOP)](fiche:manchego)
 - **Asa-fœtida composée** : Résine mêlée de gomme et de farine. → [L'asa-fœtida](fiche:asa-foetida)
 - **Assaisonner** : Ajouter sel, poivre et condiments pour relever le goût ; on goûte et on rectifie en fin de cuisson. → [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)

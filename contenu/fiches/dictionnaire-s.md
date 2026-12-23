@@ -14,7 +14,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 ## S
 
-- **Sabayon** (en : *sabayon*) : Jaunes fouettés à chaud. → [Pâte à bombe, sabayon, bavarois et appareils à mousse](fiche:pate-bombe-appareils-mousse), [La sauce hollandaise et ses dérivées](fiche:sauce-hollandaise), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson)
+- **Sabayon** (en : *sabayon*) : Jaunes et sucre fouettés à chaud avec du vin. → [Crêpes, beignets et desserts chauds](fiche:crepes-beignets-desserts-chauds), [Pâte à bombe, sabayon, bavarois et appareils à mousse](fiche:pate-bombe-appareils-mousse), [La sauce hollandaise et ses dérivées](fiche:sauce-hollandaise), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson)
 - **Sablage** : Beurre froid frotté avec la farine. → [Pâte sucrée, pâte sablée et sablé breton](fiche:pate-sucree-sablee)
 - **Sablé pressé** : Sablé cuit, émietté et lié de chocolat ou de beurre, pressé en disque. → [Les entremets de pâtissiers modernes : composer et construire](fiche:entremets-patissiers-modernes)
 - **Sabzi** : Plat de légumes. → [L'Inde](fiche:inde)
@@ -33,7 +33,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Salicorne** (en : *samphire, sea bean*) : Plante comestible des prés salés (pas une algue). → [Les algues](fiche:les-algues)
 - **Saline** ou **salin** : Exploitation de sel marin. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
 - **Salmis** (en : *salmis*) : Ragoût de gibier à plume rôti puis fini en sauce avec la carcasse. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier), [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier)
-- **Salpicon** : Dés d'éléments cuits liés d'une sauce. → [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin), [Les taillages des légumes](fiche:taillages-legumes)
+- **Salpicon** : Dés d'éléments cuits liés d'une sauce. → [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin), [Riz au lait et entremets de riz](fiche:riz-entremets), [Les taillages des légumes](fiche:taillages-legumes)
 - **Salsa** : Sauce (souvent pimentée). → [Le Mexique](fiche:mexique)
 - **Saltimbocca** : « saute en bouche », escalope roulée au jambon et à la sauge. → [La sauge](fiche:sauge)
 - **Sambal** : Pâte de piments d'Asie du Sud-Est. → [Panorama des sauces du monde](fiche:sauces-du-monde-panorama)

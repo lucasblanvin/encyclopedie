@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 125 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 126 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -49,6 +49,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Œillet** : Bassin d'argile où le sel cristallise. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
 - **Imbiber** : Humecter de sirop. → [Génoise](fiche:genoise), [Pâte à savarin et pâte à baba](fiche:savarin-baba)
 - **Imbiber**, **puncher** : Humecter un biscuit de sirop. → [Monter un entremets : à l'endroit, à l'envers, en cadre](fiche:monter-entremets)
+- **Incorporer** : Mêler délicatement à la maryse. → [Mousse au chocolat](fiche:mousse-au-chocolat)
 - **Indice de remplissage** (en : *meat index*) : Rapport entre le poids de chair et le poids total. → [Les huîtres](fiche:les-huitres)
 - **Infuser** (en : *to infuse*) : Laisser des aromates dans un liquide chaud hors du feu. → [Bouillon de légumes aromatique](fiche:bouillon-legumes), [Les crèmes glacées : vanille, chocolat, café, pistache, praliné](fiche:cremes-glacees), [Financier roquette de Pierre Gagnaire](fiche:financier-roquette-gagnaire)
 - **Injera** : Galette de teff fermentée. → [Le berbéré](fiche:berbere)

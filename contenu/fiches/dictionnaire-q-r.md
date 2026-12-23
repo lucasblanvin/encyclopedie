@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 87 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -19,7 +19,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Quasi** (en : *rump of veal*) : Morceau tendre du haut du cuisseau, à rôtir ou à poêler. → [Le veau](fiche:veau)
 - **¡Que aproveche!** : Bon appétit. → [L'Espagne](fiche:espagne)
 - **Queijo** : Fromage (portugais). → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
-- **Quenelle** (en : *quenelle*) : Farce fine moulée et pochée. → [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit), [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
+- **Quenelle** (en : *quenelle*) : Forme ovale faite à la cuillère (glace, crème). → [Le dessert à l'assiette : composer, dresser, envoyer](fiche:dessert-a-l-assiette), [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit), [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
 - **Queso azul** : Fromage bleu. → [Le cabrales (AOP)](fiche:cabrales)
 ## R
 
@@ -55,7 +55,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Référentiel** : Texte officiel qui décrit le diplôme, les compétences et les épreuves. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
 - **Refettorio** : Réfectoire ; ici, cantine solidaire de Food for Soul. → [Massimo Bottura](fiche:massimo-bottura)
 - **Réfractomètre** : Appareil qui mesure la concentration en sucre. → [Les pâtes de fruits](fiche:pates-de-fruits)
-- **Reinette** (en : *russet apple, reinette*) : Famille de pommes acidulées, souvent à peau rugueuse. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
+- **Reinette** (en : *russet apple, reinette*) : Pomme acidulée, ferme à la cuisson. → [Crêpes, beignets et desserts chauds](fiche:crepes-beignets-desserts-chauds), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Religieuse** : Deux choux superposés glacés au fondant. → [Religieuses, salambos, Saint-Honoré, profiteroles et chouquettes](fiche:choux-derives)
 - **Remise en température** : Réchauffage d'un plat déjà cuit, sans nouvelle cuisson. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude)
 - **Remontante** (en : *everbearing*) : Variété qui produit plusieurs fois dans la saison. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
@@ -82,6 +82,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ris** : Thymus du veau ou de l'agneau. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
 - **Riserva** : Réserve, affinage long. → [Le grana padano (AOP)](fiche:grana-padano)
 - **Rissoler** : Colorer dans un corps gras chaud. → [Les cuissons des pommes de terre : anglaise, purées, duchesse, sautées, tournées, gratins](fiche:pommes-de-terre-cuissons), [Cuire en ragoût : à brun et à blanc](fiche:ragouts), [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
+- **Riz à l'Impératrice** : Riz vanillé moulé avec fruits confits et crème bavaroise. → [Riz au lait et entremets de riz](fiche:riz-entremets)
 - **Riz créole** (en : *boiled rice*) : Riz cuit à grande eau puis égoutté. → [Le riz](fiche:riz-produit)
 - **Riz étuvé** (en : *parboiled rice*) : Riz précuit à la vapeur avant décorticage. → [Le riz](fiche:riz-produit)
 - **Riz gluant** (en : *glutinous rice, sticky rice*) : Riz très collant, sans gluten malgré son nom. → [Le riz](fiche:riz-produit)
@@ -102,7 +103,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Roux blanc** : Beurre et farine cuits sans coloration. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Roux blond** : Beurre et farine cuits jusqu'à une légère couleur. → [Le velouté et les sauces blanches dérivées](fiche:sauce-veloutee)
 - **Royale** : Crème prise au consommé, en garniture. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise), [Le consommé blanc et le consommé clarifié](fiche:consomme)
-- **Ruban** : Mousse qui tombe en se pliant. → [Génoise](fiche:genoise)
+- **Ruban** : Mousse qui tombe en se pliant. → [Génoise](fiche:genoise), [Les soufflés sucrés et l'omelette norvégienne](fiche:souffles-sucres)
 
 ## Sources {.sources}
 
