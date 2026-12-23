@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 191 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 194 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -20,6 +20,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **PAI** : Produit alimentaire intermédiaire. → [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
 - **Paille** : Julienne très fine de pomme de terre frite. → [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
 - **Paille gravée** : Marque d'authenticité du sainte-maure-de-touraine. → [Le sainte-maure-de-touraine (AOP)](fiche:sainte-maure-de-touraine)
+- **Pain azyme** : Feuille de pain sans levain qui habille le nougat. → [Nougats et nougatine](fiche:nougats-nougatine)
 - **Pakora** : Beignet indien à la farine de pois chiche. → [L'ajowan](fiche:ajowan)
 - **Palace** : Distinction officielle des plus grands hôtels de luxe en France. → [Cédric Grolet](fiche:cedric-grolet)
 - **Paloise** : Béarnaise à la menthe. → [La sauce béarnaise et ses dérivées](fiche:sauce-bearnaise)
@@ -52,7 +53,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pasta risottata** : Pâtes cuites comme un risotto. → [La cuisson des pâtes : al dente, eau, sel, finir dans la sauce](fiche:cuisson-pates)
 - **Pasteurisation** : Traitement thermique modéré qui réduit fortement le nombre de microbes. → [Pasteuriser et refroidir sous vide : couples temps-température, durées de vie](fiche:pasteuriser-sous-vide)
 - **Pasteuriser** (en : *to pasteurize*) : Chauffer modérément pour détruire les germes pathogènes. → [Le lait et les crèmes](fiche:lait-creme)
-- **Pastillage** : Pâte de sucre glace et de gélatine (ou gomme), qui durcit en séchant ; sert aux décors. → [Antonin Carême](fiche:antonin-careme)
+- **Pastillage** : Pâte de sucre glace et de gélatine (ou gomme), qui durcit en séchant ; sert aux décors. → [Antonin Carême](fiche:antonin-careme), [Pastillage et décors en sucre (filé, caramel, croquembouche)](fiche:pastillage-decors-sucre)
 - **Pastoreo** : Pâturage. → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Pâte à bombe** : Jaunes montés avec un sirop cuit. → [La crème au beurre](fiche:creme-au-beurre), [Pâte à bombe, sabayon, bavarois et appareils à mousse](fiche:pate-bombe-appareils-mousse)
 - **Pâte à choux** : Panade d'eau ou de lait, de beurre et de farine, desséchée puis additionnée d'œufs ; elle gonfle et se creuse à la cuisson. → [Pâte à choux](fiche:pate-a-choux)
@@ -76,6 +77,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **PCEA** : Préparation culinaire élaborée à l'avance. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
 - **Pecorino** : Fromage de brebis (de *pecora*, brebis). → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Pectine** (en : *pectin*) : Colle naturelle entre les cellules végétales. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes), [Les familles de fruits](fiche:fruits-familles)
+- **Pectine jaune** : Pectine à prise lente pour les milieux très sucrés. → [Les pâtes de fruits](fiche:pates-de-fruits)
 - **Pectinidés** : Famille de la Saint-Jacques et des pétoncles. → [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
 - **Pédoncule** : Petite queue qui relie le fruit à la plante. → [Le poivre long et le cubèbe](fiche:poivre-long-cubebe), [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments)
 - **Pedro Ximénez (PX)** : Cépage de vins très doux. → [Le vinaigre de Xérès (Vinagre de Jerez, AOP)](fiche:vinaigre-xeres)
@@ -201,6 +203,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pruine** (en : *bloom*) : Voile cireux blanc sur certaines prunes et le raisin. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Pseudo-céréale** (en : *pseudocereal*) : Graine utilisée comme une céréale mais d'une autre famille (quinoa, sarrasin, amarante). → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Pul biber** : Piment en flocons (turc). → [Les piments turcs et d'Alep](fiche:piments-turcs-alep)
+- **Pulpe** : Chair de fruit mixée et tamisée. → [Les pâtes de fruits](fiche:pates-de-fruits)
 - **Pulpo a feira** : Poulpe « à la foire », à la galicienne. → [Le poulpe : attendrir et cuire](fiche:le-poulpe)
 - **Puncher** : Imbiber de sirop.
 - **Purée** : Potage de légumes passés. → [Les potages : familles, règles et service](fiche:potages-classification), [Les potages liés : purées, coulis, bisques, veloutés, crèmes](fiche:potages-lies), [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)

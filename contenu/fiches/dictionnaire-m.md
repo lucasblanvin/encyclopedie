@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 117 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -53,6 +53,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Masa** : Pâte de maïs nixtamalisé. → [Le Mexique](fiche:mexique)
 - **Masala** : Mélange d'épices. → [Garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey), [L'Inde](fiche:inde), [Madhur Jaffrey](fiche:madhur-jaffrey), [Les mélanges d'épices d'Asie (garam masala, curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
 - **Masquer** : Recouvrir entièrement un aliment ou un gâteau d'une couche de sauce, de crème ou de glaçage. → [La crème au beurre](fiche:creme-au-beurre)
+- **Masse gélatine** : Gélatine en poudre hydratée et fondue, prête à peser. → [Les guimauves](fiche:guimauves), [Pastillage et décors en sucre (filé, caramel, croquembouche)](fiche:pastillage-decors-sucre)
+- **Massepain** : Pâte d'amandes et de sucre. → [Pâte d'amande et massepain](fiche:pate-amande)
 - **Masser** : Se figer en grumeaux. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel), [Les sucres et produits sucrants](fiche:sucres), [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
 - **Masseria** : Grande ferme des Pouilles. → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Mastic** : Résine du pistachier lentisque de Chios. → [Le mahaleb](fiche:mahaleb)

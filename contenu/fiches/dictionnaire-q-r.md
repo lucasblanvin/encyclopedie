@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 84 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 85 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -54,6 +54,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Réduire** : Faire évaporer pour concentrer. → [La mélasse de grenade](fiche:melasse-grenade), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire)
 - **Référentiel** : Texte officiel qui décrit le diplôme, les compétences et les épreuves. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
 - **Refettorio** : Réfectoire ; ici, cantine solidaire de Food for Soul. → [Massimo Bottura](fiche:massimo-bottura)
+- **Réfractomètre** : Appareil qui mesure la concentration en sucre. → [Les pâtes de fruits](fiche:pates-de-fruits)
 - **Reinette** (en : *russet apple, reinette*) : Famille de pommes acidulées, souvent à peau rugueuse. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Remise en température** : Réchauffage d'un plat déjà cuit, sans nouvelle cuisson. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude)
 - **Remontante** (en : *everbearing*) : Variété qui produit plusieurs fois dans la saison. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)

@@ -1,6 +1,14 @@
 {
- "version": "36cd8a6854",
+ "version": "b0f583751d",
  "nouveautes": [
+  {
+   "date": "2026-12-23",
+   "titre": "La pâtisserie (5) : sucre et confiserie",
+   "details": [
+    "Nouvelles : caramels, nougats (dont le nougat de Montélimar IGP) et nougatine, pâtes de fruits, guimauves, fruits et écorces confits, pâte d'amande",
+    "Sucre artistique : pastillage, caramel et sucre filé, croquembouche ; sucre coulé, tiré, soufflé et isomalt"
+   ]
+  },
   {
    "date": "2026-12-23",
    "titre": "La pâtisserie (4) : la partie Le chocolat",
@@ -1686,5 +1694,5 @@
    ]
   }
  ],
- "fiches": 695
+ "fiches": 703
 }

@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 60 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 61 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -41,7 +41,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Nonpareille** : Le plus petit calibre de câpres. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles)
 - **Norme de commercialisation** (en : *marketing standard*) : Règle européenne de qualité, de calibre et d'étiquetage des fruits et légumes. → [Les familles de légumes](fiche:legumes-familles)
 - **Nouet** : Sachet de mousseline où l'on enferme des épices. → [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
-- **Nougatine** : Caramel et fruits secs étalés et durcis. → [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)
+- **Nougat** : Pâte de miel et sucre cuits montée aux blancs, garnie de fruits secs. → [Nougats et nougatine](fiche:nougats-nougatine)
+- **Nougatine** : Caramel et amandes abaissé en plaque. → [Nougats et nougatine](fiche:nougats-nougatine), [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)
 - **Nouvelle cuisine** : Mouvement des années 1970 pour une cuisine plus légère. → [Les sauces d'aujourd'hui : jus, émulsions légères, huiles, beurres montés](fiche:sauces-aujourdhui)
 - **Nouvelle cuisine nordique** : Mouvement scandinave né au début des années 2000, fondé sur les produits locaux et les saisons. → [René Redzepi](fiche:rene-redzepi)
 - **Noyau libre**, **adhérent** (en : *freestone, clingstone*) : Chair qui se détache ou non du noyau. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)

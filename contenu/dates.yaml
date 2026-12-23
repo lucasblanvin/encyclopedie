@@ -78,6 +78,7 @@ cancoillotte: {publie: 2026-12-18, revu: 2026-12-19}
 cannelle: {publie: avant-reprise, revu: 2026-12-19}
 cantal: {publie: 2026-12-18, revu: 2026-12-19}
 capres-cornichons-pickles: {publie: 2026-12-19, revu: 2026-12-20}
+caramels-confiserie: {publie: 2026-12-23}
 carbonnade-watelet: {publie: avant-reprise}
 cardamome: {publie: avant-reprise, revu: 2026-12-19}
 carotte-dog-berger: {publie: avant-reprise}
@@ -238,6 +239,7 @@ fricassee-volaille: {publie: avant-reprise}
 frire: {publie: avant-reprise, revu: 2026-12-22}
 fromages-bases: {publie: avant-reprise, revu: 2026-12-18}
 fromages-frais: {publie: 2026-12-18, revu: 2026-12-19}
+fruits-confits: {publie: 2026-12-23}
 fruits-exotiques-produit: {publie: 2026-12-17, revu: 2026-12-18}
 fruits-familles: {publie: 2026-12-17, revu: 2026-12-18}
 fruits-noyau-produit: {publie: 2026-12-17, revu: 2026-12-18}
@@ -282,6 +284,7 @@ gratin-dauphinois-gras: {publie: avant-reprise}
 griller: {publie: avant-reprise, revu: 2026-12-22}
 gruyere: {publie: avant-reprise, revu: 2026-12-18}
 guacamole: {publie: avant-reprise}
+guimauves: {publie: 2026-12-23}
 habiller-decouper-volaille: {publie: avant-reprise, revu: 2026-12-20}
 habiller-poissons: {publie: avant-reprise, revu: 2026-12-20}
 haccp: {publie: avant-reprise}
@@ -399,6 +402,7 @@ navarin-printanier: {publie: avant-reprise}
 nettoyage-desinfection: {publie: avant-reprise}
 neufchatel: {publie: 2026-12-18, revu: 2026-12-19}
 nigelle: {publie: 2026-12-19, revu: 2026-12-20}
+nougats-nougatine: {publie: 2026-12-23}
 nouvelle-cuisine: {publie: avant-reprise}
 nuoc-cham-nguyen: {publie: avant-reprise}
 nutrition-bases: {publie: avant-reprise}
@@ -434,8 +438,10 @@ parmentier-cochon-miso-bauduret: {publie: avant-reprise}
 parmigiano-reggiano: {publie: avant-reprise, revu: 2026-12-18}
 pasteis-nata-van-der-kroft: {publie: avant-reprise}
 pasteuriser-sous-vide: {publie: 2026-12-22, revu: 2026-12-23}
+pastillage-decors-sucre: {publie: 2026-12-23}
 pate-a-choux: {publie: avant-reprise, revu: 2026-12-22}
 pate-a-pate: {publie: 2026-12-22, revu: 2026-12-23}
+pate-amande: {publie: 2026-12-23}
 pate-bombe-appareils-mousse: {publie: 2026-12-23}
 pate-brioche: {publie: avant-reprise}
 pate-brisee: {publie: avant-reprise, revu: 2026-12-22}
@@ -445,6 +451,7 @@ pate-de-campagne-blanc: {publie: avant-reprise}
 pate-feuilletee: {publie: avant-reprise, revu: 2026-12-22}
 pate-grand-mere-verot: {publie: avant-reprise}
 pate-sucree-sablee: {publie: avant-reprise, revu: 2026-12-22}
+pates-de-fruits: {publie: 2026-12-23}
 pates-fraiches: {publie: avant-reprise, revu: 2026-12-22}
 pates-seches-produit: {publie: 2026-12-17, revu: 2026-12-18}
 paul-bocuse: {publie: avant-reprise}
@@ -614,6 +621,7 @@ spaghetti-amatriciana: {publie: avant-reprise}
 spaghetti-carbonara: {publie: avant-reprise}
 stilton: {publie: avant-reprise, revu: 2026-12-18}
 street-food: {publie: avant-reprise}
+sucre-tire-souffle-coule: {publie: 2026-12-23}
 sucres: {publie: avant-reprise, revu: 2026-12-19}
 sucres-canne-betterave: {publie: 2026-12-19, revu: 2026-12-20}
 sucres-patisserie: {publie: 2026-12-19, revu: 2026-12-20}

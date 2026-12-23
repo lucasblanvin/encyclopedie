@@ -625,10 +625,10 @@ livres:
     chapitres:
     - id: confiseries
       titre: Confiserie
-      fiches: []
+      fiches: [caramels-confiserie, nougats-nougatine, pates-de-fruits, guimauves, fruits-confits, pate-amande]
     - id: sucre-artistique
       titre: Sucre artistique
-      fiches: []
+      fiches: [pastillage-decors-sucre, sucre-tire-souffle-coule]
   - id: glaces
     titre: Glaces et desserts glacés
     icone: patisserie

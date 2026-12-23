@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 87 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -21,6 +21,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Eau pétillante** : Gazeuse. → [Les eaux](fiche:les-eaux)
 - **Eau plate** : Sans gaz. → [Les eaux](fiche:les-eaux)
 - **Ébarber** (en : *to debeard*) : Couper les nageoires ; ou retirer les filaments d'un œuf poché. → [Habiller un poisson : ébarber, écailler, vider, laver](fiche:habiller-poissons), [Moules, Saint-Jacques et autres coquillages](fiche:moules-saint-jacques-coquillages), [Les cuissons des œufs : coque, mollet, dur, poché, cocotte, au plat](fiche:oeufs-cuissons), [Les poissons de mer ronds : bar, cabillaud, lieu, merlan, dorade, rouget, saint-pierre, lotte…](fiche:poissons-ronds-produit)
+- **Ébauchoir** : Outil de modelage. → [Pâte d'amande et massepain](fiche:pate-amande)
 - **Écailler** : Retirer les écailles. → [Habiller un poisson : ébarber, écailler, vider, laver](fiche:habiller-poissons)
 - **Écaler** : Retirer la coquille. → [Les cuissons des œufs : coque, mollet, dur, poché, cocotte, au plat](fiche:oeufs-cuissons)
 - **Échalion** (en : *banana shallot, echalion*) : Oignon allongé vendu à tort comme une échalote. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
@@ -47,7 +48,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Elaichi** : La cardamome verte en hindi. → [La cardamome](fiche:cardamome)
 - **Émincer** : Couper en tranches fines. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Émondage** : Séparer les stigmates de la fleur. → [Le safran](fiche:safran)
-- **Émonder** : Retirer la peau d'un fruit ou d'un légume (tomate, amande, pêche) après un court passage à l'eau bouillante puis à l'eau glacée. → [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
+- **Émonder** : Retirer la peau d'un fruit ou d'un légume (tomate, amande, pêche) après un court passage à l'eau bouillante puis à l'eau glacée. → [Pâte d'amande et massepain](fiche:pate-amande), [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
 - **Empois** (en : *starch paste, gel*) : Amidon gonflé dans l'eau chaude. → [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants), [Céréales, farines et amidons](fiche:farines-cereales), [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon), [Les roux (blanc, blond, brun)](fiche:roux)
 - **Émulsifiant** (en : *emulsifier*) : Molécule qui stabilise une émulsion. → [Comprendre les émulsions : pourquoi une sauce tient, tranche et se rattrape](fiche:comprendre-emulsions), [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Émulsion** (en : *emulsion*) : Gouttes d'un liquide dispersées dans un autre. → [Comprendre les émulsions : pourquoi une sauce tient, tranche et se rattrape](fiche:comprendre-emulsions), [Les ganaches : de pâtisserie et de confiserie](fiche:ganache-chocolat), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire)
@@ -99,7 +100,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Examen initial** : Contrôle de la carcasse par un chasseur formé. → [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier)
 - **Exsudat** (en : *drip loss, purge*) : Liquide rendu par un produit qui décongèle. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Extraction** : Passage des arômes et des matières du café dans l'eau. → [Le café](fiche:le-cafe)
-- **Extrait sec** (en : *dry matter*) : Ce qui reste du fromage sans son eau. → [Le brillat-savarin (IGP)](fiche:brillat-savarin)
+- **Extrait sec** (en : *dry matter*) : Ce qui reste du fromage sans son eau. → [Le brillat-savarin (IGP)](fiche:brillat-savarin), [Les pâtes de fruits](fiche:pates-de-fruits)
 - **Extravecchio** : Traditionnel de plus de 25 ans. → [Le vinaigre balsamique : Modène et Reggio Emilia (IGP et AOP)](fiche:vinaigre-balsamique)
 
 ## Sources {.sources}

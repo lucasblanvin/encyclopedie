@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 73 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -32,7 +32,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Déconditionner** : Sortir un produit de son emballage d'origine. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage)
 - **Déconstruction** : Réinterpréter un plat connu en séparant et en transformant ses éléments. → [Ferran Adrià](fiche:ferran-adria)
 - **Décortiquer** : Retirer la carapace. → [Préparer et cuire les crustacés : choisir, court-bouillon, décortiquer](fiche:preparer-crustaces)
-- **Décuire** : Ajouter un liquide à un sucre cuit. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
+- **Décuire** : Arrêter la cuisson d'un sucre en ajoutant un liquide. → [Les caramels : mous, au beurre salé, durs](fiche:caramels-confiserie), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Déglacer** (en : *to deglaze*) : Dissoudre les sucs avec un liquide. → [Fond brun de veau](fiche:fond-brun-veau), [Sauter et sauter-déglacer](fiche:sauter)
 - **Dégorger** (en : *to soak, to purge*) : Faire tremper pour éliminer le sang ou l'eau. → [Les abats](fiche:abats), [Fumet de poisson](fiche:fumet-poisson), [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
 - **Dégraisser** (en : *to degrease*) : Retirer la graisse en surface. → [Fond blanc de veau](fiche:fond-blanc-veau)
@@ -49,13 +49,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dénoyauter** (en : *to pit, to stone*) : Retirer le noyau. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Dénoyauteur** (en : *cherry pitter*) : Ustensile pour dénoyauter les cerises. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Denrée** : Produit alimentaire. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
+- **Densimètre**, **pèse-sirop** : Appareil qui mesure la concentration d'un sirop. → [Fruits et écorces confits](fiche:fruits-confits)
 - **Dépouiller** (en : *to skim a sauce*) : Retirer la peau d'un poisson ; retirer les impuretés d'une sauce. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace), [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets), [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
 - **Dérober** (en : *to peel broad beans*) : Retirer la peau des fèves après un court blanchiment. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Dés** : Cubes réguliers ; selon la taille : brunoise, macédoine, mirepoix. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Désarêter** : Retirer les arêtes. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
 - **Désosser** : Retirer les os d'une pièce de viande ou de volaille sans abîmer la chair. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
 - **Dessaler** (en : *to desalt*) : Faire tremper pour retirer le sel. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles), [Les algues](fiche:les-algues), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
-- **Dessécher** : Évaporer l'eau sur le feu (panade, purée). → [Pâte à choux](fiche:pate-a-choux), [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
+- **Dessécher** : Évaporer l'eau sur le feu (panade, purée). → [Nougats et nougatine](fiche:nougats-nougatine), [Pâte à choux](fiche:pate-a-choux), [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
 - **Détailler** : Couper en morceaux ou en portions. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Détalonné** : Aux bords légèrement arrondis. → [Le saint-nectaire (AOP)](fiche:saint-nectaire)
 - **Détendre** : Rendre une préparation plus souple ou plus fluide en ajoutant un liquide (lait, fond, crème). → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)

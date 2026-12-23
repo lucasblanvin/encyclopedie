@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 182 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 185 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -62,6 +62,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fleur comestible** (en : *edible flower*) : Fleur produite pour être mangée. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Fleur de sel** : Cristaux qui se forment à la surface. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
 - **Fleur de thym** : Thym émietté avec ses fleurs. → [Le thym](fiche:thym)
+- **Fleurer** : Saupoudrer le plan de travail (ici de sucre glace). → [Pâte d'amande et massepain](fiche:pate-amande)
 - **Fleurette** (en : *liquid fresh cream*) : Crème fraîche liquide. → [Le lait et les crèmes](fiche:lait-creme)
 - **Fleurines** : Fissures naturelles qui ventilent les caves. → [Le bleu des Causses (AOP)](fiche:bleu-des-causses), [Le roquefort (AOP)](fiche:roquefort)
 - **Flexitarien** : Qui réduit sans supprimer la viande. → [La cuisine végétale](fiche:cuisine-vegetale)
@@ -69,7 +70,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Flor de cardo** : Fleur de chardon. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
 - **Focaccia** : Pain plat italien à l'huile d'olive. → [Le romarin](fiche:romarin)
 - **Foin** (en : *choke*) : Partie poilue au centre de l'artichaut. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
-- **Foisonner** (en : *to aerate, to whip*) : Incorporer de l'air en fouettant. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly), [Le lait et les crèmes](fiche:lait-creme)
+- **Foisonner** (en : *to aerate, to whip*) : Incorporer de l'air en fouettant. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly), [Les guimauves](fiche:guimauves), [Le lait et les crèmes](fiche:lait-creme)
 - **Foncer** : Garnir un moule de pâte. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Fond** (en : *stock*) : Bouillon de base, blanc ou brun, obtenu en cuisant os, parures et garniture aromatique ; il sert à mouiller et à faire les sauces. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond brun de veau](fiche:fond-brun-veau)
 - **Fond blanc** (en : *white stock*) : Fond cuit sans coloration préalable des os et de la garniture. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond blanc de volaille](fiche:fond-blanc-volaille)
@@ -172,9 +173,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Goyère** : Tarte au maroilles et au fromage blanc. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
 - **Graine de paradis** : Maniguette. → [La maniguette (graine de paradis)](fiche:maniguette)
 - **Grainée** (en : *berried*) : Femelle portant ses œufs. → [Les crustacés (le produit)](fiche:les-crustaces)
-- **Grainer** : Prendre un aspect granuleux. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
+- **Grainer** : Recristalliser (aspect sableux). → [Les caramels : mous, au beurre salé, durs](fiche:caramels-confiserie), [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
 - **Graminée** / **Poacées** : Famille des herbes à tiges creuses. → [La citronnelle](fiche:citronnelle)
 - **Grana** : Fromage à pâte granuleuse. → [Le grana padano (AOP)](fiche:grana-padano), [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
+- **Grand cassé** : Stade du sucre vers 145-150 °C, il casse net en refroidissant. → [Pastillage et décors en sucre (filé, caramel, croquembouche)](fiche:pastillage-decors-sucre)
 - **Grand cru** / **first flush** : Thé de la première récolte de printemps (Darjeeling). → [Le thé](fiche:le-the)
 - **Gras de couverture** (en : *fat cover*) : Gras sous la peau. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Gras-double** : Panse de bœuf blanchie. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
@@ -196,6 +198,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gruyère d'alpage** : Fabriqué l'été sur les alpages. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere)
 - **Gsaa** : Grand plat pour rouler le couscous. → [Le Maroc](fiche:maroc)
 - **Guéridon** : Petite table de service en salle. → [Découper une volaille cuite : poulet rôti, canard, en cuisine ou en salle](fiche:decouper-volaille-cuite)
+- **Guimauve** : Mousse de sucre cuit et de gélatine. → [Les guimauves](fiche:guimauves)
 - **Guitare** : Appareil à fils tendus pour découper les cadres. → [Les bonbons de chocolat : moulés et enrobés](fiche:bonbons-chocolat)
 - **Gulyás** : Goulasch ; **pörkölt** : ragoût. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 

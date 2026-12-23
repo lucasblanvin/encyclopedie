@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 151 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -149,6 +149,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Vestiaire** : Local où l'on se change, séparé de la cuisine. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 - **Vide-pomme** (en : *apple corer*) : Ustensile pour évider une pomme entière. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Vider** : Retirer les viscères. → [Habiller un poisson : ébarber, écailler, vider, laver](fiche:habiller-poissons)
+- **Vieil or** : Couleur d'un caramel blond foncé. → [Nougats et nougatine](fiche:nougats-nougatine)
 - **Villarde** : Race bovine du Vercors. → [Le bleu du Vercors-Sassenage (AOP)](fiche:bleu-du-vercors-sassenage)
 - **Vinaigrette** : Sauce froide instable : vinaigre, sel, poivre et huile (souvent 1 volume de vinaigre pour 3 d'huile). → [La vinaigrette et les sauces froides du quotidien](fiche:vinaigrette-sauces-froides)
 - **Vinaigrier** : Récipient pour faire son vinaigre. → [Les vinaigres de vin et de cidre, et la méthode d'Orléans](fiche:vinaigres-vin-cidre)

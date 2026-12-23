@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 214 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 218 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -20,6 +20,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cacao en poudre** : Cacao dégraissé et moulu, sans sucre. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Cachelos** : Pommes de terre cuites servies avec le poulpe en Galice. → [Le poulpe : attendrir et cuire](fiche:le-poulpe)
 - **Cacio e pepe** : Pâtes au pecorino et au poivre, plat romain. → [Le pecorino romano (AOP)](fiche:pecorino-romano)
+- **Cadre** : Moule sans fond pour couler une masse. → [Les caramels : mous, au beurre salé, durs](fiche:caramels-confiserie)
 - **Cadrer** : Couler une masse dans un cadre pour la découper. → [Les ganaches : de pâtisserie et de confiserie](fiche:ganache-chocolat)
 - **Café Touba** : Café sénégalais au poivre de Selim. → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
 - **Caïeu** ou **gousse d'ail** (en : *clove*) : Chacune des parties d'une tête d'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
@@ -30,13 +31,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Calibrer** : Mettre à la même taille. → [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
 - **Calice** : Partie de la fleur qui forme la « tige » du clou. → [Le clou de girofle](fiche:clou-de-girofle)
 - **Campagne** : Saison de récolte et de fabrication. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
+- **Candir** : Couvrir d'une fine couche de cristaux de sucre. → [Fruits et écorces confits](fiche:fruits-confits)
 - **Canneler** : Creuser des sillons sur un légume ou un agrume. → [Tourner et canneler un champignon](fiche:tourner-canneler-champignons)
 - **Caprique** : Qui a le goût du chèvre. → [Le picodon (AOP)](fiche:picodon)
 - **Câpron** : Fruit du câprier. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles)
 - **Capsaïcine** (en : *capsaicin*) : Molécule qui donne le piquant aux piments. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Les piments](fiche:les-piments), [Le piment d'Espelette](fiche:piment-espelette), [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments)
 - **Capucine** (en : *nasturtium*) : Fleur au goût poivré. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Caquelon** : Poêlon à fondue. → [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
-- **Caramélisation** : Brunissement des sucres seuls. → [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
+- **Caramélisation** : Brunissement des sucres sous l'effet de la chaleur. → [Les caramels : mous, au beurre salé, durs](fiche:caramels-confiserie), [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
 - **Caraméliser** : Cuire du sucre jusqu'à la couleur caramel ; par extension, colorer en surface un aliment sucré ou glacé. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Carcasse** (en : *carcass*) : Squelette de la volaille après découpe. → [Fond blanc de volaille](fiche:fond-blanc-volaille), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Carpaccio** : Tranches très fines de produit cru. → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
@@ -149,6 +151,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Condiment** : Préparation qui relève un plat. → [Les condiments du monde : ketchup, Worcestershire, sauces piquantes, harissa, chutneys](fiche:condiments-du-monde), [Panorama des sauces du monde](fiche:sauces-du-monde-panorama), [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
 - **Cône** : « fruit » des conifères. → [Le genièvre](fiche:genievre)
 - **Confire** : Cuire lentement et conserver un aliment dans une matière grasse (confit de canard), du sucre (fruits confits) ou du sel (citrons confits). → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Cuisses de canard confites de Magali Martini](fiche:confit-canard-martini), [Citrons confits au sel](fiche:citrons-confits)
+- **Confisage** : Remplacer l'eau d'un fruit par du sucre. → [Fruits et écorces confits](fiche:fruits-confits)
 - **Confit** : Viande cuite et gardée dans sa graisse. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Préparer un canard : magrets, cuisses, aiguillettes, carcasse](fiche:preparer-canard)
 - **Conformation** (en : *conformation*) : Développement musculaire de la carcasse. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Congélation assainissante** : Congélation qui tue les parasites. → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
@@ -198,6 +201,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Criaderas** : Rangées de fûts au-dessus de la solera. → [Le vinaigre de Xérès (Vinagre de Jerez, AOP)](fiche:vinaigre-xeres)
 - **Cristalliser** (en : *to crystallize, to candy*) : Enrober une fleur de blanc d'œuf et de sucre. → [Les fleurs comestibles](fiche:fleurs-comestibles), [Le miel](fiche:le-miel)
 - **Cromesquis** : Salpicon enveloppé et frit en pâte. → [Les appareils à croquettes, à soufflés et à beignets](fiche:appareils-croquettes-souffles)
+- **Croquembouche** : Pièce montée de choux collés au caramel. → [Pastillage et décors en sucre (filé, caramel, croquembouche)](fiche:pastillage-decors-sucre)
 - **Croquette** : Appareil façonné, pané, frit. → [Les appareils à croquettes, à soufflés et à beignets](fiche:appareils-croquettes-souffles)
 - **Crosta lavata** : Croûte lavée. → [Le taleggio (AOP)](fiche:taleggio)
 - **Crottin** : Petit fromage de chèvre rond et plat. → [Le crottin de Chavignol ou chavignol (AOP)](fiche:crottin-de-chavignol)

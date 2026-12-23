@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 128 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 132 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -39,6 +39,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sanshool** : Molécule du fourmillement. → [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
 - **Saponine** (en : *saponin*) : Substance amère qui enrobe le quinoa. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Sashimi** : Tranches de poisson cru (Japon). → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
+- **Satiner** : Plier et étirer le sucre pour qu'il prenne un aspect brillant et nacré. → [Le sucre d'art : coulé, tiré, soufflé, isomalt](fiche:sucre-tire-souffle-coule)
 - **Saturé** : Acide gras stable, solide à froid. → [Les huiles du monde : sésame, moutarde, coco, palme, avocat, beurre de karité](fiche:huiles-du-monde)
 - **Sauce chien** : Sauce antillaise aux herbes, piment, citron vert. → [La coriandre longue](fiche:coriandre-longue)
 - **Sauce mère** : Sauce de base dont on tire des dérivées. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
@@ -128,9 +129,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Style** : Partie pâle qui relie les stigmates à la fleur. → [Le safran](fiche:safran)
 - **Succédané de caviar** (en : *caviar substitute*) : Œufs d'autres poissons préparés comme du caviar. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Succès** : Biscuit meringué séché. → [Biscuit Joconde, dacquoise et biscuits meringués](fiche:biscuits-joconde-dacquoise)
-- **Sucre inverti** : Sucre liquide qui retient l'eau et empêche la cristallisation. → [Les ganaches : de pâtisserie et de confiserie](fiche:ganache-chocolat)
+- **Sucre coulé** : Sucre cuit versé dans des formes. → [Le sucre d'art : coulé, tiré, soufflé, isomalt](fiche:sucre-tire-souffle-coule)
+- **Sucre filé** : Fils de sucre cuit. → [Pastillage et décors en sucre (filé, caramel, croquembouche)](fiche:pastillage-decors-sucre)
+- **Sucre inverti** : Sirop de glucose et fructose qui empêche la cristallisation. → [Les caramels : mous, au beurre salé, durs](fiche:caramels-confiserie), [Les ganaches : de pâtisserie et de confiserie](fiche:ganache-chocolat)
 - **Sucre perlé** : Gros grains qui ne fondent pas au four. → [Sucres de canne et de betterave : blancs, roux et complets](fiche:sucres-canne-betterave)
-- **Sucre tiré** : Sucre cuit étiré pour des décors satinés. → [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)
+- **Sucre soufflé** : Sucre satiné gonflé à la poire. → [Le sucre d'art : coulé, tiré, soufflé, isomalt](fiche:sucre-tire-souffle-coule)
+- **Sucre tiré** : Sucre cuit refroidi, satiné et étiré. → [Le sucre d'art : coulé, tiré, soufflé, isomalt](fiche:sucre-tire-souffle-coule), [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)
 - **Sucres libres** : Sucres ajoutés, miel, sirops, jus de fruits. → [Les sucres et produits sucrants](fiche:sucres)
 - **Suer** (en : *to sweat*) : Cuire doucement sans coloration pour faire rendre l'eau. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [Fumet de poisson](fiche:fumet-poisson), [Les potages liés : purées, coulis, bisques, veloutés, crèmes](fiche:potages-lies)
 - **Sugo, ragù** : Sauce ; sauce à la viande longuement mijotée. → [L'Italie](fiche:italie)

@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 120 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -38,6 +38,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Huile d'herbes** : Huile colorée et parfumée aux herbes blanchies. → [Les sauces d'aujourd'hui : jus, émulsions légères, huiles, beurres montés](fiche:sauces-aujourdhui)
 - **Huile de finition** : Huile parfumée ajoutée à cru. → [Les huiles de noix, de noisette et autres huiles de finition](fiche:huiles-noix-noisette)
 - **Huile neutre** : Huile raffinée sans goût. → [Les huiles de graines : tournesol, colza, arachide, pépins de raisin, maïs](fiche:huiles-graines)
+- **Huiler** : Laisser ressortir l'huile (pâte grasse). → [Pâte d'amande et massepain](fiche:pate-amande)
 - **Humectant** : Qui retient l'eau et garde le moelleux. → [Les sucres et produits sucrants](fiche:sucres)
 - **Hydrocolloïde** : Produit qui épaissit ou gélifie l'eau. → [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants)
 ## I
@@ -55,6 +56,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Inuline** (en : *inulin*) : Sucre de réserve du topinambour et du salsifis, que l'intestin ne digère pas. → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Invecchiato** : Vieilli (IGP, au moins 3 ans). → [Le vinaigre balsamique : Modène et Reggio Emilia (IGP et AOP)](fiche:vinaigre-balsamique)
 - **Inventaire** : Comptage des stocks. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
+- **Isomalt** : Polyol (E953) qui remplace le sucre en décor, peu sensible à l'humidité. → [Le sucre d'art : coulé, tiré, soufflé, isomalt](fiche:sucre-tire-souffle-coule)
 - **Isot** : Piment d'Urfa. → [Les piments turcs et d'Alep](fiche:piments-turcs-alep)
 - **Isothiocyanate** : Molécule piquante de la moutarde, du raifort et du wasabi. → [Les graines de moutarde](fiche:graines-moutarde)
 - **Itamae** : Cuisinier au comptoir, « devant la planche ». → [Jiro Ono](fiche:jiro-ono)

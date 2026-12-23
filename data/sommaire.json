@@ -9215,12 +9215,130 @@
     {
      "id": "confiseries",
      "titre": "Confiserie",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "caramels-confiserie",
+       "titre": "Les caramels : mous, au beurre salé, durs",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Le caramel bonbon : définitions du code d'usages (caramel, au lait, à la crème, au beurre), la méthode Valrhona (sirop à 145 °C, décuit à la crème, cuisson à 117 °C, cadre de 6 mm, 24 h à 16 °C), la température finale qui décide de la texture (mou, ferme, dur), le beurre salé, la découpe et l'emballage, et les défauts (grains, caramel qui coule, qui colle).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 696,
+       "difficulte": 2,
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "nougats-nougatine",
+       "titre": "Nougats et nougatine",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Le nougat blanc (miel et sucre cuits, versés sur des blancs montés, garniture d'amandes torréfiées) : le nougat de Montélimar IGP (miel au moins 25 % des matières sucrantes, amandes au moins 30 %), le code d'usages, la méthode Valrhona ; le nougat noir ; la nougatine d'Escoffier (sucre fondu couleur vieil or et amandes, abaissée chaude) et ses usages en pièces montées.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 699,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "classique"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "pates-de-fruits",
+       "titre": "Les pâtes de fruits",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Une confiserie gélifiée de fruits, de sucre et de pectine jaune : la définition (au moins 50 % de fruits), le rôle de chaque ingrédient, la recette type Louis François (500 g de pulpe, 10 à 12 g de pectine, cuisson à 76-77 % de sucre), la cuisson au réfractomètre (73 à 77 °Brix) ou au thermomètre (vers 106 °C), l'acide ajouté hors du feu, la coulée en cadre, le séchage, la découpe et l'enrobage au sucre.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 702,
+       "difficulte": 2,
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "guimauves",
+       "titre": "Les guimauves",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Une mousse de sucre cuit et de gélatine, montée au batteur : avec blancs d'œufs (oursons guimauve de Valrhona : sucre et eau à 110 °C, gélatine, blancs montés, coulée à 45-50 °C, 12 h à 16 °C) ou sans œuf (au sucre inverti, coulée à 35-40 °C) ; couler en cadre, pocher, découper, rouler dans un mélange sucre glace et amidon, enrober de chocolat.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 698,
+       "difficulte": 2,
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "fruits-confits",
+       "titre": "Fruits et écorces confits",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Confire un fruit au sucre : remplacer peu à peu son eau par du sucre, par des bains de sirop de plus en plus concentrés. La méthode d'Apt (blanchiment, sirop à 12 % au départ, 7 à 12 passages en un à deux mois, égouttage, glaçage), les écorces d'agrumes confites pour orangettes et pâtisserie, le sirop à candir, et la différence avec le confit dans la graisse.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 697,
+       "difficulte": 2,
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "pate-amande",
+       "titre": "Pâte d'amande et massepain",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Amandes émondées broyées avec du sucre : la pâte d'amande crue (au sucre glace) et la pâte d'amande fondante d'Escoffier (amandes et sucre cuit au petit cassé), les proportions (pâte confiseur à environ un tiers d'amandes, pâtes riches à 50 % et plus), émonder, colorer, modeler, abaisser, et les usages (habillage d'entremets, sujets, fruits déguisés, calissons).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 701,
+       "difficulte": 2,
+       "publie": "2026-12-23"
+      }
+     ]
     },
     {
      "id": "sucre-artistique",
      "titre": "Sucre artistique",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "pastillage-decors-sucre",
+       "titre": "Pastillage et décors en sucre (filé, caramel, croquembouche)",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Les décors en sucre accessibles : le pastillage (pâte de sucre glace, fécule et gélatine qui sèche dur, recette Condifa et version de Pierre Chirac), le sucre filé et les décors au caramel (cuit vers 155-170 °C), le sucre cuit pour coller et glacer les choux d'un croquembouche (grand cassé), et la conservation au sec.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 700,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "sucre-tire-souffle-coule",
+       "titre": "Le sucre d'art : coulé, tiré, soufflé, isomalt",
+       "type": "technique",
+       "niveau": "Chef",
+       "resume": "Le sucre cuit très haut et travaillé en décor ou en pièce : la cuisson (sucre, eau, glucose, crème de tartre ; 160 °C, INRAE), le sucre coulé (versé dans des formes), le sucre tiré (refroidi vers 60 °C, satiné en le pliant et l'étirant, rubans, fleurs), le sucre soufflé (gonflé à la poire), l'isomalt (cuit à 160 °C, peu sensible à l'humidité), la lampe, la sécurité, la conservation au sec.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 703,
+       "difficulte": 3,
+       "marques": [
+        "Chef"
+       ],
+       "publie": "2026-12-23"
+      }
+     ]
     }
    ]
   },
@@ -14134,7 +14252,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 214 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 218 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14145,7 +14263,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 73 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 74 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14156,7 +14274,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 87 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14167,7 +14285,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 182 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 185 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14178,7 +14296,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 120 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14189,7 +14307,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 117 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14200,7 +14318,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 60 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 61 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14211,7 +14329,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 191 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 194 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14222,7 +14340,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 84 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 85 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14233,7 +14351,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 128 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 132 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14244,7 +14362,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 151 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
