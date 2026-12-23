@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 237 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 241 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -97,7 +97,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chaudière** : Grande cuve en cuivre. → [L'emmentaler (AOP suisse)](fiche:emmentaler)
 - **Cheddaring** : Empilage et retournement des blocs de caillé. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier)
-- **Cheminée** : Trou dans le couvercle d'un pâté, pour la vapeur et la gelée. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate)
+- **Cheminée** : Trou dans le couvercle d'un pâté, pour la vapeur et la gelée. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Pains aux raisins, chaussons aux pommes et palmiers](fiche:viennoiseries-feuilletees)
 - **Chemiser** : Tapisser un moule. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces), [Crème renversée au caramel](fiche:creme-caramel), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Monter un entremets : à l'endroit, à l'envers, en cadre](fiche:monter-entremets)
 - **Chéneau** : Gouttière, ici en bois d'épicéa, où s'égouttent les fourmes. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
 - **Chermoula** : Marinade maghrébine aux herbes et aux épices. → [La coriandre (feuilles)](fiche:coriandre)
@@ -117,6 +117,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chlorophylle** : Pigment vert. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
 - **Chlorure de sodium** : Le sel de cuisine. → [Les sels](fiche:les-sels)
 - **Chocolat de couverture** : Chocolat riche en beurre de cacao, pour la pâtisserie. → [Le chocolat chaud](fiche:chocolat-chaud)
+- **Chocolatine** : Nom du pain au chocolat dans le Sud-Ouest. → [Pains au chocolat de Cédric Grolet](fiche:pain-au-chocolat-grolet)
 - **Choron** : Béarnaise tomatée. → [La sauce béarnaise et ses dérivées](fiche:sauce-bearnaise)
 - **Chou cabus** (en : *white cabbage*) : Chou pommé lisse et serré. → [Les choux](fiche:choux)
 - **Chou de Milan** (en : *savoy cabbage*) : Chou pommé à feuilles cloquées. → [Les choux](fiche:choux)
@@ -151,6 +152,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Comal** : Plaque de cuisson ronde. → [Le Mexique](fiche:mexique)
 - **Combawa** (en : *makrut lime*) : Agrume dont les feuilles parfument. → [Bouillon de légumes aromatique](fiche:bouillon-legumes)
 - **Commis** : Cuisinier débutant de la brigade, qui assiste un chef de partie. → [La brigade de cuisine](fiche:brigade)
+- **Compagnon du Tour de France** : Artisan formé en voyageant d'atelier en atelier dans une association de compagnonnage. → [Éric Kayser](fiche:eric-kayser)
 - **Compagnons du Devoir** : Association qui forme des artisans par le voyage (« tour de France ») et le travail en entreprise. → [Joël Robuchon](fiche:joel-robuchon)
 - **Composés polaires** : Produits de dégradation de l'huile. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire), [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
 - **Compote** : Fruits cuits avec du sucre jusqu'à fondre. → [Tarte aux pommes (façon CAP)](fiche:tarte-aux-pommes)
@@ -177,12 +179,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cornet** : Petit moule conique percé. → [La brousse du Rove (AOP)](fiche:brousse-du-rove), [Les décors en chocolat](fiche:decors-en-chocolat)
 - **Cossettes** : Lamelles de betterave. → [Sucres de canne et de betterave : blancs, roux et complets](fiche:sucres-canne-betterave)
 - **Côtes de collet** (en : *neck end*) : Morceau du cou du veau, avec os, à chair goûteuse. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
+- **Couche** : Toile de lin où l'on fait pousser les baguettes. → [Baguette de tradition d'Éric Kayser](fiche:baguette-kayser)
 - **Coucher** : Déposer à la poche. → [Les biscuits à œufs séparés : à la cuillère, de Savoie, roulé](fiche:biscuits), [Éclairs au chocolat et au café](fiche:eclairs), [Pâte à choux](fiche:pate-a-choux)
 - **Coudre** : Fermer à l'aiguille et à la ficelle. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere)
 - **Coulis** (en : *coulis*) : Purée de fruits fluide et passée. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes), [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques), [Les potages : familles, règles et service](fiche:potages-classification), [Les potages liés : purées, coulis, bisques, veloutés, crèmes](fiche:potages-lies)
 - **Coumarine** : Molécule odorante de la casse, à limiter. → [La cannelle](fiche:cannelle), [La fève tonka](fiche:feve-tonka), [Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou)
 - **Coumarou** : Autre nom de la tonka. → [La fève tonka](fiche:feve-tonka)
 - **Coup de feu** : Pointe du service. → [Le service, les annonces et la mise en place](fiche:annonces-service), [La sécurité au travail en cuisine](fiche:securite-cuisine)
+- **Coup de four** : Développement du pain au début de la cuisson. → [La panification, étape par étape](fiche:panification-etapes)
 - **Coupe glacée** : Dessert de glace, fruits et sauce servi en coupe. → [Coupes glacées : pêche Melba, poire Hélène, Dame blanche](fiche:coupes-peche-melba)
 - **Courge d'été** (en : *summer squash*) : Courge cueillie jeune, à peau tendre (courgette, pâtisson). → [Les courges](fiche:courges-produit)
 - **Courge d'hiver** (en : *winter squash*) : Courge récoltée mûre, à peau dure, qui se conserve. → [Les courges](fiche:courges-produit)

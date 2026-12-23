@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -23,6 +23,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Queso azul** : Fromage bleu. → [Le cabrales (AOP)](fiche:cabrales)
 ## R
 
+- **Rabat** : Repli de la pâte pendant le pointage. → [Pain de campagne d'Éric Kayser](fiche:pain-campagne-kayser)
 - **Rabattre** : Dégazer la pâte en la repliant. → [Pâte à brioche](fiche:pate-brioche)
 - **Râble** (en : *saddle of hare or rabbit*) : Dos du lapin ou du lièvre. → [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin), [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit)
 - **Racine pivotante** (en : *taproot*) : Racine principale qui s'enfonce verticalement et grossit en stockant des réserves. → [Les légumes racines et tubercules](fiche:legumes-racines)
@@ -31,6 +32,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Radhuni** : Céleri sauvage. → [Le panch phoron](fiche:panch-phoron)
 - **Raffinage** : Traitement qui rend l'huile neutre. → [Les huiles : choisir, cuire, conserver](fiche:les-huiles), [Sucres de canne et de betterave : blancs, roux et complets](fiche:sucres-canne-betterave)
 - **Rafle** (en : *stalk, stem*) : Charpente de la grappe de raisin. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
+- **Rafraîchi** : Apport de farine et d'eau qui nourrit le levain. → [Faire et entretenir son levain](fiche:faire-son-levain)
 - **Rafraîchir** : Refroidir rapidement dans l'eau glacée. → [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise)
 - **Ragoût** : Pièces de viande cuites dans un liquide lié, à couvert ; brun (avec coloration) ou blanc. → [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
 - **Raidir** : Saisir sans colorer pour raffermir. → [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
@@ -43,6 +45,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Raphia** (en : *raffia*) : Fibre de palmier pour lier. → [Le banon (AOP)](fiche:banon)
 - **Ras el hanout** : « Tête de la boutique », mélange d'épices. → [Le Maroc](fiche:maroc), [Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (ras el hanout, za'atar, baharat, dukkah, berbéré…)](fiche:melanges-orient-maghreb), [Le ras el hanout](fiche:ras-el-hanout)
 - **Ravigote** : Vinaigrette aux câpres et aux herbes. → [Les sauces froides classiques : gribiche, ravigote, Cumberland, raifort](fiche:sauces-froides-classiques)
+- **Rayer** : Dessiner à la pointe du couteau sur la dorure. → [Pains aux raisins, chaussons aux pommes et palmiers](fiche:viennoiseries-feuilletees)
 - **Rayon** : Plaque d'alvéoles de cire. → [Le miel](fiche:le-miel)
 - **Re-blocher** : Traire une seconde fois (savoyard). → [Le reblochon ou reblochon de Savoie (AOP)](fiche:reblochon)
 - **Réaction de Maillard** : Réaction entre sucres et protéines, à la chaleur, qui donne aux aliments leur couleur brune et leurs arômes grillés. → [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson), [Sciences appliquées aux aliments](fiche:sciences-aliments)
@@ -70,6 +73,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Réserver** : Mettre de côté une préparation, au chaud ou au froid selon le cas, en attendant de l'utiliser.
 - **Résidence** : Installation temporaire d'un restaurant dans un autre pays. → [René Redzepi](fiche:rene-redzepi)
 - **Résidu sec** : Minéraux restant après évaporation de l'eau, en mg/L. → [Les eaux](fiche:les-eaux)
+- **Ressuage** : Refroidissement du pain sur grille. → [La panification, étape par étape](fiche:panification-etapes)
 - **Rétrogradation** : Durcissement de l'amidon refroidi. → [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
 - **Rhizome** : Tige souterraine gonflée de réserves. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma), [Le curcuma](fiche:curcuma), [Le gingembre](fiche:gingembre)
 - **Rhodoïd** : Bande plastique alimentaire. → [Monter un entremets : à l'endroit, à l'envers, en cadre](fiche:monter-entremets)

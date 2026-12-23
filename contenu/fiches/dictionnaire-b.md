@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 116 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 121 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -23,6 +23,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Baie** (en : *berry*) : Fruit charnu à pépins (raisin, groseille, myrtille). → [Les familles de fruits](fiche:fruits-familles)
 - **Bain-marie** : Cuisson dans un récipient posé dans l'eau chaude. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise), [Crème renversée au caramel](fiche:creme-caramel)
 - **Ballottine** : Préparation proche, plus petite, servie chaude ou froide. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere)
+- **Banneton** : Panier fariné pour l'apprêt. → [Pain de campagne d'Éric Kayser](fiche:pain-campagne-kayser)
 - **Baratter** (en : *to churn*) : Agiter la crème pour en séparer le beurre. → [Le beurre et les matières grasses](fiche:beurre-matieres-grasses)
 - **Barbes** : Frange grise autour de la noix. → [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
 - **Barde** : Tranche fine de lard gras. → [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
@@ -30,8 +31,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Barème** : Couple temps-température d'un traitement. → [Les conserves et l'appertisation](fiche:conserves-appertisation), [Les procédés de conservation](fiche:procedes-conservation)
 - **Barigoule** : Préparation provençale d'artichauts braisés. → [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Barista** : Spécialiste de la préparation du café. → [Le café](fiche:le-cafe)
+- **Barre de chocolat** : Bâton de chocolat de boulangerie qui résiste à la cuisson. → [Pains au chocolat de Cédric Grolet](fiche:pain-au-chocolat-grolet)
 - **Baserrikoa** : De ferme (basque). → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Basse température** : Cuisson proche de la température à cœur voulue. → [Cuire sous vide et à basse température](fiche:sous-vide-basse-temperature)
+- **Bassinage** : Ajout d'eau en fin de pétrissage. → [La panification, étape par étape](fiche:panification-etapes)
 - **Bâtonnets** : Taillage en petites baguettes ; la jardinière mesure 4 à 5 mm d'épaisseur et 3,5 à 5 cm de long. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Batterie** : Ensemble des ustensiles de cuisson. → [La brigade de cuisine](fiche:brigade), [Le matériel de cuisine](fiche:materiel-cuisine), [Le vinaigre balsamique : Modène et Reggio Emilia (IGP et AOP)](fiche:vinaigre-balsamique)
 - **Battitura** : L'expertise des meules au petit marteau. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
@@ -51,6 +54,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Beurre clarifié** (en : *clarified butter*) : Beurre sans eau ni petit-lait. → [Les beurres composés, clarifiés et cuits](fiche:beurres-composes), [Madeleines, financiers et petits moelleux](fiche:madeleines-financiers), [Les roux (blanc, blond, brun)](fiche:roux), [La sauce hollandaise et ses dérivées](fiche:sauce-hollandaise)
 - **Beurre clarifié** (en : *clarified butter*) ; **ghee** : Beurre clarifié cuit plus longuement, de la cuisine indienne. → [Le beurre et les matières grasses](fiche:beurre-matieres-grasses)
 - **Beurre de tonka** : Matière grasse de la fève. → [La fève tonka](fiche:feve-tonka)
+- **Beurre de tourage** : Beurre sec et plastique pour feuilleter. → [La pâte levée feuilletée : détrempe, beurrage, tours](fiche:pate-levee-feuilletee)
 - **Beurre manié** : Beurre mélangé à froid avec de la farine, ajouté en fin de cuisson pour lier rapidement une sauce. → [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants), [Les roux (blanc, blond, brun)](fiche:roux)
 - **Beurre nantais** : Beurre blanc à la crème. → [Le beurre blanc](fiche:beurre-blanc)
 - **Beurre noisette** : Beurre cuit jusqu'à couleur et odeur de noisette. → [Les beurres composés, clarifiés et cuits](fiche:beurres-composes), [Madeleines, financiers et petits moelleux](fiche:madeleines-financiers), [La sauge](fiche:sauge), [Sole meunière](fiche:sole-meuniere)
@@ -113,6 +117,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Brider** (en : *to truss*) : Ficeler une volaille ([volaille](fiche:habiller-decouper-volaille)). → [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles)
 - **Brie noir** (en : *black brie*) : Brie affiné très longtemps. → [Le brie de Melun (AOP)](fiche:brie-de-melun)
 - **Brigade** : L'équipe de cuisine, organisée en postes. → [Auguste Escoffier](fiche:auguste-escoffier)
+- **Brioche à tête** : Brioche parisienne à petite tête. → [Brioches et pains au lait : les pâtes levées sucrées](fiche:brioches-pains-au-lait)
 - **Brionnais** : Pays voisin du Charolais. → [Le charolais (AOP)](fiche:charolais-fromage)
 - **Brix** : Mesure de la teneur en sucre. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Brodo** : Bouillon. → [L'Italie](fiche:italie)

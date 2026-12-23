@@ -698,13 +698,13 @@ livres:
     chapitres:
     - id: comprendre-pain
       titre: Comprendre le pain
-      fiches: [faire-son-levain]
+      fiches: [pain-ingredients-appellations, panification-etapes, faire-son-levain]
     - id: pains-francais
       titre: Pains français
       fiches: [baguette-kayser, pain-campagne-kayser, tourte-de-meule-kayser, pain-de-seigle-kayser]
     - id: pains-speciaux
       titre: Pains spéciaux
-      fiches: []
+      fiches: [pains-speciaux]
     - id: pains-monde
       titre: Pains du monde
       fiches: [pain-de-mie-japonais-kayser]
@@ -715,10 +715,10 @@ livres:
     chapitres:
     - id: levees-feuilletees
       titre: Pâtes levées feuilletées
-      fiches: [croissant-kayser, pain-au-chocolat-grolet]
+      fiches: [pate-levee-feuilletee, croissant-kayser, pain-au-chocolat-grolet, viennoiseries-feuilletees]
     - id: brioches
       titre: Brioches et pâtes levées
-      fiches: [pate-brioche]
+      fiches: [brioches-pains-au-lait, pate-brioche]
   numero: 4
 - id: les-savoir-faire
   titre: Les savoir-faire
@@ -1297,7 +1297,7 @@ livres:
       fiches: [antonin-careme, gaston-lenotre]
     - id: patissiers-contemporains
       titre: Les contemporains
-      fiches: [pierre-herme, philippe-conticini, cedric-grolet]
+      fiches: [pierre-herme, philippe-conticini, cedric-grolet, eric-kayser]
   - id: concours-guides
     titre: Concours, guides et distinctions
     icone: metier-chef

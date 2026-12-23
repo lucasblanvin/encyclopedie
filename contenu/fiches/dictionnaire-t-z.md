@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 156 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 161 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -14,6 +14,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 ## T
 
+- **T130** : Farine de seigle assez complète. → [Pain de seigle d'Éric Kayser](fiche:pain-de-seigle-kayser)
 - **Tablage** : Tempérage sur marbre. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat), [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
 - **Tablard** : Planche d'épicéa de la cave d'affinage. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere)
 - **Tablier** : Queue repliée sous le crabe. → [Les crabes : tourteau, araignée, étrille](fiche:les-crabes)
@@ -51,6 +52,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Termizzazione** : Thermisation du lait. → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Terroir** : Un lieu, ses produits et ses savoir-faire. → [Alain Chapel](fiche:alain-chapel)
 - **Test de vieillissement** : Analyse d'un produit gardé jusqu'à sa date limite. → [Pasteuriser et refroidir sous vide : couples temps-température, durées de vie](fiche:pasteuriser-sous-vide)
+- **Test du doigt** : Pression légère qui montre si la pâte est prête. → [Pain de campagne d'Éric Kayser](fiche:pain-campagne-kayser)
 - **Tête** : Chapeau du champignon. → [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons)
 - **Thali** : Plateau-repas de petits bols. → [L'Inde](fiche:inde)
 - **Thériaque** : Ancien remède à base de nombreux ingrédients. → [Le ras el hanout](fiche:ras-el-hanout)
@@ -82,12 +84,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Torréfier** (en : *to toast*) : Chauffer à sec pour développer les arômes. → [Les épices de base du cuisinier](fiche:epices-bases), [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Les huiles de noix, de noisette et autres huiles de finition](fiche:huiles-noix-noisette), [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)
 - **Torta** : Galette ; fromage de brebis crémeux. → [La torta del Casar (AOP)](fiche:torta-del-casar)
 - **Tortilla** : Omelette épaisse aux pommes de terre (Espagne). → [Omelettes et œufs brouillés](fiche:omelettes-oeufs-brouilles)
-- **Tour double** : Pliage en quatre. → [Pâte feuilletée](fiche:pate-feuilletee)
-- **Tour simple** : Pliage en trois. → [Pâte feuilletée](fiche:pate-feuilletee)
+- **Tour double** : Pliage en quatre. → [Pains au chocolat de Cédric Grolet](fiche:pain-au-chocolat-grolet), [Pâte feuilletée](fiche:pate-feuilletee)
+- **Tour simple** : Pliage en trois. → [Pâte feuilletée](fiche:pate-feuilletee), [La pâte levée feuilletée : détrempe, beurrage, tours](fiche:pate-levee-feuilletee)
+- **Tourer** : Faire les tours. → [Croissants d'Éric Kayser](fiche:croissant-kayser)
 - **Tournedos** : Tranche épaisse du cœur du filet de bœuf. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Tourner** : Tailler en forme régulière ([tourner](fiche:tourner-legumes)). → [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
 - **Tourner un artichaut** (en : *to turn an artichoke*) : Le parer au couteau jusqu'au fond. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Tourner un champignon** (en : *to flute a mushroom*) : Le décorer de stries en spirale. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
+- **Tourte** : Gros pain rond de garde. → [Tourte de meule d'Éric Kayser, pétrie à la main](fiche:tourte-de-meule-kayser)
 - **Tourteau** : Ce qui reste après pressage du beurre. → [Le cacao : de la fève à la poudre](fiche:le-cacao), [Les crabes : tourteau, araignée, étrille](fiche:les-crabes)
 - **Toxine** : Poison produit par certaines bactéries ou moisissures. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires)
 - **Traçabilité** : Possibilité de retrouver l'origine d'un produit et son parcours (étiquettes, bons de livraison, registres). → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
@@ -98,6 +102,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Trempage** (en : *soaking*) : Réhydratation dans l'eau froide. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Tremper** : Enrober à la fourchette un intérieur. → [Mouler, tremper et enrober au chocolat](fiche:mouler-enrober-chocolat)
 - **Trentingrana** : Grana padano du Trentin, sans lysozyme. → [Le grana padano (AOP)](fiche:grana-padano)
+- **Triangle** : Forme détaillée avant de rouler. → [Croissants d'Éric Kayser](fiche:croissant-kayser)
 - **Trichine** (en : *Trichinella*) : Ver parasite. → [Le porc](fiche:porc-produit), [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier)
 - **Trier** : Retirer les parties abîmées. → [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro)
 - **Trimoline** : Nom courant du sucre inverti. → [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)

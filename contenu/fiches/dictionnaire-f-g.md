@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 195 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 200 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -26,6 +26,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Farce fine** : Farce lisse de chair blanche. → [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
 - **Farcir** : Garnir l'intérieur d'un aliment avec une farce. → [Les farces : familles, règles et usages](fiche:farces)
 - **Farigoule** : Thym (provençal). → [Le thym](fiche:thym)
+- **Farine de gruau** : Farine de blé riche en gluten, pour les pâtes levées fines. → [Les pains spéciaux : complets, seigle, enrichis, aromatiques](fiche:pains-speciaux)
+- **Farine de meule** : Farine écrasée à la meule de pierre. → [Tourte de meule d'Éric Kayser, pétrie à la main](fiche:tourte-de-meule-kayser)
 - **Farmhouse** : Fermier. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Farofa** : Farine de manioc grillée et assaisonnée. → [Le Brésil](fiche:bresil)
 - **Fattouche** : Salade libanaise au pain frit. → [La mélasse de grenade](fiche:melasse-grenade), [Le sumac](fiche:sumac)
@@ -37,10 +39,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fermentation acétique** : Transformation de l'alcool en acide acétique. → [Les vinaigres](fiche:les-vinaigres)
 - **Fermentation en milieu solide** : Sans liquide libre. → [Les vinaigres d'Asie : riz, Zhenjiang, Shanxi, Sichuan](fiche:vinaigres-asie)
 - **Fermentation lactique** (en : *lactic fermentation*) : Transformation des sucres en acide lactique par des bactéries. → [Les choux](fiche:choux)
+- **Fermento-levain** : Appareil qui entretient un levain liquide à température constante. → [Éric Kayser](fiche:eric-kayser)
 - **Ferments du rouge** (en : *red smear bacteria*) : Bactéries qui colorent les croûtes lavées. → [Le munster ou munster-géromé (AOP)](fiche:munster)
 - **Feta** : « tranche ». → [La feta (AOP)](fiche:feta)
 - **Feuille bifoliée** : Feuille en deux parties. → [Les feuilles de combava](fiche:feuilles-combava)
 - **Feuille de transfert** : Feuille imprimée de beurre de cacao coloré. → [Les décors en chocolat](fiche:decors-en-chocolat)
+- **Feuilletage inversé** : Feuilletage où le beurre enveloppe la détrempe. → [Pains aux raisins, chaussons aux pommes et palmiers](fiche:viennoiseries-feuilletees)
 - **Feuilletine** : Éclats de crêpe dentelle. → [Les entremets de pâtissiers modernes : composer et construire](fiche:entremets-patissiers-modernes)
 - **Fiadone** : Gâteau corse au brocciu. → [Le brocciu ou brocciu corse (AOP)](fiche:brocciu)
 - **Ficeler** : Maintenir une pièce avec de la ficelle de cuisine pour qu'elle garde sa forme à la cuisson. → [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
@@ -98,7 +102,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fraiser** : Écraser une pâte avec la paume.
 - **Fraisier** : Entremets de génoise, mousseline et fraises. → [Le fraisier](fiche:fraisier)
 - **Frangipane** : Crème d'amande et crème pâtissière. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
-- **Frasage** : Première phase du pétrissage : mélanger farine et eau à petite vitesse jusqu'à une pâte homogène. → [Pain de seigle d'Éric Kayser](fiche:pain-de-seigle-kayser)
+- **Frasage** : Première phase du pétrissage : mélanger farine et eau à petite vitesse jusqu'à une pâte homogène. → [La panification, étape par étape](fiche:panification-etapes), [Pain de seigle d'Éric Kayser](fiche:pain-de-seigle-kayser)
 - **Fraser** : Écraser la pâte sous la paume pour la mélanger. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Frémir** : Être au bord de l'ébullition.
 - **Frémissement** : Petites bulles en surface, environ 90 à 95 °C. → [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur)
@@ -170,7 +174,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Glacer à blanc** (en : *to glaze without colouring*) : Cuire des légumes avec un peu d'eau, de beurre et de sucre jusqu'à évaporation, pour les enrober d'une pellicule brillante sans coloration. → [Les légumes racines et tubercules](fiche:legumes-racines), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
 - **Glacer à brun** : Comme glacer à blanc, mais en poursuivant jusqu'à une légère coloration caramélisée. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
 - **Glucides complexes** : Amidon (féculents) ; **glucides simples** : sucres. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
-- **Gluten** (en : *gluten*) : Réseau de protéines du blé. → [Céréales, farines et amidons](fiche:farines-cereales)
+- **Gluten** (en : *gluten*) : Réseau de protéines du blé. → [Céréales, farines et amidons](fiche:farines-cereales), [Le pain : ingrédients, farines et appellations](fiche:pain-ingredients-appellations)
 - **GN** : Gastronorme, format normalisé de bacs. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Gnocchi** : Petite pâte pochée. → [Gnocchis de pommes de terre de Thomas Keller](fiche:gnocchis-keller), [Les gnocchis : pommes de terre, à la romaine, à la parisienne](fiche:gnocchis)
 - **Gochujang** : Pâte de piment fermentée. → [Le gochugaru](fiche:gochugaru)
@@ -197,13 +201,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Grenadin** (en : *grenadin of veal*) : Petite tranche épaisse de filet de veau. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes), [Le veau](fiche:veau)
 - **Gribiche** : Sauce froide aux jaunes durs. → [Les sauces froides classiques : gribiche, ravigote, Cumberland, raifort](fiche:sauces-froides-classiques)
 - **Griffe** : Main qui guide, doigts repliés. → [Tenir son couteau et sa planche : la base de tous les taillages](fiche:tenue-couteau-planche)
+- **Grigne** : Incision à la lame. → [Baguette de tradition d'Éric Kayser](fiche:baguette-kayser), [La panification, étape par étape](fiche:panification-etapes)
 - **Grignons** : Résidus solides du pressage. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
 - **Griller** : Cuire par contact avec une source de chaleur vive (gril, plancha, braise), sans liquide. → [Griller : grille, gril strié, salamandre, braises](fiche:griller)
 - **Griotte** (en : *morello cherry, sour cherry*) : Cerise acide. → [La forêt-noire](fiche:foret-noire), [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Gris de Lille** : Maroilles affiné très longtemps en saumure. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
 - **Gros boulé** : Stade du sucre vers 118 à 121 °C. → [Les meringues : française, italienne, suisse](fiche:meringues)
 - **Gros bovin** (en : *adult bovine*) : Bovin de 8 mois et plus. → [Le bœuf](fiche:boeuf-produit)
-- **Gruau** (en : *strong flour, high-protein flour*) : Farine riche en gluten. → [Céréales, farines et amidons](fiche:farines-cereales)
+- **Gruau** (en : *strong flour, high-protein flour*) : Farine riche en gluten. → [Brioches et pains au lait : les pâtes levées sucrées](fiche:brioches-pains-au-lait), [Céréales, farines et amidons](fiche:farines-cereales)
 - **Grué** : Éclats de fèves de cacao torréfiées. → [Les bonbons de chocolat : moulés et enrobés](fiche:bonbons-chocolat), [Le cacao : de la fève à la poudre](fiche:le-cacao)
 - **Gruyère d'alpage** : Fabriqué l'été sur les alpages. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere)
 - **Gsaa** : Grand plat pour rouler le couscous. → [Le Maroc](fiche:maroc)

@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 124 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 125 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -75,6 +75,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Merina** : Race de brebis espagnole. → [La torta del Casar (AOP)](fiche:torta-del-casar)
 - **Meringue** : Blancs d'œufs montés et sucrés ; française, italienne ou suisse selon la façon d'ajouter le sucre. → [Les meringues : française, italienne, suisse](fiche:meringues)
 - **Meringue italienne** : Blancs montés avec un sucre cuit à 118-121 °C. → [Mousse au chocolat](fiche:mousse-au-chocolat), [Tarte au citron meringuée](fiche:tarte-citron-meringuee)
+- **Méteil** : Mélange de blé et de seigle. → [Le pain : ingrédients, farines et appellations](fiche:pain-ingredients-appellations), [Les pains spéciaux : complets, seigle, enrichis, aromatiques](fiche:pains-speciaux)
 - **Méthanisation** : Transformation des biodéchets en biogaz. → [Anti-gaspillage, déchets et cuisine durable](fiche:anti-gaspillage)
 - **Méthi** : Fenugrec (hindi). → [Le fenugrec](fiche:fenugrec), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Méthode d'Orléans** : Fermentation lente en surface, en tonneau. → [Les vinaigres de vin et de cidre, et la méthode d'Orléans](fiche:vinaigres-vin-cidre)

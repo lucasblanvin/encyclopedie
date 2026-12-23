@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 126 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 131 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -116,6 +116,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Laitance** (en : *milky oyster, spawning*) : Produits de reproduction, en été. → [Les huîtres](fiche:les-huitres), [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Lamelles** (en : *gills*) : Fines lames sous le chapeau. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Laminer** : Étaler au laminoir. → [Faire des pâtes fraîches : pâte aux œufs, laminage, formes, raviolis](fiche:pates-fraiches)
+- **Laminoir** : Machine qui abaisse la pâte entre deux rouleaux. → [La pâte levée feuilletée : détrempe, beurrage, tours](fiche:pate-levee-feuilletee)
 - **Langue de chat** : Biscuit fin et allongé. → [Les petits fours secs : langues de chat, tuiles, éponges, sablés](fiche:petits-fours-secs)
 - **Lapin de garenne** : Lapin sauvage. → [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin)
 - **Laquer** : Glacer de sauce sucrée en cuisant. → [Le cinq-épices chinois](fiche:cinq-epices)
@@ -134,9 +135,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Légumes secs** (en : *pulses, dried beans*) : Graines séchées de légumineuses. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Légumineuse** (en : *legume, pulse*) : Plante à gousse, ou sa graine. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Les mères lyonnaises** : Cuisinières qui ont fait la réputation de Lyon (Eugénie Brazier, la mère Fillioux). → [Paul Bocuse](fiche:paul-bocuse)
-- **Levain** : Petite pâte fermentée à l'avance. → [Pâte à brioche](fiche:pate-brioche)
+- **Levain** : Pâte de farine et d'eau fermentée naturellement. → [Le pain : ingrédients, farines et appellations](fiche:pain-ingredients-appellations)
+- **Levain liquide** : Levain très hydraté (autant d'eau que de farine, ou plus). → [Éric Kayser](fiche:eric-kayser), [Faire et entretenir son levain](fiche:faire-son-levain)
+- **Levain tout point** : Levain prêt à l'emploi pour une recette. → [Faire et entretenir son levain](fiche:faire-son-levain)
+- **Levain-chef** : Le levain de base qu'on garde et entretient. → [Faire et entretenir son levain](fiche:faire-son-levain)
 - **Lever** : Prélever proprement une partie (lever les filets d'un poisson, les suprêmes d'une volaille) ; pour une pâte, gonfler sous l'effet de la levure. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets)
 - **Lever en salle** : Découper et servir devant le client. → [Sole meunière](fiche:sole-meuniere)
+- **Levure de boulanger** : Champignon microscopique cultivé qui fait lever la pâte. → [Le pain : ingrédients, farines et appellations](fiche:pain-ingredients-appellations)
 - **Liaison** : Passage d'un plat de la production au service. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Lier aux protéines : jaunes et crème, sang, corail, foie](fiche:liaisons-proteines)
 - **Liaison amylacée** : Liaison à l'amidon. → [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon)
 - **Lier** (en : *to thicken, to bind*) : Épaissir ([liaisons](fiche:liaisons-amidon)). → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants)
@@ -147,7 +152,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Loomi** : Citron noir (Oman). → [Le citron noir](fiche:citron-noir), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Lot** : Numéro qui identifie une série de fabrication. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage), [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Lousse** : Outil pour cueillir la fleur de sel. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
-- **Lustrer** : Badigeonner de beurre pour faire briller.
+- **Lustrer** : Badigeonner de beurre pour faire briller. → [Pains aux raisins, chaussons aux pommes et palmiers](fiche:viennoiseries-feuilletees)
 
 ## Sources {.sources}
 

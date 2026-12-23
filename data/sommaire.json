@@ -10266,16 +10266,61 @@
      "titre": "Comprendre le pain",
      "fiches": [
       {
+       "id": "pain-ingredients-appellations",
+       "titre": "Le pain : ingrédients, farines et appellations",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Ce qu'est un pain et ce que dit la loi : farine, eau, sel, levure ou levain ; les types de farine (T45 à T150) ; le « pain maison », le « pain de tradition française » (sans additif, jamais surgelé) et la mention « au levain » du décret de 1993 ; les grandes familles de pains du CAP Boulanger.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 732,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "panification-etapes",
+       "titre": "La panification, étape par étape",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Toutes les étapes d'un pain : température de base et eau de coulage, pétrissage (frasage, autolyse, bassinage ; vitesse lente, amélioré, intensifié), pointage, division, boulage, détente, façonnage, apprêt, grignage, cuisson avec buée, ressuage ; les méthodes (direct, pâte fermentée, poolish, levain, pousse contrôlée) et les défauts des pâtes, avec la fiche technique d'un pain de tradition du CAP.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 734,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
        "id": "faire-son-levain",
        "titre": "Faire et entretenir son levain",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Créer un levain naturel en 4 jours avec de la farine de seigle puis de blé et de l'eau, en doublant la quantité à chaque rafraîchi ; reconnaître un levain actif ; l'entretenir, le garder au froid, le réveiller. Méthode du manuel d'après les proportions publiées d'Éric Kayser.",
+       "resume": "Le levain naturel : farine et eau où se développent levures sauvages et bactéries lactiques ; le démarrer en 4 jours au seigle (proportions d'Éric Kayser), le reconnaître actif, le rafraîchir, le garder au froid, le levain dur et le levain liquide, et ce qu'en dit la loi.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 129,
-       "difficulte": 2
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -10293,7 +10338,16 @@
         "toute-annee"
        ],
        "numero": 19,
-       "difficulte": 3
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "revu": "2026-12-23"
       },
       {
        "id": "pain-campagne-kayser",
@@ -10305,7 +10359,16 @@
         "toute-annee"
        ],
        "numero": 260,
-       "difficulte": 3
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "revu": "2026-12-23"
       },
       {
        "id": "tourte-de-meule-kayser",
@@ -10318,9 +10381,12 @@
        ],
        "numero": 404,
        "difficulte": 3,
+       "fidelite": "fidele",
        "marques": [
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-23"
       },
       {
        "id": "pain-de-seigle-kayser",
@@ -10332,14 +10398,43 @@
         "toute-annee"
        ],
        "numero": 262,
-       "difficulte": 2
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "revu": "2026-12-23"
       }
      ]
     },
     {
      "id": "pains-speciaux",
      "titre": "Pains spéciaux",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "pains-speciaux",
+       "titre": "Les pains spéciaux : complets, seigle, enrichis, aromatiques",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les « autres pains » du CAP Boulanger : pains de farines diverses (complet, au son, seigle, méteil), pains enrichis (mie, viennois, pain au lait), pains aromatiques (noix, olives, lardons, fromage, fruits secs), pains régionaux et européens ; ce qui change pour chacun (eau, pétrissage, fermentation, cuisson), avec la fiche du pain complet sur levain du CAP.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 733,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-23"
+      }
+     ]
     },
     {
      "id": "pains-monde",
@@ -10355,7 +10450,16 @@
         "toute-annee"
        ],
        "numero": 261,
-       "difficulte": 2
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "revu": "2026-12-23"
       }
      ]
     }
@@ -10378,6 +10482,25 @@
      "titre": "Pâtes levées feuilletées",
      "fiches": [
       {
+       "id": "pate-levee-feuilletee",
+       "titre": "La pâte levée feuilletée : détrempe, beurrage, tours",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "La pâte des croissants et des pains au chocolat : une détrempe levée (farine, eau ou lait, sucre, sel, levure, un peu de beurre), un beurre de tourage enfermé, puis des tours (3 simples ou 2 doubles selon le CAP) ; compter les couches, garder pâte et beurre à la même fermeté, façonner, pousser sans dépasser 25 à 28 °C, dorer, cuire.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 735,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
        "id": "croissant-kayser",
        "titre": "Croissants d'Éric Kayser",
        "type": "recette",
@@ -10387,7 +10510,16 @@
         "toute-annee"
        ],
        "numero": 89,
-       "difficulte": 3
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "revu": "2026-12-23"
       },
       {
        "id": "pain-au-chocolat-grolet",
@@ -10399,7 +10531,37 @@
         "toute-annee"
        ],
        "numero": 259,
-       "difficulte": 3
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "revu": "2026-12-23"
+      },
+      {
+       "id": "viennoiseries-feuilletees",
+       "titre": "Pains aux raisins, chaussons aux pommes et palmiers",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les viennoiseries de vitrine faites de pâte levée feuilletée ou de feuilletage : pain aux raisins (crème pâtissière au rhum, raisins de Corinthe, roulé tranché tous les 2 cm, 170 °C), chausson aux pommes (feuilletage, compote, deux dorures, rayures, 30 min) et palmiers (deux derniers tours au sucre), d'après le chef Philippe et le Livre du pâtissier.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 736,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-23"
       }
      ]
     },
@@ -10407,6 +10569,25 @@
      "id": "brioches",
      "titre": "Brioches et pâtes levées",
      "fiches": [
+      {
+       "id": "brioches-pains-au-lait",
+       "titre": "Brioches et pains au lait : les pâtes levées sucrées",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les viennoiseries levées sans feuilletage : la brioche (pâte riche en œufs et en beurre, beurre ajouté en fin de pétrissage, pousse lente au froid), ses formes (à tête, Nanterre, tressée, mousseline d'Escoffier), le pain au lait et la tresse du CAP Boulanger (farine de gruau, œufs, lait, 250 g de beurre, 200 °C).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 730,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-23"
+      },
       {
        "id": "pate-brioche",
        "titre": "Pâte à brioche",
@@ -10417,7 +10598,18 @@
         "toute-annee"
        ],
        "numero": 273,
-       "difficulte": 3
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-23"
       }
      ]
     }
@@ -13777,6 +13969,18 @@
         "toute-annee"
        ],
        "numero": 50
+      },
+      {
+       "id": "eric-kayser",
+       "titre": "Éric Kayser",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Boulanger issu d'une lignée de boulangers d'Alsace et de Haute-Saône, compagnon du Tour de France, il a remis le levain liquide au cœur du pain parisien : première Maison Kayser rue Monge en 1996, puis plus de cent boutiques dans le monde.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 731,
+       "publie": "2026-12-23"
       }
      ]
     }
@@ -14805,7 +15009,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 106 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 107 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14816,7 +15020,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 116 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 121 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14827,7 +15031,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 237 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 241 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14860,7 +15064,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 195 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 200 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14871,7 +15075,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 126 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 131 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14882,7 +15086,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 124 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 125 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14904,7 +15108,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 205 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 208 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14915,7 +15119,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14926,7 +15130,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 141 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14937,7 +15141,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 156 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 161 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

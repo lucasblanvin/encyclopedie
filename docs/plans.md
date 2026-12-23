@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (23/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; le livre Les techniques est terminé (sauf recettes de chefs en attente de portrait) ; La pâtisserie et la boulangerie › Les bases, Le chocolat, Sucre et confiserie, Glaces et desserts glacés, Entremets, Tartes, choux et gâteaux, Desserts : complètes (sauf recettes de chefs en attente de portrait ou de source) ; prochain : Boulangerie |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (23/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; le livre Les techniques est terminé (sauf recettes de chefs en attente de portrait) ; La pâtisserie et la boulangerie › Les bases, Le chocolat, Sucre et confiserie, Glaces et desserts glacés, Entremets, Tartes, choux et gâteaux, Desserts, Boulangerie, Viennoiserie : complètes (sauf recettes de chefs en attente de portrait ou de source, et pains du monde) ; le livre La pâtisserie et la boulangerie est donc terminé ; prochain : le livre Les savoir-faire |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -364,6 +364,24 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Desserts de cuisine | Coulis et compotes, crème renversée au caramel, œufs à la neige (réécrire) ; crème brûlée, mousse au chocolat, soufflés sucrés, crêpes et beignets, riz au lait et entremets de riz, desserts de fruits (créer) | Fait (23/12/2026) |
 | Desserts à l'assiette | Le dessert à l'assiette : composer, dresser, envoyer (créer) ; les desserts signés viendront avec les portraits de chefs | Fait (23/12/2026) |
 
+**La pâtisserie et la boulangerie › 8. Boulangerie** (inventaire du 23/12/2026)
+
+| Chapitre | Fiches | État |
+| --- | --- | --- |
+| Comprendre le pain | Le pain : ingrédients, farines et appellations ; La panification, étape par étape (créer) ; Faire et entretenir son levain (réécrire) | Fait (23/12/2026) |
+| Pains français | Baguette, pain de campagne, tourte de meule, pain de seigle d'Éric Kayser (réécrire, fidèles) | Fait (23/12/2026) |
+| Pains spéciaux | Les pains spéciaux : complets, seigle, enrichis, aromatiques (créer) | Fait (23/12/2026) |
+| Pains du monde | Pain de mie japonais d'Éric Kayser (réécrire) ; les autres pains du monde viendront avec le livre Cuisine du monde (recettes de boulangers à sourcer) | Fait en partie (23/12/2026) |
+
+**La pâtisserie et la boulangerie › 9. Viennoiserie** (inventaire du 23/12/2026)
+
+| Chapitre | Fiches | État |
+| --- | --- | --- |
+| Pâtes levées feuilletées | La pâte levée feuilletée ; Pains aux raisins, chaussons et palmiers (créer) ; Croissants d'Éric Kayser, Pains au chocolat de Cédric Grolet (réécrire) | Fait (23/12/2026) |
+| Brioches et pâtes levées | Brioches et pains au lait (créer) ; Pâte à brioche d'Escoffier (réécrire) | Fait (23/12/2026) |
+
+Portrait ajouté (Livre VIII › Pâtissiers, boulangers et chocolatiers) : Éric Kayser.
+
 ## 2. Cahier des charges — le contenu
 
 | Domaine | Décision |
@@ -413,6 +431,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 23/12/2026 | 4 | Pâtisserie › Boulangerie et Viennoiserie terminées : ingrédients et appellations du pain (décret de 1993), panification, levain, pains spéciaux, pâte levée feuilletée, pains aux raisins et chaussons, brioches et pains au lait ; 8 recettes refaites (Kayser, Grolet, Escoffier) ; portrait d'Éric Kayser |
 | 23/12/2026 | 4 | Pâtisserie › Desserts terminée : coulis et compotes, crème caramel et œufs à la neige (Escoffier, fidèles), crème brûlée et mousse au chocolat (références), soufflés, crêpes et beignets, entremets de riz, desserts de fruits, dessert à l'assiette |
 | 23/12/2026 | 4 | Pâtisserie › Tartes, choux et gâteaux terminée : cakes et quatre-quarts, madeleines et financiers, petits fours secs, macaron Infiniment chocolat de Pierre Hermé (fidèle), gâteaux de famille |
 | 23/12/2026 | 4 | Pâtisserie › Tartes, choux et gâteaux, lot 1 : inventaire (14 fiches) et 9 fiches : Les tartes (technique), Tarte aux pommes et Tarte au citron meringuée (refaites, recettes de référence), Éclairs (refaite, proportions du CAP), Religieuses et autres choux, Paris-Brest (refait sans source interdite), Paris-Brest de Conticini et Financier roquette de Gagnaire (refaites, recettes fidèles) (sources : Meilleur du Chef, Éduscol, Delagrave, académie de Versailles, Gault&Millau, Guide Michelin, maison Conticini) |

@@ -29,7 +29,7 @@ autres-coquillages: {publie: 2026-12-20, revu: 2026-12-22}
 badiane: {publie: 2026-12-19, revu: 2026-12-20}
 badiane-gingembre-curcuma: {publie: avant-reprise, revu: 2026-12-19}
 baeckeoffe-nasti: {publie: avant-reprise}
-baguette-kayser: {publie: avant-reprise}
+baguette-kayser: {publie: avant-reprise, revu: 2026-12-23}
 baharat: {publie: 2026-12-19, revu: 2026-12-20}
 baiao-de-dois-oliveira: {publie: avant-reprise}
 baies-roses: {publie: 2026-12-19, revu: 2026-12-20}
@@ -67,6 +67,7 @@ brie-de-meaux: {publie: avant-reprise, revu: 2026-12-18}
 brie-de-melun: {publie: 2026-12-18, revu: 2026-12-19}
 brigade: {publie: avant-reprise}
 brillat-savarin: {publie: 2026-12-18, revu: 2026-12-19}
+brioches-pains-au-lait: {publie: 2026-12-23}
 brocciu: {publie: 2026-12-18, revu: 2026-12-19}
 brousse-du-rove: {publie: 2026-12-18, revu: 2026-12-19}
 buri-teriyaki: {publie: avant-reprise}
@@ -157,7 +158,7 @@ creme-patissiere: {publie: avant-reprise, revu: 2026-12-22}
 cremes-glacees: {publie: 2026-12-23}
 cremes-legeres: {publie: 2026-12-23}
 crepes-beignets-desserts-chauds: {publie: 2026-12-23}
-croissant-kayser: {publie: avant-reprise}
+croissant-kayser: {publie: avant-reprise, revu: 2026-12-23}
 croque-monsieur-brahimi: {publie: avant-reprise}
 crottin-de-chavignol: {publie: avant-reprise, revu: 2026-12-18}
 cuire-poissons: {publie: avant-reprise, revu: 2026-12-22}
@@ -215,12 +216,13 @@ epices-afrique: {publie: avant-reprise, revu: 2026-12-19}
 epices-bases: {publie: avant-reprise, revu: 2026-12-19}
 epoisses: {publie: avant-reprise, revu: 2026-12-18}
 equilibrer-glaces: {publie: 2026-12-23}
+eric-kayser: {publie: 2026-12-23}
 escaloper-emincer-champignons: {publie: 2026-12-20, revu: 2026-12-22}
 espagne: {publie: avant-reprise}
 estragon: {publie: 2026-12-19, revu: 2026-12-20}
 examen-cap-cuisine: {publie: avant-reprise}
 faire-glaces-sorbets: {publie: avant-reprise, revu: 2026-12-23}
-faire-son-levain: {publie: avant-reprise}
+faire-son-levain: {publie: avant-reprise, revu: 2026-12-23}
 falafel-ottolenghi: {publie: avant-reprise}
 far-breton-pavoine: {publie: avant-reprise}
 farces: {publie: avant-reprise, revu: 2026-12-22}
@@ -440,15 +442,18 @@ origan-marjolaine: {publie: 2026-12-19, revu: 2026-12-20}
 ossau-iraty: {publie: avant-reprise, revu: 2026-12-18}
 pad-thai: {publie: avant-reprise}
 paella-valenciana: {publie: avant-reprise}
-pain-au-chocolat-grolet: {publie: avant-reprise}
-pain-campagne-kayser: {publie: avant-reprise}
-pain-de-mie-japonais-kayser: {publie: avant-reprise}
-pain-de-seigle-kayser: {publie: avant-reprise}
+pain-au-chocolat-grolet: {publie: avant-reprise, revu: 2026-12-23}
+pain-campagne-kayser: {publie: avant-reprise, revu: 2026-12-23}
+pain-de-mie-japonais-kayser: {publie: avant-reprise, revu: 2026-12-23}
+pain-de-seigle-kayser: {publie: avant-reprise, revu: 2026-12-23}
+pain-ingredients-appellations: {publie: 2026-12-23}
+pains-speciaux: {publie: 2026-12-23}
 paleron-cidre-fouchet: {publie: avant-reprise}
 panch-phoron: {publie: 2026-12-19, revu: 2026-12-20}
 pandan: {publie: 2026-12-19, revu: 2026-12-20}
 paneer: {publie: 2026-12-18, revu: 2026-12-19}
 paner-enrober: {publie: 2026-12-22, revu: 2026-12-23}
+panification-etapes: {publie: 2026-12-23}
 panisses-antoni: {publie: avant-reprise}
 papillote-etuver: {publie: 2026-12-22, revu: 2026-12-23}
 paprikas-pimenton: {publie: avant-reprise, revu: 2026-12-19}
@@ -464,13 +469,14 @@ pate-a-choux: {publie: avant-reprise, revu: 2026-12-22}
 pate-a-pate: {publie: 2026-12-22, revu: 2026-12-23}
 pate-amande: {publie: 2026-12-23}
 pate-bombe-appareils-mousse: {publie: 2026-12-23}
-pate-brioche: {publie: avant-reprise}
+pate-brioche: {publie: avant-reprise, revu: 2026-12-23}
 pate-brisee: {publie: avant-reprise, revu: 2026-12-22}
 pate-crepes-frire: {publie: avant-reprise, revu: 2026-12-22}
 pate-croute-le-guen-geffroy: {publie: avant-reprise}
 pate-de-campagne-blanc: {publie: avant-reprise}
 pate-feuilletee: {publie: avant-reprise, revu: 2026-12-22}
 pate-grand-mere-verot: {publie: avant-reprise}
+pate-levee-feuilletee: {publie: 2026-12-23}
 pate-sucree-sablee: {publie: avant-reprise, revu: 2026-12-22}
 pates-de-fruits: {publie: 2026-12-23}
 pates-fraiches: {publie: avant-reprise, revu: 2026-12-22}
@@ -688,7 +694,7 @@ toum-abood: {publie: avant-reprise}
 tourner-artichauts: {publie: 2026-12-20, revu: 2026-12-22}
 tourner-canneler-champignons: {publie: 2026-12-20, revu: 2026-12-22}
 tourner-legumes: {publie: avant-reprise, revu: 2026-12-20}
-tourte-de-meule-kayser: {publie: avant-reprise}
+tourte-de-meule-kayser: {publie: avant-reprise, revu: 2026-12-23}
 traiteur-buffets: {publie: avant-reprise}
 truffes-cacao-rey: {publie: avant-reprise}
 truffes-produit: {publie: 2026-12-17, revu: 2026-12-18}
@@ -702,6 +708,7 @@ verveine-melisse: {publie: 2026-12-19, revu: 2026-12-20}
 viande-hachee-tartare: {publie: 2026-12-20, revu: 2026-12-22}
 viandes-boucherie: {publie: avant-reprise, revu: 2026-12-17}
 vider-desareter-poissons: {publie: 2026-12-20, revu: 2026-12-22}
+viennoiseries-feuilletees: {publie: 2026-12-23}
 vinaigre-balsamique: {publie: 2026-12-19, revu: 2026-12-20}
 vinaigre-butternut-noma: {publie: avant-reprise}
 vinaigre-xeres: {publie: 2026-12-19, revu: 2026-12-20}

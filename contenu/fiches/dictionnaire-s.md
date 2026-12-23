@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 141 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -38,6 +38,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Saltimbocca** : « saute en bouche », escalope roulée au jambon et à la sauge. → [La sauge](fiche:sauge)
 - **Sambal** : Pâte de piments d'Asie du Sud-Est. → [Panorama des sauces du monde](fiche:sauces-du-monde-panorama)
 - **Sambar** : Ragoût de lentilles et de légumes au tamarin. → [Les feuilles de curry](fiche:feuilles-curry)
+- **Sando** : Sandwich japonais au pain de mie. → [Pain de mie japonais d'Éric Kayser](fiche:pain-de-mie-japonais-kayser)
 - **Sanshō** : Poivre japonais. → [Le shichimi tōgarashi](fiche:shichimi)
 - **Sanshool** : Molécule du fourmillement. → [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
 - **Saponine** (en : *saponin*) : Substance amère qui enrobe le quinoa. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
@@ -81,6 +82,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Shahi jeera** : Cumin noir (*Bunium persicum*). → [Garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey)
 - **Shichimi** : Sept saveurs. → [Le shichimi tōgarashi](fiche:shichimi)
 - **Shokunin** : Artisan qui consacre sa vie à son métier. → [Jiro Ono](fiche:jiro-ono)
+- **Shokupan** : Pain de mie japonais. → [Pain de mie japonais d'Éric Kayser](fiche:pain-de-mie-japonais-kayser)
 - **Shortening** : Graisse végétale solide sans eau. → [Les margarines et graisses végétales](fiche:margarines)
 - **Shōyu** : Sauce soja en japonais. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie)
 - **SHU** : *Scoville Heat Units*. → [Les piments](fiche:les-piments), [Le piment de Cayenne](fiche:piment-cayenne), [La viande hachée et le tartare : hacher, sécurité, steak, tartare au couteau](fiche:viande-hachee-tartare)
@@ -135,6 +137,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Street food** : Cuisine de rue. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Streusel** : Pâte sablée émiettée. → [Les entremets de pâtissiers modernes : composer et construire](fiche:entremets-patissiers-modernes)
 - **Style** : Partie pâle qui relie les stigmates à la fleur. → [Le safran](fiche:safran)
+- **Sübrot** : Petit pain alsacien. → [Les pains spéciaux : complets, seigle, enrichis, aromatiques](fiche:pains-speciaux)
 - **Succédané de caviar** (en : *caviar substitute*) : Œufs d'autres poissons préparés comme du caviar. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Succès** : Biscuit meringué séché. → [Biscuit Joconde, dacquoise et biscuits meringués](fiche:biscuits-joconde-dacquoise)
 - **Sucre coulé** : Sucre cuit versé dans des formes. → [Le sucre d'art : coulé, tiré, soufflé, isomalt](fiche:sucre-tire-souffle-coule)
