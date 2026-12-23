@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -15,6 +15,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## E
 
 - **E160b** : Code additif du rocou. → [Le roucou (achiote)](fiche:roucou)
+- **E250** : Nitrite de sodium. → [Sel, nitrite et sécurité en charcuterie](fiche:sel-nitrite)
+- **E252** : Nitrate de potassium (salpêtre). → [Sel, nitrite et sécurité en charcuterie](fiche:sel-nitrite)
 - **Eau de fleur d'oranger** (en : *orange blossom water*) : Eau aromatique distillée des fleurs de bigaradier. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Eau de végétation** : Eau contenue dans les légumes. → [Papillote, étuver et glacer : les cuissons à l'étouffée](fiche:papillote-etuver)
 - **Eau dure** : Riche en calcaire (calcium et magnésium). → [Les eaux](fiche:les-eaux)
@@ -46,6 +48,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Égrapper** (en : *to destem*) : Détacher les grains de la grappe. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Égrener** (en : *to fluff, to separate the grains*) : Détacher les grains (grenade, raisin). → [Préparer les fruits : ananas, mangue, grenade, passion, kiwi, agrumes, fruits à noyau](fiche:preparer-fruits), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Elaichi** : La cardamome verte en hindi. → [La cardamome](fiche:cardamome)
+- **Embosser** : Pousser la farce dans un boyau. → [Saucisses, boudins et produits embossés](fiche:saucisses-boudins)
 - **Émincer** : Couper en tranches fines. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
 - **Émondage** : Séparer les stigmates de la fleur. → [Le safran](fiche:safran)
 - **Émonder** : Retirer la peau d'un fruit ou d'un légume (tomate, amande, pêche) après un court passage à l'eau bouillante puis à l'eau glacée. → [Pâte d'amande et massepain](fiche:pate-amande), [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
@@ -92,6 +95,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Étoile verte** : Distinction du guide Michelin pour les restaurants engagés dans une gastronomie durable. → [Massimo Bottura](fiche:massimo-bottura)
 - **Étouffée** : Cuisson à l'étouffée : à couvert, à feu doux, presque sans liquide, l'aliment cuisant dans sa propre vapeur. → [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments), [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Étrille** : Petit crabe nageur. → [Les crabes : tourteau, araignée, étrille](fiche:les-crabes)
+- **Étuvage** : Phase chaude et humide qui lance la fermentation. → [Le saucisson sec, étape par étape](fiche:saucisson-sec-etapes)
 - **Étuver** : Cuire à couvert dans sa propre eau. → [Papillote, étuver et glacer : les cuissons à l'étouffée](fiche:papillote-etuver), [Les soupes et potages taillés : paysanne, cultivateur, soupe à l'oignon](fiche:soupes-potages-tailles)
 - **Eugénol** : Molécule aromatique du girofle. → [Le clou de girofle](fiche:clou-de-girofle), [Le girofle, la muscade et le macis](fiche:girofle-muscade), [Le piment de la Jamaïque (toute-épice)](fiche:piment-jamaique)
 - **Éveiner** (en : *to devein*) : Retirer les veines du foie. → [Le foie gras](fiche:foie-gras-produit)

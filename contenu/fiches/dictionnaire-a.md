@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 107 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 110 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -43,7 +43,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Acides gras trans** : Formés par hydrogénation partielle, à éviter. → [Les margarines et graisses végétales](fiche:margarines)
 - **Acidifiant** : Ingrédient qui apporte l'acidité. → [L'amchur (poudre de mangue verte)](fiche:amchur)
 - **Acrylamide** (en : *acrylamide*) : Substance indésirable formée dans les aliments amidonnés cuits très chauds. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire), [La pomme de terre](fiche:pomme-de-terre-produit)
+- **Activité de l'eau (aw)** : Eau disponible pour les microbes. → [Sel, nitrite et sécurité en charcuterie](fiche:sel-nitrite)
 - **Adobo** : Marinade de piments, vinaigre, ail. → [Les piments mexicains (ancho, chipotle, guajillo…)](fiche:piments-mexicains)
+- **Affinage** : Longue maturation d'une salaison sèche. → [Salaisons et saumures : saler à sec, saumurer, sécher](fiche:salaisons-saumures)
 - **Affineur** : Celui qui fait vieillir les meules en cave. → [Le comté (AOP)](fiche:comte)
 - **Affleurement** : La crème remonte d'elle-même à la surface du lait au repos. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Aflatoxine** (en : *aflatoxin*) : Toxine de moisissure. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
@@ -122,6 +124,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Aubrac** : Race bovine rustique du plateau, aux yeux maquillés de noir. → [Le laguiole (AOP)](fiche:laguiole)
 - **Autoclave** : Appareil de stérilisation sous pression. → [Les conserves et l'appertisation](fiche:conserves-appertisation)
 - **Autocontrôle** : Contrôle fait par le professionnel lui-même. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
+- **Autodidacte** : Qui a appris seul, sans école. → [Raymond Blanc](fiche:raymond-blanc)
 - **Autolyse** : Repos farine-eau avant pétrissage. → [Baguette de tradition d'Éric Kayser](fiche:baguette-kayser), [La panification, étape par étape](fiche:panification-etapes)
 
 ## Sources {.sources}

@@ -734,19 +734,19 @@ livres:
       fiches: [sel-nitrite]
     - id: salaisons
       titre: Salaisons sèches
-      fiches: [magret-seche]
+      fiches: [salaisons-saumures, magret-seche]
     - id: terrines
       titre: Pâtés, terrines, rillettes
-      fiches: [pate-de-campagne-blanc, pate-grand-mere-verot, rillettes-esprit-nicolas, terrine-boudin-kohen]
+      fiches: [terrines-pates, pate-de-campagne-blanc, pate-grand-mere-verot, terrine-boudin-kohen]
     - id: pates-croute
       titre: Pâtés en croûte, galantines, ballottines
-      fiches: [pate-croute-le-guen-geffroy]
+      fiches: [pate-en-croute, pate-croute-le-guen-geffroy]
     - id: saucisses
       titre: Saucisses et boudins
-      fiches: [saucisson-sec-etapes]
+      fiches: [saucisses-boudins, saucisson-sec-etapes]
     - id: confits
       titre: Confits
-      fiches: [confit-canard-martini]
+      fiches: [confits-rillettes, rillettes-esprit-nicolas, confit-canard-martini]
     - id: t-fumage
       titre: Fumage
       fiches: [fumage, truite-fumee-meder]
@@ -1263,10 +1263,10 @@ livres:
       fiches: [paul-bocuse, freres-troisgros, michel-guerard, alain-chapel]
     - id: chefs-contemporains
       titre: Les contemporains
-      fiches: [joel-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic]
+      fiches: [joel-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic, raymond-blanc]
     - id: chefs-nouvelle-generation
       titre: La nouvelle génération
-      fiches: []
+      fiches: [romain-meder, frederic-le-guen-geffroy]
   - id: chefs-monde
     titre: Les chefs du monde
     icone: chefs
@@ -1297,7 +1297,7 @@ livres:
       fiches: [antonin-careme, gaston-lenotre]
     - id: patissiers-contemporains
       titre: Les contemporains
-      fiches: [pierre-herme, philippe-conticini, cedric-grolet, eric-kayser]
+      fiches: [pierre-herme, philippe-conticini, cedric-grolet, eric-kayser, gilles-verot, arnaud-nicolas]
   - id: concours-guides
     titre: Concours, guides et distinctions
     icone: metier-chef

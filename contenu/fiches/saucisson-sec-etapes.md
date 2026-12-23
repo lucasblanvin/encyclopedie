@@ -1,62 +1,113 @@
 ---
 id: saucisson-sec-etapes
 type: technique
-titre: Le saucisson sec, étape par étape
+charte: 2
+titre: "Le saucisson sec, étape par étape"
 niveau: BP
-difficulte: 4
-resume: Comment se fabrique un saucisson sec fermenté (mêlée, embossage, ensemencement, égouttage, étuvage, séchage), avec les températures, humidités et durées de la profession, les repères de pH, d'activité de l'eau et de perte de poids, et les conditions pour le faire sans danger.
-saisons: [automne, hiver]
+difficulte: 3
+badges: [examen]
+resume: "La fabrication du saucisson sec : mêlée, embossage, ensemencement, égouttage, étuvage (24 à 48 h à 24-26 °C), séchage (1 à 10 semaines à 13-14 °C, 70-80 % d'humidité), contrôles (pH, activité de l'eau, perte de poids) et défauts ; pourquoi c'est la charcuterie la plus risquée à faire soi-même."
+saisons: [toute-annee]
 allergenes: []
-classement: Savoir-faire › Charcuterie › Saucisses, saucissons, boudins
-tags: [charcuterie, saucisson-sec, fermentation, etuvage, sechage, salaison, aw, hygiene, technique]
+tags: [saucisson sec, salaison sèche, étuvage, séchage, activité de l'eau, examen]
 ---
-## Ce qu'est un saucisson sec
+Le **saucisson sec** est une viande **crue, hachée, salée, embossée, fermentée puis séchée**. Il n'est jamais cuit : sa sécurité repose sur le **sel**, l'**acidité** produite par la fermentation et la **perte d'eau**. L'INRAE rappelle que ce procédé de conservation existe depuis l'Antiquité.
 
-Le saucisson sec est une **viande crue, hachée, salée, embossée dans un boyau, fermentée puis séchée**. Il n'est jamais cuit : sa sécurité repose entièrement sur le sel, l'acidité produite par la fermentation et la perte d'eau. C'est un procédé de conservation utilisé depuis l'Antiquité. Il exige une maîtrise précise de la température et de l'humidité à chaque étape.
+## Pourquoi ça marche {.science}
+
+- **Les ferments lactiques** transforment les sucres en acide : le pH baisse (de 5,6-5,9 pour la mêlée fraîche), ce qui freine les bactéries dangereuses et fait prendre la chair.
+- **Le séchage** retire l'eau : l'activité de l'eau passe d'environ 0,98 à 0,92-0,94 après étuvage et 0,87-0,90 pour un produit affiné (Solignat).
+- **La fleur** (moisissure blanche) protège la surface et participe au goût.
+- **L'étuvage** (chaleur et humidité courtes) lance la fermentation ; ses conditions sont étudiées pour maîtriser les salmonelles, notamment sans nitrite (DRAAF).
 
 ## Les étapes de la profession
 
 | Étape | Ce qui se passe | Conditions |
 | --- | --- | --- |
-| **1. Mêlée** | Maigre et gras de porc hachés, mélangés au sel (souvent sel nitrité), au sucre, aux épices et aux ferments | Viandes très froides ; hachage à basse température |
-| **2. Embossage** | La mêlée est poussée dans le boyau, sans bulle d'air | Boyau naturel ou artificiel ; piquer les bulles |
-| **3. Ficelage, ensemencement** | Le saucisson est ficelé puis ensemencé en surface (fleur, moisissures nobles) | — |
+| **1. Mêlée** | Maigre et gras hachés, sel (souvent nitrité), sucre, épices, ferments | Viandes très froides |
+| **2. Embossage** | Mêlée poussée dans le boyau, sans bulle d'air | Piquer les bulles |
+| **3. Ficelage, ensemencement** | Ficelé, ensemencé en surface (fleur) | — |
 | **4. Égouttage** | La surface se ressuie | 2 à 3 h, 10 à 15 °C |
-| **5. Étuvage** | Les ferments lactiques travaillent : le pH baisse, la chair prend | **24 à 48 h, 24 à 26 °C, 60 à 75 % d'humidité** |
-| **6. Séchage** | L'eau s'évapore lentement, les arômes se développent | **1 à 10 semaines, 13 à 14 °C, 70 à 80 % d'humidité** |
+| **5. Étuvage** | Les ferments travaillent, le pH baisse | 24 à 48 h, 24 à 26 °C, 60 à 75 % d'humidité |
+| **6. Séchage** | L'eau s'évapore, les arômes se développent | 1 à 10 semaines, 13 à 14 °C, 70 à 80 % d'humidité |
 
-## Les repères de contrôle
+## Matériel
 
-- **Le pH** : la mêlée fraîche est autour de 5,6 à 5,9 ; la fermentation l'abaisse, ce qui freine les bactéries dangereuses.
-- **L'activité de l'eau (aw)** : c'est l'eau disponible pour les microbes. Elle passe d'environ 0,98 pour la viande fraîche à 0,92-0,94 après étuvage et 0,87-0,90 pour un produit affiné.
-- **La perte de poids** : le repère le plus simple à mesurer. Pour le jambon sec, elle est de l'ordre de 30 à 33 % ; le saucisson se pèse de la même façon et se juge aussi à la fermeté à cœur.
-- **Le sel** : environ 25 à 30 g par kilo de mêlée dans les recettes courantes (repère du manuel, à adapter à la recette suivie) ; voir [le sel nitrité](fiche:sel-nitrite) pour la part nitritée.
+- **Hachoir**, **poussoir**, **boyaux**, **ficelle**.
+- **Étuve** et **séchoir** (ou armoire de séchage) réglés en température et en humidité ; **pH-mètre**, **balance**.
 
-## Les défauts courants
+## Les gestes pas à pas
 
-- **Croûtage** : séchage trop rapide (air trop sec ou trop ventilé), la surface durcit et empêche l'eau du cœur de sortir ; le centre reste mou et peut s'abîmer.
-- **Moisissures vertes ou noires** : humidité trop forte, mauvaise hygiène. Seule une fleur blanche régulière est normale.
-- **Trous et cœur gris** : air emprisonné à l'embossage, oxydation.
-- **Goût aigre ou odeur anormale** : fermentation non maîtrisée : jeter.
+1. Hacher très froid ; mélanger la mêlée avec le sel pesé (25 à 30 g par kilo dans les recettes courantes, repère du manuel), sucre, épices, ferments.
+2. Embosser serré sans bulles, ficeler, piquer.
+3. Ensemencer la surface, égoutter.
+4. Étuver, puis sécher en surveillant température, humidité et perte de poids.
+5. Contrôler la fermeté à cœur avant de trancher.
 
-## Peut-on le faire chez soi ? {.hygiene}
+## Critères de réussite {.criteres}
 
-Le saucisson sec est **la charcuterie la plus risquée à faire soi-même** : viande crue, jamais cuite, séchée à des températures où les bactéries se développent si le sel, l'acidité et le séchage ne suivent pas. Les dangers sont les salmonelles, *Listeria*, *E. coli* et, sans nitrite, le botulisme. Sans **chambre ou armoire de séchage réglée** (température et humidité), sans balance de précision, sans hygiène de laboratoire, il vaut mieux l'apprendre d'abord en formation, avec un charcutier. Les recherches actuelles (INRAE, ADIV, Inaporc) portent justement sur la réduction des nitrites et l'abaissement de la température d'étuvage pour mieux maîtriser les salmonelles : signe que la sécurité de ce produit demande une maîtrise de professionnel. Voir [la méthode HACCP](fiche:haccp).
+- **Fleur** blanche régulière, pas de moisissure colorée.
+- **Tranche** ferme, rouge, grain net, pas de cœur mou ni gris.
+- **Goût** acidulé et affiné, sans odeur anormale.
+
+## Hygiène {.hygiene}
+
+| Point | Règle | Pourquoi |
+| --- | --- | --- |
+| Produit cru | Jamais cuit : sel, acidité et séchage doivent être maîtrisés | Salmonelles, *Listeria*, *E. coli* ; botulisme sans nitrite |
+| À la maison | Seulement avec une armoire de séchage réglée, une balance de précision et une hygiène de laboratoire (repère du manuel) | Charcuterie la plus risquée à faire soi-même |
+| Odeur ou aspect anormal | Jeter | Fermentation non maîtrisée |
+
+## Recettes d'application {.application}
+
+- [Saucisses, boudins et produits embossés](fiche:saucisses-boudins) : les produits embossés.
+- [Salaisons et saumures](fiche:salaisons-saumures) : les salaisons sèches.
+- [Sel, nitrite et sécurité](fiche:sel-nitrite) : le sel nitrité.
+- [Le magret séché](fiche:magret-seche) : une salaison sèche plus simple.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Croûtage | Séchage trop rapide (air trop sec ou trop ventilé) | Humidité réglée | — |
+| Moisissures vertes ou noires | Humidité trop forte, mauvaise hygiène | Hygiène, réglages | Jeter si étendu |
+| Trous et cœur gris | Air emprisonné, oxydation | Embosser serré, piquer | — |
+| Goût aigre, odeur anormale | Fermentation non maîtrisée | Ferments, températures | Jeter |
 
 ## À savoir pour l'examen {.examen}
 
-Connaître l'ordre des étapes (mêlée, embossage, étuvage, séchage) et le principe de la conservation : baisse du pH par fermentation, baisse de l'activité de l'eau par le sel et le séchage. Savoir que le saucisson sec est un produit cru.
+- Connaître l'ordre des étapes (mêlée, embossage, étuvage, séchage) et le principe de conservation : baisse du pH, baisse de l'activité de l'eau.
+- Savoir que le saucisson sec est un produit cru.
+
+## Questions possibles du jury {.jury}
+
+- **Pourquoi le saucisson sec se conserve-t-il sans cuisson ?** Le sel et le séchage font baisser l'activité de l'eau, et la fermentation fait baisser le pH.
+- **Qu'est-ce que le croûtage ?** Une surface trop sèche qui empêche l'eau du cœur de sortir.
+
+## Niveau BP {.bp}
+
+- Conduire un étuvage et un séchage en surveillant pH, humidité et perte de poids.
+
+## Vocabulaire
+
+- **Étuvage** : phase chaude et humide qui lance la fermentation.
+- **Fleur** : moisissure blanche de surface.
+- **Croûtage** : séchage trop rapide de la surface.
+- **pH** : mesure de l'acidité.
+
+## Voir aussi {.voir}
+
+- [Saucisses, boudins et produits embossés](fiche:saucisses-boudins) · [Salaisons et saumures](fiche:salaisons-saumures) · [Sel, nitrite et sécurité](fiche:sel-nitrite) · [Le magret séché](fiche:magret-seche)
 
 ## À retenir {.retenir}
 
 | Point | Repère |
 | --- | --- |
 | Nature | Viande crue, fermentée, séchée, jamais cuite |
-| Étuvage | 24 à 48 h, 24 à 26 °C, 60 à 75 % HR |
-| Séchage | 1 à 10 semaines, 13 à 14 °C, 70 à 80 % HR |
-| aw | 0,98 frais, 0,92-0,94 étuvé, 0,87-0,90 affiné |
-| Défaut majeur | Croûtage (séchage trop rapide) |
-| À la maison | Seulement avec une armoire de séchage réglée et une formation |
+| Étuvage | 24 à 48 h, 24-26 °C, 60-75 % HR |
+| Séchage | 1 à 10 semaines, 13-14 °C, 70-80 % HR |
+| aw | 0,98 frais ; 0,92-0,94 étuvé ; 0,87-0,90 affiné |
+| Défaut majeur | Croûtage |
 
 ## Sources {.sources}
 

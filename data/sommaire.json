@@ -10633,18 +10633,22 @@
      "fiches": [
       {
        "id": "sel-nitrite",
-       "titre": "Le sel nitrité, les nitrites et les nitrates",
-       "type": "article",
-       "niveau": "BP",
-       "resume": "Ce qu'est le sel nitrité (sel et 0,6 % de nitrite de sodium), à quoi servent nitrites et nitrates en charcuterie (bactéries, botulisme, couleur, goût), les doses maximales (150 mg/kg en Europe, 120 mg/kg en France), les risques pour la santé selon l'Anses et les règles d'usage en cuisine.",
+       "titre": "Sel, nitrite et sécurité en charcuterie",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Le sel et les additifs nitrés en charcuterie : le sel nitrité (99,4 % de sel, 0,6 % de nitrite de sodium E250), le nitrate (E252), leurs rôles (botulisme, listeria, salmonelles, couleur, goût), les plafonds (150 mg/kg en Europe, 120 mg/kg selon le Code des usages), le calcul en grammes, l'avis de l'Anses de 2022 et les règles d'usage.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 363,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 2,
        "marques": [
-        "BP"
-       ]
+        "examen"
+       ],
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -10652,6 +10656,25 @@
      "id": "salaisons",
      "titre": "Salaisons sèches",
      "fiches": [
+      {
+       "id": "salaisons-saumures",
+       "titre": "Salaisons et saumures : saler à sec, saumurer, sécher",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les procédés de salaison de la charcuterie : salage à sec et salage dosé en pourcentage, saumure par immersion et par injection, jambon cuit (injection, moulage, cuisson, refroidissement), salaisons sèches (jambon sec, coppa, magret séché, saucisson) avec leurs repères de perte de poids et d'activité de l'eau.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 744,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-23"
+      },
       {
        "id": "magret-seche",
        "titre": "Magret de canard séché",
@@ -10664,7 +10687,9 @@
         "toute-annee"
        ],
        "numero": 221,
-       "difficulte": 1
+       "difficulte": 1,
+       "fidelite": "traditionnelle",
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -10672,6 +10697,25 @@
      "id": "terrines",
      "titre": "Pâtés, terrines, rillettes",
      "fiches": [
+      {
+       "id": "terrines-pates",
+       "titre": "Terrines et pâtés : farces, cuisson au bain-marie, pressage",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les terrines et pâtés de charcuterie : la farce (maigre, gras, foie, sel, liants, panade), le hachage à froid, l'assaisonnement goûté, le moulage, la cuisson au bain-marie jusqu'à 68-72 °C à cœur, les tests d'Escoffier, le pressage, le refroidissement rapide et le repos ; ce que dit le Code des usages du pâté de campagne.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 746,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-23"
+      },
       {
        "id": "pate-de-campagne-blanc",
        "titre": "Pâté de campagne de Raymond Blanc",
@@ -10682,7 +10726,18 @@
         "toute-annee"
        ],
        "numero": 277,
-       "difficulte": 2
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-23"
       },
       {
        "id": "pate-grand-mere-verot",
@@ -10694,19 +10749,16 @@
         "toute-annee"
        ],
        "numero": 279,
-       "difficulte": 2
-      },
-      {
-       "id": "rillettes-esprit-nicolas",
-       "titre": "Rillettes de porc, dans l'esprit d'Arnaud Nicolas",
-       "type": "recette",
-       "niveau": "CAP",
-       "resume": "Poitrine et pointe de porc taillées en gros cubes, rissolées puis cuites très lentement à couvert dans un peu de saindoux (20 % au plus) jusqu'à se défaire en filaments ; effilochées, assaisonnées, mises en pots sous une couche de graisse. Dans l'esprit d'Arnaud Nicolas (MOF charcutier) ; quantités du manuel.",
-       "saisons": [
-        "toute-annee"
+       "badges": [
+        "classique"
        ],
-       "numero": 331,
-       "difficulte": 2
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-23"
       },
       {
        "id": "terrine-boudin-kohen",
@@ -10731,6 +10783,26 @@
      "titre": "Pâtés en croûte, galantines, ballottines",
      "fiches": [
       {
+       "id": "pate-en-croute",
+       "titre": "Le pâté en croûte : pâte, farce, montage, cuisson, gelée",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Le pâté en croûte, sommet de la pâtisserie charcutière : pâte à pâté ferme, farce et décors, chemisage du moule, couvercle, cheminées, cuisson en deux temps jusqu'à la température à cœur, gelée coulée le lendemain ; le Championnat du monde de pâté-croûte et ses critères.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 741,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 4,
+       "marques": [
+        "examen",
+        "BP"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
        "id": "pate-croute-le-guen-geffroy",
        "titre": "Pâté-croûte du champion du monde 2023",
        "type": "recette",
@@ -10742,10 +10814,17 @@
         "toute-annee"
        ],
        "numero": 276,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 4,
+       "fidelite": "fidele",
        "marques": [
+        "examen",
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -10754,20 +10833,43 @@
      "titre": "Saucisses et boudins",
      "fiches": [
       {
+       "id": "saucisses-boudins",
+       "titre": "Saucisses, boudins et produits embossés",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les produits embossés de la charcuterie : chair à saucisse et saucisse de Toulouse du CAP Charcuterie-traiteur (650 g de maigre, 350 g de gras dur, 18 g de sel ; grille de 8 mm ; boyau 32/34), saucisses à cuire, fumées et à pâte fine, boudin noir et boudin blanc, boyaux, embossage, cuisson et conservation.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 745,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
        "id": "saucisson-sec-etapes",
        "titre": "Le saucisson sec, étape par étape",
        "type": "technique",
        "niveau": "BP",
-       "resume": "Comment se fabrique un saucisson sec fermenté (mêlée, embossage, ensemencement, égouttage, étuvage, séchage), avec les températures, humidités et durées de la profession, les repères de pH, d'activité de l'eau et de perte de poids, et les conditions pour le faire sans danger.",
+       "resume": "La fabrication du saucisson sec : mêlée, embossage, ensemencement, égouttage, étuvage (24 à 48 h à 24-26 °C), séchage (1 à 10 semaines à 13-14 °C, 70-80 % d'humidité), contrôles (pH, activité de l'eau, perte de poids) et défauts ; pourquoi c'est la charcuterie la plus risquée à faire soi-même.",
        "saisons": [
-        "automne",
-        "hiver"
+        "toute-annee"
        ],
        "numero": 356,
-       "difficulte": 4,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
        "marques": [
+        "examen",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -10775,6 +10877,45 @@
      "id": "confits",
      "titre": "Confits",
      "fiches": [
+      {
+       "id": "confits-rillettes",
+       "titre": "Confits et rillettes : cuire et conserver dans la graisse",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les préparations cuites lentement dans la graisse : le confit (salage préalable, cuisson à frémissement dans la graisse, conservation couverte de graisse au froid), les rillettes (morceaux gras et collagéneux cuits très longtemps puis effilochés, 20 % de saindoux au plus selon Arnaud Nicolas), les rillons ; ce qui distingue ces produits d'une vraie conserve.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 738,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "classique"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "rillettes-esprit-nicolas",
+       "titre": "Rillettes de porc, dans l'esprit d'Arnaud Nicolas",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Poitrine et pointe de porc taillées en gros cubes, rissolées puis cuites très lentement à couvert dans un peu de saindoux (20 % au plus) jusqu'à se défaire en filaments ; effilochées, assaisonnées, mises en pots sous une couche de graisse. Dans l'esprit d'Arnaud Nicolas (MOF charcutier) ; quantités du manuel.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 331,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "esprit",
+       "marques": [
+        "classique"
+       ],
+       "revu": "2026-12-23"
+      },
       {
        "id": "confit-canard-martini",
        "titre": "Cuisses de canard confites de Magali Martini",
@@ -10800,15 +10941,20 @@
        "titre": "Fumer à froid et à chaud",
        "type": "technique",
        "niveau": "BP",
-       "resume": "Les deux fumages (à froid sous 30 °C, qui parfume sans cuire ; à chaud au-dessus de 60 °C, qui cuit en parfumant), le salage préalable, le choix du bois, le matériel, les produits adaptés et les règles d'hygiène, dont la congélation des poissons fumés à froid.",
+       "resume": "Le fumage : exposer un produit salé à la fumée d'un bois dur ; fumage à froid (moins de 30 °C, sans cuire : saumon, truite, magret, jambon) et à chaud (plus de 60 °C, parfume et cuit : saucisses, volailles, poissons gras) ; étapes (saler, rincer, sécher, fumer, reposer), bois, matériel, et règles d'hygiène (congélation des poissons fumés à froid, Listeria).",
        "saisons": [
         "toute-annee"
        ],
        "numero": 152,
-       "difficulte": 3,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
        "marques": [
+        "examen",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-23"
       },
       {
        "id": "truite-fumee-meder",
@@ -10821,9 +10967,12 @@
        ],
        "numero": 407,
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-23"
       }
      ]
     }
@@ -13773,13 +13922,50 @@
         "toute-annee"
        ],
        "numero": 11
+      },
+      {
+       "id": "raymond-blanc",
+       "titre": "Raymond Blanc",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Cuisinier autodidacte né près de Besançon, parti en Angleterre comme serveur en 1972, il ouvre Les Quat'Saisons à Oxford en 1977 puis le Manoir aux Quat'Saisons en 1984, deux étoiles Michelin dès la première année ; il a formé une génération de chefs britanniques étoilés.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 742,
+       "publie": "2026-12-23"
       }
      ]
     },
     {
      "id": "chefs-nouvelle-generation",
      "titre": "La nouvelle génération",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "romain-meder",
+       "titre": "Romain Meder",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Cuisinier franc-comtois formé dans la maison d'Alain Ducasse pendant plus de quinze ans, chef du restaurant Alain Ducasse au Plaza Athénée de 2014 à 2021, où il a mis en œuvre la « naturalité » (légumes, céréales, poissons, sans viande à la carte) ; il ouvre son restaurant Prévelle en 2025.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 743,
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "frederic-le-guen-geffroy",
+       "titre": "Frédéric Le Guen-Geffroy",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Chef du Club TP90 à Paris, finaliste plusieurs années de suite, il remporte à Lyon en décembre 2023 le 14e Championnat du monde de pâté-croûte, rendant le titre à la France après trois victoires japonaises.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 739,
+       "publie": "2026-12-23"
+      }
+     ]
     }
    ]
   },
@@ -13980,6 +14166,30 @@
         "toute-annee"
        ],
        "numero": 731,
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "gilles-verot",
+       "titre": "Gilles Vérot",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Charcutier de troisième génération d'une maison fondée à Saint-Étienne en 1930, installé rue Notre-Dame-des-Champs à Paris en 1997, champion du monde de pâté-croûte en 2011 ; avec son fils Nicolas, il a modernisé la charcuterie artisanale.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 740,
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "arnaud-nicolas",
+       "titre": "Arnaud Nicolas",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Charcutier Meilleur Ouvrier de France en 2004, ancien élève de Franck Cerutti au Louis XV de Monaco, il a ouvert en 2017 près de la tour Eiffel un restaurant de « charcuterie cuisinée » et une boutique, célèbres pour leurs pâtés en croûte.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 737,
        "publie": "2026-12-23"
       }
      ]
@@ -15009,7 +15219,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 107 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 110 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15020,7 +15230,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 121 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15031,7 +15241,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 241 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 245 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15053,7 +15263,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15064,7 +15274,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 200 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 207 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15075,7 +15285,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 131 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 132 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15086,7 +15296,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 125 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 126 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15097,7 +15307,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 64 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 65 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15108,7 +15318,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 208 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 213 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15119,7 +15329,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 95 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15130,7 +15340,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 149 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15141,7 +15351,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 161 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 162 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

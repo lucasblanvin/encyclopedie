@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 208 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 213 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -28,7 +28,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Paloise** : Béarnaise à la menthe. → [La sauce béarnaise et ses dérivées](fiche:sauce-bearnaise)
 - **Palomino** : Cépage principal des vins de Jerez. → [Le vinaigre de Xérès (Vinagre de Jerez, AOP)](fiche:vinaigre-xeres)
 - **Paludier** : Récoltant de sel des marais de l'Atlantique. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
-- **Panade** : Mélange d'eau, de beurre et de farine desséché. → [Éclairs au chocolat et au café](fiche:eclairs), [Pâte à choux](fiche:pate-a-choux), [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
+- **Panade** : Mélange d'eau, de beurre et de farine desséché. → [Éclairs au chocolat et au café](fiche:eclairs), [Pâte à choux](fiche:pate-a-choux), [Pâté grand-mère de Gilles et Nicolas Vérot](fiche:pate-grand-mere-verot), [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
 - **Panch phoron** : Mélange bengali de cinq graines. → [La nigelle](fiche:nigelle), [Le panch phoron](fiche:panch-phoron)
 - **Paneer** : Fromage frais indien pressé. → [Le paneer et les fromages frais du monde](fiche:paneer)
 - **Paner** : Enrober de farine, d'œuf battu (anglaise) puis de chapelure avant de cuire. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober), [Costoletta alla milanese](fiche:costoletta-milanese)
@@ -40,7 +40,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Paradol** : Molécule piquante de la maniguette. → [La maniguette (graine de paradis)](fiche:maniguette)
 - **Paraffine** : Cire protectrice. → [L'édam (Edam Holland IGP)](fiche:edam)
 - **Paratha** : Pain feuilleté indien. → [L'ajowan](fiche:ajowan)
-- **Parer** : Retirer les parties inutiles. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets), [Les taillages des légumes](fiche:taillages-legumes)
+- **Parer** : Retirer les parties inutiles. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets), [Magret de canard séché](fiche:magret-seche), [Les taillages des légumes](fiche:taillages-legumes)
 - **Parfait** : Entremets glacé à base de jaunes, sirop et crème fouettée. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces), [Pâte à bombe, sabayon, bavarois et appareils à mousse](fiche:pate-bombe-appareils-mousse)
 - **Parmentier** (en : *Parmentier, with potatoes*) : Se dit d'un apprêt à base de pommes de terre. → [La pomme de terre](fiche:pomme-de-terre-produit), [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
 - **Parmesan** (en : *Parmesan*) : Traduction protégée dans l'Union européenne. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
@@ -66,10 +66,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pâte de cacao** : Fèves broyées, 100 % cacao. → [Le cacao : de la fève à la poudre](fiche:le-cacao)
 - **Pâte de coing** (en : *quince paste*) : Pâte de fruits épaisse au coing. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Pâte feuilletée** : Pâte faite de couches alternées de détrempe et de beurre, obtenues par tourage ; elle gonfle en feuillets à la cuisson. → [Pâte feuilletée](fiche:pate-feuilletee)
+- **Pâte fine** : Farce émulsionnée, très finement hachée. → [Saucisses, boudins et produits embossés](fiche:saucisses-boudins)
 - **Pâte levée** : Pâte gonflée par la levure. → [Pâte à savarin et pâte à baba](fiche:savarin-baba)
 - **Pâte pressée mi-cuite** : Caillé chauffé moins que pour une pâte cuite. → [L'abondance (AOP)](fiche:abondance)
 - **Pâte sablée** : Pâte sucrée, très friable, obtenue en sablant la farine avec le beurre. → [Pâte sucrée, pâte sablée et sablé breton](fiche:pate-sucree-sablee)
 - **Pâte semi-dure** : Pâte pressée, entre souple et ferme. → [La tomme des Pyrénées (IGP)](fiche:tomme-des-pyrenees)
+- **Pâté-croûte** : Farce cuite dans une pâte, en moule, complétée de gelée. → [Frédéric Le Guen-Geffroy](fiche:frederic-le-guen-geffroy), [Gilles Vérot](fiche:gilles-verot)
 - **Pâtes aux œufs** (en : *egg pasta*) : Pâtes contenant des œufs. → [Les pâtes sèches](fiche:pates-seches-produit)
 - **Pathogène** : Qui peut rendre malade. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires)
 - **Paupiette** : Filet farci et roulé. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)
@@ -89,6 +91,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Peler** (en : *to skin*) : Retirer la peau. → [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit)
 - **Peler à vif** (en : *to peel to the flesh*) : Retirer écorce et peau blanche au couteau. → [Les agrumes](fiche:agrumes-produit)
 - **Pelle à brie** (en : *brie shovel*) : Grande pelle perforée pour mouler le caillé. → [Le brie de Meaux (AOP)](fiche:brie-de-meaux)
+- **Pellicule** : Surface sèche et collante qui accroche la fumée. → [Fumer à froid et à chaud](fiche:fumage)
 - **Penicillium roqueforti** : Moisissure bleue des fromages persillés. → [Le bleu d'Auvergne (AOP)](fiche:bleu-d-auvergne)
 - **Pentosanes** : Fibres du seigle qui retiennent l'eau. → [Pain de seigle d'Éric Kayser](fiche:pain-de-seigle-kayser), [Les pains spéciaux : complets, seigle, enrichis, aromatiques](fiche:pains-speciaux)
 - **Pépin** (en : *pip, seed*) : Petite graine des fruits à pépins. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
@@ -109,6 +112,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Petits fours moelleux** : Petits gâteaux tendres (madeleines, financiers). → [Madeleines, financiers et petits moelleux](fiche:madeleines-financiers)
 - **Petits fruits** (en : *soft fruits, berries*) : Fruits rouges. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **PFMP** : Période de formation en milieu professionnel (le stage). → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
+- **pH** : Mesure de l'acidité. → [Le saucisson sec, étape par étape](fiche:saucisson-sec-etapes)
 - **Phénol** : Famille de molécules aromatiques peu volatiles. → [L'origan et la marjolaine](fiche:origan-marjolaine)
 - **Phet / mai phet** : Piquant / pas piquant. → [La Thaïlande](fiche:thailande)
 - **Pho** : Soupe de nouilles vietnamienne au bouillon parfumé. → [La badiane (anis étoilé)](fiche:badiane)
@@ -164,6 +168,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Poêler** : Cuire au four à couvert, au beurre, sur matignon. → [Poêler : à couvert, au four, sur matignon](fiche:poeler)
 - **Point de fumée** : Température où une graisse commence à fumer. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire), [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
 - **Pointage** : Première pousse de la pâte. → [Les levures et poudres levantes](fiche:levures-poudres-levantes), [La panification, étape par étape](fiche:panification-etapes)
+- **Pointe** : Morceau gras de l'échine du porc (repère du manuel). → [Rillettes de porc, dans l'esprit d'Arnaud Nicolas](fiche:rillettes-esprit-nicolas)
 - **Pointe de couteau** : Très petite quantité de poudre. → [Le piment de Cayenne](fiche:piment-cayenne)
 - **Poisson bleu** (en : *oily fish*) : Poisson gras de pleine eau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Poisson plat** (en : *flatfish*) : Poisson à quatre filets. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)

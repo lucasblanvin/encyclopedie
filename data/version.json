@@ -1,6 +1,15 @@
 {
- "version": "9a753b2c2c",
+ "version": "5cbd973dd7",
  "nouveautes": [
+  {
+   "date": "2026-12-23",
+   "titre": "La charcuterie",
+   "details": [
+    "Nouvelles : salaisons et saumures, terrines et pâtés, le pâté en croûte, saucisses et boudins, confits et rillettes",
+    "Refaites : sel et nitrite, saucisson sec, fumage, pâté de campagne de Raymond Blanc, pâté grand-mère des Vérot, pâté-croûte du champion du monde 2023, rillettes, truite fumée de Romain Meder, magret séché",
+    "Nouveaux portraits : Raymond Blanc, Gilles Vérot, Arnaud Nicolas, Romain Meder, Frédéric Le Guen-Geffroy"
+   ]
+  },
   {
    "date": "2026-12-23",
    "titre": "Boulangerie et viennoiserie",
@@ -1743,5 +1752,5 @@
    ]
   }
  ],
- "fiches": 736
+ "fiches": 746
 }

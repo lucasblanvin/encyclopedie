@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 241 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 245 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -75,7 +75,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chai** : Thé au lait et aux épices. → [L'Inde](fiche:inde)
 - **Chaîne du froid** : Maintien continu d'un produit à sa température, de la fabrication à la consommation. → [Les températures réglementaires](fiche:temperatures-reglementaires)
 - **Chaînette** : Muscle long qui longe le filet de bœuf. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
-- **Chair à saucisse** : Farce de porc haché. → [Les farces : familles, règles et usages](fiche:farces)
+- **Chair à saucisse** : Farce de porc haché. → [Les farces : familles, règles et usages](fiche:farces), [Saucisses, boudins et produits embossés](fiche:saucisses-boudins)
 - **Chair farineuse** (en : *floury, mealy*) : Se dit d'une pomme de terre qui s'écrase et absorbe. → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Chair ferme** (en : *waxy*) : Se dit d'une pomme de terre qui se tient à la cuisson. → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Chalazes** (en : *chalazae*) : Cordons qui tiennent le jaune au centre. → [L'œuf de poule](fiche:oeuf)
@@ -89,6 +89,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chapelure** : Pain émietté ou mixé. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober)
 - **Char siu** : Porc laqué cantonais. → [Le cinq-épices chinois](fiche:cinq-epices)
 - **Charcuterie** : Préparations à base de porc. → [Le quatre-épices](fiche:quatre-epices)
+- **Charcuterie cuisinée** : Produits de charcuterie servis comme des plats. → [Arnaud Nicolas](fiche:arnaud-nicolas)
+- **Charcutier-traiteur** : Artisan qui fait la charcuterie et des plats cuisinés. → [Gilles Vérot](fiche:gilles-verot)
 - **Charlotte** : Moule chemisé de biscuits, garni de bavarois ou de mousse. → [Les charlottes : russe, diplomate, Malakoff, aux fruits](fiche:charlottes)
 - **Chasen** : Fouet en bambou du matcha. → [Le thé](fiche:le-the)
 - **Châteaubriand** : Pièce épaisse de la tête du filet. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
@@ -96,8 +98,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chaud-froid** : Sauce nappante prise à la gelée, pour pièces froides. → [La gelée ordinaire et la clarification](fiche:gelees-clarification)
 - **Chaudière** : Grande cuve en cuivre. → [L'emmentaler (AOP suisse)](fiche:emmentaler)
 - **Cheddaring** : Empilage et retournement des blocs de caillé. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
-- **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier)
-- **Cheminée** : Trou dans le couvercle d'un pâté, pour la vapeur et la gelée. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Pains aux raisins, chaussons aux pommes et palmiers](fiche:viennoiseries-feuilletees)
+- **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier), [Romain Meder](fiche:romain-meder)
+- **Cheminée** : Trou dans la croûte qui laisse sortir la vapeur. → [Frédéric Le Guen-Geffroy](fiche:frederic-le-guen-geffroy), [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Le pâté en croûte : pâte, farce, montage, cuisson, gelée](fiche:pate-en-croute), [Pains aux raisins, chaussons aux pommes et palmiers](fiche:viennoiseries-feuilletees)
 - **Chemiser** : Tapisser un moule. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces), [Crème renversée au caramel](fiche:creme-caramel), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Monter un entremets : à l'endroit, à l'envers, en cadre](fiche:monter-entremets)
 - **Chéneau** : Gouttière, ici en bois d'épicéa, où s'égouttent les fourmes. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
 - **Chermoula** : Marinade maghrébine aux herbes et aux épices. → [La coriandre (feuilles)](fiche:coriandre)
@@ -162,7 +164,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Conchage** : Brassage long à chaud qui affine le chocolat. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
 - **Condiment** : Préparation qui relève un plat. → [Les condiments du monde : ketchup, Worcestershire, sauces piquantes, harissa, chutneys](fiche:condiments-du-monde), [Panorama des sauces du monde](fiche:sauces-du-monde-panorama), [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
 - **Cône** : « fruit » des conifères. → [Le genièvre](fiche:genievre)
-- **Confire** : Cuire lentement et conserver un aliment dans une matière grasse (confit de canard), du sucre (fruits confits) ou du sel (citrons confits). → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Cuisses de canard confites de Magali Martini](fiche:confit-canard-martini), [Citrons confits au sel](fiche:citrons-confits)
+- **Confire** : Cuire lentement et conserver un aliment dans une matière grasse (confit de canard), du sucre (fruits confits) ou du sel (citrons confits). → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Confits et rillettes : cuire et conserver dans la graisse](fiche:confits-rillettes), [Cuisses de canard confites de Magali Martini](fiche:confit-canard-martini), [Citrons confits au sel](fiche:citrons-confits)
 - **Confisage** : Remplacer l'eau d'un fruit par du sucre. → [Fruits et écorces confits](fiche:fruits-confits)
 - **Confit** : Viande cuite et gardée dans sa graisse. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Préparer un canard : magrets, cuisses, aiguillettes, carcasse](fiche:preparer-canard)
 - **Conformation** (en : *conformation*) : Développement musculaire de la carcasse. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
@@ -195,6 +197,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Court-bouillon** (en : *court bouillon*) : Liquide aromatique (eau, vin ou vinaigre, légumes, aromates) pour pocher poissons et crustacés. → [Les court-bouillons et la nage](fiche:court-bouillon-nage)
 - **Couscoussier** (en : *couscoussier, couscous steamer*) : Marmite surmontée d'un panier vapeur. → [Cuire les céréales et les graines : couscous, boulgour, quinoa, polenta, sarrasin, épeautre](fiche:cereales-graines-cuisson), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Couteau à tourner** : Petit couteau à lame courbe. → [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
+- **Couteau-scie** : Couteau à lame dentée. → [Pâté-croûte du champion du monde 2023](fiche:pate-croute-le-guen-geffroy)
 - **Couvert** : Un client servi (on compte les couverts). → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
 - **Couverture** : Chocolat riche en beurre de cacao. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat), [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
 - **Cramaillotte** (en : *dandelion jelly*) : Gelée de fleurs de pissenlit. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
@@ -226,6 +229,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Crosta lavata** : Croûte lavée. → [Le taleggio (AOP)](fiche:taleggio)
 - **Crottin** : Petit fromage de chèvre rond et plat. → [Le crottin de Chavignol ou chavignol (AOP)](fiche:crottin-de-chavignol)
 - **Croustillant** : Couche croquante (praliné, feuilletine, sablé). → [Les entremets de pâtissiers modernes : composer et construire](fiche:entremets-patissiers-modernes)
+- **Croûtage** : Séchage trop rapide de la surface. → [Le saucisson sec, étape par étape](fiche:saucisson-sec-etapes)
 - **Croûte** : Couche croustillante sur une viande ou un poisson. → [Le dukkah](fiche:dukkah)
 - **Croûte fleurie** (en : *bloomy rind*) : Croûte couverte d'un duvet de moisissure blanche. → [Le camembert de Normandie (AOP)](fiche:camembert-de-normandie)
 - **Croûte tourmentée** : Croûte irrégulière, pleine de reliefs. → [La tome des Bauges (AOP)](fiche:tome-des-bauges)

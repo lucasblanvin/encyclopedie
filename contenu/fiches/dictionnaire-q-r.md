@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 95 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -74,6 +74,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Résidence** : Installation temporaire d'un restaurant dans un autre pays. → [René Redzepi](fiche:rene-redzepi)
 - **Résidu sec** : Minéraux restant après évaporation de l'eau, en mg/L. → [Les eaux](fiche:les-eaux)
 - **Ressuage** : Refroidissement du pain sur grille. → [La panification, étape par étape](fiche:panification-etapes)
+- **Restaurant d'entreprise** : Restaurant réservé au personnel ou aux membres d'une organisation. → [Frédéric Le Guen-Geffroy](fiche:frederic-le-guen-geffroy)
 - **Rétrogradation** : Durcissement de l'amidon refroidi. → [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
 - **Rhizome** : Tige souterraine gonflée de réserves. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma), [Le curcuma](fiche:curcuma), [Le gingembre](fiche:gingembre)
 - **Rhodoïd** : Bande plastique alimentaire. → [Monter un entremets : à l'endroit, à l'envers, en cadre](fiche:monter-entremets)
@@ -83,6 +84,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rigani** : Origan grec séché en bouquets. → [L'origan et la marjolaine](fiche:origan-marjolaine)
 - **Rigor mortis** : Raideur du muscle après la mort. → [Habiller un poisson : ébarber, écailler, vider, laver](fiche:habiller-poissons)
 - **Rigotte** : Petit fromage rond du Lyonnais et du Pilat. → [La rigotte de Condrieu (AOP)](fiche:rigotte-de-condrieu)
+- **Rillettes** : Viande cuite longuement, effilochée, liée à sa graisse. → [Confits et rillettes : cuire et conserver dans la graisse](fiche:confits-rillettes), [Rillettes de porc, dans l'esprit d'Arnaud Nicolas](fiche:rillettes-esprit-nicolas)
+- **Rillons** : Cubes de poitrine confits. → [Confits et rillettes : cuire et conserver dans la graisse](fiche:confits-rillettes)
 - **Ris** : Thymus du veau ou de l'agneau. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
 - **Riserva** : Réserve, affinage long. → [Le grana padano (AOP)](fiche:grana-padano)
 - **Rissoler** : Colorer dans un corps gras chaud. → [Les cuissons des pommes de terre : anglaise, purées, duchesse, sautées, tournées, gratins](fiche:pommes-de-terre-cuissons), [Cuire en ragoût : à brun et à blanc](fiche:ragouts), [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)

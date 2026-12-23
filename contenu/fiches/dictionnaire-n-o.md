@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 64 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 65 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -27,7 +27,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Napper** : Recouvrir d'une sauce. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson), [Les tartes : foncer, cuire, garnir](fiche:tartes-techniques)
 - **Nasi lemak** : Riz au lait de coco (Malaisie). → [Le pandan](fiche:pandan)
 - **Nationale 7** : La route des vacances de Paris à la Méditerranée, bordée de grandes tables (Pic, Point à Vienne). → [Anne-Sophie Pic](fiche:anne-sophie-pic)
-- **Naturalité** : Cuisine de Ducasse sans viande, autour des poissons, légumes et céréales. → [Alain Ducasse](fiche:alain-ducasse)
+- **Naturalité** : Cuisine de Ducasse sans viande, autour des poissons, légumes et céréales. → [Alain Ducasse](fiche:alain-ducasse), [Romain Meder](fiche:romain-meder)
 - **Navarin** (en : *navarin, lamb stew*) : Ragoût d'agneau aux légumes. → [L'agneau et le mouton](fiche:agneau-produit)
 - **Nectar** : Liquide sucré des fleurs. → [Le miel](fiche:le-miel)
 - **Nikkei** : Cuisine des Japonais du Pérou. → [La cuisine fusion](fiche:cuisine-fusion)
@@ -51,6 +51,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## O
 
 - **OAPI** : Organisation africaine de la propriété intellectuelle. → [Le poivre de Penja (IGP)](fiche:poivre-penja)
+- **OBE** : Décoration britannique (Officier de l'ordre de l'Empire britannique). → [Raymond Blanc](fiche:raymond-blanc)
 - **Obturer** : Fermer les bonbons moulés par une couche de chocolat. → [Mouler, tremper et enrober au chocolat](fiche:mouler-enrober-chocolat)
 - **Oignon clouté** : Oignon piqué de clous de girofle. → [Le clou de girofle](fiche:clou-de-girofle), [Le girofle, la muscade et le macis](fiche:girofle-muscade)
 - **Oléagineux** (en : *oilseed, nut*) : Riche en huile. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)

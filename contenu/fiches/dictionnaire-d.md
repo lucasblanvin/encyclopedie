@@ -54,7 +54,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dépouiller** (en : *to skim a sauce*) : Retirer la peau d'un poisson ; retirer les impuretés d'une sauce. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace), [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets), [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
 - **Dérober** (en : *to peel broad beans*) : Retirer la peau des fèves après un court blanchiment. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Dés** : Cubes réguliers ; selon la taille : brunoise, macédoine, mirepoix. → [Les taillages des légumes](fiche:taillages-legumes)
-- **Désarêter** : Retirer les arêtes. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
+- **Désarêter** : Retirer les arêtes à la pince. → [Truite fumée maison de Romain Meder](fiche:truite-fumee-meder), [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
 - **Désosser** : Retirer les os d'une pièce de viande ou de volaille sans abîmer la chair. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
 - **Dessaler** (en : *to desalt*) : Faire tremper pour retirer le sel. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles), [Les algues](fiche:les-algues), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Dessécher** : Évaporer l'eau sur le feu (panade, purée). → [Nougats et nougatine](fiche:nougats-nougatine), [Pâte à choux](fiche:pate-a-choux), [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
@@ -91,7 +91,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dulce, agridulce, picante** : Doux, mi-fort, fort. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 - **Dum** : Cuisson à l'étouffée dans un pot scellé. → [L'Inde](fiche:inde)
 - **Durée de vie** : Temps pendant lequel le produit reste sûr. → [Pasteuriser et refroidir sous vide : couples temps-température, durées de vie](fiche:pasteuriser-sous-vide)
-- **Duxelles** (en : *duxelles*) : Hachis de champignons et d'échalote cuit à sec. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit), [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin), [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons)
+- **Duxelles** (en : *duxelles*) : Hachis de champignons et d'échalote cuit à sec. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit), [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin), [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons), [Pâté-croûte du champion du monde 2023](fiche:pate-croute-le-guen-geffroy)
 
 ## Sources {.sources}
 

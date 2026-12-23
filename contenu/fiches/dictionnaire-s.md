@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 149 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -21,13 +21,15 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Saccharose** : Le sucre de table, fait de glucose et de fructose liés. → [Les sucres et produits sucrants](fiche:sucres)
 - **Safranière** : Champ de crocus à safran. → [Le safran](fiche:safran)
 - **Sahtein** : « Deux santés » : bon appétit. → [Le Liban](fiche:liban)
-- **Saindoux** : Graisse de porc fondue. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate)
+- **Saindoux** : Graisse de porc fondue. → [Arnaud Nicolas](fiche:arnaud-nicolas), [Confits et rillettes : cuire et conserver dans la graisse](fiche:confits-rillettes), [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Rillettes de porc, dans l'esprit d'Arnaud Nicolas](fiche:rillettes-esprit-nicolas)
 - **Saint-Germain** (en : *Saint-Germain, with peas*) : Appellation des apprêts aux pois. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Saint-Honoré** : Fond de pâte, couronne et choux au caramel, crème Chiboust. → [Religieuses, salambos, Saint-Honoré, profiteroles et chouquettes](fiche:choux-derives)
 - **Saisir** : Colorer rapidement à forte chaleur. → [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Saj** : Dôme métallique pour cuire le pain fin. → [Le Liban](fiche:liban)
 - **Salage à sec** : Couvrir de sel pendant quelques heures. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire)
 - **Salage dans la masse** : Sel mélangé au caillé avant moulage. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
+- **Salage dosé** : Sel calculé en pourcentage du poids. → [Salaisons et saumures : saler à sec, saumurer, sécher](fiche:salaisons-saumures)
+- **Salaison** : Conservation par le sel. → [Magret de canard séché](fiche:magret-seche)
 - **Salamandre** : Gril à chaleur venant du haut, pour gratiner et glacer. → [Griller : grille, gril strié, salamandre, braises](fiche:griller), [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Salambo** : Chou ovale glacé au sucre cuit. → [Religieuses, salambos, Saint-Honoré, profiteroles et chouquettes](fiche:choux-derives)
 - **Salicorne** (en : *samphire, sea bean*) : Plante comestible des prés salés (pas une algue). → [Les algues](fiche:les-algues)
@@ -50,8 +52,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sauce minute** : Sauce faite au moment du service sur les sucs de cuisson. → [Les sauces d'aujourd'hui : jus, émulsions légères, huiles, beurres montés](fiche:sauces-aujourdhui)
 - **Saucier** : Chef de partie chargé des sauces et des viandes en sauce. → [La brigade de cuisine](fiche:brigade)
 - **Sauerbraten** : Bœuf mariné et braisé allemand. → [Le genièvre](fiche:genievre)
-- **Saumure** : Eau salée et parfois vinaigrée pour conserver. → [Les graines d'aneth](fiche:graines-aneth), [Les sels](fiche:les-sels), [Les marinades et les saumures](fiche:marinades)
-- **Saumurer** (en : *to brine*) : Plonger un aliment dans une saumure (eau salée, parfois sucrée et aromatisée) pour le conserver ou l'assaisonner à cœur. → [Le porc](fiche:porc-produit), [Les marinades et les saumures](fiche:marinades)
+- **Saumure** : Eau salée et parfois vinaigrée pour conserver. → [Les graines d'aneth](fiche:graines-aneth), [Les sels](fiche:les-sels), [Les marinades et les saumures](fiche:marinades), [Salaisons et saumures : saler à sec, saumurer, sécher](fiche:salaisons-saumures)
+- **Saumurer** (en : *to brine*) : Plonger un aliment dans une saumure (eau salée, parfois sucrée et aromatisée) pour le conserver ou l'assaisonner à cœur. → [Le porc](fiche:porc-produit), [Salaisons et saumures : saler à sec, saumurer, sécher](fiche:salaisons-saumures), [Les marinades et les saumures](fiche:marinades)
+- **Saumuromètre** : Instrument qui mesure la concentration d'une saumure. → [Salaisons et saumures : saler à sec, saumurer, sécher](fiche:salaisons-saumures)
 - **Saunerie** : Fabrication du sel par ébullition. → [Les sels du monde (Maldon, sel rose, kala namak, sels fumés…)](fiche:sels-du-monde)
 - **Saunf** : Fenouil (hindi). → [Les graines de fenouil](fiche:graines-fenouil)
 - **Sauté** : Ragoût de pièces de viande saisies puis cuites dans une sauce (sauté de veau) ; aussi : cuit à feu vif dans une sauteuse. → [Sauter et sauter-déglacer](fiche:sauter)
@@ -66,6 +69,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sel en flocons** : Sel en cristaux plats et minces. → [Les sels du monde (Maldon, sel rose, kala namak, sels fumés…)](fiche:sels-du-monde)
 - **Sel épicé** : Sel mélangé de poivre et d'épices. → [Les farces : familles, règles et usages](fiche:farces), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [Le quatre-épices](fiche:quatre-epices)
 - **Sel gemme** : Sel extrait de la terre. → [Les sels](fiche:les-sels), [Les sels du monde (Maldon, sel rose, kala namak, sels fumés…)](fiche:sels-du-monde)
+- **Sel nitrité** : Sel de cuisine et 0,6 % de nitrite de sodium. → [Sel, nitrite et sécurité en charcuterie](fiche:sel-nitrite)
 - **Selle** : Partie entre le carré et le gigot (agneau). → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
 - **Semi-conserve** : Conserve à garder au froid. → [Les conserves et l'appertisation](fiche:conserves-appertisation)
 - **Semicotta** : Mi-cuite. → [La fontina (AOP)](fiche:fontina)
@@ -118,6 +122,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Soufflé glacé** : Appareil glacé qui dépasse de son moule. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces)
 - **Soumbala** : Graines de néré fermentées. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Sous vide** : Cuisson en sachet étanche, à basse température précise. → [Thomas Keller](fiche:thomas-keller)
+- **Sous-chef** : Second du chef. → [Romain Meder](fiche:romain-meder)
 - **Soutirage à la toile** : Sortie du caillé de la cuve dans une toile. → [L'abondance (AOP)](fiche:abondance)
 - **Spanakopita** : Tourte grecque aux épinards et à la feta. → [La feta (AOP)](fiche:feta)
 - **Spécialité fromagère** : Produit à base de fromage dont la composition ne répond pas à la définition stricte d'un fromage (repère du manuel). → [La cancoillotte (IGP)](fiche:cancoillotte)

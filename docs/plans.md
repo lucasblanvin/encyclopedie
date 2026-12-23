@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (23/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; le livre Les techniques est terminé (sauf recettes de chefs en attente de portrait) ; La pâtisserie et la boulangerie › Les bases, Le chocolat, Sucre et confiserie, Glaces et desserts glacés, Entremets, Tartes, choux et gâteaux, Desserts, Boulangerie, Viennoiserie : complètes (sauf recettes de chefs en attente de portrait ou de source, et pains du monde) ; le livre La pâtisserie et la boulangerie est donc terminé ; prochain : le livre Les savoir-faire |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (23/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; le livre Les techniques est terminé (sauf recettes de chefs en attente de portrait) ; La pâtisserie et la boulangerie › Les bases, Le chocolat, Sucre et confiserie, Glaces et desserts glacés, Entremets, Tartes, choux et gâteaux, Desserts, Boulangerie, Viennoiserie : complètes (sauf recettes de chefs en attente de portrait ou de source, et pains du monde) ; le livre La pâtisserie et la boulangerie est donc terminé ; Les savoir-faire › Charcuterie : complète (sauf recettes d'Olivier Kohen et de Magali Martini, en attente de portrait) ; prochain : Conserves |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -382,6 +382,20 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 
 Portrait ajouté (Livre VIII › Pâtissiers, boulangers et chocolatiers) : Éric Kayser.
 
+**Les savoir-faire › 1. Charcuterie** (inventaire du 23/12/2026)
+
+| Chapitre | Fiches | État |
+| --- | --- | --- |
+| Sel, nitrite et sécurité | Sel, nitrite et sécurité en charcuterie (réécrire en technique) | Fait (23/12/2026) |
+| Salaisons | Salaisons et saumures (créer) ; Magret séché (réécrire, méthode traditionnelle, sources de blogs retirées) | Fait (23/12/2026) |
+| Terrines et pâtés | Terrines et pâtés (créer) ; Pâté de campagne de Raymond Blanc, Pâté grand-mère des Vérot (réécrire, fidèles) ; Terrine de boudin d'Olivier Kohen (en attente de portrait) | Fait (23/12/2026), sauf Kohen |
+| Pâtés en croûte | Le pâté en croûte (créer) ; Pâté-croûte de Frédéric Le Guen-Geffroy (réécrire, fidèle) | Fait (23/12/2026) |
+| Saucisses | Saucisses, boudins et produits embossés (créer) ; Le saucisson sec (réécrire) | Fait (23/12/2026) |
+| Confits | Confits et rillettes (créer) ; Rillettes dans l'esprit d'Arnaud Nicolas (réécrire) ; Cuisses de canard confites de Magali Martini (en attente de portrait) | Fait (23/12/2026), sauf Martini |
+| Fumage | Fumer à froid et à chaud (réécrire) ; Truite fumée de Romain Meder (réécrire, fidèle) | Fait (23/12/2026) |
+
+Portraits ajoutés (Livre VIII) : Raymond Blanc, Gilles Vérot, Arnaud Nicolas, Romain Meder, Frédéric Le Guen-Geffroy.
+
 ## 2. Cahier des charges — le contenu
 
 | Domaine | Décision |
@@ -431,6 +445,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 23/12/2026 | 4 | Savoir-faire › Charcuterie : sel et nitrite, salaisons, terrines et pâtés, pâté en croûte, saucisses et boudins, saucisson sec, confits et rillettes, fumage ; 6 recettes refaites (Blanc, Vérot, Nicolas, Le Guen-Geffroy, Meder, magret séché) ; 5 portraits |
 | 23/12/2026 | 4 | Pâtisserie › Boulangerie et Viennoiserie terminées : ingrédients et appellations du pain (décret de 1993), panification, levain, pains spéciaux, pâte levée feuilletée, pains aux raisins et chaussons, brioches et pains au lait ; 8 recettes refaites (Kayser, Grolet, Escoffier) ; portrait d'Éric Kayser |
 | 23/12/2026 | 4 | Pâtisserie › Desserts terminée : coulis et compotes, crème caramel et œufs à la neige (Escoffier, fidèles), crème brûlée et mousse au chocolat (références), soufflés, crêpes et beignets, entremets de riz, desserts de fruits, dessert à l'assiette |
 | 23/12/2026 | 4 | Pâtisserie › Tartes, choux et gâteaux terminée : cakes et quatre-quarts, madeleines et financiers, petits fours secs, macaron Infiniment chocolat de Pierre Hermé (fidèle), gâteaux de famille |

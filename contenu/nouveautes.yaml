@@ -1,4 +1,10 @@
 - date: 2026-12-23
+  titre: "La charcuterie"
+  details:
+    - "Nouvelles : salaisons et saumures, terrines et pâtés, le pâté en croûte, saucisses et boudins, confits et rillettes"
+    - "Refaites : sel et nitrite, saucisson sec, fumage, pâté de campagne de Raymond Blanc, pâté grand-mère des Vérot, pâté-croûte du champion du monde 2023, rillettes, truite fumée de Romain Meder, magret séché"
+    - "Nouveaux portraits : Raymond Blanc, Gilles Vérot, Arnaud Nicolas, Romain Meder, Frédéric Le Guen-Geffroy"
+- date: 2026-12-23
   titre: "Boulangerie et viennoiserie"
   details:
     - "Nouvelles : le pain (ingrédients, farines, pain de tradition et pain maison selon la loi), la panification étape par étape, les pains spéciaux, la pâte levée feuilletée, pains aux raisins, chaussons et palmiers, brioches et pains au lait"

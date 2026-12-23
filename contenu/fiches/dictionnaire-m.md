@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 125 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 126 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -22,7 +22,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Machboos**, **kabsa** : Riz épicés du Golfe. → [Le citron noir](fiche:citron-noir)
 - **Macis** : Arille de la muscade. → [Le girofle, la muscade et le macis](fiche:girofle-muscade), [La noix de muscade et le macis](fiche:muscade-macis)
 - **Mâconnais** : Région viticole du sud de la Bourgogne. → [Le mâconnais (AOP)](fiche:maconnais)
-- **Magret** (en : *duck breast*) : Filet de canard gras. → [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles), [Préparer un canard : magrets, cuisses, aiguillettes, carcasse](fiche:preparer-canard)
+- **Magret** (en : *duck breast*) : Filet de canard gras. → [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles), [Magret de canard séché](fiche:magret-seche), [Préparer un canard : magrets, cuisses, aiguillettes, carcasse](fiche:preparer-canard)
 - **Mala** : Engourdissant et piquant (Sichuan). → [Les piments d'Asie et du Cachemire](fiche:piments-asie-cachemire), [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
 - **Maladie du froid** (en : *chilling injury*) : Dégâts du froid sur les fruits tropicaux. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Malaguette** : Ancien nom portugais. → [La maniguette (graine de paradis)](fiche:maniguette)
@@ -67,6 +67,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mayonnaise** : Sauce émulsionnée froide : huile montée sur jaune d'œuf, moutarde et vinaigre ou citron. → [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Mazaher** : Eau de fleur d'oranger ; le « café blanc » est de l'eau chaude parfumée à la fleur d'oranger. → [Le Liban](fiche:liban)
 - **Mélasse** : Sirop brun qui reste après la cristallisation. → [Sucres de canne et de betterave : blancs, roux et complets](fiche:sucres-canne-betterave)
+- **Mêlée** : Farce mélangée prête à mouler. → [Terrines et pâtés : farces, cuisson au bain-marie, pressage](fiche:terrines-pates)
 - **Mellifère** : Qui attire les abeilles. → [L'hysope](fiche:hysope)
 - **Mendiant** : Disque de chocolat garni de fruits secs. → [Rochers, roses des sables, mendiants et orangettes](fiche:rochers-mendiants-orangettes)
 - **Mention « peut contenir des traces »** : Étiquetage de précaution que certains fabricants ajoutent ; il n'est pas réglementé comme la liste des 14. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
@@ -97,7 +98,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mise en place** : Préparation de tout ce qui est nécessaire avant de produire. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat), [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro), [Organiser son poste de travail](fiche:organisation-poste)
 - **Mix** : Mélange liquide avant turbinage. → [Faire des glaces et des sorbets](fiche:faire-glaces-sorbets)
 - **Moelle** : Graisse de l'intérieur des os à moelle. → [L'espagnole et les sauces brunes](fiche:sauces-brunes)
-- **MOF** : Meilleur Ouvrier de France, titre décerné par un concours d'excellence professionnelle. → [Paul Bocuse](fiche:paul-bocuse)
+- **MOF** : Meilleur Ouvrier de France, concours et titre des métiers d'art et d'artisanat. → [Arnaud Nicolas](fiche:arnaud-nicolas), [Paul Bocuse](fiche:paul-bocuse)
 - **Moitié-moitié** : Fondue gruyère et vacherin fribourgeois. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere), [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
 - **Molcajete** : Mortier en pierre volcanique. → [Le Mexique](fiche:mexique)
 - **Mole** : Sauce complexe aux piments (du nahuatl *mulli*, sauce). → [Le Mexique](fiche:mexique), [Les piments mexicains (ancho, chipotle, guajillo…)](fiche:piments-mexicains), [Panorama des sauces du monde](fiche:sauces-du-monde-panorama)

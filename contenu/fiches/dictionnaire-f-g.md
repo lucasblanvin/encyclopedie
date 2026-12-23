@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 200 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 207 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -21,7 +21,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Faisselle** : Moule percé ; fromage frais vendu dedans. → [Les fromages frais : fromage blanc, faisselle, petits-suisses](fiche:fromages-frais), [Le mâconnais (AOP)](fiche:maconnais)
 - **Fanes** (en : *greens, tops*) : Feuilles qui surmontent la racine (carotte, radis, navet). → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Far** : Gâteau breton à la pâte de flan farinée, souvent aux pruneaux. → [Les gâteaux de famille : clafoutis, far, flans aux fruits](fiche:gateaux-de-famille)
-- **Farce** (en : *stuffing, forcemeat*) : Hachis assaisonné pour garnir ou lier. → [Les farces : familles, règles et usages](fiche:farces), [Le quatre-épices](fiche:quatre-epices)
+- **Farce** (en : *stuffing, forcemeat*) : Hachis assaisonné pour garnir ou lier. → [Les farces : familles, règles et usages](fiche:farces), [Le quatre-épices](fiche:quatre-epices), [Terrines et pâtés : farces, cuisson au bain-marie, pressage](fiche:terrines-pates)
 - **Farce à gratin** : Foies, lard et veau saisis et pilés. → [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin)
 - **Farce fine** : Farce lisse de chair blanche. → [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
 - **Farcir** : Garnir l'intérieur d'un aliment avec une farce. → [Les farces : familles, règles et usages](fiche:farces)
@@ -50,7 +50,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ficeler** : Maintenir une pièce avec de la ficelle de cuisine pour qu'elle garde sa forme à la cuisson. → [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
 - **Fiche de données de sécurité (FDS)** : Document du fabricant qui décrit les dangers d'un produit et les précautions. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
 - **Fiche technique** : Document qui décrit une recette : ingrédients, quantités, étapes, coût et rendement. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
-- **Fiel** (en : *gall bladder*) : Vésicule biliaire. → [Les abats](fiche:abats), [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin), [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Préparer les abats rouges : foie, rognons, cœur, langue, joues](fiche:preparer-abats-rouges)
+- **Fiel** (en : *gall bladder*) : Vésicule biliaire. → [Les abats](fiche:abats), [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin), [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Pâté grand-mère de Gilles et Nicolas Vérot](fiche:pate-grand-mere-verot)
 - **FIFO** : « Premier entré, premier sorti » : on utilise d'abord les produits les plus anciens. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
 - **Fil** : Le tranchant de la lame. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux), [Tenir son couteau et sa planche : la base de tous les taillages](fiche:tenue-couteau-planche)
 - **Filer** (en : *to string*) : S'étirer en fils élastiques. → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
@@ -67,6 +67,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Flanchet** : Partie mince du ventre. → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
 - **Flanchets** : Bavettes de la selle. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
 - **Flaugnarde** : Clafoutis aux autres fruits. → [Les gâteaux de famille : clafoutis, far, flans aux fruits](fiche:gateaux-de-famille)
+- **Fleur** : Moisissure blanche de surface. → [Le saucisson sec, étape par étape](fiche:saucisson-sec-etapes)
 - **Fleur comestible** (en : *edible flower*) : Fleur produite pour être mangée. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Fleur de sel** : Cristaux qui se forment à la surface. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande), [Sorbet au chocolat de Pierre Hermé](fiche:sorbet-chocolat-herme)
 - **Fleur de thym** : Thym émietté avec ses fleurs. → [Le thym](fiche:thym)
@@ -88,6 +89,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fond de poêlage** : Sauce faite avec les sucs et la matignon. → [Poêler : à couvert, au four, sur matignon](fiche:poeler)
 - **Fondant** : Sucre cuit travaillé en pâte blanche. → [Éclairs au chocolat et au café](fiche:eclairs), [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Fondantes** : Cuites au four dans du fond. → [Les cuissons des pommes de terre : anglaise, purées, duchesse, sautées, tournées, gratins](fiche:pommes-de-terre-cuissons)
+- **Fondue d'oignons** : Oignons cuits doucement jusqu'à fondre. → [Pâté-croûte du champion du monde 2023](fiche:pate-croute-le-guen-geffroy)
 - **Fonduta** : Fondue valdôtaine liée aux jaunes d'œufs. → [La fontina (AOP)](fiche:fontina)
 - **Fontaine** : Farine disposée en cercle, avec un creux au centre où l'on verse les liquides avant de mélanger. → [Le langres (AOP)](fiche:langres), [Faire des pâtes fraîches : pâte aux œufs, laminage, formes, raviolis](fiche:pates-fraiches), [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Food truck** : Camion-cuisine. → [La street food, cuisine de rue du monde](fiche:street-food)
@@ -116,6 +118,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fruit climactérique** (en : *climacteric fruit*) : Fruit qui mûrit après la récolte. → [Les familles de fruits](fiche:fruits-familles)
 - **Fruité** : Arôme d'olive fraîche de l'huile. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
 - **Fruitière** : Fromagerie de village où les éleveurs mettent leur lait en commun. → [Le comté (AOP)](fiche:comte)
+- **Fumage à chaud** : Fumée au-dessus de 60 °C, avec cuisson. → [Fumer à froid et à chaud](fiche:fumage)
+- **Fumage à froid** : Fumée sous 30 °C, sans cuisson. → [Fumer à froid et à chaud](fiche:fumage), [Truite fumée maison de Romain Meder](fiche:truite-fumee-meder)
 - **Fumer** : Exposer un aliment à la fumée d'un bois, à froid ou à chaud, pour le parfumer et aider à sa conservation. → [Fumer à froid et à chaud](fiche:fumage)
 - **Fumet** (en : *fish stock, fumet*) : Fond blanc de poisson. → [Fumet de poisson](fiche:fumet-poisson)
 - **Fumet de gibier** : Fond de gibier très réduit. → [Les autres fonds bruns : volaille, agneau, gibier](fiche:fonds-bruns-volaille-gibier)
@@ -146,9 +150,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gaufrette** : Rondelle quadrillée à la mandoline. → [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
 - **Gavage** : Engraissement des canards et des oies pour le foie gras. → [Déveiner un foie gras et le préparer : terrine, escalopes poêlées](fiche:deveiner-foie-gras)
 - **Gélatinisation** : Gonflement de l'amidon dans l'eau chaude. → [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
+- **Gelée** : Bouillon gélifié coulé dans le pâté. → [Le pâté en croûte : pâte, farce, montage, cuisson, gelée](fiche:pate-en-croute)
 - **Gelée** ou **aspic** (en : *aspic jelly*) : Fond riche en gélatine, clarifié. → [La gelée ordinaire et la clarification](fiche:gelees-clarification)
+- **Générateur de fumée froide** : Appareil où la sciure se consume lentement. → [Fumer à froid et à chaud](fiche:fumage)
 - **Genévrier** : Arbuste qui donne le genièvre. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines), [Le genièvre](fiche:genievre)
-- **Genièvre** : Baie d'un conifère, aromate du gibier. → [Les autres fonds bruns : volaille, agneau, gibier](fiche:fonds-bruns-volaille-gibier)
+- **Genièvre** : Baie d'un conifère, aromate du gibier. → [Les autres fonds bruns : volaille, agneau, gibier](fiche:fonds-bruns-volaille-gibier), [Pâté de campagne de Raymond Blanc](fiche:pate-de-campagne-blanc)
 - **Génoise** : Biscuit léger d'œufs entiers et de sucre montés au bain-marie, puis de farine. → [Génoise](fiche:genoise)
 - **Geotrichum** : Levure qui forme la croûte de nombreux fromages lactiques. → [Le pérail (IGP)](fiche:perail)
 - **Gerle** : Cuve en bois où l'on reçoit et caille le lait. → [Le salers (AOP)](fiche:salers)
@@ -180,6 +186,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gochujang** : Pâte de piment fermentée. → [Le gochugaru](fiche:gochugaru)
 - **Godiveau** : Farce de veau et de graisse de bœuf. → [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
 - **Goémon** (en : *wrack, seaweed*) : Nom breton des algues récoltées sur l'estran. → [Les algues](fiche:les-algues)
+- **Gorge** : Morceau gras du cou du porc. → [Pâté de campagne de Raymond Blanc](fiche:pate-de-campagne-blanc), [Terrines et pâtés : farces, cuisson au bain-marie, pressage](fiche:terrines-pates)
 - **Gorria** (en : *Gorria pepper*) : Type variétal du piment d'Espelette ; le mot veut dire « rouge » en basque. → [Le piment d'Espelette](fiche:piment-espelette)
 - **Goujonnette** (en : *goujon, fish strip*) : Lanière de filet en biais. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Les poissons de mer ronds : bar, cabillaud, lieu, merlan, dorade, rouget, saint-pierre, lotte…](fiche:poissons-ronds-produit)
 - **Gousse** (en : *pod*) : Enveloppe allongée qui contient les graines des légumineuses. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit), [Les légumineuses sèches (légumes secs)](fiche:legumineuses), [La vanille](fiche:vanille)
