@@ -1,98 +1,126 @@
 ---
 id: bavarois-mousses
 type: technique
-titre: Bavarois, mousses et gélifiants
+charte: 2
+titre: "Bavarois et mousses"
 niveau: CAP
 difficulte: 2
-resume: Utiliser la gélatine et l'agar-agar ; bavarois à la crème anglaise et aux fruits, mousses au chocolat et aux fruits, charlottes ; montage en cercle.
+badges: [examen, classique]
+resume: "Le bavarois à la crème d'Escoffier (crème anglaise gélifiée mêlée de crème fouettée au moment où elle commence à prendre), le bavarois aux fruits (purée, sirop, citron, gélatine, crème fouettée), le démoulage, et les mousses (au chocolat, aux fruits, sur pâte à bombe ou meringue italienne) utilisées dans les entremets modernes."
 saisons: [toute-annee]
 allergenes: [lait, oeufs]
-tags: [bavarois, mousse, gélatine, agar-agar, charlotte, entremets, examen]
+tags: [bavarois, mousse, gélatine, crème anglaise, entremets, examen]
 ---
-Les **bavarois** et les **mousses** sont des entremets **froids**, légers, qui tiennent grâce à la **crème fouettée** et souvent à un **gélifiant**. Le référentiel du CAP cite : réaliser des bavarois aux œufs, aux fruits.
+Le **bavarois** est un entremets froid moulé : une **crème anglaise** ou une **purée de fruits** collée à la **gélatine** et allégée de **crème fouettée**. La **mousse** est plus légère encore : sa base (chocolat, fruit) est aérée par de la crème fouettée, une meringue ou une pâte à bombe. Les deux sont les garnitures de base des entremets et des charlottes. La gélatine est présentée dans [Les gélifiants](fiche:gelifiants).
 
-## Les gélifiants
+## Pourquoi ça marche {.science}
 
-| Gélifiant | Origine | Utilisation | Repère |
+- **La gélatine** fige en refroidissant ; elle se dissout dans la crème chaude (jamais bouillante).
+- **Mêler la crème fouettée au bon moment** : quand la base refroidie commence à épaissir (Escoffier). Trop chaude, la crème fond ; déjà prise, la base fait des grumeaux.
+- **La crème fouettée** « mousseuse » (souple, pas ferme) se mélange mieux et donne une texture plus fine.
+- **Une mousse au chocolat** tient grâce au beurre de cacao qui fige ; on mêle la crème quand le chocolat est vers 45-50 °C (Valrhona, mousse noire).
+
+## Les recettes d'Escoffier
+
+| Bavarois | Composition | Méthode | N° |
 | --- | --- | --- | --- |
-| **Gélatine** | Animale (porc, bœuf, poisson) | Feuilles **ramollies** dans l'eau froide, essorées, fondues dans une préparation **chaude** (pas bouillante) | Une feuille pèse en général **2 g** ; environ **6 à 8 g par 50 cL** de préparation pour un bavarois (selon la fermeté et la marque) |
-| **Agar-agar** | Algue rouge | Poudre à **faire bouillir** 1 à 2 minutes pour qu'elle agisse ; prise rapide, gel ferme et cassant | Environ **2 g par 50 cL** pour un gel ferme (il gélifie beaucoup plus que la gélatine) |
-| **Pectine** | Fruits | Confitures, pâtes de fruits, nappages ; agit avec sucre et acidité | — |
+| **À la crème** | 450 g de sucre, 14 jaunes, 0,85 L de lait bouilli infusé à la vanille, 20 g de gélatine trempée ; puis 0,85 L de crème fouettée, 85 g de sucre glace, 20 g de sucre vanillé | Cuire à la nappe sans bouillir ; passer ; refroidir en remuant ; quand elle épaissit, mêler la crème ; mouler en moule à cheminée huilé, prendre sur glace | 2614 |
+| **Aux fruits** | 0,57 L de purée de fruits, autant de sirop à 30 degrés, le jus de 3 citrons, 30 g de gélatine fondue, 0,57 L de crème fouettée | Mêler la purée, le sirop, le citron et la gélatine ; ajouter la crème ; mouler | 2615 |
 
-Remplacer la gélatine par l'agar-agar ne se fait pas poids pour poids : l'agar-agar est beaucoup plus puissant et sa texture est différente.
-
-## Le bavarois à la crème anglaise
-
-Repère courant : **50 cL de crème anglaise** (voir [la crème anglaise](fiche:creme-anglaise)), **6 à 8 g de gélatine**, **50 cL de crème fouettée** mousseuse.
-
-1. Ramollir la **gélatine** dans l'eau froide.
-2. Faire la **crème anglaise** ; hors du feu, y faire fondre la gélatine essorée ; passer.
-3. Refroidir la crème sur glace en remuant jusqu'à ce qu'elle **commence à prendre** (environ 20 à 25 °C, elle épaissit).
-4. Incorporer délicatement la **crème fouettée** (au stade mousseux).
-5. Mouler (cercle chemisé de rhodoïd, moule, charlotte) ; laisser prendre au froid au moins **4 heures**.
-
-Variantes : vanille, chocolat, café, praliné, pistache ; **rubané** (couches de plusieurs parfums).
-
-## Le bavarois aux fruits
-
-**Purée de fruits** sucrée (fraise, framboise, mangue, fruit de la passion…) + **gélatine** fondue dans une partie de la purée chauffée + **crème fouettée**. Pour l'ananas, le kiwi, la papaye frais : les **cuire** d'abord (leurs enzymes empêchent la gélatine de prendre).
+Démoulage : tremper le moule une seconde dans l'eau tiède, essuyer, retourner sur le plat (n° 2616). Quantités converties depuis l'édition anglaise (1 pinte = 0,57 L, 1 once = 28 g).
 
 ## Les mousses
 
-| Mousse | Composition | Tenue |
-| --- | --- | --- |
-| **Au chocolat** (traditionnelle) | Chocolat fondu + jaunes + blancs en neige (+ un peu de beurre) | Le chocolat refroidi la fait prendre, sans gélatine |
-| **Au chocolat** (à la crème) | Chocolat fondu (vers 45 à 50 °C) + crème fouettée | Idem ; plus stable et sans œufs crus |
-| **Aux fruits** | Purée de fruits + meringue italienne et/ou crème fouettée + gélatine | Gélatine |
+- **Mousse au chocolat d'entremets** : crème anglaise ou pâte à bombe versée sur le chocolat, puis crème fouettée mousseuse incorporée quand le mélange est vers 45-50 °C (Valrhona). Voir aussi [Ganaches montées et crémeux](fiche:ganaches-montees-cremeux).
+- **Mousse aux fruits** : purée de fruits gélifiée, meringue italienne et crème fouettée (voir [Pâte à bombe et appareils à mousse](fiche:pate-bombe-appareils-mousse)).
+- **Mousse au chocolat de cuisine** (sans gélatine, aux blancs) : dessert à la cuillère, partie Desserts.
 
-## Monter un entremets en cercle
+## Matériel
 
-1. Cercle posé sur une plaque, **chemisé** d'une bande de rhodoïd.
-2. Fond de **biscuit** (génoise, biscuit à la cuillère, dacquoise) imbibé de sirop. Voir [la génoise](fiche:genoise) et [les biscuits](fiche:biscuits).
-3. Garnir de mousse ou de bavarois, éventuellement un insert (compotée de fruits, crémeux).
-4. Lisser, laisser prendre au froid, **glacer** (nappage, miroir, glaçage chocolat), décercler.
+- **Casserole**, **thermomètre**, **chinois**.
+- **Cul-de-poule** sur glace pour refroidir.
+- **Batteur** pour la crème fouettée.
+- **Moules** à bavarois, cercles, rhodoïd.
 
-La **charlotte** se monte dans un moule chemisé de **biscuits à la cuillère**, garnie de bavarois ou de mousse.
+## Les gestes pas à pas
+
+1. **Tremper** la gélatine à l'eau froide.
+2. **Cuire** l'anglaise à la nappe (vers 82-85 °C), ajouter la gélatine essorée, **chinoiser**.
+3. **Refroidir** sur glace en remuant jusqu'à environ 25 °C, quand la crème commence à épaissir (repère du manuel).
+4. **Fouetter** la crème mousseuse, l'incorporer en deux fois à la maryse.
+5. **Mouler** aussitôt (moule, cercle, charlotte), lisser, prendre au froid au moins 3 heures (repère du manuel).
+6. **Démouler** à l'eau tiède ou décercler.
+
+## Critères de réussite {.criteres}
+
+- **Texture** légère, lisse, fondante, ni caoutchouteuse ni coulante.
+- **Démoulage** net, forme intacte.
+- **Goût** franc du parfum.
 
 ## Hygiène {.hygiene}
 
-- Mousses aux **œufs crus** (mousse au chocolat traditionnelle) : œufs **très frais** ou **pasteurisés**, conservation au froid, **24 h** ; à éviter pour les personnes fragiles.
-- Entremets : entre 0 et +3 °C, 24 à 48 h ; ils se congèlent bien avant glaçage.
+| Point | Règle | Pourquoi et source |
+| --- | --- | --- |
+| Crèmes | Pâtissière, mousseline, anglaise refroidies vite (moins de +10 °C en moins de 2 h), filmées au contact | Arrêté du 21 décembre 2009, annexe IV |
+| Entremets fini | Au froid entre 0 et +3 °C ; vendu ou servi rapidement (crèmes, crème fouettée, fruits frais) | Arrêté du 21 décembre 2009, annexe I |
+| Congélation | Entremets montés congelés à −18 °C, décongelés au réfrigérateur, jamais recongelés | Règles de la chaîne du froid |
+| Allergènes | Gluten, œufs, lait ; fruits à coque (biscuits aux amandes, pralinés, pâte d'amande) ; alcool à signaler | Règlement (UE) n° 1169/2011 |
 
-## Adaptations {.adaptations}
+## Variantes et dérivés
 
-- **Végétarien, halal** : la gélatine animale est souvent de **porc** ; utiliser de l'**agar-agar** (ou une gélatine de poisson ou bovine certifiée halal), en adaptant la recette.
-- **Sans lactose** : mousses aux fruits à la meringue italienne, crèmes végétales à fouetter.
+- **Bavarois rubané** : plusieurs parfums en couches.
+- **Riz à l'impératrice** : riz au lait mêlé de bavarois et de fruits confits.
+- **Mousses légères au lait** (sans œufs) en entremets modernes.
+
+## Recettes d'application {.application}
+
+- [Les charlottes](fiche:charlottes) : charlottes.
+- [Monter un entremets](fiche:monter-entremets) : monter un entremets.
+- [Les entremets de pâtissiers modernes](fiche:entremets-patissiers-modernes) : entremets modernes.
+- [La crème anglaise](fiche:creme-anglaise) : la base.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Grumeaux de gélatine | Base trop froide, déjà prise | Mêler la crème quand la base épaissit à peine | Réchauffer légèrement au bain-marie, refouetter |
+| Bavarois qui coule | Pas assez de gélatine, crème mêlée trop chaude | Peser la gélatine, refroidir d'abord | — |
+| Bavarois caoutchouteux | Trop de gélatine | Peser juste | — |
+| Démoulage qui arrache | Pas trempé, moule pas huilé | Huiler, tremper une seconde | Lisser à la spatule chaude |
 
 ## À savoir pour l'examen {.examen}
 
-- Savoir utiliser la **gélatine** (ramollir, essorer, fondre dans le chaud) et réaliser un **bavarois** à la crème anglaise ou aux fruits.
-- Savoir pourquoi on **cuit** l'ananas ou le kiwi avant de les gélifier.
+- Réaliser un **bavarois** : anglaise collée, refroidie, crème fouettée incorporée au bon moment, moulage.
+- Expliquer le rôle de la gélatine et le moment où l'on mêle la crème.
+
+## Questions possibles du jury {.jury}
+
+- **Quand incorporer la crème fouettée ?** Quand la base refroidie commence à épaissir.
+- **Pourquoi ne pas faire bouillir la gélatine ?** Elle perd son pouvoir gélifiant.
+
+## Vocabulaire
+
+- **Bavarois** : crème anglaise ou purée gélifiée, allégée de crème fouettée.
+- **Mousse** : base aérée de crème fouettée, meringue ou pâte à bombe.
+- **Coller** : ajouter de la gélatine.
+- **Crème mousseuse** : crème fouettée souple.
+
+## Voir aussi {.voir}
+
+- [Les gélifiants](fiche:gelifiants) · [La crème anglaise](fiche:creme-anglaise) · [Pâte à bombe et appareils à mousse](fiche:pate-bombe-appareils-mousse) · [Les charlottes](fiche:charlottes) · [Ganaches montées et crémeux](fiche:ganaches-montees-cremeux) · [Monter un entremets](fiche:monter-entremets)
 
 ## À retenir {.retenir}
 
 | Point | Repère |
 | --- | --- |
-| Feuille de gélatine | Environ 2 g |
-| Bavarois | 50 cL anglaise, 6 à 8 g gélatine, 50 cL crème fouettée |
-| Incorporer la crème | Quand la base commence à prendre |
-| Agar-agar | Bouillir 1 à 2 min, beaucoup plus puissant |
-| Prise | Au moins 4 h au froid |
-
-## Erreurs à éviter
-
-- Mettre la gélatine dans une préparation bouillante (elle perd son pouvoir) ou froide (elle fait des grumeaux).
-- Incorporer la crème fouettée dans une base trop chaude (elle fond) ou déjà prise (grumeaux).
-- Gélifier de l'ananas frais.
-
-## Vocabulaire
-
-- **Bavarois** : entremets à base de crème anglaise ou de purée de fruits, gélatine et crème fouettée.
-- **Rhodoïd** : feuille plastique transparente pour chemiser les cercles.
-- **Insert** : élément placé au cœur d'un entremets.
+| Bavarois | Anglaise collée et crème fouettée |
+| Moment | Mêler la crème quand la base épaissit |
+| Fruits | Purée, sirop, citron, gélatine, crème |
+| Mousse chocolat | Crème mêlée vers 45-50 °C |
+| Prise | Au froid plusieurs heures |
 
 ## Sources {.sources}
 
-- Référentiel du CAP Cuisine (Éduscol) : réaliser des bavarois, aux œufs, aux fruits ; réaliser de la crème fouettée.
-- A. Escoffier, *A Guide to Modern Cookery* (1907), n° 2401 (crème à la gélatine, gélatine nécessaire si la crème doit attendre) ; Project Gutenberg n° 71395.
-- Dosages de gélatine et d'agar-agar : repères de formation et indications des fabricants.
+- A. Escoffier, *Le Guide culinaire*, Paris, 1903 ; traduction anglaise abrégée *A Guide to Modern Cookery*, Londres, Heinemann, 1907, chapitre I (Project Gutenberg n° 71395), entremets froids : n° 2614 à 2616 (bavarois à la crème et aux fruits, démoulage), 2637 (charlotte russe), 2660 et 2661 (pouding diplomate), 2662 (pouding Malakoff)
+- L'École Valrhona, « Entremets 3 chocolats » : mélange chocolat à 45-50 °C, crème fleurette montée mousseuse incorporée, coulée aussitôt.
+- Référentiel du CAP Pâtissier (2022) et grille d'évaluation EP2 (académie de Bordeaux) : fabriquer les crèmes de base (pâtissière, anglaise, au beurre, Chantilly, ganache) et dérivées (Chiboust, mousseline, diplomate, crémeux, à bombe), monter des entremets et petits gâteaux.

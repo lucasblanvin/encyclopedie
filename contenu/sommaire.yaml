@@ -653,13 +653,13 @@ livres:
     chapitres:
     - id: montage
       titre: Techniques de montage et de finition
-      fiches: []
+      fiches: [monter-entremets, finitions-entremets]
     - id: entremets-classiques
       titre: Entremets classiques
-      fiches: [bavarois-mousses]
+      fiches: [bavarois-mousses, charlottes, fraisier, foret-noire, opera]
     - id: entremets-patissiers
       titre: Entremets de pâtissiers
-      fiches: []
+      fiches: [entremets-patissiers-modernes]
   - id: tartes-gateaux
     titre: Tartes, choux et gâteaux
     icone: patisserie

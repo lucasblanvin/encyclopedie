@@ -36,7 +36,7 @@ baies-roses: {publie: 2026-12-19, revu: 2026-12-20}
 banon: {publie: 2026-12-18, revu: 2026-12-19}
 bar-vapeur-gingembre: {publie: avant-reprise}
 basilic: {publie: 2026-12-19, revu: 2026-12-20}
-bavarois-mousses: {publie: avant-reprise}
+bavarois-mousses: {publie: avant-reprise, revu: 2026-12-23}
 beaufort: {publie: avant-reprise, revu: 2026-12-18}
 berbere: {publie: 2026-12-19, revu: 2026-12-20}
 beurre-blanc: {publie: avant-reprise, revu: 2026-12-22}
@@ -97,6 +97,7 @@ champignons-produit: {publie: avant-reprise, revu: 2026-12-17}
 champignons-sauvages-produit: {publie: 2026-12-17, revu: 2026-12-18}
 chaource: {publie: 2026-12-18, revu: 2026-12-19}
 chapon-brocciu-andrews: {publie: avant-reprise}
+charlottes: {publie: 2026-12-23}
 charolais-fromage: {publie: 2026-12-18, revu: 2026-12-19}
 cheddar: {publie: 2026-12-18, revu: 2026-12-19}
 chermoula-msouli: {publie: avant-reprise}
@@ -202,6 +203,7 @@ eclairs: {publie: avant-reprise}
 edam: {publie: 2026-12-18, revu: 2026-12-19}
 emmentaler: {publie: 2026-12-18, revu: 2026-12-19}
 emmentals: {publie: 2026-12-18, revu: 2026-12-19}
+entremets-patissiers-modernes: {publie: 2026-12-23}
 epaississants-gelifiants: {publie: 2026-12-19, revu: 2026-12-20}
 epices-afrique: {publie: avant-reprise, revu: 2026-12-19}
 epices-bases: {publie: avant-reprise, revu: 2026-12-19}
@@ -227,6 +229,7 @@ feve-tonka: {publie: 2026-12-19, revu: 2026-12-20}
 ficeler-barder-larder: {publie: avant-reprise, revu: 2026-12-20}
 fiche-technique-economat: {publie: avant-reprise}
 financier-roquette-gagnaire: {publie: avant-reprise}
+finitions-entremets: {publie: 2026-12-23}
 fleur-de-sel-guerande: {publie: 2026-12-19, revu: 2026-12-20}
 fleurs-comestibles: {publie: avant-reprise, revu: 2026-12-17}
 foie-gras-produit: {publie: 2026-12-17, revu: 2026-12-18}
@@ -236,8 +239,10 @@ fond-brun-veau: {publie: avant-reprise, revu: 2026-12-22}
 fonds-bruns-volaille-gibier: {publie: 2026-12-22, revu: 2026-12-23}
 fondue-reblochon-meilleur: {publie: avant-reprise}
 fontina: {publie: 2026-12-18, revu: 2026-12-19}
+foret-noire: {publie: 2026-12-23}
 fourme-d-ambert: {publie: 2026-12-18, revu: 2026-12-19}
 fourme-de-montbrison: {publie: 2026-12-18, revu: 2026-12-19}
+fraisier: {publie: 2026-12-23}
 freres-troisgros: {publie: avant-reprise}
 fricassee-volaille: {publie: avant-reprise}
 frire: {publie: avant-reprise, revu: 2026-12-22}
@@ -393,6 +398,7 @@ modes-de-cuisson: {publie: avant-reprise, revu: 2026-12-20}
 moghrabie: {publie: avant-reprise}
 mont-d-or: {publie: 2026-12-18, revu: 2026-12-19}
 monter-au-beurre-reduire: {publie: avant-reprise, revu: 2026-12-22}
+monter-entremets: {publie: 2026-12-23}
 moqueca-camarao-paim: {publie: avant-reprise}
 morbier: {publie: 2026-12-18, revu: 2026-12-19}
 mothais-sur-feuille: {publie: 2026-12-18, revu: 2026-12-19}
@@ -418,6 +424,7 @@ oeufs-en-meurette: {publie: avant-reprise}
 oeufs-poisson-produit: {publie: 2026-12-17, revu: 2026-12-18}
 omelettes-oeufs-brouilles: {publie: 2026-12-22, revu: 2026-12-23}
 onigiri: {publie: avant-reprise}
+opera: {publie: 2026-12-23}
 organisation-poste: {publie: avant-reprise}
 origan-marjolaine: {publie: 2026-12-19, revu: 2026-12-20}
 ossau-iraty: {publie: avant-reprise, revu: 2026-12-18}

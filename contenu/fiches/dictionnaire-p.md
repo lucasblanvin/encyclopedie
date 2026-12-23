@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 198 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 200 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -58,6 +58,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pastoreo** : Pâturage. → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Pâte à bombe** : Jaunes montés avec un sirop cuit. → [La crème au beurre](fiche:creme-au-beurre), [Pâte à bombe, sabayon, bavarois et appareils à mousse](fiche:pate-bombe-appareils-mousse)
 - **Pâte à choux** : Panade d'eau ou de lait, de beurre et de farine, desséchée puis additionnée d'œufs ; elle gonfle et se creuse à la cuisson. → [Pâte à choux](fiche:pate-a-choux)
+- **Pâte à glacer** : Chocolat de couverture sans tempérage, pour glacer. → [L'opéra](fiche:opera)
 - **Pâte à pâté** : Pâte ferme pour pâtés et tourtes. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate)
 - **Pâte brisée** (en : *shortcrust pastry*) : Pâte friable de farine, beurre, eau et sel, peu travaillée, pour tartes et quiches. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Pâte de cacao** : Fèves broyées, 100 % cacao. → [Le cacao : de la fève à la poudre](fiche:le-cacao)
@@ -186,6 +187,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Potage taillé** : Potage aux légumes en morceaux, non mixé. → [Les soupes et potages taillés : paysanne, cultivateur, soupe à l'oignon](fiche:soupes-potages-tailles)
 - **Potager** : Jardin de légumes. → [Alain Passard](fiche:alain-passard)
 - **Potiron** (en : *winter squash, pumpkin*) : Courge aplatie de l'espèce *Cucurbita maxima*. → [Les courges](fiche:courges-produit)
+- **Pouding diplomate** : Couches de bavarois et de biscuits imbibés. → [Les charlottes : russe, diplomate, Malakoff, aux fruits](fiche:charlottes)
 - **Poudre à crème** : Amidon aromatisé et coloré. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Poudre à lever** : Autre nom de la levure chimique. → [Les levures et poudres levantes](fiche:levures-poudres-levantes)
 - **Poudrer** : Saupoudrer de sucre glace. → [Les biscuits à œufs séparés : à la cuillère, de Savoie, roulé](fiche:biscuits)
@@ -209,7 +211,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pul biber** : Piment en flocons (turc). → [Les piments turcs et d'Alep](fiche:piments-turcs-alep)
 - **Pulpe** : Chair de fruit mixée et tamisée. → [Les pâtes de fruits](fiche:pates-de-fruits)
 - **Pulpo a feira** : Poulpe « à la foire », à la galicienne. → [Le poulpe : attendrir et cuire](fiche:le-poulpe)
-- **Puncher** : Imbiber de sirop.
+- **Puncher** : Imbiber de sirop. → [Le fraisier](fiche:fraisier)
 - **Purée** : Potage de légumes passés. → [Les potages : familles, règles et service](fiche:potages-classification), [Les potages liés : purées, coulis, bisques, veloutés, crèmes](fiche:potages-lies), [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
 - **Pyramide tronquée** : Pyramide dont on a coupé la pointe. → [Le valençay (AOP)](fiche:valencay)
 

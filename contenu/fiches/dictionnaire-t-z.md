@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 154 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 155 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -140,6 +140,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Vaseliner** : Épaissir à cause d'un excès de cristaux. → [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
 - **Veau sous la mère** (en : *suckler-reared veal*) : Veau qui tète le lait au pis de sa mère jusqu'à l'abattage. → [Le veau](fiche:veau)
 - **Velho** : Vieux, affiné. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
+- **Velours** : Fine couche mate projetée au pistolet. → [Les finitions d'un entremets : glacer, napper, poudrer, décorer](fiche:finitions-entremets)
 - **Velouté** : Potage lié aux jaunes et à la crème. → [Les potages : familles, règles et service](fiche:potages-classification), [Le velouté et les sauces blanches dérivées](fiche:sauce-veloutee)
 - **Venaison** : Viande de grand gibier (cerf, chevreuil, sanglier). → [Les autres fonds bruns : volaille, agneau, gibier](fiche:fonds-bruns-volaille-gibier), [Les marinades et les saumures](fiche:marinades), [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier)
 - **Vénitienne** : Avec des oignons fondus. → [Préparer les abats rouges : foie, rognons, cœur, langue, joues](fiche:preparer-abats-rouges)

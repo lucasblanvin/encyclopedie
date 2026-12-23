@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 61 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -21,7 +21,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Nam pla** : Sauce de poisson. → [La Thaïlande](fiche:thailande)
 - **Œnanthe safranée** (en : *hemlock water dropwort*) : Plante mortelle confondue avec la carotte sauvage. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Nantua** : Sauce aux écrevisses. → [Préparer et cuire les crustacés : choisir, court-bouillon, décortiquer](fiche:preparer-crustaces)
-- **Nappage** : Gelée brillante de finition. → [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages)
+- **Nappage** : Gel brillant qui protège et fait briller. → [Les finitions d'un entremets : glacer, napper, poudrer, décorer](fiche:finitions-entremets), [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages)
 - **Nappant** (en : *coating*) : Se dit d'une sauce assez épaisse pour couvrir le dos d'une cuillère. → [Les roux (blanc, blond, brun)](fiche:roux)
 - **Nappe** : Consistance d'une sauce ou d'une crème qui recouvre le dos d'une cuillère (crème anglaise « à la nappe »). → [Crème anglaise](fiche:creme-anglaise)
 - **Napper** : Recouvrir d'une sauce. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson)
@@ -63,6 +63,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Oméga-3** (en : *omega-3 fatty acids*) : Acides gras polyinsaturés. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Omelette roulée** : Repliée en trois. → [Omelettes et œufs brouillés](fiche:omelettes-oeufs-brouilles)
 - **Omoplate** : Os plat de l'épaule. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
+- **Opéra** : Gâteau en cadre, Joconde, café, chocolat. → [L'opéra](fiche:opera)
 - **Orangette** : Bâtonnet d'écorce d'orange confite enrobé de chocolat. → [Rochers, roses des sables, mendiants et orangettes](fiche:rochers-mendiants-orangettes)
 - **Ordonnancement** : Organisation des tâches dans le temps. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine), [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat), [Organiser son poste de travail](fiche:organisation-poste), [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
 - **Origanum syriacum** : Herbe za'atar. → [Le za'atar](fiche:zaatar)

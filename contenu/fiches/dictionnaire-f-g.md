@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 187 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 190 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -40,6 +40,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Feta** : « tranche ». → [La feta (AOP)](fiche:feta)
 - **Feuille bifoliée** : Feuille en deux parties. → [Les feuilles de combava](fiche:feuilles-combava)
 - **Feuille de transfert** : Feuille imprimée de beurre de cacao coloré. → [Les décors en chocolat](fiche:decors-en-chocolat)
+- **Feuilletine** : Éclats de crêpe dentelle. → [Les entremets de pâtissiers modernes : composer et construire](fiche:entremets-patissiers-modernes)
 - **Fiadone** : Gâteau corse au brocciu. → [Le brocciu ou brocciu corse (AOP)](fiche:brocciu)
 - **Ficeler** : Maintenir une pièce avec de la ficelle de cuisine pour qu'elle garde sa forme à la cuisson. → [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
 - **Fiche de données de sécurité (FDS)** : Document du fabricant qui décrit les dangers d'un produit et les précautions. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
@@ -84,6 +85,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fontaine** : Farine disposée en cercle, avec un creux au centre où l'on verse les liquides avant de mélanger. → [Le langres (AOP)](fiche:langres), [Faire des pâtes fraîches : pâte aux œufs, laminage, formes, raviolis](fiche:pates-fraiches), [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Food truck** : Camion-cuisine. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Forestière** (en : *forestière, with mushrooms*) : Garniture aux champignons. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
+- **Forêt-noire** : Gâteau au chocolat, crème, kirsch et cerises. → [La forêt-noire](fiche:foret-noire)
 - **Four à raclette** : Appareil qui chauffe la demi-meule. → [La raclette du Valais (AOP)](fiche:raclette-du-valais)
 - **Four mixte** : Four combinant chaleur sèche et vapeur. → [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur)
 - **Fourchette à découper** : Grande fourchette à deux dents. → [Découper une volaille cuite : poulet rôti, canard, en cuisine ou en salle](fiche:decouper-volaille-cuite)
@@ -91,6 +93,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fraise** (en : *caul, mesentery*) : Mésentère (membrane de l'intestin) du veau. → [Les abats](fiche:abats)
 - **Fraise de veau** : Mésentère du veau, interdit à la vente. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
 - **Fraiser** : Écraser une pâte avec la paume.
+- **Fraisier** : Entremets de génoise, mousseline et fraises. → [Le fraisier](fiche:fraisier)
 - **Frangipane** : Crème d'amande et crème pâtissière. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
 - **Frasage** : Première phase du pétrissage : mélanger farine et eau à petite vitesse jusqu'à une pâte homogène. → [Pain de seigle d'Éric Kayser](fiche:pain-de-seigle-kayser)
 - **Fraser** : Écraser la pâte sous la paume pour la mélanger. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Pâte brisée et pâte à foncer](fiche:pate-brisee)
@@ -154,7 +157,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Giraumon** : Potiron des Antilles. → [Le curry en poudre et le colombo](fiche:curry-colombo)
 - **Girolle** (en : *chanterelle, girolle*) : Champignon jaune à plis. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit), [La tête de moine (AOP)](fiche:tete-de-moine)
 - **Givre** : Cristaux de vanilline sur la gousse. → [La vanille](fiche:vanille)
-- **Glaçage miroir** : Glaçage brillant à la gélatine. → [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages)
+- **Glaçage miroir** : Glaçage brillant à la gélatine, coulé sur entremets congelé. → [Les finitions d'un entremets : glacer, napper, poudrer, décorer](fiche:finitions-entremets), [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages)
 - **Glace** (en : *glaze*) : Fond réduit sirupeux. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
 - **Glace de viande** : Fond brun réduit jusqu'à une consistance sirupeuse, qui se fige en refroidissant. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
 - **Glace royale** : Blanc d'œuf et sucre glace. → [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages)
@@ -191,7 +194,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Griffe** : Main qui guide, doigts repliés. → [Tenir son couteau et sa planche : la base de tous les taillages](fiche:tenue-couteau-planche)
 - **Grignons** : Résidus solides du pressage. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
 - **Griller** : Cuire par contact avec une source de chaleur vive (gril, plancha, braise), sans liquide. → [Griller : grille, gril strié, salamandre, braises](fiche:griller)
-- **Griotte** (en : *morello cherry, sour cherry*) : Cerise acide, pour la cuisson. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
+- **Griotte** (en : *morello cherry, sour cherry*) : Cerise acide. → [La forêt-noire](fiche:foret-noire), [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Gris de Lille** : Maroilles affiné très longtemps en saumure. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
 - **Gros boulé** : Stade du sucre vers 118 à 121 °C. → [Les meringues : française, italienne, suisse](fiche:meringues)
 - **Gros bovin** (en : *adult bovine*) : Bovin de 8 mois et plus. → [Le bœuf](fiche:boeuf-produit)

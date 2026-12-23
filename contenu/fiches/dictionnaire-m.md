@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 119 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 120 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -52,7 +52,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Maryse** : Spatule souple. → [Génoise](fiche:genoise)
 - **Masa** : Pâte de maïs nixtamalisé. → [Le Mexique](fiche:mexique)
 - **Masala** : Mélange d'épices. → [Garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey), [L'Inde](fiche:inde), [Madhur Jaffrey](fiche:madhur-jaffrey), [Les mélanges d'épices d'Asie (garam masala, curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
-- **Masquer** : Recouvrir entièrement un aliment ou un gâteau d'une couche de sauce, de crème ou de glaçage. → [La crème au beurre](fiche:creme-au-beurre)
+- **Masquer** : Recouvrir entièrement un aliment ou un gâteau d'une couche de sauce, de crème ou de glaçage. → [La crème au beurre](fiche:creme-au-beurre), [La forêt-noire](fiche:foret-noire)
 - **Masse gélatine** : Gélatine en poudre hydratée et fondue, prête à peser. → [Les guimauves](fiche:guimauves), [Pastillage et décors en sucre (filé, caramel, croquembouche)](fiche:pastillage-decors-sucre)
 - **Massepain** : Pâte d'amandes et de sucre. → [Pâte d'amande et massepain](fiche:pate-amande)
 - **Masser** : Se figer en grumeaux. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel), [Les sucres et produits sucrants](fiche:sucres), [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
@@ -117,6 +117,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Moulin** : Lieu où l'on fait l'huile. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
 - **Moulin à légumes** : Ustensile à grille pour écraser. → [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
 - **Mouné** : Provisions préparées pour l'hiver. → [Le Liban](fiche:liban)
+- **Mousse** : Base aérée de crème fouettée, meringue ou pâte à bombe. → [Bavarois et mousses](fiche:bavarois-mousses)
 - **Mousseline** : Sachet de tissu fin. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Le consommé blanc et le consommé clarifié](fiche:consomme), [Les crèmes légères : mousseline, diplomate, chiboust](fiche:cremes-legeres), [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
 - **Moût** : Jus de raisin frais non fermenté. → [Le vinaigre balsamique : Modène et Reggio Emilia (IGP et AOP)](fiche:vinaigre-balsamique)
 - **Moutarde à l'ancienne** : Moutarde à grains entiers. → [Les graines de moutarde](fiche:graines-moutarde)

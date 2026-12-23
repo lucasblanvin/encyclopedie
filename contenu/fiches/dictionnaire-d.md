@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -25,8 +25,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **DDM** : Date de durabilité minimale. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage)
 - **DDPP** : Direction départementale de la protection des populations, qui contrôle les restaurants. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp), [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Débarrasser** : Transvaser dans un récipient de stockage.
-- **Décadrer** : Retirer le cadre. → [Les bonbons de chocolat : moulés et enrobés](fiche:bonbons-chocolat)
+- **Décadrer** : Retirer le cadre. → [Les bonbons de chocolat : moulés et enrobés](fiche:bonbons-chocolat), [Le fraisier](fiche:fraisier)
 - **Décanter** : Laisser reposer un liquide pour que les impuretés tombent au fond, puis le verser doucement sans les reprendre. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
+- **Décercler** : Retirer le cercle. → [Monter un entremets : à l'endroit, à l'envers, en cadre](fiche:monter-entremets)
 - **Décoction** : Plante bouillie dans l'eau. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **Déconditionnement** : Retrait de l'emballage extérieur (carton) avant d'entrer en zone propre. → [La marche en avant et l'organisation des locaux](fiche:marche-en-avant)
 - **Déconditionner** : Sortir un produit de son emballage d'origine. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage)
@@ -57,7 +58,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Désosser** : Retirer les os d'une pièce de viande ou de volaille sans abîmer la chair. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
 - **Dessaler** (en : *to desalt*) : Faire tremper pour retirer le sel. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles), [Les algues](fiche:les-algues), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Dessécher** : Évaporer l'eau sur le feu (panade, purée). → [Nougats et nougatine](fiche:nougats-nougatine), [Pâte à choux](fiche:pate-a-choux), [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
-- **Détailler** : Couper en morceaux ou en portions. → [Les taillages des légumes](fiche:taillages-legumes)
+- **Détailler** : Couper en morceaux ou en portions. → [L'opéra](fiche:opera), [Les taillages des légumes](fiche:taillages-legumes)
 - **Détalonné** : Aux bords légèrement arrondis. → [Le saint-nectaire (AOP)](fiche:saint-nectaire)
 - **Détendre** : Rendre une préparation plus souple ou plus fluide en ajoutant un liquide (lait, fond, crème). → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Détergent** : Produit qui nettoie. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)

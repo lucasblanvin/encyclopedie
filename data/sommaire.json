@@ -9542,7 +9542,40 @@
     {
      "id": "montage",
      "titre": "Techniques de montage et de finition",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "monter-entremets",
+       "titre": "Monter un entremets : à l'endroit, à l'envers, en cadre",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les gestes du montage : préparer cercle ou cadre et rhodoïd, détailler et imbiber le biscuit, monter à l'endroit (biscuit, crème, fruits, biscuit, comme le fraisier ou le framboisier de l'examen), monter à l'envers (mousse coulée, insert congelé, biscuit en dernier, comme les entremets modernes de Valrhona), monter en cadre (opéra), lisser, congeler, décercler.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 714,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "finitions-entremets",
+       "titre": "Les finitions d'un entremets : glacer, napper, poudrer, décorer",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Finir un entremets : le glaçage miroir coulé sur l'entremets congelé (36-38 °C chez Valrhona, vers 35 °C chez Callebaut, 30-35 °C pour un glaçage tendre), éviter les bulles, ébarber, le nappage neutre au pinceau ou au pistolet, l'effet velours, la pâte d'amande abaissée (fraisier), le cerclage et les décors en chocolat, le poudrage et les écritures, la décongélation.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 711,
+       "difficulte": 2,
+       "publie": "2026-12-23"
+      }
+     ]
     },
     {
      "id": "entremets-classiques",
@@ -9550,25 +9583,126 @@
      "fiches": [
       {
        "id": "bavarois-mousses",
-       "titre": "Bavarois, mousses et gélifiants",
+       "titre": "Bavarois et mousses",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Utiliser la gélatine et l'agar-agar ; bavarois à la crème anglaise et aux fruits, mousses au chocolat et aux fruits, charlottes ; montage en cercle.",
+       "resume": "Le bavarois à la crème d'Escoffier (crème anglaise gélifiée mêlée de crème fouettée au moment où elle commence à prendre), le bavarois aux fruits (purée, sirop, citron, gélatine, crème fouettée), le démoulage, et les mousses (au chocolat, aux fruits, sur pâte à bombe ou meringue italienne) utilisées dans les entremets modernes.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 22,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-23"
+      },
+      {
+       "id": "charlottes",
+       "titre": "Les charlottes : russe, diplomate, Malakoff, aux fruits",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "La charlotte russe d'Escoffier (moule chemisé de biscuits à la cuillère, fond en rosace, garni de bavarois), le pouding diplomate (bavarois vanille et biscuits imbibés de kirsch, fruits confits), le pouding Malakoff (anglaise collée, crème, biscuits, pommes, poires, amandes), et la charlotte aux fruits moderne en cercle.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 709,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "classique"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "fraisier",
+       "titre": "Le fraisier",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "L'entremets de printemps de la pâtisserie française : génoise imbibée de sirop au kirsch, crème mousseline, fraises coupées en deux plaquées contre le cercle, pâte d'amande ; la recette du chef Philippe (Meilleur du Chef, génoise pistache), la composition d'un sujet d'examen du CAP Pâtissier, le montage et les variantes (framboisier, crème diplomate).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 713,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "foret-noire",
+       "titre": "La forêt-noire",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Le gâteau allemand du pays de Bade (Schwarzwälder Kirschtorte) : biscuit au chocolat imbibé de kirsch, crème fouettée au kirsch, cerises acides, copeaux de chocolat ; ce que demande l'appellation allemande (du kirsch, une vraie crème) et la version d'entremets de Valrhona (crémeux Manjari 64 %, ganache montée Ivoire vanille-kirsch).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 712,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "classique"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "opera",
+       "titre": "L'opéra",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Le gâteau de Dalloyau (créé en 1955 par Cyriaque Gavillon) : trois couches de biscuit Joconde imbibées de sirop au café, deux de crème au beurre au café, une de ganache, un glaçage chocolat ; la recette Callebaut (biscuit amande cuit à 240 °C, 600 g par plaque), le montage en cadre et le détaillage au couteau chaud.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 715,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "classique"
+       ],
+       "publie": "2026-12-23"
       }
      ]
     },
     {
      "id": "entremets-patissiers",
      "titre": "Entremets de pâtissiers",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "entremets-patissiers-modernes",
+       "titre": "Les entremets de pâtissiers modernes : composer et construire",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Comment se construit un entremets d'aujourd'hui : un fond croustillant (sablé, streusel, croustillant praliné), un biscuit, un ou plusieurs inserts (crémeux, compotée, gelée, confit), une mousse, une finition (glaçage miroir, velours) ; l'exemple de l'entremets Tsingy de l'École Valrhona (cercle de 16 cm) et les règles d'équilibre des textures et des saveurs.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 710,
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-23"
+      }
+     ]
     }
    ]
   },
@@ -14341,7 +14475,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 116 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14352,7 +14486,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 220 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 225 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14363,7 +14497,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 75 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14385,7 +14519,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 187 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 190 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14396,7 +14530,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 124 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14407,7 +14541,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 119 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 120 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14418,7 +14552,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 61 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14429,7 +14563,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 198 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 200 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14440,7 +14574,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 85 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14451,7 +14585,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 139 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14462,7 +14596,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 154 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 155 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 220 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 225 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -20,7 +20,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cacao en poudre** : Cacao dégraissé et moulu, sans sucre. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Cachelos** : Pommes de terre cuites servies avec le poulpe en Galice. → [Le poulpe : attendrir et cuire](fiche:le-poulpe)
 - **Cacio e pepe** : Pâtes au pecorino et au poivre, plat romain. → [Le pecorino romano (AOP)](fiche:pecorino-romano)
-- **Cadre** : Moule sans fond pour couler une masse. → [Les caramels : mous, au beurre salé, durs](fiche:caramels-confiserie)
+- **Cadre** : Moule sans fond pour couler une masse. → [Les caramels : mous, au beurre salé, durs](fiche:caramels-confiserie), [L'opéra](fiche:opera)
 - **Cadrer** : Couler une masse dans un cadre pour la découper. → [Les ganaches : de pâtisserie et de confiserie](fiche:ganache-chocolat)
 - **Café Touba** : Café sénégalais au poivre de Selim. → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
 - **Caïeu** ou **gousse d'ail** (en : *clove*) : Chacune des parties d'une tête d'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
@@ -86,6 +86,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chapelure** : Pain émietté ou mixé. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober)
 - **Char siu** : Porc laqué cantonais. → [Le cinq-épices chinois](fiche:cinq-epices)
 - **Charcuterie** : Préparations à base de porc. → [Le quatre-épices](fiche:quatre-epices)
+- **Charlotte** : Moule chemisé de biscuits, garni de bavarois ou de mousse. → [Les charlottes : russe, diplomate, Malakoff, aux fruits](fiche:charlottes)
 - **Chasen** : Fouet en bambou du matcha. → [Le thé](fiche:le-the)
 - **Châteaubriand** : Pièce épaisse de la tête du filet. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Châtrer** : Retirer l'intestin d'une écrevisse. → [Préparer et cuire les crustacés : choisir, court-bouillon, décortiquer](fiche:preparer-crustaces)
@@ -94,7 +95,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cheddaring** : Empilage et retournement des blocs de caillé. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier)
 - **Cheminée** : Trou dans le couvercle d'un pâté, pour la vapeur et la gelée. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate)
-- **Chemiser** : Tapisser un moule. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Mouler, tremper et enrober au chocolat](fiche:mouler-enrober-chocolat)
+- **Chemiser** : Tapisser un moule. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Monter un entremets : à l'endroit, à l'envers, en cadre](fiche:monter-entremets), [Mouler, tremper et enrober au chocolat](fiche:mouler-enrober-chocolat)
 - **Chéneau** : Gouttière, ici en bois d'épicéa, où s'égouttent les fourmes. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
 - **Chermoula** : Marinade maghrébine aux herbes et aux épices. → [La coriandre (feuilles)](fiche:coriandre)
 - **Chhena** : Caillé frais non pressé. → [Le paneer et les fromages frais du monde](fiche:paneer)
@@ -138,6 +139,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Colchique** (en : *autumn crocus, meadow saffron*) : Plante mortelle confondue avec l'ail des ours. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Collagène** (en : *collagen*) : Protéine du tissu qui entoure et tient les fibres de la viande ; une cuisson longue et humide la transforme en gélatine. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
 - **Collection** : Série de créations autour d'un thème ou d'un goût, renouvelée selon les saisons. → [Pierre Hermé](fiche:pierre-herme)
+- **Coller** : Ajouter de la gélatine. → [Bavarois et mousses](fiche:bavarois-mousses)
 - **Colombo** : Mélange et plat antillais. → [Le curry en poudre et le colombo](fiche:curry-colombo)
 - **Coloquinte** (en : *ornamental gourd*) : Petite courge décorative, toxique. → [Les courges](fiche:courges-produit)
 - **Comal** : Plaque de cuisson ronde. → [Le Mexique](fiche:mexique)
@@ -192,6 +194,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Crème au beurre** : Beurre émulsionné avec une base sucrée aux œufs. → [La crème au beurre](fiche:creme-au-beurre)
 - **Crème d'amande** : Beurre, sucre, poudre d'amande et œufs. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
 - **Crème épaisse** (en : *thick cream, crème fraîche*) : Crème maturée par des ferments lactiques. → [Le lait et les crèmes](fiche:lait-creme)
+- **Crème mousseline** : Crème pâtissière enrichie de beurre. → [Le fraisier](fiche:fraisier)
+- **Crème mousseuse** : Crème fouettée souple. → [Bavarois et mousses](fiche:bavarois-mousses)
 - **Crème pâtissière** : Crème de lait, jaunes, sucre et amidon (farine ou poudre à crème), cuite jusqu'à ébullition. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Crème prise** : Liquide et œufs coagulés à la cuisson. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise)
 - **Crémer** : Travailler beurre et sucre jusqu'à obtenir une texture lisse et légère, comme une crème ; aussi : ajouter de la crème. → [La crème au beurre](fiche:creme-au-beurre)
@@ -206,6 +210,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Croquette** : Appareil façonné, pané, frit. → [Les appareils à croquettes, à soufflés et à beignets](fiche:appareils-croquettes-souffles)
 - **Crosta lavata** : Croûte lavée. → [Le taleggio (AOP)](fiche:taleggio)
 - **Crottin** : Petit fromage de chèvre rond et plat. → [Le crottin de Chavignol ou chavignol (AOP)](fiche:crottin-de-chavignol)
+- **Croustillant** : Couche croquante (praliné, feuilletine, sablé). → [Les entremets de pâtissiers modernes : composer et construire](fiche:entremets-patissiers-modernes)
 - **Croûte** : Couche croustillante sur une viande ou un poisson. → [Le dukkah](fiche:dukkah)
 - **Croûte fleurie** (en : *bloomy rind*) : Croûte couverte d'un duvet de moisissure blanche. → [Le camembert de Normandie (AOP)](fiche:camembert-de-normandie)
 - **Croûte tourmentée** : Croûte irrégulière, pleine de reliefs. → [La tome des Bauges (AOP)](fiche:tome-des-bauges)

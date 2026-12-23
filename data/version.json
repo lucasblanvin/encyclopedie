@@ -1,6 +1,14 @@
 {
- "version": "6f822a66da",
+ "version": "89a45adbb4",
  "nouveautes": [
+  {
+   "date": "2026-12-23",
+   "titre": "La pâtisserie (7) : les entremets",
+   "details": [
+    "Nouvelles : monter un entremets (à l'endroit, à l'envers, en cadre), les finitions (glaçage miroir, velours), charlottes, fraisier, forêt-noire, opéra, entremets modernes",
+    "Refaite : bavarois et mousses"
+   ]
+  },
   {
    "date": "2026-12-23",
    "titre": "La pâtisserie (6) : glaces et desserts glacés",
@@ -1702,5 +1710,5 @@
    ]
   }
  ],
- "fiches": 708
+ "fiches": 715
 }

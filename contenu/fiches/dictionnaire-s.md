@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 139 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -16,6 +16,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Sabayon** (en : *sabayon*) : Jaunes fouettés à chaud. → [Pâte à bombe, sabayon, bavarois et appareils à mousse](fiche:pate-bombe-appareils-mousse), [La sauce hollandaise et ses dérivées](fiche:sauce-hollandaise), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson)
 - **Sablage** : Beurre froid frotté avec la farine. → [Pâte sucrée, pâte sablée et sablé breton](fiche:pate-sucree-sablee)
+- **Sablé pressé** : Sablé cuit, émietté et lié de chocolat ou de beurre, pressé en disque. → [Les entremets de pâtissiers modernes : composer et construire](fiche:entremets-patissiers-modernes)
 - **Sabzi** : Plat de légumes. → [L'Inde](fiche:inde)
 - **Saccharose** : Le sucre de table, fait de glucose et de fructose liés. → [Les sucres et produits sucrants](fiche:sucres)
 - **Safranière** : Champ de crocus à safran. → [Le safran](fiche:safran)
@@ -130,10 +131,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Stracchino** : Nom lombard de fromages jeunes à pâte molle. → [Le gorgonzola (AOP)](fiche:gorgonzola)
 - **Stracciatella** : Lambeaux de pâte filée dans la crème (de *stracciare*, déchirer). → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Street food** : Cuisine de rue. → [La street food, cuisine de rue du monde](fiche:street-food)
+- **Streusel** : Pâte sablée émiettée. → [Les entremets de pâtissiers modernes : composer et construire](fiche:entremets-patissiers-modernes)
 - **Style** : Partie pâle qui relie les stigmates à la fleur. → [Le safran](fiche:safran)
 - **Succédané de caviar** (en : *caviar substitute*) : Œufs d'autres poissons préparés comme du caviar. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Succès** : Biscuit meringué séché. → [Biscuit Joconde, dacquoise et biscuits meringués](fiche:biscuits-joconde-dacquoise)
 - **Sucre coulé** : Sucre cuit versé dans des formes. → [Le sucre d'art : coulé, tiré, soufflé, isomalt](fiche:sucre-tire-souffle-coule)
+- **Sucre décor** : Sucre glace qui ne fond pas à l'humidité. → [Les finitions d'un entremets : glacer, napper, poudrer, décorer](fiche:finitions-entremets)
 - **Sucre filé** : Fils de sucre cuit. → [Pastillage et décors en sucre (filé, caramel, croquembouche)](fiche:pastillage-decors-sucre)
 - **Sucre inverti** : Sirop de glucose et fructose qui empêche la cristallisation. → [Les caramels : mous, au beurre salé, durs](fiche:caramels-confiserie), [Les ganaches : de pâtisserie et de confiserie](fiche:ganache-chocolat)
 - **Sucre perlé** : Gros grains qui ne fondent pas au four. → [Sucres de canne et de betterave : blancs, roux et complets](fiche:sucres-canne-betterave)

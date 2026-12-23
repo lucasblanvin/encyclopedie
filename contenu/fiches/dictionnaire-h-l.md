@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 124 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -48,10 +48,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Œil de perdrix** : Petit trou dans la pâte. → [Le beaufort (AOP)](fiche:beaufort)
 - **Œillet** : Bassin d'argile où le sel cristallise. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
 - **Imbiber** : Humecter de sirop. → [Génoise](fiche:genoise), [Pâte à savarin et pâte à baba](fiche:savarin-baba)
+- **Imbiber**, **puncher** : Humecter un biscuit de sirop. → [Monter un entremets : à l'endroit, à l'envers, en cadre](fiche:monter-entremets)
 - **Indice de remplissage** (en : *meat index*) : Rapport entre le poids de chair et le poids total. → [Les huîtres](fiche:les-huitres)
 - **Infuser** (en : *to infuse*) : Laisser des aromates dans un liquide chaud hors du feu. → [Bouillon de légumes aromatique](fiche:bouillon-legumes), [Les crèmes glacées : vanille, chocolat, café, pistache, praliné](fiche:cremes-glacees)
 - **Injera** : Galette de teff fermentée. → [Le berbéré](fiche:berbere)
-- **Insert** : Élément placé au cœur d'un entremets. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses), [Ganaches montées et crémeux au chocolat](fiche:ganaches-montees-cremeux), [Philippe Conticini](fiche:philippe-conticini)
+- **Insert** : Élément placé au cœur d'un entremets. → [Les entremets de pâtissiers modernes : composer et construire](fiche:entremets-patissiers-modernes), [Ganaches montées et crémeux au chocolat](fiche:ganaches-montees-cremeux), [Monter un entremets : à l'endroit, à l'envers, en cadre](fiche:monter-entremets), [Philippe Conticini](fiche:philippe-conticini)
 - **Intérieur** : Centre d'un bonbon. → [Les bonbons de chocolat : moulés et enrobés](fiche:bonbons-chocolat)
 - **Inuline** (en : *inulin*) : Sucre de réserve du topinambour et du salsifis, que l'intestin ne digère pas. → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Invecchiato** : Vieilli (IGP, au moins 3 ans). → [Le vinaigre balsamique : Modène et Reggio Emilia (IGP et AOP)](fiche:vinaigre-balsamique)
@@ -91,6 +92,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Kili** : Autre nom du poivre de Selim. → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
 - **Kimchi** : Légumes salés et fermentés. → [Le gochugaru](fiche:gochugaru)
 - **Kinpira** : Légumes sautés-mijotés (bardane, carotte). → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
+- **Kirsch** : Eau-de-vie de cerise. → [La forêt-noire](fiche:foret-noire)
 - **Kōji** : Moisissure de fermentation japonaise. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie)
 - **Komezu** : Vinaigre de riz japonais. → [Les vinaigres d'Asie : riz, Zhenjiang, Shanxi, Sichuan](fiche:vinaigres-asie)
 - **Komijnekaas** : Fromage au cumin (Leyde) (repère du manuel). → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)

@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 116 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -37,7 +37,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Battitura** : L'expertise des meules au petit marteau. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Battuto** : En Italie, hachis aromatique cru (oignon, carotte, céleri, parfois ail ou pancetta) ; cuit doucement dans la matière grasse, il devient le soffritto. → [L'Italie](fiche:italie)
 - **Baudroie** : Autre nom de la lotte de mer. → [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
-- **Bavarois** : Entremets à base de crème anglaise ou de purée de fruits, gélatine et crème fouettée. → [Bavarois, mousses et gélifiants](fiche:bavarois-mousses), [Crème anglaise](fiche:creme-anglaise), [Pâte à bombe, sabayon, bavarois et appareils à mousse](fiche:pate-bombe-appareils-mousse)
+- **Bavarois** : Crème anglaise ou purée gélifiée, allégée de crème fouettée. → [Bavarois et mousses](fiche:bavarois-mousses), [Crème anglaise](fiche:creme-anglaise), [Pâte à bombe, sabayon, bavarois et appareils à mousse](fiche:pate-bombe-appareils-mousse)
 - **Baveuse** : Encore crémeuse au centre. → [Omelettes et œufs brouillés](fiche:omelettes-oeufs-brouilles)
 - **Béarnaise** : Sauce émulsionnée chaude au beurre et aux jaunes, parfumée d'une réduction d'échalote, d'estragon et de vinaigre. → [La sauce béarnaise et ses dérivées](fiche:sauce-bearnaise)
 - **Bec** (en : *beak*) : Bouche dure au centre des bras. → [Les céphalopodes : seiche, calmar, encornet, poulpe](fiche:cephalopodes-produit)
@@ -63,6 +63,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Biodéchets** : Déchets alimentaires et végétaux biodégradables. → [Anti-gaspillage, déchets et cuisine durable](fiche:anti-gaspillage)
 - **Bird's eye** : Piment oiseau. → [Les piments d'Asie et du Cachemire](fiche:piments-asie-cachemire)
 - **Biscuit** : Pâte à œufs séparés. → [Les biscuits à œufs séparés : à la cuillère, de Savoie, roulé](fiche:biscuits)
+- **Biscuit à la cuillère** : Biscuit léger dressé à la poche. → [Les charlottes : russe, diplomate, Malakoff, aux fruits](fiche:charlottes)
 - **Biscuit glacé** : Entremets glacé en brique, coupé en tranches. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces)
 - **Biseauté** : Aux bords taillés en pente. → [Le selles-sur-cher (AOP)](fiche:selles-sur-cher)
 - **Bismillah** : « Au nom de Dieu », dit avant de manger. → [Le Maroc](fiche:maroc)
