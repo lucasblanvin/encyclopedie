@@ -667,10 +667,10 @@ livres:
     chapitres:
     - id: tartes
       titre: Tartes
-      fiches: [tarte-aux-pommes, tarte-citron-meringuee]
+      fiches: [tartes-techniques, tarte-aux-pommes, tarte-citron-meringuee]
     - id: choux-eclairs
       titre: Choux et éclairs
-      fiches: [eclairs, paris-brest, paris-brest-conticini]
+      fiches: [eclairs, choux-derives, paris-brest, paris-brest-conticini]
     - id: gateaux-voyage
       titre: Gâteaux de voyage
       fiches: [financier-roquette-gagnaire]

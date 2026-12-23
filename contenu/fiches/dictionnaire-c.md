@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 225 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 229 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -83,6 +83,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Champignon tourné** : Chapeau gravé de cannelures en spirale. → [Tourner et canneler un champignon](fiche:tourner-canneler-champignons)
 - **Chantilly** : Crème fouettée sucrée et vanillée. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
 - **Chapa** : Plaque de fonte sur le feu. → [La cuisine au feu de bois et à la braise](fiche:cuisine-au-feu)
+- **Chapeau** : Partie supérieure d'un chou tranché. → [Le Paris-Brest](fiche:paris-brest)
 - **Chapelure** : Pain émietté ou mixé. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober)
 - **Char siu** : Porc laqué cantonais. → [Le cinq-épices chinois](fiche:cinq-epices)
 - **Charcuterie** : Préparations à base de porc. → [Le quatre-épices](fiche:quatre-epices)
@@ -117,6 +118,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Choron** : Béarnaise tomatée. → [La sauce béarnaise et ses dérivées](fiche:sauce-bearnaise)
 - **Chou cabus** (en : *white cabbage*) : Chou pommé lisse et serré. → [Les choux](fiche:choux)
 - **Chou de Milan** (en : *savoy cabbage*) : Chou pommé à feuilles cloquées. → [Les choux](fiche:choux)
+- **Chouquette** : Petit chou au sucre en grains. → [Religieuses, salambos, Saint-Honoré, profiteroles et chouquettes](fiche:choux-derives)
 - **Christophine** : Chayote. → [Le curry en poudre et le colombo](fiche:curry-colombo)
 - **Chutney** : Condiment indien aigre-doux. → [Les condiments du monde : ketchup, Worcestershire, sauces piquantes, harissa, chutneys](fiche:condiments-du-monde), [Panorama des sauces du monde](fiche:sauces-du-monde-panorama)
 - **Ciseler** (en : *to finely slice*) : Tailler finement oignon, échalote ou herbes ([ciseler](fiche:ciseler-hacher-emincer)). → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [La ciboulette](fiche:ciboulette), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer)
@@ -147,6 +149,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Commis** : Cuisinier débutant de la brigade, qui assiste un chef de partie. → [La brigade de cuisine](fiche:brigade)
 - **Compagnons du Devoir** : Association qui forme des artisans par le voyage (« tour de France ») et le travail en entreprise. → [Joël Robuchon](fiche:joel-robuchon)
 - **Composés polaires** : Produits de dégradation de l'huile. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire), [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
+- **Compote** : Fruits cuits avec du sucre jusqu'à fondre. → [Tarte aux pommes (façon CAP)](fiche:tarte-aux-pommes)
 - **Compoter** (en : *to stew down*) : Cuire longuement à feu doux jusqu'à une texture fondante. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Concasser** (en : *to dice, concassé*) : Couper grossièrement ou en dés. → [Le dukkah](fiche:dukkah), [Les graines de coriandre](fiche:graines-coriandre), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
 - **Conchage** : Brassage long à chaud qui affine le chocolat. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
@@ -169,7 +172,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cornet** : Petit moule conique percé. → [La brousse du Rove (AOP)](fiche:brousse-du-rove), [Les décors en chocolat](fiche:decors-en-chocolat)
 - **Cossettes** : Lamelles de betterave. → [Sucres de canne et de betterave : blancs, roux et complets](fiche:sucres-canne-betterave)
 - **Côtes de collet** (en : *neck end*) : Morceau du cou du veau, avec os, à chair goûteuse. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
-- **Coucher** : Déposer à la poche. → [Les biscuits à œufs séparés : à la cuillère, de Savoie, roulé](fiche:biscuits), [Pâte à choux](fiche:pate-a-choux)
+- **Coucher** : Déposer à la poche. → [Les biscuits à œufs séparés : à la cuillère, de Savoie, roulé](fiche:biscuits), [Éclairs au chocolat et au café](fiche:eclairs), [Pâte à choux](fiche:pate-a-choux)
 - **Coudre** : Fermer à l'aiguille et à la ficelle. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere)
 - **Coulis** (en : *coulis*) : Purée de fruits fluide et passée. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes), [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques), [Les potages : familles, règles et service](fiche:potages-classification), [Les potages liés : purées, coulis, bisques, veloutés, crèmes](fiche:potages-lies)
 - **Coumarine** : Molécule odorante de la casse, à limiter. → [La cannelle](fiche:cannelle), [La fève tonka](fiche:feve-tonka), [Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou)
@@ -178,7 +181,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Coupe glacée** : Dessert de glace, fruits et sauce servi en coupe. → [Coupes glacées : pêche Melba, poire Hélène, Dame blanche](fiche:coupes-peche-melba)
 - **Courge d'été** (en : *summer squash*) : Courge cueillie jeune, à peau tendre (courgette, pâtisson). → [Les courges](fiche:courges-produit)
 - **Courge d'hiver** (en : *winter squash*) : Courge récoltée mûre, à peau dure, qui se conserve. → [Les courges](fiche:courges-produit)
-- **Couronne** : Deux carrés courbés et réunis. → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
+- **Couronne** : Anneau de pâte à choux. → [Le Paris-Brest](fiche:paris-brest), [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
 - **Court mouillement** : Liquide à mi-hauteur. → [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson)
 - **Court-bouillon** (en : *court bouillon*) : Liquide aromatique (eau, vin ou vinaigre, légumes, aromates) pour pocher poissons et crustacés. → [Les court-bouillons et la nage](fiche:court-bouillon-nage)
 - **Couscoussier** (en : *couscoussier, couscous steamer*) : Marmite surmontée d'un panier vapeur. → [Cuire les céréales et les graines : couscous, boulgour, quinoa, polenta, sarrasin, épeautre](fiche:cereales-graines-cuisson), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
@@ -187,11 +190,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Couverture** : Chocolat riche en beurre de cacao. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat), [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
 - **Cramaillotte** (en : *dandelion jelly*) : Gelée de fleurs de pissenlit. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Crapaudine** : Volaille ouverte et aplatie. → [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue), [Griller : grille, gril strié, salamandre, braises](fiche:griller)
-- **Craquelin** : Rondelle sucrée posée sur le chou. → [Pâte à choux](fiche:pate-a-choux), [Philippe Conticini](fiche:philippe-conticini)
+- **Craquelin** : Disque de beurre, sucre roux et farine posé sur le chou cru. → [Paris-Brest de Philippe Conticini](fiche:paris-brest-conticini), [Pâte à choux](fiche:pate-a-choux), [Philippe Conticini](fiche:philippe-conticini)
 - **Crémage** : Beurre pommade et sucre mélangés en premier. → [Pâte sucrée, pâte sablée et sablé breton](fiche:pate-sucree-sablee)
 - **Crème** : Mousse noisette à la surface de l'espresso. → [Le café](fiche:le-cafe)
 - **Crème anglaise** : Crème cuite de lait, jaunes et sucre, cuite à la nappe, sans ébullition. → [Crème anglaise](fiche:creme-anglaise)
 - **Crème au beurre** : Beurre émulsionné avec une base sucrée aux œufs. → [La crème au beurre](fiche:creme-au-beurre)
+- **Crème au citron** : Crème d'œufs, de sucre, de citron et de beurre. → [Tarte au citron meringuée](fiche:tarte-citron-meringuee)
 - **Crème d'amande** : Beurre, sucre, poudre d'amande et œufs. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
 - **Crème épaisse** (en : *thick cream, crème fraîche*) : Crème maturée par des ferments lactiques. → [Le lait et les crèmes](fiche:lait-creme)
 - **Crème mousseline** : Crème pâtissière enrichie de beurre. → [Le fraisier](fiche:fraisier)
@@ -220,7 +224,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cucurbitacines** (en : *cucurbitacins*) : Substances amères et toxiques de certaines courges. → [Les courges](fiche:courges-produit)
 - **Cueillette** (en : *foraging*) : Ramassage des plantes sauvages. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Cueva** : Grotte. → [Le cabrales (AOP)](fiche:cabrales)
-- **Cuire à blanc** (en : *to cook à blanc, without colour*) : Cuire sans coloration (beurre, citron, eau). → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit), [Pâte brisée et pâte à foncer](fiche:pate-brisee)
+- **Cuire à blanc** (en : *to cook à blanc, without colour*) : Cuire sans coloration (beurre, citron, eau). → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit), [Pâte brisée et pâte à foncer](fiche:pate-brisee), [Les tartes : foncer, cuire, garnir](fiche:tartes-techniques)
 - **Cuire à la nappe** : Cuire une crème jusqu'à ce qu'elle nappe la spatule. → [Les crèmes glacées : vanille, chocolat, café, pistache, praliné](fiche:cremes-glacees)
 - **Cuisine d'auteur** : Cuisine très personnelle, signée par son chef. → [Pierre Gagnaire](fiche:pierre-gagnaire)
 - **Cuisine gourmande** : Sa cuisine généreuse, pour le plaisir. → [Michel Guérard](fiche:michel-guerard)

@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 120 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -73,11 +73,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mère de vinaigre** : Voile de bactéries à la surface. → [Les vinaigres](fiche:les-vinaigres)
 - **Merina** : Race de brebis espagnole. → [La torta del Casar (AOP)](fiche:torta-del-casar)
 - **Meringue** : Blancs d'œufs montés et sucrés ; française, italienne ou suisse selon la façon d'ajouter le sucre. → [Les meringues : française, italienne, suisse](fiche:meringues)
+- **Meringue italienne** : Blancs montés au sucre cuit. → [Tarte au citron meringuée](fiche:tarte-citron-meringuee)
 - **Méthanisation** : Transformation des biodéchets en biogaz. → [Anti-gaspillage, déchets et cuisine durable](fiche:anti-gaspillage)
 - **Méthi** : Fenugrec (hindi). → [Le fenugrec](fiche:fenugrec), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Méthode d'Orléans** : Fermentation lente en surface, en tonneau. → [Les vinaigres de vin et de cidre, et la méthode d'Orléans](fiche:vinaigres-vin-cidre)
 - **Méthode Dieulefit** : Affinage lavé et prolongé. → [Le picodon (AOP)](fiche:picodon)
 - **Metton** : Petit fromage de lait écrémé en grains, base de la cancoillotte. → [La cancoillotte (IGP)](fiche:cancoillotte)
+- **Mettre au point** : Amener à la bonne température et consistance. → [Éclairs au chocolat et au café](fiche:eclairs)
 - **Meules jumelles** : Les deux fromages issus d'une même cuve. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Meunière** (en : *à la meunière*) : Fariné, cuit au beurre, beurre noisette, citron, persil. → [Cuire les poissons : nacré, meunière, pochés, rôtis, grillés](fiche:cuire-poissons), [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit), [Sole meunière](fiche:sole-meuniere)
 - **Mezzé** : Assortiment de petits plats partagés. → [Le Liban](fiche:liban)
@@ -118,7 +120,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Moulin à légumes** : Ustensile à grille pour écraser. → [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
 - **Mouné** : Provisions préparées pour l'hiver. → [Le Liban](fiche:liban)
 - **Mousse** : Base aérée de crème fouettée, meringue ou pâte à bombe. → [Bavarois et mousses](fiche:bavarois-mousses)
-- **Mousseline** : Sachet de tissu fin. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Le consommé blanc et le consommé clarifié](fiche:consomme), [Les crèmes légères : mousseline, diplomate, chiboust](fiche:cremes-legeres), [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
+- **Mousseline** : Sachet de tissu fin. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Le consommé blanc et le consommé clarifié](fiche:consomme), [Les crèmes légères : mousseline, diplomate, chiboust](fiche:cremes-legeres), [Le Paris-Brest](fiche:paris-brest)
 - **Moût** : Jus de raisin frais non fermenté. → [Le vinaigre balsamique : Modène et Reggio Emilia (IGP et AOP)](fiche:vinaigre-balsamique)
 - **Moutarde à l'ancienne** : Moutarde à grains entiers. → [Les graines de moutarde](fiche:graines-moutarde)
 - **Mozzatura** : Le geste de couper la pâte filée à la main. → [La mozzarella di bufala campana (AOP)](fiche:mozzarella-di-bufala)

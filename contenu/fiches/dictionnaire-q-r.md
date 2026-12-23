@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 87 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -56,6 +56,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Refettorio** : Réfectoire ; ici, cantine solidaire de Food for Soul. → [Massimo Bottura](fiche:massimo-bottura)
 - **Réfractomètre** : Appareil qui mesure la concentration en sucre. → [Les pâtes de fruits](fiche:pates-de-fruits)
 - **Reinette** (en : *russet apple, reinette*) : Famille de pommes acidulées, souvent à peau rugueuse. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
+- **Religieuse** : Deux choux superposés glacés au fondant. → [Religieuses, salambos, Saint-Honoré, profiteroles et chouquettes](fiche:choux-derives)
 - **Remise en température** : Réchauffage d'un plat déjà cuit, sans nouvelle cuisson. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude)
 - **Remontante** (en : *everbearing*) : Variété qui produit plusieurs fois dans la saison. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Remontée en température** : Hausse de température au centre pendant le repos. → [Contrôler la cuisson d'une viande : appoints, toucher, sonde, repos](fiche:controler-cuisson-viande)
@@ -90,7 +91,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rogue** (en : *roe*) : Œufs de poisson. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Rondeau** : Grande casserole basse à deux anses, pour braiser et cuire en sauce. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Rooibos** : Arbuste sud-africain dont on infuse les feuilles oxydées. → [Les infusions et tisanes](fiche:infusions-tisanes)
-- **Rosace** : Disposition en étoile au fond du moule. → [Les charlottes : russe, diplomate, Malakoff, aux fruits](fiche:charlottes)
+- **Rosace** : Disposition en étoile au fond du moule. → [Les charlottes : russe, diplomate, Malakoff, aux fruits](fiche:charlottes), [Tarte aux pommes (façon CAP)](fiche:tarte-aux-pommes), [Tarte au citron meringuée](fiche:tarte-citron-meringuee)
 - **Rose des sables** : Rocher de céréales liées au chocolat. → [Rochers, roses des sables, mendiants et orangettes](fiche:rochers-mendiants-orangettes)
 - **Rosette** : Copeau de fromage raclé en fleur. → [La tête de moine (AOP)](fiche:tete-de-moine)
 - **Rôtir** : Cuire au four ou à la broche, à feu vif, avec de la matière grasse, en arrosant. → [Rôtir au four et à la broche](fiche:rotir)

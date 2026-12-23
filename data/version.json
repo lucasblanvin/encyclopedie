@@ -1,6 +1,14 @@
 {
- "version": "89a45adbb4",
+ "version": "3371eaafb9",
  "nouveautes": [
+  {
+   "date": "2026-12-23",
+   "titre": "La pâtisserie (8) : tartes et choux",
+   "details": [
+    "Nouvelles : les tartes (foncer, cuire, garnir) ; religieuses, salambos, Saint-Honoré, profiteroles",
+    "Refaites : tarte aux pommes, tarte au citron meringuée, éclairs, Paris-Brest, Paris-Brest de Conticini, financier roquette de Gagnaire"
+   ]
+  },
   {
    "date": "2026-12-23",
    "titre": "La pâtisserie (7) : les entremets",
@@ -1710,5 +1718,5 @@
    ]
   }
  ],
- "fiches": 715
+ "fiches": 717
 }

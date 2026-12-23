@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 190 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 191 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -53,6 +53,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fileter** : Lever les filets. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets)
 - **Filière en bronze** (en : *bronze die*) : Filière qui donne une surface rugueuse. → [Les pâtes sèches](fiche:pates-seches-produit)
 - **Filmer au contact** : Poser le film sur la surface même. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
+- **Financier** : Petit gâteau à la poudre d'amande et au beurre. → [Financier roquette de Pierre Gagnaire](fiche:financier-roquette-gagnaire)
 - **Fines herbes** : Persil, cerfeuil, ciboulette, estragon. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Le cerfeuil](fiche:cerfeuil), [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france)
 - **Finocchiona** : Salami toscan au fenouil. → [Les graines de fenouil](fiche:graines-fenouil)
 - **Fior di latte** : Mozzarella au lait de vache. → [La mozzarella di bufala campana (AOP)](fiche:mozzarella-di-bufala)
@@ -73,13 +74,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Foin** (en : *choke*) : Partie poilue au centre de l'artichaut. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Foisonnement** : Part d'air dans la glace. → [Faire des glaces et des sorbets](fiche:faire-glaces-sorbets)
 - **Foisonner** (en : *to aerate, to whip*) : Incorporer de l'air en fouettant. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly), [Les guimauves](fiche:guimauves), [Le lait et les crèmes](fiche:lait-creme)
-- **Foncer** : Garnir un moule de pâte. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Pâte brisée et pâte à foncer](fiche:pate-brisee)
+- **Foncer** : Garnir un moule de pâte. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Pâte brisée et pâte à foncer](fiche:pate-brisee), [Les tartes : foncer, cuire, garnir](fiche:tartes-techniques)
 - **Fond** (en : *stock*) : Bouillon de base, blanc ou brun, obtenu en cuisant os, parures et garniture aromatique ; il sert à mouiller et à faire les sauces. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond brun de veau](fiche:fond-brun-veau)
 - **Fond blanc** (en : *white stock*) : Fond cuit sans coloration préalable des os et de la garniture. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond blanc de volaille](fiche:fond-blanc-volaille)
 - **Fond brun** (en : *brown stock*) : Fond dont les os et la garniture sont d'abord colorés au four ou au sautoir. → [Fond brun de veau](fiche:fond-brun-veau)
 - **Fond d'artichaut** : Base charnue, sans feuilles ni foin. → [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Fond de poêlage** : Sauce faite avec les sucs et la matignon. → [Poêler : à couvert, au four, sur matignon](fiche:poeler)
-- **Fondant** : Sucre cuit travaillé jusqu'à blanchir. → [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
+- **Fondant** : Sucre cuit travaillé en pâte blanche. → [Éclairs au chocolat et au café](fiche:eclairs), [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Fondantes** : Cuites au four dans du fond. → [Les cuissons des pommes de terre : anglaise, purées, duchesse, sautées, tournées, gratins](fiche:pommes-de-terre-cuissons)
 - **Fonduta** : Fondue valdôtaine liée aux jaunes d'œufs. → [La fontina (AOP)](fiche:fontina)
 - **Fontaine** : Farine disposée en cercle, avec un creux au centre où l'on verse les liquides avant de mélanger. → [Le langres (AOP)](fiche:langres), [Faire des pâtes fraîches : pâte aux œufs, laminage, formes, raviolis](fiche:pates-fraiches), [Pâte brisée et pâte à foncer](fiche:pate-brisee)

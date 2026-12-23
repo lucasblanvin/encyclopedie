@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -79,6 +79,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **DOP, IGP** : Appellation et indication géographique protégées. → [L'Italie](fiche:italie)
 - **Dorer** : Badigeonner de dorure (œuf battu) pour donner une belle couleur à la cuisson ; aussi : colorer en cuisant. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Dorure** (en : *egg wash*) : Œuf battu passé au pinceau pour faire briller. → [L'œuf de poule](fiche:oeuf)
+- **Douille Saint-Honoré** : Douille fendue en biais. → [Religieuses, salambos, Saint-Honoré, profiteroles et chouquettes](fiche:choux-derives)
 - **Dresser** : Disposer sur le plat ou l'assiette. → [Le service, les annonces et la mise en place](fiche:annonces-service)
 - **Drupe** (en : *drupe, stone fruit*) : Fruit à noyau. → [Les familles de fruits](fiche:fruits-familles), [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Dry aged** (en : *dry-aged*) : Maturé à sec, à l'air. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)

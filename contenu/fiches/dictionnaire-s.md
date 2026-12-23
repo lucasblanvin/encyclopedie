@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 139 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 141 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -23,11 +23,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sahtein** : « Deux santés » : bon appétit. → [Le Liban](fiche:liban)
 - **Saindoux** : Graisse de porc fondue. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate)
 - **Saint-Germain** (en : *Saint-Germain, with peas*) : Appellation des apprêts aux pois. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
+- **Saint-Honoré** : Fond de pâte, couronne et choux au caramel, crème Chiboust. → [Religieuses, salambos, Saint-Honoré, profiteroles et chouquettes](fiche:choux-derives)
 - **Saisir** : Colorer rapidement à forte chaleur. → [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Saj** : Dôme métallique pour cuire le pain fin. → [Le Liban](fiche:liban)
 - **Salage à sec** : Couvrir de sel pendant quelques heures. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire)
 - **Salage dans la masse** : Sel mélangé au caillé avant moulage. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
 - **Salamandre** : Gril à chaleur venant du haut, pour gratiner et glacer. → [Griller : grille, gril strié, salamandre, braises](fiche:griller), [Le matériel de cuisine](fiche:materiel-cuisine)
+- **Salambo** : Chou ovale glacé au sucre cuit. → [Religieuses, salambos, Saint-Honoré, profiteroles et chouquettes](fiche:choux-derives)
 - **Salicorne** (en : *samphire, sea bean*) : Plante comestible des prés salés (pas une algue). → [Les algues](fiche:les-algues)
 - **Saline** ou **salin** : Exploitation de sel marin. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
 - **Salmis** (en : *salmis*) : Ragoût de gibier à plume rôti puis fini en sauce avec la carcasse. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier), [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier)

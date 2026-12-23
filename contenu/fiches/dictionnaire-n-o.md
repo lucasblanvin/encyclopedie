@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -21,10 +21,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Nam pla** : Sauce de poisson. → [La Thaïlande](fiche:thailande)
 - **Œnanthe safranée** (en : *hemlock water dropwort*) : Plante mortelle confondue avec la carotte sauvage. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Nantua** : Sauce aux écrevisses. → [Préparer et cuire les crustacés : choisir, court-bouillon, décortiquer](fiche:preparer-crustaces)
-- **Nappage** : Gel brillant qui protège et fait briller. → [Les finitions d'un entremets : glacer, napper, poudrer, décorer](fiche:finitions-entremets), [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages)
+- **Nappage** : Gel brillant qui protège et fait briller. → [Les finitions d'un entremets : glacer, napper, poudrer, décorer](fiche:finitions-entremets), [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages), [Tarte aux pommes (façon CAP)](fiche:tarte-aux-pommes)
 - **Nappant** (en : *coating*) : Se dit d'une sauce assez épaisse pour couvrir le dos d'une cuillère. → [Les roux (blanc, blond, brun)](fiche:roux)
 - **Nappe** : Consistance d'une sauce ou d'une crème qui recouvre le dos d'une cuillère (crème anglaise « à la nappe »). → [Crème anglaise](fiche:creme-anglaise)
-- **Napper** : Recouvrir d'une sauce. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson)
+- **Napper** : Recouvrir d'une sauce. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson), [Les tartes : foncer, cuire, garnir](fiche:tartes-techniques)
 - **Nasi lemak** : Riz au lait de coco (Malaisie). → [Le pandan](fiche:pandan)
 - **Nationale 7** : La route des vacances de Paris à la Méditerranée, bordée de grandes tables (Pic, Point à Vienne). → [Anne-Sophie Pic](fiche:anne-sophie-pic)
 - **Naturalité** : Cuisine de Ducasse sans viande, autour des poissons, légumes et céréales. → [Alain Ducasse](fiche:alain-ducasse)
@@ -74,6 +74,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Osteria** : En Italie, à l'origine, auberge simple où l'on boit et mange. → [Massimo Bottura](fiche:massimo-bottura)
 - **Ouïes** (en : *gills*) : Branchies du poisson. → [Fumet de poisson](fiche:fumet-poisson), [Habiller un poisson : ébarber, écailler, vider, laver](fiche:habiller-poissons)
 - **Ouïes**, **branchies** (en : *gills*) : Organes de respiration. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
+- **Oura** : Bouche d'aération du four de pâtisserie. → [Les tartes : foncer, cuire, garnir](fiche:tartes-techniques)
 - **Oursinade** : Préparation à base de corail d'oursin. → [Les autres coquillages : oursins, bulots, bigorneaux, couteaux, ormeaux](fiche:autres-coquillages)
 - **Ouverture** : Trou dans la pâte. → [Le comté (AOP)](fiche:comte), [L'emmentaler (AOP suisse)](fiche:emmentaler)
 - **Ovoproduits** (en : *egg products*) : Œufs cassés, pasteurisés, liquides ou en poudre. → [L'œuf de poule](fiche:oeuf)

@@ -9723,36 +9723,69 @@
      "titre": "Tartes",
      "fiches": [
       {
+       "id": "tartes-techniques",
+       "titre": "Les tartes : foncer, cuire, garnir",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Toutes les tartes reposent sur les mêmes gestes : choisir la pâte (brisée, sucrée, sablée, feuilletée), foncer un cercle, cuire à blanc ou garnir cru, la garniture (fruits crus sur pâtissière, fruits cuits sur crème d'amande ou sur compote, appareil à crème prise, crème au citron), le nappage, et les familles (fine, Bourdaloue, normande, Tatin, aux fruits rouges).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 717,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
        "id": "tarte-aux-pommes",
-       "titre": "Tarte aux pommes (fine ou sur compote)",
+       "titre": "Tarte aux pommes (façon CAP)",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Fond de pâte brisée ou sucrée, marmelade de pommes, pommes émincées en rosace, abricotage. Recette traditionnelle.",
+       "resume": "La tarte aux pommes des examens : une pâte brisée, une compote de pommes vanillée bien refroidie, des lamelles de pommes rangées en trois rosaces, du sucre, 30 minutes à 180 °C et un nappage au pinceau sur les pommes. Recette de référence du chef Philippe (Meilleur du Chef).",
        "saisons": [
         "automne",
         "hiver"
        ],
        "numero": 389,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 1,
+       "fidelite": "reference",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-23"
       },
       {
        "id": "tarte-citron-meringuee",
        "titre": "Tarte au citron meringuée",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Pâte sucrée cuite à blanc, crème au citron (lemon curd à la française), meringue italienne dorée au chalumeau. Recette classique.",
+       "resume": "Une pâte sucrée cuite à blanc, une crème au citron cuite doucement (zestes, jus de trois citrons, trois œufs, sucre) liée au beurre puis passée 15 minutes à 130 °C, et des rosaces de meringue dorées au chalumeau. Recette de référence du chef Philippe (Meilleur du Chef), avec la meringue italienne pour une tarte qui attend.",
        "saisons": [
         "hiver",
         "printemps"
        ],
        "numero": 390,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
+       "fidelite": "reference",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -9762,45 +9795,85 @@
      "fiches": [
       {
        "id": "eclairs",
-       "titre": "Éclairs au café et au chocolat",
+       "titre": "Éclairs au chocolat et au café",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Pâte à choux couchée en bâtons, crème pâtissière parfumée, glaçage au fondant. Recette classique.",
+       "resume": "Le sujet classique du CAP Pâtissier : une pâte à choux faite avec un quart de litre d'eau pour 18 à 20 éclairs, une crème pâtissière parfumée au chocolat ou au café, et un glaçage au fondant mis au point ; proportions du sujet d'examen et méthode de cuisson du *Livre du pâtissier* (Delagrave).",
        "saisons": [
         "toute-annee"
        ],
        "numero": 122,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "reference",
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-23"
+      },
+      {
+       "id": "choux-derives",
+       "titre": "Religieuses, salambos, Saint-Honoré, profiteroles et chouquettes",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les pâtisseries de pâte à choux autres que l'éclair et le Paris-Brest : religieuse (un gros chou surmonté d'un petit, fondant, collerette de crème au beurre), salambo (chou ovale glacé au sucre cuit), duchesse, gland, cygne, profiteroles à la sauce chocolat, chouquettes au sucre en grains, Saint-Honoré (fond de pâte, couronne et choux caramélisés, crème Chiboust), et le croquembouche.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 716,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-23"
       },
       {
        "id": "paris-brest",
-       "titre": "Paris-Brest",
-       "type": "recette",
+       "titre": "Le Paris-Brest",
+       "type": "technique",
        "niveau": "CAP",
-       "resume": "Couronne de pâte à choux aux amandes effilées, garnie de crème mousseline pralinée. Dans l'esprit du gâteau de Louis Durand (1910).",
+       "resume": "La couronne de pâte à choux aux amandes effilées garnie de crème mousseline pralinée, créée en 1910 par Louis Durand, pâtissier à Maisons-Laffitte, à la demande de Pierre Giffard, fondateur de la course Paris-Brest ; le dressage de la couronne, la crème, et la version de Philippe Conticini.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 267,
-       "difficulte": 3
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-23"
       },
       {
        "id": "paris-brest-conticini",
-       "titre": "Paris-Brest (Philippe Conticini)",
+       "titre": "Paris-Brest de Philippe Conticini",
        "type": "recette",
        "niveau": "BP",
-       "resume": "Recette fidèle de Philippe Conticini, publiée par sa maison : une couronne de huit choux recouverts de craquelin, garnie de crème au praliné et d'un cœur de praliné coulant congelé. La version qui a inspiré tous les Paris-Brest modernes.",
+       "resume": "Recette fidèle de Philippe Conticini, publiée par sa maison : une couronne de huit choux recouverts de craquelin, garnie d'une crème au praliné et d'un cœur de praliné coulant congelé. La version qui a changé le Paris-Brest en 2009.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 268,
        "difficulte": 4,
+       "fidelite": "fidele",
        "marques": [
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -9813,16 +9886,19 @@
        "titre": "Financier roquette de Pierre Gagnaire",
        "type": "recette",
        "niveau": "BP",
-       "resume": "Un dessert de grand chef : financiers colorés et parfumés à la chlorophylle de roquette, posés sur de la roquette poudrée de sucre glace, dans un sirop à la menthe, avec une boule de glace vanille. Recette fidèle de Pierre Gagnaire, Guide Michelin, complétée là où la source se tait.",
+       "resume": "Un dessert de grand chef : des financiers colorés et parfumés à la chlorophylle de roquette, posés sur de la roquette poudrée de sucre glace, dans un sirop à la menthe, avec une boule de glace vanille. Recette fidèle de Pierre Gagnaire, publiée par le Guide Michelin.",
        "saisons": [
         "printemps",
         "ete"
        ],
        "numero": 139,
        "difficulte": 3,
+       "fidelite": "fidele",
        "marques": [
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -14486,7 +14562,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 225 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 229 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14497,7 +14573,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 76 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 77 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14519,7 +14595,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 190 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 191 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14541,7 +14617,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 120 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14552,7 +14628,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 62 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 63 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14574,7 +14650,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 87 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14585,7 +14661,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 139 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 141 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
