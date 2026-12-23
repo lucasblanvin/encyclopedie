@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 155 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 156 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -29,7 +29,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tamiser** (en : *to sift*) : Passer au tamis. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Tamponner** (en : *to dot with butter*) : Passer du beurre sur une sauce pour éviter la peau. → [Les roux (blanc, blond, brun)](fiche:roux), [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Tanin** : Molécule astringente qui servait à tanner les cuirs. → [Le sumac](fiche:sumac)
-- **Tant pour tant** : Poids égal de poudre d'amande et de sucre glace. → [Biscuit Joconde, dacquoise et biscuits meringués](fiche:biscuits-joconde-dacquoise)
+- **Tant pour tant** : Poids égal de poudre d'amande et de sucre glace. → [Biscuit Joconde, dacquoise et biscuits meringués](fiche:biscuits-joconde-dacquoise), [Macaron Infiniment chocolat de Pierre Hermé](fiche:macaron-infiniment-chocolat-herme)
 - **Tapa, pintxo, ración** : Petite portion ; bouchée sur pain (Pays basque) ; portion à partager. → [L'Espagne](fiche:espagne)
 - **Taquería** : Échoppe de tacos. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Tarama** (en : *taramasalata*) : Crème d'œufs de cabillaud. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
@@ -116,6 +116,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tsoureki** : Brioche tressée grecque. → [Le mahaleb](fiche:mahaleb)
 - **Tubercule** (en : *tuber*) : Tige souterraine renflée de réserves (topinambour, pomme de terre). → [Les légumes racines et tubercules](fiche:legumes-racines), [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Tubes** (en : *tubes, pores*) : Partie spongieuse sous le chapeau des bolets. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
+- **Tuile** : Biscuit fin courbé sur un rouleau. → [Les petits fours secs : langues de chat, tuiles, éponges, sablés](fiche:petits-fours-secs)
 - **Turbiner** : Congeler en brassant. → [Faire des glaces et des sorbets](fiche:faire-glaces-sorbets), [Sorbet au chocolat de Pierre Hermé](fiche:sorbet-chocolat-herme)
 - **Turbotière** (en : *turbot kettle*) : Récipient losange pour pocher le turbot. → [Cuire les poissons : nacré, meunière, pochés, rôtis, grillés](fiche:cuire-poissons), [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit)
 - **Turion** (en : *spear*) : Jeune pousse d'asperge que l'on récolte. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)

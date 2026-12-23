@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 229 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 232 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -127,6 +127,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Citronner** (en : *to brush with lemon juice*) : Arroser de jus de citron pour éviter le noircissement. → [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons), [Les familles de fruits](fiche:fruits-familles)
 - **Citrouille** (en : *pumpkin*) : Courge ronde de l'espèce *Cucurbita pepo*. → [Les courges](fiche:courges-produit)
 - **Civet** (en : *civet, game stew*) : Ragoût au vin rouge lié au sang. → [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit), [Lier aux protéines : jaunes et crème, sang, corail, foie](fiche:liaisons-proteines)
+- **Clafoutis** : Pâte d'œufs, de farine et de lait cuite sur des cerises. → [Les gâteaux de famille : clafoutis, far, flans aux fruits](fiche:gateaux-de-famille)
 - **Claire** (en : *claire, oyster pond*) : Bassin d'affinage peu profond. → [Les huîtres](fiche:les-huitres)
 - **Clarifier** (en : *to clarify*) : Rendre limpide (beurre, consommé). → [Le consommé blanc et le consommé clarifié](fiche:consomme), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [L'œuf de poule](fiche:oeuf)
 - **Clé** : Ouverture de la buée d'un four ventilé (ouverte : on sèche). → [Biscuit Joconde, dacquoise et biscuits meringués](fiche:biscuits-joconde-dacquoise)
@@ -142,6 +143,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Collagène** (en : *collagen*) : Protéine du tissu qui entoure et tient les fibres de la viande ; une cuisson longue et humide la transforme en gélatine. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
 - **Collection** : Série de créations autour d'un thème ou d'un goût, renouvelée selon les saisons. → [Pierre Hermé](fiche:pierre-herme)
 - **Coller** : Ajouter de la gélatine. → [Bavarois et mousses](fiche:bavarois-mousses)
+- **Collerette**, **pied** : Bordure qui se forme sous la coque. → [Macaron Infiniment chocolat de Pierre Hermé](fiche:macaron-infiniment-chocolat-herme)
 - **Colombo** : Mélange et plat antillais. → [Le curry en poudre et le colombo](fiche:curry-colombo)
 - **Coloquinte** (en : *ornamental gourd*) : Petite courge décorative, toxique. → [Les courges](fiche:courges-produit)
 - **Comal** : Plaque de cuisson ronde. → [Le Mexique](fiche:mexique)
@@ -202,7 +204,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Crème mousseuse** : Crème fouettée souple. → [Bavarois et mousses](fiche:bavarois-mousses)
 - **Crème pâtissière** : Crème de lait, jaunes, sucre et amidon (farine ou poudre à crème), cuite jusqu'à ébullition. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Crème prise** : Liquide et œufs coagulés à la cuisson. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise)
-- **Crémer** : Travailler beurre et sucre jusqu'à obtenir une texture lisse et légère, comme une crème ; aussi : ajouter de la crème. → [La crème au beurre](fiche:creme-au-beurre)
+- **Crémer** : Travailler beurre et sucre jusqu'à obtenir une texture lisse et légère, comme une crème ; aussi : ajouter de la crème. → [Cakes et quatre-quarts : les pâtes crémées](fiche:cakes-quatre-quarts), [La crème au beurre](fiche:creme-au-beurre)
 - **Crémeux** : Crème anglaise émulsionnée avec du chocolat, parfois gélifiée. → [Ganaches montées et crémeux au chocolat](fiche:ganaches-montees-cremeux)
 - **Créole** : Riz cuit à grande eau. → [La cuisson du riz : créole, pilaf, risotto, riz japonais, riz au lait](fiche:cuisson-riz)
 - **Crépine** : Membrane graisseuse en dentelle (porc). → [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)
@@ -218,6 +220,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Croûte** : Couche croustillante sur une viande ou un poisson. → [Le dukkah](fiche:dukkah)
 - **Croûte fleurie** (en : *bloomy rind*) : Croûte couverte d'un duvet de moisissure blanche. → [Le camembert de Normandie (AOP)](fiche:camembert-de-normandie)
 - **Croûte tourmentée** : Croûte irrégulière, pleine de reliefs. → [La tome des Bauges (AOP)](fiche:tome-des-bauges)
+- **Croûter** : Laisser sécher en surface avant cuisson. → [Macaron Infiniment chocolat de Pierre Hermé](fiche:macaron-infiniment-chocolat-herme)
 - **Croûtons** : Petits morceaux de pain dorés au beurre ou à l'huile, servis avec potages ou garnitures. → [Les garnitures et appellations classiques](fiche:garnitures-classiques)
 - **Cuajo vegetal** : Présure végétale. → [La torta del Casar (AOP)](fiche:torta-del-casar)
 - **Cucurbitacées** (en : *cucurbits, gourd family*) : Famille des courges, concombres, melons et pastèques. → [Les courges](fiche:courges-produit), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)

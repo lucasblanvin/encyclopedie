@@ -673,13 +673,13 @@ livres:
       fiches: [eclairs, choux-derives, paris-brest, paris-brest-conticini]
     - id: gateaux-voyage
       titre: Gâteaux de voyage
-      fiches: [financier-roquette-gagnaire]
+      fiches: [cakes-quatre-quarts, madeleines-financiers, financier-roquette-gagnaire]
     - id: petits-fours
       titre: Petits fours et mignardises
-      fiches: []
+      fiches: [petits-fours-secs, macaron-infiniment-chocolat-herme]
     - id: gateaux-menage
       titre: Gâteaux de ménage
-      fiches: []
+      fiches: [gateaux-de-famille]
   - id: desserts
     titre: Desserts
     icone: patisserie

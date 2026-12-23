@@ -1,6 +1,14 @@
 {
- "version": "3371eaafb9",
+ "version": "ad8408f02c",
  "nouveautes": [
+  {
+   "date": "2026-12-23",
+   "titre": "La pâtisserie (9) : gâteaux de voyage et petits fours",
+   "details": [
+    "Nouvelles : cakes et quatre-quarts, madeleines et financiers, petits fours secs (langues de chat, tuiles, éponges), gâteaux de famille (clafoutis, far)",
+    "Recette de chef : le macaron Infiniment chocolat de Pierre Hermé"
+   ]
+  },
   {
    "date": "2026-12-23",
    "titre": "La pâtisserie (8) : tartes et choux",
@@ -1718,5 +1726,5 @@
    ]
   }
  ],
- "fiches": 717
+ "fiches": 722
 }

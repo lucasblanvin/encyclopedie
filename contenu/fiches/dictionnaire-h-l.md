@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 124 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 125 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -115,6 +115,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Laitance** (en : *milky oyster, spawning*) : Produits de reproduction, en été. → [Les huîtres](fiche:les-huitres), [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Lamelles** (en : *gills*) : Fines lames sous le chapeau. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Laminer** : Étaler au laminoir. → [Faire des pâtes fraîches : pâte aux œufs, laminage, formes, raviolis](fiche:pates-fraiches)
+- **Langue de chat** : Biscuit fin et allongé. → [Les petits fours secs : langues de chat, tuiles, éponges, sablés](fiche:petits-fours-secs)
 - **Lapin de garenne** : Lapin sauvage. → [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin)
 - **Laquer** : Glacer de sauce sucrée en cuisant. → [Le cinq-épices chinois](fiche:cinq-epices)
 - **Lardoire** : Grosse aiguille creuse pour larder. → [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)

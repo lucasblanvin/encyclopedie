@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base, Poissons et fruits de mer, Viandes, volailles et gibier, Les cuissons, Fonds, sauces et potages, Farces, appareils et pâtes salées : complètes (sauf recettes de chefs en attente de portrait) ; le livre Les techniques est donc terminé ; La pâtisserie et la boulangerie › Les bases, Le chocolat, Sucre et confiserie, Glaces et desserts glacés, Entremets : complètes (sauf recettes de chefs en attente de portrait ou de source) ; Tartes, choux et gâteaux : tartes et choux faits ; prochain : gâteaux de voyage, petits fours, gâteaux de ménage |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (20/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; Les techniques › Les gestes de base, Poissons et fruits de mer, Viandes, volailles et gibier, Les cuissons, Fonds, sauces et potages, Farces, appareils et pâtes salées : complètes (sauf recettes de chefs en attente de portrait) ; le livre Les techniques est donc terminé ; La pâtisserie et la boulangerie › Les bases, Le chocolat, Sucre et confiserie, Glaces et desserts glacés, Entremets : complètes (sauf recettes de chefs en attente de portrait ou de source) ; Tartes, choux et gâteaux : complète ; prochain : Desserts |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -353,9 +353,9 @@ Principe : comme pour les épices, une **fiche famille** par chapitre (présenta
 | Tartes | Les tartes : foncer, cuire, garnir (créer) ; Tarte aux pommes, Tarte au citron meringuée (réécrire) | Fait (23/12/2026) |
 | Choux et éclairs | Éclairs, Paris-Brest, Paris-Brest de Philippe Conticini (réécrire) ; Religieuses, salambos, Saint-Honoré et autres choux (créer) | Fait (23/12/2026) |
 | Gâteaux de voyage | Financier roquette de Pierre Gagnaire (réécrire) | Fait (23/12/2026) |
-| Gâteaux de voyage | Cakes et quatre-quarts ; Madeleines, financiers, pain de Gênes (créer) | À créer |
-| Petits fours et mignardises | Petits fours secs (tuiles, langues de chat, sablés) ; Macarons ; Petits fours frais et moelleux (créer) | À créer |
-| Gâteaux de ménage | Gâteaux de ménage et de famille : yaourt, marbré, fondant au chocolat, clafoutis, far (créer) | À créer |
+| Gâteaux de voyage | Cakes et quatre-quarts ; Madeleines, financiers et petits moelleux ; financier roquette de Gagnaire | Fait (23/12) |
+| Petits fours et mignardises | Petits fours secs ; macaron Infiniment chocolat de Pierre Hermé (petits moelleux : fiche madeleines-financiers) | Fait (23/12) |
+| Gâteaux de ménage | Gâteaux de famille (clafoutis, far, flaugnarde) ; quatre-quarts et marbré dans cakes-quatre-quarts | Fait (23/12) |
 
 ## 2. Cahier des charges — le contenu
 
@@ -406,6 +406,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 23/12/2026 | 4 | Pâtisserie › Tartes, choux et gâteaux terminée : cakes et quatre-quarts, madeleines et financiers, petits fours secs, macaron Infiniment chocolat de Pierre Hermé (fidèle), gâteaux de famille |
 | 23/12/2026 | 4 | Pâtisserie › Tartes, choux et gâteaux, lot 1 : inventaire (14 fiches) et 9 fiches : Les tartes (technique), Tarte aux pommes et Tarte au citron meringuée (refaites, recettes de référence), Éclairs (refaite, proportions du CAP), Religieuses et autres choux, Paris-Brest (refait sans source interdite), Paris-Brest de Conticini et Financier roquette de Gagnaire (refaites, recettes fidèles) (sources : Meilleur du Chef, Éduscol, Delagrave, académie de Versailles, Gault&Millau, Guide Michelin, maison Conticini) |
 | 23/12/2026 | 4 | Pâtisserie › Entremets : inventaire et 8 fiches : Monter un entremets, Les finitions, Bavarois et mousses (refaite), Les charlottes, Le fraisier, La forêt-noire, L'opéra, Les entremets de pâtissiers modernes (sources : Escoffier, École Valrhona, Callebaut, Meilleur du Chef, Éduscol, Gault&Millau, code alimentaire allemand). Partie complète |
 | 23/12/2026 | 4 | Pâtisserie › Glaces et desserts glacés : inventaire (9 fiches) et 7 fiches : Faire des glaces et des sorbets (refaite), Équilibrer une glace, Les crèmes glacées, Sorbets et granités, Sorbet au chocolat de Pierre Hermé (refaite, recette fidèle), Bombes et parfaits, Coupes glacées (sources : Escoffier, Valrhona, Guide Michelin, académie de Bordeaux, Reporter Gourmet). En attente : la glace vanille de Gaudin (portrait) et le sorbet citron vert-basilic (source) |

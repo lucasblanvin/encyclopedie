@@ -9882,6 +9882,48 @@
      "titre": "Gâteaux de voyage",
      "fiches": [
       {
+       "id": "cakes-quatre-quarts",
+       "titre": "Cakes et quatre-quarts : les pâtes crémées",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "La pâte crémée (beurre et sucre crémés, œufs, farine) : le quatre-quarts à poids égaux d'œufs, de sucre, de beurre et de farine (recette du chef Philippe, blancs montés à part, 40 à 45 min à 180-200 °C), le cake aux fruits et ses dérivés, la cuisson en moule à cake, la fente du dessus, et la conservation des gâteaux de voyage.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 718,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "madeleines-financiers",
+       "titre": "Madeleines, financiers et petits moelleux",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les petits gâteaux de voyage : la madeleine (œufs et sucre, farine, levure, beurre fondu ; pâte reposée au froid, choc thermique pour la bosse : recettes de l'EHL et du chef Philippe), le financier (blancs, sucre glace, poudre d'amandes, peu de farine, beurre noisette), les moelleux à la frangipane, les moules et la cuisson.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 721,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
        "id": "financier-roquette-gagnaire",
        "titre": "Financier roquette de Pierre Gagnaire",
        "type": "recette",
@@ -9905,12 +9947,70 @@
     {
      "id": "petits-fours",
      "titre": "Petits fours et mignardises",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "petits-fours-secs",
+       "titre": "Les petits fours secs : langues de chat, tuiles, éponges, sablés",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les petits fours secs du CAP Pâtissier : langues de chat (blancs, sucre, beurre, farine à poids égaux), tuiles aux amandes (blancs, sucre, un peu de beurre et de farine, amandes effilées, façonnées chaudes sur un rouleau), éponges, sablés et petits fours poches ; le dressage, la cuisson courte et la conservation au sec.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 722,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "macaron-infiniment-chocolat-herme",
+       "titre": "Macaron Infiniment chocolat de Pierre Hermé",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Les coques au chocolat (tant pour tant de poudre d'amande et de sucre glace, pâte de cacao, meringue au sucre cuit à 118 °C, macaronnage) et une ganache au chocolat noir à 64 % : 72 macarons, croûtés 30 minutes, cuits 12 à 13 minutes à 180 °C, puis 24 heures au froid. Recette fidèle de Pierre Hermé publiée par le Guide Michelin.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 720,
+       "difficulte": 4,
+       "fidelite": "fidele",
+       "marques": [
+        "chefrec",
+        "BP"
+       ],
+       "publie": "2026-12-23"
+      }
+     ]
     },
     {
      "id": "gateaux-menage",
      "titre": "Gâteaux de ménage",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "gateaux-de-famille",
+       "titre": "Les gâteaux de famille : clafoutis, far, flans aux fruits",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les gâteaux de ménage à pâte liquide cuite au four : le clafoutis aux cerises entières (recette Hachette : 3 œufs, farine et poudre d'amandes, lait et crème, 40 min à 200 °C), le far breton aux pruneaux (moins ferme qu'un flan), la flaugnarde et les flans aux fruits ; et les gâteaux du goûter (quatre-quarts, marbré, cake) renvoyés à leurs fiches.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 719,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "classique"
+       ],
+       "publie": "2026-12-23"
+      }
+     ]
     }
    ]
   },
@@ -14562,7 +14662,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 229 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 232 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14595,7 +14695,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 191 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 195 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14606,7 +14706,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 124 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 125 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14617,7 +14717,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 123 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14639,7 +14739,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 200 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 203 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -14672,7 +14772,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 155 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 156 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

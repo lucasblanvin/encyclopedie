@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 191 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 195 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -20,6 +20,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Faisander** (en : *to hang game*) : Laisser mûrir le gibier pour lui donner du goût. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
 - **Faisselle** : Moule percé ; fromage frais vendu dedans. → [Les fromages frais : fromage blanc, faisselle, petits-suisses](fiche:fromages-frais), [Le mâconnais (AOP)](fiche:maconnais)
 - **Fanes** (en : *greens, tops*) : Feuilles qui surmontent la racine (carotte, radis, navet). → [Les légumes racines et tubercules](fiche:legumes-racines)
+- **Far** : Gâteau breton à la pâte de flan farinée, souvent aux pruneaux. → [Les gâteaux de famille : clafoutis, far, flans aux fruits](fiche:gateaux-de-famille)
 - **Farce** (en : *stuffing, forcemeat*) : Hachis assaisonné pour garnir ou lier. → [Les farces : familles, règles et usages](fiche:farces), [Le quatre-épices](fiche:quatre-epices)
 - **Farce à gratin** : Foies, lard et veau saisis et pilés. → [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin)
 - **Farce fine** : Farce lisse de chair blanche. → [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
@@ -61,6 +62,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Flamiche** : Tarte du Nord, aux poireaux ou au maroilles. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
 - **Flanchet** : Partie mince du ventre. → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
 - **Flanchets** : Bavettes de la selle. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
+- **Flaugnarde** : Clafoutis aux autres fruits. → [Les gâteaux de famille : clafoutis, far, flans aux fruits](fiche:gateaux-de-famille)
 - **Fleur comestible** (en : *edible flower*) : Fleur produite pour être mangée. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Fleur de sel** : Cristaux qui se forment à la surface. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande), [Sorbet au chocolat de Pierre Hermé](fiche:sorbet-chocolat-herme)
 - **Fleur de thym** : Thym émietté avec ses fleurs. → [Le thym](fiche:thym)
@@ -135,6 +137,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gastéropode** (en : *gastropod*) : Mollusque à une coquille spiralée ou à pied large (bulot, bigorneau, ormeau). → [Les autres coquillages : oursins, bulots, bigorneaux, couteaux, ormeaux](fiche:autres-coquillages), [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit)
 - **Gastrique** : Caramel décuit au vinaigre. → [Les vinaigres](fiche:les-vinaigres)
 - **Gastronomie moléculaire** : Étude scientifique des transformations des aliments en cuisine (Hervé This). → [Pierre Gagnaire](fiche:pierre-gagnaire)
+- **Gâteau de ménage** : Gâteau de famille simple. → [Les gâteaux de famille : clafoutis, far, flans aux fruits](fiche:gateaux-de-famille)
+- **Gâteau de voyage** : Gâteau sec qui se garde plusieurs jours. → [Cakes et quatre-quarts : les pâtes crémées](fiche:cakes-quatre-quarts)
 - **Gaufrette** : Rondelle quadrillée à la mandoline. → [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
 - **Gavage** : Engraissement des canards et des oies pour le foie gras. → [Déveiner un foie gras et le préparer : terrine, escalopes poêlées](fiche:deveiner-foie-gras)
 - **Gélatinisation** : Gonflement de l'amidon dans l'eau chaude. → [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
