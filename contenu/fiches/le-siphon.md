@@ -1,74 +1,110 @@
 ---
 id: le-siphon
 type: technique
-titre: Le siphon et les espumas
+charte: 2
+titre: "Le siphon : espumas et mousses"
 niveau: BP
 difficulte: 2
-resume: Le principe du siphon (gaz N2O sous pression), l'invention de l'espuma par Ferran Adrià en 1994, les bases (crème, gélatine, blancs, purée), le remplissage, les cartouches, l'usage chaud ou froid, les erreurs à éviter et les règles d'hygiène.
+badges: [examen]
+resume: "Le siphon de cuisine : bouteille sous pression de protoxyde d'azote (N2O) qui transforme une préparation en mousse légère ; les espumas de Ferran Adrià (1994), ce qui fait tenir la mousse (gras, gélatine, blancs, amidon), le déroulé, les espumas chaudes et froides, les erreurs et l'hygiène."
 saisons: [toute-annee]
-allergenes: []
-classement: Savoir-faire › Cuisine moderne › Appareils modernes
-tags: [siphon, espuma, mousse, cuisine-moderne, adria, appareil, technique]
+allergenes: [lait, oeufs]
+tags: [siphon, espuma, mousse, N2O, cuisine moderne, examen]
 ---
-## Le principe
+Le **siphon** est une bouteille en inox fermée par une tête munie d'un levier et d'une douille. On y verse une préparation, on y injecte du **protoxyde d'azote** (N2O), on secoue : quand la pression chute à la sortie, le gaz forme des milliers de petites bulles. Le siphon servait à la crème chantilly ; en **1994**, Ferran Adrià l'a détourné pour faire des **espumas** de légumes, de fruits ou de fromage.
 
-Le **siphon** est une bouteille en inox fermée par une tête munie d'un levier et d'une douille. On y verse une préparation liquide, on y injecte du **protoxyde d'azote** (N2O) avec une cartouche, puis on secoue. Sous pression, le gaz se dissout dans le liquide ; quand on appuie sur le levier, la préparation sort, la pression chute d'un coup et le gaz forme des milliers de petites bulles : c'est une mousse très légère, l'**espuma** (« mousse » en espagnol).
+## Pourquoi ça marche {.science}
 
-## Un peu d'histoire {.histoire}
-
-Le siphon servait d'abord à la crème chantilly. En **1994**, le chef catalan **Ferran Adrià** (restaurant elBulli, à Roses) l'a détourné pour faire des mousses de légumes, de fruits, de fromage, sans œufs ni crème montée : les **espumas**. L'idée lui serait venue en regardant un jus de fruit dans un café. Le siphon est devenu l'un des symboles de la cuisine contemporaine. Son premier plat célèbre de ce type : une espuma de haricots blancs aux oursins.
+- **Sous pression**, le N2O se dissout dans le liquide, surtout dans la matière grasse ; à la sortie, il se libère en bulles.
+- **Il faut retenir les bulles** : matière grasse (crème à 30-35 %, fromage), gélatine (4 à 8 g par litre, académie de Versailles), protéines des blancs, amidon d'une purée.
+- **Le froid** raffermit la crème et la gélatine : l'espuma froide se tient mieux.
 
 ## Ce qui fait tenir une espuma
 
-Le gaz seul ne suffit pas : il faut quelque chose qui **retienne les bulles**.
+| Base | Usage |
+| --- | --- |
+| Crème liquide, fromage | La plus simple, froide ou chaude |
+| Gélatine (4 à 8 g/L) | Jus, fruits, espumas froides |
+| Blancs d'œufs (pasteurisés) | Mousses légères |
+| Amidon d'une purée (pomme de terre, céleri) | Espumas chaudes |
 
-- **La matière grasse** : crème liquide à 30-35 %, fromage. C'est la base la plus simple.
-- **La gélatine** (4 à 8 g par litre) : la mousse se tient mieux, surtout pour les jus et les fruits. Voir [les gélifiants](fiche:gelifiants).
-- **Les blancs d'œufs** : leurs protéines stabilisent la mousse (à utiliser pasteurisés).
-- **L'amidon** d'une purée (pomme de terre, céleri) : pour les espumas chaudes.
+## Matériel
 
-## Le déroulé
+- **Siphon** inox avec douilles, **cartouches de N2O** (jamais de CO2, réservé à l'eau gazeuse).
+- **Chinois** ou passoire fine, **bain-marie** pour les espumas chaudes.
 
-1. **Préparer** la base, l'assaisonner un peu plus fort que voulu (le froid et l'air atténuent le goût).
-2. **Passer au chinois** ou à la passoire fine : un morceau bouche la douille.
-3. **Remplir** sans dépasser le **niveau maximal** indiqué sur le siphon (souvent les deux tiers).
-4. **Visser** la tête, **charger** une cartouche de N2O (deux pour un grand siphon ou une base épaisse, selon le fabricant), **secouer** vigoureusement.
-5. **Reposer** : au froid (au moins 2 h si la base contient de la gélatine) ou au **bain-marie** pour une espuma chaude (sans dépasser la température donnée par le fabricant).
-6. **Servir** tête en bas, en tenant le siphon bien vertical ; secouer de nouveau si besoin.
+## Les gestes pas à pas
 
-## Erreurs à éviter
+1. **Préparer** la base, l'assaisonner un peu plus fort (le froid et l'air atténuent le goût).
+2. **Passer au chinois** : un morceau bouche la douille.
+3. **Remplir** sans dépasser le niveau maximal du siphon.
+4. **Visser**, **charger** une ou deux cartouches selon le fabricant, **secouer** vigoureusement.
+5. **Reposer** au froid (au moins 2 h avec de la gélatine) ou au bain-marie pour une espuma chaude, sans dépasser la température du fabricant.
+6. **Servir** tête en bas, siphon bien vertical, au dernier moment.
 
-- Utiliser une cartouche de CO2 (pour l'eau gazeuse) : elle donne un goût acide et pétillant. Toujours du **N2O**.
-- Trop remplir : la mousse sort liquide.
-- Servir trop à l'avance : une espuma retombe vite une fois dressée ; la pocher au dernier moment.
-- Ouvrir le siphon sous pression : vider d'abord tout le gaz en appuyant sur le levier, tête en haut.
+## Critères de réussite {.criteres}
+
+- **Mousse** légère, régulière, qui se tient.
+- **Goût** net, assaisonnement juste.
+- **Dressage** au dernier moment.
 
 ## Hygiène {.hygiene}
 
-Le siphon garde au froid et à l'abri de l'air, mais il contient souvent de la crème, du fromage ou des œufs, consommés sans recuisson. Utiliser des **blancs pasteurisés**, garder le siphon entre 0 et +3 °C, le consommer dans la journée et le démonter entièrement pour le laver (tête, joint, douille). Une espuma chaude se maintient au bain-marie à **+63 °C** au moins. Voir [les températures réglementaires](fiche:temperatures-reglementaires).
+| Point | Règle | Pourquoi |
+| --- | --- | --- |
+| Blancs | Pasteurisés | Consommés sans cuisson |
+| Température | Froid entre 0 et +3 °C, ou chaud à +63 °C au moins | Préparations à risque |
+| Durée | Dans la journée | Crème, fromage, œufs |
+| Nettoyage | Démonter tête, joint, douille | Résidus |
+| Sécurité | Vider le gaz, tête en haut, avant d'ouvrir | Pression |
 
-## Une recette
+## Recettes d'application {.application}
 
-- [Chèvre, petits pois, algues et ciboulette de Maxime Bouttier](fiche:siphon-chevre-bouttier) : siphon au chèvre frais, crème et blancs.
+- [Le chèvre au siphon de Maxime Bouttier](fiche:siphon-chevre-bouttier) : un siphon au chèvre.
+- [Les petits pois de Stéphanie Le Quellec](fiche:petits-pois-le-quellec) : une écume de jambon.
+- [Les gélifiants](fiche:gelifiants) : la gélatine.
+- [Ferran Adrià](fiche:ferran-adria) : l'inventeur des espumas.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Mousse liquide | Siphon trop rempli, pas assez de gaz ou de gras | Niveau maximal, cartouches du fabricant | Recharger, secouer |
+| Douille bouchée | Base non passée | Chinois | Vider, passer, recharger |
+| Goût acide et pétillant | Cartouche de CO2 | Toujours du N2O | — |
+| Espuma retombée | Dressée trop tôt | Au dernier moment | — |
+
+## À savoir pour l'examen {.examen}
+
+- Expliquer le principe du siphon, citer **Ferran Adrià** et les règles d'hygiène d'une préparation crue aux œufs.
+
+## Questions possibles du jury {.jury}
+
+- **Quel gaz utilise-t-on ?** Le protoxyde d'azote (N2O), jamais le CO2.
+- **Pourquoi passer la base au chinois ?** Pour qu'aucun morceau ne bouche la douille.
+
+## Vocabulaire
+
+- **Espuma** : mousse légère faite au siphon.
+- **N2O** : protoxyde d'azote.
+- **Douille** : embout de sortie du siphon.
+
+## Voir aussi {.voir}
+
+- [Le chèvre au siphon de Maxime Bouttier](fiche:siphon-chevre-bouttier) · [Les gélifiants](fiche:gelifiants) · [La sphérification](fiche:spherification) · [Ferran Adrià](fiche:ferran-adria)
 
 ## À retenir {.retenir}
 
 | Point | Repère |
 | --- | --- |
-| Gaz | Protoxyde d'azote (N2O), jamais de CO2 |
+| Gaz | N2O, jamais de CO2 |
 | Bases | Crème, fromage, gélatine (4-8 g/L), blancs, purée |
-| Remplissage | Passer au chinois ; ne pas dépasser le niveau maximal |
-| Repos | Froid (au moins 2 h avec gélatine) ou bain-marie |
-| Hygiène | Blancs pasteurisés, froid 0 à +3 °C ou chaud à +63 °C, consommer dans la journée |
-
-## À savoir pour l'examen {.examen}
-
-Savoir expliquer le principe du siphon, citer son inventeur en cuisine (Ferran Adrià) et les règles d'hygiène d'une préparation crue aux œufs.
+| Remplissage | Passer au chinois, niveau maximal |
+| Repos | Froid (2 h avec gélatine) ou bain-marie |
+| Hygiène | Blancs pasteurisés ; 0 à +3 °C ou +63 °C ; dans la journée |
 
 ## Sources {.sources}
 
 - Ricardo Cuisine, « The siphon bandwagon » : détournement du siphon par Ferran Adrià en 1994, gaz N2O, passer au chinois, respecter le niveau de remplissage, servir au dernier moment.
-- Foods & Wines from Spain, « Foams » : l'invention des espumas en 1994 et l'anecdote du jus de fruit.
-- Real Academia de Gastronomía (Google Arts & Culture), « Ferran Adrià using a siphon of foams » : le siphon, symbole de la cuisine contemporaine.
-- Wasserstrom, « Espuma foods demystified » : le premier plat, espuma de haricots blancs aux oursins.
-- Académie de Versailles, fiche « Les gélifiants » : gélatine pour espuma, 4 à 8 g par litre.
+- Foods & Wines from Spain (ICEX), « Spherification » et « Foams » : sphérification mise au point par Ferran Adrià et l'équipe d'elBulli en 2003, alginate de sodium et chlorure de calcium ; sphérification inverse pour les produits riches en calcium ; espumas inventées en 1994.
+- Académie de Versailles, hôtellerie-restauration, « Fiche d'analyse technique : les gélifiants » (terminale bac pro cuisine) : origine, mode d'emploi, températures, contraintes et dosages de la gélatine par usage ; agar-agar (environ 4 g/L) ; pectine.

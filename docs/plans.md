@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (23/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; le livre Les techniques est terminé (sauf recettes de chefs en attente de portrait) ; La pâtisserie et la boulangerie › Les bases, Le chocolat, Sucre et confiserie, Glaces et desserts glacés, Entremets, Tartes, choux et gâteaux, Desserts, Boulangerie, Viennoiserie : complètes (sauf recettes de chefs en attente de portrait ou de source, et pains du monde) ; le livre La pâtisserie et la boulangerie est donc terminé ; Les savoir-faire › Charcuterie, Conserves : complètes (sauf recettes d'Olivier Kohen et de Magali Martini, en attente de portrait) ; Fermentation : faite sauf bière, cidre, hydromel et fromagerie maison ; prochain : Cuisine moderne |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (23/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; le livre Les techniques est terminé (sauf recettes de chefs en attente de portrait) ; La pâtisserie et la boulangerie › Les bases, Le chocolat, Sucre et confiserie, Glaces et desserts glacés, Entremets, Tartes, choux et gâteaux, Desserts, Boulangerie, Viennoiserie : complètes (sauf recettes de chefs en attente de portrait ou de source, et pains du monde) ; le livre La pâtisserie et la boulangerie est donc terminé ; Les savoir-faire › Charcuterie, Conserves : complètes (sauf recettes d'Olivier Kohen et de Magali Martini, en attente de portrait) ; Fermentation : faite sauf bière, cidre, hydromel et fromagerie maison ; Cuisine moderne : complète ; Cuisine végétale : complète sauf recettes d'Alexandre L'Horphelin et de Baptiste Berger (en attente de portrait) ; prochain : Cuisine, santé et régimes |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -418,6 +418,27 @@ Portraits ajoutés (Livre VIII) : Raymond Blanc, Gilles Vérot, Arnaud Nicolas, 
 
 Portrait ajouté (Livre VIII › Asie) : Maangchi.
 
+**Les savoir-faire › 4. Cuisine moderne** (inventaire du 24/12/2026)
+
+| Chapitre | Fiches | État |
+| --- | --- | --- |
+| Texturants | Les gélifiants (réécrire) ; La sphérification (créer) | Fait (24/12/2026) |
+| Techniques modernistes | Le siphon (réécrire) ; Chèvre au siphon de Maxime Bouttier (réécrire, fidèle) | Fait (24/12/2026) |
+| Appareils modernes | Les appareils de la cuisine moderne, avec l'azote liquide (créer) | Fait (24/12/2026) |
+| Dressage et création | Dresser et créer un plat (créer) ; Petits pois de Stéphanie Le Quellec (réécrire, fidèle) | Fait (24/12/2026) |
+| Courants modernes | Les courants de la cuisine moderne (créer) ; La cuisine fusion (réécrire) ; Morue noire au miso de Nobu, Galbi jjim de Pierre Sang (réécrire, fidèles) | Fait (24/12/2026) |
+
+**Les savoir-faire › 5. Cuisine végétale** (inventaire du 24/12/2026)
+
+| Chapitre | Fiches | État |
+| --- | --- | --- |
+| Principes | La cuisine végétale (réécrire) | Fait (24/12/2026) |
+| Techniques végétales | Tofu, aquafaba et protéines végétales (créer) | Fait (24/12/2026) |
+| Recettes de chefs | Saint-Jacques d'eryngii de Claire Vallée (réécrire, fidèle) | Fait (24/12/2026) |
+| Recettes de chefs | Rôti de légumes d'Alexandre L'Horphelin, Carotte-dog de Baptiste Berger | En attente de portrait (sources introuvables) |
+
+Portraits ajoutés : Stéphanie Le Quellec et Pierre Sang Boyer (chefs contemporains), Claire Vallée et Maxime Bouttier (nouvelle génération), Nobu Matsuhisa (Asie).
+
 ## 2. Cahier des charges — le contenu
 
 | Domaine | Décision |
@@ -467,6 +488,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 24/12/2026 | 4 | Savoir-faire › Cuisine moderne (gélifiants, sphérification, siphon, appareils et azote liquide, dresser et créer, courants modernes, cuisine fusion) et Cuisine végétale (principes, tofu et aquafaba) ; 5 recettes refaites en fidèles ; 5 portraits (Le Quellec, Matsuhisa, Pierre Sang, Vallée, Bouttier) |
 | 24/12/2026 | 4 | Savoir-faire › Conserves (bocaux, tomates, confitures, confiture de fraises, pickles, oignons rouges) et Fermentation (lactofermenter, koji, yaourts et laits fermentés ; kimchi de Maangchi, myrtilles, vinaigre et kombucha du Noma refaits) ; portrait de Maangchi |
 | 23/12/2026 | 4 | Savoir-faire › Charcuterie : sel et nitrite, salaisons, terrines et pâtés, pâté en croûte, saucisses et boudins, saucisson sec, confits et rillettes, fumage ; 6 recettes refaites (Blanc, Vérot, Nicolas, Le Guen-Geffroy, Meder, magret séché) ; 5 portraits |
 | 23/12/2026 | 4 | Pâtisserie › Boulangerie et Viennoiserie terminées : ingrédients et appellations du pain (décret de 1993), panification, levain, pains spéciaux, pâte levée feuilletée, pains aux raisins et chaussons, brioches et pains au lait ; 8 recettes refaites (Kayser, Grolet, Escoffier) ; portrait d'Éric Kayser |

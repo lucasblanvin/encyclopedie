@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 68 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -14,6 +14,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 ## N
 
+- **N2O** : Protoxyde d'azote. → [Le siphon : espumas et mousses](fiche:le-siphon)
 - **Nacré** : Cuit juste, brillant, légèrement translucide. → [Cuire les poissons : nacré, meunière, pochés, rôtis, grillés](fiche:cuire-poissons), [Les frères Troisgros](fiche:freres-troisgros), [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson), [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
 - **Nacrer** (en : *to toast the rice in fat*) : Enrober le riz cru de matière grasse chaude. → [La cuisson du riz : créole, pilaf, risotto, riz japonais, riz au lait](fiche:cuisson-riz), [Le riz](fiche:riz-produit)
 - **Nage** : Court-bouillon servi avec le produit. → [Les court-bouillons et la nage](fiche:court-bouillon-nage)
@@ -28,10 +29,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Napper** : Recouvrir d'une sauce. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson), [Les tartes : foncer, cuire, garnir](fiche:tartes-techniques)
 - **Nasi lemak** : Riz au lait de coco (Malaisie). → [Le pandan](fiche:pandan)
 - **Nationale 7** : La route des vacances de Paris à la Méditerranée, bordée de grandes tables (Pic, Point à Vienne). → [Anne-Sophie Pic](fiche:anne-sophie-pic)
-- **Naturalité** : Cuisine de Ducasse sans viande, autour des poissons, légumes et céréales. → [Alain Ducasse](fiche:alain-ducasse), [Romain Meder](fiche:romain-meder)
+- **Naturalité** : Cuisine de Ducasse sans viande, autour des poissons, légumes et céréales. → [Alain Ducasse](fiche:alain-ducasse), [Les courants de la cuisine moderne](fiche:courants-cuisine-moderne), [Romain Meder](fiche:romain-meder)
 - **Navarin** (en : *navarin, lamb stew*) : Ragoût d'agneau aux légumes. → [L'agneau et le mouton](fiche:agneau-produit)
 - **Nectar** : Liquide sucré des fleurs. → [Le miel](fiche:le-miel)
-- **Nikkei** : Cuisine des Japonais du Pérou. → [La cuisine fusion](fiche:cuisine-fusion)
+- **Nigari** : Coagulant de l'eau de mer (chlorure de magnésium). → [Tofu, aquafaba et protéines végétales](fiche:proteines-vegetales)
+- **Nikkei** : Cuisine des Japonais du Pérou. → [La cuisine fusion](fiche:cuisine-fusion), [Nobu Matsuhisa](fiche:nobu-matsuhisa)
 - **Nimono** : Mijoté japonais. → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
 - **Niter kibbeh** : Beurre clarifié épicé. → [Le berbéré](fiche:berbere)
 - **Nixtamal** : Maïs cuit à la chaux, prêt à moudre. → [Le Mexique](fiche:mexique)
@@ -44,7 +46,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Nouet** : Sachet de mousseline où l'on enferme des épices. → [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
 - **Nougat** : Pâte de miel et sucre cuits montée aux blancs, garnie de fruits secs. → [Nougats et nougatine](fiche:nougats-nougatine)
 - **Nougatine** : Caramel et amandes abaissé en plaque. → [Nougats et nougatine](fiche:nougats-nougatine), [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)
-- **Nouvelle cuisine** : Mouvement des années 1970 pour une cuisine plus légère. → [Les sauces d'aujourd'hui : jus, émulsions légères, huiles, beurres montés](fiche:sauces-aujourdhui)
+- **Nouvelle Cuisine** : Courant des années 1970 nommé par Gault et Millau. → [Les courants de la cuisine moderne](fiche:courants-cuisine-moderne), [Les sauces d'aujourd'hui : jus, émulsions légères, huiles, beurres montés](fiche:sauces-aujourdhui)
 - **Nouvelle cuisine nordique** : Mouvement scandinave né au début des années 2000, fondé sur les produits locaux et les saisons. → [René Redzepi](fiche:rene-redzepi)
 - **Noyau libre**, **adhérent** (en : *freestone, clingstone*) : Chair qui se détache ou non du noyau. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Nuoc-mâm** : Sauce de poisson vietnamienne. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie)

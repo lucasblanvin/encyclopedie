@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 210 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 214 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -59,6 +59,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fileter** : Lever les filets. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets)
 - **Filière en bronze** (en : *bronze die*) : Filière qui donne une surface rugueuse. → [Les pâtes sèches](fiche:pates-seches-produit)
 - **Filmer au contact** : Poser le film sur la surface même. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
+- **Financement participatif** : Projet financé par de nombreux particuliers. → [Claire Vallée](fiche:claire-vallee)
 - **Financier** : Petit gâteau à la poudre d'amande et au beurre. → [Financier roquette de Pierre Gagnaire](fiche:financier-roquette-gagnaire)
 - **Fines herbes** : Persil, cerfeuil, ciboulette, estragon. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Le cerfeuil](fiche:cerfeuil), [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france)
 - **Finocchiona** : Salami toscan au fenouil. → [Les graines de fenouil](fiche:graines-fenouil)
@@ -97,7 +98,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Forestière** (en : *forestière, with mushrooms*) : Garniture aux champignons. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Forêt-noire** : Gâteau au chocolat, crème, kirsch et cerises. → [La forêt-noire](fiche:foret-noire)
 - **Four à raclette** : Appareil qui chauffe la demi-meule. → [La raclette du Valais (AOP)](fiche:raclette-du-valais)
-- **Four mixte** : Four combinant chaleur sèche et vapeur. → [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur)
+- **Four mixte** : Four qui associe chaleur sèche et vapeur. → [Les appareils de la cuisine moderne](fiche:appareils-cuisine-moderne), [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur)
 - **Fourchette à découper** : Grande fourchette à deux dents. → [Découper une volaille cuite : poulet rôti, canard, en cuisine ou en salle](fiche:decouper-volaille-cuite)
 - **Fourme** : Nom ancien des grands fromages d'Auvergne (du latin *forma*, moule). → [Le cantal ou fourme de Cantal (AOP)](fiche:cantal), [La fourme d'Ambert (AOP)](fiche:fourme-d-ambert)
 - **Fraise** (en : *caul, mesentery*) : Mésentère (membrane de l'intestin) du veau. → [Les abats](fiche:abats)
@@ -132,6 +133,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gaeng** : Curry, plat en sauce. → [La Thaïlande](fiche:thailande)
 - **Gaiwan** : Tasse chinoise à couvercle pour infuser. → [Le thé](fiche:le-the)
 - **Galantine** : Volaille désossée, farcie, roulée, pochée, servie froide. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere), [Les farces : familles, règles et usages](fiche:farces)
+- **Galbi** : Côtes de bœuf. → [Galbi jjim, côtes de bœuf braisées à la coréenne sur lentilles au kimchi de Pierre Sang Boyer](fiche:galbi-jjim-pierre-sang), [Pierre Sang Boyer](fiche:pierre-sang-boyer)
 - **Galette** : Crêpe de sarrasin, salée. → [Pâtes à crêpes, à gaufres, à beignets et à frire](fiche:pate-crepes-frire)
 - **Gamme** (en : *product range by processing level*) : Degré de préparation d'un produit vendu (frais, conserve, surgelé, prêt à l'emploi, cuit). → [Les familles de légumes](fiche:legumes-familles)
 - **Ganache** : Émulsion de chocolat et de crème (parfois de beurre). → [Les ganaches : de pâtisserie et de confiserie](fiche:ganache-chocolat)
@@ -145,7 +147,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Garum** : Sauce de poisson romaine. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie), [Le koji : cultiver Aspergillus oryzae](fiche:le-koji), [René Redzepi](fiche:rene-redzepi)
 - **Gastéropode** (en : *gastropod*) : Mollusque à une coquille spiralée ou à pied large (bulot, bigorneau, ormeau). → [Les autres coquillages : oursins, bulots, bigorneaux, couteaux, ormeaux](fiche:autres-coquillages), [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit)
 - **Gastrique** : Caramel décuit au vinaigre. → [Les vinaigres](fiche:les-vinaigres)
-- **Gastronomie moléculaire** : Étude scientifique des transformations des aliments en cuisine (Hervé This). → [Pierre Gagnaire](fiche:pierre-gagnaire)
+- **Gastronomie moléculaire** : Science des transformations culinaires. → [Les courants de la cuisine moderne](fiche:courants-cuisine-moderne), [Pierre Gagnaire](fiche:pierre-gagnaire)
 - **Gâteau de ménage** : Gâteau de famille simple. → [Les gâteaux de famille : clafoutis, far, flans aux fruits](fiche:gateaux-de-famille)
 - **Gâteau de voyage** : Gâteau sec qui se garde plusieurs jours. → [Cakes et quatre-quarts : les pâtes crémées](fiche:cakes-quatre-quarts)
 - **Gaufrette** : Rondelle quadrillée à la mandoline. → [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
@@ -153,10 +155,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gélatinisation** : Gonflement de l'amidon dans l'eau chaude. → [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
 - **Gelée** : Bouillon gélifié coulé dans le pâté. → [Le pâté en croûte : pâte, farce, montage, cuisson, gelée](fiche:pate-en-croute)
 - **Gelée** ou **aspic** (en : *aspic jelly*) : Fond riche en gélatine, clarifié. → [La gelée ordinaire et la clarification](fiche:gelees-clarification)
+- **Gélifiant** : Produit qui transforme un liquide en gel. → [Les gélifiants : gélatine, agar-agar, pectine](fiche:gelifiants)
 - **Générateur de fumée froide** : Appareil où la sciure se consume lentement. → [Fumer à froid et à chaud](fiche:fumage)
 - **Genévrier** : Arbuste qui donne le genièvre. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines), [Le genièvre](fiche:genievre)
 - **Genièvre** : Baie d'un conifère, aromate du gibier. → [Les autres fonds bruns : volaille, agneau, gibier](fiche:fonds-bruns-volaille-gibier), [Pâté de campagne de Raymond Blanc](fiche:pate-de-campagne-blanc)
 - **Génoise** : Biscuit léger d'œufs entiers et de sucre montés au bain-marie, puis de farine. → [Génoise](fiche:genoise)
+- **Géosmine** : Molécule de l'odeur de terre après la pluie (repère du manuel). → [Maxime Bouttier](fiche:maxime-bouttier)
 - **Geotrichum** : Levure qui forme la croûte de nombreux fromages lactiques. → [Le pérail (IGP)](fiche:perail)
 - **Gerle** : Cuve en bois où l'on reçoit et caille le lait. → [Le salers (AOP)](fiche:salers)
 - **Germe** (en : *germ*) : Partie du grain qui donnerait la plante. → [Céréales, farines et amidons](fiche:farines-cereales)

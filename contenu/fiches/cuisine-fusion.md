@@ -1,83 +1,104 @@
 ---
 id: cuisine-fusion
-type: article
-titre: La cuisine fusion
+type: technique
+charte: 2
+titre: "La cuisine fusion"
 niveau: BP
-resume: "Ce qu'est la cuisine fusion, ses origines (les cuisines de métissage nées des migrations, puis la fusion des années 1980 en Californie), ses grands noms (Nobu Matsuhisa, Roy Choi, Pierre Sang Boyer…), et comment associer deux cuisines sans faire n'importe quoi."
+difficulte: 2
+resume: "La cuisine fusion : associer dans un plat produits, techniques ou assaisonnements de plusieurs traditions ; les fusions historiques (nikkei, chifa, créole, yōshoku), la fusion des chefs (Californie des années 1980, Nobu Matsuhisa, Pierre Sang Boyer), une méthode pour réussir, les associations qui marchent et les allergènes cachés."
 saisons: [toute-annee]
-tags: [fusion, métissage, nikkei, Nobu, Californie, franco-japonais, franco-coréen, créativité]
+allergenes: [soja, sesame, poissons, gluten]
+tags: [cuisine fusion, nikkei, Nobu, Pierre Sang, création, allergènes]
 ---
-La **cuisine fusion** associe, dans un même plat, des **produits**, des **techniques** ou des **assaisonnements** venus de traditions culinaires différentes. Le mot a parfois mauvaise réputation, parce qu'il a servi à vendre des mélanges sans logique. Bien faite, la fusion est au contraire l'une des sources de création les plus riches de la cuisine actuelle.
+La **cuisine fusion** associe, dans un même plat, des **produits**, des **techniques** ou des **assaisonnements** venus de traditions différentes. Mal faite, elle empile des ingrédients exotiques ; bien faite, elle est l'une des sources de création les plus riches. Les courants dans lesquels elle s'inscrit sont dans [Les courants de la cuisine moderne](fiche:courants-cuisine-moderne).
 
-## Les fusions qu'on n'appelle pas fusion
+## Pourquoi ça marche {.science}
 
-Beaucoup de cuisines « traditionnelles » sont en réalité nées d'une rencontre :
+- **Un point commun** entre deux cuisines permet la rencontre : un produit (le bœuf braisé), une technique (la marinade), une saveur (l'umami du parmesan et du miso).
+- **L'équilibre des saveurs** (sel, sucre, acide, amer, umami, gras, piquant) est le même partout : c'est lui qui guide les associations.
+- **Beaucoup de cuisines « traditionnelles » sont déjà des fusions**, nées de migrations.
 
-- **Nikkei** (Pérou) : la cuisine des immigrés japonais au Pérou, depuis la fin du XIXe siècle ; poissons crus marinés au citron vert (tiradito), sauce soja et piments ají.
-- **Chifa** (Pérou) : la cuisine sino-péruvienne (lomo saltado, riz sauté).
-- **Cuisine créole** (Antilles, Réunion, Louisiane) : Afrique, Europe, Inde, Amérindiens.
-- **Tex-Mex**, **cuisine anglo-indienne** (curry en poudre, voir [les mélanges d'Asie](fiche:melanges-asie)), **cuisine vietnamienne** marquée par la France (bánh mì, café au lait concentré), **yōshoku** japonais (curry japonais, tonkatsu), **cuisine brésilienne** (voir [le Brésil](fiche:bresil)).
+## Les fusions historiques
+
+| Cuisine | Rencontre (repères du manuel) |
+| --- | --- |
+| **Nikkei** (Pérou) | Immigrés japonais et produits péruviens : poissons crus au citron vert, sauce soja, piments ají ; Nobu Matsuhisa y a appris son style |
+| **Chifa** (Pérou) | Cuisine sino-péruvienne |
+| **Créole** (Antilles, Réunion, Louisiane) | Afrique, Europe, Inde, Amérindiens |
+| **Yōshoku** (Japon) | Plats japonais d'inspiration occidentale (curry japonais, tonkatsu) |
+| **Vietnam** | Influence française (bánh mì) |
 
 ## La fusion des chefs
 
-- Dans les **années 1980**, en **Californie**, des chefs comme **Wolfgang Puck** associent techniques françaises et produits asiatiques ; à Hawaï, la *Pacific Rim cuisine* mêle Asie et produits locaux.
-- **Nobu Matsuhisa**, chef japonais passé par le Pérou et l'Argentine avant de s'installer à Los Angeles, crée une cuisine japonaise mêlée d'influences sud-américaines ; sa [morue noire au miso](fiche:black-cod-miso-nobu) devient l'un des plats les plus copiés au monde.
-- **Roy Choi** lance à Los Angeles, en 2008, le camion **Kogi** et ses **tacos au bœuf coréen**, qui popularisent la fusion coréano-mexicaine dans la street food.
-- **En France**, la rencontre est surtout **franco-japonaise** (de nombreux chefs japonais sont formés dans la tradition française et y intègrent leurs produits : yuzu, miso, dashi) et **franco-coréenne**, avec **Pierre Sang Boyer**, né en Corée et adopté en Auvergne, qui mêle les deux cuisines (voir son [galbi jjim aux lentilles et au kimchi](fiche:galbi-jjim-pierre-sang)).
+- **Nobu Matsuhisa**, formé au sushi à Tokyo, passé par le Pérou et l'Argentine, ouvre Matsuhisa à Beverly Hills en 1987 ; sa morue noire au miso est copiée dans le monde entier (voir [La morue noire au miso de Nobu](fiche:black-cod-miso-nobu)).
+- **En France**, la rencontre est souvent franco-japonaise et franco-coréenne : **Pierre Sang Boyer**, né à Séoul et grandi en Haute-Loire, marie bœuf braisé coréen et lentilles du Puy (voir [Le galbi jjim de Pierre Sang](fiche:galbi-jjim-pierre-sang)).
 
-## Réussir une fusion
+## Matériel
 
-1. **Connaître les deux cuisines** de l'intérieur : leurs produits, leurs techniques, leur logique d'assaisonnement. On ne détourne bien que ce qu'on maîtrise.
-2. **Partir d'un point commun** : un même produit (le bœuf braisé du bourguignon et du galbi jjim coréen), une même technique (la marinade, le braisage), une même saveur (l'umami du parmesan et du miso, l'acidité du citron vert et du vinaigre).
-3. **Une idée par plat** : une ou deux associations fortes, pas un catalogue d'ingrédients exotiques.
-4. **Respecter l'équilibre** des saveurs : sel, sucre, acide, amer, umami, gras, piquant ; et des textures.
-5. **Nommer honnêtement** : ne pas appeler « ramen » ou « bourguignon » un plat qui n'en garde rien ; préférer « inspiré de », « façon ».
-6. **Respecter les cultures** : s'intéresser à l'histoire des plats et créditer les traditions dont on s'inspire.
+- Le matériel des deux cuisines : wok, cuiseur à riz, mortier, et les outils classiques français.
 
-## Les associations qui marchent
+## Les gestes pas à pas
 
-| Produit ou technique | Rencontre |
-| --- | --- |
-| Miso, sauce soja, dashi | Beurre, crème, sauces françaises, poissons, légumes rôtis |
-| Yuzu, citron vert, combava | Desserts français, beurre blanc, vinaigrettes |
-| Kimchi, gochujang | Lentilles, porc, fromages, sandwichs |
-| Piments ají, leche de tigre | Poissons crus à la japonaise |
-| Épices indiennes | Gibier, beurre noisette, pâtisserie |
-| Techniques françaises (sauces émulsionnées, fonds) | Produits d'Asie, d'Afrique, d'Amérique latine |
+1. **Connaître les deux cuisines** de l'intérieur : produits, techniques, logique d'assaisonnement.
+2. **Partir d'un point commun** : produit, technique ou saveur.
+3. **Une idée par plat** : une ou deux associations fortes.
+4. **Équilibrer** saveurs et textures.
+5. **Nommer honnêtement** : « inspiré de », « façon ».
+6. **Respecter et créditer** les traditions dont on s'inspire.
 
-## Hygiène et allergènes {.hygiene}
+## Critères de réussite {.criteres}
 
-- Les produits d'autres cuisines apportent de nouveaux **allergènes** à signaler : **soja** (miso, sauce soja), **sésame**, **arachide**, **poissons** et **crustacés** cachés (sauce de poisson, pâte de crevettes, dashi), **gluten** (sauce soja, miso d'orge), **céleri**, **moutarde**.
-- Les **produits crus** (poissons pour tiradito, ceviche, sashimi) demandent une qualité et une maîtrise de la chaîne du froid irréprochables, et le traitement par congélation contre les parasites selon le cas (voir [les températures réglementaires](fiche:temperatures-reglementaires)).
-- Les **fermentations** (kimchi, miso) et les **marinades longues** se conservent au froid et se tracent.
+- **Une idée claire**, compréhensible au goût.
+- **Équilibre** des saveurs.
+- **Respect** des produits et des cultures.
 
-## Erreurs à éviter
+## Hygiène {.hygiene}
 
-- Ajouter de la sauce soja ou du wasabi « pour faire fusion ».
-- Empiler les influences jusqu'à ce que le plat n'ait plus d'identité.
-- Utiliser un produit sans connaître son goût ni son usage d'origine.
+| Point | Règle | Pourquoi |
+| --- | --- | --- |
+| Allergènes cachés | Soja (miso, sauce soja), sésame, arachide, poissons et crustacés (sauce de poisson, dashi), gluten (sauce soja, miso d'orge) | Règlement (UE) n° 1169/2011 |
+| Poissons crus | Qualité, froid, congélation préalable selon le cas | Parasites |
+| Fermentations | Au froid, tracées | Sécurité |
+
+## Recettes d'application {.application}
+
+- [La morue noire au miso de Nobu](fiche:black-cod-miso-nobu) : Japon et Amérique.
+- [Le galbi jjim de Pierre Sang](fiche:galbi-jjim-pierre-sang) : Corée et Auvergne.
+- [Le kimchi de Maangchi](fiche:kimchi-maangchi) : un produit coréen à associer.
+- [Le Japon](fiche:japon) : les produits japonais.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Plat sans identité | Trop d'influences | Une idée par plat | — |
+| Sauce soja « pour faire fusion » | Produit utilisé sans le connaître | Comprendre son usage d'origine | — |
+| Allergène non signalé | Ingrédient caché | Fiche technique, information | — |
 
 ## Vocabulaire
 
 - **Nikkei** : cuisine des Japonais du Pérou.
 - **Chifa** : cuisine sino-péruvienne.
 - **Yōshoku** : plats japonais d'inspiration occidentale.
-- **Pacific Rim** : cuisine du Pacifique mêlant Asie, Amériques et Océanie.
+- **Umami** : cinquième saveur, savoureuse (miso, parmesan).
+
+## Voir aussi {.voir}
+
+- [Les courants de la cuisine moderne](fiche:courants-cuisine-moderne) · [Nobu Matsuhisa](fiche:nobu-matsuhisa) · [Pierre Sang Boyer](fiche:pierre-sang-boyer) · [La morue noire au miso de Nobu](fiche:black-cod-miso-nobu)
 
 ## À retenir {.retenir}
 
 | Point | Repère |
 | --- | --- |
-| Définition | Associer produits, techniques ou assaisonnements de plusieurs traditions |
-| Fusions historiques | Nikkei, chifa, créole, tex-mex, anglo-indien, vietnamien, yōshoku |
-| Chefs | Wolfgang Puck, Nobu Matsuhisa, Roy Choi, Pierre Sang Boyer |
-| Méthode | Maîtriser les deux cuisines, un point commun, une idée par plat, l'équilibre |
-| Allergènes | Soja, sésame, arachide, poissons et crustacés cachés, gluten |
+| Définition | Produits, techniques, assaisonnements de plusieurs traditions |
+| Historiques | Nikkei, chifa, créole, yōshoku |
+| Chefs | Nobu Matsuhisa, Pierre Sang Boyer |
+| Méthode | Maîtriser, point commun, une idée, équilibre |
+| Allergènes | Soja, sésame, arachide, poissons cachés, gluten |
 
 ## Sources {.sources}
 
-- Saveur, « Nobu's Miso-Marinated Black Cod » : Nobu Matsuhisa, chef de Matsuhisa (Los Angeles, Aspen) et de Nobu (New York, Londres).
-- Eric Ripert, *Seafood Simple* (extrait, AARP) : Nobu Matsuhisa a rendu populaire la morue noire au miso aux États-Unis.
-- *Gault&Millau*, fiche de Pierre-Sang Boyer : finaliste de *Top Chef* 2011, origine coréenne, restaurants à Paris.
-- Brut, « Le bibimbap du chef Pierre Sang » (2020) : né en Corée du Sud, adopté et arrivé en France à 7 ans, grandi en Auvergne.
-- Fiches du manuel : [le Japon](fiche:japon), [le kimchi de Maangchi](fiche:kimchi-maangchi), [les mélanges d'épices d'Asie](fiche:melanges-asie).
+- Penguin Random House, notice « Nobuyuki Matsuhisa » : né à Saitama, formé au sushi à Tokyo (Matsuei Sushi) ; restaurants au Pérou, en Argentine et en Alaska ; Matsuhisa à Beverly Hills en 1987 ; Robert De Niro le convainc d'ouvrir Nobu à New York.
+- Gault&Millau, « Pierre Sang Boyer » : né à Séoul en 1980, adopté vers 7 ans, grandi à Lantriac (Haute-Loire) ; CAP, BEP, bac pro, BTS ; Club Gascon à Londres (2003) ; Opéra de Lyon ; finaliste de *Top Chef* 2011 ; Pierre Sang in Oberkampf (2012), on Gambey (2014), Signature (2017).
+- *Saveur*, « Nobu's Miso-Marinated Black Cod » : Nobu Matsuhisa, chef de Matsuhisa et de Nobu.
+- *Brut*, « Le bibimbap du chef Pierre Sang » (2020) : né en Corée du Sud, arrivé en France à 7 ans, grandi en Auvergne.

@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 93 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 95 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -39,6 +39,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Écosser** (en : *to shell, to pod*) : Retirer les graines de leur gousse. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Écraser** : Réduire en purée grossière au presse-purée. → [Confiture de fraises, sans pectine ajoutée](fiche:confiture-fraises)
 - **Écrémer** (en : *to skim*) : Retirer la crème du lait. → [Le lait et les crèmes](fiche:lait-creme)
+- **Écume** : Sauce très légère émulsionnée d'air. → [Petits pois à la française de Stéphanie Le Quellec](fiche:petits-pois-le-quellec)
 - **Écumer** (en : *to skim*) : Retirer l'écume. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Confitures, gelées et marmelades](fiche:confitures-gelees), [Fond blanc de veau](fiche:fond-blanc-veau), [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur)
 - **Écumoire** : Grande cuillère plate et percée, pour écumer et égoutter. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Édesnemes** : Doux noble. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
@@ -81,19 +82,20 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Équeuter** (en : *to hull*) : Retirer le pédoncule des fraises. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques), [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit), [Préparer les fruits : ananas, mangue, grenade, passion, kiwi, agrumes, fruits à noyau](fiche:preparer-fruits)
 - **Erborinato** : Persillé. → [Le gorgonzola (AOP)](fiche:gorgonzola)
 - **Ergonomie** : Adaptation du poste au corps du travailleur. → [Organiser son poste de travail](fiche:organisation-poste)
+- **Eryngii** : Pleurote du panicaut, champignon à pied épais. → [Saint-Jacques d'eryngii, douceur au charbon et sauce vierge au fenouil de Claire Vallée](fiche:saint-jacques-eryngii-vallee)
 - **Escabèche** (en : *escabeche*) : Marinade vinaigrée d'un produit déjà cuit. → [Les marinades et les saumures](fiche:marinades), [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Escalope** : Tranche fine en biais. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons)
 - **Escalope de poisson** : Tranche fine, taillée en biais ou dédoublée dans l'épaisseur. → [Les frères Troisgros](fiche:freres-troisgros)
 - **Escaloper** : Couper en tranches fines et larges, en biais (escalopes de viande, de poisson, de champignon). → [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons), [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Espagnole** : Fond brun lié au roux brun. → [L'espagnole et les sauces brunes](fiche:sauces-brunes)
-- **Espuma** : Écume légère obtenue au siphon. → [Ferran Adrià](fiche:ferran-adria)
+- **Espuma** : Écume légère obtenue au siphon. → [Ferran Adrià](fiche:ferran-adria), [Le siphon : espumas et mousses](fiche:le-siphon)
 - **Essence** : Fond très réduit parfumé d'un aromate. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
 - **Essoreuse** (en : *salad spinner*) : Appareil qui chasse l'eau des salades par rotation. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Estampille sanitaire** : Marque ovale qui identifie l'établissement agréé ayant produit une denrée animale. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Estive** (en : *summer mountain pasture*) : Pâturage d'altitude d'été. → [L'ossau-iraty (AOP)](fiche:ossau-iraty)
 - **Estouffade** : Fond brun de bœuf et de veau d'Escoffier. → [Fond brun de veau](fiche:fond-brun-veau)
 - **Éthylène** (en : *ethylene*) : Gaz produit par les fruits, qui déclenche leur maturation. → [Les familles de fruits](fiche:fruits-familles), [Les légumes racines et tubercules](fiche:legumes-racines)
-- **Étoile verte** : Distinction du guide Michelin pour les restaurants engagés dans une gastronomie durable. → [Massimo Bottura](fiche:massimo-bottura)
+- **Étoile verte** : Distinction du Michelin pour la gastronomie durable. → [Claire Vallée](fiche:claire-vallee), [Les courants de la cuisine moderne](fiche:courants-cuisine-moderne), [Massimo Bottura](fiche:massimo-bottura)
 - **Étouffée** : Cuisson à l'étouffée : à couvert, à feu doux, presque sans liquide, l'aliment cuisant dans sa propre vapeur. → [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments), [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Étrille** : Petit crabe nageur. → [Les crabes : tourteau, araignée, étrille](fiche:les-crabes)
 - **Étuvage** : Phase chaude et humide qui lance la fermentation. → [Le saucisson sec, étape par étape](fiche:saucisson-sec-etapes)

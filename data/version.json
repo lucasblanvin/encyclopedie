@@ -1,6 +1,15 @@
 {
- "version": "fd4666fb93",
+ "version": "515cf600be",
  "nouveautes": [
+  {
+   "date": "2026-12-24",
+   "titre": "Cuisine moderne et cuisine végétale",
+   "details": [
+    "Nouvelles : la sphérification, les appareils de la cuisine moderne, dresser et créer un plat, les courants de la cuisine moderne, tofu, aquafaba et protéines végétales",
+    "Refaites : les gélifiants, le siphon, la cuisine fusion, la cuisine végétale, et les recettes de Stéphanie Le Quellec, Maxime Bouttier, Nobu, Pierre Sang et Claire Vallée",
+    "Nouveaux portraits : Stéphanie Le Quellec, Nobu Matsuhisa, Pierre Sang Boyer, Claire Vallée, Maxime Bouttier"
+   ]
+  },
   {
    "date": "2026-12-24",
    "titre": "Conserves et fermentation",
@@ -1761,5 +1770,5 @@
    ]
   }
  ],
- "fiches": 754
+ "fiches": 764
 }

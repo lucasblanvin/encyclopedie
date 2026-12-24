@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 245 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 246 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -55,7 +55,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cave chaude** : Cave d'affinage vers 20 °C où se forment les trous (repère du manuel pour la température). → [Les emmentals : emmental de Savoie et emmental français est-central (IGP)](fiche:emmentals)
 - **Caviar** (en : *caviar*) : Œufs d'esturgeon salés. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **CCF** : Contrôle en cours de formation. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
-- **Cellule de refroidissement** : Appareil qui fait descendre très vite la température des préparations chaudes. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Cuire sous vide et à basse température](fiche:sous-vide-basse-temperature)
+- **Cellule de refroidissement** : Appareil qui refroidit très vite. → [Les appareils de la cuisine moderne](fiche:appareils-cuisine-moderne), [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Cuire sous vide et à basse température](fiche:sous-vide-basse-temperature)
 - **Cellule de surgélation** : Appareil qui fait descendre très vite à −18 °C à cœur. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation)
 - **Cendrage** : Saupoudrage de charbon de bois salé. → [Le selles-sur-cher (AOP)](fiche:selles-sur-cher)
 - **Cendré** : Couvert de poudre de charbon végétal salé. → [Le valençay (AOP)](fiche:valencay)
@@ -95,7 +95,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chasen** : Fouet en bambou du matcha. → [Le thé](fiche:le-the)
 - **Châteaubriand** : Pièce épaisse de la tête du filet. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Châtrer** : Retirer l'intestin d'une écrevisse. → [Préparer et cuire les crustacés : choisir, court-bouillon, décortiquer](fiche:preparer-crustaces)
-- **Chaud-froid** : Sauce nappante prise à la gelée, pour pièces froides. → [La gelée ordinaire et la clarification](fiche:gelees-clarification)
+- **Chaud-froid** : Sauce nappante prise à la gelée, pour pièces froides. → [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Les gélifiants : gélatine, agar-agar, pectine](fiche:gelifiants)
 - **Chaudière** : Grande cuve en cuivre. → [L'emmentaler (AOP suisse)](fiche:emmentaler)
 - **Cheddaring** : Empilage et retournement des blocs de caillé. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier), [Romain Meder](fiche:romain-meder)
@@ -242,9 +242,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cueva** : Grotte. → [Le cabrales (AOP)](fiche:cabrales)
 - **Cuire à blanc** (en : *to cook à blanc, without colour*) : Cuire sans coloration (beurre, citron, eau). → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit), [Pâte brisée et pâte à foncer](fiche:pate-brisee), [Les tartes : foncer, cuire, garnir](fiche:tartes-techniques)
 - **Cuire à la nappe** : Cuire une crème jusqu'à ce qu'elle nappe la spatule. → [Les crèmes glacées : vanille, chocolat, café, pistache, praliné](fiche:cremes-glacees), [Œufs à la neige (îles flottantes)](fiche:iles-flottantes)
-- **Cuisine d'auteur** : Cuisine très personnelle, signée par son chef. → [Pierre Gagnaire](fiche:pierre-gagnaire)
+- **Cuisine d'auteur** : Cuisine personnelle d'un chef. → [Maxime Bouttier](fiche:maxime-bouttier), [Pierre Gagnaire](fiche:pierre-gagnaire)
 - **Cuisine gourmande** : Sa cuisine généreuse, pour le plaisir. → [Michel Guérard](fiche:michel-guerard)
 - **Cuisine minceur** : Cuisine pauvre en graisses et en sucres, inventée par Guérard. → [Michel Guérard](fiche:michel-guerard)
+- **Cuisine note à note** : Cuisine à partir de composés purs (Hervé This). → [Les courants de la cuisine moderne](fiche:courants-cuisine-moderne)
 - **Cuisse** : Patte arrière, la plus charnue. → [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin)
 - **Cuisseau** (en : *leg of veal*) : Cuisse du veau, qui donne la noix, la sous-noix, la noix pâtissière et le quasi. → [Le veau](fiche:veau)
 - **Cuisson à blanc** : Cuisson qui garde la blancheur (eau, beurre, citron). → [Tourner et canneler un champignon](fiche:tourner-canneler-champignons)

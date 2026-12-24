@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 163 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 167 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -41,7 +41,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Taux d'extraction** (en : *extraction rate*) : Quantité de farine obtenue avec 100 kg de blé. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Taux de cendres** (en : *ash content*) : Quantité de minéraux restant après combustion de la farine. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Tec** (en : *carcass weight equivalent*) : Tonne équivalent carcasse, unité de mesure de la production de viande. → [Le veau](fiche:veau)
-- **Tempeh** : Soja fermenté en galette (Indonésie). → [La cuisine végétale](fiche:cuisine-vegetale)
+- **Tempeh** : Soja fermenté en galette (Indonésie). → [La cuisine végétale](fiche:cuisine-vegetale), [Tofu, aquafaba et protéines végétales](fiche:proteines-vegetales)
 - **Tempérage** : Cristallisation contrôlée du beurre de cacao. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
 - **Température à cœur** : Température au centre du produit. → [Les températures réglementaires](fiche:temperatures-reglementaires)
 - **Température de consigne** : Température réglée sur l'appareil. → [Cuire sous vide et à basse température](fiche:sous-vide-basse-temperature)
@@ -50,6 +50,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tempura** : Friture japonaise en pâte légère. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober)
 - **Tendron** (en : *veal breast riblets*) : Morceau de la poitrine, avec des cartilages, à braiser ou à pocher. → [Le veau](fiche:veau)
 - **Teppanyaki** : Cuisson japonaise sur plaque. → [Wok et plancha : sauter à très haute température](fiche:wok-plancha)
+- **Teriyaki** : Sauce soja, mirin et sucre réduits. → [Saint-Jacques d'eryngii, douceur au charbon et sauce vierge au fenouil de Claire Vallée](fiche:saint-jacques-eryngii-vallee)
 - **Termizzazione** : Thermisation du lait. → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Terroir** : Un lieu, ses produits et ses savoir-faire. → [Alain Chapel](fiche:alain-chapel)
 - **Test de vieillissement** : Analyse d'un produit gardé jusqu'à sa date limite. → [Pasteuriser et refroidir sous vide : couples temps-température, durées de vie](fiche:pasteuriser-sous-vide)
@@ -59,6 +60,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Thériaque** : Ancien remède à base de nombreux ingrédients. → [Le ras el hanout](fiche:ras-el-hanout)
 - **Thermisé** : Chauffé doucement, moins que pasteurisé. → [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
 - **Thermophile** : Qui aime la chaleur. → [Yaourts et laits fermentés](fiche:yaourts-laits-fermentes)
+- **Thermoplongeur** : Résistance qui chauffe un bain d'eau au degré près. → [Les appareils de la cuisine moderne](fiche:appareils-cuisine-moderne)
 - **Thuyone** : Molécule de la sauge, toxique à forte dose. → [La sauge](fiche:sauge)
 - **Thymol** : Molécule du thym et de l'ajowan. → [L'ajowan](fiche:ajowan)
 - **Thymoquinone** : Molécule principale des graines. → [La nigelle](fiche:nigelle)
@@ -68,7 +70,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tisane** : Boisson de plantes, préparée par infusion, décoction ou macération. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **TMS** : Troubles musculosquelettiques (douleurs du dos, des épaules, des poignets). → [La sécurité au travail en cuisine](fiche:securite-cuisine)
 - **Tod man pla** : Galettes de poisson thaïes. → [Les feuilles de combava](fiche:feuilles-combava)
-- **Tofu** : Lait de soja caillé et pressé. → [La cuisine végétale](fiche:cuisine-vegetale)
+- **Tofu** : Lait de soja caillé et pressé. → [Tofu, aquafaba et protéines végétales](fiche:proteines-vegetales)
 - **Tom** : Bouillir, soupe. → [La Thaïlande](fiche:thailande)
 - **Tom kha** : Soupe au galanga. → [Le galanga](fiche:galanga)
 - **Tom yum** : Soupe aigre et piquante thaïe. → [La citronnelle](fiche:citronnelle)
@@ -80,6 +82,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tomme** : Caillé pressé avant le moulage. → [Le saint-nectaire (AOP)](fiche:saint-nectaire), [La tomme de Savoie (IGP)](fiche:tomme-de-savoie)
 - **Tomme noire** : Tomme des Pyrénées enrobée de noir, au lait pasteurisé. → [La tomme des Pyrénées (IGP)](fiche:tomme-des-pyrenees)
 - **Tonnelet** : Petit tonneau ; forme du charolais. → [Le charolais (AOP)](fiche:charolais-fromage)
+- **Top Chef** : Concours télévisé de cuisine (M6). → [Stéphanie Le Quellec](fiche:stephanie-le-quellec)
 - **Toque** : Coiffe du cuisinier, qui fait partie de la tenue et retient les cheveux. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 - **Torchon** : Foie gras roulé dans un linge et poché. → [Déveiner un foie gras et le préparer : terrine, escalopes poêlées](fiche:deveiner-foie-gras)
 - **Torréfaction** : Cuisson des grains verts. → [Le café](fiche:le-cafe)
@@ -133,7 +136,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Œuf cocotte** : Œuf cuit en ramequin au bain-marie. → [Les cuissons des œufs : coque, mollet, dur, poché, cocotte, au plat](fiche:oeufs-cuissons)
 - **Œuf de cent ans** (en : *century egg*) : Œuf de cane conservé plusieurs semaines dans un milieu alcalin, blanc devenu gelée sombre. → [Les œufs des autres espèces : caille, cane, oie, dinde, autruche](fiche:oeufs-autres-especes)
 - **Œuf salé** (en : *salted duck egg*) : Œuf de cane conservé dans la saumure. → [Les œufs des autres espèces : caille, cane, oie, dinde, autruche](fiche:oeufs-autres-especes)
-- **Umami** (en : *umami*) : Goût savoureux du glutamate. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie), [Les algues](fiche:les-algues)
+- **Umami** (en : *umami*) : Goût savoureux du glutamate. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie), [La cuisine fusion](fiche:cuisine-fusion), [Les algues](fiche:les-algues)
 - **Umeboshi** : Prune japonaise salée. → [Le shiso](fiche:shiso)
 - **Unilatéral** (en : *cooked on one side*) : Cuit seulement côté peau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Unilatérale** : Cuisson d'un seul côté. → [Cuire les poissons : nacré, meunière, pochés, rôtis, grillés](fiche:cuire-poissons)
@@ -147,6 +150,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Vanner** : Remuer une sauce qui refroidit. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Le velouté et les sauces blanches dérivées](fiche:sauce-veloutee)
 - **Vaseliner** : Épaissir à cause d'un excès de cristaux. → [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
 - **Veau sous la mère** (en : *suckler-reared veal*) : Veau qui tète le lait au pis de sa mère jusqu'à l'abattage. → [Le veau](fiche:veau)
+- **Végan** : Sans aucun produit d'origine animale. → [Claire Vallée](fiche:claire-vallee)
 - **Velho** : Vieux, affiné. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
 - **Velours** : Fine couche mate projetée au pistolet. → [Les finitions d'un entremets : glacer, napper, poudrer, décorer](fiche:finitions-entremets)
 - **Velouté** : Potage lié aux jaunes et à la crème. → [Les potages : familles, règles et service](fiche:potages-classification), [Le velouté et les sauces blanches dérivées](fiche:sauce-veloutee)

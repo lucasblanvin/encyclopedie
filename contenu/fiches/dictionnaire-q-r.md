@@ -19,7 +19,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Quasi** (en : *rump of veal*) : Morceau tendre du haut du cuisseau, à rôtir ou à poêler. → [Le veau](fiche:veau)
 - **¡Que aproveche!** : Bon appétit. → [L'Espagne](fiche:espagne)
 - **Queijo** : Fromage (portugais). → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
-- **Quenelle** (en : *quenelle*) : Forme ovale faite à la cuillère (glace, crème). → [Le dessert à l'assiette : composer, dresser, envoyer](fiche:dessert-a-l-assiette), [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit), [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
+- **Quenelle** (en : *quenelle*) : Forme ovale faite à la cuillère (glace, crème). → [Le dessert à l'assiette : composer, dresser, envoyer](fiche:dessert-a-l-assiette), [Dresser et créer un plat](fiche:dresser-creer-plat), [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit), [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
 - **Queso azul** : Fromage bleu. → [Le cabrales (AOP)](fiche:cabrales)
 ## R
 

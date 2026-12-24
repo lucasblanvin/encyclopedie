@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 218 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 220 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -15,7 +15,6 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## P
 
 - **PAC** : Pouvoir anticongélant (saccharose = 100). → [Équilibrer une glace : sucres, extrait sec, PAC et POD](fiche:equilibrer-glaces)
-- **Pacific Rim** : Cuisine du Pacifique mêlant Asie, Amériques et Océanie. → [La cuisine fusion](fiche:cuisine-fusion)
 - **Pad** : Sauté. → [La Thaïlande](fiche:thailande)
 - **Padano** : De la plaine du Pô. → [Le grana padano (AOP)](fiche:grana-padano)
 - **PAI** : Produit alimentaire intermédiaire. → [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
@@ -24,7 +23,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pain azyme** : Feuille de pain sans levain qui habille le nougat. → [Nougats et nougatine](fiche:nougats-nougatine)
 - **Pain viennois** : Pain enrichi au lait (et souvent au sucre et au beurre). → [Les pains spéciaux : complets, seigle, enrichis, aromatiques](fiche:pains-speciaux)
 - **Pakora** : Beignet indien à la farine de pois chiche. → [L'ajowan](fiche:ajowan)
-- **Palace** : Distinction officielle des plus grands hôtels de luxe en France. → [Cédric Grolet](fiche:cedric-grolet)
+- **Palace** : Distinction officielle des plus grands hôtels de luxe en France. → [Cédric Grolet](fiche:cedric-grolet), [Stéphanie Le Quellec](fiche:stephanie-le-quellec)
 - **Paloise** : Béarnaise à la menthe. → [La sauce béarnaise et ses dérivées](fiche:sauce-bearnaise)
 - **Palomino** : Cépage principal des vins de Jerez. → [Le vinaigre de Xérès (Vinagre de Jerez, AOP)](fiche:vinaigre-xeres)
 - **Paludier** : Récoltant de sel des marais de l'Atlantique. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
@@ -83,6 +82,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **PCEA** : Préparation culinaire élaborée à l'avance. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
 - **Pecorino** : Fromage de brebis (de *pecora*, brebis). → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Pectine** (en : *pectin*) : Substance des fruits qui gélifie. → [Confitures, gelées et marmelades](fiche:confitures-gelees), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes), [Les familles de fruits](fiche:fruits-familles)
+- **Pectine HM, LM, NH** : Types de pectine selon le sucre et le calcium. → [Les gélifiants : gélatine, agar-agar, pectine](fiche:gelifiants)
 - **Pectine jaune** : Pectine à prise lente pour les milieux très sucrés. → [Les pâtes de fruits](fiche:pates-de-fruits)
 - **Pectinidés** : Famille de la Saint-Jacques et des pétoncles. → [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
 - **Pédoncule** : Petite queue qui relie le fruit à la plante. → [Le poivre long et le cubèbe](fiche:poivre-long-cubebe), [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments)
@@ -156,7 +156,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Planchette à gnocchis** : Petite planche striée. → [Gnocchis de pommes de terre de Thomas Keller](fiche:gnocchis-keller), [Les gnocchis : pommes de terre, à la romaine, à la parisienne](fiche:gnocchis)
 - **Plantain** (en : *plantain*) : Banane à cuire. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Plaque de caséine** (en : *casein label*) : Petite plaque comestible qui identifie un fromage. → [Le reblochon ou reblochon de Savoie (AOP)](fiche:reblochon)
-- **Plat signature** : Plat emblématique d'un chef. → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
+- **Plat signature** : Plat emblématique d'un chef. → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise), [Dresser et créer un plat](fiche:dresser-creer-plat)
 - **Pleita** : Bande d'alfa tressé qui servait de moule. → [Le queso manchego (AOP)](fiche:manchego)
 - **Pleurer** : Rendre des gouttes de sirop. → [Les meringues : française, italienne, suisse](fiche:meringues)
 - **Plié** : Enveloppé dans des feuilles. → [Le banon (AOP)](fiche:banon)
@@ -170,6 +170,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **POD** : Pouvoir sucrant (saccharose = 100). → [Équilibrer une glace : sucres, extrait sec, PAC et POD](fiche:equilibrer-glaces)
 - **Poêler** : Cuire au four à couvert, au beurre, sur matignon. → [Poêler : à couvert, au four, sur matignon](fiche:poeler)
 - **Point de fumée** : Température où une graisse commence à fumer. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire), [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
+- **Point focal** : Élément qui attire l'œil. → [Dresser et créer un plat](fiche:dresser-creer-plat)
 - **Pointage** : Première pousse de la pâte. → [Les levures et poudres levantes](fiche:levures-poudres-levantes), [La panification, étape par étape](fiche:panification-etapes)
 - **Pointe** : Morceau gras de l'échine du porc (repère du manuel). → [Rillettes de porc, dans l'esprit d'Arnaud Nicolas](fiche:rillettes-esprit-nicolas)
 - **Pointe de couteau** : Très petite quantité de poudre. → [Le piment de Cayenne](fiche:piment-cayenne)
@@ -217,6 +218,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Presse-purée** : Ustensile qui écrase en filaments. → [Gnocchis de pommes de terre de Thomas Keller](fiche:gnocchis-keller)
 - **Presse-tome** : Presse pour égoutter la tome. → [Le salers (AOP)](fiche:salers)
 - **Pression à froid** : Extraction mécanique sans chauffer. → [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
+- **Présure** : Enzyme qui fait cailler le lait (animale ou non). → [La cuisine végétale](fiche:cuisine-vegetale)
 - **Prête à cuire** (en : *oven-ready*) : Vidée, sans tête ni pattes. → [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles)
 - **Prik** : Piment. → [La Thaïlande](fiche:thailande)
 - **Primeur** (en : *early vegetable*) : Légume récolté jeune, en début de saison. → [Les familles de légumes](fiche:legumes-familles), [La pomme de terre](fiche:pomme-de-terre-produit)

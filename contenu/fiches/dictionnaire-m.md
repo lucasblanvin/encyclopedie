@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 127 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 129 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -71,6 +71,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mêlée** : Farce mélangée prête à mouler. → [Terrines et pâtés : farces, cuisson au bain-marie, pressage](fiche:terrines-pates)
 - **Mellifère** : Qui attire les abeilles. → [L'hysope](fiche:hysope)
 - **Mendiant** : Disque de chocolat garni de fruits secs. → [Rochers, roses des sables, mendiants et orangettes](fiche:rochers-mendiants-orangettes)
+- **Mention complémentaire** : Diplôme d'un an après le CAP pour se spécialiser. → [Maxime Bouttier](fiche:maxime-bouttier)
 - **Mention « peut contenir des traces »** : Étiquetage de précaution que certains fabricants ajoutent ; il n'est pas réglementé comme la liste des 14. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Menu dégustation** : Suite de nombreuses petites portions. → [Thomas Keller](fiche:thomas-keller)
 - **Mère de vinaigre** : Voile de bactéries à la surface. → [Les vinaigres](fiche:les-vinaigres), [Vinaigre de courge butternut du Noma](fiche:vinaigre-butternut-noma)
@@ -94,6 +95,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mijoter** : Cuire doucement et longtemps, à petits frémissements. → [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
 - **Minarine** : Demi-margarine (39 à 41 %). → [Les margarines et graisses végétales](fiche:margarines)
 - **Mirepoix** : Légumes en dés, garniture aromatique. → [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin), [Fond brun de veau](fiche:fond-brun-veau), [La livèche](fiche:liveche), [Rôtir au four et à la broche](fiche:rotir)
+- **Mirin** : Vin de riz doux pour assaisonner. → [Morue noire au miso de Nobu Matsuhisa](fiche:black-cod-miso-nobu)
 - **Miroir** : Œuf au plat au jaune voilé de beurre. → [Les cuissons des œufs : coque, mollet, dur, poché, cocotte, au plat](fiche:oeufs-cuissons)
 - **Mise en demeure** : Obligation officielle de corriger dans un délai. → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Mise en place** : Préparation de tout ce qui est nécessaire avant de produire. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat), [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro), [Organiser son poste de travail](fiche:organisation-poste)

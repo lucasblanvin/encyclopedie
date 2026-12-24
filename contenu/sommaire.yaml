@@ -797,19 +797,19 @@ livres:
     chapitres:
     - id: texturants
       titre: Texturants
-      fiches: [gelifiants]
+      fiches: [gelifiants, spherification]
     - id: modernistes
       titre: Techniques modernistes
       fiches: [le-siphon, siphon-chevre-bouttier]
     - id: appareils-modernes
       titre: Appareils modernes
-      fiches: []
+      fiches: [appareils-cuisine-moderne]
     - id: dressage-creation
       titre: Dressage et création d'un plat
-      fiches: [petits-pois-le-quellec]
+      fiches: [dresser-creer-plat, petits-pois-le-quellec]
     - id: courants-modernes
       titre: Courants modernes
-      fiches: [cuisine-fusion, black-cod-miso-nobu, galbi-jjim-pierre-sang]
+      fiches: [courants-cuisine-moderne, cuisine-fusion, black-cod-miso-nobu, galbi-jjim-pierre-sang]
   - id: cuisine-vegetale
     titre: La cuisine végétale
     icone: produits
@@ -820,7 +820,7 @@ livres:
       fiches: [cuisine-vegetale]
     - id: techniques-vegetales
       titre: Techniques végétales
-      fiches: []
+      fiches: [proteines-vegetales]
     - id: recettes-vegetales
       titre: Grandes recettes végétales de chefs
       fiches: [saint-jacques-eryngii-vallee, roti-legumes-algues-lhorphelin, carotte-dog-berger]
@@ -1263,10 +1263,10 @@ livres:
       fiches: [paul-bocuse, freres-troisgros, michel-guerard, alain-chapel]
     - id: chefs-contemporains
       titre: Les contemporains
-      fiches: [joel-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic, raymond-blanc]
+      fiches: [joel-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic, raymond-blanc, stephanie-le-quellec, pierre-sang-boyer]
     - id: chefs-nouvelle-generation
       titre: La nouvelle génération
-      fiches: [romain-meder, frederic-le-guen-geffroy]
+      fiches: [romain-meder, frederic-le-guen-geffroy, claire-vallee, maxime-bouttier]
   - id: chefs-monde
     titre: Les chefs du monde
     icone: chefs
@@ -1280,7 +1280,7 @@ livres:
       fiches: []
     - id: chefs-asie
       titre: Asie
-      fiches: [jiro-ono, madhur-jaffrey, maangchi]
+      fiches: [jiro-ono, madhur-jaffrey, maangchi, nobu-matsuhisa]
     - id: chefs-ameriques
       titre: Amériques
       fiches: [thomas-keller]

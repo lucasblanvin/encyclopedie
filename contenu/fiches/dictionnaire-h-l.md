@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 140 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 143 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -70,8 +70,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Jerk** : Marinade et cuisson épicées jamaïcaines. → [Le piment de la Jamaïque (toute-épice)](fiche:piment-jamaique)
 - **Jeune bovin** (en : *young cattle meat*) : Bovin de 8 à moins de 12 mois, qui ne peut plus être vendu comme veau. → [Le veau](fiche:veau)
 - **Jjigae** : Ragoût coréen. → [Le gochugaru](fiche:gochugaru)
+- **Jjim** : Braisé. → [Galbi jjim, côtes de bœuf braisées à la coréenne sur lentilles au kimchi de Pierre Sang Boyer](fiche:galbi-jjim-pierre-sang), [Pierre Sang Boyer](fiche:pierre-sang-boyer)
 - **Joconde** : Biscuit d'amande souple. → [Biscuit Joconde, dacquoise et biscuits meringués](fiche:biscuits-joconde-dacquoise)
 - **Jong**, **belegen**, **oud** : Jeune, mi-vieux, vieux. → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
+- **Jujube** : Petit fruit rouge séché, doux. → [Galbi jjim, côtes de bœuf braisées à la coréenne sur lentilles au kimchi de Pierre Sang Boyer](fiche:galbi-jjim-pierre-sang)
 - **Julienne** : Bâtonnets très fins, de 1 à 2 mm d'épaisseur et 4 à 6 cm de long. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Jus** : Liquide de cuisson concentré d'une viande, dégraissé et réduit ; jus lié : épaissi à la fécule. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
 - **Jus corsé** : Fond renforcé par des viandes colorées, réduit. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
@@ -94,7 +96,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Khao / khao niao** : Riz / riz gluant. → [La Thaïlande](fiche:thailande)
 - **Khobz** : Pain. → [Le Maroc](fiche:maroc)
 - **Kili** : Autre nom du poivre de Selim. → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
-- **Kimchi** : Légumes salés et fermentés. → [Le gochugaru](fiche:gochugaru)
+- **Kimchi** : Légumes salés et fermentés. → [Le gochugaru](fiche:gochugaru), [Pierre Sang Boyer](fiche:pierre-sang-boyer)
 - **Kimjang** : Préparation collective du kimchi pour l'hiver. → [Maangchi (Emily Kim)](fiche:maangchi)
 - **Kinpira** : Légumes sautés-mijotés (bardane, carotte). → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
 - **Kirsch** : Eau-de-vie de cerise. → [La forêt-noire](fiche:foret-noire)
@@ -123,9 +125,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Lait fermenté** : Lait acidifié par des bactéries. → [Yaourts et laits fermentés](fiche:yaourts-laits-fermentes)
 - **Lait thermisé** (en : *thermised milk*) : Chauffé entre 40 et 72 °C, moins que la pasteurisation. → [Le saint-marcellin (IGP)](fiche:saint-marcellin), [La tomme de Savoie (IGP)](fiche:tomme-de-savoie)
 - **Laitance** (en : *milky oyster, spawning*) : Produits de reproduction, en été. → [Les huîtres](fiche:les-huitres), [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
+- **Laitue de mer** : Algue verte iodée. → [Chèvre, petits pois, algues et ciboulette de Maxime Bouttier](fiche:siphon-chevre-bouttier)
 - **Lamelles** (en : *gills*) : Fines lames sous le chapeau. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Laminer** : Étaler au laminoir. → [Faire des pâtes fraîches : pâte aux œufs, laminage, formes, raviolis](fiche:pates-fraiches)
-- **Laminoir** : Machine qui abaisse la pâte entre deux rouleaux. → [La pâte levée feuilletée : détrempe, beurrage, tours](fiche:pate-levee-feuilletee)
+- **Laminoir** : Machine qui abaisse la pâte entre deux rouleaux. → [La pâte levée feuilletée : détrempe, beurrage, tours](fiche:pate-levee-feuilletee), [Petits pois à la française de Stéphanie Le Quellec](fiche:petits-pois-le-quellec)
 - **Langue de chat** : Biscuit fin et allongé. → [Les petits fours secs : langues de chat, tuiles, éponges, sablés](fiche:petits-fours-secs)
 - **Lapin de garenne** : Lapin sauvage. → [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin)
 - **Laquer** : Glacer de sauce sucrée en cuisant. → [Le cinq-épices chinois](fiche:cinq-epices)

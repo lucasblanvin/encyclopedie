@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 152 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 159 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -17,10 +17,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sabayon** (en : *sabayon*) : Jaunes et sucre fouettés à chaud avec du vin. → [Crêpes, beignets et desserts chauds](fiche:crepes-beignets-desserts-chauds), [Pâte à bombe, sabayon, bavarois et appareils à mousse](fiche:pate-bombe-appareils-mousse), [La sauce hollandaise et ses dérivées](fiche:sauce-hollandaise), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson)
 - **Sablage** : Beurre froid frotté avec la farine. → [Pâte sucrée, pâte sablée et sablé breton](fiche:pate-sucree-sablee)
 - **Sablé pressé** : Sablé cuit, émietté et lié de chocolat ou de beurre, pressé en disque. → [Les entremets de pâtissiers modernes : composer et construire](fiche:entremets-patissiers-modernes)
+- **Sablefish** : Morue noire du Pacifique, poisson gras (ce n'est pas un cabillaud). → [Morue noire au miso de Nobu Matsuhisa](fiche:black-cod-miso-nobu)
 - **Sabzi** : Plat de légumes. → [L'Inde](fiche:inde)
 - **Saccharose** : Le sucre de table, fait de glucose et de fructose liés. → [Les sucres et produits sucrants](fiche:sucres)
 - **Safranière** : Champ de crocus à safran. → [Le safran](fiche:safran)
 - **Sahtein** : « Deux santés » : bon appétit. → [Le Liban](fiche:liban)
+- **Saikyo miso** : Miso blanc doux de Kyoto. → [Morue noire au miso de Nobu Matsuhisa](fiche:black-cod-miso-nobu)
+- **Saikyo-yaki** : Poisson mariné au miso doux de Kyoto, grillé. → [Nobu Matsuhisa](fiche:nobu-matsuhisa)
 - **Saindoux** : Graisse de porc fondue. → [Arnaud Nicolas](fiche:arnaud-nicolas), [Confits et rillettes : cuire et conserver dans la graisse](fiche:confits-rillettes), [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Rillettes de porc, dans l'esprit d'Arnaud Nicolas](fiche:rillettes-esprit-nicolas)
 - **Saint-Germain** (en : *Saint-Germain, with peas*) : Appellation des apprêts aux pois. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Saint-Honoré** : Fond de pâte, couronne et choux au caramel, crème Chiboust. → [Religieuses, salambos, Saint-Honoré, profiteroles et chouquettes](fiche:choux-derives)
@@ -50,6 +53,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sauce chien** : Sauce antillaise aux herbes, piment, citron vert. → [La coriandre longue](fiche:coriandre-longue)
 - **Sauce mère** : Sauce de base dont on tire des dérivées. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Sauce minute** : Sauce faite au moment du service sur les sucs de cuisson. → [Les sauces d'aujourd'hui : jus, émulsions légères, huiles, beurres montés](fiche:sauces-aujourdhui)
+- **Sauce vierge** : Huile d'olive, dés de légumes, citron, herbes. → [Saint-Jacques d'eryngii, douceur au charbon et sauce vierge au fenouil de Claire Vallée](fiche:saint-jacques-eryngii-vallee)
 - **Saucier** : Chef de partie chargé des sauces et des viandes en sauce. → [La brigade de cuisine](fiche:brigade)
 - **Sauerbraten** : Bœuf mariné et braisé allemand. → [Le genièvre](fiche:genievre)
 - **Saumure** : Eau salée et parfois vinaigrée pour conserver. → [Les graines d'aneth](fiche:graines-aneth), [Lactofermenter des légumes et des fruits](fiche:lactofermenter), [Les sels](fiche:les-sels), [Les marinades et les saumures](fiche:marinades)
@@ -66,7 +70,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Scarpetta** : Le pain qu'on passe dans l'assiette pour saucer. → [L'Italie](fiche:italie)
 - **SCOBY** : Culture symbiotique de bactéries et de levures (la mère). → [Kombucha à la pomme du Noma](fiche:kombucha-pomme-noma)
 - **Se relâcher** : Redevenir liquide. → [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon)
-- **Seitan** : Gluten de blé cuit, à la texture de viande. → [La cuisine végétale](fiche:cuisine-vegetale)
+- **Seitan** : Gluten de blé cuit. → [La cuisine végétale](fiche:cuisine-vegetale), [Tofu, aquafaba et protéines végétales](fiche:proteines-vegetales)
 - **Sel en flocons** : Sel en cristaux plats et minces. → [Les sels du monde (Maldon, sel rose, kala namak, sels fumés…)](fiche:sels-du-monde)
 - **Sel épicé** : Sel mélangé de poivre et d'épices. → [Les farces : familles, règles et usages](fiche:farces), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [Le quatre-épices](fiche:quatre-epices)
 - **Sel gemme** : Sel extrait de la terre. → [Les sels](fiche:les-sels), [Les sels du monde (Maldon, sel rose, kala namak, sels fumés…)](fiche:sels-du-monde)
@@ -78,6 +82,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Semoule de blé dur** (en : *durum wheat semolina*) : Farine grossière de blé dur. → [La cuisson des pâtes : al dente, eau, sel, finir dans la sauce](fiche:cuisson-pates), [Les pâtes sèches](fiche:pates-seches-produit)
 - **Sénevé** : Ancien nom de la graine de moutarde. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines), [Les graines de moutarde](fiche:graines-moutarde)
 - **Septmoncel** : Village du Haut-Jura. → [Le bleu de Gex Haut-Jura ou bleu de Septmoncel (AOP)](fiche:bleu-de-gex)
+- **Séquestrant** : Produit qui capte le calcium libre. → [La sphérification : billes, perles et ravioles liquides](fiche:spherification)
 - **Serrer** (en : *to tighten*) : Fouetter vivement des blancs en fin de montage pour les raffermir. → [L'œuf de poule](fiche:oeuf)
 - **Sertão** : L'intérieur semi-aride du Nordeste. → [Le Brésil](fiche:bresil)
 - **Serti** : Joint d'une boîte métallique. → [Les conserves et l'appertisation](fiche:conserves-appertisation)
@@ -124,11 +129,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Soufflé glacé** : Appareil glacé qui dépasse de son moule. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces)
 - **Soumbala** : Graines de néré fermentées. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Sous vide** : Emballé sans air. → [Myrtilles lactofermentées du Noma](fiche:myrtilles-lactofermentees-noma), [Thomas Keller](fiche:thomas-keller)
-- **Sous-chef** : Second du chef. → [Romain Meder](fiche:romain-meder)
+- **Sous-chef** : Second du chef. → [Romain Meder](fiche:romain-meder), [Stéphanie Le Quellec](fiche:stephanie-le-quellec)
 - **Soutirage à la toile** : Sortie du caillé de la cuve dans une toile. → [L'abondance (AOP)](fiche:abondance)
 - **Spanakopita** : Tourte grecque aux épinards et à la feta. → [La feta (AOP)](fiche:feta)
 - **Spécialité fromagère** : Produit à base de fromage dont la composition ne répond pas à la définition stricte d'un fromage (repère du manuel). → [La cancoillotte (IGP)](fiche:cancoillotte)
 - **Sphérification** : Technique qui enferme un liquide dans une fine membrane gélifiée (alginate et calcium). → [Ferran Adrià](fiche:ferran-adria)
+- **Sphérification directe**, **inverse** : Selon où se trouve le calcium. → [La sphérification : billes, perles et ravioles liquides](fiche:spherification)
 - **Spoom** : Sorbet très léger à la meringue. → [Sorbets, granités, marquises et spooms](fiche:sorbets-granites)
 - **Spore** : Forme très résistante d'une bactérie. → [Les conserves et l'appertisation](fiche:conserves-appertisation), [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [Pasteuriser et refroidir sous vide : couples temps-température, durées de vie](fiche:pasteuriser-sous-vide), [Les procédés de conservation](fiche:procedes-conservation)
 - **Sporophore** (en : *fruiting body*) : La partie visible du champignon, que l'on mange. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
@@ -165,6 +171,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Suprême** (en : *segment, supreme*) : Quartier d'agrume sans peau ni membrane. → [Les agrumes](fiche:agrumes-produit), [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue), [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles), [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
 - **Sur canapé** (en : *on a crouton*) : Posé sur une tranche de pain frite tartinée d'une farce de foies. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
 - **Sureau** (en : *elder, elderflower*) : Arbuste aux fleurs parfumées. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
+- **Sushi** : Riz vinaigré et poisson cru. → [Nobu Matsuhisa](fiche:nobu-matsuhisa)
 - **Sushi-ya** : Restaurant de sushis. → [Jiro Ono](fiche:jiro-ono)
 
 ## Sources {.sources}

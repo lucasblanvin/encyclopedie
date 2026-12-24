@@ -8785,7 +8785,8 @@
         "classique",
         "BP"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -8918,7 +8919,8 @@
        "marques": [
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -8997,7 +8999,8 @@
        "marques": [
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "pate-bombe-appareils-mousse",
@@ -9017,7 +9020,8 @@
         "classique",
         "BP"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     }
@@ -9050,7 +9054,8 @@
        ],
        "numero": 695,
        "difficulte": 3,
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "mouler-enrober-chocolat",
@@ -9066,7 +9071,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -9106,7 +9112,8 @@
        ],
        "numero": 691,
        "difficulte": 2,
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -9128,7 +9135,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "truffes-cacao-rey",
@@ -9153,7 +9161,8 @@
        ],
        "numero": 694,
        "difficulte": 1,
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -9172,7 +9181,8 @@
        ],
        "numero": 690,
        "difficulte": 2,
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -9194,7 +9204,8 @@
        "marques": [
         "Chef"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     }
@@ -9227,7 +9238,8 @@
        ],
        "numero": 696,
        "difficulte": 2,
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "nougats-nougatine",
@@ -9246,7 +9258,8 @@
        "marques": [
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "pates-de-fruits",
@@ -9259,7 +9272,8 @@
        ],
        "numero": 702,
        "difficulte": 2,
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "guimauves",
@@ -9272,7 +9286,8 @@
        ],
        "numero": 698,
        "difficulte": 2,
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "fruits-confits",
@@ -9285,7 +9300,8 @@
        ],
        "numero": 697,
        "difficulte": 2,
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "pate-amande",
@@ -9298,7 +9314,8 @@
        ],
        "numero": 701,
        "difficulte": 2,
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -9320,7 +9337,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "sucre-tire-souffle-coule",
@@ -9336,7 +9354,8 @@
        "marques": [
         "Chef"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     }
@@ -9391,7 +9410,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -9416,7 +9436,8 @@
        "marques": [
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "creme-glacee-vanille-gaudin",
@@ -9447,7 +9468,8 @@
        ],
        "numero": 708,
        "difficulte": 2,
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "sorbet-chocolat-herme",
@@ -9502,7 +9524,8 @@
         "classique",
         "BP"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "coupes-peche-melba",
@@ -9521,7 +9544,8 @@
        "marques": [
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     }
@@ -9560,7 +9584,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "finitions-entremets",
@@ -9573,7 +9598,8 @@
        ],
        "numero": 711,
        "difficulte": 2,
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -9619,7 +9645,8 @@
        "marques": [
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "fraisier",
@@ -9640,7 +9667,8 @@
         "examen",
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "foret-noire",
@@ -9659,7 +9687,8 @@
        "marques": [
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "opera",
@@ -9678,7 +9707,8 @@
        "marques": [
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -9700,7 +9730,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     }
@@ -9739,7 +9770,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "tarte-aux-pommes",
@@ -9834,7 +9866,8 @@
         "examen",
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "paris-brest",
@@ -9900,7 +9933,8 @@
         "examen",
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "madeleines-financiers",
@@ -9921,7 +9955,8 @@
         "examen",
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "financier-roquette-gagnaire",
@@ -9965,7 +10000,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "macaron-infiniment-chocolat-herme",
@@ -9983,7 +10019,8 @@
         "chefrec",
         "BP"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -10008,7 +10045,8 @@
        "marques": [
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     }
@@ -10115,7 +10153,8 @@
         "examen",
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "mousse-au-chocolat",
@@ -10137,7 +10176,8 @@
         "examen",
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "souffles-sucres",
@@ -10158,7 +10198,8 @@
         "examen",
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "crepes-beignets-desserts-chauds",
@@ -10179,7 +10220,8 @@
         "examen",
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "riz-entremets",
@@ -10198,7 +10240,8 @@
        "marques": [
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "desserts-de-fruits",
@@ -10217,7 +10260,8 @@
        "marques": [
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -10243,7 +10287,8 @@
         "examen",
         "BP"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     }
@@ -10282,7 +10327,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "panification-etapes",
@@ -10301,7 +10347,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "faire-son-levain",
@@ -10432,7 +10479,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -10498,7 +10546,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "croissant-kayser",
@@ -10561,7 +10610,8 @@
         "examen",
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -10586,7 +10636,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "pate-brioche",
@@ -10673,7 +10724,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "magret-seche",
@@ -10714,7 +10766,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "pate-de-campagne-blanc",
@@ -10800,7 +10853,8 @@
         "examen",
         "BP"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "pate-croute-le-guen-geffroy",
@@ -10849,7 +10903,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "saucisson-sec-etapes",
@@ -10894,7 +10949,8 @@
        "marques": [
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "rillettes-esprit-nicolas",
@@ -11011,7 +11067,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "tomates-en-bocaux",
@@ -11031,7 +11088,8 @@
        "marques": [
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -11056,7 +11114,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "confiture-fraises",
@@ -11077,7 +11136,8 @@
        "marques": [
         "classique"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -11102,7 +11162,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "oignons-rouges-pickles",
@@ -11116,7 +11177,8 @@
        "numero": 751,
        "difficulte": 1,
        "fidelite": "reference",
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     }
@@ -11296,7 +11358,8 @@
        ],
        "numero": 754,
        "difficulte": 2,
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     }
@@ -11320,15 +11383,38 @@
      "fiches": [
       {
        "id": "gelifiants",
-       "titre": "Les gélifiants (gélatine, agar-agar, pectine)",
+       "titre": "Les gélifiants : gélatine, agar-agar, pectine",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Origine, mode d'emploi, températures de prise et de fusion, dosages et pièges de la gélatine, de l'agar-agar et de la pectine ; le tableau des dosages de gélatine par usage, de l'espuma au jambon persillé ; comment remplacer l'un par l'autre.",
+       "resume": "Les trois gélifiants à connaître : la gélatine (animale, hydratée à froid, dissoute sans bouillir, fond vers 27-33 °C), l'agar-agar (algues rouges, doit bouillir, tient au chaud jusqu'à 85-95 °C) et la pectine (fruits, avec sucre et acide) ; dosages par usage, conversion gélatine-agar, pièges (fruits crus à enzymes, acidité, congélation).",
        "saisons": [
         "toute-annee"
        ],
        "numero": 161,
-       "difficulte": 2
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-24"
+      },
+      {
+       "id": "spherification",
+       "titre": "La sphérification : billes, perles et ravioles liquides",
+       "type": "technique",
+       "niveau": "Chef",
+       "resume": "La sphérification, technique mise au point par Ferran Adrià et l'équipe d'elBulli en 2003 à partir d'un procédé industriel des années 1950 : l'alginate de sodium gélifie au contact du calcium et forme une fine membrane autour d'un liquide ; sphérification directe (alginate dans le produit, bain de calcium) et inverse (calcium dans le produit, bain d'alginate), gestes, limites et usages.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 763,
+       "difficulte": 3,
+       "marques": [
+        "Chef"
+       ],
+       "publie": "2026-12-24"
       }
      ]
     },
@@ -11338,18 +11424,23 @@
      "fiches": [
       {
        "id": "le-siphon",
-       "titre": "Le siphon et les espumas",
+       "titre": "Le siphon : espumas et mousses",
        "type": "technique",
        "niveau": "BP",
-       "resume": "Le principe du siphon (gaz N2O sous pression), l'invention de l'espuma par Ferran Adrià en 1994, les bases (crème, gélatine, blancs, purée), le remplissage, les cartouches, l'usage chaud ou froid, les erreurs à éviter et les règles d'hygiène.",
+       "resume": "Le siphon de cuisine : bouteille sous pression de protoxyde d'azote (N2O) qui transforme une préparation en mousse légère ; les espumas de Ferran Adrià (1994), ce qui fait tenir la mousse (gras, gélatine, blancs, amidon), le déroulé, les espumas chaudes et froides, les erreurs et l'hygiène.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 199,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 2,
        "marques": [
+        "examen",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "siphon-chevre-bouttier",
@@ -11362,21 +11453,61 @@
        ],
        "numero": 367,
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-24"
       }
      ]
     },
     {
      "id": "appareils-modernes",
      "titre": "Appareils modernes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "appareils-cuisine-moderne",
+       "titre": "Les appareils de la cuisine moderne",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Les appareils qui ont changé la cuisine professionnelle : thermoplongeur et machine sous vide, four mixte, cellule de refroidissement, siphon, mixeurs puissants, sorbetière et turbine, déshydrateur, et l'azote liquide (avec les alertes sanitaires de 2018 et 2020) ; à quoi sert chacun, ses limites et ses règles de sécurité.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 755,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-24"
+      }
+     ]
     },
     {
      "id": "dressage-creation",
      "titre": "Dressage et création d'un plat",
      "fiches": [
+      {
+       "id": "dresser-creer-plat",
+       "titre": "Dresser et créer un plat",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Créer et dresser une assiette : partir d'un produit et d'une saison, composer avec cinq critères (goût, texture, température, couleur, forme), relire un classique (un produit sous plusieurs formes, comme Stéphanie Le Quellec), garder des présentations simples (Gault&Millau, 1973), écrire la fiche technique, dresser en série, nommer honnêtement.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 758,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "marques": [
+        "examen",
+        "BP"
+       ],
+       "publie": "2026-12-24"
+      },
       {
        "id": "petits-pois-le-quellec",
        "titre": "Petits pois à la française de Stéphanie Le Quellec",
@@ -11388,9 +11519,12 @@
        ],
        "numero": 285,
        "difficulte": 3,
+       "fidelite": "fidele",
        "marques": [
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -11399,18 +11533,40 @@
      "titre": "Courants modernes",
      "fiches": [
       {
+       "id": "courants-cuisine-moderne",
+       "titre": "Les courants de la cuisine moderne",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Les grands courants de la cuisine depuis 1970 : la Nouvelle Cuisine et ses dix commandements (Gault&Millau, 1973), la gastronomie moléculaire (Kurti et This, 1988) et la cuisine dite moléculaire (espumas 1994, sphérification 2003 chez Ferran Adrià), la cuisine fusion, la nouvelle cuisine nordique (Noma), la naturalité (Ducasse et Meder, 2014) et la gastronomie végétale (ONA, étoilée en 2021).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 757,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen",
+        "BP"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
        "id": "cuisine-fusion",
        "titre": "La cuisine fusion",
-       "type": "article",
+       "type": "technique",
        "niveau": "BP",
-       "resume": "Ce qu'est la cuisine fusion, ses origines (les cuisines de métissage nées des migrations, puis la fusion des années 1980 en Californie), ses grands noms (Nobu Matsuhisa, Roy Choi, Pierre Sang Boyer…), et comment associer deux cuisines sans faire n'importe quoi.",
+       "resume": "La cuisine fusion : associer dans un plat produits, techniques ou assaisonnements de plusieurs traditions ; les fusions historiques (nikkei, chifa, créole, yōshoku), la fusion des chefs (Californie des années 1980, Nobu Matsuhisa, Pierre Sang Boyer), une méthode pour réussir, les associations qui marchent et les allergènes cachés.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 95,
+       "difficulte": 2,
        "marques": [
         "BP"
-       ]
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "black-cod-miso-nobu",
@@ -11423,9 +11579,12 @@
        ],
        "numero": 30,
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "galbi-jjim-pierre-sang",
@@ -11439,9 +11598,12 @@
        ],
        "numero": 154,
        "difficulte": 3,
+       "fidelite": "fidele",
        "marques": [
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-24"
       }
      ]
     }
@@ -11466,23 +11628,42 @@
       {
        "id": "cuisine-vegetale",
        "titre": "La cuisine végétale",
-       "type": "article",
+       "type": "technique",
        "niveau": "CAP",
-       "resume": "Végétarien, végétalien, flexitarien : ce que chaque client mange et ne mange pas ; les ingrédients animaux cachés ; les protéines végétales et leur association ; donner du goût, du corps et de la liaison sans produit animal ; repères nutritionnels de l'Anses ; et la place du végétal dans la grande cuisine.",
+       "resume": "Cuisiner le végétal : les régimes (flexitarien, végétarien, végétalien, vegan), les ingrédients animaux cachés, les protéines végétales et l'association céréales-légumineuses, les repères de l'Anses (fer, iode, vitamines B12 et D), donner du goût, du corps et de la liaison sans produit animal, et le végétal en restauration.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 97,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-24"
       }
      ]
     },
     {
      "id": "techniques-vegetales",
      "titre": "Techniques végétales",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "proteines-vegetales",
+       "titre": "Tofu, aquafaba et protéines végétales",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les techniques végétales de base : le tofu (lait de soja coagulé au sulfate de calcium ou au nigari, pressé), l'aquafaba (jus de cuisson des pois chiches, découvert en 2014, qui se monte comme un blanc d'œuf), le seitan, le tempeh, les laits et crèmes végétaux, les liaisons sans œuf, et l'association céréales-légumineuses.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 762,
+       "difficulte": 2,
+       "publie": "2026-12-24"
+      }
+     ]
     },
     {
      "id": "recettes-vegetales",
@@ -11499,9 +11680,12 @@
        ],
        "numero": 341,
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "roti-legumes-algues-lhorphelin",
@@ -14080,7 +14264,32 @@
         "toute-annee"
        ],
        "numero": 742,
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
+      },
+      {
+       "id": "stephanie-le-quellec",
+       "titre": "Stéphanie Le Quellec",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Cheffe formée dans les palaces parisiens, gagnante de Top Chef en 2011, elle obtient une étoile en 2014 puis deux en 2019 à La Scène du Prince de Galles, et retrouve deux étoiles dès 2020 dans sa propre Scène, avenue Matignon.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 764,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "pierre-sang-boyer",
+       "titre": "Pierre Sang Boyer",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Né à Séoul en 1980, adopté vers 7 ans et grandi en Haute-Loire, formé de la Haute-Loire à Londres, finaliste de Top Chef en 2011, il ouvre à Paris des restaurants où se rencontrent cuisines française et coréenne.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 761,
+       "publie": "2026-12-24"
       }
      ]
     },
@@ -14098,7 +14307,8 @@
         "toute-annee"
        ],
        "numero": 743,
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "frederic-le-guen-geffroy",
@@ -14110,7 +14320,32 @@
         "toute-annee"
        ],
        "numero": 739,
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
+      },
+      {
+       "id": "claire-vallee",
+       "titre": "Claire Vallée",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Archéologue de formation devenue cheffe autodidacte, elle ouvre en 2016 à Arès, grâce au financement participatif, ONA, restaurant entièrement végétal, qui reçoit en 2021 la première étoile Michelin attribuée en France à un restaurant végan, avec une Étoile verte.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 756,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "maxime-bouttier",
+       "titre": "Maxime Bouttier",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Formé dès 14 ans, passé par la pâtisserie de restaurant à Bordeaux et par le Taillevent de Londres, chef du Mensae puis de son propre restaurant Géosmine à Paris (2023), il fait partie des jeunes chefs sélectionnés par Gault&Millau.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 759,
+       "publie": "2026-12-24"
       }
      ]
     }
@@ -14210,7 +14445,20 @@
         "toute-annee"
        ],
        "numero": 750,
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
+      },
+      {
+       "id": "nobu-matsuhisa",
+       "titre": "Nobu Matsuhisa",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Cuisinier japonais formé au sushi à Tokyo, passé par le Pérou, l'Argentine et l'Alaska, il ouvre Matsuhisa à Beverly Hills en 1987 puis, avec Robert De Niro, Nobu à New York en 1994 ; sa cuisine mêle techniques japonaises et produits d'Amérique du Sud.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 760,
+       "publie": "2026-12-24"
       }
      ]
     },
@@ -14325,7 +14573,8 @@
         "toute-annee"
        ],
        "numero": 731,
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "gilles-verot",
@@ -14337,7 +14586,8 @@
         "toute-annee"
        ],
        "numero": 740,
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       },
       {
        "id": "arnaud-nicolas",
@@ -14349,7 +14599,8 @@
         "toute-annee"
        ],
        "numero": 737,
-       "publie": "2026-12-23"
+       "publie": "2026-12-23",
+       "revu": "2026-12-24"
       }
      ]
     }
@@ -15378,7 +15629,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15400,7 +15651,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 245 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 246 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15411,7 +15662,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 79 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15422,7 +15673,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 93 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 95 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15433,7 +15684,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 210 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 214 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15444,7 +15695,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 140 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 143 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15455,7 +15706,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 127 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 129 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15466,7 +15717,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 68 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15477,7 +15728,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 218 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 220 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15499,7 +15750,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 152 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 159 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15510,7 +15761,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 163 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 167 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
