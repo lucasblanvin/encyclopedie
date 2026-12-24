@@ -102,7 +102,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Estouffade** : Fond brun de bœuf et de veau d'Escoffier. → [Fond brun de veau](fiche:fond-brun-veau)
 - **Étamine** : Linge fin pour filtrer. → [Tartare de langoustines, fine gelée et tête croustillante de Christopher Coutanceau](fiche:tartare-langoustines-coutanceau)
 - **Éthylène** (en : *ethylene*) : Gaz produit par les fruits, qui déclenche leur maturation. → [Les familles de fruits](fiche:fruits-familles), [Les légumes racines et tubercules](fiche:legumes-racines)
-- **Étoile verte** : Distinction du Michelin pour la gastronomie durable. → [Christopher Coutanceau](fiche:christopher-coutanceau), [Claire Vallée](fiche:claire-vallee), [Les courants de la cuisine moderne](fiche:courants-cuisine-moderne), [Massimo Bottura](fiche:massimo-bottura)
+- **Étoile verte** : Distinction Michelin pour une gastronomie durable. → [Andreas Caminada](fiche:andreas-caminada), [Christopher Coutanceau](fiche:christopher-coutanceau), [Claire Vallée](fiche:claire-vallee), [Les courants de la cuisine moderne](fiche:courants-cuisine-moderne)
 - **Étouffée** : Cuisson à l'étouffée : à couvert, à feu doux, presque sans liquide, l'aliment cuisant dans sa propre vapeur. → [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments), [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Étrille** : Petit crabe nageur. → [Les crabes : tourteau, araignée, étrille](fiche:les-crabes)
 - **Étuvage** : Phase chaude et humide qui lance la fermentation. → [Le saucisson sec, étape par étape](fiche:saucisson-sec-etapes)

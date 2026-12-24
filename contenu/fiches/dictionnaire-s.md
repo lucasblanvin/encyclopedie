@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 163 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 167 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -24,7 +24,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sahtein** : « Deux santés » : bon appétit. → [Le Liban](fiche:liban)
 - **Saikyo miso** : Miso blanc doux de Kyoto. → [Morue noire au miso de Nobu Matsuhisa](fiche:black-cod-miso-nobu)
 - **Saikyo-yaki** : Poisson mariné au miso doux de Kyoto, grillé. → [Nobu Matsuhisa](fiche:nobu-matsuhisa)
-- **Saindoux** : Graisse de porc fondue. → [Arnaud Nicolas](fiche:arnaud-nicolas), [Confits et rillettes : cuire et conserver dans la graisse](fiche:confits-rillettes), [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Poulet au maroilles](fiche:poulet-maroilles)
+- **Saindoux** : Graisse de porc fondue. → [Arnaud Nicolas](fiche:arnaud-nicolas), [Confits et rillettes : cuire et conserver dans la graisse](fiche:confits-rillettes), [Flammekueche d'Andreas Caminada](fiche:flammekueche-caminada), [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate)
 - **Saint-Germain** (en : *Saint-Germain, with peas*) : Appellation des apprêts aux pois. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Saint-Honoré** : Fond de pâte, couronne et choux au caramel, crème Chiboust. → [Religieuses, salambos, Saint-Honoré, profiteroles et chouquettes](fiche:choux-derives)
 - **Saisir** : Colorer rapidement à forte chaleur. → [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
@@ -56,6 +56,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sauce Robert** : Oignon, vin blanc, demi-glace, moutarde. → [Côtes de porc charcutière](fiche:cote-porc-charcutiere)
 - **Sauce vierge** : Huile d'olive, dés de légumes, citron, herbes. → [Saint-Jacques d'eryngii, douceur au charbon et sauce vierge au fenouil de Claire Vallée](fiche:saint-jacques-eryngii-vallee)
 - **Saucier** : Chef de partie chargé des sauces et des viandes en sauce. → [La brigade de cuisine](fiche:brigade)
+- **Saucisse de Strasbourg** : Saucisse fine de porc et de bœuf, fumée (la *knack*). → [Choucroute garnie au riesling](fiche:choucroute-garnie)
 - **Sauerbraten** : Bœuf mariné et braisé allemand. → [Le genièvre](fiche:genievre)
 - **Saumure** : Eau salée et parfois vinaigrée pour conserver. → [Les graines d'aneth](fiche:graines-aneth), [Lactofermenter des légumes et des fruits](fiche:lactofermenter), [Les sels](fiche:les-sels), [Les marinades et les saumures](fiche:marinades)
 - **Saumurer** (en : *to brine*) : Plonger un aliment dans une saumure (eau salée, parfois sucrée et aromatisée) pour le conserver ou l'assaisonner à cœur. → [Le porc](fiche:porc-produit), [Salaisons et saumures : saler à sec, saumurer, sécher](fiche:salaisons-saumures), [Les marinades et les saumures](fiche:marinades)
@@ -66,6 +67,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sauter** : Cuire vivement dans peu de matière grasse. → [Foie de veau à l'anglaise](fiche:foie-veau-anglaise)
 - **Sauteuse** : Récipient à bords évasés. → [Sauter et sauter-déglacer](fiche:sauter)
 - **Sautoir** : Récipient à bords droits. → [Sauter et sauter-déglacer](fiche:sauter)
+- **Savagnin** : Cépage blanc du Jura. → [Poulet au vin jaune et aux morilles de Romuald Fassenet](fiche:poulet-vin-jaune-fassenet), [Romuald Fassenet](fiche:romuald-fassenet)
 - **Savarin** : Couronne nommée en hommage à Brillat-Savarin. → [Pâte à savarin et pâte à baba](fiche:savarin-baba)
 - **SBM** : Société des bains de mer de Monaco, propriétaire de l'Hôtel de Paris. → [Alain Ducasse](fiche:alain-ducasse)
 - **Scarpetta** : Le pain qu'on passe dans l'assiette pour saucer. → [L'Italie](fiche:italie)
@@ -103,7 +105,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Siero** : Lactosérum, petit-lait. → [La ricotta (et la ricotta romana AOP)](fiche:ricotta)
 - **Simmental française** : Race mixte lait et viande. → [Le laguiole (AOP)](fiche:laguiole)
 - **Simple biseau** : Lame aiguisée d'un seul côté. → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
-- **Singer** (en : *to dust with flour*) : Saupoudrer de farine. → [Bœuf bourguignon](fiche:boeuf-bourguignon), [Braiser à brun, à blanc, à court mouillement](fiche:braiser), [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon), [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
+- **Singer** (en : *to dust with flour*) : Saupoudrer de farine. → [Bœuf bourguignon](fiche:boeuf-bourguignon), [Braiser à brun, à blanc, à court mouillement](fiche:braiser), [Coq au riesling](fiche:coq-au-riesling), [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon)
 - **Sinigrine** : Molécule de la graine à l'origine du piquant. → [Les moutardes : Dijon, Bourgogne, à l'ancienne, Meaux, violette](fiche:les-moutardes)
 - **Siphon** : Appareil qui fait mousser au gaz. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
 - **Sirop** : Sucre dissous dans l'eau. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
@@ -129,6 +131,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Souci** (en : *pot marigold, calendula*) : Fleur orange, pétales en salade. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Soufflé** : Appareil allégé de blancs montés, qui gonfle au four. → [Les appareils à croquettes, à soufflés et à beignets](fiche:appareils-croquettes-souffles)
 - **Soufflé glacé** : Appareil glacé qui dépasse de son moule. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces)
+- **Soufflenheim** : Village alsacien de potiers, connu pour ses terrines. → [Baeckeoffe aux trois viandes d'Olivier Nasti](fiche:baeckeoffe-nasti)
 - **Soumbala** : Graines de néré fermentées. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Sous vide** : Emballé sans air. → [Myrtilles lactofermentées du Noma](fiche:myrtilles-lactofermentees-noma), [Thomas Keller](fiche:thomas-keller)
 - **Sous-chef** : Second du chef. → [Guillaume Brahimi](fiche:guillaume-brahimi), [Romain Meder](fiche:romain-meder), [Stéphanie Le Quellec](fiche:stephanie-le-quellec)
@@ -172,9 +175,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sumac** : Baie rouge acidulée, moulue. → [Le Liban](fiche:liban), [Le za'atar](fiche:zaatar)
 - **Sunomono** : Salade japonaise au vinaigre. → [Les vinaigres d'Asie : riz, Zhenjiang, Shanxi, Sichuan](fiche:vinaigres-asie)
 - **Supion** : Petite seiche ou petit calamar (Provence). → [Préparer les céphalopodes : calamar, seiche, encre](fiche:preparer-cephalopodes)
-- **Suprême** (en : *segment, supreme*) : Quartier d'agrume sans peau ni membrane. → [Les agrumes](fiche:agrumes-produit), [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue), [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles), [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
+- **Suprême** (en : *segment, supreme*) : Quartier d'agrume sans peau ni membrane. → [Les agrumes](fiche:agrumes-produit), [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue), [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles), [Poulet au vin jaune et aux morilles de Romuald Fassenet](fiche:poulet-vin-jaune-fassenet)
 - **Sur canapé** (en : *on a crouton*) : Posé sur une tranche de pain frite tartinée d'une farce de foies. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
 - **Sureau** (en : *elder, elderflower*) : Arbuste aux fleurs parfumées. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
+- **Surkrut** : La choucroute, en alsacien. → [Choucroute garnie au riesling](fiche:choucroute-garnie), [La cuisine d'Alsace](fiche:cuisine-alsace)
 - **Sushi** : Riz vinaigré et poisson cru. → [Nobu Matsuhisa](fiche:nobu-matsuhisa)
 - **Sushi-ya** : Restaurant de sushis. → [Jiro Ono](fiche:jiro-ono)
 

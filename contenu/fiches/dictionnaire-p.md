@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 234 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 240 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -25,6 +25,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pain viennois** : Pain enrichi au lait (et souvent au sucre et au beurre). → [Les pains spéciaux : complets, seigle, enrichis, aromatiques](fiche:pains-speciaux)
 - **Pakora** : Beignet indien à la farine de pois chiche. → [L'ajowan](fiche:ajowan)
 - **Palace** : Distinction officielle des plus grands hôtels de luxe en France. → [Cédric Grolet](fiche:cedric-grolet), [Stéphanie Le Quellec](fiche:stephanie-le-quellec)
+- **Palette** : Morceau de l'épaule du porc. → [Potée lorraine](fiche:potee-lorraine)
 - **Paloise** : Béarnaise à la menthe. → [La sauce béarnaise et ses dérivées](fiche:sauce-bearnaise)
 - **Palomino** : Cépage principal des vins de Jerez. → [Le vinaigre de Xérès (Vinagre de Jerez, AOP)](fiche:vinaigre-xeres)
 - **Paludier** : Récoltant de sel des marais de l'Atlantique. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
@@ -34,6 +35,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Paner** : Enrober de farine, d'œuf battu (anglaise) puis de chapelure avant de cuire. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober), [Costoletta alla milanese](fiche:costoletta-milanese)
 - **Paner à l'anglaise** : Farine, œuf battu, chapelure. → [Les appareils à croquettes, à soufflés et à beignets](fiche:appareils-croquettes-souffles)
 - **Panko** : Chapelure japonaise en grosses miettes. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober)
+- **Pans de bois** : Maisons à colombages du vieux Troyes. → [Baptiste Gautier](fiche:baptiste-gautier)
 - **Papaïne** (en : *papain*) : Enzyme de la papaye. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Papillote** : Enveloppe de papier où cuit un aliment. → [Papillote, étuver et glacer : les cuissons à l'étouffée](fiche:papillote-etuver)
 - **Paquet hygiène** : Ensemble des règlements européens sur l'hygiène des aliments. → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
@@ -60,13 +62,16 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pastillage** : Pâte de sucre glace et de gélatine (ou gomme), qui durcit en séchant ; sert aux décors. → [Antonin Carême](fiche:antonin-careme), [Pastillage et décors en sucre (filé, caramel, croquembouche)](fiche:pastillage-decors-sucre)
 - **Pastoreo** : Pâturage. → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Pâte à bombe** : Jaunes montés avec un sirop cuit. → [La crème au beurre](fiche:creme-au-beurre), [Pâte à bombe, sabayon, bavarois et appareils à mousse](fiche:pate-bombe-appareils-mousse)
+- **Pâte à brioche** : Pâte levée enrichie d'œufs et de beurre. → [Saucisse de Morteau briochée aux morilles](fiche:morteau-briochee-morilles)
 - **Pâte à choux** : Panade d'eau ou de lait, de beurre et de farine, desséchée puis additionnée d'œufs ; elle gonfle et se creuse à la cuisson. → [Pâte à choux](fiche:pate-a-choux)
 - **Pâte à glacer** : Chocolat de couverture sans tempérage, pour glacer. → [L'opéra](fiche:opera)
 - **Pâte à pâté** : Pâte ferme pour pâtés et tourtes. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate)
 - **Pâte brisée** (en : *shortcrust pastry*) : Pâte friable de farine, beurre, eau et sel, peu travaillée, pour tartes et quiches. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
+- **Pâté chaud** : Pâté en pâte servi chaud. → [Pâté lorrain](fiche:pate-lorrain)
 - **Pâte crémée** : Pâte qui commence par beurre et sucre crémés. → [Cakes et quatre-quarts : les pâtes crémées](fiche:cakes-quatre-quarts)
 - **Pâte de cacao** : Fèves broyées, 100 % cacao. → [Le cacao : de la fève à la poudre](fiche:le-cacao)
 - **Pâte de coing** (en : *quince paste*) : Pâte de fruits épaisse au coing. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
+- **Pâté en croûte** : Farce cuite dans une pâte, servie froide avec une gelée. → [Baptiste Gautier](fiche:baptiste-gautier)
 - **Pâte feuilletée** : Pâte faite de couches alternées de détrempe et de beurre, obtenues par tourage ; elle gonfle en feuillets à la cuisson. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Pâte fine** : Farce émulsionnée, très finement hachée. → [Saucisses, boudins et produits embossés](fiche:saucisses-boudins)
 - **Pâte levée** : Pâte à la levure de boulanger. → [Flamiche au maroilles](fiche:flamiche-maroilles), [Pâte à savarin et pâte à baba](fiche:savarin-baba)
@@ -241,6 +246,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Prise pincée** : Pouce et index pincent la lame au-dessus de la garde. → [Tenir son couteau et sa planche : la base de tous les taillages](fiche:tenue-couteau-planche)
 - **Projeter** : Lancer la pâte sur le plan pour lui donner de la force. → [Tourte de meule d'Éric Kayser, pétrie à la main](fiche:tourte-de-meule-kayser)
 - **Pruine** (en : *bloom*) : Voile cireux blanc sur certaines prunes et le raisin. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
+- **Prunelle** : Petit fruit sauvage du prunellier, très âpre, qui parfume liqueurs et eaux-de-vie. → [Baptiste Gautier](fiche:baptiste-gautier), [La cuisine de Champagne et des Ardennes](fiche:cuisine-champagne-ardennes)
 - **Pseudo-céréale** (en : *pseudocereal*) : Graine utilisée comme une céréale mais d'une autre famille (quinoa, sarrasin, amarante). → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Pul biber** : Piment en flocons (turc). → [Les piments turcs et d'Alep](fiche:piments-turcs-alep)
 - **Pulpe** : Chair de fruit mixée et tamisée. → [Les pâtes de fruits](fiche:pates-de-fruits)

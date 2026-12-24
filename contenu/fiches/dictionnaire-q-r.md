@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 108 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -21,6 +21,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Queijo** : Fromage (portugais). → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
 - **Quenelle** (en : *quenelle*) : Forme ovale faite à la cuillère (glace, crème). → [Le dessert à l'assiette : composer, dresser, envoyer](fiche:dessert-a-l-assiette), [Dresser et créer un plat](fiche:dresser-creer-plat), [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit), [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
 - **Queso azul** : Fromage bleu. → [Le cabrales (AOP)](fiche:cabrales)
+- **Quiche** : Tarte salée à l'appareil à crème prise ; le mot vient de l'allemand *Kuchen*, gâteau (repère du manuel). → [La cuisine de Lorraine](fiche:cuisine-lorraine)
 ## R
 
 - **Rabat** : Repli de la pâte pendant le pointage. → [Pain de campagne d'Éric Kayser](fiche:pain-campagne-kayser)
@@ -46,6 +47,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Râpe à muscade** : Petite râpe fine. → [La noix de muscade et le macis](fiche:muscade-macis)
 - **Raphia** (en : *raffia*) : Fibre de palmier pour lier. → [Le banon (AOP)](fiche:banon)
 - **Ras el hanout** : « Tête de la boutique », mélange d'épices. → [Le Maroc](fiche:maroc), [Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (ras el hanout, za'atar, baharat, dukkah, berbéré…)](fiche:melanges-orient-maghreb), [Le ras el hanout](fiche:ras-el-hanout)
+- **Ratafia** : Vin de liqueur (moût de raisin et eau-de-vie). → [La cuisine de Champagne et des Ardennes](fiche:cuisine-champagne-ardennes)
 - **Ravigote** : Vinaigrette aux câpres et aux herbes. → [Les sauces froides classiques : gribiche, ravigote, Cumberland, raifort](fiche:sauces-froides-classiques)
 - **Rayer** : Dessiner à la pointe du couteau sur la dorure. → [Pains aux raisins, chaussons aux pommes et palmiers](fiche:viennoiseries-feuilletees)
 - **Rayon** : Plaque d'alvéoles de cire. → [Le miel](fiche:le-miel)
@@ -55,7 +57,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Recado rojo** : Pâte d'achiote du Yucatán. → [Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou), [Le roucou (achiote)](fiche:roucou)
 - **Recette testée** : Méthode validée en laboratoire pour un produit, un bocal et un traitement. → [Tomates entières en bocaux, au naturel](fiche:tomates-en-bocaux)
 - **Rectifier** : Corriger l'assaisonnement après avoir goûté. → [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
-- **Réduction** : Liquide évaporé pour concentrer le goût. → [L'estragon](fiche:estragon), [Les vinaigres](fiche:les-vinaigres), [La sauce béarnaise et ses dérivées](fiche:sauce-bearnaise)
+- **Réduction** : Liquide concentré par évaporation. → [Arnaud Lallement](fiche:arnaud-lallement), [L'estragon](fiche:estragon), [Les vinaigres](fiche:les-vinaigres), [La sauce béarnaise et ses dérivées](fiche:sauce-bearnaise)
 - **Réduction aromatique** : Échalote et vin réduits, base de sauce. → [L'espagnole et les sauces brunes](fiche:sauces-brunes)
 - **Réduire** : Faire évaporer pour concentrer. → [La mélasse de grenade](fiche:melasse-grenade), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire)
 - **Réduire à glace** : Jusqu'à consistance sirupeuse. → [Escalope de saumon à l'oseille (Troisgros)](fiche:saumon-oseille-troisgros)
@@ -63,7 +65,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Refettorio** : Réfectoire ; ici, cantine solidaire de Food for Soul. → [Massimo Bottura](fiche:massimo-bottura)
 - **Réfractomètre** : Appareil qui mesure la concentration en sucre. → [Les pâtes de fruits](fiche:pates-de-fruits)
 - **Reinette** (en : *russet apple, reinette*) : Pomme acidulée, ferme à la cuisson. → [Crêpes, beignets et desserts chauds](fiche:crepes-beignets-desserts-chauds), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
-- **Religieuse** : Deux choux superposés glacés au fondant. → [Religieuses, salambos, Saint-Honoré, profiteroles et chouquettes](fiche:choux-derives)
+- **Religieuse** : Deux choux superposés glacés au fondant. → [Religieuses, salambos, Saint-Honoré, profiteroles et chouquettes](fiche:choux-derives), [Fondue franc-comtoise de Matthias Marc](fiche:fondue-comtoise-marc)
 - **Remise en température** : Réchauffage d'un plat déjà cuit, sans nouvelle cuisson. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude)
 - **Remontante** (en : *everbearing*) : Variété qui produit plusieurs fois dans la saison. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Remontée en température** : Hausse de température au centre pendant le repos. → [Contrôler la cuisson d'une viande : appoints, toucher, sonde, repos](fiche:controler-cuisson-viande)
@@ -87,6 +89,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rhodoïd**, **feuille guitare** : Feuille plastique lisse. → [Les décors en chocolat](fiche:decors-en-chocolat)
 - **Ricotta** : « recuite ». → [La ricotta (et la ricotta romana AOP)](fiche:ricotta)
 - **Ricotta salata** : Ricotta salée et séchée, à râper. → [La ricotta (et la ricotta romana AOP)](fiche:ricotta)
+- **Riesling** : Grand cépage blanc d'Alsace. → [Baeckeoffe aux trois viandes d'Olivier Nasti](fiche:baeckeoffe-nasti)
 - **Rigani** : Origan grec séché en bouquets. → [L'origan et la marjolaine](fiche:origan-marjolaine)
 - **Rigor mortis** : Raideur du muscle après la mort. → [Habiller un poisson : ébarber, écailler, vider, laver](fiche:habiller-poissons)
 - **Rigotte** : Petit fromage rond du Lyonnais et du Pilat. → [La rigotte de Condrieu (AOP)](fiche:rigotte-de-condrieu)
@@ -120,7 +123,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Roux blanc** : Beurre et farine cuits sans couleur. → [Croque-monsieur de Guillaume Brahimi](fiche:croque-monsieur-brahimi), [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Roux blond** : Beurre et farine cuits jusqu'à une légère couleur. → [Le velouté et les sauces blanches dérivées](fiche:sauce-veloutee)
 - **Royale** : Crème prise au consommé, en garniture. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise), [Le consommé blanc et le consommé clarifié](fiche:consomme)
-- **Ruban** : Mousse qui tombe en se pliant. → [Génoise](fiche:genoise), [Les soufflés sucrés et l'omelette norvégienne](fiche:souffles-sucres)
+- **Ruban** : Mousse qui tombe en se pliant. → [Génoise](fiche:genoise), [Soufflé au comté et glace aux noix](fiche:souffle-comte-barnachon), [Les soufflés sucrés et l'omelette norvégienne](fiche:souffles-sucres)
 
 ## Sources {.sources}
 

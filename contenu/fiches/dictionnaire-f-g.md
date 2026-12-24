@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 221 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 227 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -46,6 +46,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Feta** : « tranche ». → [La feta (AOP)](fiche:feta)
 - **Feuille bifoliée** : Feuille en deux parties. → [Les feuilles de combava](fiche:feuilles-combava)
 - **Feuille de transfert** : Feuille imprimée de beurre de cacao coloré. → [Les décors en chocolat](fiche:decors-en-chocolat)
+- **Feuilletage** : Pâte à couches de beurre et de détrempe. → [Pâté lorrain](fiche:pate-lorrain)
 - **Feuilletage inversé** : Feuilletage où le beurre enveloppe la détrempe. → [Pains aux raisins, chaussons aux pommes et palmiers](fiche:viennoiseries-feuilletees)
 - **Feuilletine** : Éclats de crêpe dentelle. → [Les entremets de pâtissiers modernes : composer et construire](fiche:entremets-patissiers-modernes)
 - **Fiadone** : Gâteau corse au brocciu. → [Le brocciu ou brocciu corse (AOP)](fiche:brocciu)
@@ -66,8 +67,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fines herbes** : Persil, cerfeuil, ciboulette, estragon. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Le cerfeuil](fiche:cerfeuil), [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france)
 - **Finocchiona** : Salami toscan au fenouil. → [Les graines de fenouil](fiche:graines-fenouil)
 - **Fior di latte** : Mozzarella au lait de vache. → [La mozzarella di bufala campana (AOP)](fiche:mozzarella-di-bufala)
-- **Flamber** : Brûler le duvet d'une volaille ; ou enflammer un alcool. → [Crêpes, beignets et desserts chauds](fiche:crepes-beignets-desserts-chauds), [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Homard à l'américaine](fiche:homard-americaine), [La sauce américaine et les coulis de crustacés](fiche:sauce-americaine)
+- **Flamber** : Brûler le duvet d'une volaille ; ou enflammer un alcool. → [Coq au riesling](fiche:coq-au-riesling), [Crêpes, beignets et desserts chauds](fiche:crepes-beignets-desserts-chauds), [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Homard à l'américaine](fiche:homard-americaine)
 - **Flamiche** : Tarte salée du Nord. → [Flamiche au maroilles](fiche:flamiche-maroilles), [Le maroilles ou marolles (AOP)](fiche:maroilles)
+- **Flammekueche** : Tarte flambée. → [La cuisine d'Alsace](fiche:cuisine-alsace), [Flammekueche d'Andreas Caminada](fiche:flammekueche-caminada)
 - **Flanchet** : Partie mince du ventre. → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
 - **Flanchets** : Bavettes de la selle. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
 - **Flaugnarde** : Clafoutis aux autres fruits. → [Les gâteaux de famille : clafoutis, far, flans aux fruits](fiche:gateaux-de-famille)
@@ -87,7 +89,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Foin** (en : *choke*) : Partie poilue au centre de l'artichaut. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Foisonnement** : Part d'air dans la glace. → [Faire des glaces et des sorbets](fiche:faire-glaces-sorbets)
 - **Foisonner** (en : *to aerate, to whip*) : Incorporer de l'air en fouettant. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly), [Les guimauves](fiche:guimauves), [Le lait et les crèmes](fiche:lait-creme)
-- **Foncer** : Garnir un moule de pâte. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Pâte brisée et pâte à foncer](fiche:pate-brisee), [Les tartes : foncer, cuire, garnir](fiche:tartes-techniques)
+- **Foncer** : Garnir un moule de pâte. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Pâte brisée et pâte à foncer](fiche:pate-brisee), [Pâté en croûte à la prunelle de Troyes de Baptiste Gautier](fiche:pate-croute-prunelle-gautier), [Quiche lorraine](fiche:quiche-lorraine)
 - **Fond** (en : *stock*) : Bouillon de base, blanc ou brun, obtenu en cuisant os, parures et garniture aromatique ; il sert à mouiller et à faire les sauces. → [Fond blanc de veau](fiche:fond-blanc-veau), [Hachis Parmentier de Philippe Etchebest](fiche:hachis-parmentier-etchebest), [Fond brun de veau](fiche:fond-brun-veau)
 - **Fond blanc** (en : *white stock*) : Fond cuit sans coloration préalable des os et de la garniture. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond blanc de volaille](fiche:fond-blanc-volaille)
 - **Fond brun** (en : *brown stock*) : Fond dont les os et la garniture sont d'abord colorés au four ou au sautoir. → [Fond brun de veau](fiche:fond-brun-veau)
@@ -123,7 +125,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fruit à coque** (en : *tree nut*) : Fruit à enveloppe dure, riche en matières grasses. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Fruit climactérique** (en : *climacteric fruit*) : Fruit qui mûrit après la récolte. → [Les familles de fruits](fiche:fruits-familles)
 - **Fruité** : Arôme d'olive fraîche de l'huile. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
-- **Fruitière** : Fromagerie de village où les éleveurs mettent leur lait en commun. → [Le comté (AOP)](fiche:comte)
+- **Fruitière** : Fromagerie de village où les éleveurs mettent leur lait en commun. → [Le comté (AOP)](fiche:comte), [La cuisine de Franche-Comté](fiche:cuisine-franche-comte)
 - **Fumage à chaud** : Fumée au-dessus de 60 °C, avec cuisson. → [Fumer à froid et à chaud](fiche:fumage)
 - **Fumage à froid** : Fumée sous 30 °C, sans cuisson. → [Fumer à froid et à chaud](fiche:fumage), [Truite fumée maison de Romain Meder](fiche:truite-fumee-meder)
 - **Fumer** : Exposer un aliment à la fumée d'un bois, à froid ou à chaud, pour le parfumer et aider à sa conservation. → [Fumer à froid et à chaud](fiche:fumage)
@@ -199,6 +201,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Godiveau** : Farce de veau et de graisse de bœuf. → [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
 - **Goémon** (en : *wrack, seaweed*) : Nom breton des algues récoltées sur l'estran. → [Les algues](fiche:les-algues)
 - **Gorge** : Morceau gras du cou du porc. → [Pâté de campagne de Raymond Blanc](fiche:pate-de-campagne-blanc), [Terrines et pâtés : farces, cuisson au bain-marie, pressage](fiche:terrines-pates)
+- **Gorge de porc** : Morceau gras du cou. → [Pâté en croûte à la prunelle de Troyes de Baptiste Gautier](fiche:pate-croute-prunelle-gautier)
 - **Gorria** (en : *Gorria pepper*) : Type variétal du piment d'Espelette ; le mot veut dire « rouge » en basque. → [Le piment d'Espelette](fiche:piment-espelette)
 - **Gougère** : Chou salé au fromage. → [Gougères au gruyère (Thomas Keller)](fiche:gougeres-keller)
 - **Goujonnette** (en : *goujon, fish strip*) : Lanière de filet en biais. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Les poissons de mer ronds : bar, cabillaud, lieu, merlan, dorade, rouget, saint-pierre, lotte…](fiche:poissons-ronds-produit)
@@ -207,6 +210,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Graine de paradis** : Maniguette. → [La maniguette (graine de paradis)](fiche:maniguette)
 - **Grainée** (en : *berried*) : Femelle portant ses œufs. → [Les crustacés (le produit)](fiche:les-crustaces)
 - **Grainer** : Recristalliser (aspect sableux). → [Les caramels : mous, au beurre salé, durs](fiche:caramels-confiserie), [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
+- **Graisse d'oie** : Graisse fondue de l'oie, très parfumée. → [Oison à l'alsacienne](fiche:oison-alsacienne)
 - **Graminée** / **Poacées** : Famille des herbes à tiges creuses. → [La citronnelle](fiche:citronnelle)
 - **Grana** : Fromage à pâte granuleuse. → [Le grana padano (AOP)](fiche:grana-padano), [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Grand cassé** : Stade du sucre vers 145-150 °C, il casse net en refroidissant. → [Pastillage et décors en sucre (filé, caramel, croquembouche)](fiche:pastillage-decors-sucre)
@@ -227,6 +231,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Griller** : Cuire par contact avec une source de chaleur vive (gril, plancha, braise), sans liquide. → [Griller : grille, gril strié, salamandre, braises](fiche:griller)
 - **Griotte** (en : *morello cherry, sour cherry*) : Cerise acide. → [La forêt-noire](fiche:foret-noire), [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Gris de Lille** : Maroilles affiné très longtemps en saumure. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
+- **Gris de Toul** : Vin rosé très pâle des côtes de Toul. → [La cuisine de Lorraine](fiche:cuisine-lorraine)
+- **Grisons** : Canton alpin de l'est de la Suisse. → [Andreas Caminada](fiche:andreas-caminada)
 - **Gros boulé** : Stade du sucre vers 118 à 121 °C. → [Les meringues : française, italienne, suisse](fiche:meringues)
 - **Gros bovin** (en : *adult bovine*) : Bovin de 8 mois et plus. → [Le bœuf](fiche:boeuf-produit)
 - **Gruau** (en : *strong flour, high-protein flour*) : Farine riche en gluten. → [Brioches et pains au lait : les pâtes levées sucrées](fiche:brioches-pains-au-lait), [Céréales, farines et amidons](fiche:farines-cereales)

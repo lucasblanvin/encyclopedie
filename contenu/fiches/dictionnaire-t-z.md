@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 176 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 179 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -131,10 +131,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tubercule** (en : *tuber*) : Tige souterraine renflée de réserves (topinambour, pomme de terre). → [Les légumes racines et tubercules](fiche:legumes-racines), [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Tubes** (en : *tubes, pores*) : Partie spongieuse sous le chapeau des bolets. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Tuile** : Biscuit fin courbé sur un rouleau. → [Les petits fours secs : langues de chat, tuiles, éponges, sablés](fiche:petits-fours-secs)
-- **Turbiner** : Congeler en brassant. → [Faire des glaces et des sorbets](fiche:faire-glaces-sorbets), [Sorbet au chocolat de Pierre Hermé](fiche:sorbet-chocolat-herme)
+- **Turbiner** : Congeler en brassant. → [Faire des glaces et des sorbets](fiche:faire-glaces-sorbets), [Sorbet au chocolat de Pierre Hermé](fiche:sorbet-chocolat-herme), [Soufflé au comté et glace aux noix](fiche:souffle-comte-barnachon)
 - **Turbotière** (en : *turbot kettle*) : Récipient losange pour pocher le turbot. → [Cuire les poissons : nacré, meunière, pochés, rôtis, grillés](fiche:cuire-poissons), [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit)
 - **Turion** (en : *spear*) : Jeune pousse d'asperge que l'on récolte. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Tuyau** : Bâton de casse, fait d'une seule écorce épaisse. → [La cannelle](fiche:cannelle)
+- **Tuyé** : Grande cheminée de ferme où l'on fume les salaisons. → [La cuisine de Franche-Comté](fiche:cuisine-franche-comte)
 ## U
 
 - **Œuf cocotte** : Œuf cuit en ramequin au bain-marie. → [Les cuissons des œufs : coque, mollet, dur, poché, cocotte, au plat](fiche:oeufs-cuissons)
@@ -172,6 +173,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Vider** : Retirer les viscères. → [Habiller un poisson : ébarber, écailler, vider, laver](fiche:habiller-poissons)
 - **Vieil or** : Couleur d'un caramel blond foncé. → [Nougats et nougatine](fiche:nougats-nougatine)
 - **Villarde** : Race bovine du Vercors. → [Le bleu du Vercors-Sassenage (AOP)](fiche:bleu-du-vercors-sassenage)
+- **Vin jaune** : Vin du Jura de savagnin, élevé sous voile. → [Poulet au vin jaune et aux morilles de Romuald Fassenet](fiche:poulet-vin-jaune-fassenet), [Romuald Fassenet](fiche:romuald-fassenet)
 - **Vinaigrette** : Sauce froide instable : vinaigre, sel, poivre et huile (souvent 1 volume de vinaigre pour 3 d'huile). → [La vinaigrette et les sauces froides du quotidien](fiche:vinaigrette-sauces-froides)
 - **Vinaigrier** : Récipient pour faire son vinaigre. → [Les vinaigres de vin et de cidre, et la méthode d'Orléans](fiche:vinaigres-vin-cidre)
 - **Violettes cristallisées** : Fleurs confites au sucre. → [Coupes glacées : pêche Melba, poire Hélène, Dame blanche](fiche:coupes-peche-melba)
@@ -181,6 +183,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Waterzoï** : « eau qui bout », plat flamand de Gand. → [Waterzoï de poissons](fiche:waterzoi)
 - **Welsh** : Pain, jambon, cheddar fondu à la bière, gratiné. → [Welsh](fiche:welsh-brahimi)
 - **Welsh rarebit** : Version britannique, tartine au fromage. → [Welsh](fiche:welsh-brahimi)
+- **Winstub** : Taverne à vin alsacienne. → [La cuisine d'Alsace](fiche:cuisine-alsace), [Olivier Nasti](fiche:olivier-nasti)
 - **Wok** : Poêle profonde à fond arrondi. → [Wok et plancha : sauter à très haute température](fiche:wok-plancha)
 - **Wok hei** : Arôme grillé d'un sauté au wok très chaud. → [Wok et plancha : sauter à très haute température](fiche:wok-plancha)
 - **Wot** : Ragoût éthiopien. → [Le berbéré](fiche:berbere)

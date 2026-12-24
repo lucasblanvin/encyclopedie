@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 260 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 265 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -18,6 +18,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cabécou** : Petit fromage de chèvre (occitan). → [Le rocamadour (AOP)](fiche:rocamadour)
 - **Cabosse** : Fruit du cacaoyer. → [Le cacao : de la fève à la poudre](fiche:le-cacao)
 - **Cacao en poudre** : Cacao dégraissé et moulu, sans sucre. → [Le chocolat chaud](fiche:chocolat-chaud)
+- **Cacasse à cul nu** : Ragoût ardennais de pommes de terre et d'oignons. → [La cuisine de Champagne et des Ardennes](fiche:cuisine-champagne-ardennes)
 - **Cachelos** : Pommes de terre cuites servies avec le poulpe en Galice. → [Le poulpe : attendrir et cuire](fiche:le-poulpe)
 - **Cacio e pepe** : Pâtes au pecorino et au poivre, plat romain. → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Cadre** : Moule sans fond pour couler une masse. → [Les caramels : mous, au beurre salé, durs](fiche:caramels-confiserie), [L'opéra](fiche:opera)
@@ -38,7 +39,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Câpron** : Fruit du câprier. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles)
 - **Capsaïcine** (en : *capsaicin*) : Molécule qui donne le piquant aux piments. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Les piments](fiche:les-piments), [Le piment d'Espelette](fiche:piment-espelette), [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments)
 - **Capucine** (en : *nasturtium*) : Fleur au goût poivré. → [Les fleurs comestibles](fiche:fleurs-comestibles)
-- **Caquelon** : Poêlon à fondue. → [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
+- **Caquelon** : Poêlon à fondue. → [Fondue franc-comtoise de Matthias Marc](fiche:fondue-comtoise-marc), [Matthias Marc](fiche:matthias-marc), [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
 - **Caramel filé** : Caramel coulé en fils fins. → [Œufs à la neige (îles flottantes)](fiche:iles-flottantes)
 - **Caramélisation** : Brunissement des sucres sous l'effet de la chaleur. → [Les caramels : mous, au beurre salé, durs](fiche:caramels-confiserie), [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
 - **Caraméliser** : Cuire du sucre jusqu'à la couleur caramel ; par extension, colorer en surface un aliment sucré ou glacé. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
@@ -85,6 +86,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chalazes** (en : *chalazae*) : Cordons qui tiennent le jaune au centre. → [L'œuf de poule](fiche:oeuf)
 - **Chalet d'alpage** : Beaufort fabriqué en altitude, deux fois par jour, avec le lait d'un seul troupeau. → [Le beaufort (AOP)](fiche:beaufort)
 - **Chaleur directe / indirecte** : Au-dessus des braises / à côté. → [La cuisine au feu de bois et à la braise](fiche:cuisine-au-feu)
+- **Champagne** : Vin effervescent d'AOP, élaboré par seconde fermentation en bouteille. → [Arnaud Lallement](fiche:arnaud-lallement)
 - **Champagne humide** : Région naturelle argileuse du sud de la Champagne. → [Le chaource (AOP)](fiche:chaource)
 - **Champignon tourné** : Chapeau gravé de cannelures en spirale. → [Tourner et canneler un champignon](fiche:tourner-canneler-champignons)
 - **Chantilly** : Crème fouettée sucrée et vanillée. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
@@ -105,10 +107,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chaudière** : Grande cuve en cuivre. → [L'emmentaler (AOP suisse)](fiche:emmentaler)
 - **Cheddaring** : Empilage et retournement des blocs de caillé. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier), [Romain Meder](fiche:romain-meder)
-- **Cheminée** : Trou dans la croûte qui laisse sortir la vapeur. → [Frédéric Le Guen-Geffroy](fiche:frederic-le-guen-geffroy), [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Le pâté en croûte : pâte, farce, montage, cuisson, gelée](fiche:pate-en-croute), [Pains aux raisins, chaussons aux pommes et palmiers](fiche:viennoiseries-feuilletees)
+- **Cheminée** : Trou dans la croûte qui laisse sortir la vapeur. → [Frédéric Le Guen-Geffroy](fiche:frederic-le-guen-geffroy), [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Pâté en croûte à la prunelle de Troyes de Baptiste Gautier](fiche:pate-croute-prunelle-gautier), [Le pâté en croûte : pâte, farce, montage, cuisson, gelée](fiche:pate-en-croute)
 - **Chemiser** : Tapisser un moule. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces), [Crème renversée au caramel](fiche:creme-caramel), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Monter un entremets : à l'endroit, à l'envers, en cadre](fiche:monter-entremets)
 - **Chéneau** : Gouttière, ici en bois d'épicéa, où s'égouttent les fourmes. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
 - **Chermoula** : Marinade maghrébine aux herbes et aux épices. → [La coriandre (feuilles)](fiche:coriandre)
+- **Cheville** : Bâtonnet de bois qui ferme la saucisse de Morteau. → [La cuisine de Franche-Comté](fiche:cuisine-franche-comte), [Saucisse de Morteau briochée aux morilles](fiche:morteau-briochee-morilles)
 - **Chhena** : Caillé frais non pressé. → [Le paneer et les fromages frais du monde](fiche:paneer)
 - **Chiboust** : Pâtissière allégée de meringue italienne. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere), [Les crèmes légères : mousseline, diplomate, chiboust](fiche:cremes-legeres)
 - **Chicon** (en : *Belgian endive*) : Endive, dans le Nord et en Belgique. → [Chicons au gratin](fiche:chicons-au-gratin), [La cuisine de Flandre, d'Artois et de Picardie](fiche:cuisine-flandre-picardie), [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
@@ -142,6 +145,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Clafoutis** : Pâte d'œufs, de farine et de lait cuite sur des cerises. → [Les gâteaux de famille : clafoutis, far, flans aux fruits](fiche:gateaux-de-famille)
 - **Claire** (en : *claire, oyster pond*) : Bassin d'affinage peu profond. → [Les huîtres](fiche:les-huitres)
 - **Clarifier** (en : *to clarify*) : Rendre limpide (beurre, consommé). → [Le consommé blanc et le consommé clarifié](fiche:consomme), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [L'œuf de poule](fiche:oeuf), [Tartare de langoustines, fine gelée et tête croustillante de Christopher Coutanceau](fiche:tartare-langoustines-coutanceau)
+- **Clavelin** : Bouteille de 62 cL du vin jaune. → [La cuisine de Franche-Comté](fiche:cuisine-franche-comte), [Romuald Fassenet](fiche:romuald-fassenet)
 - **Clé** : Ouverture de la buée d'un four ventilé (ouverte : on sèche). → [Biscuit Joconde, dacquoise et biscuits meringués](fiche:biscuits-joconde-dacquoise)
 - **Cloth-bound** : Bandé de toile. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Clouter** : Piquer de clous de girofle. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
@@ -167,6 +171,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Compote** : Fruits cuits avec du sucre jusqu'à fondre. → [Tarte aux pommes (façon CAP)](fiche:tarte-aux-pommes)
 - **Compotée** : Fruits cuits longuement, fondants, en morceaux. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes)
 - **Compoter** (en : *to stew down*) : Cuire longuement à feu doux jusqu'à une texture fondante. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
+- **Comté** : Fromage AOP au lait cru, à pâte pressée cuite. → [Matthias Marc](fiche:matthias-marc)
 - **Concasser** (en : *to dice, concassé*) : Couper grossièrement ou en dés. → [Le dukkah](fiche:dukkah), [Les graines de coriandre](fiche:graines-coriandre), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
 - **Conchage** : Brassage long à chaud qui affine le chocolat. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
 - **Condiment** : Préparation qui relève un plat. → [Les condiments du monde : ketchup, Worcestershire, sauces piquantes, harissa, chutneys](fiche:condiments-du-monde), [Panorama des sauces du monde](fiche:sauces-du-monde-panorama), [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
@@ -254,7 +259,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cucurbitacines** (en : *cucurbitacins*) : Substances amères et toxiques de certaines courges. → [Les courges](fiche:courges-produit)
 - **Cueillette** (en : *foraging*) : Ramassage des plantes sauvages. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Cueva** : Grotte. → [Le cabrales (AOP)](fiche:cabrales)
-- **Cuire à blanc** (en : *to cook à blanc, without colour*) : Cuire sans coloration (beurre, citron, eau). → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit), [Pâte brisée et pâte à foncer](fiche:pate-brisee), [Les tartes : foncer, cuire, garnir](fiche:tartes-techniques)
+- **Cuire à blanc** (en : *to cook à blanc, without colour*) : Cuire sans coloration (beurre, citron, eau). → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit), [Pâte brisée et pâte à foncer](fiche:pate-brisee), [Quiche lorraine](fiche:quiche-lorraine), [Les tartes : foncer, cuire, garnir](fiche:tartes-techniques)
 - **Cuire à la nappe** : Cuire une crème jusqu'à ce qu'elle nappe la spatule. → [Les crèmes glacées : vanille, chocolat, café, pistache, praliné](fiche:cremes-glacees), [Œufs à la neige (îles flottantes)](fiche:iles-flottantes)
 - **Cuisine d'auteur** : Cuisine personnelle d'un chef. → [Maxime Bouttier](fiche:maxime-bouttier), [Pierre Gagnaire](fiche:pierre-gagnaire)
 - **Cuisine gourmande** : Sa cuisine généreuse, pour le plaisir. → [Michel Guérard](fiche:michel-guerard)

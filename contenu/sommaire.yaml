@@ -925,16 +925,16 @@ livres:
       fiches: [cuisine-flandre-picardie, carbonnade-watelet, hochepot, potjevleesch, waterzoi, welsh-brahimi, flamiche-maroilles, poulet-maroilles, chicons-au-gratin, choux-bruxelles-ladeyn, ficelle-picarde, tartare-veau-sailly, tagliatelles-coques-sailly]
     - id: champagne-ardennes
       titre: Champagne et Ardennes
-      fiches: []
+      fiches: [cuisine-champagne-ardennes, andouillette-moutarde, pate-croute-prunelle-gautier]
     - id: lorraine
       titre: Lorraine
-      fiches: [quiche-lorraine]
+      fiches: [cuisine-lorraine, quiche-lorraine, pate-lorrain, potee-lorraine]
     - id: alsace
       titre: Alsace
-      fiches: [baeckeoffe-nasti]
+      fiches: [cuisine-alsace, choucroute-garnie, baeckeoffe-nasti, coq-au-riesling, flammekueche-caminada, oison-alsacienne]
     - id: franche-comte
       titre: Franche-Comté
-      fiches: []
+      fiches: [cuisine-franche-comte, poulet-vin-jaune-fassenet, morteau-briochee-morilles, fondue-comtoise-marc, souffle-comte-barnachon]
   - id: ouest
     titre: L'Ouest
     icone: france
@@ -1263,10 +1263,10 @@ livres:
       fiches: [paul-bocuse, freres-troisgros, michel-guerard, alain-chapel]
     - id: chefs-contemporains
       titre: Les contemporains
-      fiches: [joel-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic, raymond-blanc, stephanie-le-quellec, pierre-sang-boyer, yves-camdeborde, christopher-coutanceau, philippe-etchebest]
+      fiches: [joel-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic, raymond-blanc, stephanie-le-quellec, pierre-sang-boyer, yves-camdeborde, christopher-coutanceau, philippe-etchebest, arnaud-lallement, olivier-nasti, romuald-fassenet]
     - id: chefs-nouvelle-generation
       titre: La nouvelle génération
-      fiches: [romain-meder, frederic-le-guen-geffroy, claire-vallee, maxime-bouttier, olive-davoux, charlotte-bauduret, florent-ladeyn, francois-xavier-sailly]
+      fiches: [romain-meder, frederic-le-guen-geffroy, claire-vallee, maxime-bouttier, olive-davoux, charlotte-bauduret, florent-ladeyn, francois-xavier-sailly, matthias-marc, baptiste-gautier]
   - id: chefs-monde
     titre: Les chefs du monde
     icone: chefs
@@ -1274,7 +1274,7 @@ livres:
     chapitres:
     - id: chefs-europe
       titre: Europe
-      fiches: [ferran-adria, rene-redzepi, massimo-bottura, gerald-watelet]
+      fiches: [ferran-adria, rene-redzepi, massimo-bottura, gerald-watelet, andreas-caminada]
     - id: chefs-mo-afrique
       titre: Moyen-Orient et Afrique
       fiches: []

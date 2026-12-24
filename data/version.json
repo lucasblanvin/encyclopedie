@@ -1,6 +1,16 @@
 {
- "version": "06ed624f50",
+ "version": "17bf038ead",
  "nouveautes": [
+  {
+   "date": "2026-12-24",
+   "titre": "Champagne, Lorraine, Alsace, Franche-Comté",
+   "details": [
+    "Quatre nouvelles fiches province : Champagne et Ardennes, Lorraine, Alsace, Franche-Comté",
+    "Nouvelles recettes : pâté en croûte à la prunelle de Baptiste Gautier, andouillette à la moutarde, pâté lorrain, potée lorraine, choucroute garnie, coq au riesling, flammekueche d'Andreas Caminada, oison à l'alsacienne d'Escoffier, poulet au vin jaune de Romuald Fassenet, Morteau briochée, fondue de Matthias Marc, soufflé au comté",
+    "Refaites : quiche lorraine et baeckeoffe d'Olivier Nasti",
+    "Nouveaux portraits : Arnaud Lallement, Olivier Nasti, Romuald Fassenet, Matthias Marc, Baptiste Gautier, Andreas Caminada"
+   ]
+  },
   {
    "date": "2026-12-24",
    "titre": "Flandre, Artois et Picardie",
@@ -1797,5 +1807,5 @@
    ]
   }
  ],
- "fiches": 800
+ "fiches": 822
 }

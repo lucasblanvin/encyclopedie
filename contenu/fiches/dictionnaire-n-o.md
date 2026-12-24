@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -58,6 +58,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **OBE** : Décoration britannique (Officier de l'ordre de l'Empire britannique). → [Raymond Blanc](fiche:raymond-blanc)
 - **Obturer** : Fermer les bonbons moulés par une couche de chocolat. → [Mouler, tremper et enrober au chocolat](fiche:mouler-enrober-chocolat)
 - **Oignon clouté** : Oignon piqué de clous de girofle. → [Le clou de girofle](fiche:clou-de-girofle), [Le girofle, la muscade et le macis](fiche:girofle-muscade)
+- **Oison** : Jeune oie. → [Oison à l'alsacienne](fiche:oison-alsacienne)
 - **Oléagineux** (en : *oilseed, nut*) : Riche en huile. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Oléique** : Riche en acide oléique, plus stable à la chaleur. → [Les huiles de graines : tournesol, colza, arachide, pépins de raisin, maïs](fiche:huiles-graines)
 - **Oléo-gomme-résine** : Mélange d'huile, de gomme et de résine. → [L'asa-fœtida](fiche:asa-foetida)

@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 132 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 137 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -22,8 +22,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bactéries propioniques** : Bactéries qui font les trous. → [L'emmentaler (AOP suisse)](fiche:emmentaler), [Les emmentals : emmental de Savoie et emmental français est-central (IGP)](fiche:emmentals)
 - **Badi elaichi** : La grande cardamome, noire. → [La cardamome](fiche:cardamome)
 - **Baechu-kimchi** : Kimchi de chou chinois. → [Kimchi de chou chinois (baechu-kimchi)](fiche:kimchi-maangchi), [Maangchi (Emily Kim)](fiche:maangchi)
+- **Baeckeoffe** : « four du boulanger ». → [Baeckeoffe aux trois viandes d'Olivier Nasti](fiche:baeckeoffe-nasti), [Olivier Nasti](fiche:olivier-nasti)
 - **Baharat** : Mot arabe qui signifie « épices » : mélange du Moyen-Orient à dominante de poivre, avec piment de la Jamaïque, cannelle et girofle. → [Le baharat](fiche:baharat), [Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (ras el hanout, za'atar, baharat, dukkah, berbéré…)](fiche:melanges-orient-maghreb)
 - **Baie** (en : *berry*) : Fruit charnu à pépins (raisin, groseille, myrtille). → [Les familles de fruits](fiche:fruits-familles)
+- **Baies de genièvre** : Petites baies aromatiques du genévrier. → [Choucroute garnie au riesling](fiche:choucroute-garnie)
 - **Bain d'eau bouillante** : Traitement des pots immergés dans l'eau bouillante. → [Confiture de fraises, sans pectine ajoutée](fiche:confiture-fraises)
 - **Bain-marie** : Cuisson dans un récipient posé dans l'eau chaude. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise), [Crème renversée au caramel](fiche:creme-caramel), [Œufs en cocotte à la crème](fiche:oeufs-cocotte-creme), [Pâté de campagne de Raymond Blanc](fiche:pate-de-campagne-blanc)
 - **Ballottine** : Préparation proche, plus petite, servie chaude ou froide. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere)
@@ -54,6 +56,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Béchamel** : Sauce mère blanche : roux blanc mouillé au lait. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Beldi** : « Du pays », traditionnel, fermier. → [Le Maroc](fiche:maroc)
 - **Bellota** : Gland ; porc engraissé aux glands. → [L'Espagne](fiche:espagne)
+- **Bergamote** : Agrume dont l'essence parfume le bonbon de Nancy. → [La cuisine de Lorraine](fiche:cuisine-lorraine)
 - **Berthoud** : Plat chablaisien d'abondance fondu. → [L'abondance (AOP)](fiche:abondance)
 - **Beurrage** : Enfermer le beurre dans la détrempe. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Beurre blanc** : Réduction d'échalote, de vin blanc et de vinaigre, montée au beurre froid. → [Le beurre blanc](fiche:beurre-blanc)
@@ -86,6 +89,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Blanc** (en : *blanc, flour and lemon cooking liquid*) : Eau, farine, citron, pour cuire sans noircir. → [Les court-bouillons et la nage](fiche:court-bouillon-nage), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes), [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Blanchiment** : Voile blanc gras ou sucré. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat), [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
 - **Blanchir** (en : *to blanch*) : Plonger dans l'eau bouillante (ou départ à froid) puis rafraîchir ; ou fouetter jaunes et sucre. → [Les biscuits à œufs séparés : à la cuillère, de Savoie, roulé](fiche:biscuits), [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise), [Crème pâtissière et ses dérivées](fiche:creme-patissiere), [Fond blanc de volaille](fiche:fond-blanc-volaille)
+- **Blanchir des lardons** : Les cuire départ eau froide pour retirer sel et impuretés. → [Quiche lorraine](fiche:quiche-lorraine)
 - **Blanquette** : Ragoût blanc : viande cuite dans un fond blanc, sans coloration, liée à la crème et aux jaunes. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
 - **Bloom** : Mesure de la force d'une gélatine. → [Les crèmes légères : mousseline, diplomate, chiboust](fiche:cremes-legeres), [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants), [Les guimauves](fiche:guimauves)
 - **Blue Stilton** / **White Stilton** : Bleu / non persillé. → [Le stilton (AOP)](fiche:stilton)
@@ -123,8 +127,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Brasserie** : Restaurant servant en continu des plats simples. → [Philippe Etchebest](fiche:philippe-etchebest)
 - **Brassicacées** ou **crucifères** (en : *brassicas, crucifers*) : Famille du chou, du navet, du radis. → [Les choux](fiche:choux)
 - **Bréchet** (en : *keel bone*) : Os en V à l'avant du blanc. → [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles)
+- **Bredele** : Petits gâteaux secs de Noël. → [La cuisine d'Alsace](fiche:cuisine-alsace)
 - **Brenne** : Région naturelle d'étangs de l'Indre. → [Le pouligny-saint-pierre (AOP)](fiche:pouligny-saint-pierre)
-- **Brider** (en : *to truss*) : Ficeler une volaille ([volaille](fiche:habiller-decouper-volaille)). → [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles), [Poulet en cocotte bonne femme](fiche:poulet-bonne-femme)
+- **Brider** (en : *to truss*) : Ficeler une volaille ([volaille](fiche:habiller-decouper-volaille)). → [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles), [Oison à l'alsacienne](fiche:oison-alsacienne), [Poulet en cocotte bonne femme](fiche:poulet-bonne-femme)
 - **Brie noir** (en : *black brie*) : Brie affiné très longtemps. → [Le brie de Melun (AOP)](fiche:brie-de-melun)
 - **Brigade** : L'équipe de cuisine, organisée en postes. → [Auguste Escoffier](fiche:auguste-escoffier), [Yves Camdeborde](fiche:yves-camdeborde)
 - **Brioche à tête** : Brioche parisienne à petite tête. → [Brioches et pains au lait : les pâtes levées sucrées](fiche:brioches-pains-au-lait)

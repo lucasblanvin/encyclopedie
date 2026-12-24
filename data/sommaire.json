@@ -13209,12 +13209,79 @@
     {
      "id": "champagne-ardennes",
      "titre": "Champagne et Ardennes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisine-champagne-ardennes",
+       "titre": "La cuisine de Champagne et des Ardennes",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine de Champagne et des Ardennes : le vin de Champagne en cuisine et à table, l'andouillette de Troyes, le boudin blanc de Rethel et le jambon sec des Ardennes, le chaource et le langres, les volailles de la Champagne ; terroirs, produits sous signe de qualité, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 808,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "andouillette-moutarde",
+       "titre": "Andouillette de Troyes à la moutarde",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "L'andouillette au four d'Europe 1 : quatre andouillettes piquées et dorées, badigeonnées de moutarde, cuites 20 minutes à 200 °C dans le vin blanc, la crème et l'échalote, finies au persil.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 801,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "pate-croute-prunelle-gautier",
+       "titre": "Pâté en croûte à la prunelle de Troyes de Baptiste Gautier",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Le pâté en croûte de Baptiste Gautier (Octave, Troyes) : échine, gorge et foies de volaille marinés une nuit au vin rouge, à la prunelle de Troyes et au porto, farce au lard, aux pistaches et à l'oignon confit, pâte au beurre et au lait, cuisson à 58 °C à cœur et gelée de fond brun, sur trois jours.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 817,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 4,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "BP"
+       ],
+       "publie": "2026-12-24"
+      }
+     ]
     },
     {
      "id": "lorraine",
      "titre": "Lorraine",
      "fiches": [
+      {
+       "id": "cuisine-lorraine",
+       "titre": "La cuisine de Lorraine",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine de Lorraine : la quiche, le pâté lorrain et la potée, la mirabelle et la bergamote de Nancy, les madeleines de Commercy et le baba du roi Stanislas, les vins de Toul et de Moselle ; terroirs, produits sous signe de qualité, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 810,
+       "publie": "2026-12-24"
+      },
       {
        "id": "quiche-lorraine",
        "titre": "Quiche lorraine",
@@ -13225,10 +13292,57 @@
         "toute-annee"
        ],
        "numero": 322,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 1,
+       "fidelite": "traditionnelle",
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-24"
+      },
+      {
+       "id": "pate-lorrain",
+       "titre": "Pâté lorrain",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le pâté lorrain d'Europe 1 : échine de porc et veau finement taillés, marinés une nuit au vin blanc sec et au girofle, assaisonnés d'oignon, d'ail et de persil, enfermés dans deux rectangles de pâte feuilletée, dorés et cuits 30 minutes à 200 °C puis 15 minutes à 180 °C.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 818,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "potee-lorraine",
+       "titre": "Potée lorraine",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La potée lorraine : palette demi-sel dessalée, lard fumé, haricots blancs, oignon clouté et bouquet garni frémissant 1 h 30, puis navets, pommes de terre, chou frisé et poireau 45 minutes, saucisses fumées pochées à part ; servie avec de la moutarde.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 819,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "traditionnelle",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-24"
       }
      ]
     },
@@ -13236,6 +13350,39 @@
      "id": "alsace",
      "titre": "Alsace",
      "fiches": [
+      {
+       "id": "cuisine-alsace",
+       "titre": "La cuisine d'Alsace",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine d'Alsace : choucroute, baeckeoffe, tarte flambée, coq au riesling, oie et foie gras, munster, kougelhopf et bredele, vins blancs d'Alsace et eaux-de-vie de fruits ; terroirs, produits sous signe de qualité, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 807,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "choucroute-garnie",
+       "titre": "Choucroute garnie au riesling",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La choucroute garnie d'« Un gars, un chef ! » (RTBF) : choucroute crue rincée et essorée, oignon fondu au beurre, lard fumé et travers, genièvre, girofle et laurier, mouillée de riesling et cuite 1 h 30 à feu doux, puis jambonneaux fumés et saucisses de Strasbourg, de Morteau et polonaise 30 minutes.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 805,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-24"
+      },
       {
        "id": "baeckeoffe-nasti",
        "titre": "Baeckeoffe aux trois viandes d'Olivier Nasti",
@@ -13247,17 +13394,186 @@
         "hiver"
        ],
        "numero": 18,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
+        "examen",
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-24"
+      },
+      {
+       "id": "coq-au-riesling",
+       "titre": "Coq au riesling",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le coq au riesling d'Hachette Vins : un coq de 1,2 à 1,5 kg en morceaux, doré au beurre et à l'huile, sauce singer au riesling et au cognac flambés, 35 à 40 minutes à couvert, puis sauce passée et liée hors du feu au jaune d'œuf, à la crème et au citron.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 806,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "flammekueche-caminada",
+       "titre": "Flammekueche d'Andreas Caminada",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La tarte flambée revue par Andreas Caminada (Gault&Millau Suisse) : pâte à pain très fine au saindoux et à l'huile d'olive, reposée 1 heure, crème fraîche, précuisson 4 minutes à 230 °C, puis lard en tranches fines, oignons émincés et ciboulette, 2 à 3 minutes de plus.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 811,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "oison-alsacienne",
+       "titre": "Oison à l'alsacienne",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "L'oison à l'alsacienne d'Escoffier (n° 1722c) : un jeune oison farci de chair à saucisse, bridé, coloré au beurre et rôti, dressé sur une choucroute braisée à la graisse d'oie, entourée de rectangles de lard maigre cuits avec elle.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 815,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "BP"
+       ],
+       "publie": "2026-12-24"
       }
      ]
     },
     {
      "id": "franche-comte",
      "titre": "Franche-Comté",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisine-franche-comte",
+       "titre": "La cuisine de Franche-Comté",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine de Franche-Comté et du Jura : comté, morbier, mont-d'or et cancoillotte, saucisses de Morteau et de Montbéliard, vin jaune et morilles, poissons de rivière ; terroirs, produits sous signe de qualité, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 809,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "poulet-vin-jaune-fassenet",
+       "titre": "Poulet au vin jaune et aux morilles de Romuald Fassenet",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Le poulet au vin jaune de Romuald Fassenet : volaille en six morceaux marinée une nuit au savagnin, morilles séchées trempées, rincées et étuvées au savagnin, fond de pochage à la crème, cuisson 20 minutes pour les suprêmes et 40 pour les cuisses, sauce réduite d'un tiers, montée au beurre et relevée au vin jaune sans bouillir.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 820,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "BP"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "morteau-briochee-morilles",
+       "titre": "Saucisse de Morteau briochée aux morilles",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La saucisse de Morteau briochée de Robin Vuillemenot (La Boucle, Besançon) : une Morteau cuite et des morilles réhydratées, revenues au beurre et cuites au vin blanc, roulées dans une pâte à brioche levée 2 heures, cuites 30 à 35 minutes à 170 °C en moule à cake.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 814,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "fondue-comtoise-marc",
+       "titre": "Fondue franc-comtoise de Matthias Marc",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La fondue de Matthias Marc : un kilo de comté de trois affinages (12, 18 et 24 mois), fondu avec de la moutarde et de l'ail dans un poêlon, mouillé de côtes-du-jura blanc et de vin jaune, remué jusqu'à une crème lisse, muscadé et servi avec du pain au levain rassis.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 812,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "souffle-comte-barnachon",
+       "titre": "Soufflé au comté et glace aux noix",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le soufflé au comté de Jacques Barnachon : panade de crème et de fécule, jaunes, 240 grammes de comté de 18 mois et muscade, blancs incorporés sous 25 °C, cuisson 20 à 25 minutes à 200 °C sans ouvrir le four, avec une glace aux noix cuite à 82 °C et turbinée après 12 heures.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 822,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-24"
+      }
+     ]
     }
    ]
   },
@@ -15133,6 +15449,42 @@
        ],
        "numero": 774,
        "publie": "2026-12-24"
+      },
+      {
+       "id": "arnaud-lallement",
+       "titre": "Arnaud Lallement",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Rémois né en 1974, formé auprès de Roger Vergé et d'Alain Chapel, il reprend en 2000 L'Assiette Champenoise fondée par ses parents, à Tinqueux, et la porte jusqu'aux trois étoiles en 2014 : une cuisine de sauces et de champagne, tenue en famille.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 803,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "olivier-nasti",
+       "titre": "Olivier Nasti",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Né dans le Territoire de Belfort et Alsacien d'adoption, Meilleur Ouvrier de France en 2007, chasseur, il tient avec son frère Emmanuel le Chambard à Kaysersberg depuis 2000 : une table deux étoiles qui ne raconte que l'Alsace et les Vosges, et une winstub de tradition.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 816,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "romuald-fassenet",
+       "titre": "Romuald Fassenet",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Jurassien formé au lycée hôtelier de Poligny, passé chez Jean-Paul Jeunet à Arbois, Meilleur Ouvrier de France en 2004, il tient avec son épouse Catherine, sommelière et fille de vignerons de Château-Chalon, le Château du Mont Joly à Sampans : une grande cuisine du Jura, du vin jaune et des morilles.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 821,
+       "publie": "2026-12-24"
       }
      ]
     },
@@ -15237,6 +15589,30 @@
        ],
        "numero": 792,
        "publie": "2026-12-24"
+      },
+      {
+       "id": "matthias-marc",
+       "titre": "Matthias Marc",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Enfant du Jura, passé par le Saint-James à Bouliac, le Meurice et Lasserre, il ouvre Substance à Paris en 2018, étoilé en 2022, se fait connaître dans Top Chef en 2021, puis rentre en Franche-Comté en 2026 pour ouvrir avec son épouse Hanna un hôtel-restaurant au bord du lac Saint-Point.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 813,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "baptiste-gautier",
+       "titre": "Baptiste Gautier",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Normand de l'Orne installé à Troyes pour suivre son épouse Domitille, d'abord formé à la boulangerie, il ouvre Octave, du nom de son fils, dans une maison à pans de bois du centre de Troyes ; une cuisine de marché et un pâté en croûte à la prunelle de Troyes publié par Gault&Millau.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 804,
+       "publie": "2026-12-24"
       }
      ]
     }
@@ -15301,6 +15677,18 @@
         "toute-annee"
        ],
        "numero": 793,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "andreas-caminada",
+       "titre": "Andreas Caminada",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Grison né en 1977 à Ilanz, il reprend à 26 ans le château de Schauenstein, à Fürstenau, l'une des plus petites villes du monde, et en fait une table trois étoiles dès 2010 ; mentor de toute une génération de chefs suisses, il a aussi revisité la tarte flambée pour Gault&Millau.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 802,
        "publie": "2026-12-24"
       }
      ]
@@ -16545,7 +16933,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 116 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 121 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16556,7 +16944,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 132 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 137 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16567,7 +16955,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 260 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 265 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16578,7 +16966,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 85 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16600,7 +16988,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 221 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 227 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16611,7 +16999,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 155 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 158 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16622,7 +17010,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 139 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 141 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16633,7 +17021,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16644,7 +17032,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 234 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 240 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16655,7 +17043,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 108 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16666,7 +17054,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 163 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 167 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16677,7 +17065,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 176 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 179 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

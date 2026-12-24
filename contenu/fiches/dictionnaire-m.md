@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 139 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 141 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -86,7 +86,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Méthi** : Fenugrec (hindi). → [Le fenugrec](fiche:fenugrec), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Méthode d'Orléans** : Fermentation lente en surface, en tonneau. → [Les vinaigres de vin et de cidre, et la méthode d'Orléans](fiche:vinaigres-vin-cidre)
 - **Méthode Dieulefit** : Affinage lavé et prolongé. → [Le picodon (AOP)](fiche:picodon)
-- **Metton** : Petit fromage de lait écrémé en grains, base de la cancoillotte. → [La cancoillotte (IGP)](fiche:cancoillotte)
+- **Metton** : Petit fromage de lait écrémé en grains, base de la cancoillotte. → [La cancoillotte (IGP)](fiche:cancoillotte), [La cuisine de Franche-Comté](fiche:cuisine-franche-comte)
 - **Mettre au point** : Amener à la bonne température et consistance. → [Éclairs au chocolat et au café](fiche:eclairs)
 - **Meules jumelles** : Les deux fromages issus d'une même cuve. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Meunière** (en : *à la meunière*) : Fariné, cuit au beurre, beurre noisette, citron, persil. → [Cuire les poissons : nacré, meunière, pochés, rôtis, grillés](fiche:cuire-poissons), [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit), [Sole meunière](fiche:sole-meuniere)
@@ -97,6 +97,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mignonnette** : Poivre grossièrement concassé. → [Les épices de base du cuisinier](fiche:epices-bases), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [Les poivres](fiche:poivres), [Préparer les coquillages : huîtres, moules, palourdes, coques](fiche:preparer-coquillages)
 - **Mijoter** : Cuire doucement et longtemps, à petits frémissements. → [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
 - **Minarine** : Demi-margarine (39 à 41 %). → [Les margarines et graisses végétales](fiche:margarines)
+- **Mirabelle** : Petite prune jaune et sucrée. → [La cuisine de Lorraine](fiche:cuisine-lorraine)
 - **Mirepoix** : Légumes en dés, garniture aromatique. → [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin), [Écrevisses à la bordelaise](fiche:ecrevisses-bordelaise), [Fond brun de veau](fiche:fond-brun-veau), [La livèche](fiche:liveche)
 - **Mirin** : Vin de riz doux pour assaisonner. → [Morue noire au miso de Nobu Matsuhisa](fiche:black-cod-miso-nobu)
 - **Miroir** : Œuf au plat au jaune voilé de beurre. → [Les cuissons des œufs : coque, mollet, dur, poché, cocotte, au plat](fiche:oeufs-cuissons)
@@ -106,7 +107,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Miso noir** : Miso fermenté longtemps. → [Parmentier de cochon au miso noir de Charlotte Bauduret](fiche:parmentier-cochon-miso-bauduret)
 - **Mix** : Mélange liquide avant turbinage. → [Faire des glaces et des sorbets](fiche:faire-glaces-sorbets)
 - **Moelle** : Graisse de l'intérieur des os à moelle. → [L'espagnole et les sauces brunes](fiche:sauces-brunes)
-- **MOF** : Meilleur Ouvrier de France, concours et titre des métiers d'art et d'artisanat. → [Arnaud Nicolas](fiche:arnaud-nicolas), [Paul Bocuse](fiche:paul-bocuse), [Philippe Etchebest](fiche:philippe-etchebest)
+- **MOF** : Meilleur Ouvrier de France, concours et titre des métiers d'art et d'artisanat. → [Arnaud Nicolas](fiche:arnaud-nicolas), [Olivier Nasti](fiche:olivier-nasti), [Paul Bocuse](fiche:paul-bocuse), [Philippe Etchebest](fiche:philippe-etchebest)
 - **Moitié-moitié** : Fondue gruyère et vacherin fribourgeois. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere), [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
 - **Molcajete** : Mortier en pierre volcanique. → [Le Mexique](fiche:mexique)
 - **Mole** : Sauce complexe aux piments (du nahuatl *mulli*, sauce). → [Le Mexique](fiche:mexique), [Les piments mexicains (ancho, chipotle, guajillo…)](fiche:piments-mexicains), [Panorama des sauces du monde](fiche:sauces-du-monde-panorama)
@@ -119,13 +120,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mont-Blanc** : Purée de marrons en vermicelles et Chantilly. → [Les desserts de fruits : macédoine, fruits au four, Mont-Blanc](fiche:desserts-de-fruits)
 - **Montbéliarde** : Race laitière de l'Est de la France. → [Le morbier (AOP)](fiche:morbier)
 - **Monter** : Fouetter pour incorporer de l'air ; ou incorporer du beurre. → [La sauce hollandaise et ses dérivées](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
-- **Monter au beurre** : Incorporer du beurre froid en émulsion. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire)
+- **Monter au beurre** : Incorporer du beurre froid en émulsion. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Poulet au vin jaune et aux morilles de Romuald Fassenet](fiche:poulet-vin-jaune-fassenet)
 - **Monts de Flandre** : Collines du nord de la Flandre française. → [Florent Ladeyn](fiche:florent-ladeyn)
 - **Morceaux du boucher** (en : *butcher's cuts*) : Petites pièces très goûteuses (onglet, hampe, araignée). → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Morfil** : Bavure de métal formée pendant l'affûtage. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux)
 - **Morge** : Saumure et flore frottées sur la croûte. → [L'abondance (AOP)](fiche:abondance), [Le fromage de Herve (AOP)](fiche:herve), [La raclette de Savoie (IGP)](fiche:raclette-de-savoie), [La tête de moine (AOP)](fiche:tete-de-moine)
 - **Morille** (en : *morel*) : Champignon de printemps à chapeau alvéolé. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Mornay** : Béchamel au fromage. → [Chicons au gratin](fiche:chicons-au-gratin), [Œufs à la florentine](fiche:oeufs-florentine)
+- **Morteau** : Saucisse fumée du Haut-Doubs, IGP. → [Saucisse de Morteau briochée aux morilles](fiche:morteau-briochee-morilles)
 - **Morue** (en : *salt cod*) : Cabillaud salé. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Mou** : Poumon. → [Préparer les abats rouges : foie, rognons, cœur, langue, joues](fiche:preparer-abats-rouges)
 - **Mouillement** : Liquide de cuisson. → [Braiser à brun, à blanc, à court mouillement](fiche:braiser)

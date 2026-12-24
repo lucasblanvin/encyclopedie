@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 116 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 121 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -17,6 +17,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **1,8-cinéole** : Molécule à odeur d'eucalyptus. → [Le galanga](fiche:galanga)
 - **1,8-cinéole** ou **eucalyptol** : Molécule fraîche, camphrée. → [Le romarin](fiche:romarin)
 - **2-acétyl-1-pyrroline** : Molécule de l'odeur du riz parfumé. → [Le pandan](fiche:pandan)
+- **5 A** : Association de défense de l'andouillette authentique. → [Andouillette de Troyes à la moutarde](fiche:andouillette-moutarde)
 ## A
 
 - **À blanc** (en : *without colouring*) : Cuit sans aucune coloration. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
@@ -31,12 +32,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **A la plancha** : Cuit sur plaque très chaude. → [L'Espagne](fiche:espagne)
 - **À la romaine** : De semoule. → [Les gnocchis : pommes de terre, à la romaine, à la parisienne](fiche:gnocchis)
 - **Abaisse** : Pâte étalée. → [Pâte brisée et pâte à foncer](fiche:pate-brisee), [Faire des pâtes fraîches : pâte aux œufs, laminage, formes, raviolis](fiche:pates-fraiches)
-- **Abaisser** : Étaler une pâte au rouleau ([pâte brisée](fiche:pate-brisee)).
+- **Abaisser** : Étaler une pâte au rouleau ([pâte brisée](fiche:pate-brisee)). → [Flammekueche d'Andreas Caminada](fiche:flammekueche-caminada)
 - **Abats** : Parties comestibles d'un animal autres que la viande des muscles (foie, rognons, ris, langue, tripes…). → [Rognon de veau en cocotte](fiche:rognon-veau-cocotte), [Les abats](fiche:abats)
 - **Abats blancs** : Ris, cervelle, tête, pieds, tripes, amourettes. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
 - **Abats rouges** : Foie, rognons, cœur, langue, joues, mou. → [Préparer les abats rouges : foie, rognons, cœur, langue, joues](fiche:preparer-abats-rouges)
 - **Abattis** : Foie, cœur, gésier, cou, ailerons. → [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille)
 - **Abricoter** : Napper de nappage ou de confiture d'abricot. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes), [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages), [Pâte à savarin et pâte à baba](fiche:savarin-baba)
+- **Accord mets et vins** : Choix d'un vin qui met le plat en valeur. → [Arnaud Lallement](fiche:arnaud-lallement)
 - **Achar** : Pickle (fruits ou légumes au sel, à l'huile et aux épices). → [L'Inde](fiche:inde)
 - **Achiote** : Roucou. → [Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou), [Le roucou (achiote)](fiche:roucou)
 - **Acide acétique** : Acide du vinaigre. → [Les pickles au vinaigre : rapides ou en bocaux](fiche:pickles-vinaigre)
@@ -47,7 +49,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Acrylamide** (en : *acrylamide*) : Substance indésirable formée dans les aliments amidonnés cuits très chauds. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire), [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Activité de l'eau (aw)** : Eau disponible pour les microbes. → [Sel, nitrite et sécurité en charcuterie](fiche:sel-nitrite)
 - **Adobo** : Marinade de piments, vinaigre, ail. → [Les piments mexicains (ancho, chipotle, guajillo…)](fiche:piments-mexicains)
-- **Affinage** : Longue maturation d'une salaison sèche. → [Salaisons et saumures : saler à sec, saumurer, sécher](fiche:salaisons-saumures)
+- **Affinage** : Temps de maturation d'un fromage en cave. → [Fondue franc-comtoise de Matthias Marc](fiche:fondue-comtoise-marc), [Salaisons et saumures : saler à sec, saumurer, sécher](fiche:salaisons-saumures)
 - **Affineur** : Celui qui fait vieillir les meules en cave. → [Le comté (AOP)](fiche:comte)
 - **Affleurement** : La crème remonte d'elle-même à la surface du lait au repos. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Aflatoxine** (en : *aflatoxin*) : Toxine de moisissure. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
@@ -89,6 +91,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Amylose** (en : *amylose*) : Molécule d'amidon qui rend les grains fermes et séparés. → [Le riz](fiche:riz-produit)
 - **Anacardiacées** : Famille de la noix de cajou, de la pistache, de la mangue. → [Les baies roses](fiche:baies-roses)
 - **Anaphylaxie** : Réaction allergique grave, généralisée. → [Les allergènes en cuisine : servir un client allergique](fiche:allergenes-en-cuisine), [Les baies roses](fiche:baies-roses), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
+- **Andouille** : Plus grosse, cuite, fumée, mangée froide. → [Andouillette de Troyes à la moutarde](fiche:andouillette-moutarde)
+- **Andouillette** : Charcuterie cuite d'intestins (chaudins) et d'estomac de porc, embossée dans un boyau. → [Andouillette de Troyes à la moutarde](fiche:andouillette-moutarde), [La cuisine de Champagne et des Ardennes](fiche:cuisine-champagne-ardennes)
 - **Anéthol** : Molécule de l'anis. → [L'anis vert](fiche:anis-vert), [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma), [La badiane (anis étoilé)](fiche:badiane), [Les graines de fenouil](fiche:graines-fenouil)
 - **Anglaise** : Œufs battus, huile, sel, poivre. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober)
 - **Anis étoilé** : Badiane. → [L'anis vert](fiche:anis-vert), [La badiane (anis étoilé)](fiche:badiane)
@@ -104,6 +108,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **AOT** : Autorisation d'occupation temporaire du domaine public. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Aponévrose** : Membrane nacrée qui entoure les muscles. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Appareil** : Mélange de plusieurs éléments prêt à être utilisé. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise), [Les appareils à croquettes, à soufflés et à beignets](fiche:appareils-croquettes-souffles), [Pâtes à crêpes, à gaufres, à beignets et à frire](fiche:pate-crepes-frire)
+- **Appareil à crème prise** : Mélange d'œufs et de crème qui coagule à la cuisson. → [Quiche lorraine](fiche:quiche-lorraine)
 - **Appellation** : Nom qui désigne une garniture ou une préparation précise. → [Les garnitures et appellations classiques](fiche:garnitures-classiques)
 - **Appertisation** : Stérilisation en récipient fermé. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Les conserves et l'appertisation](fiche:conserves-appertisation), [Conserves en bocaux : stériliser sans risque](fiche:conserves-bocaux), [Les procédés de conservation](fiche:procedes-conservation)
 - **Appoint** : Degré de cuisson d'une viande ([modes de cuisson](fiche:modes-de-cuisson)). → [Contrôler la cuisson d'une viande : appoints, toucher, sonde, repos](fiche:controler-cuisson-viande), [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)

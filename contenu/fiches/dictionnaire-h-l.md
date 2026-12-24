@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 155 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 158 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -25,6 +25,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **HAP** : Hydrocarbures aromatiques polycycliques. → [La cuisine au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Hareng saur** (en : *kipper-style smoked herring, red herring*) : Hareng salé et fumé. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Harissa** : Purée de piments du Maghreb. → [Les condiments du monde : ketchup, Worcestershire, sauces piquantes, harissa, chutneys](fiche:condiments-du-monde)
+- **Haut-Doubs** : Montagne du Jura, pays du comté et du mont-d'or. → [Matthias Marc](fiche:matthias-marc)
 - **Hawker** : Vendeur de cuisine de rue (Singapour, Malaisie). → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Hellim** : Nom turc de l'halloumi. → [L'halloumi (AOP de Chypre)](fiche:halloumi)
 - **Herbes dures** : Thym, romarin, laurier, sauge. → [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro)
@@ -112,6 +113,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Komezu** : Vinaigre de riz japonais. → [Les vinaigres d'Asie : riz, Zhenjiang, Shanxi, Sichuan](fiche:vinaigres-asie)
 - **Komijnekaas** : Fromage au cumin (Leyde) (repère du manuel). → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
 - **Korarima** : Cardamome d'Éthiopie. → [Le berbéré](fiche:berbere), [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
+- **Kougelhopf** : Brioche en couronne cannelée. → [La cuisine d'Alsace](fiche:cuisine-alsace)
 - **Kretek** : Cigarette indonésienne au girofle. → [Le clou de girofle](fiche:clou-de-girofle)
 - **Krok** : Mortier. → [La Thaïlande](fiche:thailande)
 - **Krueang kaeng** : Pâte de curry thaïe. → [Les mélanges d'épices d'Asie (garam masala, curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
@@ -162,7 +164,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Lever** : Prélever proprement une partie (lever les filets d'un poisson, les suprêmes d'une volaille) ; pour une pâte, gonfler sous l'effet de la levure. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets)
 - **Lever en salle** : Découper devant le client. → [Sole meunière](fiche:sole-meuniere)
 - **Levure de boulanger** : Champignon microscopique cultivé qui fait lever la pâte. → [Le pain : ingrédients, farines et appellations](fiche:pain-ingredients-appellations)
-- **Liaison** : Passage d'un plat de la production au service. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Lier aux protéines : jaunes et crème, sang, corail, foie](fiche:liaisons-proteines)
+- **Liaison** : Ce qui épaissit une sauce (ici jaune d'œuf et crème). → [Coq au riesling](fiche:coq-au-riesling), [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Lier aux protéines : jaunes et crème, sang, corail, foie](fiche:liaisons-proteines)
 - **Liaison à la purée** : Potage lié par ses légumes. → [Potage Parmentier](fiche:potage-parmentier)
 - **Liaison amylacée** : Liaison à l'amidon. → [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon)
 - **Liaison potagère** : Sauce liée par une purée de légumes. → [Cuisiner léger et sain](fiche:cuisine-sante), [Œuf mollet en habit vert (Michel Guérard)](fiche:oeuf-mollet-habit-vert-guerard)
@@ -177,6 +179,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Lot** : Numéro qui identifie une série de fabrication. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage), [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Lousse** : Outil pour cueillir la fleur de sel. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
 - **Lustrer** : Badigeonner de beurre pour faire briller. → [Les pièces froides et le chaud-froid](fiche:pieces-froides), [Pains aux raisins, chaussons aux pommes et palmiers](fiche:viennoiseries-feuilletees)
+- **Luter** : Fermer hermétiquement un récipient avec une pâte de farine et d'eau. → [Baeckeoffe aux trois viandes d'Olivier Nasti](fiche:baeckeoffe-nasti)
 
 ## Sources {.sources}
 
