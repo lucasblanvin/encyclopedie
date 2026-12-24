@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 220 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 224 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -17,7 +17,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **PAC** : Pouvoir anticongélant (saccharose = 100). → [Équilibrer une glace : sucres, extrait sec, PAC et POD](fiche:equilibrer-glaces)
 - **Pad** : Sauté. → [La Thaïlande](fiche:thailande)
 - **Padano** : De la plaine du Pô. → [Le grana padano (AOP)](fiche:grana-padano)
-- **PAI** : Produit alimentaire intermédiaire. → [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
+- **PAI** : Projet d'accueil individualisé. → [Les allergènes en cuisine : servir un client allergique](fiche:allergenes-en-cuisine), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
 - **Paille** : Julienne très fine de pomme de terre frite. → [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
 - **Paille gravée** : Marque d'authenticité du sainte-maure-de-touraine. → [Le sainte-maure-de-touraine (AOP)](fiche:sainte-maure-de-touraine)
 - **Pain azyme** : Feuille de pain sans levain qui habille le nougat. → [Nougats et nougatine](fiche:nougats-nougatine)
@@ -27,7 +27,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Paloise** : Béarnaise à la menthe. → [La sauce béarnaise et ses dérivées](fiche:sauce-bearnaise)
 - **Palomino** : Cépage principal des vins de Jerez. → [Le vinaigre de Xérès (Vinagre de Jerez, AOP)](fiche:vinaigre-xeres)
 - **Paludier** : Récoltant de sel des marais de l'Atlantique. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
-- **Panade** : Mélange d'eau, de beurre et de farine desséché. → [Éclairs au chocolat et au café](fiche:eclairs), [Pâte à choux](fiche:pate-a-choux), [Pâté grand-mère de Gilles et Nicolas Vérot](fiche:pate-grand-mere-verot), [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
+- **Panade** : Mélange d'eau, de beurre et de farine desséché. → [Éclairs au chocolat et au café](fiche:eclairs), [Gougères au gruyère (Thomas Keller)](fiche:gougeres-keller), [Pâte à choux](fiche:pate-a-choux), [Pâté grand-mère de Gilles et Nicolas Vérot](fiche:pate-grand-mere-verot)
 - **Panch phoron** : Mélange bengali de cinq graines. → [La nigelle](fiche:nigelle), [Le panch phoron](fiche:panch-phoron)
 - **Paneer** : Fromage frais indien pressé. → [Le paneer et les fromages frais du monde](fiche:paneer)
 - **Paner** : Enrober de farine, d'œuf battu (anglaise) puis de chapelure avant de cuire. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober), [Costoletta alla milanese](fiche:costoletta-milanese)
@@ -46,6 +46,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Parrilla** : Gril argentin ; **asado** : repas de viandes grillées. → [La cuisine au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Partie** : Poste de travail spécialisé. → [La brigade de cuisine](fiche:brigade)
 - **Partie crémeuse** : Foie et gonades dans la carapace. → [Les crabes : tourteau, araignée, étrille](fiche:les-crabes)
+- **Parure** : Partie retirée d'un produit en le préparant. → [Valoriser les parures et épluchures](fiche:anti-gaspillage)
 - **Parures** : Chutes de parage. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets), [Les taillages des légumes](fiche:taillages-legumes)
 - **Passe** : Poste où les plats sont contrôlés avant d'aller en salle. → [Le service, les annonces et la mise en place](fiche:annonces-service), [Auguste Escoffier](fiche:auguste-escoffier), [La brigade de cuisine](fiche:brigade)
 - **Passer sans fouler** : Filtrer sans écraser les éléments, pour garder le fond clair. → [Fond blanc de veau](fiche:fond-blanc-veau)
@@ -79,7 +80,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pays de Bray** (en : *Pays de Bray*) : Région d'élevage de Haute-Normandie. → [Le neufchâtel (AOP)](fiche:neufchatel)
 - **Pays mothais** : Région de La Mothe-Saint-Héray. → [Le mothais sur feuille (AOP)](fiche:mothais-sur-feuille)
 - **Paysanne** : Taille en fines lamelles d'environ 1 cm. → [Les soupes et potages taillés : paysanne, cultivateur, soupe à l'oignon](fiche:soupes-potages-tailles)
-- **PCEA** : Préparation culinaire élaborée à l'avance. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
+- **PCEA** : Préparation culinaire élaborée à l'avance. → [Cuisiner les restes et gérer les excédents](fiche:cuisiner-les-restes), [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
 - **Pecorino** : Fromage de brebis (de *pecora*, brebis). → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Pectine** (en : *pectin*) : Substance des fruits qui gélifie. → [Confitures, gelées et marmelades](fiche:confitures-gelees), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes), [Les familles de fruits](fiche:fruits-familles)
 - **Pectine HM, LM, NH** : Types de pectine selon le sucre et le calcium. → [Les gélifiants : gélatine, agar-agar, pectine](fiche:gelifiants)
@@ -156,19 +157,22 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Planchette à gnocchis** : Petite planche striée. → [Gnocchis de pommes de terre de Thomas Keller](fiche:gnocchis-keller), [Les gnocchis : pommes de terre, à la romaine, à la parisienne](fiche:gnocchis)
 - **Plantain** (en : *plantain*) : Banane à cuire. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Plaque de caséine** (en : *casein label*) : Petite plaque comestible qui identifie un fromage. → [Le reblochon ou reblochon de Savoie (AOP)](fiche:reblochon)
+- **Plat présenté** : Plat exposé au convive (chaîne, buffet). → [Cuisiner les restes et gérer les excédents](fiche:cuisiner-les-restes)
 - **Plat signature** : Plat emblématique d'un chef. → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise), [Dresser et créer un plat](fiche:dresser-creer-plat)
+- **Plat témoin** : Échantillon gardé pour une enquête. → [Traiteur, buffets et cocktails](fiche:traiteur-buffets)
 - **Pleita** : Bande d'alfa tressé qui servait de moule. → [Le queso manchego (AOP)](fiche:manchego)
 - **Pleurer** : Rendre des gouttes de sirop. → [Les meringues : française, italienne, suisse](fiche:meringues)
 - **Plié** : Enveloppé dans des feuilles. → [Le banon (AOP)](fiche:banon)
 - **Plonge** : Zone de lavage de la vaisselle et des ustensiles. → [La marche en avant et l'organisation des locaux](fiche:marche-en-avant)
 - **Pluches** (en : *chervil sprigs*) : Feuilles détachées pour le décor. → [Le cerfeuil](fiche:cerfeuil), [Les herbes aromatiques](fiche:herbes-aromatiques), [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro), [Le persil](fiche:persil)
 - **Plume** : Lame transparente interne du calamar. → [Préparer les céphalopodes : calamar, seiche, encre](fiche:preparer-cephalopodes)
-- **PNNS** : Programme national nutrition santé. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
+- **PNNS** : Programme national nutrition santé. → [Les bases de la nutrition](fiche:nutrition-bases)
 - **Poche à gravier** : Estomac du homard, à retirer. → [La sauce américaine et les coulis de crustacés](fiche:sauce-americaine)
 - **Poche à graviers** : Estomac, à retirer. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste)
 - **Pocher** (en : *to poach*) : Cuire dans un liquide frémissant. → [Coupes glacées : pêche Melba, poire Hélène, Dame blanche](fiche:coupes-peche-melba), [Les familles de fruits](fiche:fruits-familles), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes), [Œufs à la neige (îles flottantes)](fiche:iles-flottantes)
 - **POD** : Pouvoir sucrant (saccharose = 100). → [Équilibrer une glace : sucres, extrait sec, PAC et POD](fiche:equilibrer-glaces)
 - **Poêler** : Cuire au four à couvert, au beurre, sur matignon. → [Poêler : à couvert, au four, sur matignon](fiche:poeler)
+- **Poids brut**, **poids net** : Avant et après préparation. → [Gérer et réduire les pertes](fiche:gerer-les-pertes)
 - **Point de fumée** : Température où une graisse commence à fumer. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire), [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
 - **Point focal** : Élément qui attire l'œil. → [Dresser et créer un plat](fiche:dresser-creer-plat)
 - **Pointage** : Première pousse de la pâte. → [Les levures et poudres levantes](fiche:levures-poudres-levantes), [La panification, étape par étape](fiche:panification-etapes)

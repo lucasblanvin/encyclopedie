@@ -11738,24 +11738,49 @@
      "fiches": [
       {
        "id": "nutrition-bases",
-       "titre": "Les bases de la nutrition et l'équilibre alimentaire",
-       "type": "article",
+       "titre": "Les bases de la nutrition",
+       "type": "technique",
        "niveau": "CAP",
-       "resume": "Nutriments, énergie, groupes d'aliments, repères du PNNS, construire un menu équilibré et cuisiner sans détruire les nutriments.",
+       "resume": "Ce qu'un cuisinier doit savoir de la nutrition : les nutriments et leur rôle, l'énergie (4, 4 et 9 kcal par gramme), la répartition des apports, les groupes d'aliments, les repères du PNNS (Santé publique France, 2019), construire un menu équilibré et cuisiner sans perdre les nutriments.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 249,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-24"
       }
      ]
     },
     {
      "id": "allergenes-cuisine",
      "titre": "Les allergènes en cuisine",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "allergenes-en-cuisine",
+       "titre": "Les allergènes en cuisine : servir un client allergique",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Servir un client allergique sans risque : allergie et intolérance, les aliments les plus en cause, le circuit de la commande à l'assiette, les contaminations croisées, adapter une recette à chaque allergène, le PAI en restauration scolaire et les gestes en cas de réaction.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 765,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-24"
+      }
+     ]
     },
     {
      "id": "regimes",
@@ -11763,17 +11788,38 @@
      "fiches": [
       {
        "id": "regimes-particuliers",
-       "titre": "Régimes et besoins particuliers des convives",
-       "type": "article",
+       "titre": "Les régimes particuliers : sans gluten, sans lactose, prescriptions religieuses",
+       "type": "technique",
        "niveau": "CAP",
-       "resume": "Accueillir tous les convives : allergies et intolérances (sans gluten, sans lactose), végétariens et végétaliens, prescriptions religieuses (halal, casher, jeûnes), textures modifiées pour les personnes qui ont du mal à avaler (IDDSI), et comment organiser la cuisine pour éviter les erreurs.",
+       "resume": "Cuisiner pour les régimes courants en restauration : sans gluten (maladie cœliaque, mentions réglementaires de 20 et 100 mg/kg), sans lactose, végétarien et végétalien, halal et casher, régimes médicaux et textures modifiées ; recueillir, transmettre, préparer à part.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 327,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-24"
+      },
+      {
+       "id": "textures-modifiees",
+       "titre": "Les textures modifiées : cuisiner pour la dysphagie",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Cuisiner pour les personnes qui ont du mal à avaler (dysphagie), en maison de retraite, à l'hôpital ou à domicile : la fausse route, les 8 niveaux IDDSI (de 0 à 7), la texture prescrite par l'équipe soignante, mixer, lisser, lier, mouler, enrichir, garder le goût et la couleur.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 770,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-24"
       }
      ]
     },
@@ -11786,14 +11832,19 @@
        "titre": "Cuisiner léger et sain",
        "type": "technique",
        "niveau": "CAP",
-       "resume": "Alléger un plat sans perdre le goût : moins de sel (objectifs du PNNS et de l'OMS), moins de matières grasses et de sucres ajoutés, cuissons douces, liaisons aux légumes et bouillons parfumés à la manière de Michel Guérard, et plus de légumes, de légumineuses et de céréales complètes.",
+       "resume": "Alléger sans perdre le goût : réduire le sel (5 grammes par jour selon l'OMS, le pain première source), choisir et doser les matières grasses, alléger les sauces (liaisons potagères, bouillons, émulsions légères), réduire le sucre, plus de végétal, préserver les nutriments ; la Grande Cuisine Minceur de Michel Guérard (1975).",
        "saisons": [
         "toute-annee"
        ],
        "numero": 96,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "oeuf-mollet-habit-vert-guerard",
@@ -11806,7 +11857,16 @@
         "ete"
        ],
        "numero": 251,
-       "difficulte": 2
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "revu": "2026-12-24"
       }
      ]
     }
@@ -11830,17 +11890,22 @@
      "fiches": [
       {
        "id": "traiteur-buffets",
-       "titre": "Traiteur, cocktails et buffets",
-       "type": "article",
+       "titre": "Traiteur, buffets et cocktails",
+       "type": "technique",
        "niveau": "CAP",
-       "resume": "Le métier de traiteur : les formules (cocktail apéritif, cocktail dînatoire, buffet, repas assis, plateaux), les quantités par personne, les pièces cocktail, l'organisation de la production, le transport en liaison froide ou chaude, les plats témoins, les allergènes et le service sur place.",
+       "resume": "Organiser une prestation traiteur : les formules (cocktail, buffet, repas servi), les quantités par personne, le rétroplanning, la liaison froide ou chaude, le transport (0 à +3 °C, +63 °C), le service sur place, les plats témoins (100 grammes, 5 jours), les allergènes et les excédents.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 405,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -11848,6 +11913,25 @@
      "id": "canapes",
      "titre": "Canapés, verrines, bouchées",
      "fiches": [
+      {
+       "id": "pieces-cocktail",
+       "titre": "Les pièces cocktail : canapés, verrines, bouchées",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Réaliser des pièces cocktail en série : canapés (base, liant, garniture, finition), verrines, bouchées chaudes (gougères, feuilletés, choux), brochettes et cuillères ; règles d'une bonne pièce (une ou deux bouchées, sans couler), production en série, équilibre d'un plateau, conservation et allergènes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 768,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-24"
+      },
       {
        "id": "gougeres-keller",
        "titre": "Gougères au gruyère (Thomas Keller)",
@@ -11858,14 +11942,40 @@
         "toute-annee"
        ],
        "numero": 168,
-       "difficulte": 2
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "revu": "2026-12-24"
       }
      ]
     },
     {
      "id": "pieces-froides",
      "titre": "Pièces froides",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "pieces-froides",
+       "titre": "Les pièces froides et le chaud-froid",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Les pièces froides de la grande cuisine et du traiteur : la sauce chaud-froid blanche, ordinaire et brune d'Escoffier, le nappage sur grille, le lustrage à la gelée, les pièces en Bellevue, les aspics ; la science de la gélatine, le dressage, l'hygiène des préparations froides.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 769,
+       "difficulte": 3,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-24"
+      }
+     ]
     }
    ]
   },
@@ -11887,29 +11997,71 @@
      "fiches": [
       {
        "id": "anti-gaspillage",
-       "titre": "Anti-gaspillage, déchets et cuisine durable",
-       "type": "article",
+       "titre": "Valoriser les parures et épluchures",
+       "type": "technique",
        "niveau": "CAP",
-       "resume": "Réduire le gaspillage en cuisine (achats, stocks, parures, restes), obligations des restaurants (gourmet bag, tri des biodéchets), gestes durables (énergie, eau, saisonnalité).",
+       "resume": "Ne rien perdre en préparation : où se fait le gaspillage (achats, stockage, préparation, production, service), éplucher fin, valoriser os, arêtes, carapaces, épluchures, pain, blancs et jaunes, fruits abîmés ; les obligations des restaurants (contenant pour les restes depuis 2021, tri des biodéchets depuis 2024) et les gestes durables.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 13,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-24"
       }
      ]
     },
     {
      "id": "restes",
      "titre": "Cuisiner les restes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisiner-les-restes",
+       "titre": "Cuisiner les restes et gérer les excédents",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Ce que la réglementation permet de réutiliser et ce qu'elle interdit (plats présentés jetés, excédents non présentés réutilisables au service suivant, J+1 par défaut), refroidir en moins de 2 h et remettre en température en moins d'1 h, et les grands plats de la cuisine des restes : hachis Parmentier, croquettes, gratins, pain perdu, salades, farces.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 766,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-24"
+      }
+     ]
     },
     {
      "id": "pertes",
      "titre": "Gérer les pertes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "gerer-les-pertes",
+       "titre": "Gérer et réduire les pertes",
+       "type": "technique",
+       "niveau": "BP",
+       "resume": "Mesurer et réduire les pertes d'une cuisine : les chiffres de l'ADEME (21 kilos par personne et par an hors domicile, 17 % des aliments achetés jetés en restauration collective, 74 grammes par client en cuisine d'assemblage), le rendement et le poids brut, la pesée des déchets, les causes et les leviers (achats, stocks, grammages, carte, buffets), le coût des pertes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 767,
+       "difficulte": 2,
+       "marques": [
+        "BP"
+       ],
+       "publie": "2026-12-24"
+      }
+     ]
     }
    ]
   },
@@ -15629,7 +15781,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15651,7 +15803,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 246 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 248 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15662,7 +15814,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 83 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15673,7 +15825,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 95 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15684,7 +15836,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 214 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 216 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15695,7 +15847,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 143 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 149 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15706,7 +15858,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 129 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 131 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15728,7 +15880,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 220 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 224 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15739,7 +15891,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15750,7 +15902,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 159 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 160 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15761,7 +15913,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 167 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 170 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

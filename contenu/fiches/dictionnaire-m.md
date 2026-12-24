@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 129 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 131 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -24,6 +24,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mâconnais** : Région viticole du sud de la Bourgogne. → [Le mâconnais (AOP)](fiche:maconnais)
 - **Magret** (en : *duck breast*) : Filet de canard gras. → [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles), [Magret de canard séché](fiche:magret-seche), [Préparer un canard : magrets, cuisses, aiguillettes, carcasse](fiche:preparer-canard)
 - **Mala** : Engourdissant et piquant (Sichuan). → [Les piments d'Asie et du Cachemire](fiche:piments-asie-cachemire), [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
+- **Maladie cœliaque** : Intolérance permanente au gluten. → [Les régimes particuliers : sans gluten, sans lactose, prescriptions religieuses](fiche:regimes-particuliers)
 - **Maladie du froid** (en : *chilling injury*) : Dégâts du froid sur les fruits tropicaux. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Malaguette** : Ancien nom portugais. → [La maniguette (graine de paradis)](fiche:maniguette)
 - **Malossol** (en : *malossol, lightly salted*) : Cornichon lactofermenté peu salé (russe). → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles), [Les graines d'aneth](fiche:graines-aneth), [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
@@ -79,7 +80,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Meringue** : Blancs d'œufs montés et sucrés ; française, italienne ou suisse selon la façon d'ajouter le sucre. → [Les meringues : française, italienne, suisse](fiche:meringues)
 - **Meringue italienne** : Blancs montés avec un sucre cuit à 118-121 °C. → [Mousse au chocolat](fiche:mousse-au-chocolat), [Tarte au citron meringuée](fiche:tarte-citron-meringuee)
 - **Méteil** : Mélange de blé et de seigle. → [Le pain : ingrédients, farines et appellations](fiche:pain-ingredients-appellations), [Les pains spéciaux : complets, seigle, enrichis, aromatiques](fiche:pains-speciaux)
-- **Méthanisation** : Transformation des biodéchets en biogaz. → [Anti-gaspillage, déchets et cuisine durable](fiche:anti-gaspillage)
+- **Méthanisation** : Transformation des biodéchets en biogaz. → [Valoriser les parures et épluchures](fiche:anti-gaspillage)
 - **Méthi** : Fenugrec (hindi). → [Le fenugrec](fiche:fenugrec), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Méthode d'Orléans** : Fermentation lente en surface, en tonneau. → [Les vinaigres de vin et de cidre, et la méthode d'Orléans](fiche:vinaigres-vin-cidre)
 - **Méthode Dieulefit** : Affinage lavé et prolongé. → [Le picodon (AOP)](fiche:picodon)
@@ -125,6 +126,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Moulage à la louche** : Caillé déposé à la louche dans les moules. → [Le pouligny-saint-pierre (AOP)](fiche:pouligny-saint-pierre)
 - **Moulin** : Lieu où l'on fait l'huile. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
 - **Moulin à légumes** : Ustensile à grille pour écraser. → [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
+- **Mouliné** : Haché fin et lubrifié (niveau 5). → [Les textures modifiées : cuisiner pour la dysphagie](fiche:textures-modifiees)
 - **Mouné** : Provisions préparées pour l'hiver. → [Le Liban](fiche:liban)
 - **Mousse** : Base aérée de crème fouettée, meringue ou pâte à bombe. → [Bavarois et mousses](fiche:bavarois-mousses)
 - **Mousseline** : Sachet de tissu fin. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Le consommé blanc et le consommé clarifié](fiche:consomme), [Les crèmes légères : mousseline, diplomate, chiboust](fiche:cremes-legeres), [Kombucha à la pomme du Noma](fiche:kombucha-pomme-noma)

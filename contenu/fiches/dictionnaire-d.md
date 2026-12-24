@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 82 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 83 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -37,7 +37,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dégazer** : Laisser sortir les gaz d'un sac ou d'un bocal. → [Myrtilles lactofermentées du Noma](fiche:myrtilles-lactofermentees-noma)
 - **Déglacer** (en : *to deglaze*) : Dissoudre les sucs avec un liquide. → [Fond brun de veau](fiche:fond-brun-veau), [Sauter et sauter-déglacer](fiche:sauter)
 - **Dégorger** (en : *to soak, to purge*) : Faire tremper pour éliminer le sang ou l'eau. → [Les abats](fiche:abats), [Fumet de poisson](fiche:fumet-poisson), [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
-- **Dégraisser** (en : *to degrease*) : Retirer la graisse en surface. → [Fond blanc de veau](fiche:fond-blanc-veau)
+- **Dégraisser** (en : *to degrease*) : Retirer la graisse d'un fond ou d'un jus. → [Cuisiner léger et sain](fiche:cuisine-sante), [Fond blanc de veau](fiche:fond-blanc-veau)
 - **Degré** : Teneur en acide acétique. → [Les vinaigres](fiche:les-vinaigres)
 - **Degré Brix** : Pourcentage de sucre d'un liquide. → [Le sirop d'érable et les autres sirops (agave, riz, datte)](fiche:sirop-erable)
 - **Délactosage** : Lavage du caillé pour en retirer une partie du lactose. → [La raclette de Savoie (IGP)](fiche:raclette-de-savoie)
@@ -60,7 +60,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dessaler** (en : *to desalt*) : Faire tremper pour retirer le sel. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles), [Les algues](fiche:les-algues), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Dessécher** : Évaporer l'eau sur le feu (panade, purée). → [Nougats et nougatine](fiche:nougats-nougatine), [Pâte à choux](fiche:pate-a-choux), [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
 - **Dessert à l'assiette** : Dessert assemblé à la minute. → [Le dessert à l'assiette : composer, dresser, envoyer](fiche:dessert-a-l-assiette)
-- **Détailler** : Couper en morceaux ou en portions. → [L'opéra](fiche:opera), [Les taillages des légumes](fiche:taillages-legumes)
+- **Détailler** : Couper en morceaux ou en portions. → [L'opéra](fiche:opera), [Les pièces cocktail : canapés, verrines, bouchées](fiche:pieces-cocktail), [Les taillages des légumes](fiche:taillages-legumes)
 - **Détalonné** : Aux bords légèrement arrondis. → [Le saint-nectaire (AOP)](fiche:saint-nectaire)
 - **Détendre** : Rendre une préparation plus souple ou plus fluide en ajoutant un liquide (lait, fond, crème). → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Détergent** : Produit qui nettoie. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
@@ -96,6 +96,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dum** : Cuisson à l'étouffée dans un pot scellé. → [L'Inde](fiche:inde)
 - **Durée de vie** : Temps pendant lequel le produit reste sûr. → [Pasteuriser et refroidir sous vide : couples temps-température, durées de vie](fiche:pasteuriser-sous-vide)
 - **Duxelles** (en : *duxelles*) : Hachis de champignons et d'échalote cuit à sec. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit), [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin), [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons), [Pâté-croûte du champion du monde 2023](fiche:pate-croute-le-guen-geffroy)
+- **Dysphagie** : Difficulté à avaler. → [Les textures modifiées : cuisiner pour la dysphagie](fiche:textures-modifiees)
 
 ## Sources {.sources}
 

@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 143 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 149 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -19,6 +19,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Hacher** : Réduire en très petits morceaux. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [La viande hachée et le tartare : hacher, sécurité, steak, tartare au couteau](fiche:viande-hachee-tartare)
 - **Haddock** (en : *smoked haddock*) : Églefin fumé. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Halaby** : « d'Alep ». → [Les piments turcs et d'Alep](fiche:piments-turcs-alep)
+- **Halal**, **casher** : Conformes aux prescriptions de l'islam, du judaïsme. → [Les régimes particuliers : sans gluten, sans lactose, prescriptions religieuses](fiche:regimes-particuliers)
 - **Haldi** : Curcuma en hindi. → [Le curcuma](fiche:curcuma)
 - **Hâloir** (en : *drying room*) : Pièce d'affinage des pâtes molles. → [Le camembert de Normandie (AOP)](fiche:camembert-de-normandie)
 - **HAP** : Hydrocarbures aromatiques polycycliques. → [La cuisine au feu de bois et à la braise](fiche:cuisine-au-feu)
@@ -45,6 +46,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## I
 
 - **Ichimi** : Piment seul. → [Le shichimi tōgarashi](fiche:shichimi)
+- **IDDSI** : Cadre international des textures. → [Les textures modifiées : cuisiner pour la dysphagie](fiche:textures-modifiees)
 - **IGP** : Indication géographique protégée. → [Les herbes de Provence](fiche:herbes-de-provence), [Le poivre de Penja (IGP)](fiche:poivre-penja)
 - **Œil de perdrix** : Petit trou dans la pâte. → [Le beaufort (AOP)](fiche:beaufort)
 - **Œillet** : Bassin d'argile où le sel cristallise. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
@@ -65,6 +67,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Itamae** : Cuisinier au comptoir, « devant la planche ». → [Jiro Ono](fiche:jiro-ono)
 ## J
 
+- **J+1** : Jusqu'au lendemain du jour de fabrication. → [Cuisiner les restes et gérer les excédents](fiche:cuisiner-les-restes)
 - **Jasserie** : Ferme d'estive des monts du Forez. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
 - **Jeera** : Cumin (hindi). → [Le cumin](fiche:cumin)
 - **Jerk** : Marinade et cuisson épicées jamaïcaines. → [Le piment de la Jamaïque (toute-épice)](fiche:piment-jamaique)
@@ -88,7 +91,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Kasuri méthi** : Feuilles séchées. → [Le fenugrec](fiche:fenugrec)
 - **Katsuobushi** (en : *bonito flakes*) : Bonite séchée, fumée et fermentée, en copeaux. → [Les algues](fiche:les-algues)
 - **Kaya** : Confiture d'œufs, de coco et de pandan. → [Le pandan](fiche:pandan)
-- **kcal** : Kilocalorie, unité d'énergie. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
+- **kcal** : Kilocalorie, unité d'énergie. → [Les bases de la nutrition](fiche:nutrition-bases)
 - **Kebbé** : Boulettes de boulgour et de viande. → [Le baharat](fiche:baharat), [Le Liban](fiche:liban)
 - **Kéfir** : Lait fermenté par des grains de bactéries et de levures. → [Yaourts et laits fermentés](fiche:yaourts-laits-fermentes)
 - **Kefta** : Viande hachée épicée. → [Le baharat](fiche:baharat)
@@ -120,6 +123,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Lacaune** : Race de brebis laitière du Sud-Ouest, la seule autorisée aussi pour le Roquefort. → [Le pérail (IGP)](fiche:perail)
 - **Lactofermentation** : Fermentation par les bactéries lactiques. → [Lactofermenter des légumes et des fruits](fiche:lactofermenter)
 - **Lactofermenté** : Fermenté par les bactéries lactiques. → [Myrtilles lactofermentées du Noma](fiche:myrtilles-lactofermentees-noma)
+- **Lactose** : Sucre du lait. → [Les régimes particuliers : sans gluten, sans lactose, prescriptions religieuses](fiche:regimes-particuliers)
 - **Laîche** (en : *sedge*) : Plante des marais dont on fait les lanières. → [Le livarot (AOP)](fiche:livarot)
 - **Lait de coco** (en : *coconut milk*) : Extrait de la chair râpée de la noix de coco. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Lait fermenté** : Lait acidifié par des bactéries. → [Yaourts et laits fermentés](fiche:yaourts-laits-fermentes)
@@ -156,6 +160,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Levure de boulanger** : Champignon microscopique cultivé qui fait lever la pâte. → [Le pain : ingrédients, farines et appellations](fiche:pain-ingredients-appellations)
 - **Liaison** : Passage d'un plat de la production au service. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Lier aux protéines : jaunes et crème, sang, corail, foie](fiche:liaisons-proteines)
 - **Liaison amylacée** : Liaison à l'amidon. → [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon)
+- **Liaison potagère** : Sauce liée par une purée de légumes. → [Cuisiner léger et sain](fiche:cuisine-sante), [Œuf mollet en habit vert (Michel Guérard)](fiche:oeuf-mollet-habit-vert-guerard)
+- **Liant** : Élément qui colle et protège (beurre, fromage frais). → [Les pièces cocktail : canapés, verrines, bouchées](fiche:pieces-cocktail)
 - **Lier** (en : *to thicken, to bind*) : Épaissir ([liaisons](fiche:liaisons-amidon)). → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants)
 - **Linalol** : Molécule florale. → [Les graines de coriandre](fiche:graines-coriandre)
 - **Liqueur** : Le thé infusé (la boisson). → [Le thé](fiche:le-the)
@@ -164,7 +170,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Loomi** : Citron noir (Oman). → [Le citron noir](fiche:citron-noir), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Lot** : Numéro qui identifie une série de fabrication. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage), [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Lousse** : Outil pour cueillir la fleur de sel. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
-- **Lustrer** : Badigeonner de beurre pour faire briller. → [Pains aux raisins, chaussons aux pommes et palmiers](fiche:viennoiseries-feuilletees)
+- **Lustrer** : Badigeonner de beurre pour faire briller. → [Les pièces froides et le chaud-froid](fiche:pieces-froides), [Pains aux raisins, chaussons aux pommes et palmiers](fiche:viennoiseries-feuilletees)
 
 ## Sources {.sources}
 

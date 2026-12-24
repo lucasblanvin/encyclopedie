@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 246 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 248 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -31,6 +31,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Calibrer** : Mettre à la même taille. → [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
 - **Calice** : Partie de la fleur qui forme la « tige » du clou. → [Le clou de girofle](fiche:clou-de-girofle)
 - **Campagne** : Saison de récolte et de fabrication. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
+- **Canapé** : Petite tranche garnie. → [Les pièces cocktail : canapés, verrines, bouchées](fiche:pieces-cocktail)
 - **Candir** : Couvrir d'une fine couche de cristaux de sucre. → [Fruits et écorces confits](fiche:fruits-confits)
 - **Canneler** : Creuser des sillons sur un légume ou un agrume. → [Tourner et canneler un champignon](fiche:tourner-canneler-champignons)
 - **Caprique** : Qui a le goût du chèvre. → [Le picodon (AOP)](fiche:picodon)
@@ -95,7 +96,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chasen** : Fouet en bambou du matcha. → [Le thé](fiche:le-the)
 - **Châteaubriand** : Pièce épaisse de la tête du filet. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Châtrer** : Retirer l'intestin d'une écrevisse. → [Préparer et cuire les crustacés : choisir, court-bouillon, décortiquer](fiche:preparer-crustaces)
-- **Chaud-froid** : Sauce nappante prise à la gelée, pour pièces froides. → [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Les gélifiants : gélatine, agar-agar, pectine](fiche:gelifiants)
+- **Chaud-froid** : Sauce nappante prise à la gelée, pour pièces froides. → [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Les gélifiants : gélatine, agar-agar, pectine](fiche:gelifiants), [Les pièces froides et le chaud-froid](fiche:pieces-froides)
 - **Chaudière** : Grande cuve en cuivre. → [L'emmentaler (AOP suisse)](fiche:emmentaler)
 - **Cheddaring** : Empilage et retournement des blocs de caillé. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier), [Romain Meder](fiche:romain-meder)
@@ -170,7 +171,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Conformation** (en : *conformation*) : Développement musculaire de la carcasse. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Congélation assainissante** : Congélation qui tue les parasites. → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
 - **Consommé** (en : *consommé*) : Bouillon clarifié. → [Le consommé blanc et le consommé clarifié](fiche:consomme), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Les potages : familles, règles et service](fiche:potages-classification)
-- **Contamination croisée** : Passage de microbes d'un aliment (souvent cru) à un autre (souvent cuit), par les mains, le matériel ou le contact. → [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
+- **Contamination croisée** : Présence non voulue d'un allergène par contact. → [Les allergènes en cuisine : servir un client allergique](fiche:allergenes-en-cuisine), [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Contraetiqueta** : Contre-étiquette numérotée du conseil régulateur. → [Le queso manchego (AOP)](fiche:manchego)
 - **Corail** : Œufs ou glande qui rougit à la cuisson. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste), [Lier aux protéines : jaunes et crème, sang, corail, foie](fiche:liaisons-proteines), [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques), [La sauce américaine et les coulis de crustacés](fiche:sauce-americaine)
 - **Corail d'oursin** : Gonades orangées. → [Les autres coquillages : oursins, bulots, bigorneaux, couteaux, ormeaux](fiche:autres-coquillages)
@@ -196,6 +197,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Court mouillement** : Liquide à mi-hauteur. → [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson)
 - **Court-bouillon** (en : *court bouillon*) : Liquide aromatique (eau, vin ou vinaigre, légumes, aromates) pour pocher poissons et crustacés. → [Les court-bouillons et la nage](fiche:court-bouillon-nage)
 - **Couscoussier** (en : *couscoussier, couscous steamer*) : Marmite surmontée d'un panier vapeur. → [Cuire les céréales et les graines : couscous, boulgour, quinoa, polenta, sarrasin, épeautre](fiche:cereales-graines-cuisson), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
+- **Coût matière** : Coût des denrées d'un plat. → [Gérer et réduire les pertes](fiche:gerer-les-pertes)
 - **Couteau à tourner** : Petit couteau à lame courbe. → [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
 - **Couteau-scie** : Couteau à lame dentée. → [Pâté-croûte du champion du monde 2023](fiche:pate-croute-le-guen-geffroy)
 - **Couvert** : Un client servi (on compte les couverts). → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
@@ -244,7 +246,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cuire à la nappe** : Cuire une crème jusqu'à ce qu'elle nappe la spatule. → [Les crèmes glacées : vanille, chocolat, café, pistache, praliné](fiche:cremes-glacees), [Œufs à la neige (îles flottantes)](fiche:iles-flottantes)
 - **Cuisine d'auteur** : Cuisine personnelle d'un chef. → [Maxime Bouttier](fiche:maxime-bouttier), [Pierre Gagnaire](fiche:pierre-gagnaire)
 - **Cuisine gourmande** : Sa cuisine généreuse, pour le plaisir. → [Michel Guérard](fiche:michel-guerard)
-- **Cuisine minceur** : Cuisine pauvre en graisses et en sucres, inventée par Guérard. → [Michel Guérard](fiche:michel-guerard)
+- **Cuisine Minceur** : Cuisine légère de Michel Guérard (1975). → [Cuisiner léger et sain](fiche:cuisine-sante), [Michel Guérard](fiche:michel-guerard), [Œuf mollet en habit vert (Michel Guérard)](fiche:oeuf-mollet-habit-vert-guerard)
 - **Cuisine note à note** : Cuisine à partir de composés purs (Hervé This). → [Les courants de la cuisine moderne](fiche:courants-cuisine-moderne)
 - **Cuisse** : Patte arrière, la plus charnue. → [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin)
 - **Cuisseau** (en : *leg of veal*) : Cuisse du veau, qui donne la noix, la sous-noix, la noix pâtissière et le quasi. → [Le veau](fiche:veau)

@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 113 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -23,6 +23,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **À cœur** (en : *ripe to the centre*) : Affiné jusqu'au centre. → [Le camembert de Normandie (AOP)](fiche:camembert-de-normandie)
 - **À l'ancienne** : Moutarde à grains. → [Les moutardes : Dijon, Bourgogne, à l'ancienne, Meaux, violette](fiche:les-moutardes)
 - **À l'anglaise** : Cuisson à l'eau bouillante salée (légumes) ; panure à l'anglaise : farine, œuf battu, chapelure. → [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise), [Chèvre, petits pois, algues et ciboulette de Maxime Bouttier](fiche:siphon-chevre-bouttier), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
+- **À l'étouffée** : Cuisson à couvert, dans peu de liquide. → [Cuisiner léger et sain](fiche:cuisine-sante)
 - **À la bretonne** (en : *à la bretonne, with white beans*) : Garniture de haricots blancs. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **À la grecque** : Légumes cuits dans une nage à l'huile d'olive, citron et coriandre en grains. → [Les graines de coriandre](fiche:graines-coriandre), [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
 - **À la nappe** : Jusqu'à ce que la crème couvre la spatule. → [Crème anglaise](fiche:creme-anglaise)
@@ -40,7 +41,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Achiote** : Roucou. → [Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou), [Le roucou (achiote)](fiche:roucou)
 - **Acide acétique** : Acide du vinaigre. → [Les pickles au vinaigre : rapides ou en bocaux](fiche:pickles-vinaigre)
 - **Acide érucique** : Acide gras du colza ancien, réduit par sélection. → [Les huiles de graines : tournesol, colza, arachide, pépins de raisin, maïs](fiche:huiles-graines)
-- **Acides gras essentiels** : Graisses que le corps ne sait pas fabriquer (oméga-3, oméga-6). → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
+- **Acides gras essentiels** : Graisses que le corps ne sait pas fabriquer (oméga-3, oméga-6). → [Les bases de la nutrition](fiche:nutrition-bases)
 - **Acides gras trans** : Formés par hydrogénation partielle, à éviter. → [Les margarines et graisses végétales](fiche:margarines)
 - **Acidifiant** : Ingrédient qui apporte l'acidité. → [L'amchur (poudre de mangue verte)](fiche:amchur)
 - **Acrylamide** (en : *acrylamide*) : Substance indésirable formée dans les aliments amidonnés cuits très chauds. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire), [La pomme de terre](fiche:pomme-de-terre-produit)
@@ -87,7 +88,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Amourettes** : Moelle épinière (de veau ou d'agneau, selon la réglementation). → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
 - **Amylose** (en : *amylose*) : Molécule d'amidon qui rend les grains fermes et séparés. → [Le riz](fiche:riz-produit)
 - **Anacardiacées** : Famille de la noix de cajou, de la pistache, de la mangue. → [Les baies roses](fiche:baies-roses)
-- **Anaphylaxie** : Réaction allergique grave. → [Les baies roses](fiche:baies-roses), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
+- **Anaphylaxie** : Réaction allergique grave, généralisée. → [Les allergènes en cuisine : servir un client allergique](fiche:allergenes-en-cuisine), [Les baies roses](fiche:baies-roses), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Anéthol** : Molécule de l'anis. → [L'anis vert](fiche:anis-vert), [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma), [La badiane (anis étoilé)](fiche:badiane), [Les graines de fenouil](fiche:graines-fenouil)
 - **Anglaise** : Œufs battus, huile, sel, poivre. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober)
 - **Anis étoilé** : Badiane. → [L'anis vert](fiche:anis-vert), [La badiane (anis étoilé)](fiche:badiane)
@@ -117,6 +118,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Arrow-root** : Fécule qui lie les sauces de fruits. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes)
 - **Artesano** : Fabriqué au lait cru. → [Le queso manchego (AOP)](fiche:manchego)
 - **Asa-fœtida composée** : Résine mêlée de gomme et de farine. → [L'asa-fœtida](fiche:asa-foetida)
+- **Aspic** : Préparation moulée dans la gelée. → [Les pièces froides et le chaud-froid](fiche:pieces-froides)
 - **Assaisonner** : Ajouter sel, poivre et condiments pour relever le goût ; on goûte et on rectifie en fin de cuisson. → [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
 - **ASTA** : Unité de couleur des piments. → [Les piments d'Asie et du Cachemire](fiche:piments-asie-cachemire)
 - **Atelier** : Formule de restaurant de Robuchon, au comptoir, cuisine ouverte. → [Joël Robuchon](fiche:joel-robuchon)

@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 214 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 216 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -31,6 +31,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Farmhouse** : Fermier. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Farofa** : Farine de manioc grillée et assaisonnée. → [Le Brésil](fiche:bresil)
 - **Fattouche** : Salade libanaise au pain frit. → [La mélasse de grenade](fiche:melasse-grenade), [Le sumac](fiche:sumac)
+- **Fausse route** : Passage d'un aliment dans les voies respiratoires. → [Les textures modifiées : cuisiner pour la dysphagie](fiche:textures-modifiees)
 - **Faux fond** : Petite planche de bois posée sous le fromage. → [Le chevrotin (AOP)](fiche:chevrotin)
 - **Faux poivre** : Épice appelée poivre sans être un *Piper*. → [Les baies roses](fiche:baies-roses)
 - **Favisme** (en : *favism*) : Maladie génétique liée à un déficit en G6PD, aggravée par la consommation de fèves. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
@@ -52,7 +53,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fiche de données de sécurité (FDS)** : Document du fabricant qui décrit les dangers d'un produit et les précautions. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
 - **Fiche technique** : Document qui décrit une recette : ingrédients, quantités, étapes, coût et rendement. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
 - **Fiel** (en : *gall bladder*) : Vésicule biliaire. → [Les abats](fiche:abats), [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin), [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Pâté grand-mère de Gilles et Nicolas Vérot](fiche:pate-grand-mere-verot)
-- **FIFO** : « Premier entré, premier sorti » : on utilise d'abord les produits les plus anciens. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
+- **FIFO** : « Premier entré, premier sorti » : on utilise d'abord les produits les plus anciens. → [Valoriser les parures et épluchures](fiche:anti-gaspillage), [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
 - **Fil** : Le tranchant de la lame. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux), [Tenir son couteau et sa planche : la base de tous les taillages](fiche:tenue-couteau-planche)
 - **Filer** (en : *to string*) : S'étirer en fils élastiques. → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
 - **Filet** : Partie charnue levée le long de l'arête d'un poisson ; en boucherie, muscle tendre situé sous les lombes. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets)
@@ -148,6 +149,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gastéropode** (en : *gastropod*) : Mollusque à une coquille spiralée ou à pied large (bulot, bigorneau, ormeau). → [Les autres coquillages : oursins, bulots, bigorneaux, couteaux, ormeaux](fiche:autres-coquillages), [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit)
 - **Gastrique** : Caramel décuit au vinaigre. → [Les vinaigres](fiche:les-vinaigres)
 - **Gastronomie moléculaire** : Science des transformations culinaires. → [Les courants de la cuisine moderne](fiche:courants-cuisine-moderne), [Pierre Gagnaire](fiche:pierre-gagnaire)
+- **Gastronorme** : Format standard de bacs et plaques. → [Traiteur, buffets et cocktails](fiche:traiteur-buffets)
 - **Gâteau de ménage** : Gâteau de famille simple. → [Les gâteaux de famille : clafoutis, far, flans aux fruits](fiche:gateaux-de-famille)
 - **Gâteau de voyage** : Gâteau sec qui se garde plusieurs jours. → [Cakes et quatre-quarts : les pâtes crémées](fiche:cakes-quatre-quarts)
 - **Gaufrette** : Rondelle quadrillée à la mandoline. → [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
@@ -184,7 +186,6 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Glacer** : Rendre brillant (légumes, viande, sauce dorée à la salamandre, glaçage). → [Papillote, étuver et glacer : les cuissons à l'étouffée](fiche:papillote-etuver), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson), [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
 - **Glacer à blanc** (en : *to glaze without colouring*) : Cuire des légumes avec un peu d'eau, de beurre et de sucre jusqu'à évaporation, pour les enrober d'une pellicule brillante sans coloration. → [Les légumes racines et tubercules](fiche:legumes-racines), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
 - **Glacer à brun** : Comme glacer à blanc, mais en poursuivant jusqu'à une légère coloration caramélisée. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
-- **Glucides complexes** : Amidon (féculents) ; **glucides simples** : sucres. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
 - **Gluten** (en : *gluten*) : Réseau de protéines du blé. → [Céréales, farines et amidons](fiche:farines-cereales), [Le pain : ingrédients, farines et appellations](fiche:pain-ingredients-appellations)
 - **GN** : Gastronorme, format normalisé de bacs. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Gnocchi** : Petite pâte pochée. → [Gnocchis de pommes de terre de Thomas Keller](fiche:gnocchis-keller), [Les gnocchis : pommes de terre, à la romaine, à la parisienne](fiche:gnocchis)
@@ -194,6 +195,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Goémon** (en : *wrack, seaweed*) : Nom breton des algues récoltées sur l'estran. → [Les algues](fiche:les-algues)
 - **Gorge** : Morceau gras du cou du porc. → [Pâté de campagne de Raymond Blanc](fiche:pate-de-campagne-blanc), [Terrines et pâtés : farces, cuisson au bain-marie, pressage](fiche:terrines-pates)
 - **Gorria** (en : *Gorria pepper*) : Type variétal du piment d'Espelette ; le mot veut dire « rouge » en basque. → [Le piment d'Espelette](fiche:piment-espelette)
+- **Gougère** : Chou salé au fromage. → [Gougères au gruyère (Thomas Keller)](fiche:gougeres-keller)
 - **Goujonnette** (en : *goujon, fish strip*) : Lanière de filet en biais. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Les poissons de mer ronds : bar, cabillaud, lieu, merlan, dorade, rouget, saint-pierre, lotte…](fiche:poissons-ronds-produit)
 - **Gousse** (en : *pod*) : Enveloppe allongée qui contient les graines des légumineuses. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit), [Les légumineuses sèches (légumes secs)](fiche:legumineuses), [La vanille](fiche:vanille)
 - **Goyère** : Tarte au maroilles et au fromage blanc. → [Le maroilles ou marolles (AOP)](fiche:maroilles)

@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -67,7 +67,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Remoudou** : De *rimoude*, retraire (wallon). → [Le fromage de Herve (AOP)](fiche:herve)
 - **Remouillage** : Second fond obtenu en recuisant les os. → [Fond brun de veau](fiche:fond-brun-veau)
 - **Rémoulade** : Mayonnaise relevée à la moutarde. → [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
-- **Rendement** : Part utilisable d'un produit. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets)
+- **Rendement** : Poids net ÷ poids brut. → [Gérer et réduire les pertes](fiche:gerer-les-pertes), [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets)
 - **Repassé** : Crottin très affiné, sec et dur. → [Le crottin de Chavignol ou chavignol (AOP)](fiche:crottin-de-chavignol)
 - **Repos** : Temps d'attente après cuisson. → [Découper une volaille cuite : poulet rôti, canard, en cuisine ou en salle](fiche:decouper-volaille-cuite)
 - **Rescoldo** : Cuisson dans les cendres chaudes. → [La cuisine au feu de bois et à la braise](fiche:cuisine-au-feu)
@@ -76,7 +76,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Résidu sec** : Minéraux restant après évaporation de l'eau, en mg/L. → [Les eaux](fiche:les-eaux)
 - **Ressuage** : Refroidissement du pain sur grille. → [La panification, étape par étape](fiche:panification-etapes)
 - **Restaurant d'entreprise** : Restaurant réservé au personnel ou aux membres d'une organisation. → [Frédéric Le Guen-Geffroy](fiche:frederic-le-guen-geffroy)
+- **Retours d'assiettes** : Restes laissés par les clients. → [Gérer et réduire les pertes](fiche:gerer-les-pertes)
 - **Rétrogradation** : Durcissement de l'amidon refroidi. → [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
+- **Rétroplanning** : Planning à rebours depuis l'heure du service. → [Traiteur, buffets et cocktails](fiche:traiteur-buffets)
 - **Rhizome** : Tige souterraine gonflée de réserves. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma), [Le curcuma](fiche:curcuma), [Le gingembre](fiche:gingembre)
 - **Rhodoïd** : Bande plastique alimentaire. → [Monter un entremets : à l'endroit, à l'envers, en cadre](fiche:monter-entremets)
 - **Rhodoïd**, **feuille guitare** : Feuille plastique lisse. → [Les décors en chocolat](fiche:decors-en-chocolat)

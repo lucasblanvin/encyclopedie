@@ -13,13 +13,14 @@ alain-chapel: {publie: avant-reprise}
 alain-ducasse: {publie: avant-reprise}
 alain-passard: {publie: avant-reprise}
 aligot-attrazic: {publie: avant-reprise}
+allergenes-en-cuisine: {publie: 2026-12-24}
 alliacees: {publie: avant-reprise, revu: 2026-12-17}
 amchur: {publie: 2026-12-19, revu: 2026-12-20}
 aneth: {publie: 2026-12-19, revu: 2026-12-20}
 anis-vert: {publie: 2026-12-19, revu: 2026-12-20}
 anne-sophie-pic: {publie: avant-reprise}
 annonces-service: {publie: avant-reprise}
-anti-gaspillage: {publie: avant-reprise}
+anti-gaspillage: {publie: avant-reprise, revu: 2026-12-24}
 antonin-careme: {publie: avant-reprise}
 appareil-creme-prise: {publie: avant-reprise, revu: 2026-12-22}
 appareils-croquettes-souffles: {publie: 2026-12-22, revu: 2026-12-23}
@@ -173,9 +174,10 @@ cuire-poissons: {publie: avant-reprise, revu: 2026-12-22}
 cuisine-au-feu: {publie: avant-reprise, revu: 2026-12-22}
 cuisine-bourgeoise: {publie: avant-reprise}
 cuisine-fusion: {publie: avant-reprise, revu: 2026-12-24}
-cuisine-sante: {publie: avant-reprise}
+cuisine-sante: {publie: avant-reprise, revu: 2026-12-24}
 cuisine-vegetale: {publie: avant-reprise, revu: 2026-12-24}
 cuisiner-avec-les-alcools: {publie: avant-reprise}
+cuisiner-les-restes: {publie: 2026-12-24}
 cuisson-pates: {publie: avant-reprise, revu: 2026-12-22}
 cuisson-riz: {publie: avant-reprise, revu: 2026-12-22}
 cuissons-legumes: {publie: avant-reprise, revu: 2026-12-22}
@@ -291,6 +293,7 @@ gelifiants: {publie: avant-reprise, revu: 2026-12-24}
 genievre: {publie: 2026-12-19, revu: 2026-12-20}
 genievre-moutarde-graines: {publie: avant-reprise, revu: 2026-12-19}
 genoise: {publie: avant-reprise, revu: 2026-12-22}
+gerer-les-pertes: {publie: 2026-12-24}
 gibier-poil-produit: {publie: 2026-12-17, revu: 2026-12-18}
 gilles-verot: {publie: 2026-12-23, revu: 2026-12-24}
 gingembre: {publie: 2026-12-19, revu: 2026-12-20}
@@ -302,7 +305,7 @@ gnocchis-keller: {publie: avant-reprise, revu: 2026-12-22}
 gochugaru: {publie: 2026-12-19, revu: 2026-12-20}
 gorgonzola: {publie: avant-reprise, revu: 2026-12-18}
 gouda: {publie: 2026-12-18, revu: 2026-12-19}
-gougeres-keller: {publie: avant-reprise}
+gougeres-keller: {publie: avant-reprise, revu: 2026-12-24}
 graines-aneth: {publie: 2026-12-19, revu: 2026-12-20}
 graines-coriandre: {publie: 2026-12-19, revu: 2026-12-20}
 graines-fenouil: {publie: 2026-12-19, revu: 2026-12-20}
@@ -441,9 +444,9 @@ nobu-matsuhisa: {publie: 2026-12-24}
 nougats-nougatine: {publie: 2026-12-23, revu: 2026-12-24}
 nouvelle-cuisine: {publie: avant-reprise}
 nuoc-cham-nguyen: {publie: avant-reprise}
-nutrition-bases: {publie: avant-reprise}
+nutrition-bases: {publie: avant-reprise, revu: 2026-12-24}
 oeuf: {publie: avant-reprise, revu: 2026-12-17}
-oeuf-mollet-habit-vert-guerard: {publie: avant-reprise}
+oeuf-mollet-habit-vert-guerard: {publie: avant-reprise, revu: 2026-12-24}
 oeufs-autres-especes: {publie: 2026-12-17, revu: 2026-12-18}
 oeufs-cuissons: {publie: avant-reprise, revu: 2026-12-22}
 oeufs-en-meurette: {publie: avant-reprise}
@@ -510,6 +513,8 @@ philippe-conticini: {publie: avant-reprise}
 pickles-vinaigre: {publie: 2026-12-23, revu: 2026-12-24}
 picodon: {publie: 2026-12-18, revu: 2026-12-19}
 pieces-chocolat-artistiques: {publie: 2026-12-23, revu: 2026-12-24}
+pieces-cocktail: {publie: 2026-12-24}
+pieces-froides: {publie: 2026-12-24}
 pierre-gagnaire: {publie: avant-reprise}
 pierre-herme: {publie: avant-reprise}
 pierre-sang-boyer: {publie: 2026-12-24}
@@ -590,7 +595,7 @@ raymond-blanc: {publie: 2026-12-23, revu: 2026-12-24}
 reactions-cuisson: {publie: 2026-12-20, revu: 2026-12-22}
 reblochon: {publie: avant-reprise, revu: 2026-12-18}
 reception-tracabilite: {publie: avant-reprise}
-regimes-particuliers: {publie: avant-reprise}
+regimes-particuliers: {publie: avant-reprise, revu: 2026-12-24}
 reglementation-hygiene: {publie: avant-reprise}
 rene-redzepi: {publie: avant-reprise}
 rhums-gins-vodkas: {publie: avant-reprise}
@@ -705,6 +710,7 @@ tenue-couteau-planche: {publie: 2026-12-20, revu: 2026-12-22}
 terrine-boudin-kohen: {publie: avant-reprise}
 terrines-pates: {publie: 2026-12-23, revu: 2026-12-24}
 tete-de-moine: {publie: 2026-12-18, revu: 2026-12-19}
+textures-modifiees: {publie: 2026-12-24}
 thailande: {publie: avant-reprise}
 thomas-keller: {publie: avant-reprise}
 thym: {publie: 2026-12-19, revu: 2026-12-20}
@@ -722,7 +728,7 @@ tourner-artichauts: {publie: 2026-12-20, revu: 2026-12-22}
 tourner-canneler-champignons: {publie: 2026-12-20, revu: 2026-12-22}
 tourner-legumes: {publie: avant-reprise, revu: 2026-12-20}
 tourte-de-meule-kayser: {publie: avant-reprise, revu: 2026-12-23}
-traiteur-buffets: {publie: avant-reprise}
+traiteur-buffets: {publie: avant-reprise, revu: 2026-12-24}
 truffes-cacao-rey: {publie: avant-reprise}
 truffes-produit: {publie: 2026-12-17, revu: 2026-12-18}
 truite-fumee-meder: {publie: avant-reprise, revu: 2026-12-23}

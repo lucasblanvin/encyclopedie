@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 167 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 170 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -28,6 +28,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tajine** : Plat en terre à couvercle conique, et le mets qu'on y cuit. → [Le Maroc](fiche:maroc), [Le ras el hanout](fiche:ras-el-hanout)
 - **Talon** (en : *rind end, heel*) : Partie de la lame la plus proche du manche. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux), [Le brie de Meaux (AOP)](fiche:brie-de-meaux), [Le brie de Melun (AOP)](fiche:brie-de-melun), [Le comté (AOP)](fiche:comte)
 - **Talon concave** : Bord creusé de la meule. → [Le beaufort (AOP)](fiche:beaufort)
+- **Tamari** : Sauce soja souvent faite sans blé. → [Les régimes particuliers : sans gluten, sans lactose, prescriptions religieuses](fiche:regimes-particuliers)
 - **Tamiser** (en : *to sift*) : Passer au tamis. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Tamponner** (en : *to dot with butter*) : Passer du beurre sur une sauce pour éviter la peau. → [Les roux (blanc, blond, brun)](fiche:roux), [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Tanin** : Molécule astringente qui servait à tanner les cuirs. → [Le sumac](fiche:sumac)
@@ -64,6 +65,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Thuyone** : Molécule de la sauge, toxique à forte dose. → [La sauge](fiche:sauge)
 - **Thymol** : Molécule du thym et de l'ajowan. → [L'ajowan](fiche:ajowan)
 - **Thymoquinone** : Molécule principale des graines. → [La nigelle](fiche:nigelle)
+- **TIAC** : Toxi-infection alimentaire collective. → [Traiteur, buffets et cocktails](fiche:traiteur-buffets)
 - **Tian** : Gratin de légumes provençal. → [Les herbes de Provence](fiche:herbes-de-provence)
 - **Timbale** (en : *timbale, deep serving dish*) : Récipient creux et rond de service. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Coupes glacées : pêche Melba, poire Hélène, Dame blanche](fiche:coupes-peche-melba)
 - **Tire d'érable** : Sirop cuit figé sur la neige. → [Le sirop d'érable et les autres sirops (agave, riz, datte)](fiche:sirop-erable)
@@ -135,6 +137,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Œuf cocotte** : Œuf cuit en ramequin au bain-marie. → [Les cuissons des œufs : coque, mollet, dur, poché, cocotte, au plat](fiche:oeufs-cuissons)
 - **Œuf de cent ans** (en : *century egg*) : Œuf de cane conservé plusieurs semaines dans un milieu alcalin, blanc devenu gelée sombre. → [Les œufs des autres espèces : caille, cane, oie, dinde, autruche](fiche:oeufs-autres-especes)
+- **Œuf mollet** : Œuf cuit 5 à 6 min, jaune coulant. → [Œuf mollet en habit vert (Michel Guérard)](fiche:oeuf-mollet-habit-vert-guerard)
 - **Œuf salé** (en : *salted duck egg*) : Œuf de cane conservé dans la saumure. → [Les œufs des autres espèces : caille, cane, oie, dinde, autruche](fiche:oeufs-autres-especes)
 - **Umami** (en : *umami*) : Goût savoureux du glutamate. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie), [La cuisine fusion](fiche:cuisine-fusion), [Les algues](fiche:les-algues)
 - **Umeboshi** : Prune japonaise salée. → [Le shiso](fiche:shiso)
@@ -147,7 +150,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Vacherin** : Nom de plusieurs fromages de vache de l'arc jurassien. → [Le mont d'or ou vacherin du Haut-Doubs (AOP)](fiche:mont-d-or)
 - **Valeur pasteurisatrice** : Temps équivalent à une température de référence. → [Pasteuriser et refroidir sous vide : couples temps-température, durées de vie](fiche:pasteuriser-sous-vide)
 - **Vanilline** : Principale molécule aromatique de la vanille. → [La vanille](fiche:vanille)
-- **Vanner** : Remuer une sauce qui refroidit. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Le velouté et les sauces blanches dérivées](fiche:sauce-veloutee)
+- **Vanner** : Remuer une sauce qui refroidit. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Les pièces froides et le chaud-froid](fiche:pieces-froides), [Le velouté et les sauces blanches dérivées](fiche:sauce-veloutee)
 - **Vaseliner** : Épaissir à cause d'un excès de cristaux. → [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
 - **Veau sous la mère** (en : *suckler-reared veal*) : Veau qui tète le lait au pis de sa mère jusqu'à l'abattage. → [Le veau](fiche:veau)
 - **Végan** : Sans aucun produit d'origine animale. → [Claire Vallée](fiche:claire-vallee)
@@ -160,7 +163,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Vercors** : Massif des Préalpes entre Isère et Drôme. → [Le bleu du Vercors-Sassenage (AOP)](fiche:bleu-du-vercors-sassenage)
 - **Verjus** : Jus acide de raisin vert. → [Les moutardes : Dijon, Bourgogne, à l'ancienne, Meaux, violette](fiche:les-moutardes)
 - **Vermiculé** : Marqué de fines rides sinueuses. → [Le mothais sur feuille (AOP)](fiche:mothais-sur-feuille)
-- **Verrine** : Préparation servie en couches dans un verre. → [Philippe Conticini](fiche:philippe-conticini)
+- **Verrine** : Préparation servie en couches dans un verre. → [Philippe Conticini](fiche:philippe-conticini), [Les pièces cocktail : canapés, verrines, bouchées](fiche:pieces-cocktail)
 - **Vestiaire** : Local où l'on se change, séparé de la cuisine. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 - **Vide-pomme** (en : *apple corer*) : Outil qui retire le cœur. → [Les desserts de fruits : macédoine, fruits au four, Mont-Blanc](fiche:desserts-de-fruits), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Vider** : Retirer les viscères. → [Habiller un poisson : ébarber, écailler, vider, laver](fiche:habiller-poissons)

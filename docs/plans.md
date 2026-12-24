@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (23/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; le livre Les techniques est terminé (sauf recettes de chefs en attente de portrait) ; La pâtisserie et la boulangerie › Les bases, Le chocolat, Sucre et confiserie, Glaces et desserts glacés, Entremets, Tartes, choux et gâteaux, Desserts, Boulangerie, Viennoiserie : complètes (sauf recettes de chefs en attente de portrait ou de source, et pains du monde) ; le livre La pâtisserie et la boulangerie est donc terminé ; Les savoir-faire › Charcuterie, Conserves : complètes (sauf recettes d'Olivier Kohen et de Magali Martini, en attente de portrait) ; Fermentation : faite sauf bière, cidre, hydromel et fromagerie maison ; Cuisine moderne : complète ; Cuisine végétale : complète sauf recettes d'Alexandre L'Horphelin et de Baptiste Berger (en attente de portrait) ; prochain : Cuisine, santé et régimes |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (23/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; le livre Les techniques est terminé (sauf recettes de chefs en attente de portrait) ; La pâtisserie et la boulangerie › Les bases, Le chocolat, Sucre et confiserie, Glaces et desserts glacés, Entremets, Tartes, choux et gâteaux, Desserts, Boulangerie, Viennoiserie : complètes (sauf recettes de chefs en attente de portrait ou de source, et pains du monde) ; le livre La pâtisserie et la boulangerie est donc terminé ; Les savoir-faire › Charcuterie, Conserves : complètes (sauf recettes d'Olivier Kohen et de Magali Martini, en attente de portrait) ; Fermentation : faite sauf bière, cidre, hydromel et fromagerie maison ; Cuisine moderne : complète ; Cuisine végétale : complète sauf recettes d'Alexandre L'Horphelin et de Baptiste Berger (en attente de portrait) ; Santé et régimes, Traiteur, Rien ne se perd : complètes ; le livre Les savoir-faire est terminé (restent bière, cidre, hydromel, fromagerie maison et deux recettes végétales en attente de portrait) ; prochain : La cuisine française |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -439,6 +439,31 @@ Portrait ajouté (Livre VIII › Asie) : Maangchi.
 
 Portraits ajoutés : Stéphanie Le Quellec et Pierre Sang Boyer (chefs contemporains), Claire Vallée et Maxime Bouttier (nouvelle génération), Nobu Matsuhisa (Asie).
 
+**Les savoir-faire › 6. Cuisine, santé et régimes** (inventaire du 24/12/2026)
+
+| Chapitre | Fiches | État |
+| --- | --- | --- |
+| Nutrition | Les bases de la nutrition (réécrire) | Fait (24/12/2026) |
+| Allergènes en cuisine | Servir un client allergique, PAI (créer) | Fait (24/12/2026) |
+| Régimes | Les régimes particuliers (réécrire) ; Les textures modifiées, IDDSI (créer) | Fait (24/12/2026) |
+| Cuisine santé | Cuisiner léger et sain (réécrire) ; Œuf mollet en habit vert de Michel Guérard (réécrire, fidèle) | Fait (24/12/2026) |
+
+**Les savoir-faire › 7. Traiteur et réception** (inventaire du 24/12/2026)
+
+| Chapitre | Fiches | État |
+| --- | --- | --- |
+| Buffets et cocktails | Traiteur, buffets et cocktails (réécrire ; sources commerciales retirées) | Fait (24/12/2026) |
+| Canapés, verrines, bouchées | Les pièces cocktail (créer) ; Gougères de Thomas Keller (réécrire, fidèle ; blogs retirés) | Fait (24/12/2026) |
+| Pièces froides | Les pièces froides et le chaud-froid, d'après Escoffier (créer) | Fait (24/12/2026) |
+
+**Les savoir-faire › 8. Rien ne se perd** (inventaire du 24/12/2026)
+
+| Chapitre | Fiches | État |
+| --- | --- | --- |
+| Parures et épluchures | Valoriser les parures (réécrire) | Fait (24/12/2026) |
+| Restes | Cuisiner les restes et gérer les excédents (créer) | Fait (24/12/2026) |
+| Pertes | Gérer et réduire les pertes, chiffres ADEME (créer) | Fait (24/12/2026) |
+
 ## 2. Cahier des charges — le contenu
 
 | Domaine | Décision |
@@ -488,6 +513,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 24/12/2026 | 4 | Savoir-faire › Santé et régimes (nutrition, allergènes en cuisine, régimes, textures modifiées, cuisine santé, Guérard), Traiteur (buffets, pièces cocktail, gougères de Keller, pièces froides) et Rien ne se perd (parures, restes et excédents, pertes) : livre Les savoir-faire terminé |
 | 24/12/2026 | 4 | Savoir-faire › Cuisine moderne (gélifiants, sphérification, siphon, appareils et azote liquide, dresser et créer, courants modernes, cuisine fusion) et Cuisine végétale (principes, tofu et aquafaba) ; 5 recettes refaites en fidèles ; 5 portraits (Le Quellec, Matsuhisa, Pierre Sang, Vallée, Bouttier) |
 | 24/12/2026 | 4 | Savoir-faire › Conserves (bocaux, tomates, confitures, confiture de fraises, pickles, oignons rouges) et Fermentation (lactofermenter, koji, yaourts et laits fermentés ; kimchi de Maangchi, myrtilles, vinaigre et kombucha du Noma refaits) ; portrait de Maangchi |
 | 23/12/2026 | 4 | Savoir-faire › Charcuterie : sel et nitrite, salaisons, terrines et pâtés, pâté en croûte, saucisses et boudins, saucisson sec, confits et rillettes, fumage ; 6 recettes refaites (Blanc, Vérot, Nicolas, Le Guen-Geffroy, Meder, magret séché) ; 5 portraits |

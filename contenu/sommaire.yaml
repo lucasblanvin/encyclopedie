@@ -834,10 +834,10 @@ livres:
       fiches: [nutrition-bases]
     - id: allergenes-cuisine
       titre: Les allergènes en cuisine
-      fiches: []
+      fiches: [allergenes-en-cuisine]
     - id: regimes
       titre: Régimes
-      fiches: [regimes-particuliers]
+      fiches: [regimes-particuliers, textures-modifiees]
     - id: cuisine-sante-ch
       titre: Cuisine santé et minceur
       fiches: [cuisine-sante, oeuf-mollet-habit-vert-guerard]
@@ -851,10 +851,10 @@ livres:
       fiches: [traiteur-buffets]
     - id: canapes
       titre: Canapés, verrines, bouchées
-      fiches: [gougeres-keller]
+      fiches: [pieces-cocktail, gougeres-keller]
     - id: pieces-froides
       titre: Pièces froides
-      fiches: []
+      fiches: [pieces-froides]
   - id: rien-ne-se-perd
     titre: Rien ne se perd
     icone: produits
@@ -865,10 +865,10 @@ livres:
       fiches: [anti-gaspillage]
     - id: restes
       titre: Cuisiner les restes
-      fiches: []
+      fiches: [cuisiner-les-restes]
     - id: pertes
       titre: Gérer les pertes
-      fiches: []
+      fiches: [gerer-les-pertes]
   numero: 5
 - id: la-cuisine-francaise
   titre: La cuisine française

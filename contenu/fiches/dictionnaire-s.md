@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 159 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 160 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -151,6 +151,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Street food** : Cuisine de rue. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Streusel** : Pâte sablée émiettée. → [Les entremets de pâtissiers modernes : composer et construire](fiche:entremets-patissiers-modernes)
 - **Style** : Partie pâle qui relie les stigmates à la fleur. → [Le safran](fiche:safran)
+- **Stylo d'adrénaline** : Auto-injecteur prescrit aux allergiques graves. → [Les allergènes en cuisine : servir un client allergique](fiche:allergenes-en-cuisine)
 - **Sübrot** : Petit pain alsacien. → [Les pains spéciaux : complets, seigle, enrichis, aromatiques](fiche:pains-speciaux)
 - **Succédané de caviar** (en : *caviar substitute*) : Œufs d'autres poissons préparés comme du caviar. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Succès** : Biscuit meringué séché. → [Biscuit Joconde, dacquoise et biscuits meringués](fiche:biscuits-joconde-dacquoise)

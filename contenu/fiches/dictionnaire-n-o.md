@@ -50,7 +50,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Nouvelle cuisine nordique** : Mouvement scandinave né au début des années 2000, fondé sur les produits locaux et les saisons. → [René Redzepi](fiche:rene-redzepi)
 - **Noyau libre**, **adhérent** (en : *freestone, clingstone*) : Chair qui se détache ou non du noyau. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Nuoc-mâm** : Sauce de poisson vietnamienne. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie)
-- **Nutriment** : Substance de l'aliment utilisée par le corps. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
+- **Nutriment** : Substance de l'aliment utilisée par le corps. → [Les bases de la nutrition](fiche:nutrition-bases)
 ## O
 
 - **OAPI** : Organisation africaine de la propriété intellectuelle. → [Le poivre de Penja (IGP)](fiche:poivre-penja)

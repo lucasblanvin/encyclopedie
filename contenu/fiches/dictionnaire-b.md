@@ -70,7 +70,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bigarade** (en : *bitter orange, Seville orange*) : Orange amère. → [Les agrumes](fiche:agrumes-produit)
 - **Bilig** : Crêpière bretonne en fonte. → [Pâtes à crêpes, à gaufres, à beignets et à frire](fiche:pate-crepes-frire)
 - **Biocide** : Produit qui détruit des organismes vivants (désinfectants). → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
-- **Biodéchets** : Déchets alimentaires et végétaux biodégradables. → [Anti-gaspillage, déchets et cuisine durable](fiche:anti-gaspillage)
+- **Biodéchets** : Déchets alimentaires et végétaux biodégradables. → [Valoriser les parures et épluchures](fiche:anti-gaspillage)
 - **Bird's eye** : Piment oiseau. → [Les piments d'Asie et du Cachemire](fiche:piments-asie-cachemire)
 - **Biscuit** : Pâte à œufs séparés. → [Les biscuits à œufs séparés : à la cuillère, de Savoie, roulé](fiche:biscuits)
 - **Biscuit à la cuillère** : Biscuit léger dressé à la poche. → [Les charlottes : russe, diplomate, Malakoff, aux fruits](fiche:charlottes)

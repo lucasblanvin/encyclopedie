@@ -1,92 +1,117 @@
 ---
 id: traiteur-buffets
-type: article
-titre: Traiteur, cocktails et buffets
+type: technique
+charte: 2
+titre: "Traiteur, buffets et cocktails"
 niveau: CAP
-resume: "Le métier de traiteur : les formules (cocktail apéritif, cocktail dînatoire, buffet, repas assis, plateaux), les quantités par personne, les pièces cocktail, l'organisation de la production, le transport en liaison froide ou chaude, les plats témoins, les allergènes et le service sur place."
+difficulte: 2
+badges: [examen]
+resume: "Organiser une prestation traiteur : les formules (cocktail, buffet, repas servi), les quantités par personne, le rétroplanning, la liaison froide ou chaude, le transport (0 à +3 °C, +63 °C), le service sur place, les plats témoins (100 grammes, 5 jours), les allergènes et les excédents."
 saisons: [toute-annee]
 allergenes: []
-tags: [traiteur, cocktail, buffet, pièces cocktail, canapés, liaison froide, transport, plats témoins, réception, examen]
+tags: [traiteur, buffet, cocktail, réception, liaison, examen]
 ---
-Le **traiteur** prépare des repas qui seront servis **ailleurs** ou **plus tard** que dans un restaurant classique : réceptions, mariages, séminaires, cocktails d'entreprise, plateaux-repas, plats à emporter. Le métier demande les mêmes techniques qu'en restaurant, plus trois savoir-faire particuliers : **produire en quantité à l'avance**, **transporter sans danger** et **présenter joliment sur place**.
+Le **traiteur** prépare des repas servis ailleurs qu'en salle : mariages, séminaires, cocktails. Tout se joue dans l'**organisation** : produire à l'avance sans risque, transporter à la bonne température, dresser au dernier moment. Les pièces sont dans [Les pièces cocktail](fiche:pieces-cocktail) et [Les pièces froides et le chaud-froid](fiche:pieces-froides).
+
+## Pourquoi ça compte {.science}
+
+- **Le temps entre la production et la consommation** est long : c'est lui qui fait le risque (microbes entre +10 et +63 °C).
+- **La liaison froide** (refroidir vite, garder entre 0 et +3 °C) et la **liaison chaude** (garder à +63 °C au moins) sécurisent ce temps (voir [Liaison froide, liaison chaude](fiche:liaisons-froide-chaude)).
+- **Une pièce de buffet doit tenir** : pain qui ne ramollit pas, garniture qui ne coule pas, produit protégé du dessèchement.
 
 ## Les formules
 
-| Formule | Principe | Repère de quantité |
-| --- | --- | --- |
-| **Cocktail apéritif** (vin d'honneur) | Bouchées avant un repas, debout | 6 à 8 pièces par personne |
-| **Cocktail dînatoire** (ou déjeunatoire) | Remplace le repas, debout | 12 à 16 pièces pour 2 h ; 18 à 24 pièces pour 3 h |
-| **Buffet** | Plats présentés sur des tables, les convives se servent (ou sont servis) | Selon le menu (entrées, plat, fromage, desserts) |
-| **Repas assis** | Menu servi à table par le personnel | Comme au restaurant |
-| **Plateaux-repas** | Repas complet individuel, livré | Une entrée, un plat, un fromage ou un dessert |
+| Formule | Quantités (repères) |
+| --- | --- |
+| **Apéritif, cocktail** | 8 à 10 pièces salées par personne (sujet d'examen du CAP), environ 10 % de pièces végétariennes |
+| **Cocktail dînatoire** | Davantage de pièces, chaudes et sucrées comprises (repère du manuel) |
+| **Buffet** | Entrées, plats, fromages et desserts en libre-service, réapprovisionnés |
+| **Repas servi** | Assiettes dressées sur place, comme au restaurant |
 
-Ces quantités sont des **repères** donnés par les traiteurs : on compte souvent **6 à 8 pièces par heure et par personne**, et on ajuste selon la durée, l'heure, la saison, l'appétit des convives et le budget. Un sujet d'examen de BTS hôtellerie-restauration donne par exemple « 8 à 10 pièces salées par personne » pour un cocktail, avec environ **10 % de végétariens** et les pièces au porc présentées à part et étiquetées.
+## Matériel
 
-## Les pièces cocktail
+- **Bacs gastronormes**, plaques, films, étiquettes ; **conteneurs isothermes** ou réfrigérés.
+- **Thermomètre**, **fiches de suivi** des températures, matériel de dressage et de présentation.
 
-On distingue les **pièces froides** (canapés, verrines, wraps, brochettes, cuillères, mini-sandwichs, tranches de [pâté en croûte](fiche:pate-croute-le-guen-geffroy), [rillettes](fiche:rillettes-esprit-nicolas)…), les **pièces chaudes** (gougères, mini-quiches, feuilletés, brochettes grillées, mini-burgers) et les **pièces sucrées** (mignardises, macarons, tartelettes, choux).
+## Les gestes pas à pas
 
-Règles d'une bonne pièce cocktail :
+1. **Fiche technique** de chaque pièce et **bon de commande** calculé sur le nombre de convives (voir [La fiche technique](fiche:fiche-technique-economat)).
+2. **Rétroplanning** : ce qui se fait à l'avance (pâtes, farces, terrines, choux congelés crus) et au dernier moment (montage, assaisonnement).
+3. **Liaison** froide ou chaude, conditionnement étiqueté (nom, date, DLC).
+4. **Transport** à 0 à +3 °C pour le froid, à +63 °C au moins pour le chaud ; températures notées au départ et à l'arrivée.
+5. **Sur place** : froid remis au froid, chaud maintenu ou remis à +63 °C à cœur ; dresser par petites quantités et réapprovisionner.
+6. **Service** : ordre froid, chaud, sucré ; débarrassage régulier.
 
-- **Une ou deux bouchées**, sans couteau ni fourchette, sans couler ni tacher.
-- **Équilibre** : alterner viande, poisson, végétarien, froid et chaud, salé et sucré, textures et couleurs.
-- **Tenue** : elle doit rester belle pendant tout le service (pain qui ne ramollit pas, garnitures qui ne coulent pas, protection contre le dessèchement).
-- **Production en série** : formes régulières, montage rapide, chaque pièce identique.
+## Critères de réussite {.criteres}
 
-## Organiser la production
-
-- **Fiche technique** pour chaque pièce et **bon de commande** calculé selon le nombre de convives (voir [la fiche technique](fiche:fiche-technique-economat)).
-- **Rétroplanning** : ce qui peut être préparé à l'avance (pâtes, fonds, farces, choux congelés crus, pâtés) et ce qui se fait au dernier moment (montage des canapés, assaisonnement).
-- **Liaison froide ou chaude** pour tout ce qui est préparé à l'avance (voir [liaison froide, liaison chaude](fiche:liaisons-froide-chaude)).
-- **Conditionnement** : plaques et bacs gastronormes filmés, étiquetés (nom, date de fabrication, DLC) ; matériel de dressage prévu.
-
-## Transporter
-
-- Les produits voyagent dans des **véhicules ou conteneurs isothermes ou réfrigérés**, à la bonne température : **0 à +3 °C** pour les plats cuisinés réfrigérés, **+63 °C au minimum** pour les plats en liaison chaude, **−18 °C** pour les surgelés (voir [les températures réglementaires](fiche:temperatures-reglementaires)).
-- Le **temps de transport** et les températures au départ et à l'arrivée sont contrôlés et notés.
-- Sur place, les produits froids retournent au froid jusqu'au dressage ; les produits chauds sont maintenus ou remis en température (+63 °C à cœur).
-
-## Sur place
-
-- **Dresser au dernier moment**, par petites quantités, et réapprovisionner le buffet plutôt que tout sortir d'un coup.
-- **Protéger** les plats (cloches, films) et limiter le temps d'exposition à température ambiante, selon le plan de maîtrise sanitaire de l'entreprise.
-- **Ne jamais remettre au froid** ce qui a été exposé au buffet : les restes exposés sont jetés.
-- **Service** : personnel en tenue, plateaux présentés aux convives, ordre de passage (froid, chaud, sucré), débarrassage régulier.
+- **Pièces** régulières, belles jusqu'à la fin du service.
+- **Températures** maîtrisées et notées.
+- **Quantités** justes : ni manque, ni gaspillage.
 
 ## Hygiène {.hygiene}
 
-- **Plats témoins** : en restauration collective, on garde un échantillon de chaque plat servi, d'environ **100 g**, pendant **5 jours** au froid (0 à +3 °C), pour l'enquête en cas d'intoxication alimentaire collective (TIAC). Beaucoup de traiteurs font de même pour les réceptions.
-- **Traçabilité** : étiquettes des matières premières archivées, lots notés.
-- **Allergènes** : l'information sur les **14 allergènes** est obligatoire, y compris pour les pièces cocktail (voir [les 14 allergènes](fiche:quatorze-allergenes)) ; étiqueter les plateaux.
-- **Produits sensibles** (mayonnaises, œufs, poissons crus, crèmes) : préparés au plus près du service et maintenus au froid.
+| Point | Règle | Pourquoi |
+| --- | --- | --- |
+| Transport | 0 à +3 °C ou +63 °C au moins | Arrêté du 20 juillet 1998 et arrêté du 21 décembre 2009 |
+| Plats témoins | Environ 100 g de chaque plat, 5 jours entre 0 et +3 °C (restauration collective) | Enquête en cas de TIAC |
+| Exposé au buffet | Jamais remis au froid : jeté | Plats présentés |
+| Allergènes | Information écrite, plateaux étiquetés | Décret n° 2015-447 |
+| Produits sensibles | Mayonnaises, poissons crus, crèmes au plus près du service | Risque élevé |
+
+## Recettes d'application {.application}
+
+- [Les pièces cocktail](fiche:pieces-cocktail) : les bouchées.
+- [Les pièces froides et le chaud-froid](fiche:pieces-froides) : les pièces froides.
+- [Les gougères de Thomas Keller](fiche:gougeres-keller) : la pièce chaude qui se congèle crue.
+- [Le pâté en croûte](fiche:pate-croute-le-guen-geffroy) : la pièce de buffet.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Canapés détrempés | Montés trop tôt | Monter au dernier moment | — |
+| Rupture de froid | Transport non isotherme | Conteneurs, relevés | Jeter si doute |
+| Restes remis au froid | Gaspillage évité à tort | Jeter ce qui a été exposé | — |
+| Trop de pièces | Quantités au hasard | Repères par personne, nombre de convives | — |
 
 ## À savoir pour l'examen {.examen}
 
-Calculer des quantités pour un nombre de convives, organiser une production à l'avance (liaison froide), connaître les températures de transport et de maintien (0 à +3 °C, +63 °C), les plats témoins et l'affichage des allergènes.
+- Organiser un **rétroplanning** ; citer les températures de transport et de maintien ; expliquer les **plats témoins**.
+
+## Questions possibles du jury {.jury}
+
+- **À quelle température transporte-t-on un plat en liaison chaude ?** À +63 °C au moins.
+- **Combien de temps garde-t-on un plat témoin ?** 5 jours, entre 0 et +3 °C, environ 100 grammes.
+
+## Niveau BP {.bp}
+
+- Chiffrer et organiser une prestation traiteur complète (production, transport, service).
+
+## Vocabulaire
+
+- **Rétroplanning** : planning à rebours depuis l'heure du service.
+- **Plat témoin** : échantillon gardé pour une enquête.
+- **TIAC** : toxi-infection alimentaire collective.
+- **Gastronorme** : format standard de bacs et plaques.
+
+## Voir aussi {.voir}
+
+- [Les pièces cocktail](fiche:pieces-cocktail) · [Les pièces froides et le chaud-froid](fiche:pieces-froides) · [Liaison froide, liaison chaude](fiche:liaisons-froide-chaude) · [Les températures réglementaires](fiche:temperatures-reglementaires)
 
 ## À retenir {.retenir}
 
 | Point | Repère |
 | --- | --- |
-| Cocktail apéritif | 6 à 8 pièces par personne |
-| Cocktail dînatoire | 12 à 16 pièces (2 h) ; 18 à 24 pièces (3 h) |
-| Rythme | 6 à 8 pièces par heure et par personne |
-| Transport | Froid 0 à +3 °C ; chaud +63 °C au minimum ; surgelé −18 °C |
-| Plats témoins | 100 g par plat, 5 jours, 0 à +3 °C |
-| Buffet | Dresser par petites quantités ; ne jamais remettre au froid ce qui a été exposé |
-
-## Recettes traiteur du manuel
-
-- [Gougères au gruyère (Thomas Keller)](fiche:gougeres-keller) : la pièce chaude classique, qui se congèle crue.
-- [Pâté en croûte](fiche:pate-croute-le-guen-geffroy), [rillettes](fiche:rillettes-esprit-nicolas), [quiche lorraine](fiche:quiche-lorraine), [choux](fiche:choux).
+| Quantités | 8 à 10 pièces salées par personne au cocktail |
+| Transport | 0 à +3 °C ou +63 °C au moins |
+| Témoins | 100 g, 5 jours, 0 à +3 °C |
+| Buffet | Dresser peu à la fois, réapprovisionner |
+| Exposé | Jamais remis au froid |
 
 ## Sources {.sources}
 
-- Traiteur Aux bons coups de fourchette, brochure « Les cocktails dînatoires » : 6 à 8 pièces par heure et par personne, 6 à 8 pièces pour un apéritif léger, 12 à 16 pièces pour un cocktail de 2 h, 18 à 24 pièces pour 3 h.
-- Croq-Kilos, « Canapés pour l'apéritif : quelle quantité prévoir par personne ? » : 6 à 8 canapés pour un apéritif, 12 à 15 pièces pour un apéritif dînatoire, 15 à 20 pour un cocktail dînatoire.
-- Éduscol (banque nationale de sujets d'examens), sujet E1 : 8 à 10 pièces salées par personne, environ 10 % de végétariens, pièces au porc à part et étiquetées.
-- Ministère de l'Agriculture, tableau des températures de conservation (règlement CE n° 853/2004 et arrêté du 21 décembre 2009) : plats en liaison chaude à +63 °C au minimum.
-- Académie de Normandie, « Réglementation » et « Contenu d'un PMS » : cuisine centrale livrant à +3 °C au maximum ou à +63 °C au minimum ; repas témoins de 100 g conservés 5 jours à +3 °C ; archivage des étiquettes.
-- Académie de Strasbourg, guide PMS, fiche « Plats témoins » : rôle dans les enquêtes sur les TIAC ; fiche « Gestion des excédents » : préparations exposées et règles de réutilisation.
-- Santé.fr, « Température de conservation des aliments » : surgelés à −18 °C au maximum.
-- Arrêté du 20 juillet 1998 modifié (transport des aliments), cité par le ministère de l'Agriculture.
+- Éduscol, banque nationale de sujets d'examens, sujet E1 du CAP : 8 à 10 pièces salées par personne pour un cocktail, environ 10 % de pièces végétariennes, pièces au porc à part et étiquetées.
+- Ministère de l'Agriculture, tableau des températures de conservation (règlement (CE) n° 853/2004 et arrêté du 21 décembre 2009) : plats cuisinés réfrigérés à +3 °C au maximum, liaison chaude à +63 °C au minimum.
+- Académie de Normandie, « Contenu d'un PMS » : repas témoins d'environ 100 g conservés 5 jours entre 0 et +3 °C.
+- Arrêté du 20 juillet 1998 modifié fixant les conditions techniques et hygiéniques applicables au transport des aliments.
+- Ministère de l'Agriculture, « Mise en place d'un plan de maîtrise sanitaire : guide pour les petits établissements de restauration collective » (septembre 2021), fiche 2.15 « Gestion des excédents » et annexes 5.7 et 5.8 : refroidissement de +63 °C à moins de +10 °C en moins de 2 h ; remise en température de moins de +10 °C à +63 °C en moins d'1 h ; plats présentés jetés ; excédents non présentés réutilisables au service suivant sous conditions, J+1 par défaut.

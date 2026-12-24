@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 95 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -60,6 +60,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Émulsion froide** : Gouttes d'huile dans des jaunes crus. → [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Émulsion instable** : Qui se sépare au repos. → [La vinaigrette et les sauces froides du quotidien](fiche:vinaigrette-sauces-froides)
 - **Émulsion légère** : Sauce mousseuse au mixeur. → [Les sauces d'aujourd'hui : jus, émulsions légères, huiles, beurres montés](fiche:sauces-aujourdhui)
+- **En Bellevue** : Pièce froide décorée et lustrée à la gelée. → [Les pièces froides et le chaud-froid](fiche:pieces-froides)
 - **En chemise** : Ail non épluché. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
 - **En papillon** : Ouvert à plat, les deux filets réunis par la peau du dos. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
 - **En portefeuille** : Ouvert par le dos, arête retirée. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
@@ -74,6 +75,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Envoi** : Moment où l'assiette part en salle. → [Le dessert à l'assiette : composer, dresser, envoyer](fiche:dessert-a-l-assiette), [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
 - **Envoyer** : Faire partir un plat de la cuisine vers la salle, à l'annonce du chef (« Envoyez ! »). → [Le service, les annonces et la mise en place](fiche:annonces-service)
 - **Enzyme** : Protéine qui accélère une réaction. → [Sciences appliquées aux aliments](fiche:sciences-aliments)
+- **Épaississant** : Produit qui épaissit les liquides. → [Les textures modifiées : cuisiner pour la dysphagie](fiche:textures-modifiees)
 - **Épaule** : Patte avant. → [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin)
 - **Épépiner** (en : *to deseed*) : Retirer les pépins. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Les piments](fiche:les-piments)
 - **EPI** : Équipement de protection individuelle. → [La sécurité au travail en cuisine](fiche:securite-cuisine)
@@ -105,6 +107,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Éventée** : Qui a perdu son piquant. → [Les moutardes : Dijon, Bourgogne, à l'ancienne, Meaux, violette](fiche:les-moutardes)
 - **Évider** (en : *to core*) : Retirer le cœur ou l'intérieur d'un fruit ou d'un légume (pomme, tomate) pour le garnir ou le cuire. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes), [Tarte Tatin](fiche:tarte-tatin)
 - **Examen initial** : Contrôle de la carcasse par un chasseur formé. → [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier)
+- **Excédent** : Plat produit pour le service, non présenté aux convives. → [Cuisiner les restes et gérer les excédents](fiche:cuisiner-les-restes)
 - **Exsudat** (en : *drip loss, purge*) : Liquide rendu par un produit qui décongèle. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Extraction** : Passage des arômes et des matières du café dans l'eau. → [Le café](fiche:le-cafe)
 - **Extrait sec** (en : *dry matter*) : Ce qui reste du fromage sans son eau. → [Le brillat-savarin (IGP)](fiche:brillat-savarin), [Équilibrer une glace : sucres, extrait sec, PAC et POD](fiche:equilibrer-glaces), [Les pâtes de fruits](fiche:pates-de-fruits)
