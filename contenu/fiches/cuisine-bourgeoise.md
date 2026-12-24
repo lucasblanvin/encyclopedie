@@ -1,13 +1,23 @@
 ---
 id: cuisine-bourgeoise
-type: article
-titre: Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)
+type: technique
+charte: 2
+titre: "Les styles de la cuisine française"
 niveau: CAP
-resume: Reconnaître les grands styles de la cuisine française et les types de restauration ; ce qui les distingue et des plats typiques.
+difficulte: 1
+badges: [examen]
+resume: "Les mots pour situer un plat ou un restaurant : cuisine bourgeoise, régionale et de terroir, classique ou d'hôtel, bistrot et brasserie, nouvelle cuisine, gastronomique, bistronomie ; et les grands types de restauration (commerciale, rapide, collective, traiteur)."
 saisons: [toute-annee]
-tags: [culture, cuisine bourgeoise, cuisine régionale, gastronomie, bistronomie, restauration]
+allergenes: []
+tags: [cuisine bourgeoise, cuisine régionale, cuisine classique, bistrot, styles, examen]
 ---
-Dans le manuel, les recettes de **cuisine française** sont rangées par **style**. Cette fiche explique ce que veulent dire ces mots, utiles aussi pour parler de son **projet professionnel**.
+Dans le manuel, les recettes de cuisine française sont rangées par **style** puis par **région**. Ces mots servent à lire une carte, à présenter un restaurant et à parler de son **projet professionnel** à l'examen. Les courants récents sont détaillés dans [Les courants de la cuisine moderne](fiche:courants-cuisine-moderne).
+
+## Pourquoi ça compte {.science}
+
+- **Un style** dit d'où vient un plat (la maison, le terroir, l'hôtel, le bistrot) et comment il se mange.
+- **Chaque style a ses techniques** : mijotés et sauces de la cuisine bourgeoise, fonds et sauces mères de la cuisine classique, cuissons minute du bistrot.
+- **L'expression « cuisine bourgeoise »** vient du livre de Menon, *La Cuisinière bourgeoise* (1746).
 
 ## Les grands styles
 
@@ -33,20 +43,55 @@ Dans le manuel, les recettes de **cuisine française** sont rangées par **style
 
 Chaque type a ses contraintes : **volume** de couverts, **liaison froide ou chaude** en collectivité (voir [les liaisons froide et chaude](fiche:liaisons-froide-chaude)), **réglementation** (la restauration collective a des obligations particulières de produits durables et bio, issues de la loi EGalim).
 
+## Matériel
+
+- Chaque style a son matériel : cocottes et braisières pour le mijoté, sautoirs et plaques pour la brigade classique, plancha et grill pour le bistrot (repère du manuel).
+
+## Les gestes pas à pas
+
+Pour situer un plat (repère du manuel) :
+
+1. **D'où vient-il** : une maison, une région, un grand hôtel, un bistrot ?
+2. **Quelle technique** : mijoté, sauce mère, cuisson minute ?
+3. **Qui l'a fixé** : la tradition, Escoffier, un chef ?
+4. **Où le sert-on** aujourd'hui ?
+
+## Critères de réussite {.criteres}
+
+- Savoir **classer** un plat dans un style.
+- Savoir **décrire** un type d'établissement et ses contraintes.
+- Employer le **bon vocabulaire**.
+
+## Hygiène {.hygiene}
+
+| Point | Règle | Pourquoi |
+| --- | --- | --- |
+| Mijotés | Refroidir vite, réchauffer à cœur | Arrêté du 21 décembre 2009 |
+| Restauration collective | Liaison froide ou chaude, plats témoins | Plan de maîtrise sanitaire |
+| Tous styles | Information sur les 14 allergènes | Règlement (UE) n° 1169/2011 |
+
+## Recettes d'application {.application}
+
+- [La blanquette de veau](fiche:blanquette-de-veau) : cuisine bourgeoise.
+- [La sole bonne femme](fiche:sole-bonne-femme) : cuisine classique.
+- [La côte de porc charcutière](fiche:cote-porc-charcutiere) : bistrot.
+- [Le saumon à l'oseille des Troisgros](fiche:saumon-oseille-troisgros) : nouvelle cuisine.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Confondre bourgeoise et classique | Les deux sont codifiées | Bourgeoise : maison ; classique : grand hôtel, Escoffier | — |
+| Changer un plat sans changer son nom | Habitude | « Façon », « inspiré de » | — |
+
 ## À savoir pour l'examen {.examen}
 
-- Savoir **situer un plat** dans un style (bourgeois, régional, classique).
-- Savoir présenter le **type d'établissement** où l'on veut travailler (projet professionnel au compte-rendu de l'EP2).
+- Situer un plat dans un style ; présenter le type d'établissement où l'on veut travailler (projet professionnel).
 
-## À retenir {.retenir}
+## Questions possibles du jury {.jury}
 
-| Style | Mot-clé |
-| --- | --- |
-| Bourgeoise | Mijoté, familial, codifié |
-| Régionale | Produits et traditions d'un terroir |
-| Classique | Escoffier, sauces mères |
-| Nouvelle cuisine | Légèreté, années 1970 |
-| Bistronomie | Cuisine de chef, prix de bistrot |
+- **Qu'est-ce que la cuisine bourgeoise ?** La cuisine soignée des maisons bourgeoises : mijotés, sauces, recettes familiales codifiées.
+- **Qu'est-ce que la bistronomie ?** Une cuisine de chef servie dans un cadre et à des prix de bistrot.
 
 ## Vocabulaire
 
@@ -54,8 +99,22 @@ Chaque type a ses contraintes : **volume** de couverts, **liaison froide ou chau
 - **Ardoise** : carte courte, changée souvent, écrite à la craie.
 - **Couvert** : un client servi (on compte les couverts).
 
+## Voir aussi {.voir}
+
+- [Les garnitures et appellations classiques](fiche:garnitures-classiques) · [Bistronomie et naturalité](fiche:bistronomie-naturalite) · [Les courants de la cuisine moderne](fiche:courants-cuisine-moderne) · [Auguste Escoffier](fiche:auguste-escoffier)
+
+## À retenir {.retenir}
+
+| Point | Repère |
+| --- | --- |
+| Bourgeoise | Mijoté, familial, codifié |
+| Régionale | Produits et traditions d'un terroir |
+| Classique | Escoffier, sauces mères |
+| Nouvelle cuisine | Légèreté, années 1970 |
+| Bistronomie | Cuisine de chef, prix de bistrot |
+
 ## Sources {.sources}
 
-- *Larousse gastronomique* : cuisine bourgeoise, cuisine régionale, nouvelle cuisine.
-- Menon, *La Cuisinière bourgeoise* (1746) : origine de l'expression.
-- Loi EGalim (2018) : obligations de la restauration collective.
+- *Larousse gastronomique* (Larousse) : articles cuisine bourgeoise, cuisine régionale, nouvelle cuisine.
+- Menon, *La Cuisinière bourgeoise*, 1746 : origine de l'expression.
+- Loi n° 2018-938 du 30 octobre 2018 (dite EGalim) : obligations de la restauration collective.

@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 216 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 219 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -65,7 +65,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fines herbes** : Persil, cerfeuil, ciboulette, estragon. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Le cerfeuil](fiche:cerfeuil), [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france)
 - **Finocchiona** : Salami toscan au fenouil. → [Les graines de fenouil](fiche:graines-fenouil)
 - **Fior di latte** : Mozzarella au lait de vache. → [La mozzarella di bufala campana (AOP)](fiche:mozzarella-di-bufala)
-- **Flamber** : Brûler le duvet d'une volaille ; ou enflammer un alcool. → [Crêpes, beignets et desserts chauds](fiche:crepes-beignets-desserts-chauds), [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [La sauce américaine et les coulis de crustacés](fiche:sauce-americaine)
+- **Flamber** : Brûler le duvet d'une volaille ; ou enflammer un alcool. → [Crêpes, beignets et desserts chauds](fiche:crepes-beignets-desserts-chauds), [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Homard à l'américaine](fiche:homard-americaine), [La sauce américaine et les coulis de crustacés](fiche:sauce-americaine)
 - **Flamiche** : Tarte du Nord, aux poireaux ou au maroilles. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
 - **Flanchet** : Partie mince du ventre. → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
 - **Flanchets** : Bavettes de la selle. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
@@ -77,15 +77,17 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fleurer** : Saupoudrer le plan de travail (ici de sucre glace). → [Pâte d'amande et massepain](fiche:pate-amande)
 - **Fleurette** (en : *liquid fresh cream*) : Crème fraîche liquide. → [Le lait et les crèmes](fiche:lait-creme)
 - **Fleurines** : Fissures naturelles qui ventilent les caves. → [Le bleu des Causses (AOP)](fiche:bleu-des-causses), [Le roquefort (AOP)](fiche:roquefort)
+- **Fleuron** : Petite pièce de feuilletage en croissant. → [Fricassée de volaille à l'ancienne](fiche:fricassee-volaille)
 - **Flexitarien** : Qui réduit sans supprimer la viande. → [La cuisine végétale](fiche:cuisine-vegetale)
 - **Floculation** : Formation de flocons de protéines par la chaleur et l'acide. → [La brousse du Rove (AOP)](fiche:brousse-du-rove)
 - **Flor de cardo** : Fleur de chardon. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
+- **Florentine** : Avec des épinards. → [Œufs à la florentine](fiche:oeufs-florentine)
 - **Focaccia** : Pain plat italien à l'huile d'olive. → [Le romarin](fiche:romarin)
 - **Foin** (en : *choke*) : Partie poilue au centre de l'artichaut. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Foisonnement** : Part d'air dans la glace. → [Faire des glaces et des sorbets](fiche:faire-glaces-sorbets)
 - **Foisonner** (en : *to aerate, to whip*) : Incorporer de l'air en fouettant. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly), [Les guimauves](fiche:guimauves), [Le lait et les crèmes](fiche:lait-creme)
 - **Foncer** : Garnir un moule de pâte. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Pâte brisée et pâte à foncer](fiche:pate-brisee), [Les tartes : foncer, cuire, garnir](fiche:tartes-techniques)
-- **Fond** (en : *stock*) : Bouillon de base, blanc ou brun, obtenu en cuisant os, parures et garniture aromatique ; il sert à mouiller et à faire les sauces. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond brun de veau](fiche:fond-brun-veau)
+- **Fond** (en : *stock*) : Bouillon de base, blanc ou brun, obtenu en cuisant os, parures et garniture aromatique ; il sert à mouiller et à faire les sauces. → [Fond blanc de veau](fiche:fond-blanc-veau), [Hachis Parmentier de Philippe Etchebest](fiche:hachis-parmentier-etchebest), [Fond brun de veau](fiche:fond-brun-veau)
 - **Fond blanc** (en : *white stock*) : Fond cuit sans coloration préalable des os et de la garniture. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond blanc de volaille](fiche:fond-blanc-volaille)
 - **Fond brun** (en : *brown stock*) : Fond dont les os et la garniture sont d'abord colorés au four ou au sautoir. → [Fond brun de veau](fiche:fond-brun-veau)
 - **Fond d'artichaut** : Base charnue, sans feuilles ni foin. → [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
@@ -110,7 +112,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Frasage** : Première phase du pétrissage : mélanger farine et eau à petite vitesse jusqu'à une pâte homogène. → [La panification, étape par étape](fiche:panification-etapes), [Pain de seigle d'Éric Kayser](fiche:pain-de-seigle-kayser)
 - **Fraser** : Écraser la pâte sous la paume pour la mélanger. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Frémir** : Être au bord de l'ébullition.
-- **Frémissement** : Petites bulles en surface, environ 90 à 95 °C. → [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur)
+- **Frémissement** : Petites bulles en surface, environ 90 à 95 °C. → [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur), [Pot-au-feu (petite marmite)](fiche:pot-au-feu)
 - **Fresco**, **semicurado**, **curado**, **viejo** : Frais, mi-affiné, affiné, vieux (repère du manuel pour « viejo »). → [Le queso manchego (AOP)](fiche:manchego)
 - **Fricandeau** : Noix de veau piquée et braisée. → [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
 - **Frire** : Cuire en plongeant dans un bain de matière grasse très chaude. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire)
@@ -144,6 +146,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Garde-manger** : Poste de la brigade chargé des préparations froides ; aussi : le local froid où l'on stocke. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere), [Tourner et canneler un champignon](fiche:tourner-canneler-champignons), [La brigade de cuisine](fiche:brigade)
 - **Gari** : Gingembre mariné au vinaigre de riz. → [Le gingembre](fiche:gingembre)
 - **Garniture aromatique** (en : *aromatic garnish, mirepoix*) : Légumes (oignon, carotte, céleri, poireau) qui parfument un fond ou une cuisson. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
+- **Garniture bourguignonne** : Lardons, petits oignons, champignons. → [Bœuf bourguignon](fiche:boeuf-bourguignon)
 - **Garrigue** : Végétation basse et odorante du Midi. → [Les herbes de Provence](fiche:herbes-de-provence), [Le pélardon (AOP)](fiche:pelardon)
 - **Garum** : Sauce de poisson romaine. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie), [Le koji : cultiver Aspergillus oryzae](fiche:le-koji), [René Redzepi](fiche:rene-redzepi)
 - **Gastéropode** (en : *gastropod*) : Mollusque à une coquille spiralée ou à pied large (bulot, bigorneau, ormeau). → [Les autres coquillages : oursins, bulots, bigorneaux, couteaux, ormeaux](fiche:autres-coquillages), [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit)
@@ -181,9 +184,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Givre** : Cristaux de vanilline sur la gousse. → [La vanille](fiche:vanille)
 - **Glaçage miroir** : Glaçage brillant à la gélatine, coulé sur entremets congelé. → [Les finitions d'un entremets : glacer, napper, poudrer, décorer](fiche:finitions-entremets), [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages)
 - **Glace** (en : *glaze*) : Fond réduit sirupeux. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
-- **Glace de viande** : Fond brun réduit jusqu'à une consistance sirupeuse, qui se fige en refroidissant. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
+- **Glace de viande** : Fond brun réduit jusqu'à une consistance sirupeuse, qui se fige en refroidissant. → [Côtes de porc charcutière](fiche:cote-porc-charcutiere), [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
 - **Glace royale** : Blanc d'œuf et sucre glace. → [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages)
-- **Glacer** : Rendre brillant (légumes, viande, sauce dorée à la salamandre, glaçage). → [Papillote, étuver et glacer : les cuissons à l'étouffée](fiche:papillote-etuver), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson), [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
+- **Glacer** : Rendre brillant (légumes, viande, sauce dorée à la salamandre, glaçage). → [Œufs à la florentine](fiche:oeufs-florentine), [Papillote, étuver et glacer : les cuissons à l'étouffée](fiche:papillote-etuver), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson), [Sole (ou filets de sole) bonne femme](fiche:sole-bonne-femme)
 - **Glacer à blanc** (en : *to glaze without colouring*) : Cuire des légumes avec un peu d'eau, de beurre et de sucre jusqu'à évaporation, pour les enrober d'une pellicule brillante sans coloration. → [Les légumes racines et tubercules](fiche:legumes-racines), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
 - **Glacer à brun** : Comme glacer à blanc, mais en poursuivant jusqu'à une légère coloration caramélisée. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
 - **Gluten** (en : *gluten*) : Réseau de protéines du blé. → [Céréales, farines et amidons](fiche:farines-cereales), [Le pain : ingrédients, farines et appellations](fiche:pain-ingredients-appellations)
@@ -209,7 +212,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Granité** : Sirop congelé et gratté en paillettes. → [Sorbets, granités, marquises et spooms](fiche:sorbets-granites)
 - **Gras de couverture** (en : *fat cover*) : Gras sous la peau. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Gras-double** : Panse de bœuf blanchie. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
-- **Gratiner** : Faire dorer la surface d'un plat sous la salamandre ou au four (souvent avec fromage, chapelure ou sauce). → [Les gnocchis : pommes de terre, à la romaine, à la parisienne](fiche:gnocchis), [Les soupes et potages taillés : paysanne, cultivateur, soupe à l'oignon](fiche:soupes-potages-tailles), [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
+- **Gratiner** : Faire dorer la surface d'un plat sous la salamandre ou au four (souvent avec fromage, chapelure ou sauce). → [Croque-monsieur de Guillaume Brahimi](fiche:croque-monsieur-brahimi), [Les gnocchis : pommes de terre, à la romaine, à la parisienne](fiche:gnocchis), [Hachis Parmentier de Philippe Etchebest](fiche:hachis-parmentier-etchebest), [Les soupes et potages taillés : paysanne, cultivateur, soupe à l'oignon](fiche:soupes-potages-tailles)
 - **Gravlax** (en : *gravlax*) : Saumon « enterré » (mariné), en suédois. → [L'aneth](fiche:aneth), [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Grelot** (en : *pearl onion, button onion*) : Petit oignon rond. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Grelots** : Petits oignons. → [Les pickles au vinaigre : rapides ou en bocaux](fiche:pickles-vinaigre)

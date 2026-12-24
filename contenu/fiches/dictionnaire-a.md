@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 116 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -32,7 +32,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **À la romaine** : De semoule. → [Les gnocchis : pommes de terre, à la romaine, à la parisienne](fiche:gnocchis)
 - **Abaisse** : Pâte étalée. → [Pâte brisée et pâte à foncer](fiche:pate-brisee), [Faire des pâtes fraîches : pâte aux œufs, laminage, formes, raviolis](fiche:pates-fraiches)
 - **Abaisser** : Étaler une pâte au rouleau ([pâte brisée](fiche:pate-brisee)).
-- **Abats** : Parties comestibles d'un animal autres que la viande des muscles (foie, rognons, ris, langue, tripes…). → [Les abats](fiche:abats)
+- **Abats** : Parties comestibles d'un animal autres que la viande des muscles (foie, rognons, ris, langue, tripes…). → [Rognon de veau en cocotte](fiche:rognon-veau-cocotte), [Les abats](fiche:abats)
 - **Abats blancs** : Ris, cervelle, tête, pieds, tripes, amourettes. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
 - **Abats rouges** : Foie, rognons, cœur, langue, joues, mou. → [Préparer les abats rouges : foie, rognons, cœur, langue, joues](fiche:preparer-abats-rouges)
 - **Abattis** : Foie, cœur, gésier, cou, ailerons. → [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille)
@@ -104,13 +104,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **AOT** : Autorisation d'occupation temporaire du domaine public. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Aponévrose** : Membrane nacrée qui entoure les muscles. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Appareil** : Mélange de plusieurs éléments prêt à être utilisé. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise), [Les appareils à croquettes, à soufflés et à beignets](fiche:appareils-croquettes-souffles), [Pâtes à crêpes, à gaufres, à beignets et à frire](fiche:pate-crepes-frire)
+- **Appellation** : Nom qui désigne une garniture ou une préparation précise. → [Les garnitures et appellations classiques](fiche:garnitures-classiques)
 - **Appertisation** : Stérilisation en récipient fermé. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Les conserves et l'appertisation](fiche:conserves-appertisation), [Conserves en bocaux : stériliser sans risque](fiche:conserves-bocaux), [Les procédés de conservation](fiche:procedes-conservation)
 - **Appoint** : Degré de cuisson d'une viande ([modes de cuisson](fiche:modes-de-cuisson)). → [Contrôler la cuisson d'une viande : appoints, toucher, sonde, repos](fiche:controler-cuisson-viande), [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Apprêt** : Dernière pousse avant cuisson. → [Les levures et poudres levantes](fiche:levures-poudres-levantes), [La panification, étape par étape](fiche:panification-etapes)
 - **Aquafaba** (en : *aquafaba*) : Eau de cuisson des pois chiches, émulsifiant végétal. → [Comprendre les émulsions : pourquoi une sauce tient, tranche et se rattrape](fiche:comprendre-emulsions), [Les légumineuses sèches (légumes secs)](fiche:legumineuses), [Tofu, aquafaba et protéines végétales](fiche:proteines-vegetales)
 - **Araignée** : Écumoire en fil métallique. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire)
 - **Ardence** : Sensation de piquant dans la gorge. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
-- **Ardoise** : Carte courte, changée souvent, écrite à la craie. → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise)
+- **Ardoise** : Carte courte à la craie. → [Bistronomie et naturalité](fiche:bistronomie-naturalite), [Les styles de la cuisine française](fiche:cuisine-bourgeoise), [Yves Camdeborde](fiche:yves-camdeborde)
 - **Arille** (en : *aril*) : Enveloppe juteuse des graines de grenade. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit), [Le girofle, la muscade et le macis](fiche:girofle-muscade), [La noix de muscade et le macis](fiche:muscade-macis)
 - **Armoricaine** : Autre nom de l'américaine. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste)
 - **Aroi** : Délicieux. → [La Thaïlande](fiche:thailande)

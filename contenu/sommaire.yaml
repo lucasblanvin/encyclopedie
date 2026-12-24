@@ -893,13 +893,13 @@ livres:
       fiches: [potage-parmentier, soupe-vge-bocuse]
     - id: r-oeufs
       titre: Œufs
-      fiches: []
+      fiches: [oeufs-cocotte-creme, oeufs-brouilles, omelette-fines-herbes, oeufs-florentine]
     - id: r-poissons
       titre: Poissons
       fiches: [sole-meuniere, sole-bonne-femme, poisson-duglere, saumon-oseille-troisgros]
     - id: r-crustaces
       titre: Crustacés et coquillages
-      fiches: []
+      fiches: [homard-americaine, ecrevisses-bordelaise]
     - id: r-viandes
       titre: Viandes
       fiches: [boeuf-bourguignon, blanquette-de-veau, navarin-printanier, saute-veau-marengo, pot-au-feu, cote-porc-charcutiere]
@@ -908,7 +908,7 @@ livres:
       fiches: [fricassee-volaille, poulet-bonne-femme, poulet-saute-chasseur]
     - id: r-abats
       titre: Abats
-      fiches: []
+      fiches: [rognon-veau-cocotte, foie-veau-anglaise, cervelle-beurre-noisette]
     - id: r-legumes
       titre: Légumes et accompagnements
       fiches: [puree-robuchon]
@@ -1263,10 +1263,10 @@ livres:
       fiches: [paul-bocuse, freres-troisgros, michel-guerard, alain-chapel]
     - id: chefs-contemporains
       titre: Les contemporains
-      fiches: [joel-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic, raymond-blanc, stephanie-le-quellec, pierre-sang-boyer]
+      fiches: [joel-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic, raymond-blanc, stephanie-le-quellec, pierre-sang-boyer, yves-camdeborde, christopher-coutanceau, philippe-etchebest]
     - id: chefs-nouvelle-generation
       titre: La nouvelle génération
-      fiches: [romain-meder, frederic-le-guen-geffroy, claire-vallee, maxime-bouttier]
+      fiches: [romain-meder, frederic-le-guen-geffroy, claire-vallee, maxime-bouttier, olive-davoux, charlotte-bauduret]
   - id: chefs-monde
     titre: Les chefs du monde
     icone: chefs
@@ -1286,7 +1286,7 @@ livres:
       fiches: [thomas-keller]
     - id: chefs-oceanie
       titre: Océanie
-      fiches: []
+      fiches: [guillaume-brahimi]
   - id: patissiers
     titre: Pâtissiers, boulangers et chocolatiers
     icone: patisserie

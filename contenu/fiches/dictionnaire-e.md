@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 101 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -32,7 +32,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Échaudé** : Plongé dans l'eau chaude pour retirer les poils. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
 - **Échauder** (en : *to scald*) : Plonger dans l'eau très chaude pour retirer poils et peau. → [Les abats](fiche:abats)
 - **Échelle de Scoville** (en : *Scoville scale*) : Mesure de la force du piquant des piments. → [Le piment d'Espelette](fiche:piment-espelette), [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments)
-- **Échine** : Colonne vertébrale. → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
+- **Échine** : Morceau de porc gras, riche en collagène. → [Parmentier de cochon au miso noir de Charlotte Bauduret](fiche:parmentier-cochon-miso-bauduret), [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
 - **Échinococcose** (en : *echinococcosis*) : Maladie due à un parasite du renard. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Échinoderme** : Groupe des oursins et des étoiles de mer. → [Les autres coquillages : oursins, bulots, bigorneaux, couteaux, ormeaux](fiche:autres-coquillages)
 - **Économat** : Le magasin de la cuisine où sont stockées les denrées. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
@@ -46,6 +46,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Effet velours** : Fin voile mat projeté au pistolet sur un dessert glacé. → [Les décors en chocolat](fiche:decors-en-chocolat)
 - **Effeuiller** : Détacher les feuilles des tiges. → [Le cerfeuil](fiche:cerfeuil), [Le thym](fiche:thym)
 - **Effilée** (en : *drawn, partially eviscerated*) : Volaille dont on a retiré les intestins. → [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles)
+- **Effiloché** : Viande longuement cuite, défaite en filaments. → [Charlotte Bauduret](fiche:charlotte-bauduret)
 - **Égrainer** : Séparer les grains à la fourchette. → [La cuisson du riz : créole, pilaf, risotto, riz japonais, riz au lait](fiche:cuisson-riz)
 - **Égrapper** (en : *to destem*) : Détacher les grains de la grappe. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Égrener** (en : *to fluff, to separate the grains*) : Détacher les grains (grenade, raisin). → [Préparer les fruits : ananas, mangue, grenade, passion, kiwi, agrumes, fruits à noyau](fiche:preparer-fruits), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
@@ -62,6 +63,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Émulsion légère** : Sauce mousseuse au mixeur. → [Les sauces d'aujourd'hui : jus, émulsions légères, huiles, beurres montés](fiche:sauces-aujourdhui)
 - **En Bellevue** : Pièce froide décorée et lustrée à la gelée. → [Les pièces froides et le chaud-froid](fiche:pieces-froides)
 - **En chemise** : Ail non épluché. → [Jus de veau corsé et jus lié](fiche:jus-de-veau)
+- **En cocotte** : Cuit à couvert avec sa garniture. → [Poulet en cocotte bonne femme](fiche:poulet-bonne-femme), [Rognon de veau en cocotte](fiche:rognon-veau-cocotte)
 - **En papillon** : Ouvert à plat, les deux filets réunis par la peau du dos. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
 - **En portefeuille** : Ouvert par le dos, arête retirée. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
 - **Enceinte froide** : Chambre froide, armoire réfrigérée, frigo. → [Les températures réglementaires](fiche:temperatures-reglementaires)
@@ -88,20 +90,21 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Escabèche** (en : *escabeche*) : Marinade vinaigrée d'un produit déjà cuit. → [Les marinades et les saumures](fiche:marinades), [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Escalope** : Tranche fine en biais. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons)
 - **Escalope de poisson** : Tranche fine, taillée en biais ou dédoublée dans l'épaisseur. → [Les frères Troisgros](fiche:freres-troisgros)
-- **Escaloper** : Couper en tranches fines et larges, en biais (escalopes de viande, de poisson, de champignon). → [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons), [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
-- **Espagnole** : Fond brun lié au roux brun. → [L'espagnole et les sauces brunes](fiche:sauces-brunes)
+- **Escaloper** : Couper en tranches fines et larges, en biais (escalopes de viande, de poisson, de champignon). → [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons), [Escalope de saumon à l'oseille (Troisgros)](fiche:saumon-oseille-troisgros), [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
+- **Espagnole** : Fond brun lié au roux brun. → [L'espagnole et les sauces brunes](fiche:sauces-brunes), [Sauté de veau Marengo](fiche:saute-veau-marengo)
 - **Espuma** : Écume légère obtenue au siphon. → [Ferran Adrià](fiche:ferran-adria), [Le siphon : espumas et mousses](fiche:le-siphon)
 - **Essence** : Fond très réduit parfumé d'un aromate. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
 - **Essoreuse** (en : *salad spinner*) : Appareil qui chasse l'eau des salades par rotation. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Estampille sanitaire** : Marque ovale qui identifie l'établissement agréé ayant produit une denrée animale. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Estive** (en : *summer mountain pasture*) : Pâturage d'altitude d'été. → [L'ossau-iraty (AOP)](fiche:ossau-iraty)
 - **Estouffade** : Fond brun de bœuf et de veau d'Escoffier. → [Fond brun de veau](fiche:fond-brun-veau)
+- **Étamine** : Linge fin pour filtrer. → [Tartare de langoustines, fine gelée et tête croustillante de Christopher Coutanceau](fiche:tartare-langoustines-coutanceau)
 - **Éthylène** (en : *ethylene*) : Gaz produit par les fruits, qui déclenche leur maturation. → [Les familles de fruits](fiche:fruits-familles), [Les légumes racines et tubercules](fiche:legumes-racines)
-- **Étoile verte** : Distinction du Michelin pour la gastronomie durable. → [Claire Vallée](fiche:claire-vallee), [Les courants de la cuisine moderne](fiche:courants-cuisine-moderne), [Massimo Bottura](fiche:massimo-bottura)
+- **Étoile verte** : Distinction du Michelin pour la gastronomie durable. → [Christopher Coutanceau](fiche:christopher-coutanceau), [Claire Vallée](fiche:claire-vallee), [Les courants de la cuisine moderne](fiche:courants-cuisine-moderne), [Massimo Bottura](fiche:massimo-bottura)
 - **Étouffée** : Cuisson à l'étouffée : à couvert, à feu doux, presque sans liquide, l'aliment cuisant dans sa propre vapeur. → [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments), [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Étrille** : Petit crabe nageur. → [Les crabes : tourteau, araignée, étrille](fiche:les-crabes)
 - **Étuvage** : Phase chaude et humide qui lance la fermentation. → [Le saucisson sec, étape par étape](fiche:saucisson-sec-etapes)
-- **Étuver** : Cuire à couvert dans sa propre eau. → [Papillote, étuver et glacer : les cuissons à l'étouffée](fiche:papillote-etuver), [Les soupes et potages taillés : paysanne, cultivateur, soupe à l'oignon](fiche:soupes-potages-tailles), [Yaourts et laits fermentés](fiche:yaourts-laits-fermentes)
+- **Étuver** : Cuire à couvert dans sa propre eau. → [Œufs à la florentine](fiche:oeufs-florentine), [Papillote, étuver et glacer : les cuissons à l'étouffée](fiche:papillote-etuver), [Les soupes et potages taillés : paysanne, cultivateur, soupe à l'oignon](fiche:soupes-potages-tailles), [Yaourts et laits fermentés](fiche:yaourts-laits-fermentes)
 - **Eugénol** : Molécule aromatique du girofle. → [Le clou de girofle](fiche:clou-de-girofle), [Le girofle, la muscade et le macis](fiche:girofle-muscade), [Le piment de la Jamaïque (toute-épice)](fiche:piment-jamaique)
 - **Éveiner** (en : *to devein*) : Retirer les veines du foie. → [Le foie gras](fiche:foie-gras-produit)
 - **Éventée** : Qui a perdu son piquant. → [Les moutardes : Dijon, Bourgogne, à l'ancienne, Meaux, violette](fiche:les-moutardes)

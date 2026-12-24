@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 131 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -41,6 +41,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Maqluba** : Riz « renversé ». → [Le baharat](fiche:baharat)
 - **Marc de Bourgogne** (en : *marc de Bourgogne, grape pomace brandy*) : Eau-de-vie de marc de raisin, AOC. → [L'époisses (AOP)](fiche:epoisses)
 - **Marche en avant** (en : *forward flow principle*) : Principe d'organisation : les produits avancent du sale vers le propre, sans retour en arrière ni croisement. → [Les familles de légumes](fiche:legumes-familles), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant)
+- **Marengo** : Garniture tomate, ail, champignons, petits oignons, croûtons. → [Sauté de veau Marengo](fiche:saute-veau-marengo)
 - **Mareyeur** (en : *fish wholesaler*) : Grossiste qui achète la pêche à la criée et la revend. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Margarine de tourage** : Margarine pour le feuilletage. → [Les margarines et graisses végétales](fiche:margarines)
 - **Marge brute** : Ce qui reste du prix de vente HT après le coût matière. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
@@ -95,14 +96,16 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mignonnette** : Poivre grossièrement concassé. → [Les épices de base du cuisinier](fiche:epices-bases), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [Les poivres](fiche:poivres), [Préparer les coquillages : huîtres, moules, palourdes, coques](fiche:preparer-coquillages)
 - **Mijoter** : Cuire doucement et longtemps, à petits frémissements. → [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
 - **Minarine** : Demi-margarine (39 à 41 %). → [Les margarines et graisses végétales](fiche:margarines)
-- **Mirepoix** : Légumes en dés, garniture aromatique. → [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin), [Fond brun de veau](fiche:fond-brun-veau), [La livèche](fiche:liveche), [Rôtir au four et à la broche](fiche:rotir)
+- **Mirepoix** : Légumes en dés, garniture aromatique. → [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin), [Écrevisses à la bordelaise](fiche:ecrevisses-bordelaise), [Fond brun de veau](fiche:fond-brun-veau), [La livèche](fiche:liveche)
 - **Mirin** : Vin de riz doux pour assaisonner. → [Morue noire au miso de Nobu Matsuhisa](fiche:black-cod-miso-nobu)
 - **Miroir** : Œuf au plat au jaune voilé de beurre. → [Les cuissons des œufs : coque, mollet, dur, poché, cocotte, au plat](fiche:oeufs-cuissons)
 - **Mise en demeure** : Obligation officielle de corriger dans un délai. → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Mise en place** : Préparation de tout ce qui est nécessaire avant de produire. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat), [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro), [Organiser son poste de travail](fiche:organisation-poste)
+- **Miso** : Pâte de soja fermentée. → [Charlotte Bauduret](fiche:charlotte-bauduret)
+- **Miso noir** : Miso fermenté longtemps. → [Parmentier de cochon au miso noir de Charlotte Bauduret](fiche:parmentier-cochon-miso-bauduret)
 - **Mix** : Mélange liquide avant turbinage. → [Faire des glaces et des sorbets](fiche:faire-glaces-sorbets)
 - **Moelle** : Graisse de l'intérieur des os à moelle. → [L'espagnole et les sauces brunes](fiche:sauces-brunes)
-- **MOF** : Meilleur Ouvrier de France, concours et titre des métiers d'art et d'artisanat. → [Arnaud Nicolas](fiche:arnaud-nicolas), [Paul Bocuse](fiche:paul-bocuse)
+- **MOF** : Meilleur Ouvrier de France, concours et titre des métiers d'art et d'artisanat. → [Arnaud Nicolas](fiche:arnaud-nicolas), [Paul Bocuse](fiche:paul-bocuse), [Philippe Etchebest](fiche:philippe-etchebest)
 - **Moitié-moitié** : Fondue gruyère et vacherin fribourgeois. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere), [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
 - **Molcajete** : Mortier en pierre volcanique. → [Le Mexique](fiche:mexique)
 - **Mole** : Sauce complexe aux piments (du nahuatl *mulli*, sauce). → [Le Mexique](fiche:mexique), [Les piments mexicains (ancho, chipotle, guajillo…)](fiche:piments-mexicains), [Panorama des sauces du monde](fiche:sauces-du-monde-panorama)
@@ -119,10 +122,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Morfil** : Bavure de métal formée pendant l'affûtage. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux)
 - **Morge** : Saumure et flore frottées sur la croûte. → [L'abondance (AOP)](fiche:abondance), [Le fromage de Herve (AOP)](fiche:herve), [La raclette de Savoie (IGP)](fiche:raclette-de-savoie), [La tête de moine (AOP)](fiche:tete-de-moine)
 - **Morille** (en : *morel*) : Champignon de printemps à chapeau alvéolé. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
+- **Mornay** : Béchamel au fromage. → [Œufs à la florentine](fiche:oeufs-florentine)
 - **Morue** (en : *salt cod*) : Cabillaud salé. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Mou** : Poumon. → [Préparer les abats rouges : foie, rognons, cœur, langue, joues](fiche:preparer-abats-rouges)
 - **Mouillement** : Liquide de cuisson. → [Braiser à brun, à blanc, à court mouillement](fiche:braiser)
 - **Mouiller** (en : *to add liquid*) : Ajouter un liquide. → [Les roux (blanc, blond, brun)](fiche:roux)
+- **Mouillette** : Bâtonnet de pain. → [Œufs en cocotte à la crème](fiche:oeufs-cocotte-creme)
 - **Moulage à la louche** : Caillé déposé à la louche dans les moules. → [Le pouligny-saint-pierre (AOP)](fiche:pouligny-saint-pierre)
 - **Moulin** : Lieu où l'on fait l'huile. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
 - **Moulin à légumes** : Ustensile à grille pour écraser. → [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)

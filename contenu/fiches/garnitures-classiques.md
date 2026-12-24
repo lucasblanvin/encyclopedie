@@ -1,13 +1,23 @@
 ---
 id: garnitures-classiques
-type: article
-titre: Les garnitures et appellations classiques
+type: technique
+charte: 2
+titre: "Les garnitures et appellations classiques"
 niveau: CAP
-resume: "Comment lire une carte classique : « à la bouquetière », « Clamart », « Du Barry », « Rossini », « Henri IV »… La composition des grandes garnitures d'Escoffier, les appellations liées aux légumes et aux lieux, et celles des poissons, des œufs et des préparations régionales."
+difficulte: 2
+badges: [examen]
+resume: "Ce que veut dire le nom d'un plat classique : comment se forment les appellations (lieux, régions, personnes, métiers), les garnitures de légumes (bouquetière, jardinière, Clamart, Du Barry, Crécy…), de viande (Rossini, Henri IV, Choron, bordelaise…), de poisson (meunière, grenobloise, Dugléré, dieppoise, normande…) d'après Escoffier, et comment les employer aujourd'hui."
 saisons: [toute-annee]
-tags: [garnitures, appellations, Escoffier, Clamart, Du Barry, bouquetière, jardinière, Rossini, Henri IV, Choron, examen]
+allergenes: []
+tags: [garnitures, appellations, Escoffier, Rossini, Du Barry, examen]
 ---
 Dans la cuisine classique française, le **nom** d'un plat dit ce qu'il y a dans l'assiette. « Tournedos **Henri IV** », « filet de bœuf **bouquetière** », « œufs **Argenteuil** » : chaque nom renvoie à une **garniture** précise, fixée par les grands chefs du XIXe siècle et surtout par **Auguste Escoffier** dans *Le Guide culinaire* (1903). Un cuisinier doit connaître les plus courantes : elles servent toujours sur les cartes, aux concours et à l'examen.
+
+## Pourquoi ça compte {.science}
+
+- **Un nom est une promesse** : le client qui commande « Du Barry » attend du chou-fleur.
+- **Les appellations fixent des associations** de goût éprouvées (foie gras et truffe, sole et beurre noisette).
+- **Elles se forment** d'après un lieu, une région, une personne ou un métier.
 
 ## Comment se forment les appellations
 
@@ -18,7 +28,7 @@ Dans la cuisine classique française, le **nom** d'un plat dit ce qu'il y a dans
 
 On écrit souvent « à la » + adjectif (à la bourguignonne) ou directement le nom (tournedos Rossini).
 
-## Les garnitures de légumes (Escoffier)
+## Les garnitures de légumes
 
 | Appellation | Composition (d'après Escoffier) |
 | --- | --- |
@@ -37,7 +47,7 @@ On écrit souvent « à la » + adjectif (à la bourguignonne) ou directement le
 | **Forestière** | **Champignons** des bois (morilles, cèpes, girolles) ; chez Escoffier, pour le tournedos, nouilles et grosses pommes en dés sautées au beurre |
 | **Flamande** | Boules de chou, carottes et navets en olives glacés, pommes à l'anglaise, rectangles de lard maigre, rondelles de saucisson |
 
-## Les garnitures pour la viande (tournedos, filet, entrecôte)
+## Les garnitures pour la viande
 
 | Appellation | Composition (d'après Escoffier) |
 | --- | --- |
@@ -57,7 +67,7 @@ On écrit souvent « à la » + adjectif (à la bourguignonne) ou directement le
 | **Chasseur** | Champignons, échalote, vin blanc, tomate, estragon (voir le [poulet sauté chasseur](fiche:poulet-saute-chasseur)) |
 | **Bourgeoise** | Carottes en olives et petits oignons glacés |
 
-## Les appellations des poissons et fruits de mer
+## Les appellations des poissons
 
 | Appellation | Composition |
 | --- | --- |
@@ -71,7 +81,7 @@ On écrit souvent « à la » + adjectif (à la bourguignonne) ou directement le
 | **Nantua** | Sauce aux **écrevisses** (béchamel crémée montée au beurre d'écrevisses), queues d'écrevisses |
 | **Bretonne** (Saint-Jacques) | Noix revenues au beurre, échalote, persil, vin blanc |
 
-## Les autres appellations courantes
+## Les autres appellations
 
 | Appellation | Composition |
 | --- | --- |
@@ -86,47 +96,76 @@ On écrit souvent « à la » + adjectif (à la bourguignonne) ou directement le
 | **Arlésienne** | Aubergines et oignons frits, tomates concassées |
 | **Périgourdine** | Foie gras, truffe, sauce Périgueux (demi-glace au madère et à la truffe) |
 
-## Utiliser les appellations aujourd'hui
+## Matériel
+
+- **Cuillères parisiennes**, **couteau d'office** pour tourner, **cercles** et **tartelettes**, **plats de service** pour dresser les garnitures en bouquets.
+
+## Les gestes pas à pas
 
 - **Respecter le sens** : un plat « Du Barry » sans chou-fleur, ou « bourguignonne » sans vin rouge, trompe le client. Si on change la recette, on change le nom (« façon », « en souvenir de »).
 - **Moderniser sans trahir** : les chefs d'aujourd'hui reprennent les associations (Rossini, Henri IV, grenobloise) avec des cuissons et des dressages modernes.
 - **Les noms régionaux** se retrouvent dans la partie « La France — les régions » du manuel.
 
-## Ce que disent les sources {.critique}
+## Critères de réussite {.criteres}
 
-- Les compositions **varient selon le plat** : chez Escoffier, « Florentine » désigne des subrics d'épinards et des croquettes de semoule pour le tournedos, des épinards au beurre et une Mornay pour les œufs, une julienne d'épinards pour le potage. Le point commun est l'**épinard**.
-- Pour **Clamart**, l'académie de Bordeaux donne des fonds d'artichauts ou tartelettes de petits pois avec des pommes fondantes ou château ; Escoffier, des tartelettes de petits pois et des pommes Macaire. Le point commun : les **petits pois**.
-- **Crécy** et **Parmentier** sont cités comme « carottes » et « pommes de terre » par les sources pédagogiques ; leur composition exacte dépend du plat (potage, purée, garniture).
-- La garniture **bourguignonne** est citée d'après l'académie de Bordeaux ; elle correspond à la garniture du bœuf bourguignon.
+- **Garniture** conforme à l'appellation.
+- **Légumes** tournés, réguliers, cuits juste.
+- **Dressage** en bouquets nets.
+
+## Hygiène {.hygiene}
+
+| Point | Règle | Pourquoi |
+| --- | --- | --- |
+| Garnitures préparées à l'avance | Refroidies vite, gardées au froid, réchauffées à +63 °C | Arrêté du 21 décembre 2009 |
+| Sauces émulsionnées (béarnaise, hollandaise) | Maintenues vers 60 °C, au plus 2 h (repère du manuel) | Œufs, microbes |
+| Allergènes | Lait, œufs, gluten, céleri, mollusques et crustacés selon la garniture | Règlement (UE) n° 1169/2011 |
+
+## Recettes d'application {.application}
+
+- [La sole meunière](fiche:sole-meuniere) : meunière.
+- [Le poisson Dugléré](fiche:poisson-duglere) : Dugléré.
+- [Le bœuf bourguignon](fiche:boeuf-bourguignon) : bourguignonne.
+- [Le poulet sauté chasseur](fiche:poulet-saute-chasseur) : chasseur.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| « Du Barry » sans chou-fleur | Nom mal employé | Respecter l'appellation ou changer le nom | — |
+| Légumes irréguliers | Taillage approximatif | Tourner, calibrer | — |
 
 ## À savoir pour l'examen {.examen}
 
-- Connaître au minimum : **Argenteuil** (asperges), **Clamart** (petits pois), **Crécy** (carottes), **Du Barry** (chou-fleur), **Florentine** (épinards), **Parmentier** (pommes de terre), **Saint-Germain** (pois), **forestière** (champignons), **bourguignonne**, **bouquetière**, **jardinière**, **meunière**, **grenobloise**, **Rossini**, **Henri IV**.
-- Savoir **réaliser** les légumes de ces garnitures : carottes et navets **tournés** et **glacés** (voir [tourner les légumes](fiche:tourner-legumes)), petits oignons glacés, pommes château, fondantes, noisette (voir [les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons)).
+- Connaître les principales garnitures (bouquetière, jardinière, Clamart, Du Barry, Crécy, Rossini, Henri IV, meunière, Dugléré) et les réaliser.
+
+## Questions possibles du jury {.jury}
+
+- **Qu'est-ce qu'une garniture Du Barry ?** Du chou-fleur, chez Escoffier en boules nappées de Mornay et gratinées.
+- **Qu'est-ce qu'un tournedos Rossini ?** Un tournedos sur croûton, avec une escalope de foie gras poêlée et une lame de truffe.
+
+## Vocabulaire
+
+- **Appellation** : nom qui désigne une garniture ou une préparation précise.
+- **Bouquetière** : légumes dressés en bouquets.
+- **Tourner** : tailler un légume en forme régulière.
+- **À la** + adjectif : à la manière de (à la bourguignonne).
+
+## Voir aussi {.voir}
+
+- [Auguste Escoffier](fiche:auguste-escoffier) · [Tourner les légumes](fiche:tourner-legumes) · [Les styles de la cuisine française](fiche:cuisine-bourgeoise) · [La sole meunière](fiche:sole-meuniere)
 
 ## À retenir {.retenir}
 
-| Nom | Repère |
+| Point | Repère |
 | --- | --- |
-| Argenteuil | Asperges |
-| Clamart | Petits pois |
-| Crécy | Carottes |
-| Du Barry | Chou-fleur (Mornay) |
-| Florentine | Épinards |
-| Parmentier | Pommes de terre |
-| Saint-Germain | Purée de pois |
-| Forestière | Champignons |
-| Bourguignonne | Petits oignons, lardons, champignons, vin rouge |
-| Bouquetière / Jardinière | Légumes variés en bouquets |
-| Rossini | Foie gras, truffe |
-| Henri IV | Artichauts, pommes, béarnaise |
-| Grenobloise | Câpres, citron, croûtons |
-| Dieppoise / Normande | Crevettes, moules / huîtres, moules, champignons |
+| Lieux | Argenteuil (asperges), Clamart (petits pois), Crécy (carottes) |
+| Personnes | Rossini, Henri IV, Du Barry, Parmentier |
+| Légumes | Bouquetière, jardinière, Clamart, Du Barry |
+| Viande | Rossini, Henri IV, Choron, bordelaise, bourguignonne |
+| Poisson | Meunière, grenobloise, Dugléré, dieppoise, normande |
 
 ## Sources {.sources}
 
 - A. Escoffier, *A Guide to Modern Cookery* (traduction anglaise du *Guide culinaire*, Londres, 1907), Project Gutenberg n° 71395 : filet de bœuf bouquetière (n° 1045), Clamart (1048), Dubarry (1050), Financière (1052), Godard (1054), Jardinière (1057), Nivernaise (1063), Portugaise (1067), Richelieu (1071), Saint-Germain (1073) ; tournedos Béarnaise (1081), Bercy (1083), Bordelaise (1084), Choron (1090), Florentine (1094), Forestière (1095), Henri IV (1097), Mascotte (1106), Mirabeau (1111), Niçoise (1118), Provençale (1124), Rossini (1126) ; bœuf à la flamande (1148) ; œufs Argenteuil (414), Clamart (420), Florentine (400).
 - Académie de Bordeaux, « Lexique des appellations culinaires » : garnitures Clamart, dieppoise, normande, cancalaise, Saint-Germain, arlésienne ; préparations bourguignonne, Bercy, bretonne, basquaise, grenobloise, lyonnaise, Nantua, provençale, niçoise, périgourdine.
 - Académie de Versailles, « Synthèse régions de France » : Clamart (petits pois), Crécy (carottes), Saint-Germain (pois cassés).
-- École des métiers, « Association mets-garnitures » : appellations liées aux lieux de production (asperges d'Argenteuil, petits pois de Clamart, crevettes de Dieppe, huîtres de Cancale).
-- Fiche du manuel : [Auguste Escoffier](fiche:auguste-escoffier).

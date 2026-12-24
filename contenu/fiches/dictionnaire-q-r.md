@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -35,7 +35,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rafraîchi** : Apport de farine et d'eau qui nourrit le levain. → [Faire et entretenir son levain](fiche:faire-son-levain)
 - **Rafraîchir** : Refroidir rapidement dans l'eau glacée. → [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise)
 - **Ragoût** : Pièces de viande cuites dans un liquide lié, à couvert ; brun (avec coloration) ou blanc. → [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
-- **Raidir** : Saisir sans colorer pour raffermir. → [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
+- **Ragoût à blanc** : Viande non colorée, sauce blanche. → [Fricassée de volaille à l'ancienne](fiche:fricassee-volaille)
+- **Ragoût brun** : Viande colorée, mouillée, braisée. → [Bœuf bourguignon](fiche:boeuf-bourguignon)
+- **Raidir** : Saisir sans colorer pour raffermir. → [Fricassée de volaille à l'ancienne](fiche:fricassee-volaille), [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
 - **Raie** : Ligne de charbon végétal au cœur du morbier. → [Le morbier (AOP)](fiche:morbier)
 - **Raifort** : Racine piquante de la famille de la moutarde. → [Les condiments du monde : ketchup, Worcestershire, sauces piquantes, harissa, chutneys](fiche:condiments-du-monde), [Les sauces froides classiques : gribiche, ravigote, Cumberland, raifort](fiche:sauces-froides-classiques)
 - **Rance** (en : *rancid*) : Goût âcre d'une graisse oxydée. → [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
@@ -56,6 +58,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Réduction** : Liquide évaporé pour concentrer le goût. → [L'estragon](fiche:estragon), [Les vinaigres](fiche:les-vinaigres), [La sauce béarnaise et ses dérivées](fiche:sauce-bearnaise)
 - **Réduction aromatique** : Échalote et vin réduits, base de sauce. → [L'espagnole et les sauces brunes](fiche:sauces-brunes)
 - **Réduire** : Faire évaporer pour concentrer. → [La mélasse de grenade](fiche:melasse-grenade), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire)
+- **Réduire à glace** : Jusqu'à consistance sirupeuse. → [Escalope de saumon à l'oseille (Troisgros)](fiche:saumon-oseille-troisgros)
 - **Référentiel** : Texte officiel qui décrit le diplôme, les compétences et les épreuves. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
 - **Refettorio** : Réfectoire ; ici, cantine solidaire de Food for Soul. → [Massimo Bottura](fiche:massimo-bottura)
 - **Réfractomètre** : Appareil qui mesure la concentration en sucre. → [Les pâtes de fruits](fiche:pates-de-fruits)
@@ -96,6 +99,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Riz créole** (en : *boiled rice*) : Riz cuit à grande eau puis égoutté. → [Le riz](fiche:riz-produit)
 - **Riz étuvé** (en : *parboiled rice*) : Riz précuit à la vapeur avant décorticage. → [Le riz](fiche:riz-produit)
 - **Riz gluant** (en : *glutinous rice, sticky rice*) : Riz très collant, sans gluten malgré son nom. → [Le riz](fiche:riz-produit)
+- **Robe des champs** : Cuite avec la peau. → [Purée de pommes de terre (Joël Robuchon)](fiche:puree-robuchon)
 - **Rocou** (en : *annatto*) : Colorant végétal orangé tiré des graines du rocouyer. → [Le langres (AOP)](fiche:langres)
 - **Rodízio** : Service à volonté. → [Le Brésil](fiche:bresil)
 - **Rognures** : Chutes de feuilletage. → [Pâte feuilletée](fiche:pate-feuilletee)
@@ -103,6 +107,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rondeau** : Grande casserole basse à deux anses, pour braiser et cuire en sauce. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Rooibos** : Arbuste sud-africain dont on infuse les feuilles oxydées. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **Rosace** : Disposition en étoile au fond du moule. → [Les charlottes : russe, diplomate, Malakoff, aux fruits](fiche:charlottes), [Tarte aux pommes (façon CAP)](fiche:tarte-aux-pommes), [Tarte au citron meringuée](fiche:tarte-citron-meringuee)
+- **Rosé** : À peine cuit au centre. → [Foie de veau à l'anglaise](fiche:foie-veau-anglaise)
 - **Rose des sables** : Rocher de céréales liées au chocolat. → [Rochers, roses des sables, mendiants et orangettes](fiche:rochers-mendiants-orangettes)
 - **Rosette** : Copeau de fromage raclé en fleur. → [La tête de moine (AOP)](fiche:tete-de-moine)
 - **Rôtir** : Cuire au four ou à la broche, à feu vif, avec de la matière grasse, en arrosant. → [Rôtir au four et à la broche](fiche:rotir)
@@ -110,8 +115,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rouelle** : Tranche ronde. → [Oignons rouges en pickles](fiche:oignons-rouges-pickles)
 - **Rouissage** : Trempage qui fait pourrir la peau des baies pour faire le poivre blanc. → [Le poivre de Penja (IGP)](fiche:poivre-penja), [Les poivres](fiche:poivres)
 - **Roulade** : Grande pièce farcie et roulée. → [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)
+- **Rouler** : Replier l'omelette en cigare. → [Omelette aux fines herbes](fiche:omelette-fines-herbes)
 - **Roux** (en : *roux*) : Mélange de matière grasse et de farine cuit ensemble, blanc, blond ou brun, pour lier un liquide. → [Les roux (blanc, blond, brun)](fiche:roux)
-- **Roux blanc** : Beurre et farine cuits sans coloration. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
+- **Roux blanc** : Beurre et farine cuits sans couleur. → [Croque-monsieur de Guillaume Brahimi](fiche:croque-monsieur-brahimi), [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Roux blond** : Beurre et farine cuits jusqu'à une légère couleur. → [Le velouté et les sauces blanches dérivées](fiche:sauce-veloutee)
 - **Royale** : Crème prise au consommé, en garniture. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise), [Le consommé blanc et le consommé clarifié](fiche:consomme)
 - **Ruban** : Mousse qui tombe en se pliant. → [Génoise](fiche:genoise), [Les soufflés sucrés et l'omelette norvégienne](fiche:souffles-sucres)

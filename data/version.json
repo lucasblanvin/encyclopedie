@@ -1,6 +1,15 @@
 {
- "version": "4ba47dd9dd",
+ "version": "ae78b401cd",
  "nouveautes": [
+  {
+   "date": "2026-12-24",
+   "titre": "Le répertoire de la cuisine française",
+   "details": [
+    "Nouvelles recettes d'Escoffier : œufs en cocotte, œufs brouillés, omelette aux fines herbes, œufs à la florentine, homard à l'américaine, écrevisses à la bordelaise, rognon de veau en cocotte, foie de veau à l'anglaise, cervelle au beurre noisette",
+    "Refaites : les styles, la bistronomie, les garnitures classiques et toutes les recettes du répertoire",
+    "Nouveaux portraits : Yves Camdeborde, Christopher Coutanceau, Philippe Etchebest, Guillaume Brahimi, Olive Davoux, Charlotte Bauduret"
+   ]
+  },
   {
    "date": "2026-12-24",
    "titre": "Santé, traiteur et anti-gaspillage",
@@ -1779,5 +1788,5 @@
    ]
   }
  ],
- "fiches": 770
+ "fiches": 785
 }

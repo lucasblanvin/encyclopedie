@@ -12083,25 +12083,41 @@
      "fiches": [
       {
        "id": "cuisine-bourgeoise",
-       "titre": "Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)",
-       "type": "article",
+       "titre": "Les styles de la cuisine française",
+       "type": "technique",
        "niveau": "CAP",
-       "resume": "Reconnaître les grands styles de la cuisine française et les types de restauration ; ce qui les distingue et des plats typiques.",
+       "resume": "Les mots pour situer un plat ou un restaurant : cuisine bourgeoise, régionale et de terroir, classique ou d'hôtel, bistrot et brasserie, nouvelle cuisine, gastronomique, bistronomie ; et les grands types de restauration (commerciale, rapide, collective, traiteur).",
        "saisons": [
         "toute-annee"
        ],
-       "numero": 94
+       "numero": 94,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "bistronomie-naturalite",
-       "titre": "La bistronomie et la naturalité",
-       "type": "article",
+       "titre": "Bistronomie et naturalité",
+       "type": "technique",
        "niveau": "CAP",
-       "resume": "Deux courants qui ont changé la cuisine française. La bistronomie, née avec La Régalade d'Yves Camdeborde en 1992 : une cuisine de chef à prix de bistrot. La naturalité, lancée par Alain Ducasse au Plaza Athénée en 2014 : sans viande, autour de la trilogie poissons, légumes, céréales.",
+       "resume": "Deux courants récents de la cuisine française : la bistronomie, née avec La Régalade d'Yves Camdeborde en 1992 et nommée en 2004, cuisine de chef à prix de bistrot ; la naturalité, imaginée par Alain Ducasse et Romain Meder au Plaza Athénée en 2014, sans viande, autour des poissons, légumes et céréales.",
        "saisons": [
         "toute-annee"
        ],
-       "numero": 29
+       "numero": 29,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -12112,16 +12128,21 @@
       {
        "id": "garnitures-classiques",
        "titre": "Les garnitures et appellations classiques",
-       "type": "article",
+       "type": "technique",
        "niveau": "CAP",
-       "resume": "Comment lire une carte classique : « à la bouquetière », « Clamart », « Du Barry », « Rossini », « Henri IV »… La composition des grandes garnitures d'Escoffier, les appellations liées aux légumes et aux lieux, et celles des poissons, des œufs et des préparations régionales.",
+       "resume": "Ce que veut dire le nom d'un plat classique : comment se forment les appellations (lieux, régions, personnes, métiers), les garnitures de légumes (bouquetière, jardinière, Clamart, Du Barry, Crécy…), de viande (Rossini, Henri IV, Choron, bordelaise…), de poisson (meunière, grenobloise, Dugléré, dieppoise, normande…) d'après Escoffier, et comment les employer aujourd'hui.",
        "saisons": [
         "toute-annee"
        ],
        "numero": 158,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
        "marques": [
         "examen"
-       ]
+       ],
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -12139,7 +12160,16 @@
         "printemps"
        ],
        "numero": 344,
-       "difficulte": 1
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "tartare-saint-jacques-davoux",
@@ -12152,7 +12182,16 @@
         "hiver"
        ],
        "numero": 388,
-       "difficulte": 2
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "tartare-langoustines-coutanceau",
@@ -12166,10 +12205,17 @@
         "automne"
        ],
        "numero": 387,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 3,
+       "fidelite": "fidele",
        "marques": [
+        "examen",
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -12188,10 +12234,18 @@
         "hiver"
        ],
        "numero": 302,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 1,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "soupe-vge-bocuse",
@@ -12203,17 +12257,117 @@
         "hiver"
        ],
        "numero": 374,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 3,
+       "fidelite": "fidele",
        "marques": [
+        "examen",
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-24"
       }
      ]
     },
     {
      "id": "r-oeufs",
      "titre": "Œufs",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "oeufs-cocotte-creme",
+       "titre": "Œufs en cocotte à la crème",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Les œufs en cocotte d'Escoffier : une cuillère de crème bouillante dans une cocotte chaude, l'œuf, deux noisettes de beurre, cuits au bain-marie couvert environ 10 minutes, blanc à peine pris et jaune brillant.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 782,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "oeufs-brouilles",
+       "titre": "Œufs brouillés",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Les œufs brouillés d'Escoffier pour six œufs : un peu de beurre dans un sautoir à fond épais, les œufs battus et assaisonnés, une cuisson douce en remuant sans arrêt, puis, hors du feu, du beurre en parcelles et trois cuillerées de crème.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 781,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "omelette-fines-herbes",
+       "titre": "Omelette aux fines herbes",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "L'omelette d'Escoffier : trois œufs, une petite pincée de sel, un peu de poivre, 14 grammes de beurre chauffé jusqu'à l'odeur de noisette, les œufs remués vivement à la fourchette, roulés, lustrés au beurre ; aux fines herbes, une cuillerée de persil, cerfeuil, ciboulette et estragon.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 784,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "oeufs-florentine",
+       "titre": "Œufs à la florentine",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Les œufs sur le plat à la florentine d'Escoffier : un lit d'épinards étuvés au beurre, deux pincées de fromage râpé, les œufs cassés dessus, deux cuillerées de sauce Mornay, cuits et glacés à four très chaud.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 783,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "publie": "2026-12-24"
+      }
+     ]
     },
     {
      "id": "r-poissons",
@@ -12229,10 +12383,18 @@
         "toute-annee"
        ],
        "numero": 370,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "sole-bonne-femme",
@@ -12244,10 +12406,18 @@
         "toute-annee"
        ],
        "numero": 369,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "poisson-duglere",
@@ -12259,10 +12429,18 @@
         "toute-annee"
        ],
        "numero": 296,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "saumon-oseille-troisgros",
@@ -12276,17 +12454,73 @@
         "automne"
        ],
        "numero": 357,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
+        "examen",
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-24"
       }
      ]
     },
     {
      "id": "r-crustaces",
      "titre": "Crustacés et coquillages",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "homard-americaine",
+       "titre": "Homard à l'américaine",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Le homard à l'américaine d'Escoffier : le homard tronçonné vivant, saisi à l'huile et au beurre, échalotes et ail, cognac flambé, vin blanc, fumet, tomates, glace de viande, persil et cayenne, 18 à 20 minutes au four, puis la sauce réduite, liée au corail et montée au beurre.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 780,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "classique",
+        "BP"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "ecrevisses-bordelaise",
+       "titre": "Écrevisses à la bordelaise",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Les écrevisses à la bordelaise d'Escoffier pour douze écrevisses : une fine mirepoix cuite au beurre, les écrevisses sautées, flambées au cognac et mouillées au vin blanc, puis une sauce d'espagnole, de fumet et de tomate, 10 minutes à couvert, finie au beurre, au cerfeuil et à l'estragon.",
+       "saisons": [
+        "ete"
+       ],
+       "numero": 778,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "classique",
+        "BP"
+       ],
+       "publie": "2026-12-24"
+      }
+     ]
     },
     {
      "id": "r-viandes",
@@ -12303,10 +12537,17 @@
         "hiver"
        ],
        "numero": 33,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
+       "fidelite": "traditionnelle",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "blanquette-de-veau",
@@ -12341,10 +12582,18 @@
         "printemps"
        ],
        "numero": 245,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "saute-veau-marengo",
@@ -12356,10 +12605,18 @@
         "toute-annee"
        ],
        "numero": 358,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "pot-au-feu",
@@ -12372,10 +12629,18 @@
         "hiver"
        ],
        "numero": 301,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 1,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "cote-porc-charcutiere",
@@ -12387,10 +12652,18 @@
         "toute-annee"
        ],
        "numero": 76,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 1,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -12408,10 +12681,17 @@
         "toute-annee"
        ],
        "numero": 146,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
+       "fidelite": "reference",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "classique"
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "poulet-bonne-femme",
@@ -12423,10 +12703,18 @@
         "toute-annee"
        ],
        "numero": 305,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 1,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "poulet-saute-chasseur",
@@ -12438,17 +12726,97 @@
         "toute-annee"
        ],
        "numero": 309,
+       "badges": [
+        "examen",
+        "classique"
+       ],
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
-        "examen"
-       ]
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "revu": "2026-12-24"
       }
      ]
     },
     {
      "id": "r-abats",
      "titre": "Abats",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "rognon-veau-cocotte",
+       "titre": "Rognon de veau en cocotte",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Le rognon de veau en cocotte d'Escoffier : le rognon paré, saisi au beurre, entouré de lardons blanchis, de champignons crus en quartiers, de petites pommes de terre blanchies et de petits oignons glacés, fini à couvert et arrosé d'une cuillerée de jus de veau.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 785,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "classique",
+        "BP"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "foie-veau-anglaise",
+       "titre": "Foie de veau à l'anglaise",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le foie de veau à l'anglaise d'Escoffier : des tranches de 70 à 85 grammes, assaisonnées, farinées et sautées au beurre, dressées en alternance avec autant de tranches de lard grillé et arrosées du beurre de cuisson.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 779,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "cervelle-beurre-noisette",
+       "titre": "Cervelle de veau au beurre noisette",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "La cervelle de veau d'Escoffier : dégorgée à l'eau froide jusqu'à ce qu'elle soit blanche, pochée environ 30 minutes au court-bouillon, puis tranchée et servie au beurre noisette, au jus de citron et au persil.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 777,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "classique",
+        "BP"
+       ],
+       "publie": "2026-12-24"
+      }
+     ]
     },
     {
      "id": "r-legumes",
@@ -12464,10 +12832,16 @@
         "toute-annee"
        ],
        "numero": 320,
-       "difficulte": 2,
-       "marques": [
+       "badges": [
         "examen"
-       ]
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "revu": "2026-12-24"
       }
      ]
     },
@@ -12486,7 +12860,16 @@
         "hiver"
        ],
        "numero": 177,
-       "difficulte": 1
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "croque-monsieur-brahimi",
@@ -12498,7 +12881,16 @@
         "toute-annee"
        ],
        "numero": 90,
-       "difficulte": 1
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "revu": "2026-12-24"
       },
       {
        "id": "parmentier-cochon-miso-bauduret",
@@ -12511,10 +12903,17 @@
         "hiver"
        ],
        "numero": 269,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
+        "examen",
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-24"
       }
      ]
     }
@@ -14442,6 +14841,42 @@
        ],
        "numero": 761,
        "publie": "2026-12-24"
+      },
+      {
+       "id": "yves-camdeborde",
+       "titre": "Yves Camdeborde",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Béarnais né à Pau en 1964, formé au Ritz, à la Tour d'Argent et au Crillon auprès de Christian Constant, il ouvre La Régalade en 1992 : une cuisine de grande maison à prix de bistrot, que l'on appellera bistronomie ; il tient depuis 2005 le Comptoir du Relais à Paris.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 775,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "christopher-coutanceau",
+       "titre": "Christopher Coutanceau",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Chef rochelais, fils de restaurateurs étoilés et petit-fils de pêcheur, il se définit comme « cuisinier et pêcheur » ; son restaurant de la plage de la Concurrence obtient trois étoiles en 2020, les perd puis les retrouve en 2025, avec une Étoile verte pour son engagement pour la pêche durable.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 771,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "philippe-etchebest",
+       "titre": "Philippe Etchebest",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Né à Soissons en 1966, fils d'un cuisinier basque, MOF en 2000, deux étoiles à l'Hostellerie de Plaisance de Saint-Émilion en 2008, puis à Maison Nouvelle à Bordeaux en 2025 ; connu du grand public par Cauchemar en cuisine et Top Chef.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 774,
+       "publie": "2026-12-24"
       }
      ]
     },
@@ -14497,6 +14932,30 @@
         "toute-annee"
        ],
        "numero": 759,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "olive-davoux",
+       "titre": "Olive Davoux",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Cheffe née au Rwanda d'un père belge et d'une mère ougandaise, formée à l'école Ferrandi après des études de management, elle ouvre en 2017 Sur Mer, près du canal Saint-Martin, une petite adresse parisienne consacrée aux produits de la mer.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 773,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "charlotte-bauduret",
+       "titre": "Charlotte Bauduret",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Cheffe du restaurant Bonnie, à Cahors, qu'elle tient avec le sommelier Rodolphe Bauduret ; Bonnie est son nom de jeune fille ; elle y réunit cuisine moderne enracinée dans la tradition et arts appliqués, jusqu'aux fresques qu'elle a peintes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 776,
        "publie": "2026-12-24"
       }
      ]
@@ -14634,7 +15093,20 @@
     {
      "id": "chefs-oceanie",
      "titre": "Océanie",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "guillaume-brahimi",
+       "titre": "Guillaume Brahimi",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Parisien formé à la Tour d'Argent puis chez Joël Robuchon au Jamin, où il devient sous-chef, il part en Australie au début des années 1990 et ouvre en 2001 Guillaume at Bennelong à l'Opéra de Sydney, l'une des grandes tables françaises de l'hémisphère sud.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 772,
+       "publie": "2026-12-24"
+      }
+     ]
     }
    ]
   },
@@ -15781,7 +16253,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 115 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 116 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15792,7 +16264,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 127 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 132 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15803,7 +16275,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 248 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 256 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15814,7 +16286,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 83 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 85 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15825,7 +16297,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 98 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 101 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15836,7 +16308,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 216 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 219 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15847,7 +16319,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 149 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15858,7 +16330,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 131 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15880,7 +16352,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 224 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 231 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15891,7 +16363,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 99 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15902,7 +16374,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 160 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 162 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15913,7 +16385,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 170 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 172 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 160 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 162 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -35,7 +35,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Salaison** : Conservation par le sel. → [Magret de canard séché](fiche:magret-seche)
 - **Salamandre** : Gril à chaleur venant du haut, pour gratiner et glacer. → [Griller : grille, gril strié, salamandre, braises](fiche:griller), [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Salambo** : Chou ovale glacé au sucre cuit. → [Religieuses, salambos, Saint-Honoré, profiteroles et chouquettes](fiche:choux-derives)
-- **Salicorne** (en : *samphire, sea bean*) : Plante comestible des prés salés (pas une algue). → [Les algues](fiche:les-algues)
+- **Salicorne** (en : *samphire, sea bean*) : Plante comestible des prés salés (pas une algue). → [Les algues](fiche:les-algues), [Tartare de langoustines, fine gelée et tête croustillante de Christopher Coutanceau](fiche:tartare-langoustines-coutanceau)
 - **Saline** ou **salin** : Exploitation de sel marin. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
 - **Salmis** (en : *salmis*) : Ragoût de gibier à plume rôti puis fini en sauce avec la carcasse. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier), [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier)
 - **Salpicon** : Dés d'éléments cuits liés d'une sauce. → [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin), [Riz au lait et entremets de riz](fiche:riz-entremets), [Les taillages des légumes](fiche:taillages-legumes)
@@ -53,6 +53,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sauce chien** : Sauce antillaise aux herbes, piment, citron vert. → [La coriandre longue](fiche:coriandre-longue)
 - **Sauce mère** : Sauce de base dont on tire des dérivées. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Sauce minute** : Sauce faite au moment du service sur les sucs de cuisson. → [Les sauces d'aujourd'hui : jus, émulsions légères, huiles, beurres montés](fiche:sauces-aujourdhui)
+- **Sauce Robert** : Oignon, vin blanc, demi-glace, moutarde. → [Côtes de porc charcutière](fiche:cote-porc-charcutiere)
 - **Sauce vierge** : Huile d'olive, dés de légumes, citron, herbes. → [Saint-Jacques d'eryngii, douceur au charbon et sauce vierge au fenouil de Claire Vallée](fiche:saint-jacques-eryngii-vallee)
 - **Saucier** : Chef de partie chargé des sauces et des viandes en sauce. → [La brigade de cuisine](fiche:brigade)
 - **Sauerbraten** : Bœuf mariné et braisé allemand. → [Le genièvre](fiche:genievre)
@@ -62,7 +63,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Saunerie** : Fabrication du sel par ébullition. → [Les sels du monde (Maldon, sel rose, kala namak, sels fumés…)](fiche:sels-du-monde)
 - **Saunf** : Fenouil (hindi). → [Les graines de fenouil](fiche:graines-fenouil)
 - **Sauté** : Ragoût de pièces de viande saisies puis cuites dans une sauce (sauté de veau) ; aussi : cuit à feu vif dans une sauteuse. → [Sauter et sauter-déglacer](fiche:sauter)
-- **Sauter** : Cuire vivement dans peu de matière grasse.
+- **Sauter** : Cuire vivement dans peu de matière grasse. → [Foie de veau à l'anglaise](fiche:foie-veau-anglaise)
 - **Sauteuse** : Récipient à bords évasés. → [Sauter et sauter-déglacer](fiche:sauter)
 - **Sautoir** : Récipient à bords droits. → [Sauter et sauter-déglacer](fiche:sauter)
 - **Savarin** : Couronne nommée en hommage à Brillat-Savarin. → [Pâte à savarin et pâte à baba](fiche:savarin-baba)
@@ -101,7 +102,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Siero** : Lactosérum, petit-lait. → [La ricotta (et la ricotta romana AOP)](fiche:ricotta)
 - **Simmental française** : Race mixte lait et viande. → [Le laguiole (AOP)](fiche:laguiole)
 - **Simple biseau** : Lame aiguisée d'un seul côté. → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
-- **Singer** (en : *to dust with flour*) : Saupoudrer de farine. → [Braiser à brun, à blanc, à court mouillement](fiche:braiser), [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon), [Cuire en ragoût : à brun et à blanc](fiche:ragouts), [Les roux (blanc, blond, brun)](fiche:roux)
+- **Singer** (en : *to dust with flour*) : Saupoudrer de farine. → [Bœuf bourguignon](fiche:boeuf-bourguignon), [Braiser à brun, à blanc, à court mouillement](fiche:braiser), [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon), [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
 - **Sinigrine** : Molécule de la graine à l'origine du piquant. → [Les moutardes : Dijon, Bourgogne, à l'ancienne, Meaux, violette](fiche:les-moutardes)
 - **Siphon** : Appareil qui fait mousser au gaz. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly)
 - **Sirop** : Sucre dissous dans l'eau. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
@@ -129,7 +130,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Soufflé glacé** : Appareil glacé qui dépasse de son moule. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces)
 - **Soumbala** : Graines de néré fermentées. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Sous vide** : Emballé sans air. → [Myrtilles lactofermentées du Noma](fiche:myrtilles-lactofermentees-noma), [Thomas Keller](fiche:thomas-keller)
-- **Sous-chef** : Second du chef. → [Romain Meder](fiche:romain-meder), [Stéphanie Le Quellec](fiche:stephanie-le-quellec)
+- **Sous-chef** : Second du chef. → [Guillaume Brahimi](fiche:guillaume-brahimi), [Romain Meder](fiche:romain-meder), [Stéphanie Le Quellec](fiche:stephanie-le-quellec)
 - **Soutirage à la toile** : Sortie du caillé de la cuve dans une toile. → [L'abondance (AOP)](fiche:abondance)
 - **Spanakopita** : Tourte grecque aux épinards et à la feta. → [La feta (AOP)](fiche:feta)
 - **Spécialité fromagère** : Produit à base de fromage dont la composition ne répond pas à la définition stricte d'un fromage (repère du manuel). → [La cancoillotte (IGP)](fiche:cancoillotte)
@@ -150,6 +151,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Stracciatella** : Lambeaux de pâte filée dans la crème (de *stracciare*, déchirer). → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Street food** : Cuisine de rue. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Streusel** : Pâte sablée émiettée. → [Les entremets de pâtissiers modernes : composer et construire](fiche:entremets-patissiers-modernes)
+- **Strier** : Tracer des sillons à la fourchette. → [Hachis Parmentier de Philippe Etchebest](fiche:hachis-parmentier-etchebest)
 - **Style** : Partie pâle qui relie les stigmates à la fleur. → [Le safran](fiche:safran)
 - **Stylo d'adrénaline** : Auto-injecteur prescrit aux allergiques graves. → [Les allergènes en cuisine : servir un client allergique](fiche:allergenes-en-cuisine)
 - **Sübrot** : Petit pain alsacien. → [Les pains spéciaux : complets, seigle, enrichis, aromatiques](fiche:pains-speciaux)
@@ -163,7 +165,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sucre soufflé** : Sucre satiné gonflé à la poire. → [Le sucre d'art : coulé, tiré, soufflé, isomalt](fiche:sucre-tire-souffle-coule)
 - **Sucre tiré** : Sucre cuit refroidi, satiné et étiré. → [Le sucre d'art : coulé, tiré, soufflé, isomalt](fiche:sucre-tire-souffle-coule), [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)
 - **Sucres libres** : Sucres ajoutés, miel, sirops, jus de fruits. → [Les sucres et produits sucrants](fiche:sucres)
-- **Suer** (en : *to sweat*) : Cuire doucement sans coloration pour faire rendre l'eau. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [Fumet de poisson](fiche:fumet-poisson), [Les potages liés : purées, coulis, bisques, veloutés, crèmes](fiche:potages-lies)
+- **Suer** (en : *to sweat*) : Cuire doucement sans coloration pour faire rendre l'eau. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [Fumet de poisson](fiche:fumet-poisson), [Potage Parmentier](fiche:potage-parmentier)
 - **Sugo, ragù** : Sauce ; sauce à la viande longuement mijotée. → [L'Italie](fiche:italie)
 - **Suint** (en : *suint, wool grease*) : Matières grasses de la peau des brebis mêlées à la laine. → [Le pérail (IGP)](fiche:perail)
 - **Sumac** : Baie rouge acidulée, moulue. → [Le Liban](fiche:liban), [Le za'atar](fiche:zaatar)

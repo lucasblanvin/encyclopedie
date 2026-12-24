@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 149 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -156,9 +156,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Levain tout point** : Levain prêt à l'emploi pour une recette. → [Faire et entretenir son levain](fiche:faire-son-levain)
 - **Levain-chef** : Le levain de base qu'on garde et entretient. → [Faire et entretenir son levain](fiche:faire-son-levain)
 - **Lever** : Prélever proprement une partie (lever les filets d'un poisson, les suprêmes d'une volaille) ; pour une pâte, gonfler sous l'effet de la levure. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets)
-- **Lever en salle** : Découper et servir devant le client. → [Sole meunière](fiche:sole-meuniere)
+- **Lever en salle** : Découper devant le client. → [Sole meunière](fiche:sole-meuniere)
 - **Levure de boulanger** : Champignon microscopique cultivé qui fait lever la pâte. → [Le pain : ingrédients, farines et appellations](fiche:pain-ingredients-appellations)
 - **Liaison** : Passage d'un plat de la production au service. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Lier aux protéines : jaunes et crème, sang, corail, foie](fiche:liaisons-proteines)
+- **Liaison à la purée** : Potage lié par ses légumes. → [Potage Parmentier](fiche:potage-parmentier)
 - **Liaison amylacée** : Liaison à l'amidon. → [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon)
 - **Liaison potagère** : Sauce liée par une purée de légumes. → [Cuisiner léger et sain](fiche:cuisine-sante), [Œuf mollet en habit vert (Michel Guérard)](fiche:oeuf-mollet-habit-vert-guerard)
 - **Liant** : Élément qui colle et protège (beurre, fromage frais). → [Les pièces cocktail : canapés, verrines, bouchées](fiche:pieces-cocktail)

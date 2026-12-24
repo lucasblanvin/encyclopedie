@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 224 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 231 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -39,7 +39,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Paradol** : Molécule piquante de la maniguette. → [La maniguette (graine de paradis)](fiche:maniguette)
 - **Paraffine** : Cire protectrice. → [L'édam (Edam Holland IGP)](fiche:edam)
 - **Paratha** : Pain feuilleté indien. → [L'ajowan](fiche:ajowan)
-- **Parer** : Retirer les parties inutiles. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets), [Magret de canard séché](fiche:magret-seche), [Les taillages des légumes](fiche:taillages-legumes)
+- **Parcelles** : Petits morceaux de beurre. → [Œufs brouillés](fiche:oeufs-brouilles)
+- **Parer** : Retirer les parties inutiles. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets), [Magret de canard séché](fiche:magret-seche), [Rognon de veau en cocotte](fiche:rognon-veau-cocotte), [Les taillages des légumes](fiche:taillages-legumes)
 - **Parfait** : Entremets glacé à base de jaunes, sirop et crème fouettée. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces), [Pâte à bombe, sabayon, bavarois et appareils à mousse](fiche:pate-bombe-appareils-mousse)
 - **Parmentier** (en : *Parmentier, with potatoes*) : Se dit d'un apprêt à base de pommes de terre. → [La pomme de terre](fiche:pomme-de-terre-produit), [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
 - **Parmesan** (en : *Parmesan*) : Traduction protégée dans l'Union européenne. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
@@ -81,6 +82,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pays mothais** : Région de La Mothe-Saint-Héray. → [Le mothais sur feuille (AOP)](fiche:mothais-sur-feuille)
 - **Paysanne** : Taille en fines lamelles d'environ 1 cm. → [Les soupes et potages taillés : paysanne, cultivateur, soupe à l'oignon](fiche:soupes-potages-tailles)
 - **PCEA** : Préparation culinaire élaborée à l'avance. → [Cuisiner les restes et gérer les excédents](fiche:cuisiner-les-restes), [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
+- **Pêche durable** : Pêche qui préserve les ressources. → [Christopher Coutanceau](fiche:christopher-coutanceau)
 - **Pecorino** : Fromage de brebis (de *pecora*, brebis). → [Le pecorino romano (AOP)](fiche:pecorino-romano)
 - **Pectine** (en : *pectin*) : Substance des fruits qui gélifie. → [Confitures, gelées et marmelades](fiche:confitures-gelees), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes), [Les familles de fruits](fiche:fruits-familles)
 - **Pectine HM, LM, NH** : Types de pectine selon le sucre et le calcium. → [Les gélifiants : gélatine, agar-agar, pectine](fiche:gelifiants)
@@ -90,7 +92,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pedro Ximénez (PX)** : Cépage de vins très doux. → [Le vinaigre de Xérès (Vinagre de Jerez, AOP)](fiche:vinaigre-xeres)
 - **Peigne** : Spatule dentée pour faire des stries. → [Les décors en chocolat](fiche:decors-en-chocolat)
 - **Peler** (en : *to skin*) : Retirer la peau. → [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit)
-- **Peler à vif** (en : *to peel to the flesh*) : Retirer écorce et peau blanche au couteau. → [Les agrumes](fiche:agrumes-produit)
+- **Peler à vif** (en : *to peel to the flesh*) : Retirer écorce et peau blanche au couteau. → [Les agrumes](fiche:agrumes-produit), [Salade d'asperges vertes, pamplemousse et œuf poché d'Yves Camdeborde](fiche:salade-asperges-camdeborde)
 - **Pelle à brie** (en : *brie shovel*) : Grande pelle perforée pour mouler le caillé. → [Le brie de Meaux (AOP)](fiche:brie-de-meaux)
 - **Pellicule** : Surface sèche et collante qui accroche la fumée. → [Fumer à froid et à chaud](fiche:fumage)
 - **Penicillium roqueforti** : Moisissure bleue des fromages persillés. → [Le bleu d'Auvergne (AOP)](fiche:bleu-d-auvergne)
@@ -125,7 +127,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Piccalilli** : Pickles anglais à la moutarde et au curcuma. → [Les pickles au vinaigre : rapides ou en bocaux](fiche:pickles-vinaigre)
 - **Piccata** (en : *piccata*) : Petite escalope fine, vite sautée. → [Le veau](fiche:veau)
 - **Pickle** : Légume conservé dans un liquide acide. → [Les pickles au vinaigre : rapides ou en bocaux](fiche:pickles-vinaigre)
-- **Pickles** : Légumes conservés au vinaigre ou en saumure. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles)
+- **Pickles** : Légumes conservés au vinaigre ou en saumure. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles), [Parmentier de cochon au miso noir de Charlotte Bauduret](fiche:parmentier-cochon-miso-bauduret)
 - **Pickles rapides** : Pickles sans traitement, gardés au froid. → [Oignons rouges en pickles](fiche:oignons-rouges-pickles)
 - **Pico de gallo** : Salsa crue mexicaine. → [La coriandre (feuilles)](fiche:coriandre)
 - **Pièce artistique** : Construction décorative en chocolat. → [Les pièces artistiques en chocolat](fiche:pieces-chocolat-artistiques)
@@ -158,7 +160,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Plantain** (en : *plantain*) : Banane à cuire. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Plaque de caséine** (en : *casein label*) : Petite plaque comestible qui identifie un fromage. → [Le reblochon ou reblochon de Savoie (AOP)](fiche:reblochon)
 - **Plat présenté** : Plat exposé au convive (chaîne, buffet). → [Cuisiner les restes et gérer les excédents](fiche:cuisiner-les-restes)
-- **Plat signature** : Plat emblématique d'un chef. → [Les styles de cuisine (bourgeoise, régionale, gastronomique, bistronomie)](fiche:cuisine-bourgeoise), [Dresser et créer un plat](fiche:dresser-creer-plat)
+- **Plat signature** : Plat emblématique d'un chef. → [Les styles de la cuisine française](fiche:cuisine-bourgeoise), [Dresser et créer un plat](fiche:dresser-creer-plat)
 - **Plat témoin** : Échantillon gardé pour une enquête. → [Traiteur, buffets et cocktails](fiche:traiteur-buffets)
 - **Pleita** : Bande d'alfa tressé qui servait de moule. → [Le queso manchego (AOP)](fiche:manchego)
 - **Pleurer** : Rendre des gouttes de sirop. → [Les meringues : française, italienne, suisse](fiche:meringues)
@@ -170,7 +172,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Poche à gravier** : Estomac du homard, à retirer. → [La sauce américaine et les coulis de crustacés](fiche:sauce-americaine)
 - **Poche à graviers** : Estomac, à retirer. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste)
 - **Pocher** (en : *to poach*) : Cuire dans un liquide frémissant. → [Coupes glacées : pêche Melba, poire Hélène, Dame blanche](fiche:coupes-peche-melba), [Les familles de fruits](fiche:fruits-familles), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes), [Œufs à la neige (îles flottantes)](fiche:iles-flottantes)
+- **Pocher à court mouillement** : Cuire dans peu de liquide. → [Sole (ou filets de sole) bonne femme](fiche:sole-bonne-femme)
 - **POD** : Pouvoir sucrant (saccharose = 100). → [Équilibrer une glace : sucres, extrait sec, PAC et POD](fiche:equilibrer-glaces)
+- **Poêle culottée** : Poêle à surface noircie qui n'attache plus. → [Omelette aux fines herbes](fiche:omelette-fines-herbes)
 - **Poêler** : Cuire au four à couvert, au beurre, sur matignon. → [Poêler : à couvert, au four, sur matignon](fiche:poeler)
 - **Poids brut**, **poids net** : Avant et après préparation. → [Gérer et réduire les pertes](fiche:gerer-les-pertes)
 - **Point de fumée** : Température où une graisse commence à fumer. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire), [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
@@ -191,6 +195,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Polvilho doce / azedo** : Fécule de manioc non fermentée / fermentée. → [Le Brésil](fiche:bresil)
 - **Polyinsaturé** : Acide gras fragile à plusieurs doubles liaisons. → [Les huiles de noix, de noisette et autres huiles de finition](fiche:huiles-noix-noisette)
 - **Polyol** : Sucre-alcool (isomalt, sorbitol). → [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)
+- **Pommes cocotte** : Pommes de terre tournées en petits tonneaux. → [Poulet en cocotte bonne femme](fiche:poulet-bonne-femme)
+- **Pommes mousseline** : Purée enrichie de beurre et de lait ou de crème. → [Purée de pommes de terre (Joël Robuchon)](fiche:puree-robuchon)
 - **Pommes tournées** (en : *turned potatoes*) : Pommes de terre taillées en forme de petits tonneaux réguliers (cocotte, château, anglaise). → [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Pont-neuf** : Gros bâtonnets de pomme de terre frits. → [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
 - **Ponzu** : Sauce japonaise au soja et aux agrumes. → [Panorama des sauces du monde](fiche:sauces-du-monde-panorama)
@@ -227,6 +233,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Prik** : Piment. → [La Thaïlande](fiche:thailande)
 - **Primeur** (en : *early vegetable*) : Légume récolté jeune, en début de saison. → [Les familles de légumes](fiche:legumes-familles), [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Primo, secondo, contorno** : Premier plat, plat principal, garniture. → [L'Italie](fiche:italie)
+- **Printanier** : Aux légumes nouveaux. → [Navarin d'agneau printanier](fiche:navarin-printanier)
 - **Prise** : Moment où la confiture gélifie. → [Confiture de fraises, sans pectine ajoutée](fiche:confiture-fraises)
 - **Prise pincée** : Pouce et index pincent la lame au-dessus de la garde. → [Tenir son couteau et sa planche : la base de tous les taillages](fiche:tenue-couteau-planche)
 - **Projeter** : Lancer la pâte sur le plan pour lui donner de la force. → [Tourte de meule d'Éric Kayser, pétrie à la main](fiche:tourte-de-meule-kayser)

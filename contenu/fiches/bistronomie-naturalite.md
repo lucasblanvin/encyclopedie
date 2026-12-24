@@ -1,25 +1,31 @@
 ---
 id: bistronomie-naturalite
-type: article
-titre: La bistronomie et la naturalité
+type: technique
+charte: 2
+titre: "Bistronomie et naturalité"
 niveau: CAP
-resume: "Deux courants qui ont changé la cuisine française. La bistronomie, née avec La Régalade d'Yves Camdeborde en 1992 : une cuisine de chef à prix de bistrot. La naturalité, lancée par Alain Ducasse au Plaza Athénée en 2014 : sans viande, autour de la trilogie poissons, légumes, céréales."
+difficulte: 1
+badges: [examen]
+resume: "Deux courants récents de la cuisine française : la bistronomie, née avec La Régalade d'Yves Camdeborde en 1992 et nommée en 2004, cuisine de chef à prix de bistrot ; la naturalité, imaginée par Alain Ducasse et Romain Meder au Plaza Athénée en 2014, sans viande, autour des poissons, légumes et céréales."
 saisons: [toute-annee]
-tags: [courants, bistronomie, naturalite, camdeborde, ducasse, meder, prealpato, cuisine-moderne]
+allergenes: []
+tags: [bistronomie, naturalité, Camdeborde, Ducasse, Meder, produits de saison, examen]
 ---
+Deux façons de revenir à l'essentiel : la **bistronomie** a mis la cuisine de chef à la portée de tous ; la **naturalité** a placé le respect des ressources au cœur d'une table trois étoiles. Les autres courants sont dans [Les courants de la cuisine moderne](fiche:courants-cuisine-moderne).
+
+## Pourquoi ça compte {.science}
+
+- **Le produit et le producteur** passent avant la technique, qui reste au service du goût.
+- **La saison** décide de la carte : une ardoise courte change avec le marché.
+- **Le prix** compte : la bistronomie a ouvert la cuisine de chef à une nouvelle clientèle.
+
 ## La bistronomie
 
-**Ce que c'est.** Le mot réunit *bistrot* et *gastronomie* : une cuisine de chef, technique et inventive, servie dans un cadre simple et convivial, à des prix de bistrot, souvent avec une ardoise ou un menu court qui change selon le marché.
+**Ce que c'est.** Le mot réunit *bistrot* et *gastronomie* : une cuisine de chef, technique et inventive, dans un cadre simple, à prix de bistrot, avec une ardoise courte.
 
-**L'origine.** Yves Camdeborde, né à Pau en 1964, a appris son métier dans les grandes maisons parisiennes : la Tour d'Argent, puis l'Hôtel de Crillon auprès de Christian Constant, au sein d'une brigade où passaient aussi Jean-François Piège et Éric Frechon. En **mai 1992**, à 26 ans, soutenu par Christian Constant, il rachète **La Régalade**, un bistrot de l'avenue Jean-Moulin, dans le 14e arrondissement. L'adresse devient vite une référence, et le critique **Sébastien Demorand** baptise le mouvement « bistronomie » au début des années 2000. Camdeborde vend La Régalade en 2004 à Bruno Doucet, qui en perpétue l'esprit, et s'installe au Comptoir du Relais Saint-Germain.
+**L'origine.** **Yves Camdeborde**, formé au Ritz, à la Tour d'Argent et au Crillon auprès de Christian Constant, rachète en mai 1992 **La Régalade**, bistrot du 14e arrondissement. Le journaliste **Sébastien Demorand** baptise ce style « bistronomie » en 2004 (voir [Yves Camdeborde](fiche:yves-camdeborde)).
 
-**Les principes.**
-- Des produits de saison et de proximité, souvent humbles (abats, légumes oubliés, poissons de petite pêche).
-- La technique des grandes maisons au service de plats lisibles.
-- Une carte courte, une ardoise, des prix accessibles.
-- Une ambiance de bistrot : convivialité, simplicité du service.
-
-**Une recette.** [Salade d'asperges vertes, pamplemousse et œuf poché d'Yves Camdeborde](fiche:salade-asperges-camdeborde).
+**Les principes.** Produits de saison, souvent humbles ; technique des grandes maisons au service de plats lisibles ; carte courte ; ambiance conviviale.
 
 ## La naturalité
 
@@ -34,30 +40,83 @@ tags: [courants, bistronomie, naturalite, camdeborde, ducasse, meder, prealpato,
 
 **Les chefs.** Le chef **Romain Meder**, revenu au Plaza Athénée en 2014, a mis en œuvre cette cuisine avec Jessica Préalpato. Leurs recettes sont réunies dans *Le Grand Livre de la naturalité* (Ducasse Édition, 2020), plus de 120 recettes inédites servies au Plaza Athénée de 2016 à 2020. Un premier livre, *Naturalité*, est paru en 2016.
 
-## Bistronomie et naturalité : ce qu'elles partagent
+## Matériel
 
-Les deux courants partent du **produit** et du **producteur**, de la **saison**, et refusent l'esbroufe. La bistronomie a démocratisé la cuisine de chef ; la naturalité a mis le respect des ressources au cœur d'une table trois étoiles.
+- Une **ardoise** pour la carte du jour, un **marché** ou des producteurs proches, des cuissons simples (repère du manuel).
 
-## À retenir {.retenir}
+## Les gestes pas à pas
 
-| Courant | Qui | Où et quand | Idée clé |
+Pour construire une carte dans ces esprits (repère du manuel) :
+
+1. **Partir des producteurs** et de la saison.
+2. **Peu de plats**, renouvelés souvent.
+3. **Une technique sûre**, des plats lisibles.
+4. **Utiliser les produits en entier** (parures, légumes entiers).
+5. **Nommer les producteurs** sur la carte.
+
+## Critères de réussite {.criteres}
+
+- **Carte** courte, de saison.
+- **Plats** lisibles, techniques justes.
+- **Prix** cohérents avec le style.
+
+## Hygiène {.hygiene}
+
+| Point | Règle | Pourquoi |
+| --- | --- | --- |
+| Produits frais | Achats fréquents, rotation rapide, FIFO | Fraîcheur |
+| Circuits courts | Traçabilité des producteurs | Règlement (CE) n° 178/2002 |
+| Allergènes | Carte qui change : tableau à jour à chaque changement | Décret n° 2015-447 |
+
+## Recettes d'application {.application}
+
+- [La salade d'asperges d'Yves Camdeborde](fiche:salade-asperges-camdeborde) : une entrée de bistronomie.
+- [La truite fumée de Romain Meder](fiche:truite-fumee-meder) : la naturalité.
+- [La cuisine végétale](fiche:cuisine-vegetale) : le végétal au centre.
+- [Valoriser les parures](fiche:anti-gaspillage) : le produit en entier.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
 | --- | --- | --- | --- |
-| Bistronomie | Yves Camdeborde | La Régalade, Paris 14e, 1992 | Cuisine de chef à prix de bistrot, produits de saison |
-| Naturalité | Alain Ducasse, Romain Meder, Jessica Préalpato | Plaza Athénée, Paris, 2014 | Sans viande : poissons, légumes, céréales ; peu de beurre |
+| Bistronomie sans technique | Croire que « bistrot » veut dire simpliste | Technique de grande maison | — |
+| Carte trop longue | Peur de manquer | Ardoise courte | — |
 
 ## À savoir pour l'examen {.examen}
 
-Savoir citer quelques grands courants de la cuisine française et leur chef emblématique, et expliquer ce que signifient « produits de saison » et « circuit court ».
+- Citer les grands courants de la cuisine française et leur chef ; expliquer « produits de saison » et « circuit court ».
+
+## Questions possibles du jury {.jury}
+
+- **Qui a lancé la bistronomie ?** Yves Camdeborde, avec La Régalade à Paris en 1992.
+- **Qu'est-ce que la naturalité ?** La cuisine d'Alain Ducasse et Romain Meder au Plaza Athénée (2014) : poissons, légumes, céréales, sans viande.
+
+## Vocabulaire
+
+- **Bistronomie** : bistrot et gastronomie.
+- **Naturalité** : cuisine du Plaza Athénée centrée sur poissons, légumes et céréales.
+- **Ardoise** : carte courte à la craie.
+- **Circuit court** : au plus un intermédiaire entre producteur et cuisinier.
+
+## Voir aussi {.voir}
+
+- [Yves Camdeborde](fiche:yves-camdeborde) · [Romain Meder](fiche:romain-meder) · [Alain Ducasse](fiche:alain-ducasse) · [Les styles de la cuisine française](fiche:cuisine-bourgeoise)
+
+## À retenir {.retenir}
+
+| Point | Repère |
+| --- | --- |
+| Bistronomie | Yves Camdeborde |
+| Naturalité | Alain Ducasse, Romain Meder, Jessica Préalpato |
+| Point commun | Le produit, le producteur, la saison |
 
 ## Sources {.sources}
 
-- Wikipédia, « Yves Camdeborde » : naissance à Pau en 1964, Tour d'Argent et Crillon, rachat de La Régalade en 1992, Comptoir du Relais Saint-Germain.
-- Speakers Academy, « Yves Camdeborde » : rachat de La Régalade en mai 1992, à 26 ans, avec le soutien de Christian Constant.
-- Objectif Gard, « Yves Camdeborde, quelle régalade ! », 2024 : la brigade du Crillon, le mot « bistronomie » donné par Sébastien Demorand au début des années 2000.
+- Speakers Academy, « Yves Camdeborde » : premier au CAP à Pau ; La Marée, la Tour d'Argent, puis le Crillon auprès de Christian Constant ; rachat de La Régalade (Paris 14e) en mai 1992, à 26 ans, avec le soutien de Christian Constant.
+- Elle & Vire Professionnel, « Bistronomie » : La Régalade ouverte en 1992 ; le mot « bistronomie » donné en 2004 par le journaliste Sébastien Demorand ; le Comptoir du Relais depuis 2005. *Saveur*, « The New Bistro » : cuisine de bistrot inspirée du Béarn.
 - Les Restos, « Légendaire bistrot La Régalade » : vente à Bruno Doucet en avril 2004.
 - Guide Michelin, « Livraison à domicile : Ducasse chez vous avec sa cuisine naturaliste », 17 novembre 2020 : la naturalité bannit la viande et réduit le beurre, la carotte légume fétiche.
 - Slate, « Pour Alain Ducasse, il faut refuser de se laisser asservir par l'agroalimentaire » : la naturalité inventée en 2014, trilogie poissons-légumes-céréales.
-- Consoglobe, « La carte du Plaza Athénée sans viande », 2014 : poissons humbles, jardin de la Reine, céréales bio et françaises, producteurs cités.
 - Le Temps, « Romain Meder au naturel » : retour de Romain Meder au Plaza Athénée en 2014, céréales oubliées.
 - Monaco Tribune, 2020, et L'Hôtellerie Restauration, 4 décembre 2020 : *Le Grand Livre de la naturalité*, plus de 120 recettes (Ducasse, Meder, Préalpato), 2016-2020.
 - Livres Hebdo, *Naturalité*, Éditions Alain Ducasse, 2016.

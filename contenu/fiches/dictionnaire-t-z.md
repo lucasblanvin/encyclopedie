@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 170 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 172 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -17,6 +17,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **T130** : Farine de seigle assez complète. → [Pain de seigle d'Éric Kayser](fiche:pain-de-seigle-kayser)
 - **Tablage** : Tempérage sur marbre. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat), [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
 - **Tablard** : Planche d'épicéa de la cave d'affinage. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere)
+- **Table d'hôtes** : Quelques couverts servis par le chef. → [Philippe Etchebest](fiche:philippe-etchebest)
 - **Tablier** : Queue repliée sous le crabe. → [Les crabes : tourteau, araignée, étrille](fiche:les-crabes)
 - **Tadka** : Épices frites dans le gras, versées sur un plat. → [L'asa-fœtida](fiche:asa-foetida), [Le cumin](fiche:cumin), [Les épices de base du cuisinier](fiche:epices-bases), [Les feuilles de curry](fiche:feuilles-curry)
 - **Tadka (tarka)** : Épices frites dans le ghee versées sur un plat. → [L'Inde](fiche:inde)
@@ -67,7 +68,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Thymoquinone** : Molécule principale des graines. → [La nigelle](fiche:nigelle)
 - **TIAC** : Toxi-infection alimentaire collective. → [Traiteur, buffets et cocktails](fiche:traiteur-buffets)
 - **Tian** : Gratin de légumes provençal. → [Les herbes de Provence](fiche:herbes-de-provence)
-- **Timbale** (en : *timbale, deep serving dish*) : Récipient creux et rond de service. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Coupes glacées : pêche Melba, poire Hélène, Dame blanche](fiche:coupes-peche-melba)
+- **Timbale** (en : *timbale, deep serving dish*) : Récipient creux et rond de service. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Coupes glacées : pêche Melba, poire Hélène, Dame blanche](fiche:coupes-peche-melba), [Œufs brouillés](fiche:oeufs-brouilles)
 - **Tire d'érable** : Sirop cuit figé sur la neige. → [Le sirop d'érable et les autres sirops (agave, riz, datte)](fiche:sirop-erable)
 - **Tisane** : Boisson de plantes, préparée par infusion, décoction ou macération. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **TMS** : Troubles musculosquelettiques (douleurs du dos, des épaules, des poignets). → [La sécurité au travail en cuisine](fiche:securite-cuisine)
@@ -95,7 +96,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tour simple** : Pliage en trois. → [Pâte feuilletée](fiche:pate-feuilletee), [La pâte levée feuilletée : détrempe, beurrage, tours](fiche:pate-levee-feuilletee)
 - **Tourer** : Faire les tours. → [Croissants d'Éric Kayser](fiche:croissant-kayser)
 - **Tournedos** : Tranche épaisse du cœur du filet de bœuf. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
-- **Tourner** : Tailler en forme régulière ([tourner](fiche:tourner-legumes)). → [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
+- **Tourner** : Tailler en forme régulière ([tourner](fiche:tourner-legumes)). → [Les garnitures et appellations classiques](fiche:garnitures-classiques), [Navarin d'agneau printanier](fiche:navarin-printanier), [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
 - **Tourner un artichaut** (en : *to turn an artichoke*) : Le parer au couteau jusqu'au fond. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Tourner un champignon** (en : *to flute a mushroom*) : Le décorer de stries en spirale. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Tourte** : Gros pain rond de garde. → [Tourte de meule d'Éric Kayser, pétrie à la main](fiche:tourte-de-meule-kayser)
@@ -120,6 +121,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Trompe-l'œil** : Création qui imite parfaitement un autre objet (ici un fruit). → [Cédric Grolet](fiche:cedric-grolet)
 - **Trompette-de-la-mort** (en : *black trumpet, horn of plenty*) : Champignon noir en entonnoir. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Tronçon** (en : *tronçon, cross-section of flatfish*) : Morceau de gros poisson plat avec l'arête. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons), [Les taillages des légumes](fiche:taillages-legumes)
+- **Tronçonner** : Couper en tronçons. → [Homard à l'américaine](fiche:homard-americaine)
 - **Trou normand** : Pause glacée arrosée d'eau-de-vie. → [Sorbets, granités, marquises et spooms](fiche:sorbets-granites)
 - **Truffade** : Pommes de terre à la tome fondue (Auvergne). → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
 - **Truffé** (en : *truffled*) : Garni ou parfumé de truffe. → [Les truffes](fiche:truffes-produit)

@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 83 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 85 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -35,8 +35,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Décortiquer** : Retirer la carapace. → [Préparer et cuire les crustacés : choisir, court-bouillon, décortiquer](fiche:preparer-crustaces)
 - **Décuire** : Arrêter la cuisson d'un sucre en ajoutant un liquide. → [Les caramels : mous, au beurre salé, durs](fiche:caramels-confiserie), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Dégazer** : Laisser sortir les gaz d'un sac ou d'un bocal. → [Myrtilles lactofermentées du Noma](fiche:myrtilles-lactofermentees-noma)
-- **Déglacer** (en : *to deglaze*) : Dissoudre les sucs avec un liquide. → [Fond brun de veau](fiche:fond-brun-veau), [Sauter et sauter-déglacer](fiche:sauter)
-- **Dégorger** (en : *to soak, to purge*) : Faire tremper pour éliminer le sang ou l'eau. → [Les abats](fiche:abats), [Fumet de poisson](fiche:fumet-poisson), [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
+- **Déglacer** (en : *to deglaze*) : Dissoudre les sucs avec un liquide. → [Fond brun de veau](fiche:fond-brun-veau), [Poulet sauté chasseur](fiche:poulet-saute-chasseur), [Sauter et sauter-déglacer](fiche:sauter)
+- **Dégorger** (en : *to soak, to purge*) : Faire tremper pour éliminer le sang ou l'eau. → [Les abats](fiche:abats), [Cervelle de veau au beurre noisette](fiche:cervelle-beurre-noisette), [Fumet de poisson](fiche:fumet-poisson), [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit)
 - **Dégraisser** (en : *to degrease*) : Retirer la graisse d'un fond ou d'un jus. → [Cuisiner léger et sain](fiche:cuisine-sante), [Fond blanc de veau](fiche:fond-blanc-veau)
 - **Degré** : Teneur en acide acétique. → [Les vinaigres](fiche:les-vinaigres)
 - **Degré Brix** : Pourcentage de sucre d'un liquide. → [Le sirop d'érable et les autres sirops (agave, riz, datte)](fiche:sirop-erable)
@@ -52,13 +52,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dénoyauteur** (en : *cherry pitter*) : Ustensile pour dénoyauter les cerises. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Denrée** : Produit alimentaire. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
 - **Densimètre**, **pèse-sirop** : Appareil qui mesure la concentration d'un sirop. → [Fruits et écorces confits](fiche:fruits-confits)
+- **Départ à froid** : Produit mis dans le liquide froid. → [Pot-au-feu (petite marmite)](fiche:pot-au-feu)
 - **Dépouiller** (en : *to skim a sauce*) : Retirer la peau d'un poisson ; retirer les impuretés d'une sauce. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace), [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets), [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
 - **Dérober** (en : *to peel broad beans*) : Retirer la peau des fèves après un court blanchiment. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Dés** : Cubes réguliers ; selon la taille : brunoise, macédoine, mirepoix. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Désarêter** : Retirer les arêtes à la pince. → [Truite fumée maison de Romain Meder](fiche:truite-fumee-meder), [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
 - **Désosser** : Retirer les os d'une pièce de viande ou de volaille sans abîmer la chair. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
 - **Dessaler** (en : *to desalt*) : Faire tremper pour retirer le sel. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles), [Les algues](fiche:les-algues), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
-- **Dessécher** : Évaporer l'eau sur le feu (panade, purée). → [Nougats et nougatine](fiche:nougats-nougatine), [Pâte à choux](fiche:pate-a-choux), [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
+- **Dessécher** : Évaporer l'eau sur le feu (panade, purée). → [Nougats et nougatine](fiche:nougats-nougatine), [Pâte à choux](fiche:pate-a-choux), [Purée de pommes de terre (Joël Robuchon)](fiche:puree-robuchon), [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
 - **Dessert à l'assiette** : Dessert assemblé à la minute. → [Le dessert à l'assiette : composer, dresser, envoyer](fiche:dessert-a-l-assiette)
 - **Détailler** : Couper en morceaux ou en portions. → [L'opéra](fiche:opera), [Les pièces cocktail : canapés, verrines, bouchées](fiche:pieces-cocktail), [Les taillages des légumes](fiche:taillages-legumes)
 - **Détalonné** : Aux bords légèrement arrondis. → [Le saint-nectaire (AOP)](fiche:saint-nectaire)
@@ -79,7 +80,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dolce** / **piccante** : Doux / piquant. → [Le gorgonzola (AOP)](fiche:gorgonzola)
 - **DOP** : AOP en italien. → [Le vinaigre balsamique : Modène et Reggio Emilia (IGP et AOP)](fiche:vinaigre-balsamique)
 - **DOP, IGP** : Appellation et indication géographique protégées. → [L'Italie](fiche:italie)
-- **Dorer** : Badigeonner de dorure (œuf battu) pour donner une belle couleur à la cuisson ; aussi : colorer en cuisant. → [Pâte feuilletée](fiche:pate-feuilletee)
+- **Dorer** : Badigeonner de dorure (œuf battu) pour donner une belle couleur à la cuisson ; aussi : colorer en cuisant. → [Soupe aux truffes noires VGE (Paul Bocuse)](fiche:soupe-vge-bocuse), [Pâte feuilletée](fiche:pate-feuilletee)
 - **Dorure** (en : *egg wash*) : Œuf battu passé au pinceau pour faire briller. → [L'œuf de poule](fiche:oeuf), [Pain de mie japonais d'Éric Kayser](fiche:pain-de-mie-japonais-kayser)
 - **Douille** : Embout de sortie du siphon. → [Le siphon : espumas et mousses](fiche:le-siphon)
 - **Douille Saint-Honoré** : Douille fendue en biais. → [Religieuses, salambos, Saint-Honoré, profiteroles et chouquettes](fiche:choux-derives)
@@ -90,6 +91,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Du Barry** (en : *Du Barry, with cauliflower*) : Appellation des plats au chou-fleur. → [Les choux](fiche:choux)
 - **Duchesse** : Purée liée au jaune, dressée à la poche. → [Les cuissons des pommes de terre : anglaise, purées, duchesse, sautées, tournées, gratins](fiche:pommes-de-terre-cuissons)
 - **DUERP** : Document unique d'évaluation des risques professionnels. → [La sécurité au travail en cuisine](fiche:securite-cuisine)
+- **Dugléré** : Garniture de tomate, oignon et persil. → [Sole ou filets de poisson Dugléré](fiche:poisson-duglere)
 - **Dukkah** : Mélange égyptien (le nom vient du verbe « piler ») de noisettes, sésame, coriandre et cumin grillés, concassés grossièrement. → [Le dukkah](fiche:dukkah), [Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (ras el hanout, za'atar, baharat, dukkah, berbéré…)](fiche:melanges-orient-maghreb)
 - **Dulce, agridulce, picante** : Doux, mi-fort, fort. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 - **Dulse** : Algue rouge au goût de noisette. → [Chèvre, petits pois, algues et ciboulette de Maxime Bouttier](fiche:siphon-chevre-bouttier)
