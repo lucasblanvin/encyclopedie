@@ -38,7 +38,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Nimono** : Mijoté japonais. → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
 - **Niter kibbeh** : Beurre clarifié épicé. → [Le berbéré](fiche:berbere)
 - **Nixtamal** : Maïs cuit à la chaux, prêt à moudre. → [Le Mexique](fiche:mexique)
-- **Noix** : Muscle de la Saint-Jacques. → [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
+- **Noix** : Muscle de la Saint-Jacques. → [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques), [Noix de Saint-Jacques marinées au gingembre confit de Julien Perrodin](fiche:saint-jacques-gingembre-perrodin)
 - **Noix de farce** : Petite boule pochée pour goûter. → [Le quatre-épices](fiche:quatre-epices)
 - **Noix pâtissière** (en : *knuckle, thick flank*) : Muscle du cuisseau, à rôtir ou à détailler en escalopes. → [Le veau](fiche:veau)
 - **Non-conformité** : Écart à une règle ou à une limite. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)

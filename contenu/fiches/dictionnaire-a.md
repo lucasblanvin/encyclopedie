@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 121 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 123 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -26,8 +26,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **À l'anglaise** : Cuisson à l'eau bouillante salée (légumes) ; panure à l'anglaise : farine, œuf battu, chapelure. → [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise), [Chèvre, petits pois, algues et ciboulette de Maxime Bouttier](fiche:siphon-chevre-bouttier), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
 - **À l'étouffée** : Cuisson à couvert, dans peu de liquide. → [Cuisiner léger et sain](fiche:cuisine-sante)
 - **À la bretonne** (en : *à la bretonne, with white beans*) : Garniture de haricots blancs. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
+- **À la Chambord** : Apprêt ancien d'un grand poisson farci et braisé au vin rouge. → [Christophe Hay](fiche:christophe-hay)
 - **À la grecque** : Légumes cuits dans une nage à l'huile d'olive, citron et coriandre en grains. → [Les graines de coriandre](fiche:graines-coriandre), [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
 - **À la nappe** : Jusqu'à ce que la crème couvre la spatule. → [Crème anglaise](fiche:creme-anglaise)
+- **À la normande** : Apprêt à la crème, souvent au cidre ou aux pommes. → [La cuisine de Normandie](fiche:cuisine-normandie)
 - **À la parisienne** : De pâte à choux. → [Les gnocchis : pommes de terre, à la romaine, à la parisienne](fiche:gnocchis)
 - **A la plancha** : Cuit sur plaque très chaude. → [L'Espagne](fiche:espagne)
 - **À la romaine** : De semoule. → [Les gnocchis : pommes de terre, à la romaine, à la parisienne](fiche:gnocchis)
@@ -58,7 +60,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ahumado** : Fumé. → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Aide culinaire** : Produit qui facilite une préparation (fond, roux). → [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
 - **Aiguillette** : Petit filet sous le blanc. → [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue), [Préparer un canard : magrets, cuisses, aiguillettes, carcasse](fiche:preparer-canard)
-- **Aiguillettes** : Tranches fines de magret. → [Découper une volaille cuite : poulet rôti, canard, en cuisine ou en salle](fiche:decouper-volaille-cuite)
+- **Aiguillettes** : Fines tranches de filet de volaille. → [Caneton rouennais à la presse](fiche:caneton-rouennais-presse), [Découper une volaille cuite : poulet rôti, canard, en cuisine ou en salle](fiche:decouper-volaille-cuite)
 - **Ail des ours** (en : *wild garlic, ramsons*) : *Allium ursinum*, ail sauvage des sous-bois. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages), [Tartare de veau au petit-lait, ail des ours et lamier](fiche:tartare-veau-sailly)
 - **Aile de raie** : Nageoire pectorale de la raie. → [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
 - **Ailerons** (en : *wing tips*) : Extrémités des ailes. → [Fond blanc de volaille](fiche:fond-blanc-volaille)
@@ -112,7 +114,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Appellation** : Nom qui désigne une garniture ou une préparation précise. → [Les garnitures et appellations classiques](fiche:garnitures-classiques)
 - **Appertisation** : Stérilisation en récipient fermé. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Les conserves et l'appertisation](fiche:conserves-appertisation), [Conserves en bocaux : stériliser sans risque](fiche:conserves-bocaux), [Les procédés de conservation](fiche:procedes-conservation)
 - **Appoint** : Degré de cuisson d'une viande ([modes de cuisson](fiche:modes-de-cuisson)). → [Contrôler la cuisson d'une viande : appoints, toucher, sonde, repos](fiche:controler-cuisson-viande), [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
-- **Apprêt** : Dernière pousse avant cuisson. → [Les levures et poudres levantes](fiche:levures-poudres-levantes), [La panification, étape par étape](fiche:panification-etapes)
+- **Apprêt** : Dernière pousse avant cuisson. → [Kouign-amann de Jérémie Le Calvez](fiche:kouign-amann-le-calvez), [Les levures et poudres levantes](fiche:levures-poudres-levantes), [La panification, étape par étape](fiche:panification-etapes)
 - **Aquafaba** (en : *aquafaba*) : Eau de cuisson des pois chiches, émulsifiant végétal. → [Comprendre les émulsions : pourquoi une sauce tient, tranche et se rattrape](fiche:comprendre-emulsions), [Les légumineuses sèches (légumes secs)](fiche:legumineuses), [Tofu, aquafaba et protéines végétales](fiche:proteines-vegetales)
 - **Araignée** : Écumoire en fil métallique. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire)
 - **Ardence** : Sensation de piquant dans la gorge. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)

@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 265 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 269 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -24,6 +24,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cadre** : Moule sans fond pour couler une masse. → [Les caramels : mous, au beurre salé, durs](fiche:caramels-confiserie), [L'opéra](fiche:opera)
 - **Cadrer** : Couler une masse dans un cadre pour la découper. → [Les ganaches : de pâtisserie et de confiserie](fiche:ganache-chocolat)
 - **Café Touba** : Café sénégalais au poivre de Selim. → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
+- **Cagouille** : Escargot, en charentais. → [La cuisine du Poitou et des Charentes](fiche:cuisine-poitou-charentes)
 - **Caïeu** ou **gousse d'ail** (en : *clove*) : Chacune des parties d'une tête d'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Caillage acide** : Coagulation par un acide, sans présure. → [Le paneer et les fromages frais du monde](fiche:paneer)
 - **Caillé lactique** (en : *lactic curd*) : Caillé obtenu surtout par l'acidification du lait, lent et friable. → [Le brie de Melun (AOP)](fiche:brie-de-melun)
@@ -46,6 +47,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Carbonnade** : Bœuf braisé à la bière. → [Carbonnades flamandes de Gerald Watelet](fiche:carbonnade-watelet)
 - **Carbonnades** : Bœuf braisé à la bière, en Belgique et dans le Nord. → [Gerald Watelet](fiche:gerald-watelet)
 - **Carcasse** (en : *carcass*) : Squelette de la volaille après découpe. → [Fond blanc de volaille](fiche:fond-blanc-volaille), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
+- **Carnassier** : Poisson prédateur. → [Brochet au beurre blanc](fiche:brochet-beurre-blanc), [Christophe Hay](fiche:christophe-hay)
 - **Carpaccio** : Tranches très fines de produit cru. → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
 - **Carré** : Série de côtes avec la noix. → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
 - **Cartouche** : Disque de papier sulfurisé posé sur une préparation. → [Papillote, étuver et glacer : les cuissons à l'étouffée](fiche:papillote-etuver)
@@ -106,7 +108,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chaud-froid** : Sauce nappante prise à la gelée, pour pièces froides. → [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Les gélifiants : gélatine, agar-agar, pectine](fiche:gelifiants), [Les pièces froides et le chaud-froid](fiche:pieces-froides)
 - **Chaudière** : Grande cuve en cuivre. → [L'emmentaler (AOP suisse)](fiche:emmentaler)
 - **Cheddaring** : Empilage et retournement des blocs de caillé. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
-- **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier), [Romain Meder](fiche:romain-meder)
+- **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier), [Julien Perrodin](fiche:julien-perrodin), [Romain Meder](fiche:romain-meder)
 - **Cheminée** : Trou dans la croûte qui laisse sortir la vapeur. → [Frédéric Le Guen-Geffroy](fiche:frederic-le-guen-geffroy), [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Pâté en croûte à la prunelle de Troyes de Baptiste Gautier](fiche:pate-croute-prunelle-gautier), [Le pâté en croûte : pâte, farce, montage, cuisson, gelée](fiche:pate-en-croute)
 - **Chemiser** : Tapisser un moule. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces), [Crème renversée au caramel](fiche:creme-caramel), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Monter un entremets : à l'endroit, à l'envers, en cadre](fiche:monter-entremets)
 - **Chéneau** : Gouttière, ici en bois d'épicéa, où s'égouttent les fourmes. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
@@ -143,7 +145,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Citrouille** (en : *pumpkin*) : Courge ronde de l'espèce *Cucurbita pepo*. → [Les courges](fiche:courges-produit)
 - **Civet** (en : *civet, game stew*) : Ragoût au vin rouge lié au sang. → [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit), [Lier aux protéines : jaunes et crème, sang, corail, foie](fiche:liaisons-proteines)
 - **Clafoutis** : Pâte d'œufs, de farine et de lait cuite sur des cerises. → [Les gâteaux de famille : clafoutis, far, flans aux fruits](fiche:gateaux-de-famille)
-- **Claire** (en : *claire, oyster pond*) : Bassin d'affinage peu profond. → [Les huîtres](fiche:les-huitres)
+- **Claire** (en : *claire, oyster pond*) : Bassin peu profond où l'on affine les huîtres. → [La cuisine du Poitou et des Charentes](fiche:cuisine-poitou-charentes), [Les huîtres](fiche:les-huitres)
 - **Clarifier** (en : *to clarify*) : Rendre limpide (beurre, consommé). → [Le consommé blanc et le consommé clarifié](fiche:consomme), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [L'œuf de poule](fiche:oeuf), [Tartare de langoustines, fine gelée et tête croustillante de Christopher Coutanceau](fiche:tartare-langoustines-coutanceau)
 - **Clavelin** : Bouteille de 62 cL du vin jaune. → [La cuisine de Franche-Comté](fiche:cuisine-franche-comte), [Romuald Fassenet](fiche:romuald-fassenet)
 - **Clé** : Ouverture de la buée d'un four ventilé (ouverte : on sèche). → [Biscuit Joconde, dacquoise et biscuits meringués](fiche:biscuits-joconde-dacquoise)
@@ -166,6 +168,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Combawa** (en : *makrut lime*) : Agrume dont les feuilles parfument. → [Bouillon de légumes aromatique](fiche:bouillon-legumes)
 - **Commis** : Cuisinier débutant de la brigade, qui assiste un chef de partie. → [La brigade de cuisine](fiche:brigade)
 - **Compagnon du Tour de France** : Artisan formé en voyageant d'atelier en atelier dans une association de compagnonnage. → [Éric Kayser](fiche:eric-kayser)
+- **Compagnonnage** : Formation par le voyage de maison en maison, auprès de maîtres. → [Julien Perrodin](fiche:julien-perrodin)
 - **Compagnons du Devoir** : Association qui forme des artisans par le voyage (« tour de France ») et le travail en entreprise. → [Joël Robuchon](fiche:joel-robuchon)
 - **Composés polaires** : Produits de dégradation de l'huile. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire), [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
 - **Compote** : Fruits cuits avec du sucre jusqu'à fondre. → [Tarte aux pommes (façon CAP)](fiche:tarte-aux-pommes)
@@ -208,7 +211,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Courge d'hiver** (en : *winter squash*) : Courge récoltée mûre, à peau dure, qui se conserve. → [Les courges](fiche:courges-produit)
 - **Couronne** : Anneau de pâte à choux. → [Le Paris-Brest](fiche:paris-brest), [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
 - **Court mouillement** : Liquide à mi-hauteur. → [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson), [Waterzoï de poissons](fiche:waterzoi)
-- **Court-bouillon** (en : *court bouillon*) : Liquide aromatique (eau, vin ou vinaigre, légumes, aromates) pour pocher poissons et crustacés. → [Cervelle de veau au beurre noisette](fiche:cervelle-beurre-noisette), [Les court-bouillons et la nage](fiche:court-bouillon-nage)
+- **Court-bouillon** (en : *court bouillon*) : Liquide aromatique (eau, vin ou vinaigre, légumes, aromates) pour pocher poissons et crustacés. → [Brochet au beurre blanc](fiche:brochet-beurre-blanc), [Cervelle de veau au beurre noisette](fiche:cervelle-beurre-noisette), [Les court-bouillons et la nage](fiche:court-bouillon-nage)
 - **Couscoussier** (en : *couscoussier, couscous steamer*) : Marmite surmontée d'un panier vapeur. → [Cuire les céréales et les graines : couscous, boulgour, quinoa, polenta, sarrasin, épeautre](fiche:cereales-graines-cuisson), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Coût matière** : Coût des denrées d'un plat. → [Gérer et réduire les pertes](fiche:gerer-les-pertes)
 - **Couteau à tourner** : Petit couteau à lame courbe. → [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
@@ -234,6 +237,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Crémer** : Travailler beurre et sucre jusqu'à obtenir une texture lisse et légère, comme une crème ; aussi : ajouter de la crème. → [Cakes et quatre-quarts : les pâtes crémées](fiche:cakes-quatre-quarts), [La crème au beurre](fiche:creme-au-beurre)
 - **Crémeux** : Crème anglaise émulsionnée avec du chocolat, parfois gélifiée. → [Ganaches montées et crémeux au chocolat](fiche:ganaches-montees-cremeux)
 - **Créole** : Riz cuit à grande eau. → [La cuisson du riz : créole, pilaf, risotto, riz japonais, riz au lait](fiche:cuisson-riz)
+- **Crêpes du couvent** : Crêpes garnies de fruits pris dans la pâte (Escoffier). → [Crêpes à la normande](fiche:crepes-normandes)
 - **Crépine** : Membrane graisseuse en dentelle (porc). → [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)
 - **Crépinette** : Galette de farce enveloppée de crépine. → [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)
 - **Criaderas** : Rangées de fûts au-dessus de la solera. → [Le vinaigre de Xérès (Vinagre de Jerez, AOP)](fiche:vinaigre-xeres)

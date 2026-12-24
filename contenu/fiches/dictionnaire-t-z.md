@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 179 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 182 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -58,6 +58,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Test de vieillissement** : Analyse d'un produit gardé jusqu'à sa date limite. → [Pasteuriser et refroidir sous vide : couples temps-température, durées de vie](fiche:pasteuriser-sous-vide)
 - **Test du doigt** : Pression légère qui montre si la pâte est prête. → [Pain de campagne d'Éric Kayser](fiche:pain-campagne-kayser)
 - **Tête** : Chapeau du champignon. → [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons)
+- **Teurgoule** : Riz au lait cuit très longtemps au four, à la cannelle. → [La cuisine de Normandie](fiche:cuisine-normandie), [Teurgoule](fiche:teurgoule)
 - **Thali** : Plateau-repas de petits bols. → [L'Inde](fiche:inde)
 - **Thériaque** : Ancien remède à base de nombreux ingrédients. → [Le ras el hanout](fiche:ras-el-hanout)
 - **Thermisé** : Chauffé doucement, moins que pasteurisé. → [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
@@ -68,7 +69,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Thymoquinone** : Molécule principale des graines. → [La nigelle](fiche:nigelle)
 - **TIAC** : Toxi-infection alimentaire collective. → [Traiteur, buffets et cocktails](fiche:traiteur-buffets)
 - **Tian** : Gratin de légumes provençal. → [Les herbes de Provence](fiche:herbes-de-provence)
-- **Timbale** (en : *timbale, deep serving dish*) : Récipient creux et rond de service. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Coupes glacées : pêche Melba, poire Hélène, Dame blanche](fiche:coupes-peche-melba), [Œufs brouillés](fiche:oeufs-brouilles)
+- **Timbale** (en : *timbale, deep serving dish*) : Récipient creux et rond de service. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Coupes glacées : pêche Melba, poire Hélène, Dame blanche](fiche:coupes-peche-melba), [Matelote d'anguille au vin rouge](fiche:matelote-anguille), [Œufs brouillés](fiche:oeufs-brouilles)
 - **Tire d'érable** : Sirop cuit figé sur la neige. → [Le sirop d'érable et les autres sirops (agave, riz, datte)](fiche:sirop-erable)
 - **Tisane** : Boisson de plantes, préparée par infusion, décoction ou macération. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **TMS** : Troubles musculosquelettiques (douleurs du dos, des épaules, des poignets). → [La sécurité au travail en cuisine](fiche:securite-cuisine)
@@ -86,7 +87,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tomme noire** : Tomme des Pyrénées enrobée de noir, au lait pasteurisé. → [La tomme des Pyrénées (IGP)](fiche:tomme-des-pyrenees)
 - **Tonnelet** : Petit tonneau ; forme du charolais. → [Le charolais (AOP)](fiche:charolais-fromage)
 - **Top Chef** : Concours télévisé de cuisine (M6). → [Stéphanie Le Quellec](fiche:stephanie-le-quellec)
-- **Toque** : Coiffe du cuisinier, qui fait partie de la tenue et retient les cheveux. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
+- **Toque** : Coiffe du cuisinier, qui fait partie de la tenue et retient les cheveux. → [Olivier Roellinger](fiche:olivier-roellinger), [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
 - **Torchon** : Foie gras roulé dans un linge et poché. → [Déveiner un foie gras et le préparer : terrine, escalopes poêlées](fiche:deveiner-foie-gras)
 - **Torréfaction** : Cuisson des grains verts. → [Le café](fiche:le-cafe)
 - **Torréfier** (en : *to toast*) : Chauffer à sec pour développer les arômes. → [Les épices de base du cuisinier](fiche:epices-bases), [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux), [Les huiles de noix, de noisette et autres huiles de finition](fiche:huiles-noix-noisette), [Pralinés, gianduja et pâtes de fruits secs](fiche:pralines-gianduja)
@@ -94,6 +95,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tortilla** : Omelette épaisse aux pommes de terre (Espagne). → [Omelettes et œufs brouillés](fiche:omelettes-oeufs-brouilles)
 - **Tour double** : Pliage en quatre. → [Pains au chocolat de Cédric Grolet](fiche:pain-au-chocolat-grolet), [Pâte feuilletée](fiche:pate-feuilletee)
 - **Tour simple** : Pliage en trois. → [Pâte feuilletée](fiche:pate-feuilletee), [La pâte levée feuilletée : détrempe, beurrage, tours](fiche:pate-levee-feuilletee)
+- **Tourage** : Enfermer du beurre dans une pâte et la plier en tours. → [Kouign-amann de Jérémie Le Calvez](fiche:kouign-amann-le-calvez)
 - **Tourer** : Faire les tours. → [Croissants d'Éric Kayser](fiche:croissant-kayser)
 - **Tournedos** : Tranche épaisse du cœur du filet de bœuf. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Tourner** : Tailler en forme régulière ([tourner](fiche:tourner-legumes)). → [Les garnitures et appellations classiques](fiche:garnitures-classiques), [Navarin d'agneau printanier](fiche:navarin-printanier), [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
@@ -115,6 +117,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Trier** : Retirer les parties abîmées. → [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro)
 - **Trimoline** : Nom courant du sucre inverti. → [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)
 - **Tripier** (en : *tripe butcher, offal butcher*) : Commerçant spécialisé dans les abats. → [Les abats](fiche:abats)
+- **Tripière** : Marmite en terre à col étroit, faite pour les tripes. → [Tripes à la mode de Caen](fiche:tripes-mode-caen)
 - **Triple-crème** (en : *triple-cream*) : Fromage enrichi en crème, avec au moins 75 % de matière grasse sur l'extrait sec selon l'usage courant (repère du manuel). → [Le brillat-savarin (IGP)](fiche:brillat-savarin)
 - **Triploïde** (en : *triploid oyster*) : Huître stérile d'écloserie. → [Les huîtres](fiche:les-huitres)
 - **Trognon** (en : *core*) : Partie centrale dure du chou. → [Les choux](fiche:choux), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
@@ -122,7 +125,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Trompette-de-la-mort** (en : *black trumpet, horn of plenty*) : Champignon noir en entonnoir. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Tronçon** (en : *tronçon, cross-section of flatfish*) : Morceau de gros poisson plat avec l'arête. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons), [Les taillages des légumes](fiche:taillages-legumes), [Waterzoï de poissons](fiche:waterzoi)
 - **Tronçonner** : Couper en tronçons. → [Homard à l'américaine](fiche:homard-americaine)
-- **Trou normand** : Pause glacée arrosée d'eau-de-vie. → [Sorbets, granités, marquises et spooms](fiche:sorbets-granites)
+- **Trou normand** : Verre de calvados pris au milieu du repas. → [La cuisine de Normandie](fiche:cuisine-normandie), [Sorbets, granités, marquises et spooms](fiche:sorbets-granites)
 - **Truffade** : Pommes de terre à la tome fondue (Auvergne). → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
 - **Truffé** (en : *truffled*) : Garni ou parfumé de truffe. → [Les truffes](fiche:truffes-produit)
 - **Trufficulture** (en : *truffle farming*) : Culture de la truffe. → [Les truffes](fiche:truffes-produit)

@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 87 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -57,7 +57,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dépouiller** (en : *to skim a sauce*) : Retirer la peau d'un poisson ; retirer les impuretés d'une sauce. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace), [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets), [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
 - **Dérober** (en : *to peel broad beans*) : Retirer la peau des fèves après un court blanchiment. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Dés** : Cubes réguliers ; selon la taille : brunoise, macédoine, mirepoix. → [Les taillages des légumes](fiche:taillages-legumes)
-- **Désarêter** : Retirer les arêtes à la pince. → [Truite fumée maison de Romain Meder](fiche:truite-fumee-meder), [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
+- **Désarêter** : Retirer les arêtes. → [Christophe Hay](fiche:christophe-hay), [Truite fumée maison de Romain Meder](fiche:truite-fumee-meder), [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
 - **Désosser** : Retirer les os d'une pièce de viande ou de volaille sans abîmer la chair. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
 - **Dessaler** (en : *to desalt*) : Faire tremper pour retirer le sel. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles), [Les algues](fiche:les-algues), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Dessécher** : Évaporer l'eau sur le feu (panade, purée). → [Nougats et nougatine](fiche:nougats-nougatine), [Pâte à choux](fiche:pate-a-choux), [Purée de pommes de terre (Joël Robuchon)](fiche:puree-robuchon), [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
@@ -66,12 +66,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Détalonné** : Aux bords légèrement arrondis. → [Le saint-nectaire (AOP)](fiche:saint-nectaire)
 - **Détendre** : Rendre une préparation plus souple ou plus fluide en ajoutant un liquide (lait, fond, crème). → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Détergent** : Produit qui nettoie. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
-- **Détrempe** : Pâte de base. → [Croissants d'Éric Kayser](fiche:croissant-kayser), [Pâte feuilletée](fiche:pate-feuilletee), [La pâte levée feuilletée : détrempe, beurrage, tours](fiche:pate-levee-feuilletee)
+- **Détrempe** : Pâte de base. → [Croissants d'Éric Kayser](fiche:croissant-kayser), [Kouign-amann de Jérémie Le Calvez](fiche:kouign-amann-le-calvez), [Pâte feuilletée](fiche:pate-feuilletee), [La pâte levée feuilletée : détrempe, beurrage, tours](fiche:pate-levee-feuilletee)
 - **Déveiner** : Retirer les veines du foie gras. → [Déveiner un foie gras et le préparer : terrine, escalopes poêlées](fiche:deveiner-foie-gras)
 - **Dextrose** : Glucose en poudre cristallisé, très anticongélant. → [Équilibrer une glace : sucres, extrait sec, PAC et POD](fiche:equilibrer-glaces)
 - **DGCCRF** : Direction générale de la concurrence, de la consommation et de la répression des fraudes. → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Dhania** : Coriandre (hindi). → [Les graines de coriandre](fiche:graines-coriandre)
 - **Dibs rumman** : Nom arabe de la mélasse de grenade. → [La mélasse de grenade](fiche:melasse-grenade)
+- **Dieppoise** : Garniture de moules et de crevettes. → [Sole dieppoise](fiche:sole-dieppoise)
 - **Dill** : Aneth (anglais). → [Les graines d'aneth](fiche:graines-aneth)
 - **Diplomate** : Pâtissière gélifiée allégée de crème fouettée. → [Les crèmes légères : mousseline, diplomate, chiboust](fiche:cremes-legeres)
 - **Djar** : Poivre de Selim (wolof). → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)

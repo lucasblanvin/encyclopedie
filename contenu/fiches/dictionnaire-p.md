@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 240 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 244 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -36,6 +36,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Paner à l'anglaise** : Farine, œuf battu, chapelure. → [Les appareils à croquettes, à soufflés et à beignets](fiche:appareils-croquettes-souffles)
 - **Panko** : Chapelure japonaise en grosses miettes. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober)
 - **Pans de bois** : Maisons à colombages du vieux Troyes. → [Baptiste Gautier](fiche:baptiste-gautier)
+- **Panse, bonnet, feuillet, caillette** : Les quatre estomacs du bœuf. → [Tripes à la mode de Caen](fiche:tripes-mode-caen)
 - **Papaïne** (en : *papain*) : Enzyme de la papaye. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Papillote** : Enveloppe de papier où cuit un aliment. → [Papillote, étuver et glacer : les cuissons à l'étouffée](fiche:papillote-etuver)
 - **Paquet hygiène** : Ensemble des règlements européens sur l'hygiène des aliments. → [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
@@ -158,7 +159,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pissenlit** (en : *dandelion*) : Feuilles amères de printemps. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Pistoles**, **callets** : Pastilles de chocolat. → [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
 - **Pistou** : Sauce provençale au basilic, sans pignons. → [Le basilic](fiche:basilic)
-- **Pithiviers** : Feuilleté rond garni de crème d'amande. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
+- **Pithiviers** : Feuilleté rond garni de crème d'amande. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane), [La cuisine du Val de Loire](fiche:cuisine-val-de-loire)
 - **Placenta** : Membrane blanche intérieure, la plus piquante. → [Les piments](fiche:les-piments), [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments)
 - **Plágano** : Érable sycomore (*Acer pseudoplatanus*). → [Le cabrales (AOP)](fiche:cabrales)
 - **Plancha** : Plaque de cuisson. → [L'halloumi (AOP de Chypre)](fiche:halloumi), [Wok et plancha : sauter à très haute température](fiche:wok-plancha)
@@ -189,6 +190,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pointe** : Morceau gras de l'échine du porc (repère du manuel). → [Rillettes de porc, dans l'esprit d'Arnaud Nicolas](fiche:rillettes-esprit-nicolas)
 - **Pointe de couteau** : Très petite quantité de poudre. → [Le piment de Cayenne](fiche:piment-cayenne)
 - **Poisson bleu** (en : *oily fish*) : Poisson gras de pleine eau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
+- **Poisson d'eau douce** : Poisson de rivière, de lac ou d'étang. → [Christophe Hay](fiche:christophe-hay)
 - **Poisson plat** (en : *flatfish*) : Poisson à quatre filets. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Poisson rond** (en : *roundfish*) : Poisson à deux filets. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Poissonnière** : Marmite longue à grille pour pocher un poisson entier. → [Les court-bouillons et la nage](fiche:court-bouillon-nage)
@@ -232,7 +234,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pré-dessert** : Petite assiette avant le dessert. → [Le dessert à l'assiette : composer, dresser, envoyer](fiche:dessert-a-l-assiette)
 - **Précuire** : Cuire partiellement à l'avance. → [La cuisson des pâtes : al dente, eau, sel, finir dans la sauce](fiche:cuisson-pates)
 - **Prédominance lactique** : Caillé obtenu surtout par l'acidification. → [Le soumaintrain (IGP)](fiche:soumaintrain)
+- **Préfou** : Pain à l'ail vendéen. → [La cuisine du pays nantais et de Vendée](fiche:cuisine-pays-nantais)
 - **Prérequis** : Bonnes pratiques de base, sans lesquelles le plan HACCP ne tient pas. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp)
+- **Presse à canard** : Appareil à vis qui écrase la carcasse. → [Caneton rouennais à la presse](fiche:caneton-rouennais-presse)
 - **Presse-purée** : Ustensile qui écrase en filaments. → [Gnocchis de pommes de terre de Thomas Keller](fiche:gnocchis-keller)
 - **Presse-tome** : Presse pour égoutter la tome. → [Le salers (AOP)](fiche:salers)
 - **Pression à froid** : Extraction mécanique sans chauffer. → [Les huiles : choisir, cuire, conserver](fiche:les-huiles)

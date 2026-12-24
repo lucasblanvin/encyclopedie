@@ -64,7 +64,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Saunerie** : Fabrication du sel par ébullition. → [Les sels du monde (Maldon, sel rose, kala namak, sels fumés…)](fiche:sels-du-monde)
 - **Saunf** : Fenouil (hindi). → [Les graines de fenouil](fiche:graines-fenouil)
 - **Sauté** : Ragoût de pièces de viande saisies puis cuites dans une sauce (sauté de veau) ; aussi : cuit à feu vif dans une sauteuse. → [Sauter et sauter-déglacer](fiche:sauter)
-- **Sauter** : Cuire vivement dans peu de matière grasse. → [Foie de veau à l'anglaise](fiche:foie-veau-anglaise)
+- **Sauter** : Cuire vivement dans peu de matière grasse. → [Crêpes à la normande](fiche:crepes-normandes), [Foie de veau à l'anglaise](fiche:foie-veau-anglaise)
 - **Sauteuse** : Récipient à bords évasés. → [Sauter et sauter-déglacer](fiche:sauter)
 - **Sautoir** : Récipient à bords droits. → [Sauter et sauter-déglacer](fiche:sauter)
 - **Savagnin** : Cépage blanc du Jura. → [Poulet au vin jaune et aux morilles de Romuald Fassenet](fiche:poulet-vin-jaune-fassenet), [Romuald Fassenet](fiche:romuald-fassenet)

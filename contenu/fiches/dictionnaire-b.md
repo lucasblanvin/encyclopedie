@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 137 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 142 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -59,17 +59,18 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bergamote** : Agrume dont l'essence parfume le bonbon de Nancy. → [La cuisine de Lorraine](fiche:cuisine-lorraine)
 - **Berthoud** : Plat chablaisien d'abondance fondu. → [L'abondance (AOP)](fiche:abondance)
 - **Beurrage** : Enfermer le beurre dans la détrempe. → [Pâte feuilletée](fiche:pate-feuilletee)
-- **Beurre blanc** : Réduction d'échalote, de vin blanc et de vinaigre, montée au beurre froid. → [Le beurre blanc](fiche:beurre-blanc)
+- **Beurre blanc** : Réduction d'échalote, de vin blanc et de vinaigre, montée au beurre froid. → [Le beurre blanc](fiche:beurre-blanc), [Brochet au beurre blanc](fiche:brochet-beurre-blanc)
 - **Beurre clarifié** (en : *clarified butter*) : Beurre sans eau ni petit-lait. → [Les beurres composés, clarifiés et cuits](fiche:beurres-composes), [Madeleines, financiers et petits moelleux](fiche:madeleines-financiers), [Les roux (blanc, blond, brun)](fiche:roux), [La sauce hollandaise et ses dérivées](fiche:sauce-hollandaise)
 - **Beurre clarifié** (en : *clarified butter*) ; **ghee** : Beurre clarifié cuit plus longuement, de la cuisine indienne. → [Le beurre et les matières grasses](fiche:beurre-matieres-grasses)
 - **Beurre de tonka** : Matière grasse de la fève. → [La fève tonka](fiche:feve-tonka)
 - **Beurre de tourage** : Beurre sec et plastique pour feuilleter. → [La pâte levée feuilletée : détrempe, beurrage, tours](fiche:pate-levee-feuilletee)
-- **Beurre manié** : Beurre mélangé à froid avec de la farine, ajouté en fin de cuisson pour lier rapidement une sauce. → [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants), [Les roux (blanc, blond, brun)](fiche:roux)
+- **Beurre manié** : Beurre mélangé à froid avec de la farine, ajouté en fin de cuisson pour lier rapidement une sauce. → [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants), [Matelote d'anguille au vin rouge](fiche:matelote-anguille), [Les roux (blanc, blond, brun)](fiche:roux)
 - **Beurre nantais** : Beurre blanc à la crème. → [Le beurre blanc](fiche:beurre-blanc)
 - **Beurre noisette** : Beurre cuit jusqu'à couleur et odeur de noisette. → [Les beurres composés, clarifiés et cuits](fiche:beurres-composes), [Cervelle de veau au beurre noisette](fiche:cervelle-beurre-noisette), [Madeleines, financiers et petits moelleux](fiche:madeleines-financiers), [La sauge](fiche:sauge)
 - **Beurre pommade** : Beurre ramolli, crémeux. → [Les beurres composés, clarifiés et cuits](fiche:beurres-composes), [La crème au beurre](fiche:creme-au-beurre), [Pâte sucrée, pâte sablée et sablé breton](fiche:pate-sucree-sablee)
 - **Beurre rouge** : Version au vin rouge. → [Le beurre blanc](fiche:beurre-blanc)
 - **Bhuna** : Faire revenir jusqu'à ce que l'huile se sépare. → [L'Inde](fiche:inde)
+- **Bib Gourmand** : Distinction Michelin pour une bonne cuisine à prix modéré. → [Julien Perrodin](fiche:julien-perrodin)
 - **Bigarade** (en : *bitter orange, Seville orange*) : Orange amère. → [Les agrumes](fiche:agrumes-produit)
 - **Bilig** : Crêpière bretonne en fonte. → [Pâtes à crêpes, à gaufres, à beignets et à frire](fiche:pate-crepes-frire)
 - **Biocide** : Produit qui détruit des organismes vivants (désinfectants). → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
@@ -91,6 +92,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Blanchir** (en : *to blanch*) : Plonger dans l'eau bouillante (ou départ à froid) puis rafraîchir ; ou fouetter jaunes et sucre. → [Les biscuits à œufs séparés : à la cuillère, de Savoie, roulé](fiche:biscuits), [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise), [Crème pâtissière et ses dérivées](fiche:creme-patissiere), [Fond blanc de volaille](fiche:fond-blanc-volaille)
 - **Blanchir des lardons** : Les cuire départ eau froide pour retirer sel et impuretés. → [Quiche lorraine](fiche:quiche-lorraine)
 - **Blanquette** : Ragoût blanc : viande cuite dans un fond blanc, sans coloration, liée à la crème et aux jaunes. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
+- **Blé noir** : Sarrasin, plante dont la graine donne une farine sans gluten. → [La cuisine de Bretagne](fiche:cuisine-bretagne)
 - **Bloom** : Mesure de la force d'une gélatine. → [Les crèmes légères : mousseline, diplomate, chiboust](fiche:cremes-legeres), [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants), [Les guimauves](fiche:guimauves)
 - **Blue Stilton** / **White Stilton** : Bleu / non persillé. → [Le stilton (AOP)](fiche:stilton)
 - **Boerenkaas** : Fromage de ferme au lait cru. → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
@@ -109,12 +111,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bordelaise** (en : *à la bordelaise*) : Cèpes sautés à l'échalote ou à l'ail et au persil. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Botteler** (en : *to bundle*) : Lier en botte (asperges, herbes). → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Botulisme** : Intoxication grave par la toxine d'une bactérie qui se développe sans air. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Les procédés de conservation](fiche:procedes-conservation), [Sel, nitrite et sécurité en charcuterie](fiche:sel-nitrite)
+- **Bouchot** : Pieu planté en mer sur lequel on élève les moules. → [Mouclade charentaise](fiche:mouclade)
 - **Bouillon** (en : *broth*) : Liquide de cuisson aromatique, souvent servi tel quel. → [Bouillon de légumes aromatique](fiche:bouillon-legumes)
 - **Boulgour** (en : *bulgur*) : Blé concassé précuit. → [Cuire les céréales et les graines : couscous, boulgour, quinoa, polenta, sarrasin, épeautre](fiche:cereales-graines-cuisson), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Bouquet garni** : Fagot d'herbes ficelé. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france)
 - **Bouquet**, **sommité** (en : *floret*) : Petite partie de la tête d'un chou-fleur ou d'un brocoli. → [Les choux](fiche:choux)
 - **Bouquetière** : Légumes dressés en bouquets. → [Les garnitures et appellations classiques](fiche:garnitures-classiques)
 - **Bourdaloue** : Tarte poires et crème d'amande. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
+- **Bourdelot** : Pomme entière cuite dans une pâte. → [La cuisine de Normandie](fiche:cuisine-normandie)
 - **Bourrache** (en : *borage*) : Fleur bleue au goût d'huître et de concombre. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Bourriche** (en : *oyster basket*) : Panier de transport des huîtres. → [Les huîtres](fiche:les-huitres)
 - **Bout terreux** : Base du pied, à couper. → [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons)
@@ -139,6 +143,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bromélaïne** (en : *bromelain*) : Enzyme de l'ananas qui coupe les protéines. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit), [Préparer les fruits : ananas, mangue, grenade, passion, kiwi, agrumes, fruits à noyau](fiche:preparer-fruits)
 - **Brouiller** : Cuire des œufs battus en remuant. → [Œufs brouillés](fiche:oeufs-brouilles)
 - **Brousse** : Fromage frais provençal obtenu par floculation. → [La brousse du Rove (AOP)](fiche:brousse-du-rove)
+- **Broyé** : Galette au beurre qu'on casse à table. → [La cuisine du Poitou et des Charentes](fiche:cuisine-poitou-charentes)
 - **Brûlure de congélation** : Zones sèches et grisâtres sur un produit mal emballé. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation)
 - **Brunissement enzymatique** (en : *enzymatic browning*) : Brunissement des fruits coupés à l'air. → [Les familles de fruits](fiche:fruits-familles)
 - **Brunoise** : Petits dés de 1 à 3 mm de côté (souvent 2 mm). → [Le consommé blanc et le consommé clarifié](fiche:consomme), [Soupe aux truffes noires VGE (Paul Bocuse)](fiche:soupe-vge-bocuse), [Tartare de veau au petit-lait, ail des ours et lamier](fiche:tartare-veau-sailly), [Les taillages des légumes](fiche:taillages-legumes)
@@ -150,7 +155,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Buron** : Abri d'estive en pierre où l'on fabriquait le fromage. → [Le cantal ou fourme de Cantal (AOP)](fiche:cantal), [Le laguiole (AOP)](fiche:laguiole), [Le salers (AOP)](fiche:salers)
 - **Burrata** : De *burro*, beurre. → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Butternut** (en : *butternut squash*) : Courge musquée en forme de poire, à chair dense. → [Les courges](fiche:courges-produit)
-- **Byssus** : Filaments qui fixent la moule, appelés « barbes ». → [Préparer les coquillages : huîtres, moules, palourdes, coques](fiche:preparer-coquillages)
+- **Byssus** : Filaments qui attachent la moule. → [Mouclade charentaise](fiche:mouclade), [Préparer les coquillages : huîtres, moules, palourdes, coques](fiche:preparer-coquillages)
 
 ## Sources {.sources}
 

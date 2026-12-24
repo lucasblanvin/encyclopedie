@@ -942,19 +942,19 @@ livres:
     chapitres:
     - id: normandie
       titre: Normandie
-      fiches: [paleron-cidre-fouchet, saint-jacques-gingembre-perrodin]
+      fiches: [cuisine-normandie, tripes-mode-caen, caneton-rouennais-presse, sole-dieppoise, paleron-cidre-fouchet, saint-jacques-gingembre-perrodin, crepes-normandes, teurgoule]
     - id: bretagne
       titre: Bretagne
-      fiches: [far-breton-pavoine]
+      fiches: [cuisine-bretagne, kig-ha-farz, kouign-amann-le-calvez, far-breton-pavoine]
     - id: pays-nantais
       titre: Pays nantais et Vendée
-      fiches: []
+      fiches: [cuisine-pays-nantais, brochet-beurre-blanc]
     - id: val-de-loire
       titre: Val de Loire (Anjou, Touraine, Orléanais)
-      fiches: []
+      fiches: [cuisine-val-de-loire, matelote-anguille]
     - id: poitou-charentes
       titre: Poitou et Charentes
-      fiches: []
+      fiches: [cuisine-poitou-charentes, mouclade]
   - id: centre
     titre: Le Centre
     icone: france
@@ -1263,7 +1263,7 @@ livres:
       fiches: [paul-bocuse, freres-troisgros, michel-guerard, alain-chapel]
     - id: chefs-contemporains
       titre: Les contemporains
-      fiches: [joel-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic, raymond-blanc, stephanie-le-quellec, pierre-sang-boyer, yves-camdeborde, christopher-coutanceau, philippe-etchebest, arnaud-lallement, olivier-nasti, romuald-fassenet]
+      fiches: [joel-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic, raymond-blanc, stephanie-le-quellec, pierre-sang-boyer, yves-camdeborde, christopher-coutanceau, philippe-etchebest, arnaud-lallement, olivier-nasti, romuald-fassenet, olivier-roellinger, christophe-hay, julien-perrodin]
     - id: chefs-nouvelle-generation
       titre: La nouvelle génération
       fiches: [romain-meder, frederic-le-guen-geffroy, claire-vallee, maxime-bouttier, olive-davoux, charlotte-bauduret, florent-ladeyn, francois-xavier-sailly, matthias-marc, baptiste-gautier]

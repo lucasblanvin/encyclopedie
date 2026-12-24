@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (23/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; le livre Les techniques est terminé (sauf recettes de chefs en attente de portrait) ; La pâtisserie et la boulangerie › Les bases, Le chocolat, Sucre et confiserie, Glaces et desserts glacés, Entremets, Tartes, choux et gâteaux, Desserts, Boulangerie, Viennoiserie : complètes (sauf recettes de chefs en attente de portrait ou de source, et pains du monde) ; le livre La pâtisserie et la boulangerie est donc terminé ; Les savoir-faire › Charcuterie, Conserves : complètes (sauf recettes d'Olivier Kohen et de Magali Martini, en attente de portrait) ; Fermentation : faite sauf bière, cidre, hydromel et fromagerie maison ; Cuisine moderne : complète ; Cuisine végétale : complète sauf recettes d'Alexandre L'Horphelin et de Baptiste Berger (en attente de portrait) ; Santé et régimes, Traiteur, Rien ne se perd : complètes ; le livre Les savoir-faire est terminé (restent bière, cidre, hydromel, fromagerie maison et deux recettes végétales en attente de portrait) ; La cuisine française › Le répertoire national : complet ; Nord et Est : les cinq provinces ont leur présentation ; Flandre 12 recettes, Champagne 2, Lorraine 3, Alsace 5, Franche-Comté 4 (recettes à compléter quand des sources sont trouvées) ; prochain : L'Ouest (Normandie, Bretagne, pays de la Loire) |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (23/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; le livre Les techniques est terminé (sauf recettes de chefs en attente de portrait) ; La pâtisserie et la boulangerie › Les bases, Le chocolat, Sucre et confiserie, Glaces et desserts glacés, Entremets, Tartes, choux et gâteaux, Desserts, Boulangerie, Viennoiserie : complètes (sauf recettes de chefs en attente de portrait ou de source, et pains du monde) ; le livre La pâtisserie et la boulangerie est donc terminé ; Les savoir-faire › Charcuterie, Conserves : complètes (sauf recettes d'Olivier Kohen et de Magali Martini, en attente de portrait) ; Fermentation : faite sauf bière, cidre, hydromel et fromagerie maison ; Cuisine moderne : complète ; Cuisine végétale : complète sauf recettes d'Alexandre L'Horphelin et de Baptiste Berger (en attente de portrait) ; Santé et régimes, Traiteur, Rien ne se perd : complètes ; le livre Les savoir-faire est terminé (restent bière, cidre, hydromel, fromagerie maison et deux recettes végétales en attente de portrait) ; La cuisine française › Le répertoire national : complet ; Nord et Est : les cinq provinces ont leur présentation ; Flandre 12 recettes, Champagne 2, Lorraine 3, Alsace 5, Franche-Comté 4 (recettes à compléter quand des sources sont trouvées) ; L'Ouest : les cinq provinces ont leur présentation, 11 recettes nouvelles ou refaites (à compléter) ; prochain : Le Centre (Île-de-France, Berry, Bourgogne, Lyonnais, Auvergne, Limousin) |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -508,6 +508,18 @@ Portraits ajoutés : Gerald Watelet (Europe), Florent Ladeyn, François-Xavier S
 
 Portraits ajoutés : Arnaud Lallement, Olivier Nasti, Romuald Fassenet (contemporains), Matthias Marc, Baptiste Gautier (nouvelle génération), Andreas Caminada (Europe).
 
+**La cuisine française › 3. L'Ouest** (inventaire du 24/12/2026)
+
+| Fiches | État |
+| --- | --- |
+| Cinq présentations de province (Normandie, Bretagne, Pays nantais et Vendée, Val de Loire, Poitou et Charentes) | Fait (24/12/2026) |
+| Normandie : tripes à la mode de Caen, sole dieppoise, caneton rouennais à la presse, crêpes à la normande (Escoffier) ; teurgoule (traditionnelle) ; Saint-Jacques de Julien Perrodin (réécrire, fidèle) | Fait (24/12/2026) |
+| Bretagne : kouign-amann de Jérémie Le Calvez (Guide Michelin, référence), kig ha farz (traditionnelle) | Fait (24/12/2026) |
+| Pays nantais : brochet au beurre blanc (traditionnelle) ; Val de Loire : matelote d'anguille (Escoffier) ; Poitou-Charentes : mouclade (Delorme et Boué, référence) | Fait (24/12/2026) |
+| Paleron au cidre de Jordan Fouchet et far de Jean-Marc Pavoine (réécrire, portraits à faire) ; poulet vallée d'Auge, marmite dieppoise, galette, cotriade, gâteau breton, mogettes, gâteau nantais, rillons, pithiviers, chaudrée, farci poitevin, broyé, tourteau fromager | À faire (sources à trouver) |
+
+Portraits ajoutés : Olivier Roellinger, Christophe Hay, Julien Perrodin (contemporains).
+
 ## 2. Cahier des charges — le contenu
 
 | Domaine | Décision |
@@ -557,6 +569,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 24/12/2026 | 4 | Cuisine française › L'Ouest : 5 fiches province, 11 recettes (1 refaite, 10 créées), 3 portraits |
 | 24/12/2026 | 4 | Cuisine française › Champagne et Ardennes, Lorraine, Alsace, Franche-Comté : 4 fiches province, 14 recettes (2 refaites, 12 créées), 6 portraits |
 | 24/12/2026 | 4 | Cuisine française › Flandre, Artois et Picardie : fiche province (nouveau type région), 12 recettes (1 refaite, 11 créées), 3 portraits |
 | 24/12/2026 | 4 | Cuisine française › Répertoire national : 3 techniques refaites, 24 recettes refaites ou créées (Escoffier, chefs), 9 recettes nouvelles (œufs, crustacés, abats), 6 portraits |

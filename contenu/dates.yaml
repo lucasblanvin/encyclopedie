@@ -76,6 +76,7 @@ brigade: {publie: avant-reprise}
 brillat-savarin: {publie: 2026-12-18, revu: 2026-12-19}
 brioches-pains-au-lait: {publie: 2026-12-23, revu: 2026-12-24}
 brocciu: {publie: 2026-12-18, revu: 2026-12-19}
+brochet-beurre-blanc: {publie: 2026-12-24}
 brousse-du-rove: {publie: 2026-12-18, revu: 2026-12-19}
 buri-teriyaki: {publie: avant-reprise}
 burrata: {publie: 2026-12-18, revu: 2026-12-19}
@@ -85,6 +86,7 @@ calendrier-saisons: {publie: avant-reprise}
 calvados-eaux-de-vie-fruits: {publie: avant-reprise}
 camembert-de-normandie: {publie: avant-reprise, revu: 2026-12-18}
 cancoillotte: {publie: 2026-12-18, revu: 2026-12-19}
+caneton-rouennais-presse: {publie: 2026-12-24}
 cannelle: {publie: avant-reprise, revu: 2026-12-19}
 cantal: {publie: 2026-12-18, revu: 2026-12-19}
 capres-cornichons-pickles: {publie: 2026-12-19, revu: 2026-12-20}
@@ -121,6 +123,7 @@ choucroute-garnie: {publie: 2026-12-24}
 choux: {publie: avant-reprise, revu: 2026-12-17}
 choux-bruxelles-ladeyn: {publie: 2026-12-24}
 choux-derives: {publie: 2026-12-23, revu: 2026-12-24}
+christophe-hay: {publie: 2026-12-24}
 christopher-coutanceau: {publie: 2026-12-24}
 ciboulette: {publie: 2026-12-19, revu: 2026-12-20}
 cidres-poires: {publie: avant-reprise}
@@ -178,6 +181,7 @@ creme-patissiere: {publie: avant-reprise, revu: 2026-12-22}
 cremes-glacees: {publie: 2026-12-23, revu: 2026-12-24}
 cremes-legeres: {publie: 2026-12-23, revu: 2026-12-24}
 crepes-beignets-desserts-chauds: {publie: 2026-12-23, revu: 2026-12-24}
+crepes-normandes: {publie: 2026-12-24}
 croissant-kayser: {publie: avant-reprise, revu: 2026-12-23}
 croque-monsieur-brahimi: {publie: avant-reprise, revu: 2026-12-24}
 crottin-de-chavignol: {publie: avant-reprise, revu: 2026-12-18}
@@ -185,12 +189,17 @@ cuire-poissons: {publie: avant-reprise, revu: 2026-12-22}
 cuisine-alsace: {publie: 2026-12-24}
 cuisine-au-feu: {publie: avant-reprise, revu: 2026-12-22}
 cuisine-bourgeoise: {publie: avant-reprise, revu: 2026-12-24}
+cuisine-bretagne: {publie: 2026-12-24}
 cuisine-champagne-ardennes: {publie: 2026-12-24}
 cuisine-flandre-picardie: {publie: 2026-12-24}
 cuisine-franche-comte: {publie: 2026-12-24}
 cuisine-fusion: {publie: avant-reprise, revu: 2026-12-24}
 cuisine-lorraine: {publie: 2026-12-24}
+cuisine-normandie: {publie: 2026-12-24}
+cuisine-pays-nantais: {publie: 2026-12-24}
+cuisine-poitou-charentes: {publie: 2026-12-24}
 cuisine-sante: {publie: avant-reprise, revu: 2026-12-24}
+cuisine-val-de-loire: {publie: 2026-12-24}
 cuisine-vegetale: {publie: avant-reprise, revu: 2026-12-24}
 cuisiner-avec-les-alcools: {publie: avant-reprise}
 cuisiner-les-restes: {publie: 2026-12-24}
@@ -371,10 +380,13 @@ italie: {publie: avant-reprise}
 japon: {publie: avant-reprise}
 jiro-ono: {publie: avant-reprise}
 joel-robuchon: {publie: avant-reprise}
+julien-perrodin: {publie: 2026-12-24}
 jus-de-veau: {publie: avant-reprise, revu: 2026-12-22}
 jus-sirops-limonades: {publie: avant-reprise}
+kig-ha-farz: {publie: 2026-12-24}
 kimchi-maangchi: {publie: avant-reprise, revu: 2026-12-23}
 kombucha-pomme-noma: {publie: avant-reprise, revu: 2026-12-23}
+kouign-amann-le-calvez: {publie: 2026-12-24}
 lactofermenter: {publie: avant-reprise, revu: 2026-12-23}
 laguiole: {publie: 2026-12-18, revu: 2026-12-19}
 lait-creme: {publie: avant-reprise, revu: 2026-12-17}
@@ -438,6 +450,7 @@ maroc: {publie: avant-reprise}
 maroilles: {publie: 2026-12-18, revu: 2026-12-19}
 masoor-dal: {publie: avant-reprise}
 massimo-bottura: {publie: avant-reprise}
+matelote-anguille: {publie: 2026-12-24}
 materiel-cuisine: {publie: avant-reprise}
 matthias-marc: {publie: 2026-12-24}
 maxime-bouttier: {publie: 2026-12-24}
@@ -459,6 +472,7 @@ moqueca-camarao-paim: {publie: avant-reprise}
 morbier: {publie: 2026-12-18, revu: 2026-12-19}
 morteau-briochee-morilles: {publie: 2026-12-24}
 mothais-sur-feuille: {publie: 2026-12-18, revu: 2026-12-19}
+mouclade: {publie: 2026-12-24}
 mouler-enrober-chocolat: {publie: 2026-12-23, revu: 2026-12-24}
 moules-saint-jacques-coquillages: {publie: avant-reprise, revu: 2026-12-17}
 mousse-au-chocolat: {publie: 2026-12-23, revu: 2026-12-24}
@@ -488,6 +502,7 @@ oignons-rouges-pickles: {publie: 2026-12-23, revu: 2026-12-24}
 oison-alsacienne: {publie: 2026-12-24}
 olive-davoux: {publie: 2026-12-24}
 olivier-nasti: {publie: 2026-12-24}
+olivier-roellinger: {publie: 2026-12-24}
 omelette-fines-herbes: {publie: 2026-12-24}
 omelettes-oeufs-brouilles: {publie: 2026-12-22, revu: 2026-12-23}
 onigiri: {publie: avant-reprise}
@@ -665,7 +680,7 @@ rougail-rangama: {publie: avant-reprise}
 roux: {publie: avant-reprise, revu: 2026-12-17}
 safran: {publie: avant-reprise, revu: 2026-12-19}
 saint-jacques-eryngii-vallee: {publie: avant-reprise, revu: 2026-12-24}
-saint-jacques-gingembre-perrodin: {publie: avant-reprise}
+saint-jacques-gingembre-perrodin: {publie: avant-reprise, revu: 2026-12-24}
 saint-marcellin: {publie: 2026-12-18, revu: 2026-12-19}
 saint-nectaire: {publie: avant-reprise, revu: 2026-12-18}
 sainte-maure-de-touraine: {publie: 2026-12-18, revu: 2026-12-19}
@@ -712,6 +727,7 @@ siphon-chevre-bouttier: {publie: avant-reprise, revu: 2026-12-24}
 sirop-erable: {publie: 2026-12-19, revu: 2026-12-20}
 sirops-caramel: {publie: avant-reprise, revu: 2026-12-22}
 sole-bonne-femme: {publie: avant-reprise, revu: 2026-12-24}
+sole-dieppoise: {publie: 2026-12-24}
 sole-meuniere: {publie: avant-reprise, revu: 2026-12-24}
 som-tam: {publie: avant-reprise}
 sorbet-chocolat-herme: {publie: avant-reprise, revu: 2026-12-23}
@@ -759,6 +775,7 @@ tenue-couteau-planche: {publie: 2026-12-20, revu: 2026-12-22}
 terrine-boudin-kohen: {publie: avant-reprise}
 terrines-pates: {publie: 2026-12-23, revu: 2026-12-24}
 tete-de-moine: {publie: 2026-12-18, revu: 2026-12-19}
+teurgoule: {publie: 2026-12-24}
 textures-modifiees: {publie: 2026-12-24}
 thailande: {publie: avant-reprise}
 thomas-keller: {publie: avant-reprise}
@@ -778,6 +795,7 @@ tourner-canneler-champignons: {publie: 2026-12-20, revu: 2026-12-22}
 tourner-legumes: {publie: avant-reprise, revu: 2026-12-20}
 tourte-de-meule-kayser: {publie: avant-reprise, revu: 2026-12-23}
 traiteur-buffets: {publie: avant-reprise, revu: 2026-12-24}
+tripes-mode-caen: {publie: 2026-12-24}
 truffes-cacao-rey: {publie: avant-reprise}
 truffes-produit: {publie: 2026-12-17, revu: 2026-12-18}
 truite-fumee-meder: {publie: avant-reprise, revu: 2026-12-23}

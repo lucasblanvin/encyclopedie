@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 158 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 162 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -102,6 +102,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Kha** : Galanga en thaï. → [Le galanga](fiche:galanga)
 - **Khao / khao niao** : Riz / riz gluant. → [La Thaïlande](fiche:thailande)
 - **Khobz** : Pain. → [Le Maroc](fiche:maroc)
+- **Kig** : Viande, en breton. → [Kig ha farz](fiche:kig-ha-farz)
 - **Kili** : Autre nom du poivre de Selim. → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
 - **Kimchi** : Légumes salés et fermentés. → [Le gochugaru](fiche:gochugaru), [Pierre Sang Boyer](fiche:pierre-sang-boyer)
 - **Kimjang** : Préparation collective du kimchi pour l'hiver. → [Maangchi (Emily Kim)](fiche:maangchi)
@@ -114,6 +115,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Komijnekaas** : Fromage au cumin (Leyde) (repère du manuel). → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
 - **Korarima** : Cardamome d'Éthiopie. → [Le berbéré](fiche:berbere), [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
 - **Kougelhopf** : Brioche en couronne cannelée. → [La cuisine d'Alsace](fiche:cuisine-alsace)
+- **Kouign-amann** : « gâteau au beurre ». → [La cuisine de Bretagne](fiche:cuisine-bretagne)
 - **Kretek** : Cigarette indonésienne au girofle. → [Le clou de girofle](fiche:clou-de-girofle)
 - **Krok** : Mortier. → [La Thaïlande](fiche:thailande)
 - **Krueang kaeng** : Pâte de curry thaïe. → [Les mélanges d'épices d'Asie (garam masala, curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie)
@@ -156,6 +158,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Légumerie** (en : *vegetable preparation room*) : Zone de lavage et d'épluchage des légumes bruts. → [Les familles de légumes](fiche:legumes-familles), [Les légumes racines et tubercules](fiche:legumes-racines), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
 - **Légumes secs** (en : *pulses, dried beans*) : Graines séchées de légumineuses. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Légumineuse** (en : *legume, pulse*) : Plante à gousse, ou sa graine. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
+- **Léon** : Pays du nord du Finistère. → [Kig ha farz](fiche:kig-ha-farz)
 - **Les mères lyonnaises** : Cuisinières qui ont fait la réputation de Lyon (Eugénie Brazier, la mère Fillioux). → [Paul Bocuse](fiche:paul-bocuse)
 - **Levain** : Pâte de farine et d'eau fermentée naturellement. → [Le pain : ingrédients, farines et appellations](fiche:pain-ingredients-appellations)
 - **Levain liquide** : Levain très hydraté (autant d'eau que de farine, ou plus). → [Éric Kayser](fiche:eric-kayser), [Faire et entretenir son levain](fiche:faire-son-levain)
@@ -171,6 +174,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Liant** : Élément qui colle et protège (beurre, fromage frais). → [Les pièces cocktail : canapés, verrines, bouchées](fiche:pieces-cocktail)
 - **Lier** (en : *to thicken, to bind*) : Épaissir ([liaisons](fiche:liaisons-amidon)). → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants)
 - **Linalol** : Molécule florale. → [Les graines de coriandre](fiche:graines-coriandre)
+- **Lipig** : Beurre fondu aux échalotes servi avec le kig ha farz. → [La cuisine de Bretagne](fiche:cuisine-bretagne), [Kig ha farz](fiche:kig-ha-farz)
 - **Liqueur** : Le thé infusé (la boisson). → [Le thé](fiche:le-the)
 - **Lisette** (en : *small mackerel*) : Petit maquereau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Lobe** : Chacune des deux parties du foie. → [Déveiner un foie gras et le préparer : terrine, escalopes poêlées](fiche:deveiner-foie-gras)
@@ -179,7 +183,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Lot** : Numéro qui identifie une série de fabrication. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage), [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Lousse** : Outil pour cueillir la fleur de sel. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
 - **Lustrer** : Badigeonner de beurre pour faire briller. → [Les pièces froides et le chaud-froid](fiche:pieces-froides), [Pains aux raisins, chaussons aux pommes et palmiers](fiche:viennoiseries-feuilletees)
-- **Luter** : Fermer hermétiquement un récipient avec une pâte de farine et d'eau. → [Baeckeoffe aux trois viandes d'Olivier Nasti](fiche:baeckeoffe-nasti)
+- **Luter** : Fermer hermétiquement un récipient avec une pâte de farine et d'eau. → [Baeckeoffe aux trois viandes d'Olivier Nasti](fiche:baeckeoffe-nasti), [Tripes à la mode de Caen](fiche:tripes-mode-caen)
 
 ## Sources {.sources}
 

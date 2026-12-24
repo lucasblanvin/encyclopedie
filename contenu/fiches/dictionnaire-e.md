@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -35,6 +35,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Échine** : Morceau de porc gras, riche en collagène. → [Parmentier de cochon au miso noir de Charlotte Bauduret](fiche:parmentier-cochon-miso-bauduret), [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
 - **Échinococcose** (en : *echinococcosis*) : Maladie due à un parasite du renard. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Échinoderme** : Groupe des oursins et des étoiles de mer. → [Les autres coquillages : oursins, bulots, bigorneaux, couteaux, ormeaux](fiche:autres-coquillages)
+- **Éclade** : Moules cuites sous des aiguilles de pin enflammées. → [La cuisine du Poitou et des Charentes](fiche:cuisine-poitou-charentes)
 - **Économat** : Le magasin de la cuisine où sont stockées les denrées. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
 - **Écosser** (en : *to shell, to pod*) : Retirer les graines de leur gousse. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Écraser** : Réduire en purée grossière au presse-purée. → [Confiture de fraises, sans pectine ajoutée](fiche:confiture-fraises)
@@ -82,6 +83,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Épaule** : Patte avant. → [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin)
 - **Épépiner** (en : *to deseed*) : Retirer les pépins. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Les piments](fiche:les-piments)
 - **EPI** : Équipement de protection individuelle. → [La sécurité au travail en cuisine](fiche:securite-cuisine)
+- **Épice** : Partie séchée d'une plante (graine, écorce, racine, fruit) qui parfume. → [Olivier Roellinger](fiche:olivier-roellinger)
 - **Épreuve blanche** : Entraînement dans les conditions de l'examen. → [Préparer et réussir l'épreuve pratique (EP2)](fiche:preparer-epreuve-pratique)
 - **Épreuve ponctuelle** : Épreuve passée en une fois, le jour de l'examen. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
 - **Équeuter** (en : *to hull*) : Retirer le pédoncule des fraises. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques), [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit), [Préparer les fruits : ananas, mangue, grenade, passion, kiwi, agrumes, fruits à noyau](fiche:preparer-fruits)

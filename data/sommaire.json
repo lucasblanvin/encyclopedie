@@ -13594,6 +13594,84 @@
      "titre": "Normandie",
      "fiches": [
       {
+       "id": "cuisine-normandie",
+       "titre": "La cuisine de Normandie",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine de Normandie : crème et beurre d'Isigny, camembert, livarot, pont-l'évêque et neufchâtel, cidre, pommeau et calvados, coquilles Saint-Jacques et moules, tripes à la mode de Caen, caneton rouennais, sole dieppoise, teurgoule ; terroirs, produits sous signe de qualité, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 828,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "tripes-mode-caen",
+       "titre": "Tripes à la mode de Caen",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Les tripes à la mode de Caen d'Escoffier (n° 1180) : panse, bonnet, feuillet et caillette de bœuf en carrés, pieds de bœuf désossés, oignons cloutés, carottes, bouquet de poireaux et de persil, graisse de bœuf, cidre et calvados, en marmite lutée, environ 10 heures au four modéré.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 839,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "BP"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "caneton-rouennais-presse",
+       "titre": "Caneton rouennais à la presse",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Le caneton à la presse d'Escoffier (n° 1761) : un caneton rouennais rôti une vingtaine de minutes, saignant, aiguillettes taillées fin sur plat tiède, carcasse pressée et arrosée de vin rouge, jus relevé de cognac, chauffé sans bouillir et servi aussitôt.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 824,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 4,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "BP"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "sole-dieppoise",
+       "titre": "Sole dieppoise",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La sole dieppoise d'Escoffier (n° 860) : sole pochée au fumet de poisson et à la cuisson des moules, entourée de moules décoquillées et de queues de crevettes, nappée d'une sauce au vin blanc montée avec la cuisson réduite.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 837,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
        "id": "paleron-cidre-fouchet",
        "titre": "Paleron de bœuf braisé au cidre de Jordan Fouchet",
        "type": "recette",
@@ -13618,7 +13696,58 @@
         "printemps"
        ],
        "numero": 342,
-       "difficulte": 2
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "revu": "2026-12-24"
+      },
+      {
+       "id": "crepes-normandes",
+       "titre": "Crêpes à la normande",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Les crêpes à la normande d'Escoffier (n° 2446) : une pâte riche aux œufs, versée dans une poêle chaude beurrée, garnie de fines tranches de pommes sautées au beurre, recouverte de pâte, retournée, poudrée de sucre et servie brûlante.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 826,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "teurgoule",
+       "titre": "Teurgoule",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La teurgoule normande : riz rond, lait entier, sucre et cannelle, cuits très longtemps à four doux dans une terrine en grès, jusqu'à une crème épaisse sous une croûte brune ; servie tiède avec une fallue.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 838,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "traditionnelle",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-24"
       }
      ]
     },
@@ -13626,6 +13755,59 @@
      "id": "bretagne",
      "titre": "Bretagne",
      "fiches": [
+      {
+       "id": "cuisine-bretagne",
+       "titre": "La cuisine de Bretagne",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine de Bretagne : crêpes de froment et galettes de blé noir, kig ha farz, cotriade, homard, huîtres et coquillages, beurre salé, kouign-amann et far, cidre et pommeau, oignon de Roscoff et coco de Paimpol ; terroirs, produits sous signe de qualité, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 827,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "kig-ha-farz",
+       "titre": "Kig ha farz",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le kig ha farz du Léon : jarret et poitrine de porc demi-sel, plat de côtes de bœuf, chou, carottes, navets et poireaux pochés ensemble, avec un farz noir de blé noir cuit en sac dans le bouillon, émietté et servi avec un lipig de beurre fondu aux échalotes.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 832,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "traditionnelle",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "kouign-amann-le-calvez",
+       "titre": "Kouign-amann de Jérémie Le Calvez",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le kouign-amann de Jérémie Le Calvez (La Pomme d'Api, Saint-Pol-de-Léon) : détrempe levée au lait, beurre de tourage demi-sel, trois tours dont deux sucrés, carré de 24 cm replié en carré, apprêt 1 heure en cercle, cuisson 45 minutes à 175 °C, caramel au beurre salé.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 833,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-24"
+      },
       {
        "id": "far-breton-pavoine",
        "titre": "Far breton aux pruneaux, dans l'esprit de Jean-Marc Pavoine",
@@ -13643,17 +13825,119 @@
     {
      "id": "pays-nantais",
      "titre": "Pays nantais et Vendée",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisine-pays-nantais",
+       "titre": "La cuisine du pays nantais et de Vendée",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine du pays nantais et de Vendée : beurre blanc et poissons de Loire, muscadet, mâche nantaise, sel de Guérande, mogettes, volailles de Challans, brioche et gâche vendéennes, gâteau nantais ; terroirs, produits sous signe de qualité, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 829,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "brochet-beurre-blanc",
+       "titre": "Brochet au beurre blanc",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le brochet au beurre blanc des bords de Loire : un brochet entier poché au court-bouillon au vin blanc et au vinaigre, à frémissement, servi avec un beurre blanc nantais (réduction d'échalote au vin blanc et au vinaigre, montée au beurre froid).",
+       "saisons": [
+        "automne"
+       ],
+       "numero": 823,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "fidelite": "traditionnelle",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-24"
+      }
+     ]
     },
     {
      "id": "val-de-loire",
      "titre": "Val de Loire (Anjou, Touraine, Orléanais)",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisine-val-de-loire",
+       "titre": "La cuisine du Val de Loire",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine du Val de Loire (Anjou, Touraine, Orléanais, Blésois) : poissons de Loire, matelote et beurre blanc, rillettes et rillons de Tours, fromages de chèvre de Touraine et du Berry, vins de Loire, fouées et pithiviers ; terroirs, produits sous signe de qualité, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 831,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "matelote-anguille",
+       "titre": "Matelote d'anguille au vin rouge",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La matelote au vin rouge d'Escoffier (n° 1037) : anguille (ou carpe, tanche, perche) en tronçons, cuite au vin rouge avec oignon, ail et bouquet garni, flambée au cognac, sauce réduite d'un tiers et liée au beurre manié, servie en timbale.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 834,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "publie": "2026-12-24"
+      }
+     ]
     },
     {
      "id": "poitou-charentes",
      "titre": "Poitou et Charentes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisine-poitou-charentes",
+       "titre": "La cuisine du Poitou et des Charentes",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine du Poitou et des Charentes : huîtres de Marennes-Oléron, moules de bouchot et mouclade, beurre Charentes-Poitou, chabichou, cognac et pineau, agneau du Poitou-Charentes, melon du Haut-Poitou, farci poitevin, broyé et tourteau fromager ; terroirs, produits sous signe de qualité, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 830,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "mouclade",
+       "titre": "Mouclade charentaise",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La mouclade de Hubert Delorme et Vincent Boué : moules ouvertes au vin blanc et aux échalotes fondues au beurre, jus passé et réduit de moitié avec la crème, monté au beurre et infusé au curry, versé sur les moules en demi-coquille.",
+       "saisons": [
+        "ete",
+        "automne"
+       ],
+       "numero": 835,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-24"
+      }
+     ]
     }
    ]
   },
@@ -15485,6 +15769,42 @@
        ],
        "numero": 821,
        "publie": "2026-12-24"
+      },
+      {
+       "id": "olivier-roellinger",
+       "titre": "Olivier Roellinger",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Né à Cancale en 1955, fils de médecin, laissé pour mort après une agression à 21 ans, il passe un CAP de cuisine et ouvre Le Bricourt dans la maison familiale en 1982 ; cuisinier de la mer et des épices, inspiré des navires malouins, il ferme sa grande table en 2008 et transmet la maison à son fils Hugo.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 836,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "christophe-hay",
+       "titre": "Christophe Hay",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Enfant de la région, ancien champion cadet de pêche au coup, il relance à partir de 2014 la cuisine des poissons de Loire avec le pêcheur Sylvain Arnoult, élève son propre troupeau de wagyu en Sologne et ouvre en 2022 Fleur de Loire à Blois ; sa carpe à la Chambord fait revivre un plat du XVIIIe siècle.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 825,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "julien-perrodin",
+       "titre": "Julien Perrodin",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Passé par l'école hôtelière et le compagnonnage, puis chez Jean Bardet à Tours, Olivier Roellinger à Cancale, Didier Oudill à Biarritz et Pierre Gagnaire, il tient avec son épouse Barbara, directrice de salle et sommelière, Au Petit Vatel à Alençon ; une cuisine technique et normande.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 840,
+       "publie": "2026-12-24"
       }
      ]
     },
@@ -16933,7 +17253,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 121 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 123 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16944,7 +17264,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 137 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 142 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16955,7 +17275,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 265 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 269 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16966,7 +17286,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 86 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 87 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16977,7 +17297,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16988,7 +17308,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 227 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 233 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16999,7 +17319,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 158 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 162 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17010,7 +17330,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 141 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17032,7 +17352,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 240 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 244 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17065,7 +17385,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 179 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 182 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

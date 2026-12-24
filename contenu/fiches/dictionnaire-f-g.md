@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 227 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 233 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -19,6 +19,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Faisandage** : Maturation poussée du gibier. → [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier)
 - **Faisander** (en : *to hang game*) : Laisser mûrir le gibier pour lui donner du goût. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier)
 - **Faisselle** : Moule percé ; fromage frais vendu dedans. → [Les fromages frais : fromage blanc, faisselle, petits-suisses](fiche:fromages-frais), [Le mâconnais (AOP)](fiche:maconnais)
+- **Fallue** : Brioche normande allongée. → [Teurgoule](fiche:teurgoule)
 - **Fanes** (en : *greens, tops*) : Feuilles qui surmontent la racine (carotte, radis, navet). → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Far** : Gâteau breton à la pâte de flan farinée, souvent aux pruneaux. → [Les gâteaux de famille : clafoutis, far, flans aux fruits](fiche:gateaux-de-famille)
 - **Farce** (en : *stuffing, forcemeat*) : Hachis assaisonné pour garnir ou lier. → [Les farces : familles, règles et usages](fiche:farces), [Le quatre-épices](fiche:quatre-epices), [Terrines et pâtés : farces, cuisson au bain-marie, pressage](fiche:terrines-pates)
@@ -30,6 +31,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Farine de meule** : Farine écrasée à la meule de pierre. → [Tourte de meule d'Éric Kayser, pétrie à la main](fiche:tourte-de-meule-kayser)
 - **Farmhouse** : Fermier. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Farofa** : Farine de manioc grillée et assaisonnée. → [Le Brésil](fiche:bresil)
+- **Farz** : Far, pâte cuite ; dans le kig ha farz, la farce de blé noir cuite dans un sac. → [La cuisine de Bretagne](fiche:cuisine-bretagne), [Kig ha farz](fiche:kig-ha-farz)
 - **Fattouche** : Salade libanaise au pain frit. → [La mélasse de grenade](fiche:melasse-grenade), [Le sumac](fiche:sumac)
 - **Fausse route** : Passage d'un aliment dans les voies respiratoires. → [Les textures modifiées : cuisiner pour la dysphagie](fiche:textures-modifiees)
 - **Faux fond** : Petite planche de bois posée sous le fromage. → [Le chevrotin (AOP)](fiche:chevrotin)
@@ -103,6 +105,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Food truck** : Camion-cuisine. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Forestière** (en : *forestière, with mushrooms*) : Garniture aux champignons. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
 - **Forêt-noire** : Gâteau au chocolat, crème, kirsch et cerises. → [La forêt-noire](fiche:foret-noire)
+- **Fouée** : Petit pain cuit au four à bois, fourré de rillettes ou de beurre. → [La cuisine du Val de Loire](fiche:cuisine-val-de-loire)
 - **Four à raclette** : Appareil qui chauffe la demi-meule. → [La raclette du Valais (AOP)](fiche:raclette-du-valais)
 - **Four mixte** : Four qui associe chaleur sèche et vapeur. → [Les appareils de la cuisine moderne](fiche:appareils-cuisine-moderne), [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur)
 - **Fourchette à découper** : Grande fourchette à deux dents. → [Découper une volaille cuite : poulet rôti, canard, en cuisine ou en salle](fiche:decouper-volaille-cuite)
@@ -137,11 +140,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Gabarit** : Modèle découpé pour tailler les plaques. → [Les pièces artistiques en chocolat](fiche:pieces-chocolat-artistiques)
 - **Gabelle** : Ancien impôt sur le sel. → [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
+- **Gâche** : Brioche vendéenne dense, à la crème. → [La cuisine du pays nantais et de Vendée](fiche:cuisine-pays-nantais)
 - **Gaeng** : Curry, plat en sauce. → [La Thaïlande](fiche:thailande)
 - **Gaiwan** : Tasse chinoise à couvercle pour infuser. → [Le thé](fiche:le-the)
 - **Galantine** : Volaille désossée, farcie, roulée, pochée, servie froide. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere), [Les farces : familles, règles et usages](fiche:farces)
 - **Galbi** : Côtes de bœuf. → [Galbi jjim, côtes de bœuf braisées à la coréenne sur lentilles au kimchi de Pierre Sang Boyer](fiche:galbi-jjim-pierre-sang), [Pierre Sang Boyer](fiche:pierre-sang-boyer)
-- **Galette** : Crêpe de sarrasin, salée. → [Pâtes à crêpes, à gaufres, à beignets et à frire](fiche:pate-crepes-frire)
+- **Galette** : En Haute-Bretagne, crêpe salée de blé noir. → [La cuisine de Bretagne](fiche:cuisine-bretagne), [Pâtes à crêpes, à gaufres, à beignets et à frire](fiche:pate-crepes-frire)
 - **Gamme** (en : *product range by processing level*) : Degré de préparation d'un produit vendu (frais, conserve, surgelé, prêt à l'emploi, cuit). → [Les familles de légumes](fiche:legumes-familles)
 - **Ganache** : Émulsion de chocolat et de crème (parfois de beurre). → [Les ganaches : de pâtisserie et de confiserie](fiche:ganache-chocolat)
 - **Ganache montée** : Ganache allongée de crème froide, cristallisée au froid puis fouettée. → [Ganaches montées et crémeux au chocolat](fiche:ganaches-montees-cremeux)
@@ -205,6 +209,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gorria** (en : *Gorria pepper*) : Type variétal du piment d'Espelette ; le mot veut dire « rouge » en basque. → [Le piment d'Espelette](fiche:piment-espelette)
 - **Gougère** : Chou salé au fromage. → [Gougères au gruyère (Thomas Keller)](fiche:gougeres-keller)
 - **Goujonnette** (en : *goujon, fish strip*) : Lanière de filet en biais. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Les poissons de mer ronds : bar, cabillaud, lieu, merlan, dorade, rouget, saint-pierre, lotte…](fiche:poissons-ronds-produit)
+- **Goule** : Bouche, en patois normand. → [Teurgoule](fiche:teurgoule)
 - **Gousse** (en : *pod*) : Enveloppe allongée qui contient les graines des légumineuses. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit), [Les légumineuses sèches (légumes secs)](fiche:legumineuses), [La vanille](fiche:vanille)
 - **Goyère** : Tarte au maroilles et au fromage blanc. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
 - **Graine de paradis** : Maniguette. → [La maniguette (graine de paradis)](fiche:maniguette)
@@ -219,7 +224,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gras de couverture** (en : *fat cover*) : Gras sous la peau. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Gras-double** : Panse de bœuf blanchie. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
 - **Gratiner** : Faire dorer la surface d'un plat sous la salamandre ou au four (souvent avec fromage, chapelure ou sauce). → [Croque-monsieur de Guillaume Brahimi](fiche:croque-monsieur-brahimi), [Les gnocchis : pommes de terre, à la romaine, à la parisienne](fiche:gnocchis), [Hachis Parmentier de Philippe Etchebest](fiche:hachis-parmentier-etchebest), [Les soupes et potages taillés : paysanne, cultivateur, soupe à l'oignon](fiche:soupes-potages-tailles)
-- **Gravlax** (en : *gravlax*) : Saumon « enterré » (mariné), en suédois. → [L'aneth](fiche:aneth), [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
+- **Gravlax** (en : *gravlax*) : Saumon « enterré » (mariné), en suédois. → [L'aneth](fiche:aneth), [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit), [Noix de Saint-Jacques marinées au gingembre confit de Julien Perrodin](fiche:saint-jacques-gingembre-perrodin)
 - **Grelot** (en : *pearl onion, button onion*) : Petit oignon rond. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Grelots** : Petits oignons. → [Les pickles au vinaigre : rapides ou en bocaux](fiche:pickles-vinaigre)
 - **Gremolata** : Persil, ail et zeste de citron hachés (Italie). → [Le persil](fiche:persil)
@@ -235,11 +240,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Grisons** : Canton alpin de l'est de la Suisse. → [Andreas Caminada](fiche:andreas-caminada)
 - **Gros boulé** : Stade du sucre vers 118 à 121 °C. → [Les meringues : française, italienne, suisse](fiche:meringues)
 - **Gros bovin** (en : *adult bovine*) : Bovin de 8 mois et plus. → [Le bœuf](fiche:boeuf-produit)
+- **Gros-plant** : Cépage et vin blanc vif du pays nantais. → [La cuisine du pays nantais et de Vendée](fiche:cuisine-pays-nantais)
 - **Gruau** (en : *strong flour, high-protein flour*) : Farine riche en gluten. → [Brioches et pains au lait : les pâtes levées sucrées](fiche:brioches-pains-au-lait), [Céréales, farines et amidons](fiche:farines-cereales)
 - **Grué** : Éclats de fèves de cacao torréfiées. → [Les bonbons de chocolat : moulés et enrobés](fiche:bonbons-chocolat), [Le cacao : de la fève à la poudre](fiche:le-cacao)
 - **Gruyère d'alpage** : Fabriqué l'été sur les alpages. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere)
 - **Gsaa** : Grand plat pour rouler le couscous. → [Le Maroc](fiche:maroc)
-- **Guéridon** : Petite table de service en salle. → [Découper une volaille cuite : poulet rôti, canard, en cuisine ou en salle](fiche:decouper-volaille-cuite)
+- **Guéridon** : Petite table de service en salle. → [Caneton rouennais à la presse](fiche:caneton-rouennais-presse), [Découper une volaille cuite : poulet rôti, canard, en cuisine ou en salle](fiche:decouper-volaille-cuite)
 - **Guimauve** : Mousse de sucre cuit et de gélatine. → [Les guimauves](fiche:guimauves)
 - **Guitare** : Appareil à fils tendus pour découper les cadres. → [Les bonbons de chocolat : moulés et enrobés](fiche:bonbons-chocolat)
 - **Gulyás** : Goulasch ; **pörkölt** : ragoût. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)

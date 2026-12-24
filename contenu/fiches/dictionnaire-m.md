@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 141 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -29,6 +29,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Maladie du froid** (en : *chilling injury*) : Dégâts du froid sur les fruits tropicaux. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
 - **Malaguette** : Ancien nom portugais. → [La maniguette (graine de paradis)](fiche:maniguette)
 - **Malossol** (en : *malossol, lightly salted*) : Cornichon lactofermenté peu salé (russe). → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles), [Les graines d'aneth](fiche:graines-aneth), [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
+- **Malouin** : De Saint-Malo, port des corsaires et des navires de la Compagnie des Indes. → [Olivier Roellinger](fiche:olivier-roellinger)
 - **Manakish** : Galette au za'atar. → [Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (ras el hanout, za'atar, baharat, dukkah, berbéré…)](fiche:melanges-orient-maghreb), [Le sumac](fiche:sumac), [Le za'atar](fiche:zaatar)
 - **Manchon** : Os de l'aile dégagé. → [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue)
 - **Manchonner** (en : *to french the bones*) : Dégager l'os du bout d'une côte ou d'une aile. → [L'agneau et le mouton](fiche:agneau-produit), [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
@@ -62,7 +63,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Masser** : Se figer en grumeaux. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel), [Les sucres et produits sucrants](fiche:sucres), [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
 - **Masseria** : Grande ferme des Pouilles. → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Mastic** : Résine du pistachier lentisque de Chios. → [Le mahaleb](fiche:mahaleb)
-- **Matelote** (en : *matelote, fish stew in wine*) : Poissons de rivière cuits au vin. → [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit), [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
+- **Matelote** (en : *matelote, fish stew in wine*) : Ragoût de poissons de rivière au vin. → [La cuisine du Val de Loire](fiche:cuisine-val-de-loire), [Matelote d'anguille au vin rouge](fiche:matelote-anguille), [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit), [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
 - **Matière sèche soluble** : Sucres totaux, mesurés en degrés Brix. → [Confitures, gelées et marmelades](fiche:confitures-gelees)
 - **Matignon** : Légumes émincés fondus au beurre. → [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin), [Poêler : à couvert, au four, sur matignon](fiche:poeler), [Les taillages des légumes](fiche:taillages-legumes)
 - **Maturation** : Repos du mix au froid avant turbinage. → [Faire des glaces et des sorbets](fiche:faire-glaces-sorbets)
@@ -108,6 +109,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mix** : Mélange liquide avant turbinage. → [Faire des glaces et des sorbets](fiche:faire-glaces-sorbets)
 - **Moelle** : Graisse de l'intérieur des os à moelle. → [L'espagnole et les sauces brunes](fiche:sauces-brunes)
 - **MOF** : Meilleur Ouvrier de France, concours et titre des métiers d'art et d'artisanat. → [Arnaud Nicolas](fiche:arnaud-nicolas), [Olivier Nasti](fiche:olivier-nasti), [Paul Bocuse](fiche:paul-bocuse), [Philippe Etchebest](fiche:philippe-etchebest)
+- **Mogette** : Haricot blanc de Vendée. → [La cuisine du pays nantais et de Vendée](fiche:cuisine-pays-nantais)
 - **Moitié-moitié** : Fondue gruyère et vacherin fribourgeois. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere), [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
 - **Molcajete** : Mortier en pierre volcanique. → [Le Mexique](fiche:mexique)
 - **Mole** : Sauce complexe aux piments (du nahuatl *mulli*, sauce). → [Le Mexique](fiche:mexique), [Les piments mexicains (ancho, chipotle, guajillo…)](fiche:piments-mexicains), [Panorama des sauces du monde](fiche:sauces-du-monde-panorama)
@@ -130,6 +132,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Morteau** : Saucisse fumée du Haut-Doubs, IGP. → [Saucisse de Morteau briochée aux morilles](fiche:morteau-briochee-morilles)
 - **Morue** (en : *salt cod*) : Cabillaud salé. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Mou** : Poumon. → [Préparer les abats rouges : foie, rognons, cœur, langue, joues](fiche:preparer-abats-rouges)
+- **Mouclade** : Moules à la crème, souvent au curry. → [La cuisine du Poitou et des Charentes](fiche:cuisine-poitou-charentes), [Mouclade charentaise](fiche:mouclade)
 - **Mouillement** : Liquide de cuisson. → [Braiser à brun, à blanc, à court mouillement](fiche:braiser)
 - **Mouiller** (en : *to add liquid*) : Ajouter un liquide. → [Les roux (blanc, blond, brun)](fiche:roux)
 - **Mouillette** : Bâtonnet de pain. → [Œufs en cocotte à la crème](fiche:oeufs-cocotte-creme)
