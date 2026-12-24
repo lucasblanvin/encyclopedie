@@ -1,68 +1,112 @@
 ---
 id: le-koji
 type: technique
-titre: Le koji
-niveau: BP
-difficulte: 4
-resume: Ce qu'est le koji (céréale cuite sur laquelle pousse le champignon Aspergillus oryzae), à quoi il sert (miso, sauce soja, saké, mirin, shio koji, garum), les conditions de culture (environ 30 °C, 70 à 75 % d'humidité, 2 à 3 jours), le koji d'orge perlée du Noma et les règles de sécurité.
+charte: 2
+titre: "Le koji : cultiver Aspergillus oryzae"
+niveau: Chef
+difficulte: 3
+resume: "Le koji : céréale cuite (riz, orge perlée) ou soja où pousse le champignon Aspergillus oryzae, qui produit des enzymes (amylases, protéases) ; ses usages (miso, sauce soja, saké, shio koji, garums du Noma), la culture (environ 30 °C, 70 à 80 % d'humidité, air, deux jours ; mort au-dessus de 42 °C) et la sécurité (spores achetées seulement)."
 saisons: [toute-annee]
-allergenes: []
-classement: Savoir-faire › Fermentation › Koji et dérivés
-tags: [fermentation, koji, aspergillus-oryzae, miso, shio-koji, japon, noma, umami, technique]
+allergenes: [gluten, soja]
+tags: [koji, Aspergillus oryzae, miso, umami, fermentation, Noma]
 ---
-## Ce que c'est
+Le **koji** est une céréale cuite (riz, orge) ou une légumineuse (soja) sur laquelle on a fait pousser un champignon, ***Aspergillus oryzae***. En deux jours environ, le champignon couvre les grains d'un duvet blanc et produit des **enzymes** puissantes : des **amylases**, qui transforment l'amidon en sucres, et des **protéases**, qui transforment les protéines en acides aminés, source d'umami. C'est la base de la cuisine japonaise et l'un des piliers du laboratoire de fermentation du Noma.
 
-Le **koji** est une céréale cuite (riz, orge) ou une légumineuse (soja) sur laquelle on a fait pousser un champignon, ***Aspergillus oryzae***. En deux à trois jours, le champignon couvre les grains d'un duvet blanc et produit des **enzymes** très puissantes : des **amylases**, qui transforment l'amidon en sucres, et des **protéases**, qui transforment les protéines en acides aminés, source de l'umami. Le mot japonais *kōji* désigne la céréale ainsi inoculée.
+## Pourquoi ça marche {.science}
 
-*Aspergillus oryzae* est un champignon domestiqué depuis des milliers d'années en Asie de l'Est, issu de son proche parent *Aspergillus flavus*, avec les premières fabrications de boissons fermentées. C'est la base de la cuisine japonaise.
+- **Le champignon** digère son support grâce à ses enzymes : ce sont elles qu'on utilise ensuite.
+- **La température** oriente les enzymes : 30 °C favorise les protéases (umami), 35 °C les amylases (sucres) (*Koji Alchemy*).
+- **L'air et l'humidité** : le champignon a besoin d'oxygène et d'une forte humidité, sans eau qui perle sur les grains.
+- **Il chauffe en poussant** : il faut l'aérer et le remuer pour qu'il ne dépasse pas la température où il meurt (42 °C selon le Noma).
 
 ## À quoi il sert
 
 | Produit | Ce qu'on fait avec le koji |
 | --- | --- |
-| **Miso** | Pâte de soja cuit, koji et sel, fermentée des mois |
+| **Miso** | Soja cuit, koji et sel, fermentés des mois |
 | **Sauce soja (shoyu)** | Koji de soja et de blé, saumure, fermentation longue |
-| **Saké, mirin, amazake** | Koji de riz : l'amidon devient sucre, puis alcool (saké) |
-| **Shio koji** | Koji, sel et eau fermentés quelques jours : un assaisonnement qui attendrit et donne de l'umami |
+| **Saké, mirin, amazake** | Koji de riz : l'amidon devient sucre, puis alcool pour le saké |
+| **Shio koji** | Koji, sel et eau fermentés quelques jours : assaisonnement qui attendrit et donne de l'umami |
 | **Garums** (Noma) | Koji, viande ou poisson et sel : sauces très concentrées en umami |
 
-Au Noma, le koji est l'un des piliers de la cuisine : la brigade en produisait jusqu'à 100 kg d'orge par semaine, et une petite quantité de koji de riz comme option sans gluten.
+Le laboratoire du Noma produit 75 à 100 kg de koji d'orge perlée par semaine (*Gastronomica*, 2021).
 
-## Les conditions de culture
+## Matériel
 
-- **Le substrat** : au Noma, de l'**orge perlée** (débarrassée de son enveloppe et de son son), trempée puis cuite à la vapeur ; au Japon, surtout du riz.
-- **Les spores** : on ensemence avec des spores achetées (*koji-kin* ou *tane-koji*), environ 4 g pour 1 kg de céréale selon le fabricant.
-- **La température** : environ **30 °C** est l'idéal. On peut viser un peu plus chaud (35 °C) pour favoriser les enzymes qui sucrent, un peu plus frais pour celles qui donnent l'umami. Au-dessus de 45 °C, le champignon meurt. Attention : en poussant, le koji produit lui-même de la chaleur.
-- **L'humidité** : **70 à 75 %** d'humidité relative, avec une bonne aération (le champignon a besoin d'oxygène).
-- **La durée** : **2 à 3 jours**, en remuant les grains de temps en temps pour casser la croûte et évacuer la chaleur.
-- **Le matériel** : une chambre de culture régulée (déshydrateur réglé à 30 °C avec un plateau d'eau, glacière avec bouillottes changées régulièrement, boîte avec tapis chauffant et thermostat), un thermomètre et un hygromètre.
+- **Chambre de culture** régulée (déshydrateur, armoire chauffée, boîte avec tapis chauffant et thermostat), **humidificateur**, **thermomètre** et **hygromètre**.
+- **Plateaux** perforés, **linge** propre, **cuit-vapeur**, **spores** achetées (*koji-kin*).
 
-## Quand il est prêt
+## Les gestes pas à pas
 
-Les grains sont couverts et liés par un **duvet blanc**, sentent le **champignon frais, la châtaigne ou le fruit**. Il faut l'arrêter avant que le champignon forme ses spores, qui le colorent en **vert-jaune** : c'est normal pour *Aspergillus oryzae*, mais le goût devient amer. Le koji s'utilise frais, se garde quelques jours au froid, ou se congèle.
+1. **Tremper** l'orge perlée (ou le riz), l'égoutter, la **cuire à la vapeur**.
+2. **Refroidir** vers 30 à 35 °C ; trop chaud, la céréale tue les spores.
+3. **Ensemencer** avec les spores selon la dose du fournisseur, mélanger.
+4. **Incuber** vers 30 °C et 70 à 80 % d'humidité, à l'air.
+5. **Remuer** les grains quand ils se lient et chauffent (après 12 à 24 h), pour casser la croûte et évacuer la chaleur.
+6. **Arrêter** vers 48 h, quand un duvet blanc lie les grains, avant que le champignon prenne une couleur vert-jaune (il sporule et devient amer).
+7. **Utiliser** frais, garder quelques jours au froid, ou congeler.
 
-## Sécurité {.hygiene}
+## Critères de réussite {.criteres}
 
-- **N'utiliser que des spores achetées chez un fournisseur sérieux** : *Aspergillus oryzae* ne produit pas de toxine, mais son proche cousin *Aspergillus flavus*, présent dans l'environnement, produit des aflatoxines très dangereuses. On ne cultive jamais de « koji sauvage ».
-- **Jeter** tout lot qui présente des couleurs anormales (noir, rose, rouge, orange), un aspect gluant ou une odeur d'ammoniac ou de pourri.
-- Travailler très propre : matériel lavé, céréale cuite refroidie à 30-35 °C avant l'ensemencement (trop chaud, elle tue les spores).
-- Porter un masque quand le koji a sporulé : ne pas respirer les spores.
+- **Duvet** blanc et serré qui lie les grains.
+- **Odeur** de champignon frais, de châtaigne ou de fruit.
+- **Pas de couleur** anormale.
+
+## Hygiène {.hygiene}
+
+| Point | Règle | Pourquoi et source |
+| --- | --- | --- |
+| Spores | Seulement des spores achetées chez un fournisseur sérieux ; jamais de « koji sauvage » | *A. oryzae*, domestiqué, ne produit pas de mycotoxines ; son proche parent sauvage *A. flavus* produit des aflatoxines (JSM Mycotoxins ; EPA) |
+| Lot douteux | Jeter les couleurs anormales (noir, rose, rouge, orange), un aspect gluant, une odeur d'ammoniac ou de pourri | Contamination |
+| Spores en suspension | Masque quand le koji a sporulé | Ne pas les respirer (repère du manuel) |
+| Allergènes | Gluten (orge, blé), soja selon le support | Règlement (UE) n° 1169/2011 |
+
+## Recettes d'application {.application}
+
+- [Lactofermenter](fiche:lactofermenter) : l'autre grande fermentation.
+- [Le vinaigre de butternut du Noma](fiche:vinaigre-butternut-noma) et [Le kombucha à la pomme du Noma](fiche:kombucha-pomme-noma) : fermentations du Noma.
+- [Le Japon](fiche:japon) : miso et sauce soja.
+- [René Redzepi](fiche:rene-redzepi) : le Noma.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Koji qui ne pousse pas | Trop sec, trop froid, céréale trop chaude à l'ensemencement | Humidité, 30 °C, céréale refroidie | — |
+| Koji qui sporule (vert-jaune) | Trop long | Arrêter vers 48 h | Utilisable mais amer |
+| Koji mort | Plus de 42 °C | Remuer, aérer | — |
+| Couleurs anormales | Contamination | Hygiène, spores achetées | Jeter |
+
+## Niveau chef {.chef}
+
+- Produire du koji régulièrement et l'utiliser en shio koji, miso ou garum pour construire l'umami d'une carte.
+
+## Vocabulaire
+
+- **Koji** : céréale ou soja où pousse *Aspergillus oryzae*.
+- **Koji-kin** : spores pour ensemencer.
+- **Shio koji** : koji fermenté avec sel et eau.
+- **Garum** : sauce fermentée très riche en umami.
+- **Sporuler** : former des spores (le koji verdit).
+
+## Voir aussi {.voir}
+
+- [Lactofermenter](fiche:lactofermenter) · [René Redzepi](fiche:rene-redzepi) · [Le vinaigre de butternut du Noma](fiche:vinaigre-butternut-noma) · [Le Japon](fiche:japon)
 
 ## À retenir {.retenir}
 
 | Point | Repère |
 | --- | --- |
-| Définition | Céréale cuite où pousse *Aspergillus oryzae* |
+| Définition | Céréale cuite où pousse Aspergillus oryzae |
 | Rôle | Enzymes : amidon en sucres, protéines en umami |
-| Culture | Environ 30 °C, 70 à 75 % HR, 2 à 3 jours, aéré |
-| Noma | Orge perlée |
-| Sécurité | Spores achetées seulement ; jeter si couleurs anormales |
+| Culture | Environ 30 °C, 70 à 80 % HR, à l'air, environ 48 h |
+| Limite | Meurt au-dessus de 42 °C (Noma) |
+| Sécurité | Spores achetées seulement |
 
 ## Sources {.sources}
 
-- Wikipédia, « Kōji (food) » : 2 à 3 jours à 30 °C en forte humidité ; *Aspergillus oryzae*, températures limites de croissance.
-- Empirical, « What is kōji ? » : origine d'*Aspergillus oryzae* à partir d'*A. flavus* ; 30 à 40 °C, 70 à 75 % d'humidité, aération ; orge perlée trempée.
-- Jeremy Umansky et Rich Shih, *Koji Alchemy*, Chelsea Green, 2020 : 30 °C (protéases) et 35 °C (amylases).
-- La Petite Noisette, « How to grow koji » (ancienne de la brigade du Noma) : jusqu'à 100 kg de koji d'orge par semaine au Noma, orge perlée, 70 à 75 % HR, 30 °C, mort au-dessus de 45 °C.
-- Mr Porter, « How to ferment like René Redzepi » : le koji et le miso dans *The Noma Guide to Fermentation*.
-- Pants Down Apron On, sur le koji : environ 4 g de spores pour 1 kg de céréale, déshydrateur à 30 °C.
+- René Redzepi et David Zilber, *The Noma Guide to Fermentation*, Artisan, 2018 : règle des 2 % de sel, fermentation sauvage (extrait publié par Noma Projects) ; « Setting the table for microbes » (extrait, Noma Projects) : 30 °C et 70 à 80 % d'humidité idéaux pour *Aspergillus*, mort au-dessus de 42 °C.
+- Jeremy Umansky et Rich Shih, *Koji Alchemy*, Chelsea Green, 2020 (extrait publié par l'éditeur) : deux jours de culture ; 30 °C favorise les protéases, 35 °C les amylases ; air et humidité sans gouttes sur les grains.
+- Empirical, « What is kōji ? » : *Aspergillus oryzae* domestiqué ; 30 à 40 °C, 70 à 75 % d'humidité, aération ; orge perlée trempée.
+- J. D. Evans et coll., *Gastronomica* / University of Chicago Press (2021), sur le laboratoire de fermentation du Noma : 75 à 100 kg de koji d'orge perlée par semaine.
+- Revue de la Japanese Society of Mycotoxicology (*JSM Mycotoxins*, vol. 64) : *A. oryzae*, espèce domestiquée issue d'*A. flavus*, ne produit pas de mycotoxines (gènes mutés ou réprimés) ; Agence américaine de protection de l'environnement (EPA), évaluation des risques d'*A. oryzae* (1997) : *A. flavus* sauvage produit des aflatoxines, pas *A. oryzae*.

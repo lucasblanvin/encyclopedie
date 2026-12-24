@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 149 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 152 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -52,7 +52,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sauce minute** : Sauce faite au moment du service sur les sucs de cuisson. → [Les sauces d'aujourd'hui : jus, émulsions légères, huiles, beurres montés](fiche:sauces-aujourdhui)
 - **Saucier** : Chef de partie chargé des sauces et des viandes en sauce. → [La brigade de cuisine](fiche:brigade)
 - **Sauerbraten** : Bœuf mariné et braisé allemand. → [Le genièvre](fiche:genievre)
-- **Saumure** : Eau salée et parfois vinaigrée pour conserver. → [Les graines d'aneth](fiche:graines-aneth), [Les sels](fiche:les-sels), [Les marinades et les saumures](fiche:marinades), [Salaisons et saumures : saler à sec, saumurer, sécher](fiche:salaisons-saumures)
+- **Saumure** : Eau salée et parfois vinaigrée pour conserver. → [Les graines d'aneth](fiche:graines-aneth), [Lactofermenter des légumes et des fruits](fiche:lactofermenter), [Les sels](fiche:les-sels), [Les marinades et les saumures](fiche:marinades)
 - **Saumurer** (en : *to brine*) : Plonger un aliment dans une saumure (eau salée, parfois sucrée et aromatisée) pour le conserver ou l'assaisonner à cœur. → [Le porc](fiche:porc-produit), [Salaisons et saumures : saler à sec, saumurer, sécher](fiche:salaisons-saumures), [Les marinades et les saumures](fiche:marinades)
 - **Saumuromètre** : Instrument qui mesure la concentration d'une saumure. → [Salaisons et saumures : saler à sec, saumurer, sécher](fiche:salaisons-saumures)
 - **Saunerie** : Fabrication du sel par ébullition. → [Les sels du monde (Maldon, sel rose, kala namak, sels fumés…)](fiche:sels-du-monde)
@@ -64,6 +64,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Savarin** : Couronne nommée en hommage à Brillat-Savarin. → [Pâte à savarin et pâte à baba](fiche:savarin-baba)
 - **SBM** : Société des bains de mer de Monaco, propriétaire de l'Hôtel de Paris. → [Alain Ducasse](fiche:alain-ducasse)
 - **Scarpetta** : Le pain qu'on passe dans l'assiette pour saucer. → [L'Italie](fiche:italie)
+- **SCOBY** : Culture symbiotique de bactéries et de levures (la mère). → [Kombucha à la pomme du Noma](fiche:kombucha-pomme-noma)
 - **Se relâcher** : Redevenir liquide. → [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon)
 - **Seitan** : Gluten de blé cuit, à la texture de viande. → [La cuisine végétale](fiche:cuisine-vegetale)
 - **Sel en flocons** : Sel en cristaux plats et minces. → [Les sels du monde (Maldon, sel rose, kala namak, sels fumés…)](fiche:sels-du-monde)
@@ -85,6 +86,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sève** : Liquide qui circule dans l'arbre. → [Le sirop d'érable et les autres sirops (agave, riz, datte)](fiche:sirop-erable)
 - **Shahi jeera** : Cumin noir (*Bunium persicum*). → [Garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey)
 - **Shichimi** : Sept saveurs. → [Le shichimi tōgarashi](fiche:shichimi)
+- **Shio koji** : Koji fermenté avec sel et eau. → [Le koji : cultiver Aspergillus oryzae](fiche:le-koji)
 - **Shokunin** : Artisan qui consacre sa vie à son métier. → [Jiro Ono](fiche:jiro-ono)
 - **Shokupan** : Pain de mie japonais. → [Pain de mie japonais d'Éric Kayser](fiche:pain-de-mie-japonais-kayser)
 - **Shortening** : Graisse végétale solide sans eau. → [Les margarines et graisses végétales](fiche:margarines)
@@ -121,7 +123,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Soufflé** : Appareil allégé de blancs montés, qui gonfle au four. → [Les appareils à croquettes, à soufflés et à beignets](fiche:appareils-croquettes-souffles)
 - **Soufflé glacé** : Appareil glacé qui dépasse de son moule. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces)
 - **Soumbala** : Graines de néré fermentées. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
-- **Sous vide** : Cuisson en sachet étanche, à basse température précise. → [Thomas Keller](fiche:thomas-keller)
+- **Sous vide** : Emballé sans air. → [Myrtilles lactofermentées du Noma](fiche:myrtilles-lactofermentees-noma), [Thomas Keller](fiche:thomas-keller)
 - **Sous-chef** : Second du chef. → [Romain Meder](fiche:romain-meder)
 - **Soutirage à la toile** : Sortie du caillé de la cuve dans une toile. → [L'abondance (AOP)](fiche:abondance)
 - **Spanakopita** : Tourte grecque aux épinards et à la feta. → [La feta (AOP)](fiche:feta)
@@ -130,6 +132,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Spoom** : Sorbet très léger à la meringue. → [Sorbets, granités, marquises et spooms](fiche:sorbets-granites)
 - **Spore** : Forme très résistante d'une bactérie. → [Les conserves et l'appertisation](fiche:conserves-appertisation), [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [Pasteuriser et refroidir sous vide : couples temps-température, durées de vie](fiche:pasteuriser-sous-vide), [Les procédés de conservation](fiche:procedes-conservation)
 - **Sporophore** (en : *fruiting body*) : La partie visible du champignon, que l'on mange. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
+- **Sporuler** : Former des spores (le koji verdit). → [Le koji : cultiver Aspergillus oryzae](fiche:le-koji)
 - **Stabilisant** : Produit qui retient l'eau libre. → [Équilibrer une glace : sucres, extrait sec, PAC et POD](fiche:equilibrer-glaces)
 - **Stagionatura** : Affinage. → [Le taleggio (AOP)](fiche:taleggio)
 - **STEC** : E. coli productrices de shigatoxines. → [La viande hachée et le tartare : hacher, sécurité, steak, tartare au couteau](fiche:viande-hachee-tartare)

@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 126 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 127 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -60,6 +60,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Masseria** : Grande ferme des Pouilles. → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Mastic** : Résine du pistachier lentisque de Chios. → [Le mahaleb](fiche:mahaleb)
 - **Matelote** (en : *matelote, fish stew in wine*) : Poissons de rivière cuits au vin. → [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit), [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
+- **Matière sèche soluble** : Sucres totaux, mesurés en degrés Brix. → [Confitures, gelées et marmelades](fiche:confitures-gelees)
 - **Matignon** : Légumes émincés fondus au beurre. → [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin), [Poêler : à couvert, au four, sur matignon](fiche:poeler), [Les taillages des légumes](fiche:taillages-legumes)
 - **Maturation** : Repos du mix au froid avant turbinage. → [Faire des glaces et des sorbets](fiche:faire-glaces-sorbets)
 - **Maturation**, **rassis** (en : *ageing*) : Attendrissement naturel de la viande au froid. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
@@ -72,7 +73,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mendiant** : Disque de chocolat garni de fruits secs. → [Rochers, roses des sables, mendiants et orangettes](fiche:rochers-mendiants-orangettes)
 - **Mention « peut contenir des traces »** : Étiquetage de précaution que certains fabricants ajoutent ; il n'est pas réglementé comme la liste des 14. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Menu dégustation** : Suite de nombreuses petites portions. → [Thomas Keller](fiche:thomas-keller)
-- **Mère de vinaigre** : Voile de bactéries à la surface. → [Les vinaigres](fiche:les-vinaigres)
+- **Mère de vinaigre** : Voile de bactéries à la surface. → [Les vinaigres](fiche:les-vinaigres), [Vinaigre de courge butternut du Noma](fiche:vinaigre-butternut-noma)
 - **Merina** : Race de brebis espagnole. → [La torta del Casar (AOP)](fiche:torta-del-casar)
 - **Meringue** : Blancs d'œufs montés et sucrés ; française, italienne ou suisse selon la façon d'ajouter le sucre. → [Les meringues : française, italienne, suisse](fiche:meringues)
 - **Meringue italienne** : Blancs montés avec un sucre cuit à 118-121 °C. → [Mousse au chocolat](fiche:mousse-au-chocolat), [Tarte au citron meringuée](fiche:tarte-citron-meringuee)
@@ -124,7 +125,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Moulin à légumes** : Ustensile à grille pour écraser. → [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
 - **Mouné** : Provisions préparées pour l'hiver. → [Le Liban](fiche:liban)
 - **Mousse** : Base aérée de crème fouettée, meringue ou pâte à bombe. → [Bavarois et mousses](fiche:bavarois-mousses)
-- **Mousseline** : Sachet de tissu fin. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Le consommé blanc et le consommé clarifié](fiche:consomme), [Les crèmes légères : mousseline, diplomate, chiboust](fiche:cremes-legeres), [Le Paris-Brest](fiche:paris-brest)
+- **Mousseline** : Sachet de tissu fin. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Le consommé blanc et le consommé clarifié](fiche:consomme), [Les crèmes légères : mousseline, diplomate, chiboust](fiche:cremes-legeres), [Kombucha à la pomme du Noma](fiche:kombucha-pomme-noma)
 - **Moût** : Jus de raisin frais non fermenté. → [Le vinaigre balsamique : Modène et Reggio Emilia (IGP et AOP)](fiche:vinaigre-balsamique)
 - **Moutarde à l'ancienne** : Moutarde à grains entiers. → [Les graines de moutarde](fiche:graines-moutarde)
 - **Mozzatura** : Le geste de couper la pâte filée à la main. → [La mozzarella di bufala campana (AOP)](fiche:mozzarella-di-bufala)

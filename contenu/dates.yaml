@@ -134,8 +134,11 @@ condiments-du-monde: {publie: 2026-12-19, revu: 2026-12-20}
 confire: {publie: 2026-12-22, revu: 2026-12-23}
 confit-canard-martini: {publie: avant-reprise}
 confits-rillettes: {publie: 2026-12-23}
+confiture-fraises: {publie: 2026-12-23}
+confitures-gelees: {publie: 2026-12-23}
 congelation-decongelation: {publie: avant-reprise}
 conserves-appertisation: {publie: 2026-12-19, revu: 2026-12-20}
+conserves-bocaux: {publie: 2026-12-23}
 consomme: {publie: 2026-12-22, revu: 2026-12-23}
 controler-cuisson-viande: {publie: 2026-12-22, revu: 2026-12-23}
 coriandre: {publie: 2026-12-19, revu: 2026-12-20}
@@ -335,9 +338,9 @@ jiro-ono: {publie: avant-reprise}
 joel-robuchon: {publie: avant-reprise}
 jus-de-veau: {publie: avant-reprise, revu: 2026-12-22}
 jus-sirops-limonades: {publie: avant-reprise}
-kimchi-maangchi: {publie: avant-reprise}
-kombucha-pomme-noma: {publie: avant-reprise}
-lactofermenter: {publie: avant-reprise}
+kimchi-maangchi: {publie: avant-reprise, revu: 2026-12-23}
+kombucha-pomme-noma: {publie: avant-reprise, revu: 2026-12-23}
+lactofermenter: {publie: avant-reprise, revu: 2026-12-23}
 laguiole: {publie: 2026-12-18, revu: 2026-12-19}
 lait-creme: {publie: avant-reprise, revu: 2026-12-17}
 laits-fermentes-produit: {publie: 2026-12-17, revu: 2026-12-18}
@@ -348,7 +351,7 @@ le-cacao: {publie: 2026-12-19, revu: 2026-12-20}
 le-cafe: {publie: avant-reprise}
 le-chocolat: {publie: 2026-12-19, revu: 2026-12-20}
 le-gibier: {publie: avant-reprise, revu: 2026-12-17}
-le-koji: {publie: avant-reprise}
+le-koji: {publie: avant-reprise, revu: 2026-12-23}
 le-miel: {publie: 2026-12-19, revu: 2026-12-20}
 le-poulpe: {publie: 2026-12-20, revu: 2026-12-22}
 le-siphon: {publie: avant-reprise}
@@ -383,6 +386,7 @@ limonade-mcmahon: {publie: avant-reprise}
 liqueurs-aperitifs: {publie: avant-reprise}
 livarot: {publie: 2026-12-18, revu: 2026-12-19}
 liveche: {publie: 2026-12-19, revu: 2026-12-20}
+maangchi: {publie: 2026-12-23}
 macaron-infiniment-chocolat-herme: {publie: 2026-12-23}
 maconnais: {publie: 2026-12-18, revu: 2026-12-19}
 madeleines-financiers: {publie: 2026-12-23}
@@ -423,7 +427,7 @@ mousse-au-chocolat: {publie: 2026-12-23}
 mozzarella-di-bufala: {publie: avant-reprise, revu: 2026-12-18}
 munster: {publie: avant-reprise, revu: 2026-12-18}
 muscade-macis: {publie: 2026-12-19, revu: 2026-12-20}
-myrtilles-lactofermentees-noma: {publie: avant-reprise}
+myrtilles-lactofermentees-noma: {publie: avant-reprise, revu: 2026-12-23}
 navarin-printanier: {publie: avant-reprise}
 nettoyage-desinfection: {publie: avant-reprise}
 neufchatel: {publie: 2026-12-18, revu: 2026-12-19}
@@ -438,6 +442,7 @@ oeufs-autres-especes: {publie: 2026-12-17, revu: 2026-12-18}
 oeufs-cuissons: {publie: avant-reprise, revu: 2026-12-22}
 oeufs-en-meurette: {publie: avant-reprise}
 oeufs-poisson-produit: {publie: 2026-12-17, revu: 2026-12-18}
+oignons-rouges-pickles: {publie: 2026-12-23}
 omelettes-oeufs-brouilles: {publie: 2026-12-22, revu: 2026-12-23}
 onigiri: {publie: avant-reprise}
 opera: {publie: 2026-12-23}
@@ -496,6 +501,7 @@ pesto-genovese: {publie: avant-reprise}
 petits-fours-secs: {publie: 2026-12-23}
 petits-pois-le-quellec: {publie: avant-reprise}
 philippe-conticini: {publie: avant-reprise}
+pickles-vinaigre: {publie: 2026-12-23}
 picodon: {publie: 2026-12-18, revu: 2026-12-19}
 pieces-chocolat-artistiques: {publie: 2026-12-23}
 pierre-gagnaire: {publie: avant-reprise}
@@ -693,6 +699,7 @@ thailande: {publie: avant-reprise}
 thomas-keller: {publie: avant-reprise}
 thym: {publie: 2026-12-19, revu: 2026-12-20}
 tiramisu: {publie: avant-reprise}
+tomates-en-bocaux: {publie: 2026-12-23}
 tome-des-bauges: {publie: 2026-12-18, revu: 2026-12-19}
 tome-fraiche-aubrac: {publie: 2026-12-18, revu: 2026-12-19}
 tomme-de-savoie: {publie: 2026-12-18, revu: 2026-12-19}
@@ -720,7 +727,7 @@ viandes-boucherie: {publie: avant-reprise, revu: 2026-12-17}
 vider-desareter-poissons: {publie: 2026-12-20, revu: 2026-12-22}
 viennoiseries-feuilletees: {publie: 2026-12-23}
 vinaigre-balsamique: {publie: 2026-12-19, revu: 2026-12-20}
-vinaigre-butternut-noma: {publie: avant-reprise}
+vinaigre-butternut-noma: {publie: avant-reprise, revu: 2026-12-23}
 vinaigre-xeres: {publie: 2026-12-19, revu: 2026-12-20}
 vinaigres-asie: {publie: 2026-12-19, revu: 2026-12-20}
 vinaigres-vin-cidre: {publie: 2026-12-19, revu: 2026-12-20}
@@ -745,4 +752,5 @@ vins-sud-ouest: {publie: avant-reprise}
 virgin-mary: {publie: avant-reprise}
 vocabulaire-professionnel: {publie: avant-reprise}
 wok-plancha: {publie: 2026-12-22, revu: 2026-12-23}
+yaourts-laits-fermentes: {publie: 2026-12-23}
 zaatar: {publie: 2026-12-19, revu: 2026-12-20}

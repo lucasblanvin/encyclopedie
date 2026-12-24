@@ -10993,17 +10993,132 @@
     {
      "id": "bocaux",
      "titre": "Stériliser et pasteuriser en bocaux",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "conserves-bocaux",
+       "titre": "Conserves en bocaux : stériliser sans risque",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Faire des conserves en bocaux : produits acides (pH inférieur à 4,5 : fruits, tomates acidifiées, cornichons au vinaigre, confitures) au bain d'eau bouillante, produits peu acides (légumes, viandes, poissons, soupes) seulement sous pression au-dessus de 100 °C selon un barème ; préparation, remplissage, vide, contrôle des bocaux, conservation, et le botulisme en chiffres.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 749,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "tomates-en-bocaux",
+       "titre": "Tomates entières en bocaux, au naturel",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Tomates mondées, entières ou en moitiés, acidifiées au jus de citron en bouteille, couvertes d'eau bouillante et traitées 45 minutes au bain d'eau bouillante (bocaux d'environ un litre) : la méthode testée du National Center for Home Food Preservation, convertie en mesures françaises.",
+       "saisons": [
+        "ete"
+       ],
+       "numero": 753,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 1,
+       "fidelite": "reference",
+       "marques": [
+        "classique"
+       ],
+       "publie": "2026-12-23"
+      }
+     ]
     },
     {
      "id": "confitures",
      "titre": "Confitures, gelées, marmelades",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "confitures-gelees",
+       "titre": "Confitures, gelées et marmelades",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les confitures, gelées et marmelades : ce que dit la loi (fruits au moins 350 g par kilo, 450 g pour une confiture extra ; matière sèche soluble d'au moins 55 % en France), le trio pectine-sucre-acidité, la cuisson jusqu'à 104 °C environ ou au test de l'assiette froide, l'écumage, la mise en pots, la gelée et la marmelade.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 748,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "confiture-fraises",
+       "titre": "Confiture de fraises, sans pectine ajoutée",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Fraises écrasées et sucre portés doucement à ébullition, puis cuits vivement une quarantaine de minutes jusqu'à 104 °C environ (ou au test de l'assiette froide), écumés, mis en pots bouillants et traités 5 minutes au bain d'eau bouillante : la méthode testée d'Oregon State University, convertie en mesures françaises.",
+       "saisons": [
+        "printemps",
+        "ete"
+       ],
+       "numero": 747,
+       "badges": [
+        "classique"
+       ],
+       "difficulte": 1,
+       "fidelite": "reference",
+       "marques": [
+        "classique"
+       ],
+       "publie": "2026-12-23"
+      }
+     ]
     },
     {
      "id": "pickles",
      "titre": "Pickles et chutneys",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "pickles-vinaigre",
+       "titre": "Les pickles au vinaigre : rapides ou en bocaux",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les légumes au vinaigre : pickles rapides (liquide bouillant versé sur des légumes crus, au réfrigérateur), pickles en bocaux traités au bain d'eau bouillante, cornichons au vinaigre ; le rôle de l'acidité (vinaigre à 5 % au moins, jamais dilué au-delà de la recette testée), du sel, du sucre et des épices ; la différence avec la lactofermentation.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 752,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-23"
+      },
+      {
+       "id": "oignons-rouges-pickles",
+       "titre": "Oignons rouges en pickles",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Rouelles d'oignon rouge de 2 à 3 mm, coriandre et poivre de Sichuan broyés, une cuillère de sucre, et un liquide bouillant de deux parts de vinaigre blanc pour une part d'eau : des pickles rapides, roses et croquants, gardés au réfrigérateur. Recette de référence du chef Philippe (Meilleur du Chef).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 751,
+       "difficulte": 1,
+       "fidelite": "reference",
+       "publie": "2026-12-23"
+      }
+     ]
     }
    ]
   },
@@ -11025,18 +11140,23 @@
      "fiches": [
       {
        "id": "lactofermenter",
-       "titre": "Lactofermenter les légumes et les fruits",
+       "titre": "Lactofermenter des légumes et des fruits",
        "type": "technique",
        "niveau": "BP",
-       "resume": "Le principe de la fermentation lactique (sel, absence d'air, bactéries lactiques, acidification sous pH 4), la règle des 2 % de sel du Noma, les deux méthodes (au sel sec, en saumure), les températures et durées, les signes d'une bonne fermentation et les règles d'hygiène.",
+       "resume": "La fermentation lactique : bactéries lactiques naturellement présentes, sel (règle des 2 % du Noma), absence d'air, température, temps ; méthodes au sel sec et en saumure, déroulé, signes d'une bonne fermentation, sécurité (pH 4 ou moins ; ce que montrent les analyses de l'INRAE).",
        "saisons": [
         "toute-annee"
        ],
        "numero": 193,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 2,
        "marques": [
+        "examen",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -11057,9 +11177,12 @@
        ],
        "numero": 191,
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-23"
       },
       {
        "id": "myrtilles-lactofermentees-noma",
@@ -11072,9 +11195,12 @@
        ],
        "numero": 244,
        "difficulte": 1,
+       "fidelite": "fidele",
        "marques": [
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -11084,18 +11210,19 @@
      "fiches": [
       {
        "id": "le-koji",
-       "titre": "Le koji",
+       "titre": "Le koji : cultiver Aspergillus oryzae",
        "type": "technique",
-       "niveau": "BP",
-       "resume": "Ce qu'est le koji (céréale cuite sur laquelle pousse le champignon Aspergillus oryzae), à quoi il sert (miso, sauce soja, saké, mirin, shio koji, garum), les conditions de culture (environ 30 °C, 70 à 75 % d'humidité, 2 à 3 jours), le koji d'orge perlée du Noma et les règles de sécurité.",
+       "niveau": "Chef",
+       "resume": "Le koji : céréale cuite (riz, orge perlée) ou soja où pousse le champignon Aspergillus oryzae, qui produit des enzymes (amylases, protéases) ; ses usages (miso, sauce soja, saké, shio koji, garums du Noma), la culture (environ 30 °C, 70 à 80 % d'humidité, air, deux jours ; mort au-dessus de 42 °C) et la sécurité (spores achetées seulement).",
        "saisons": [
         "toute-annee"
        ],
        "numero": 198,
-       "difficulte": 4,
+       "difficulte": 3,
        "marques": [
-        "BP"
-       ]
+        "Chef"
+       ],
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -11115,9 +11242,12 @@
        ],
        "numero": 411,
        "difficulte": 3,
+       "fidelite": "fidele",
        "marques": [
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -11137,9 +11267,12 @@
        ],
        "numero": 192,
        "difficulte": 2,
+       "fidelite": "fidele",
        "marques": [
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-23"
       }
      ]
     },
@@ -11151,7 +11284,21 @@
     {
      "id": "cremerie-maison",
      "titre": "Crèmerie et fromagerie maison",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "yaourts-laits-fermentes",
+       "titre": "Yaourts et laits fermentés",
+       "type": "technique",
+       "niveau": "CAP",
+       "resume": "Les laits fermentés : le yaourt selon la loi (seulement Lactobacillus bulgaricus et Streptococcus thermophilus, vivants à au moins 10 millions par gramme), sa fabrication (lait traité, ensemencé, étuvé, yaourt ferme 3 h à 45 °C ou brassé, refroidi), le kéfir, les autres laits fermentés et le fromage frais, et ce qu'on peut faire en cuisine.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 754,
+       "difficulte": 2,
+       "publie": "2026-12-23"
+      }
+     ]
     }
    ]
   },
@@ -14052,6 +14199,18 @@
        "numero": 596,
        "publie": "2026-12-19",
        "revu": "2026-12-20"
+      },
+      {
+       "id": "maangchi",
+       "titre": "Maangchi (Emily Kim)",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Cuisinière familiale coréenne née à Yeosu, installée à New York, qui enseigne depuis 2007 la cuisine coréenne en anglais sur YouTube ; autrice de *Maangchi's Real Korean Cooking* (2015) et de *Maangchi's Big Book of Korean Cooking* (2019).",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 750,
+       "publie": "2026-12-23"
       }
      ]
     },
@@ -15219,7 +15378,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 110 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15230,7 +15389,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 127 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15252,7 +15411,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 78 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 79 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15263,7 +15422,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 93 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15274,7 +15433,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 207 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 210 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15285,7 +15444,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 132 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 140 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15296,7 +15455,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 126 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 127 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15307,7 +15466,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 65 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 66 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15318,7 +15477,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 213 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 218 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15329,7 +15488,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 95 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 97 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15340,7 +15499,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 149 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 152 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -15351,7 +15510,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 162 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 163 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

@@ -15,7 +15,7 @@ sources pas toujours sûres, apparence et organisation à revoir. Décision : **
 | 1. Charte et sommaire | Nouvelle charte ; analyse et nouveau sommaire (9 livres + annexes) | **Fait** (16/12/2026) |
 | 2. Refonte technique et styles | Code en modules, styles refaits sur une base propre, nouvelles fonctions, contrôle qualité bloquant, tests Firefox | Fait (17/12/2026) |
 | 3. Fiches modèles | Une vraie fiche par type, validée par Lucas | **Fait** (17/12/2026) : format validé par Lucas sur la blanquette, les roux, le veau, les légumes racines et le piment d'Espelette. Les autres types (fromage, vin, pays, chef…) sont faits directement au nouveau format quand leur partie arrive |
-| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (23/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; le livre Les techniques est terminé (sauf recettes de chefs en attente de portrait) ; La pâtisserie et la boulangerie › Les bases, Le chocolat, Sucre et confiserie, Glaces et desserts glacés, Entremets, Tartes, choux et gâteaux, Desserts, Boulangerie, Viennoiserie : complètes (sauf recettes de chefs en attente de portrait ou de source, et pains du monde) ; le livre La pâtisserie et la boulangerie est donc terminé ; Les savoir-faire › Charcuterie : complète (sauf recettes d'Olivier Kohen et de Magali Martini, en attente de portrait) ; prochain : Conserves |
+| 4. Reprise du contenu | **Partie par partie, chaque partie terminée complète**, dans l'ordre du sommaire, Le métier en dernier. Pour chaque partie : inventaire de toutes les fiches (existantes à réécrire, manquantes à créer), écriture à la suite, publication par lots testés, partie marquée complète | En cours (23/12/2026) : le livre Les produits est complet (12 parties, de Légumes à L'épicerie) ; le livre Les techniques est terminé (sauf recettes de chefs en attente de portrait) ; La pâtisserie et la boulangerie › Les bases, Le chocolat, Sucre et confiserie, Glaces et desserts glacés, Entremets, Tartes, choux et gâteaux, Desserts, Boulangerie, Viennoiserie : complètes (sauf recettes de chefs en attente de portrait ou de source, et pains du monde) ; le livre La pâtisserie et la boulangerie est donc terminé ; Les savoir-faire › Charcuterie, Conserves : complètes (sauf recettes d'Olivier Kohen et de Magali Martini, en attente de portrait) ; Fermentation : faite sauf bière, cidre, hydromel et fromagerie maison ; prochain : Cuisine moderne |
 
 Ampleur acceptée : plus de 2 000 fiches, plusieurs mois de travail.
 
@@ -396,6 +396,28 @@ Portrait ajouté (Livre VIII › Pâtissiers, boulangers et chocolatiers) : Éri
 
 Portraits ajoutés (Livre VIII) : Raymond Blanc, Gilles Vérot, Arnaud Nicolas, Romain Meder, Frédéric Le Guen-Geffroy.
 
+**Les savoir-faire › 2. Conserves** (inventaire du 24/12/2026)
+
+| Chapitre | Fiches | État |
+| --- | --- | --- |
+| Bocaux | Conserves en bocaux ; Tomates entières en bocaux (méthode testée du NCHFP) (créer) | Fait (24/12/2026) |
+| Confitures | Confitures, gelées et marmelades ; Confiture de fraises (méthode testée d'Oregon State University) (créer) | Fait (24/12/2026) |
+| Pickles | Les pickles au vinaigre ; Oignons rouges en pickles du chef Philippe (créer) | Fait (24/12/2026) |
+
+**Les savoir-faire › 3. Fermentation** (inventaire du 24/12/2026)
+
+| Chapitre | Fiches | État |
+| --- | --- | --- |
+| Principes | Lactofermenter (réécrire) | Fait (24/12/2026) |
+| Légumes lactofermentés | Kimchi de Maangchi, Myrtilles lactofermentées du Noma (réécrire, fidèles) | Fait (24/12/2026) |
+| Koji | Le koji (réécrire ; sources Wikipédia et blogs retirées) | Fait (24/12/2026) |
+| Vinaigres | Vinaigre de butternut du Noma (réécrire) | Fait (24/12/2026) |
+| Boissons fermentées | Kombucha à la pomme du Noma (réécrire) | Fait (24/12/2026) |
+| Bière, cidre, hydromel | À créer (sources à trouver) | À faire |
+| Crèmerie maison | Yaourts et laits fermentés (créer) ; fromage frais et beurre à compléter | Fait en partie (24/12/2026) |
+
+Portrait ajouté (Livre VIII › Asie) : Maangchi.
+
 ## 2. Cahier des charges — le contenu
 
 | Domaine | Décision |
@@ -445,6 +467,7 @@ plus le livre « Mes recettes » créé par l'appli.
 
 | Date | Étape | Ce qui a été fait |
 | --- | --- | --- |
+| 24/12/2026 | 4 | Savoir-faire › Conserves (bocaux, tomates, confitures, confiture de fraises, pickles, oignons rouges) et Fermentation (lactofermenter, koji, yaourts et laits fermentés ; kimchi de Maangchi, myrtilles, vinaigre et kombucha du Noma refaits) ; portrait de Maangchi |
 | 23/12/2026 | 4 | Savoir-faire › Charcuterie : sel et nitrite, salaisons, terrines et pâtés, pâté en croûte, saucisses et boudins, saucisson sec, confits et rillettes, fumage ; 6 recettes refaites (Blanc, Vérot, Nicolas, Le Guen-Geffroy, Meder, magret séché) ; 5 portraits |
 | 23/12/2026 | 4 | Pâtisserie › Boulangerie et Viennoiserie terminées : ingrédients et appellations du pain (décret de 1993), panification, levain, pains spéciaux, pâte levée feuilletée, pains aux raisins et chaussons, brioches et pains au lait ; 8 recettes refaites (Kayser, Grolet, Escoffier) ; portrait d'Éric Kayser |
 | 23/12/2026 | 4 | Pâtisserie › Desserts terminée : coulis et compotes, crème caramel et œufs à la neige (Escoffier, fidèles), crème brûlée et mousse au chocolat (références), soufflés, crêpes et beignets, entremets de riz, desserts de fruits, dessert à l'assiette |

@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 122 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 127 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -17,19 +17,24 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Babeurre** (en : *buttermilk*) : Liquide qui reste après le barattage. → [Le beurre et les matières grasses](fiche:beurre-matieres-grasses)
 - **Babeurre** (en : *buttermilk*) ; **lait ribot** : Babeurre fermenté breton. → [Les laits fermentés et les yaourts](fiche:laits-fermentes-produit)
 - **Baby Edam** : Petit édam. → [L'édam (Edam Holland IGP)](fiche:edam)
+- **Backslopping** : Ensemencer avec un peu d'une fermentation déjà faite. → [Vinaigre de courge butternut du Noma](fiche:vinaigre-butternut-noma)
+- **Bactéries acétiques** : Bactéries qui transforment l'alcool en vinaigre. → [Vinaigre de courge butternut du Noma](fiche:vinaigre-butternut-noma)
 - **Bactéries propioniques** : Bactéries qui font les trous. → [L'emmentaler (AOP suisse)](fiche:emmentaler), [Les emmentals : emmental de Savoie et emmental français est-central (IGP)](fiche:emmentals)
 - **Badi elaichi** : La grande cardamome, noire. → [La cardamome](fiche:cardamome)
+- **Baechu-kimchi** : Kimchi de chou chinois. → [Kimchi de chou chinois (baechu-kimchi)](fiche:kimchi-maangchi), [Maangchi (Emily Kim)](fiche:maangchi)
 - **Baharat** : Mot arabe qui signifie « épices » : mélange du Moyen-Orient à dominante de poivre, avec piment de la Jamaïque, cannelle et girofle. → [Le baharat](fiche:baharat), [Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (ras el hanout, za'atar, baharat, dukkah, berbéré…)](fiche:melanges-orient-maghreb)
 - **Baie** (en : *berry*) : Fruit charnu à pépins (raisin, groseille, myrtille). → [Les familles de fruits](fiche:fruits-familles)
+- **Bain d'eau bouillante** : Traitement des pots immergés dans l'eau bouillante. → [Confiture de fraises, sans pectine ajoutée](fiche:confiture-fraises)
 - **Bain-marie** : Cuisson dans un récipient posé dans l'eau chaude. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise), [Crème renversée au caramel](fiche:creme-caramel), [Pâté de campagne de Raymond Blanc](fiche:pate-de-campagne-blanc)
 - **Ballottine** : Préparation proche, plus petite, servie chaude ou froide. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere)
 - **Ballottine**, **galantine** : Volaille désossée farcie et roulée. → [Terrines et pâtés : farces, cuisson au bain-marie, pressage](fiche:terrines-pates)
+- **Banchan** : Petits accompagnements coréens. → [Kimchi de chou chinois (baechu-kimchi)](fiche:kimchi-maangchi)
 - **Banneton** : Panier fariné pour l'apprêt. → [Pain de campagne d'Éric Kayser](fiche:pain-campagne-kayser)
 - **Baratter** (en : *to churn*) : Agiter la crème pour en séparer le beurre. → [Le beurre et les matières grasses](fiche:beurre-matieres-grasses)
 - **Barbes** : Frange grise autour de la noix. → [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
 - **Barde** : Tranche fine de lard gras. → [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
 - **Barder** (en : *to bard*) : Envelopper d'une barde de lard ([ficeler, barder](fiche:ficeler-barder-larder)). → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier), [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
-- **Barème** : Couple temps-température d'un traitement. → [Les conserves et l'appertisation](fiche:conserves-appertisation), [Les procédés de conservation](fiche:procedes-conservation)
+- **Barème** : Couple temps-température d'un traitement. → [Les conserves et l'appertisation](fiche:conserves-appertisation), [Conserves en bocaux : stériliser sans risque](fiche:conserves-bocaux), [Les procédés de conservation](fiche:procedes-conservation)
 - **Barigoule** : Préparation provençale d'artichauts braisés. → [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Barista** : Spécialiste de la préparation du café. → [Le café](fiche:le-cafe)
 - **Barre de chocolat** : Bâton de chocolat de boulangerie qui résiste à la cuisson. → [Pains au chocolat de Cédric Grolet](fiche:pain-au-chocolat-grolet)

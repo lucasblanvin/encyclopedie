@@ -1,77 +1,143 @@
 ---
 id: myrtilles-lactofermentees-noma
 type: recette
-titre: Myrtilles lactofermentées du Noma
+charte: 2
+titre: "Myrtilles lactofermentées du Noma"
 niveau: BP
 difficulte: 1
-resume: Myrtilles mélangées à 2 % de leur poids en sel non iodé, fermentées au chaud (4 à 5 jours à 28 °C) sous vide ou en bocal sous un poids, jusqu'à ce qu'elles soient légèrement aigres mais encore sucrées ; fruits et jus séparés et gardés au froid. Recette fidèle de René Redzepi et David Zilber (Noma).
+fidelite: fidele
+chef: rene-redzepi
+resume: "Myrtilles mélangées à 2 % de leur poids en sel non iodé, fermentées au chaud (4 à 5 jours à 28 °C) sous vide ou en bocal sous un poids, jusqu'à ce qu'elles soient légèrement aigres mais encore sucrées ; fruits et jus séparés et gardés au froid. Recette fidèle de René Redzepi et David Zilber (Noma)."
 saisons: [ete]
 allergenes: []
-classement: Savoir-faire › Fermentation › Légumes lactofermentés
+classement: "Savoir-faire › Fermentation › Légumes lactofermentés"
 tags: [fermentation, lactofermentation, myrtilles, fruits, noma, redzepi, condiment]
 recette:
-  rendement: {valeur: 1, unite: kg}
+  rendement:
+    valeur: 1
+    unite: kg
   grammage: une cuillère à soupe comme condiment
   temps_actif: 10
   temps_total: 7200
-  materiel: [Sac sous vide et machine, ou bocal ou pot en grès avec couvercle, saladier, poids (sac de congélation rempli d'eau), passoire fine, balance]
+  materiel:
+  - Sac sous vide et machine
+  - ou bocal ou pot en grès avec couvercle
+  - saladier
+  - poids (sac de congélation rempli d'eau)
+  - passoire fine
+  - balance
   ingredients:
-    - groupe: Myrtilles
-      items:
-        - {id: myrtilles, nom: Myrtilles, qte: 1, unite: kg}
-        - {id: sel, nom: Sel non iodé, qte: 20, unite: g}
+  - groupe: Myrtilles
+    items:
+    - id: myrtilles
+      nom: Myrtilles
+      qte: 1
+      unite: kg
+    - id: sel
+      nom: Sel non iodé
+      qte: 20
+      unite: g
   phases:
-    - titre: En sac sous vide
-      etapes:
-        - "Mettre [[myrtilles]] de myrtilles et [[sel]] de sel dans le sac et mélanger en secouant. Étaler les fruits en une seule couche, sans les écraser."
-        - "Souder près de l'ouverture, à l'aspiration maximale, en gardant assez de sac pour pouvoir l'ouvrir et le dégazer."
-    - titre: Ou en bocal
-      etapes:
-        - "Mélanger les myrtilles et le sel dans un saladier, puis tout verser dans le bocal en raclant bien le sel."
-        - "Tasser sous un poids et couvrir sans serrer, pour que les gaz s'échappent."
-    - titre: Fermenter
-      etapes:
-        - "Laisser fermenter au chaud : 4 à 5 jours à 28 °C, quelques jours de plus à température ambiante. Dégazer le sac chaque fois qu'il gonfle."
-        - "Goûter après les premiers jours. C'est prêt quand les myrtilles sont légèrement aigres mais encore sucrées, avec une odeur fruitée ; arrêter à l'acidité voulue."
-    - titre: Conserver
-      etapes:
-        - "Passer le jus à la passoire fine. Garder fruits et jus séparément au réfrigérateur quelques jours, ou les congeler séparément, à plat, sans air, pour arrêter la fermentation."
+  - titre: En sac sous vide
+    etapes:
+    - Mettre [[myrtilles]] de myrtilles et [[sel]] de sel dans le sac et mélanger en secouant. Étaler les fruits en une seule couche, sans les écraser.
+    - Souder près de l'ouverture, à l'aspiration maximale, en gardant assez de sac pour pouvoir l'ouvrir et le dégazer.
+  - titre: Ou en bocal
+    etapes:
+    - Mélanger les myrtilles et le sel dans un saladier, puis tout verser dans le bocal en raclant bien le sel.
+    - Tasser sous un poids et couvrir sans serrer, pour que les gaz s'échappent.
+  - titre: Fermenter
+    etapes:
+    - 'Laisser fermenter au chaud : 4 à 5 jours à 28 °C, quelques jours de plus à température ambiante. Dégazer le sac chaque fois qu''il gonfle.'
+    - Goûter après les premiers jours. C'est prêt quand les myrtilles sont légèrement aigres mais encore sucrées, avec une odeur fruitée ; arrêter à l'acidité voulue.
+  - titre: Conserver
+    etapes:
+    - Passer le jus à la passoire fine. Garder fruits et jus séparément au réfrigérateur quelques jours, ou les congeler séparément, à plat, sans air, pour arrêter la fermentation.
+  progression:
+  - debut: 0
+    duree: 10
+    tache: Peser myrtilles et sel, mélanger, mettre sous vide ou en bocal
+  - debut: 10
+    duree: 7140
+    tache: Fermenter 4 à 5 jours à 28 °C, dégazer, goûter
+  - debut: 7150
+    duree: 50
+    tache: Passer, séparer fruits et jus, réfrigérer
 ---
-**Recette fidèle de René Redzepi et David Zilber**, chef du Noma à Copenhague (plusieurs fois élu meilleur restaurant du monde) et ancien directeur de son laboratoire de fermentation, tirée de *The Noma Guide to Fermentation* (Artisan, 2018) et publiée par *The Splendid Table*. Le texte est réécrit avec nos mots ; ingrédients, proportions, temps et températures sont les leurs. Dans le livre, la recette des prunes lactofermentées sert de modèle détaillé à toutes les recettes de ce chapitre.
+**Recette fidèle de René Redzepi et David Zilber**, tirée de *The Noma Guide to Fermentation* (Artisan, 2018) et publiée par *The Splendid Table*. Le texte est réécrit ; ingrédients, proportions, temps et températures sont les leurs. Dans le livre, la recette des prunes lactofermentées sert de modèle détaillé à tout ce chapitre. La technique est dans [Lactofermenter](fiche:lactofermenter).
 
-## La science {.science}
+## Histoire {.histoire}
 
-Le sel (2 %) fait sortir le jus des fruits et laisse les bactéries lactiques prendre le dessus. Elles transforment une partie des sucres en acide lactique : le fruit devient acidulé, salé, plus complexe, avec de l'umami. Le sous-vide supprime l'air dont les bactéries lactiques n'ont pas besoin ; les gaz de fermentation gonflent le sac, d'où le dégazage. Voir [lactofermenter](fiche:lactofermenter).
+- **Au Noma**, presque chaque plat contient un élément de fermentation lactique, selon René Redzepi.
+- **Les fruits lactofermentés** sont une invention du laboratoire du Noma, à partir d'une technique ancestrale appliquée surtout aux légumes.
 
-## Le mot du chef {.chef}
+## Pourquoi ça marche {.science}
 
-Pour René Redzepi, il n'y a pas un plat au Noma qui ne contienne un élément de fermentation lactique. Les myrtilles lactofermentées sont l'une des préparations les plus faciles et les plus polyvalentes du chapitre.
+- **Le sel (2 %)** fait sortir le jus et laisse les bactéries lactiques prendre le dessus.
+- **Une partie des sucres** devient acide lactique : le fruit devient acidulé, salé, plus complexe.
+- **Le sous-vide** supprime l'air ; les gaz de fermentation gonflent le sac, d'où le dégazage.
 
-## Utilisations
+## Points critiques d'hygiène {.hygiene}
 
-- Au petit-déjeuner, sur un yaourt nature avec du miel ; dans un smoothie, un granola, sur une glace.
-- En coulis : mixer fruits et jus pour une sauce sucrée-salée sur une glace ou un fromage frais.
-- En pâte d'assaisonnement : mixer la pulpe, la passer, et en badigeonner du maïs, des betteraves rôties, des travers ou des côtes de porc, ou l'utiliser à la place du concentré de tomate dans une sauce barbecue.
-- Le jus : un assaisonnement acide et fruité pour les vinaigrettes et les sauces.
+| Point | Règle | Pourquoi et source |
+| --- | --- | --- |
+| Matériel | Bocaux, sacs, ustensiles très propres ; gants | Contaminations |
+| Sel ou acidité | Doses de la recette pesées au gramme | Les bons microbes doivent gagner vite |
+| Surveillance | Goûter, sentir ; jeter si moisissures colorées ou duveteuses, odeur de pourri | Fermentation ratée |
+| Après | Au réfrigérateur | Ralentir la fermentation |
 
-## Hygiène {.hygiene}
+## Critères de réussite {.criteres}
 
-Peser le sel au gramme : 2 % au moins. Les fruits doivent rester sans air (sous vide) ou sous leur jus (en bocal). Jeter en cas de moisissures colorées, d'odeur de pourri ou de fruits visqueux. Une fois prêtes, garder les myrtilles au réfrigérateur quelques jours seulement, ou les congeler.
+- **Myrtilles** légèrement aigres mais encore sucrées, entières.
+- **Jus** violet, acidulé, fruité.
+
+## Dressage {.dressage}
+
+- Sur un yaourt avec du miel, une glace, un fromage frais ; le jus en vinaigrette ; la pulpe mixée pour badigeonner un maïs, des betteraves rôties, des travers de porc (les auteurs).
+
+## Conservation {.conservation}
+
+- **Fruits et jus séparés**, au réfrigérateur quelques jours, ou congelés (les auteurs).
 
 ## Adaptations {.adaptations}
 
-- **Végétalien, sans gluten, sans lactose, halal** : la recette l'est naturellement.
-- La même méthode fonctionne avec des prunes, des groseilles, des cerises ou des champignons (cèpes), toujours à 2 % de sel.
+- **Autres fruits** : prunes, groseilles, fraises, avec la même règle des 2 %.
+
+## Rien ne se perd {.antigaspi}
+
+- **Le jus** : assaisonnement acide pour vinaigrettes et sauces.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Sac qui gonfle trop | Gaz de fermentation | Dégazer en ouvrant un coin puis en ressoudant | — |
+| Fruits trop acides | Fermentation trop longue | Goûter après les premiers jours | Utiliser en sauce |
+| Moisissures | Air dans le bocal | Sous vide ou sous un poids | Jeter |
+
+## Niveau BP {.bp}
+
+- Lactofermenter des fruits sous vide en maîtrisant sel, température et dégazage.
+
+## Vocabulaire
+
+- **Dégazer** : laisser sortir les gaz d'un sac ou d'un bocal.
+- **Sous vide** : emballé sans air.
+- **Lactofermenté** : fermenté par les bactéries lactiques.
+
+## Voir aussi {.voir}
+
+- [René Redzepi](fiche:rene-redzepi) · [Lactofermenter](fiche:lactofermenter) · [Le kimchi de Maangchi](fiche:kimchi-maangchi) · [Le kombucha à la pomme du Noma](fiche:kombucha-pomme-noma)
 
 ## À retenir {.retenir}
 
-| Point | Repère |
+| Point | À retenir |
 | --- | --- |
-| Proportion | 1 kg de myrtilles, 20 g de sel non iodé (2 %) |
-| Méthode | Sous vide en une couche, ou en bocal sous un poids |
-| Fermentation | 4 à 5 jours à 28 °C, plus à température ambiante |
-| Prêt | Légèrement aigre mais encore sucré, odeur fruitée |
-| Conservation | Fruits et jus séparés, au froid quelques jours ou congelés |
+| Proportions | 1 kg de myrtilles, 20 g de sel (2 %) |
+| Contenant | Sac sous vide ou bocal sous un poids |
+| Fermentation | 4 à 5 jours à 28 °C |
+| Prêt | Légèrement aigre, encore sucré |
+| Après | Fruits et jus séparés, au froid |
 
 ## Sources {.sources}
 

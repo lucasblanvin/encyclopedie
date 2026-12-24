@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 110 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 111 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -38,6 +38,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Abricoter** : Napper de nappage ou de confiture d'abricot. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes), [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages), [Pâte à savarin et pâte à baba](fiche:savarin-baba)
 - **Achar** : Pickle (fruits ou légumes au sel, à l'huile et aux épices). → [L'Inde](fiche:inde)
 - **Achiote** : Roucou. → [Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou), [Le roucou (achiote)](fiche:roucou)
+- **Acide acétique** : Acide du vinaigre. → [Les pickles au vinaigre : rapides ou en bocaux](fiche:pickles-vinaigre)
 - **Acide érucique** : Acide gras du colza ancien, réduit par sélection. → [Les huiles de graines : tournesol, colza, arachide, pépins de raisin, maïs](fiche:huiles-graines)
 - **Acides gras essentiels** : Graisses que le corps ne sait pas fabriquer (oméga-3, oméga-6). → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
 - **Acides gras trans** : Formés par hydrogénation partielle, à éviter. → [Les margarines et graisses végétales](fiche:margarines)
@@ -101,7 +102,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **AOT** : Autorisation d'occupation temporaire du domaine public. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Aponévrose** : Membrane nacrée qui entoure les muscles. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
 - **Appareil** : Mélange de plusieurs éléments prêt à être utilisé. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise), [Les appareils à croquettes, à soufflés et à beignets](fiche:appareils-croquettes-souffles), [Pâtes à crêpes, à gaufres, à beignets et à frire](fiche:pate-crepes-frire)
-- **Appertisation** : Stérilisation en récipient fermé. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Les conserves et l'appertisation](fiche:conserves-appertisation), [Les procédés de conservation](fiche:procedes-conservation), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
+- **Appertisation** : Stérilisation en récipient fermé. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Les conserves et l'appertisation](fiche:conserves-appertisation), [Conserves en bocaux : stériliser sans risque](fiche:conserves-bocaux), [Les procédés de conservation](fiche:procedes-conservation)
 - **Appoint** : Degré de cuisson d'une viande ([modes de cuisson](fiche:modes-de-cuisson)). → [Contrôler la cuisson d'une viande : appoints, toucher, sonde, repos](fiche:controler-cuisson-viande), [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Apprêt** : Dernière pousse avant cuisson. → [Les levures et poudres levantes](fiche:levures-poudres-levantes), [La panification, étape par étape](fiche:panification-etapes)
 - **Aquafaba** (en : *aquafaba*) : Eau de cuisson des pois chiches, émulsifiant végétal. → [Comprendre les émulsions : pourquoi une sauce tient, tranche et se rattrape](fiche:comprendre-emulsions), [La cuisine végétale](fiche:cuisine-vegetale), [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
@@ -122,7 +123,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Au bleu** (en : *au bleu, blue trout*) : Poché vivant au court-bouillon vinaigré. → [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
 - **Au torchon** (en : *au torchon, cloth-wrapped*) : Roulé dans un linge et poché. → [Le foie gras](fiche:foie-gras-produit)
 - **Aubrac** : Race bovine rustique du plateau, aux yeux maquillés de noir. → [Le laguiole (AOP)](fiche:laguiole)
-- **Autoclave** : Appareil de stérilisation sous pression. → [Les conserves et l'appertisation](fiche:conserves-appertisation)
+- **Autoclave** : Appareil de stérilisation sous pression. → [Les conserves et l'appertisation](fiche:conserves-appertisation), [Conserves en bocaux : stériliser sans risque](fiche:conserves-bocaux)
 - **Autocontrôle** : Contrôle fait par le professionnel lui-même. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Autodidacte** : Qui a appris seul, sans école. → [Raymond Blanc](fiche:raymond-blanc)
 - **Autolyse** : Repos farine-eau avant pétrissage. → [Baguette de tradition d'Éric Kayser](fiche:baguette-kayser), [La panification, étape par étape](fiche:panification-etapes)

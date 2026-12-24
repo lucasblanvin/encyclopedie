@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 207 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 210 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -39,6 +39,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fermentation acétique** : Transformation de l'alcool en acide acétique. → [Les vinaigres](fiche:les-vinaigres)
 - **Fermentation en milieu solide** : Sans liquide libre. → [Les vinaigres d'Asie : riz, Zhenjiang, Shanxi, Sichuan](fiche:vinaigres-asie)
 - **Fermentation lactique** (en : *lactic fermentation*) : Transformation des sucres en acide lactique par des bactéries. → [Les choux](fiche:choux)
+- **Fermentation sauvage** : Par les bactéries présentes naturellement. → [Lactofermenter des légumes et des fruits](fiche:lactofermenter)
 - **Fermento-levain** : Appareil qui entretient un levain liquide à température constante. → [Éric Kayser](fiche:eric-kayser)
 - **Ferments du rouge** (en : *red smear bacteria*) : Bactéries qui colorent les croûtes lavées. → [Le munster ou munster-géromé (AOP)](fiche:munster)
 - **Feta** : « tranche ». → [La feta (AOP)](fiche:feta)
@@ -141,7 +142,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gari** : Gingembre mariné au vinaigre de riz. → [Le gingembre](fiche:gingembre)
 - **Garniture aromatique** (en : *aromatic garnish, mirepoix*) : Légumes (oignon, carotte, céleri, poireau) qui parfument un fond ou une cuisson. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Garrigue** : Végétation basse et odorante du Midi. → [Les herbes de Provence](fiche:herbes-de-provence), [Le pélardon (AOP)](fiche:pelardon)
-- **Garum** : Sauce de poisson romaine. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie), [René Redzepi](fiche:rene-redzepi)
+- **Garum** : Sauce de poisson romaine. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie), [Le koji : cultiver Aspergillus oryzae](fiche:le-koji), [René Redzepi](fiche:rene-redzepi)
 - **Gastéropode** (en : *gastropod*) : Mollusque à une coquille spiralée ou à pied large (bulot, bigorneau, ormeau). → [Les autres coquillages : oursins, bulots, bigorneaux, couteaux, ormeaux](fiche:autres-coquillages), [Les gastéropodes : bulots, bigorneaux, ormeaux, escargots (et les oursins)](fiche:gasteropodes-produit)
 - **Gastrique** : Caramel décuit au vinaigre. → [Les vinaigres](fiche:les-vinaigres)
 - **Gastronomie moléculaire** : Étude scientifique des transformations des aliments en cuisine (Hervé This). → [Pierre Gagnaire](fiche:pierre-gagnaire)
@@ -183,6 +184,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gluten** (en : *gluten*) : Réseau de protéines du blé. → [Céréales, farines et amidons](fiche:farines-cereales), [Le pain : ingrédients, farines et appellations](fiche:pain-ingredients-appellations)
 - **GN** : Gastronorme, format normalisé de bacs. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Gnocchi** : Petite pâte pochée. → [Gnocchis de pommes de terre de Thomas Keller](fiche:gnocchis-keller), [Les gnocchis : pommes de terre, à la romaine, à la parisienne](fiche:gnocchis)
+- **Gochugaru** : Piment coréen en flocons. → [Kimchi de chou chinois (baechu-kimchi)](fiche:kimchi-maangchi), [Maangchi (Emily Kim)](fiche:maangchi)
 - **Gochujang** : Pâte de piment fermentée. → [Le gochugaru](fiche:gochugaru)
 - **Godiveau** : Farce de veau et de graisse de bœuf. → [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
 - **Goémon** (en : *wrack, seaweed*) : Nom breton des algues récoltées sur l'estran. → [Les algues](fiche:les-algues)
@@ -204,6 +206,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gratiner** : Faire dorer la surface d'un plat sous la salamandre ou au four (souvent avec fromage, chapelure ou sauce). → [Les gnocchis : pommes de terre, à la romaine, à la parisienne](fiche:gnocchis), [Les soupes et potages taillés : paysanne, cultivateur, soupe à l'oignon](fiche:soupes-potages-tailles), [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Gravlax** (en : *gravlax*) : Saumon « enterré » (mariné), en suédois. → [L'aneth](fiche:aneth), [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Grelot** (en : *pearl onion, button onion*) : Petit oignon rond. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
+- **Grelots** : Petits oignons. → [Les pickles au vinaigre : rapides ou en bocaux](fiche:pickles-vinaigre)
 - **Gremolata** : Persil, ail et zeste de citron hachés (Italie). → [Le persil](fiche:persil)
 - **Grenadin** (en : *grenadin of veal*) : Petite tranche épaisse de filet de veau. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes), [Le veau](fiche:veau)
 - **Gribiche** : Sauce froide aux jaunes durs. → [Les sauces froides classiques : gribiche, ravigote, Cumberland, raifort](fiche:sauces-froides-classiques)

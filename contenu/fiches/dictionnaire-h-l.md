@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 132 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 140 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -79,6 +79,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## K
 
 - **Kaasmarkt** : Marché au fromage. → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
+- **Kahm** : Pellicule blanche de levures de surface. → [Lactofermenter des légumes et des fruits](fiche:lactofermenter)
 - **Kala namak** : Sel noir indien, soufré. → [Les mélanges d'épices d'Asie (garam masala, curry, panch phoron, cinq-épices, shichimi…)](fiche:melanges-asie), [Les sels du monde (Maldon, sel rose, kala namak, sels fumés…)](fiche:sels-du-monde)
 - **Kalonji** : Nigelle (hindi, ourdou). → [La nigelle](fiche:nigelle), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Kasha** (en : *kasha, toasted buckwheat*) : Sarrasin torréfié cuit. → [Cuire les céréales et les graines : couscous, boulgour, quinoa, polenta, sarrasin, épeautre](fiche:cereales-graines-cuisson), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
@@ -87,15 +88,19 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Kaya** : Confiture d'œufs, de coco et de pandan. → [Le pandan](fiche:pandan)
 - **kcal** : Kilocalorie, unité d'énergie. → [Les bases de la nutrition et l'équilibre alimentaire](fiche:nutrition-bases)
 - **Kebbé** : Boulettes de boulgour et de viande. → [Le baharat](fiche:baharat), [Le Liban](fiche:liban)
+- **Kéfir** : Lait fermenté par des grains de bactéries et de levures. → [Yaourts et laits fermentés](fiche:yaourts-laits-fermentes)
 - **Kefta** : Viande hachée épicée. → [Le baharat](fiche:baharat)
 - **Kha** : Galanga en thaï. → [Le galanga](fiche:galanga)
 - **Khao / khao niao** : Riz / riz gluant. → [La Thaïlande](fiche:thailande)
 - **Khobz** : Pain. → [Le Maroc](fiche:maroc)
 - **Kili** : Autre nom du poivre de Selim. → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
 - **Kimchi** : Légumes salés et fermentés. → [Le gochugaru](fiche:gochugaru)
+- **Kimjang** : Préparation collective du kimchi pour l'hiver. → [Maangchi (Emily Kim)](fiche:maangchi)
 - **Kinpira** : Légumes sautés-mijotés (bardane, carotte). → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
 - **Kirsch** : Eau-de-vie de cerise. → [La forêt-noire](fiche:foret-noire)
-- **Kōji** : Moisissure de fermentation japonaise. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie)
+- **Kōji** : Moisissure de fermentation japonaise. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie), [Le koji : cultiver Aspergillus oryzae](fiche:le-koji)
+- **Koji-kin** : Spores pour ensemencer. → [Le koji : cultiver Aspergillus oryzae](fiche:le-koji)
+- **Kombucha** : Boisson fermentée aigre-douce. → [Kombucha à la pomme du Noma](fiche:kombucha-pomme-noma)
 - **Komezu** : Vinaigre de riz japonais. → [Les vinaigres d'Asie : riz, Zhenjiang, Shanxi, Sichuan](fiche:vinaigres-asie)
 - **Komijnekaas** : Fromage au cumin (Leyde) (repère du manuel). → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
 - **Korarima** : Cardamome d'Éthiopie. → [Le berbéré](fiche:berbere), [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
@@ -111,8 +116,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Laboratoire** : Atelier de production d'une pâtisserie. → [Gaston Lenôtre](fiche:gaston-lenotre)
 - **Labourd** (en : *Labourd*) : Province historique du Pays basque français, où se trouve Espelette. → [Le piment d'Espelette](fiche:piment-espelette)
 - **Lacaune** : Race de brebis laitière du Sud-Ouest, la seule autorisée aussi pour le Roquefort. → [Le pérail (IGP)](fiche:perail)
+- **Lactofermentation** : Fermentation par les bactéries lactiques. → [Lactofermenter des légumes et des fruits](fiche:lactofermenter)
+- **Lactofermenté** : Fermenté par les bactéries lactiques. → [Myrtilles lactofermentées du Noma](fiche:myrtilles-lactofermentees-noma)
 - **Laîche** (en : *sedge*) : Plante des marais dont on fait les lanières. → [Le livarot (AOP)](fiche:livarot)
 - **Lait de coco** (en : *coconut milk*) : Extrait de la chair râpée de la noix de coco. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
+- **Lait fermenté** : Lait acidifié par des bactéries. → [Yaourts et laits fermentés](fiche:yaourts-laits-fermentes)
 - **Lait thermisé** (en : *thermised milk*) : Chauffé entre 40 et 72 °C, moins que la pasteurisation. → [Le saint-marcellin (IGP)](fiche:saint-marcellin), [La tomme de Savoie (IGP)](fiche:tomme-de-savoie)
 - **Laitance** (en : *milky oyster, spawning*) : Produits de reproduction, en été. → [Les huîtres](fiche:les-huitres), [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Lamelles** (en : *gills*) : Fines lames sous le chapeau. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)

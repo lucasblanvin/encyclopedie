@@ -757,13 +757,13 @@ livres:
     chapitres:
     - id: bocaux
       titre: Stériliser et pasteuriser en bocaux
-      fiches: []
+      fiches: [conserves-bocaux, tomates-en-bocaux]
     - id: confitures
       titre: Confitures, gelées, marmelades
-      fiches: []
+      fiches: [confitures-gelees, confiture-fraises]
     - id: pickles
       titre: Pickles et chutneys
-      fiches: []
+      fiches: [pickles-vinaigre, oignons-rouges-pickles]
   - id: fermentation
     titre: La fermentation
     icone: fermentation
@@ -789,7 +789,7 @@ livres:
       fiches: []
     - id: cremerie-maison
       titre: Crèmerie et fromagerie maison
-      fiches: []
+      fiches: [yaourts-laits-fermentes]
   - id: cuisine-moderne
     titre: La cuisine moderne
     icone: moderne
@@ -1280,7 +1280,7 @@ livres:
       fiches: []
     - id: chefs-asie
       titre: Asie
-      fiches: [jiro-ono, madhur-jaffrey]
+      fiches: [jiro-ono, madhur-jaffrey, maangchi]
     - id: chefs-ameriques
       titre: Amériques
       fiches: [thomas-keller]

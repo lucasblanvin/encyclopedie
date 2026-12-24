@@ -1,6 +1,15 @@
 {
- "version": "5cbd973dd7",
+ "version": "fd4666fb93",
  "nouveautes": [
+  {
+   "date": "2026-12-24",
+   "titre": "Conserves et fermentation",
+   "details": [
+    "Nouvelles : conserves en bocaux sans risque, tomates en bocaux, confitures, gelées et marmelades, confiture de fraises, pickles au vinaigre, oignons rouges en pickles, yaourts et laits fermentés",
+    "Refaites : lactofermenter, le koji, kimchi de Maangchi, myrtilles lactofermentées, vinaigre de butternut et kombucha du Noma",
+    "Nouveau portrait : Maangchi"
+   ]
+  },
   {
    "date": "2026-12-23",
    "titre": "La charcuterie",
@@ -1752,5 +1761,5 @@
    ]
   }
  ],
- "fiches": 746
+ "fiches": 754
 }

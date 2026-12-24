@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 213 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 218 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -82,7 +82,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Paysanne** : Taille en fines lamelles d'environ 1 cm. → [Les soupes et potages taillés : paysanne, cultivateur, soupe à l'oignon](fiche:soupes-potages-tailles)
 - **PCEA** : Préparation culinaire élaborée à l'avance. → [Liaison froide, liaison chaude, refroidissement et remise en température](fiche:liaisons-froide-chaude), [Les gammes de produits et les produits semi-élaborés](fiche:produits-semi-elabores)
 - **Pecorino** : Fromage de brebis (de *pecora*, brebis). → [Le pecorino romano (AOP)](fiche:pecorino-romano)
-- **Pectine** (en : *pectin*) : Colle naturelle entre les cellules végétales. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes), [Les familles de fruits](fiche:fruits-familles)
+- **Pectine** (en : *pectin*) : Substance des fruits qui gélifie. → [Confitures, gelées et marmelades](fiche:confitures-gelees), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes), [Les familles de fruits](fiche:fruits-familles)
 - **Pectine jaune** : Pectine à prise lente pour les milieux très sucrés. → [Les pâtes de fruits](fiche:pates-de-fruits)
 - **Pectinidés** : Famille de la Saint-Jacques et des pétoncles. → [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
 - **Pédoncule** : Petite queue qui relie le fruit à la plante. → [Le poivre long et le cubèbe](fiche:poivre-long-cubebe), [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments)
@@ -112,7 +112,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Petits fours moelleux** : Petits gâteaux tendres (madeleines, financiers). → [Madeleines, financiers et petits moelleux](fiche:madeleines-financiers)
 - **Petits fruits** (en : *soft fruits, berries*) : Fruits rouges. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **PFMP** : Période de formation en milieu professionnel (le stage). → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
-- **pH** : Mesure de l'acidité. → [Le saucisson sec, étape par étape](fiche:saucisson-sec-etapes)
+- **pH** : Mesure de l'acidité (en dessous de 4,5 : produit acide). → [Conserves en bocaux : stériliser sans risque](fiche:conserves-bocaux), [Le saucisson sec, étape par étape](fiche:saucisson-sec-etapes)
 - **Phénol** : Famille de molécules aromatiques peu volatiles. → [L'origan et la marjolaine](fiche:origan-marjolaine)
 - **Phet / mai phet** : Piquant / pas piquant. → [La Thaïlande](fiche:thailande)
 - **Pho** : Soupe de nouilles vietnamienne au bouillon parfumé. → [La badiane (anis étoilé)](fiche:badiane)
@@ -121,8 +121,11 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Piauler** : Se dit d'un rocamadour crémeux sous la peau. → [Le rocamadour (AOP)](fiche:rocamadour)
 - **Picada** : Pilé d'amandes, ail, pain, persil, pour lier une sauce. → [L'Espagne](fiche:espagne)
 - **Picante / no pica** : Piquant / ne pique pas. → [Le Mexique](fiche:mexique)
+- **Piccalilli** : Pickles anglais à la moutarde et au curcuma. → [Les pickles au vinaigre : rapides ou en bocaux](fiche:pickles-vinaigre)
 - **Piccata** (en : *piccata*) : Petite escalope fine, vite sautée. → [Le veau](fiche:veau)
+- **Pickle** : Légume conservé dans un liquide acide. → [Les pickles au vinaigre : rapides ou en bocaux](fiche:pickles-vinaigre)
 - **Pickles** : Légumes conservés au vinaigre ou en saumure. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles)
+- **Pickles rapides** : Pickles sans traitement, gardés au froid. → [Oignons rouges en pickles](fiche:oignons-rouges-pickles)
 - **Pico de gallo** : Salsa crue mexicaine. → [La coriandre (feuilles)](fiche:coriandre)
 - **Pièce artistique** : Construction décorative en chocolat. → [Les pièces artistiques en chocolat](fiche:pieces-chocolat-artistiques)
 - **Pièce montée** : Grande construction décorative en pâtisserie et en sucre (aujourd'hui, surtout la pyramide de choux des mariages). → [Antonin Carême](fiche:antonin-careme)
@@ -176,6 +179,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Poissonnière** : Marmite longue à grille pour pocher un poisson entier. → [Les court-bouillons et la nage](fiche:court-bouillon-nage)
 - **Poivrade** : Sauce brune au poivre pour le gibier. → [Les poivres](fiche:poivres), [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Poivre d'âne** : Sarriette (Provence) ; aussi un fromage de chèvre qui en est couvert. → [La sarriette](fiche:sarriette)
+- **Poivre de Sichuan** : Baie aromatique qui picote la langue. → [Oignons rouges en pickles](fiche:oignons-rouges-pickles)
 - **Poivre de Timut** : Baie népalaise au parfum de pamplemousse. → [Bouillon de légumes aromatique](fiche:bouillon-legumes)
 - **Polenta** (en : *polenta*) : Semoule de maïs cuite. → [Cuire les céréales et les graines : couscous, boulgour, quinoa, polenta, sarrasin, épeautre](fiche:cereales-graines-cuisson), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Pollen de fenouil** : Fleurs séchées du fenouil. → [Les graines de fenouil](fiche:graines-fenouil)
@@ -217,6 +221,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Prik** : Piment. → [La Thaïlande](fiche:thailande)
 - **Primeur** (en : *early vegetable*) : Légume récolté jeune, en début de saison. → [Les familles de légumes](fiche:legumes-familles), [La pomme de terre](fiche:pomme-de-terre-produit)
 - **Primo, secondo, contorno** : Premier plat, plat principal, garniture. → [L'Italie](fiche:italie)
+- **Prise** : Moment où la confiture gélifie. → [Confiture de fraises, sans pectine ajoutée](fiche:confiture-fraises)
 - **Prise pincée** : Pouce et index pincent la lame au-dessus de la garde. → [Tenir son couteau et sa planche : la base de tous les taillages](fiche:tenue-couteau-planche)
 - **Projeter** : Lancer la pâte sur le plan pour lui donner de la force. → [Tourte de meule d'Éric Kayser, pétrie à la main](fiche:tourte-de-meule-kayser)
 - **Pruine** (en : *bloom*) : Voile cireux blanc sur certaines prunes et le raisin. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
