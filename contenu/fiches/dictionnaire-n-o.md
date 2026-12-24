@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 68 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -24,6 +24,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Nantua** : Garniture ou sauce aux écrevisses. → [Écrevisses à la bordelaise](fiche:ecrevisses-bordelaise), [Préparer et cuire les crustacés : choisir, court-bouillon, décortiquer](fiche:preparer-crustaces)
 - **Nappage** : Gel brillant qui protège et fait briller. → [Les finitions d'un entremets : glacer, napper, poudrer, décorer](fiche:finitions-entremets), [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages), [Tarte aux pommes (façon CAP)](fiche:tarte-aux-pommes)
 - **Nappant** (en : *coating*) : Se dit d'une sauce assez épaisse pour couvrir le dos d'une cuillère. → [Les roux (blanc, blond, brun)](fiche:roux)
+- **Nappante** : Sauce qui couvre la cuillère. → [Tagliatelles aux coques, crème de sauge et citron vert](fiche:tagliatelles-coques-sailly)
 - **Nappe** : Consistance d'une sauce ou d'une crème qui recouvre le dos d'une cuillère (crème anglaise « à la nappe »). → [Crème anglaise](fiche:creme-anglaise)
 - **Nappe**, **perle** : Stades de prise (repère du manuel). → [Confitures, gelées et marmelades](fiche:confitures-gelees)
 - **Napper** : Recouvrir d'une sauce. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson), [Les tartes : foncer, cuire, garnir](fiche:tartes-techniques)

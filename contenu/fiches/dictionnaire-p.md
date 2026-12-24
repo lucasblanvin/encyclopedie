@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 231 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 234 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -21,6 +21,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Paille** : Julienne très fine de pomme de terre frite. → [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
 - **Paille gravée** : Marque d'authenticité du sainte-maure-de-touraine. → [Le sainte-maure-de-touraine (AOP)](fiche:sainte-maure-de-touraine)
 - **Pain azyme** : Feuille de pain sans levain qui habille le nougat. → [Nougats et nougatine](fiche:nougats-nougatine)
+- **Pain d'épices** : Gâteau au miel et aux épices. → [Carbonnades flamandes de Gerald Watelet](fiche:carbonnade-watelet)
 - **Pain viennois** : Pain enrichi au lait (et souvent au sucre et au beurre). → [Les pains spéciaux : complets, seigle, enrichis, aromatiques](fiche:pains-speciaux)
 - **Pakora** : Beignet indien à la farine de pois chiche. → [L'ajowan](fiche:ajowan)
 - **Palace** : Distinction officielle des plus grands hôtels de luxe en France. → [Cédric Grolet](fiche:cedric-grolet), [Stéphanie Le Quellec](fiche:stephanie-le-quellec)
@@ -68,7 +69,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pâte de coing** (en : *quince paste*) : Pâte de fruits épaisse au coing. → [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Pâte feuilletée** : Pâte faite de couches alternées de détrempe et de beurre, obtenues par tourage ; elle gonfle en feuillets à la cuisson. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Pâte fine** : Farce émulsionnée, très finement hachée. → [Saucisses, boudins et produits embossés](fiche:saucisses-boudins)
-- **Pâte levée** : Pâte gonflée par la levure. → [Pâte à savarin et pâte à baba](fiche:savarin-baba)
+- **Pâte levée** : Pâte à la levure de boulanger. → [Flamiche au maroilles](fiche:flamiche-maroilles), [Pâte à savarin et pâte à baba](fiche:savarin-baba)
 - **Pâte pressée mi-cuite** : Caillé chauffé moins que pour une pâte cuite. → [L'abondance (AOP)](fiche:abondance)
 - **Pâte sablée** : Pâte sucrée, très friable, obtenue en sablant la farine avec le beurre. → [Pâte sucrée, pâte sablée et sablé breton](fiche:pate-sucree-sablee)
 - **Pâte semi-dure** : Pâte pressée, entre souple et ferme. → [La tomme des Pyrénées (IGP)](fiche:tomme-des-pyrenees)
@@ -111,7 +112,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Petit anis** : Anis vert. → [L'anis vert](fiche:anis-vert)
 - **Petit cassé** : Sucre cuit vers 140 °C (repère du manuel). → [Les soufflés sucrés et l'omelette norvégienne](fiche:souffles-sucres)
 - **Petit four sec** : Petit biscuit croquant. → [Les petits fours secs : langues de chat, tuiles, éponges, sablés](fiche:petits-fours-secs)
-- **Petit-lait** : Partie blanche et liquide du beurre fondu. → [Les beurres composés, clarifiés et cuits](fiche:beurres-composes)
+- **Petit-lait** : Partie blanche et liquide du beurre fondu. → [Les beurres composés, clarifiés et cuits](fiche:beurres-composes), [François-Xavier Sailly](fiche:francois-xavier-sailly)
 - **Petits fours moelleux** : Petits gâteaux tendres (madeleines, financiers). → [Madeleines, financiers et petits moelleux](fiche:madeleines-financiers)
 - **Petits fruits** (en : *soft fruits, berries*) : Fruits rouges. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **PFMP** : Période de formation en milieu professionnel (le stage). → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
@@ -195,6 +196,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Polvilho doce / azedo** : Fécule de manioc non fermentée / fermentée. → [Le Brésil](fiche:bresil)
 - **Polyinsaturé** : Acide gras fragile à plusieurs doubles liaisons. → [Les huiles de noix, de noisette et autres huiles de finition](fiche:huiles-noix-noisette)
 - **Polyol** : Sucre-alcool (isomalt, sorbitol). → [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)
+- **Pommes à l'anglaise** : Pommes de terre cuites à l'eau. → [Hochepot de queue de bœuf](fiche:hochepot)
 - **Pommes cocotte** : Pommes de terre tournées en petits tonneaux. → [Poulet en cocotte bonne femme](fiche:poulet-bonne-femme)
 - **Pommes mousseline** : Purée enrichie de beurre et de lait ou de crème. → [Purée de pommes de terre (Joël Robuchon)](fiche:puree-robuchon)
 - **Pommes tournées** (en : *turned potatoes*) : Pommes de terre taillées en forme de petits tonneaux réguliers (cocotte, château, anglaise). → [La pomme de terre](fiche:pomme-de-terre-produit)
@@ -213,6 +215,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Potage taillé** : Potage aux légumes en morceaux, non mixé. → [Les soupes et potages taillés : paysanne, cultivateur, soupe à l'oignon](fiche:soupes-potages-tailles)
 - **Potager** : Jardin de légumes. → [Alain Passard](fiche:alain-passard)
 - **Potiron** (en : *winter squash, pumpkin*) : Courge aplatie de l'espèce *Cucurbita maxima*. → [Les courges](fiche:courges-produit)
+- **Potjevleesch** : « petit pot de viande », terrine flamande en gelée. → [La cuisine de Flandre, d'Artois et de Picardie](fiche:cuisine-flandre-picardie), [Potjevleesch](fiche:potjevleesch)
 - **Pouding diplomate** : Couches de bavarois et de biscuits imbibés. → [Les charlottes : russe, diplomate, Malakoff, aux fruits](fiche:charlottes)
 - **Poudre à crème** : Amidon aromatisé et coloré. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
 - **Poudre à lever** : Autre nom de la levure chimique. → [Les levures et poudres levantes](fiche:levures-poudres-levantes)

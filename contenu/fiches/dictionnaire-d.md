@@ -97,7 +97,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dulse** : Algue rouge au goût de noisette. → [Chèvre, petits pois, algues et ciboulette de Maxime Bouttier](fiche:siphon-chevre-bouttier)
 - **Dum** : Cuisson à l'étouffée dans un pot scellé. → [L'Inde](fiche:inde)
 - **Durée de vie** : Temps pendant lequel le produit reste sûr. → [Pasteuriser et refroidir sous vide : couples temps-température, durées de vie](fiche:pasteuriser-sous-vide)
-- **Duxelles** (en : *duxelles*) : Hachis de champignons et d'échalote cuit à sec. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit), [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin), [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons), [Pâté-croûte du champion du monde 2023](fiche:pate-croute-le-guen-geffroy)
+- **Duxelles** (en : *duxelles*) : Hachis de champignons et d'échalote cuit à sec. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit), [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin), [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons), [Ficelles picardes](fiche:ficelle-picarde)
 - **Dysphagie** : Difficulté à avaler. → [Les textures modifiées : cuisiner pour la dysphagie](fiche:textures-modifiees)
 
 ## Sources {.sources}

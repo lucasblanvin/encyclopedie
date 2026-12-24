@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 172 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 176 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -120,7 +120,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Trognon** (en : *core*) : Partie centrale dure du chou. → [Les choux](fiche:choux), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Trompe-l'œil** : Création qui imite parfaitement un autre objet (ici un fruit). → [Cédric Grolet](fiche:cedric-grolet)
 - **Trompette-de-la-mort** (en : *black trumpet, horn of plenty*) : Champignon noir en entonnoir. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
-- **Tronçon** (en : *tronçon, cross-section of flatfish*) : Morceau de gros poisson plat avec l'arête. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons), [Les taillages des légumes](fiche:taillages-legumes)
+- **Tronçon** (en : *tronçon, cross-section of flatfish*) : Morceau de gros poisson plat avec l'arête. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons), [Les taillages des légumes](fiche:taillages-legumes), [Waterzoï de poissons](fiche:waterzoi)
 - **Tronçonner** : Couper en tronçons. → [Homard à l'américaine](fiche:homard-americaine)
 - **Trou normand** : Pause glacée arrosée d'eau-de-vie. → [Sorbets, granités, marquises et spooms](fiche:sorbets-granites)
 - **Truffade** : Pommes de terre à la tome fondue (Auvergne). → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
@@ -163,6 +163,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Vénitienne** : Avec des oignons fondus. → [Préparer les abats rouges : foie, rognons, cœur, langue, joues](fiche:preparer-abats-rouges)
 - **Ventrêche** : Partie grasse du ventre (saumon, thon). → [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
 - **Vercors** : Massif des Préalpes entre Isère et Drôme. → [Le bleu du Vercors-Sassenage (AOP)](fiche:bleu-du-vercors-sassenage)
+- **Vergeoise** : Sucre de betterave roux et moelleux. → [La cuisine de Flandre, d'Artois et de Picardie](fiche:cuisine-flandre-picardie)
 - **Verjus** : Jus acide de raisin vert. → [Les moutardes : Dijon, Bourgogne, à l'ancienne, Meaux, violette](fiche:les-moutardes)
 - **Vermiculé** : Marqué de fines rides sinueuses. → [Le mothais sur feuille (AOP)](fiche:mothais-sur-feuille)
 - **Verrine** : Préparation servie en couches dans un verre. → [Philippe Conticini](fiche:philippe-conticini), [Les pièces cocktail : canapés, verrines, bouchées](fiche:pieces-cocktail)
@@ -177,6 +178,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## W
 
 - **Warqa** : Feuilles de pâte très fines. → [Le Maroc](fiche:maroc)
+- **Waterzoï** : « eau qui bout », plat flamand de Gand. → [Waterzoï de poissons](fiche:waterzoi)
+- **Welsh** : Pain, jambon, cheddar fondu à la bière, gratiné. → [Welsh](fiche:welsh-brahimi)
+- **Welsh rarebit** : Version britannique, tartine au fromage. → [Welsh](fiche:welsh-brahimi)
 - **Wok** : Poêle profonde à fond arrondi. → [Wok et plancha : sauter à très haute température](fiche:wok-plancha)
 - **Wok hei** : Arôme grillé d'un sauté au wok très chaud. → [Wok et plancha : sauter à très haute température](fiche:wok-plancha)
 - **Wot** : Ragoût éthiopien. → [Le berbéré](fiche:berbere)

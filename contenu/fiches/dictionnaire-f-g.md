@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 219 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 221 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -50,6 +50,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Feuilletine** : Éclats de crêpe dentelle. → [Les entremets de pâtissiers modernes : composer et construire](fiche:entremets-patissiers-modernes)
 - **Fiadone** : Gâteau corse au brocciu. → [Le brocciu ou brocciu corse (AOP)](fiche:brocciu)
 - **Ficeler** : Maintenir une pièce avec de la ficelle de cuisine pour qu'elle garde sa forme à la cuisson. → [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
+- **Ficelle picarde** : Crêpe roulée au jambon et aux champignons, gratinée. → [Ficelles picardes](fiche:ficelle-picarde)
 - **Fiche de données de sécurité (FDS)** : Document du fabricant qui décrit les dangers d'un produit et les précautions. → [Le nettoyage et la désinfection](fiche:nettoyage-desinfection)
 - **Fiche technique** : Document qui décrit une recette : ingrédients, quantités, étapes, coût et rendement. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
 - **Fiel** (en : *gall bladder*) : Vésicule biliaire. → [Les abats](fiche:abats), [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin), [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Pâté grand-mère de Gilles et Nicolas Vérot](fiche:pate-grand-mere-verot)
@@ -66,7 +67,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Finocchiona** : Salami toscan au fenouil. → [Les graines de fenouil](fiche:graines-fenouil)
 - **Fior di latte** : Mozzarella au lait de vache. → [La mozzarella di bufala campana (AOP)](fiche:mozzarella-di-bufala)
 - **Flamber** : Brûler le duvet d'une volaille ; ou enflammer un alcool. → [Crêpes, beignets et desserts chauds](fiche:crepes-beignets-desserts-chauds), [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Homard à l'américaine](fiche:homard-americaine), [La sauce américaine et les coulis de crustacés](fiche:sauce-americaine)
-- **Flamiche** : Tarte du Nord, aux poireaux ou au maroilles. → [Le maroilles ou marolles (AOP)](fiche:maroilles)
+- **Flamiche** : Tarte salée du Nord. → [Flamiche au maroilles](fiche:flamiche-maroilles), [Le maroilles ou marolles (AOP)](fiche:maroilles)
 - **Flanchet** : Partie mince du ventre. → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
 - **Flanchets** : Bavettes de la selle. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
 - **Flaugnarde** : Clafoutis aux autres fruits. → [Les gâteaux de famille : clafoutis, far, flans aux fruits](fiche:gateaux-de-famille)
@@ -126,6 +127,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fumage à chaud** : Fumée au-dessus de 60 °C, avec cuisson. → [Fumer à froid et à chaud](fiche:fumage)
 - **Fumage à froid** : Fumée sous 30 °C, sans cuisson. → [Fumer à froid et à chaud](fiche:fumage), [Truite fumée maison de Romain Meder](fiche:truite-fumee-meder)
 - **Fumer** : Exposer un aliment à la fumée d'un bois, à froid ou à chaud, pour le parfumer et aider à sa conservation. → [Fumer à froid et à chaud](fiche:fumage)
+- **Fumer au foin** : Parfumer à la fumée de foin. → [Choux de Bruxelles grillés, jambon de bœuf et mayonnaise fumée au foin](fiche:choux-bruxelles-ladeyn)
 - **Fumet** (en : *fish stock, fumet*) : Fond blanc de poisson. → [Fumet de poisson](fiche:fumet-poisson)
 - **Fumet de gibier** : Fond de gibier très réduit. → [Les autres fonds bruns : volaille, agneau, gibier](fiche:fonds-bruns-volaille-gibier)
 - **Fusil** : Tige qui redresse le fil. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux)
@@ -158,12 +160,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gaufrette** : Rondelle quadrillée à la mandoline. → [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
 - **Gavage** : Engraissement des canards et des oies pour le foie gras. → [Déveiner un foie gras et le préparer : terrine, escalopes poêlées](fiche:deveiner-foie-gras)
 - **Gélatinisation** : Gonflement de l'amidon dans l'eau chaude. → [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
-- **Gelée** : Bouillon gélifié coulé dans le pâté. → [Le pâté en croûte : pâte, farce, montage, cuisson, gelée](fiche:pate-en-croute)
+- **Gelée** : Bouillon gélifié coulé dans le pâté. → [Le pâté en croûte : pâte, farce, montage, cuisson, gelée](fiche:pate-en-croute), [Potjevleesch](fiche:potjevleesch)
 - **Gelée** ou **aspic** (en : *aspic jelly*) : Fond riche en gélatine, clarifié. → [La gelée ordinaire et la clarification](fiche:gelees-clarification)
 - **Gélifiant** : Produit qui transforme un liquide en gel. → [Les gélifiants : gélatine, agar-agar, pectine](fiche:gelifiants)
 - **Générateur de fumée froide** : Appareil où la sciure se consume lentement. → [Fumer à froid et à chaud](fiche:fumage)
 - **Genévrier** : Arbuste qui donne le genièvre. → [Le genièvre et les graines de moutarde](fiche:genievre-moutarde-graines), [Le genièvre](fiche:genievre)
-- **Genièvre** : Baie d'un conifère, aromate du gibier. → [Les autres fonds bruns : volaille, agneau, gibier](fiche:fonds-bruns-volaille-gibier), [Pâté de campagne de Raymond Blanc](fiche:pate-de-campagne-blanc)
+- **Genièvre** : Baie d'un conifère, aromate du gibier. → [Les autres fonds bruns : volaille, agneau, gibier](fiche:fonds-bruns-volaille-gibier), [Pâté de campagne de Raymond Blanc](fiche:pate-de-campagne-blanc), [Potjevleesch](fiche:potjevleesch)
 - **Génoise** : Biscuit léger d'œufs entiers et de sucre montés au bain-marie, puis de farine. → [Génoise](fiche:genoise)
 - **Géosmine** : Molécule de l'odeur de terre après la pluie (repère du manuel). → [Maxime Bouttier](fiche:maxime-bouttier)
 - **Geotrichum** : Levure qui forme la croûte de nombreux fromages lactiques. → [Le pérail (IGP)](fiche:perail)

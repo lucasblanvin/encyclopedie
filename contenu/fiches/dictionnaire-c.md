@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 256 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 260 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -42,6 +42,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Caramel filé** : Caramel coulé en fils fins. → [Œufs à la neige (îles flottantes)](fiche:iles-flottantes)
 - **Caramélisation** : Brunissement des sucres sous l'effet de la chaleur. → [Les caramels : mous, au beurre salé, durs](fiche:caramels-confiserie), [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
 - **Caraméliser** : Cuire du sucre jusqu'à la couleur caramel ; par extension, colorer en surface un aliment sucré ou glacé. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
+- **Carbonnade** : Bœuf braisé à la bière. → [Carbonnades flamandes de Gerald Watelet](fiche:carbonnade-watelet)
+- **Carbonnades** : Bœuf braisé à la bière, en Belgique et dans le Nord. → [Gerald Watelet](fiche:gerald-watelet)
 - **Carcasse** (en : *carcass*) : Squelette de la volaille après découpe. → [Fond blanc de volaille](fiche:fond-blanc-volaille), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Carpaccio** : Tranches très fines de produit cru. → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
 - **Carré** : Série de côtes avec la noix. → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
@@ -49,7 +51,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Carvacrol** : Molécule chaude et épicée de l'origan et de la sarriette. → [L'origan et la marjolaine](fiche:origan-marjolaine)
 - **Carvone** : Molécule du carvi. → [Le carvi](fiche:carvi)
 - **Casse** : Nom des cannelles autres que celle de Ceylan. → [La cannelle](fiche:cannelle), [Le cinq-épices chinois](fiche:cinq-epices)
-- **Cassonade** : Sucre roux de canne. → [Crème brûlée](fiche:creme-brulee)
+- **Cassonade** : Sucre roux de canne (ou vergeoise de betterave). → [Carbonnades flamandes de Gerald Watelet](fiche:carbonnade-watelet), [Crème brûlée](fiche:creme-brulee)
 - **Catégorie Extra** (en : *Extra class*) : La meilleure catégorie commerciale des fruits et légumes frais. → [Les familles de légumes](fiche:legumes-familles)
 - **Causses** : Plateaux calcaires du sud du Massif central. → [Le bleu des Causses (AOP)](fiche:bleu-des-causses)
 - **Cavage** (en : *truffle hunting*) : Recherche des truffes avec un chien ou un cochon. → [Les truffes](fiche:truffes-produit)
@@ -109,7 +111,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chermoula** : Marinade maghrébine aux herbes et aux épices. → [La coriandre (feuilles)](fiche:coriandre)
 - **Chhena** : Caillé frais non pressé. → [Le paneer et les fromages frais du monde](fiche:paneer)
 - **Chiboust** : Pâtissière allégée de meringue italienne. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere), [Les crèmes légères : mousseline, diplomate, chiboust](fiche:cremes-legeres)
-- **Chicon** (en : *Belgian endive*) : Nom de l'endive dans le Nord et en Belgique. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
+- **Chicon** (en : *Belgian endive*) : Endive, dans le Nord et en Belgique. → [Chicons au gratin](fiche:chicons-au-gratin), [La cuisine de Flandre, d'Artois et de Picardie](fiche:cuisine-flandre-picardie), [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Chifa** : Cuisine sino-péruvienne. → [La cuisine fusion](fiche:cuisine-fusion)
 - **Chiffonnade** (en : *chiffonade*) : Feuilles (salade, oseille, basilic) roulées puis taillées en fines lanières. → [Le basilic](fiche:basilic), [Les choux](fiche:choux), [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [La menthe](fiche:menthe)
 - **Chile seco** : Piment sec. → [Les piments mexicains (ancho, chipotle, guajillo…)](fiche:piments-mexicains)
@@ -169,7 +171,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Conchage** : Brassage long à chaud qui affine le chocolat. → [Le chocolat : catégories, couverture et tempérage](fiche:le-chocolat)
 - **Condiment** : Préparation qui relève un plat. → [Les condiments du monde : ketchup, Worcestershire, sauces piquantes, harissa, chutneys](fiche:condiments-du-monde), [Panorama des sauces du monde](fiche:sauces-du-monde-panorama), [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
 - **Cône** : « fruit » des conifères. → [Le genièvre](fiche:genievre)
-- **Confire** : Cuire lentement et conserver un aliment dans une matière grasse (confit de canard), du sucre (fruits confits) ou du sel (citrons confits). → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Confits et rillettes : cuire et conserver dans la graisse](fiche:confits-rillettes), [Cuisses de canard confites de Magali Martini](fiche:confit-canard-martini), [Citrons confits au sel](fiche:citrons-confits)
+- **Confire** : Cuire lentement et conserver un aliment dans une matière grasse (confit de canard), du sucre (fruits confits) ou du sel (citrons confits). → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Confits et rillettes : cuire et conserver dans la graisse](fiche:confits-rillettes), [Ficelles picardes](fiche:ficelle-picarde), [Cuisses de canard confites de Magali Martini](fiche:confit-canard-martini)
 - **Confisage** : Remplacer l'eau d'un fruit par du sucre. → [Fruits et écorces confits](fiche:fruits-confits)
 - **Confit** : Viande cuite et gardée dans sa graisse. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Préparer un canard : magrets, cuisses, aiguillettes, carcasse](fiche:preparer-canard)
 - **Conformation** (en : *conformation*) : Développement musculaire de la carcasse. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
@@ -178,6 +180,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Consommé double** : Bouillon clarifié très concentré. → [Soupe aux truffes noires VGE (Paul Bocuse)](fiche:soupe-vge-bocuse)
 - **Contamination croisée** : Présence non voulue d'un allergène par contact. → [Les allergènes en cuisine : servir un client allergique](fiche:allergenes-en-cuisine), [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Contraetiqueta** : Contre-étiquette numérotée du conseil régulateur. → [Le queso manchego (AOP)](fiche:manchego)
+- **Coque** : Petit coquillage bivalve des plages de sable. → [Tagliatelles aux coques, crème de sauge et citron vert](fiche:tagliatelles-coques-sailly)
 - **Corail** : Œufs et parties crémeuses du homard. → [Homard à l'américaine](fiche:homard-americaine), [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste), [Lier aux protéines : jaunes et crème, sang, corail, foie](fiche:liaisons-proteines), [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
 - **Corail d'oursin** : Gonades orangées. → [Les autres coquillages : oursins, bulots, bigorneaux, couteaux, ormeaux](fiche:autres-coquillages)
 - **Corde de piments** (en : *string of peppers*) : Piments enfilés sur une ficelle et mis à sécher. → [Le piment d'Espelette](fiche:piment-espelette)
@@ -199,7 +202,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Courge d'été** (en : *summer squash*) : Courge cueillie jeune, à peau tendre (courgette, pâtisson). → [Les courges](fiche:courges-produit)
 - **Courge d'hiver** (en : *winter squash*) : Courge récoltée mûre, à peau dure, qui se conserve. → [Les courges](fiche:courges-produit)
 - **Couronne** : Anneau de pâte à choux. → [Le Paris-Brest](fiche:paris-brest), [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
-- **Court mouillement** : Liquide à mi-hauteur. → [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson)
+- **Court mouillement** : Liquide à mi-hauteur. → [Pocher et cuire à la vapeur : départ à froid, départ à chaud, court mouillement](fiche:pocher-vapeur), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson), [Waterzoï de poissons](fiche:waterzoi)
 - **Court-bouillon** (en : *court bouillon*) : Liquide aromatique (eau, vin ou vinaigre, légumes, aromates) pour pocher poissons et crustacés. → [Cervelle de veau au beurre noisette](fiche:cervelle-beurre-noisette), [Les court-bouillons et la nage](fiche:court-bouillon-nage)
 - **Couscoussier** (en : *couscoussier, couscous steamer*) : Marmite surmontée d'un panier vapeur. → [Cuire les céréales et les graines : couscous, boulgour, quinoa, polenta, sarrasin, épeautre](fiche:cereales-graines-cuisson), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Coût matière** : Coût des denrées d'un plat. → [Gérer et réduire les pertes](fiche:gerer-les-pertes)
@@ -241,6 +244,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Croûtage** : Séchage trop rapide de la surface. → [Le saucisson sec, étape par étape](fiche:saucisson-sec-etapes)
 - **Croûte** : Couche croustillante sur une viande ou un poisson. → [Le dukkah](fiche:dukkah)
 - **Croûte fleurie** (en : *bloomy rind*) : Croûte couverte d'un duvet de moisissure blanche. → [Le camembert de Normandie (AOP)](fiche:camembert-de-normandie)
+- **Croûte lavée** : Croûte frottée en affinage. → [Flamiche au maroilles](fiche:flamiche-maroilles)
 - **Croûte tourmentée** : Croûte irrégulière, pleine de reliefs. → [La tome des Bauges (AOP)](fiche:tome-des-bauges)
 - **Croûter** : Laisser sécher en surface avant cuisson. → [Macaron Infiniment chocolat de Pierre Hermé](fiche:macaron-infiniment-chocolat-herme)
 - **Croûtons** : Petits morceaux de pain dorés au beurre ou à l'huile, servis avec potages ou garnitures. → [Les garnitures et appellations classiques](fiche:garnitures-classiques)

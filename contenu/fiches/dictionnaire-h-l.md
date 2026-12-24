@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 155 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -33,7 +33,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Hing** : Asa-fœtida. → [L'asa-fœtida](fiche:asa-foetida)
 - **Histamine** (en : *histamine*) : Substance toxique des poissons mal conservés. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Historier** : Découper un agrume en dents de loup. → [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)
+- **Hochepot** : Potée flamande. → [Hochepot de queue de bœuf](fiche:hochepot)
 - **Hollandaise** : Sauce émulsionnée chaude : jaunes d'œufs montés en sabayon puis beurre (clarifié ou non). → [La sauce hollandaise et ses dérivées](fiche:sauce-hollandaise)
+- **Hortillonnages** : Jardins maraîchers sur l'eau, à Amiens. → [La cuisine de Flandre, d'Artois et de Picardie](fiche:cuisine-flandre-picardie)
 - **Hôtel-restaurant** : Établissement qui associe chambres et table. → [Raymond Blanc](fiche:raymond-blanc)
 - **HT** : Hors taxes. **TTC** : toutes taxes comprises. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
 - **Huajiao** : Poivre de Sichuan. → [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
@@ -68,6 +70,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## J
 
 - **J+1** : Jusqu'au lendemain du jour de fabrication. → [Cuisiner les restes et gérer les excédents](fiche:cuisiner-les-restes)
+- **Jambon de bœuf** : Bœuf salé et séché ou cuit, en fines tranches. → [Choux de Bruxelles grillés, jambon de bœuf et mayonnaise fumée au foin](fiche:choux-bruxelles-ladeyn)
 - **Jasserie** : Ferme d'estive des monts du Forez. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
 - **Jeera** : Cumin (hindi). → [Le cumin](fiche:cumin)
 - **Jerk** : Marinade et cuisson épicées jamaïcaines. → [Le piment de la Jamaïque (toute-épice)](fiche:piment-jamaique)
@@ -131,6 +134,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Laitance** (en : *milky oyster, spawning*) : Produits de reproduction, en été. → [Les huîtres](fiche:les-huitres), [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Laitue de mer** : Algue verte iodée. → [Chèvre, petits pois, algues et ciboulette de Maxime Bouttier](fiche:siphon-chevre-bouttier)
 - **Lamelles** (en : *gills*) : Fines lames sous le chapeau. → [Les champignons cultivés (et les règles communes à tous les champignons)](fiche:champignons-produit)
+- **Lamier** : Plante sauvage, l'ortie blanche ou pourpre. → [Tartare de veau au petit-lait, ail des ours et lamier](fiche:tartare-veau-sailly)
 - **Laminer** : Étaler au laminoir. → [Faire des pâtes fraîches : pâte aux œufs, laminage, formes, raviolis](fiche:pates-fraiches)
 - **Laminoir** : Machine qui abaisse la pâte entre deux rouleaux. → [La pâte levée feuilletée : détrempe, beurrage, tours](fiche:pate-levee-feuilletee), [Petits pois à la française de Stéphanie Le Quellec](fiche:petits-pois-le-quellec)
 - **Langue de chat** : Biscuit fin et allongé. → [Les petits fours secs : langues de chat, tuiles, éponges, sablés](fiche:petits-fours-secs)
@@ -168,6 +172,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Liqueur** : Le thé infusé (la boisson). → [Le thé](fiche:le-the)
 - **Lisette** (en : *small mackerel*) : Petit maquereau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Lobe** : Chacune des deux parties du foie. → [Déveiner un foie gras et le préparer : terrine, escalopes poêlées](fiche:deveiner-foie-gras)
+- **Locavore** : Qui mange des produits locaux. → [Florent Ladeyn](fiche:florent-ladeyn)
 - **Loomi** : Citron noir (Oman). → [Le citron noir](fiche:citron-noir), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Lot** : Numéro qui identifie une série de fabrication. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage), [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Lousse** : Outil pour cueillir la fleur de sel. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)

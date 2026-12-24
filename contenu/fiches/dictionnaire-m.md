@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 139 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -23,6 +23,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Macis** : Arille de la muscade. → [Le girofle, la muscade et le macis](fiche:girofle-muscade), [La noix de muscade et le macis](fiche:muscade-macis)
 - **Mâconnais** : Région viticole du sud de la Bourgogne. → [Le mâconnais (AOP)](fiche:maconnais)
 - **Magret** (en : *duck breast*) : Filet de canard gras. → [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles), [Magret de canard séché](fiche:magret-seche), [Préparer un canard : magrets, cuisses, aiguillettes, carcasse](fiche:preparer-canard)
+- **Maître d'hôtel** : Responsable de la salle. → [Gerald Watelet](fiche:gerald-watelet)
 - **Mala** : Engourdissant et piquant (Sichuan). → [Les piments d'Asie et du Cachemire](fiche:piments-asie-cachemire), [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
 - **Maladie cœliaque** : Intolérance permanente au gluten. → [Les régimes particuliers : sans gluten, sans lactose, prescriptions religieuses](fiche:regimes-particuliers)
 - **Maladie du froid** (en : *chilling injury*) : Dégâts du froid sur les fruits tropicaux. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit)
@@ -111,6 +112,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mole** : Sauce complexe aux piments (du nahuatl *mulli*, sauce). → [Le Mexique](fiche:mexique), [Les piments mexicains (ancho, chipotle, guajillo…)](fiche:piments-mexicains), [Panorama des sauces du monde](fiche:sauces-du-monde-panorama)
 - **Molinillo** : Moussoir mexicain en bois. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Mollet** : Blanc pris, jaune coulant. → [Les cuissons des œufs : coque, mollet, dur, poché, cocotte, au plat](fiche:oeufs-cuissons)
+- **Mollières** : Prés salés, en picard. → [François-Xavier Sailly](fiche:francois-xavier-sailly)
 - **Monascus** : Moisissure qui colore le riz en rouge. → [Les vinaigres d'Asie : riz, Zhenjiang, Shanxi, Sichuan](fiche:vinaigres-asie)
 - **Monder** (en : *to peel, to skin*) : Retirer la peau après un passage dans l'eau bouillante. → [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise), [Coupes glacées : pêche Melba, poire Hélène, Dame blanche](fiche:coupes-peche-melba), [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit), [Fruits secs, fruits à coque et fruits séchés](fiche:fruits-secs-oleagineux)
 - **Monofloral** : Issu surtout d'une plante. → [Le miel](fiche:le-miel)
@@ -118,11 +120,12 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Montbéliarde** : Race laitière de l'Est de la France. → [Le morbier (AOP)](fiche:morbier)
 - **Monter** : Fouetter pour incorporer de l'air ; ou incorporer du beurre. → [La sauce hollandaise et ses dérivées](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Monter au beurre** : Incorporer du beurre froid en émulsion. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire)
+- **Monts de Flandre** : Collines du nord de la Flandre française. → [Florent Ladeyn](fiche:florent-ladeyn)
 - **Morceaux du boucher** (en : *butcher's cuts*) : Petites pièces très goûteuses (onglet, hampe, araignée). → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Morfil** : Bavure de métal formée pendant l'affûtage. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux)
 - **Morge** : Saumure et flore frottées sur la croûte. → [L'abondance (AOP)](fiche:abondance), [Le fromage de Herve (AOP)](fiche:herve), [La raclette de Savoie (IGP)](fiche:raclette-de-savoie), [La tête de moine (AOP)](fiche:tete-de-moine)
 - **Morille** (en : *morel*) : Champignon de printemps à chapeau alvéolé. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
-- **Mornay** : Béchamel au fromage. → [Œufs à la florentine](fiche:oeufs-florentine)
+- **Mornay** : Béchamel au fromage. → [Chicons au gratin](fiche:chicons-au-gratin), [Œufs à la florentine](fiche:oeufs-florentine)
 - **Morue** (en : *salt cod*) : Cabillaud salé. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Mou** : Poumon. → [Préparer les abats rouges : foie, rognons, cœur, langue, joues](fiche:preparer-abats-rouges)
 - **Mouillement** : Liquide de cuisson. → [Braiser à brun, à blanc, à court mouillement](fiche:braiser)

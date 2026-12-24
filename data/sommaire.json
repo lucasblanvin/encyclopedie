@@ -12936,6 +12936,18 @@
      "titre": "Flandre, Artois et Picardie",
      "fiches": [
       {
+       "id": "cuisine-flandre-picardie",
+       "titre": "La cuisine de Flandre, d'Artois et de Picardie",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine des Hauts-de-France : une cuisine de bière, de beurre et de maroilles, de mijotés d'estaminet (carbonnade, hochepot, potjevleesch), de chicons et de poissons de la mer du Nord, de la baie de Somme aux monts de Flandre ; terroirs, produits sous signe de qualité, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 788,
+       "publie": "2026-12-24"
+      },
+      {
        "id": "carbonnade-watelet",
        "titre": "Carbonnades flamandes de Gerald Watelet",
        "type": "recette",
@@ -12946,7 +12958,251 @@
         "hiver"
        ],
        "numero": 45,
-       "difficulte": 2
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "revu": "2026-12-24"
+      },
+      {
+       "id": "hochepot",
+       "titre": "Hochepot de queue de bœuf",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le hochepot d'Escoffier : queue de bœuf tronçonnée, pieds et oreille de porc pochés deux heures à l'eau salée, puis chou, petits oignons, carottes et navets deux heures encore ; servi avec chipolatas grillées et pommes à l'anglaise.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 794,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "potjevleesch",
+       "titre": "Potjevleesch",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Le potjevleesch, « petit pot de viande » flamand : lapin, porc, poulet et veau marinés 24 heures à la bière brune avec ail, céleri, thym, laurier et genièvre, montés en terrine avec des feuilles de gélatine, cuits 3 heures à 150 °C et servis froids en gelée, avec des frites.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 795,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "traditionnelle",
+       "marques": [
+        "examen",
+        "BP"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "waterzoi",
+       "titre": "Waterzoï de poissons",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le waterzoï d'Escoffier : des poissons d'eau douce (anguille, perche, tanche, carpe, brochet) tronçonnés, couverts juste d'eau froide avec beurre, racines ou queues de persil, poivre et sel, cuits à feu vif jusqu'à ce que le bouillon réduise et se lie ; servi avec des tartines beurrées.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 799,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "classique"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "welsh-brahimi",
+       "titre": "Welsh",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le welsh de Guillaume Brahimi : pain au levain doré au beurre avec un trait de bière, jambon fumé, sauce de cheddar fondu à la bière et à la moutarde, gratiné environ 10 minutes à 180 °C et coiffé d'un œuf au plat ; le plat des estaminets du Nord.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 800,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "flamiche-maroilles",
+       "titre": "Flamiche au maroilles",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La flamiche au maroilles : une pâte levée au lait et à l'œuf, reposée 2 heures, couverte de 400 grammes de maroilles en tranches et de crème épaisse, poivrée et cuite 20 minutes à 200 °C ; une spécialité de Thiérache.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 790,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "poulet-maroilles",
+       "titre": "Poulet au maroilles",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le poulet au maroilles de Clément Richevaux : des filets de poulet pochés 35 minutes au bouillon de légumes, nappés d'une sauce d'échalotes au saindoux déglacées à la bière, de crème et de maroilles fermier mixés, puis passés 10 minutes sous le gril.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 796,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "chicons-au-gratin",
+       "titre": "Chicons au gratin",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Les chicons au gratin : des endives de pleine terre cuites, caramélisées au beurre et au sucre, roulées dans du jambon cuit à l'os, nappées d'une béchamel au gruyère et gratinées 20 minutes à 180 °C ; le grand classique d'hiver du Nord et de la Belgique.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 786,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "choux-bruxelles-ladeyn",
+       "titre": "Choux de Bruxelles grillés, jambon de bœuf et mayonnaise fumée au foin",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le tronc de choux de Bruxelles de Florent Ladeyn : cuit 10 minutes à la vapeur, grillé au barbecue jusqu'à bien colorer, servi entier sur des tranches fines de jambon de bœuf, avec une mayonnaise à la moutarde à l'ancienne montée à l'huile fumée au foin.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 787,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "ficelle-picarde",
+       "titre": "Ficelles picardes",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Les ficelles picardes de Julie Andrieu : des crêpes garnies d'une tranche de jambon de Paris et d'une farce de champignons de Paris et d'échalotes confites, roulées, nappées de crème épaisse, parsemées de comté et gratinées 15 minutes à 200 °C.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 789,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "tartare-veau-sailly",
+       "titre": "Tartare de veau au petit-lait, ail des ours et lamier",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Le tartare de veau de François-Xavier Sailly : une longe de veau taillée au couteau et marinée une nuit dans le petit-lait, assaisonnée d'une sauce tartare aux pickles d'oignon, servie avec une mayonnaise à l'ail des ours, des chips de pomme de terre et des fleurs de lamier.",
+       "saisons": [
+        "printemps"
+       ],
+       "numero": 798,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "BP"
+       ],
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "tagliatelles-coques-sailly",
+       "titre": "Tagliatelles aux coques, crème de sauge et citron vert",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Les tagliatelles de François-Xavier Sailly : un kilo de coques de la baie de Somme ouvertes au vin blanc, leur jus réduit avec crème et sauge, relevé de citron vert, et des tagliatelles al dente enrobées de cette sauce, servies aussitôt.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 797,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "publie": "2026-12-24"
       }
      ]
     },
@@ -14957,6 +15213,30 @@
        ],
        "numero": 776,
        "publie": "2026-12-24"
+      },
+      {
+       "id": "florent-ladeyn",
+       "titre": "Florent Ladeyn",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Chef flamand formé dans l'auberge familiale du Vert Mont à Boeschepe, qu'il reprend en 2007, finaliste de Top Chef en 2013, étoilé en 2014, il ouvre à Lille le Bloempot et défend une cuisine exclusivement locale, en passeur entre producteurs et clients.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 791,
+       "publie": "2026-12-24"
+      },
+      {
+       "id": "francois-xavier-sailly",
+       "titre": "François-Xavier Sailly",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Issu d'une famille d'agriculteurs picards, il tient avec Laurie Graux le Schorre, au dernier étage d'un ancien grenier à sel du XVIIIe siècle classé monument historique, face aux prés salés de la baie de Somme ; une cuisine légère, acidulée et créative.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 792,
+       "publie": "2026-12-24"
       }
      ]
     }
@@ -15010,6 +15290,18 @@
         "toute-annee"
        ],
        "numero": 228
+      },
+      {
+       "id": "gerald-watelet",
+       "titre": "Gerald Watelet",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Personnalité belge aux mille vies, maître d'hôtel puis couturier, cuisinier et animateur de télévision, il porte depuis des années la cuisine belge à la RTBF dans Un gars, un chef ! et C'est du Belge, et ouvre son premier restaurant au Sablon à 60 ans.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 793,
+       "publie": "2026-12-24"
       }
      ]
     },
@@ -16275,7 +16567,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 256 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 260 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16297,7 +16589,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 101 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16308,7 +16600,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 219 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 221 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16319,7 +16611,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 155 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16330,7 +16622,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 136 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 139 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16341,7 +16633,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 68 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 69 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16352,7 +16644,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 231 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 234 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16374,7 +16666,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 162 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 163 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -16385,7 +16677,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 172 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 176 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

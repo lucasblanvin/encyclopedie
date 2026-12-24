@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 101 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 103 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -68,6 +68,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **En portefeuille** : Ouvert par le dos, arête retirée. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
 - **Enceinte froide** : Chambre froide, armoire réfrigérée, frigo. → [Les températures réglementaires](fiche:temperatures-reglementaires)
 - **Encornet** : Autre nom du calamar. → [Préparer les céphalopodes : calamar, seiche, encre](fiche:preparer-cephalopodes)
+- **Endive de pleine terre** : Forcée en terre, sous une couverture. → [Chicons au gratin](fiche:chicons-au-gratin)
 - **Enrobage** : Couche protectrice (cire ou paraffine colorée) qui remplace la croûte. → [La tomme des Pyrénées (IGP)](fiche:tomme-des-pyrenees)
 - **Ensemencement** : Refroidir et cristalliser le chocolat fondu en y ajoutant du chocolat déjà tempéré. → [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
 - **Ensemencer** (en : *to inoculate*) : Ajouter des ferments. → [Les laits fermentés et les yaourts](fiche:laits-fermentes-produit)
@@ -95,6 +96,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Espuma** : Écume légère obtenue au siphon. → [Ferran Adrià](fiche:ferran-adria), [Le siphon : espumas et mousses](fiche:le-siphon)
 - **Essence** : Fond très réduit parfumé d'un aromate. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
 - **Essoreuse** (en : *salad spinner*) : Appareil qui chasse l'eau des salades par rotation. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
+- **Estaminet** : Café-restaurant populaire du Nord. → [La cuisine de Flandre, d'Artois et de Picardie](fiche:cuisine-flandre-picardie), [Florent Ladeyn](fiche:florent-ladeyn), [Gerald Watelet](fiche:gerald-watelet), [Poulet au maroilles](fiche:poulet-maroilles)
 - **Estampille sanitaire** : Marque ovale qui identifie l'établissement agréé ayant produit une denrée animale. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Estive** (en : *summer mountain pasture*) : Pâturage d'altitude d'été. → [L'ossau-iraty (AOP)](fiche:ossau-iraty)
 - **Estouffade** : Fond brun de bœuf et de veau d'Escoffier. → [Fond brun de veau](fiche:fond-brun-veau)

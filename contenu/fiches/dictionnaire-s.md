@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 162 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 163 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -24,7 +24,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sahtein** : « Deux santés » : bon appétit. → [Le Liban](fiche:liban)
 - **Saikyo miso** : Miso blanc doux de Kyoto. → [Morue noire au miso de Nobu Matsuhisa](fiche:black-cod-miso-nobu)
 - **Saikyo-yaki** : Poisson mariné au miso doux de Kyoto, grillé. → [Nobu Matsuhisa](fiche:nobu-matsuhisa)
-- **Saindoux** : Graisse de porc fondue. → [Arnaud Nicolas](fiche:arnaud-nicolas), [Confits et rillettes : cuire et conserver dans la graisse](fiche:confits-rillettes), [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Rillettes de porc, dans l'esprit d'Arnaud Nicolas](fiche:rillettes-esprit-nicolas)
+- **Saindoux** : Graisse de porc fondue. → [Arnaud Nicolas](fiche:arnaud-nicolas), [Confits et rillettes : cuire et conserver dans la graisse](fiche:confits-rillettes), [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Poulet au maroilles](fiche:poulet-maroilles)
 - **Saint-Germain** (en : *Saint-Germain, with peas*) : Appellation des apprêts aux pois. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **Saint-Honoré** : Fond de pâte, couronne et choux au caramel, crème Chiboust. → [Religieuses, salambos, Saint-Honoré, profiteroles et chouquettes](fiche:choux-derives)
 - **Saisir** : Colorer rapidement à forte chaleur. → [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
@@ -69,6 +69,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Savarin** : Couronne nommée en hommage à Brillat-Savarin. → [Pâte à savarin et pâte à baba](fiche:savarin-baba)
 - **SBM** : Société des bains de mer de Monaco, propriétaire de l'Hôtel de Paris. → [Alain Ducasse](fiche:alain-ducasse)
 - **Scarpetta** : Le pain qu'on passe dans l'assiette pour saucer. → [L'Italie](fiche:italie)
+- **Schorre** : Partie haute d'un marais littoral, couverte aux grandes marées. → [François-Xavier Sailly](fiche:francois-xavier-sailly)
 - **SCOBY** : Culture symbiotique de bactéries et de levures (la mère). → [Kombucha à la pomme du Noma](fiche:kombucha-pomme-noma)
 - **Se relâcher** : Redevenir liquide. → [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon)
 - **Seitan** : Gluten de blé cuit. → [La cuisine végétale](fiche:cuisine-vegetale), [Tofu, aquafaba et protéines végétales](fiche:proteines-vegetales)

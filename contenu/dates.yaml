@@ -85,7 +85,7 @@ cannelle: {publie: avant-reprise, revu: 2026-12-19}
 cantal: {publie: 2026-12-18, revu: 2026-12-19}
 capres-cornichons-pickles: {publie: 2026-12-19, revu: 2026-12-20}
 caramels-confiserie: {publie: 2026-12-23, revu: 2026-12-24}
-carbonnade-watelet: {publie: avant-reprise}
+carbonnade-watelet: {publie: avant-reprise, revu: 2026-12-24}
 cardamome: {publie: avant-reprise, revu: 2026-12-19}
 carotte-dog-berger: {publie: avant-reprise}
 carre-agneau-fabignon: {publie: avant-reprise}
@@ -109,10 +109,12 @@ charolais-fromage: {publie: 2026-12-18, revu: 2026-12-19}
 cheddar: {publie: 2026-12-18, revu: 2026-12-19}
 chermoula-msouli: {publie: avant-reprise}
 chevrotin: {publie: 2026-12-18, revu: 2026-12-19}
+chicons-au-gratin: {publie: 2026-12-24}
 chimichurri-mallmann: {publie: avant-reprise}
 chine: {publie: avant-reprise}
 chocolat-chaud: {publie: avant-reprise}
 choux: {publie: avant-reprise, revu: 2026-12-17}
+choux-bruxelles-ladeyn: {publie: 2026-12-24}
 choux-derives: {publie: 2026-12-23, revu: 2026-12-24}
 christopher-coutanceau: {publie: 2026-12-24}
 ciboulette: {publie: 2026-12-19, revu: 2026-12-20}
@@ -176,6 +178,7 @@ crottin-de-chavignol: {publie: avant-reprise, revu: 2026-12-18}
 cuire-poissons: {publie: avant-reprise, revu: 2026-12-22}
 cuisine-au-feu: {publie: avant-reprise, revu: 2026-12-22}
 cuisine-bourgeoise: {publie: avant-reprise, revu: 2026-12-24}
+cuisine-flandre-picardie: {publie: 2026-12-24}
 cuisine-fusion: {publie: avant-reprise, revu: 2026-12-24}
 cuisine-sante: {publie: avant-reprise, revu: 2026-12-24}
 cuisine-vegetale: {publie: avant-reprise, revu: 2026-12-24}
@@ -250,11 +253,14 @@ feuilles-combava: {publie: 2026-12-19, revu: 2026-12-20}
 feuilles-curry: {publie: 2026-12-19, revu: 2026-12-20}
 feve-tonka: {publie: 2026-12-19, revu: 2026-12-20}
 ficeler-barder-larder: {publie: avant-reprise, revu: 2026-12-20}
+ficelle-picarde: {publie: 2026-12-24}
 fiche-technique-economat: {publie: avant-reprise}
 financier-roquette-gagnaire: {publie: avant-reprise, revu: 2026-12-23}
 finitions-entremets: {publie: 2026-12-23, revu: 2026-12-24}
+flamiche-maroilles: {publie: 2026-12-24}
 fleur-de-sel-guerande: {publie: 2026-12-19, revu: 2026-12-20}
 fleurs-comestibles: {publie: avant-reprise, revu: 2026-12-17}
+florent-ladeyn: {publie: 2026-12-24}
 foie-gras-produit: {publie: 2026-12-17, revu: 2026-12-18}
 foie-veau-anglaise: {publie: 2026-12-24}
 fond-blanc-veau: {publie: avant-reprise, revu: 2026-12-22}
@@ -267,6 +273,7 @@ foret-noire: {publie: 2026-12-23, revu: 2026-12-24}
 fourme-d-ambert: {publie: 2026-12-18, revu: 2026-12-19}
 fourme-de-montbrison: {publie: 2026-12-18, revu: 2026-12-19}
 fraisier: {publie: 2026-12-23, revu: 2026-12-24}
+francois-xavier-sailly: {publie: 2026-12-24}
 frederic-le-guen-geffroy: {publie: 2026-12-23, revu: 2026-12-24}
 freres-troisgros: {publie: avant-reprise}
 fricassee-volaille: {publie: avant-reprise, revu: 2026-12-24}
@@ -298,6 +305,7 @@ gelifiants: {publie: avant-reprise, revu: 2026-12-24}
 genievre: {publie: 2026-12-19, revu: 2026-12-20}
 genievre-moutarde-graines: {publie: avant-reprise, revu: 2026-12-19}
 genoise: {publie: avant-reprise, revu: 2026-12-22}
+gerald-watelet: {publie: 2026-12-24}
 gerer-les-pertes: {publie: 2026-12-24}
 gibier-poil-produit: {publie: 2026-12-17, revu: 2026-12-18}
 gilles-verot: {publie: 2026-12-23, revu: 2026-12-24}
@@ -333,6 +341,7 @@ herbes-cuisine-pro: {publie: 2026-12-20, revu: 2026-12-22}
 herbes-de-provence: {publie: 2026-12-19, revu: 2026-12-20}
 herve: {publie: 2026-12-18, revu: 2026-12-19}
 histoire-cuisine-francaise: {publie: avant-reprise}
+hochepot: {publie: 2026-12-24}
 homard-americaine: {publie: 2026-12-24}
 homard-langouste: {publie: 2026-12-20, revu: 2026-12-22}
 huile-olive: {publie: 2026-12-19, revu: 2026-12-20}
@@ -565,11 +574,13 @@ pot-au-feu: {publie: avant-reprise, revu: 2026-12-24}
 potage-parmentier: {publie: avant-reprise, revu: 2026-12-24}
 potages-classification: {publie: 2026-12-22, revu: 2026-12-23}
 potages-lies: {publie: 2026-12-22, revu: 2026-12-23}
+potjevleesch: {publie: 2026-12-24}
 poulet-au-beurre: {publie: avant-reprise}
 poulet-au-vinaigre: {publie: avant-reprise}
 poulet-bonne-femme: {publie: avant-reprise, revu: 2026-12-24}
 poulet-curry-rouge-basilic: {publie: avant-reprise}
 poulet-gong-bao: {publie: avant-reprise}
+poulet-maroilles: {publie: 2026-12-24}
 poulet-olives-citrons-confits: {publie: avant-reprise}
 poulet-saute-chasseur: {publie: avant-reprise, revu: 2026-12-24}
 pouligny-saint-pierre: {publie: 2026-12-18, revu: 2026-12-19}
@@ -705,12 +716,14 @@ sumac-fenugrec-nigelle: {publie: avant-reprise, revu: 2026-12-19}
 tables-conversion: {publie: avant-reprise}
 taboule-libanais: {publie: avant-reprise}
 tagliatelle-vigano: {publie: avant-reprise}
+tagliatelles-coques-sailly: {publie: 2026-12-24}
 tagliatelles-gambas-durand: {publie: avant-reprise}
 taillages-legumes: {publie: avant-reprise, revu: 2026-12-20}
 taillages-pommes-de-terre: {publie: 2026-12-20, revu: 2026-12-22}
 taleggio: {publie: 2026-12-18, revu: 2026-12-19}
 tartare-langoustines-coutanceau: {publie: avant-reprise, revu: 2026-12-24}
 tartare-saint-jacques-davoux: {publie: avant-reprise, revu: 2026-12-24}
+tartare-veau-sailly: {publie: 2026-12-24}
 tarte-aux-pommes: {publie: avant-reprise, revu: 2026-12-23}
 tarte-citron-meringuee: {publie: avant-reprise, revu: 2026-12-23}
 tarte-tatin: {publie: avant-reprise}
@@ -781,6 +794,8 @@ vins-rhone: {publie: avant-reprise}
 vins-sud-ouest: {publie: avant-reprise}
 virgin-mary: {publie: avant-reprise}
 vocabulaire-professionnel: {publie: avant-reprise}
+waterzoi: {publie: 2026-12-24}
+welsh-brahimi: {publie: 2026-12-24}
 wok-plancha: {publie: 2026-12-22, revu: 2026-12-23}
 yaourts-laits-fermentes: {publie: 2026-12-23, revu: 2026-12-24}
 yves-camdeborde: {publie: 2026-12-24}

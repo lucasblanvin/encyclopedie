@@ -922,7 +922,7 @@ livres:
     chapitres:
     - id: flandre-picardie
       titre: Flandre, Artois et Picardie
-      fiches: [carbonnade-watelet]
+      fiches: [cuisine-flandre-picardie, carbonnade-watelet, hochepot, potjevleesch, waterzoi, welsh-brahimi, flamiche-maroilles, poulet-maroilles, chicons-au-gratin, choux-bruxelles-ladeyn, ficelle-picarde, tartare-veau-sailly, tagliatelles-coques-sailly]
     - id: champagne-ardennes
       titre: Champagne et Ardennes
       fiches: []
@@ -1266,7 +1266,7 @@ livres:
       fiches: [joel-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic, raymond-blanc, stephanie-le-quellec, pierre-sang-boyer, yves-camdeborde, christopher-coutanceau, philippe-etchebest]
     - id: chefs-nouvelle-generation
       titre: La nouvelle génération
-      fiches: [romain-meder, frederic-le-guen-geffroy, claire-vallee, maxime-bouttier, olive-davoux, charlotte-bauduret]
+      fiches: [romain-meder, frederic-le-guen-geffroy, claire-vallee, maxime-bouttier, olive-davoux, charlotte-bauduret, florent-ladeyn, francois-xavier-sailly]
   - id: chefs-monde
     titre: Les chefs du monde
     icone: chefs
@@ -1274,7 +1274,7 @@ livres:
     chapitres:
     - id: chefs-europe
       titre: Europe
-      fiches: [ferran-adria, rene-redzepi, massimo-bottura]
+      fiches: [ferran-adria, rene-redzepi, massimo-bottura, gerald-watelet]
     - id: chefs-mo-afrique
       titre: Moyen-Orient et Afrique
       fiches: []

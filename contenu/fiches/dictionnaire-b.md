@@ -136,7 +136,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Brousse** : Fromage frais provençal obtenu par floculation. → [La brousse du Rove (AOP)](fiche:brousse-du-rove)
 - **Brûlure de congélation** : Zones sèches et grisâtres sur un produit mal emballé. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation)
 - **Brunissement enzymatique** (en : *enzymatic browning*) : Brunissement des fruits coupés à l'air. → [Les familles de fruits](fiche:fruits-familles)
-- **Brunoise** : Petits dés de 1 à 3 mm de côté (souvent 2 mm). → [Le consommé blanc et le consommé clarifié](fiche:consomme), [Soupe aux truffes noires VGE (Paul Bocuse)](fiche:soupe-vge-bocuse), [Les taillages des légumes](fiche:taillages-legumes)
+- **Brunoise** : Petits dés de 1 à 3 mm de côté (souvent 2 mm). → [Le consommé blanc et le consommé clarifié](fiche:consomme), [Soupe aux truffes noires VGE (Paul Bocuse)](fiche:soupe-vge-bocuse), [Tartare de veau au petit-lait, ail des ours et lamier](fiche:tartare-veau-sailly), [Les taillages des légumes](fiche:taillages-legumes)
 - **Bssaha** : « À ta santé », bon appétit. → [Le Maroc](fiche:maroc)
 - **Bûche** : Fromage en forme de cylindre allongé. → [Le sainte-maure-de-touraine (AOP)](fiche:sainte-maure-de-touraine)
 - **¡Buen provecho!** : Bon appétit. → [Le Mexique](fiche:mexique)
