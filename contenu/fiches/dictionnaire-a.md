@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 123 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 125 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -25,6 +25,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **À l'ancienne** : Moutarde à grains. → [Les moutardes : Dijon, Bourgogne, à l'ancienne, Meaux, violette](fiche:les-moutardes)
 - **À l'anglaise** : Cuisson à l'eau bouillante salée (légumes) ; panure à l'anglaise : farine, œuf battu, chapelure. → [Blanchir et cuire à l'anglaise](fiche:blanchir-cuire-anglaise), [Chèvre, petits pois, algues et ciboulette de Maxime Bouttier](fiche:siphon-chevre-bouttier), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
 - **À l'étouffée** : Cuisson à couvert, dans peu de liquide. → [Cuisiner léger et sain](fiche:cuisine-sante)
+- **À la bourguignonne** : Au vin rouge, lardons, champignons, petits oignons. → [Coq au vin](fiche:coq-au-vin), [La cuisine de Bourgogne](fiche:cuisine-bourgogne)
 - **À la bretonne** (en : *à la bretonne, with white beans*) : Garniture de haricots blancs. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
 - **À la Chambord** : Apprêt ancien d'un grand poisson farci et braisé au vin rouge. → [Christophe Hay](fiche:christophe-hay)
 - **À la grecque** : Légumes cuits dans une nage à l'huile d'olive, citron et coriandre en grains. → [Les graines de coriandre](fiche:graines-coriandre), [Cumin, coriandre, fenouil, anis, carvi et aneth](fiche:graines-ombelliferes)
@@ -75,7 +76,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Alcaliniser** : Traiter à l'alcali (cacao « hollandais »). → [Le cacao : de la fève à la poudre](fiche:le-cacao)
 - **Aldéhyde** : Famille de molécules odorantes. → [La coriandre (feuilles)](fiche:coriandre)
 - **Alginate de sodium** : Gélifiant d'algues brunes qui prend avec le calcium. → [La sphérification : billes, perles et ravioles liquides](fiche:spherification)
-- **Aligot** : Purée de pommes de terre filée à la tome fraîche. → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
+- **Aligot** : Purée de pommes de terre filée à la tomme fraîche. → [Aligot de Cyril Attrazic](fiche:aligot-attrazic), [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
 - **All'onda** : Risotto ondulant, souple. → [La cuisson du riz : créole, pilaf, risotto, riz japonais, riz au lait](fiche:cuisson-riz)
 - **Aller-retour** : Saisi très brièvement de chaque côté. → [La viande hachée et le tartare : hacher, sécurité, steak, tartare au couteau](fiche:viande-hachee-tartare)
 - **Allergène** : Substance qui déclenche une allergie. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
@@ -109,7 +110,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **AOP** (en : *PDO, protected designation of origin*) : Appellation d'origine protégée, signe européen qui lie un produit à son terroir et à un savoir-faire. → [Le piment d'Espelette](fiche:piment-espelette)
 - **AOT** : Autorisation d'occupation temporaire du domaine public. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Aponévrose** : Membrane nacrée qui entoure les muscles. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes)
-- **Appareil** : Mélange de plusieurs éléments prêt à être utilisé. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise), [Les appareils à croquettes, à soufflés et à beignets](fiche:appareils-croquettes-souffles), [Pâtes à crêpes, à gaufres, à beignets et à frire](fiche:pate-crepes-frire)
+- **Appareil** : Mélange de plusieurs éléments prêt à être utilisé. → [Les appareils à crème prise : royale, quiche, flans, crème renversée](fiche:appareil-creme-prise), [Les appareils à croquettes, à soufflés et à beignets](fiche:appareils-croquettes-souffles), [Clafoutis aux cerises](fiche:clafoutis-cerises), [Pâtes à crêpes, à gaufres, à beignets et à frire](fiche:pate-crepes-frire)
 - **Appareil à crème prise** : Mélange d'œufs et de crème qui coagule à la cuisson. → [Quiche lorraine](fiche:quiche-lorraine)
 - **Appellation** : Nom qui désigne une garniture ou une préparation précise. → [Les garnitures et appellations classiques](fiche:garnitures-classiques)
 - **Appertisation** : Stérilisation en récipient fermé. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Les conserves et l'appertisation](fiche:conserves-appertisation), [Conserves en bocaux : stériliser sans risque](fiche:conserves-bocaux), [Les procédés de conservation](fiche:procedes-conservation)
@@ -119,6 +120,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Araignée** : Écumoire en fil métallique. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire)
 - **Ardence** : Sensation de piquant dans la gorge. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
 - **Ardoise** : Carte courte à la craie. → [Bistronomie et naturalité](fiche:bistronomie-naturalite), [Les styles de la cuisine française](fiche:cuisine-bourgeoise), [Yves Camdeborde](fiche:yves-camdeborde)
+- **Argenteuil** : Apprêt aux asperges. → [La cuisine d'Île-de-France](fiche:cuisine-ile-de-france)
 - **Arille** (en : *aril*) : Enveloppe juteuse des graines de grenade. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit), [Le girofle, la muscade et le macis](fiche:girofle-muscade), [La noix de muscade et le macis](fiche:muscade-macis)
 - **Armoricaine** : Autre nom de l'américaine. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste)
 - **Aroi** : Délicieux. → [La Thaïlande](fiche:thailande)
@@ -133,7 +135,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Atomisé** : Séché en poudre. → [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)
 - **Au bleu** (en : *au bleu, blue trout*) : Poché vivant au court-bouillon vinaigré. → [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
 - **Au torchon** (en : *au torchon, cloth-wrapped*) : Roulé dans un linge et poché. → [Le foie gras](fiche:foie-gras-produit)
-- **Aubrac** : Race bovine rustique du plateau, aux yeux maquillés de noir. → [Le laguiole (AOP)](fiche:laguiole)
+- **Aubrac** : Haut plateau du Massif central, entre Cantal, Aveyron et Lozère. → [Cyril Attrazic](fiche:cyril-attrazic), [Le laguiole (AOP)](fiche:laguiole)
 - **Autoclave** : Appareil de stérilisation sous pression. → [Les conserves et l'appertisation](fiche:conserves-appertisation), [Conserves en bocaux : stériliser sans risque](fiche:conserves-bocaux)
 - **Autocontrôle** : Contrôle fait par le professionnel lui-même. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Autodidacte** : Qui a appris seul, sans école. → [Raymond Blanc](fiche:raymond-blanc)

@@ -25,7 +25,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Saikyo miso** : Miso blanc doux de Kyoto. → [Morue noire au miso de Nobu Matsuhisa](fiche:black-cod-miso-nobu)
 - **Saikyo-yaki** : Poisson mariné au miso doux de Kyoto, grillé. → [Nobu Matsuhisa](fiche:nobu-matsuhisa)
 - **Saindoux** : Graisse de porc fondue. → [Arnaud Nicolas](fiche:arnaud-nicolas), [Confits et rillettes : cuire et conserver dans la graisse](fiche:confits-rillettes), [Flammekueche d'Andreas Caminada](fiche:flammekueche-caminada), [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate)
-- **Saint-Germain** (en : *Saint-Germain, with peas*) : Appellation des apprêts aux pois. → [Les légumineuses sèches (légumes secs)](fiche:legumineuses)
+- **Saint-Germain** (en : *Saint-Germain, with peas*) : Apprêt aux petits pois. → [La cuisine d'Île-de-France](fiche:cuisine-ile-de-france), [Les légumineuses sèches (légumes secs)](fiche:legumineuses), [Potage Saint-Germain](fiche:potage-saint-germain)
 - **Saint-Honoré** : Fond de pâte, couronne et choux au caramel, crème Chiboust. → [Religieuses, salambos, Saint-Honoré, profiteroles et chouquettes](fiche:choux-derives)
 - **Saisir** : Colorer rapidement à forte chaleur. → [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Saj** : Dôme métallique pour cuire le pain fin. → [Le Liban](fiche:liban)

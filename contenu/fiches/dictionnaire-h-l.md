@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 162 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 164 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -27,6 +27,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Harissa** : Purée de piments du Maghreb. → [Les condiments du monde : ketchup, Worcestershire, sauces piquantes, harissa, chutneys](fiche:condiments-du-monde)
 - **Haut-Doubs** : Montagne du Jura, pays du comté et du mont-d'or. → [Matthias Marc](fiche:matthias-marc)
 - **Hawker** : Vendeur de cuisine de rue (Singapour, Malaisie). → [La street food, cuisine de rue du monde](fiche:street-food)
+- **Helix pomatia** : L'escargot de Bourgogne. → [Escargots de Bourgogne façon meurette](fiche:escargots-meurette-pelletier)
 - **Hellim** : Nom turc de l'halloumi. → [L'halloumi (AOP de Chypre)](fiche:halloumi)
 - **Herbes dures** : Thym, romarin, laurier, sauge. → [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro)
 - **Hérisson** : Découpe de la mangue quadrillée retournée. → [Préparer les fruits : ananas, mangue, grenade, passion, kiwi, agrumes, fruits à noyau](fiche:preparer-fruits)
@@ -107,6 +108,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Kimchi** : Légumes salés et fermentés. → [Le gochugaru](fiche:gochugaru), [Pierre Sang Boyer](fiche:pierre-sang-boyer)
 - **Kimjang** : Préparation collective du kimchi pour l'hiver. → [Maangchi (Emily Kim)](fiche:maangchi)
 - **Kinpira** : Légumes sautés-mijotés (bardane, carotte). → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
+- **Kir** : Apéritif cassis et aligoté. → [La cuisine de Bourgogne](fiche:cuisine-bourgogne)
 - **Kirsch** : Eau-de-vie de cerise. → [La forêt-noire](fiche:foret-noire)
 - **Kōji** : Moisissure de fermentation japonaise. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie), [Le koji : cultiver Aspergillus oryzae](fiche:le-koji)
 - **Koji-kin** : Spores pour ensemencer. → [Le koji : cultiver Aspergillus oryzae](fiche:le-koji)
@@ -178,7 +180,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Liqueur** : Le thé infusé (la boisson). → [Le thé](fiche:le-the)
 - **Lisette** (en : *small mackerel*) : Petit maquereau. → [Les poissons gras (bleus) : sardine, maquereau, hareng, anchois, thon, saumon](fiche:poissons-gras-produit)
 - **Lobe** : Chacune des deux parties du foie. → [Déveiner un foie gras et le préparer : terrine, escalopes poêlées](fiche:deveiner-foie-gras)
-- **Locavore** : Qui mange des produits locaux. → [Florent Ladeyn](fiche:florent-ladeyn)
+- **Locavore** : Qui cuisine des produits locaux. → [Cyril Attrazic](fiche:cyril-attrazic), [Florent Ladeyn](fiche:florent-ladeyn)
 - **Loomi** : Citron noir (Oman). → [Le citron noir](fiche:citron-noir), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Lot** : Numéro qui identifie une série de fabrication. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage), [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Lousse** : Outil pour cueillir la fleur de sel. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)

@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 108 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -19,7 +19,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Quasi** (en : *rump of veal*) : Morceau tendre du haut du cuisseau, à rôtir ou à poêler. → [Le veau](fiche:veau)
 - **¡Que aproveche!** : Bon appétit. → [L'Espagne](fiche:espagne)
 - **Queijo** : Fromage (portugais). → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
-- **Quenelle** (en : *quenelle*) : Forme ovale faite à la cuillère (glace, crème). → [Le dessert à l'assiette : composer, dresser, envoyer](fiche:dessert-a-l-assiette), [Dresser et créer un plat](fiche:dresser-creer-plat), [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit), [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
+- **Quenelle** (en : *quenelle*) : Farce de poisson ou de viande moulée et pochée. → [La cuisine lyonnaise, de Bresse et des Dombes](fiche:cuisine-lyonnaise), [Le dessert à l'assiette : composer, dresser, envoyer](fiche:dessert-a-l-assiette), [Dresser et créer un plat](fiche:dresser-creer-plat), [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
 - **Queso azul** : Fromage bleu. → [Le cabrales (AOP)](fiche:cabrales)
 - **Quiche** : Tarte salée à l'appareil à crème prise ; le mot vient de l'allemand *Kuchen*, gâteau (repère du manuel). → [La cuisine de Lorraine](fiche:cuisine-lorraine)
 ## R
@@ -73,6 +73,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Remouillage** : Second fond obtenu en recuisant les os. → [Fond brun de veau](fiche:fond-brun-veau)
 - **Rémoulade** : Mayonnaise relevée à la moutarde. → [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Rendement** : Poids net ÷ poids brut. → [Gérer et réduire les pertes](fiche:gerer-les-pertes), [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets)
+- **Renverser** : Retourner une préparation sur un plat. → [Tarte Tatin](fiche:tarte-tatin)
 - **Repassé** : Crottin très affiné, sec et dur. → [Le crottin de Chavignol ou chavignol (AOP)](fiche:crottin-de-chavignol)
 - **Repos** : Temps d'attente après cuisson. → [Découper une volaille cuite : poulet rôti, canard, en cuisine ou en salle](fiche:decouper-volaille-cuite)
 - **Rescoldo** : Cuisson dans les cendres chaudes. → [La cuisine au feu de bois et à la braise](fiche:cuisine-au-feu)
@@ -109,7 +110,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rogue** (en : *roe*) : Œufs de poisson. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
 - **Rondeau** : Grande casserole basse à deux anses, pour braiser et cuire en sauce. → [Le matériel de cuisine](fiche:materiel-cuisine)
 - **Rooibos** : Arbuste sud-africain dont on infuse les feuilles oxydées. → [Les infusions et tisanes](fiche:infusions-tisanes)
-- **Rosace** : Disposition en étoile au fond du moule. → [Les charlottes : russe, diplomate, Malakoff, aux fruits](fiche:charlottes), [Tarte aux pommes (façon CAP)](fiche:tarte-aux-pommes), [Tarte au citron meringuée](fiche:tarte-citron-meringuee)
+- **Rosace** : Disposition en étoile au fond du moule. → [Les charlottes : russe, diplomate, Malakoff, aux fruits](fiche:charlottes), [Pommes Anna](fiche:pommes-anna), [Tarte aux pommes (façon CAP)](fiche:tarte-aux-pommes), [Tarte au citron meringuée](fiche:tarte-citron-meringuee)
 - **Rosé** : À peine cuit au centre. → [Foie de veau à l'anglaise](fiche:foie-veau-anglaise)
 - **Rose des sables** : Rocher de céréales liées au chocolat. → [Rochers, roses des sables, mendiants et orangettes](fiche:rochers-mendiants-orangettes)
 - **Rosette** : Copeau de fromage raclé en fleur. → [La tête de moine (AOP)](fiche:tete-de-moine)

@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 146 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -78,6 +78,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mention complémentaire** : Diplôme d'un an après le CAP pour se spécialiser. → [Maxime Bouttier](fiche:maxime-bouttier)
 - **Mention « peut contenir des traces »** : Étiquetage de précaution que certains fabricants ajoutent ; il n'est pas réglementé comme la liste des 14. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Menu dégustation** : Suite de nombreuses petites portions. → [Thomas Keller](fiche:thomas-keller)
+- **Mère** : Cuisinière à la tête d'un restaurant lyonnais. → [La cuisine lyonnaise, de Bresse et des Dombes](fiche:cuisine-lyonnaise)
 - **Mère de vinaigre** : Voile de bactéries à la surface. → [Les vinaigres](fiche:les-vinaigres), [Vinaigre de courge butternut du Noma](fiche:vinaigre-butternut-noma)
 - **Merina** : Race de brebis espagnole. → [La torta del Casar (AOP)](fiche:torta-del-casar)
 - **Meringue** : Blancs d'œufs montés et sucrés ; française, italienne ou suisse selon la façon d'ajouter le sucre. → [Les meringues : française, italienne, suisse](fiche:meringues)
@@ -91,6 +92,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mettre au point** : Amener à la bonne température et consistance. → [Éclairs au chocolat et au café](fiche:eclairs)
 - **Meules jumelles** : Les deux fromages issus d'une même cuve. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Meunière** (en : *à la meunière*) : Fariné, cuit au beurre, beurre noisette, citron, persil. → [Cuire les poissons : nacré, meunière, pochés, rôtis, grillés](fiche:cuire-poissons), [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit), [Sole meunière](fiche:sole-meuniere)
+- **Meurette** : Sauce au vin rouge. → [La cuisine de Bourgogne](fiche:cuisine-bourgogne), [Œufs en meurette](fiche:oeufs-en-meurette)
 - **Mezzé** : Assortiment de petits plats partagés. → [Le Liban](fiche:liban)
 - **Mi-cuit** (en : *mi-cuit, half-cooked*) : Foie gras pasteurisé, à garder au froid. → [Déveiner un foie gras et le préparer : terrine, escalopes poêlées](fiche:deveiner-foie-gras), [Le foie gras](fiche:foie-gras-produit)
 - **Miellat** : Liquide sucré rejeté par les pucerons qui piquent la sève. → [Le miel](fiche:le-miel)
@@ -122,7 +124,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mont-Blanc** : Purée de marrons en vermicelles et Chantilly. → [Les desserts de fruits : macédoine, fruits au four, Mont-Blanc](fiche:desserts-de-fruits)
 - **Montbéliarde** : Race laitière de l'Est de la France. → [Le morbier (AOP)](fiche:morbier)
 - **Monter** : Fouetter pour incorporer de l'air ; ou incorporer du beurre. → [La sauce hollandaise et ses dérivées](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
-- **Monter au beurre** : Incorporer du beurre froid en émulsion. → [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Poulet au vin jaune et aux morilles de Romuald Fassenet](fiche:poulet-vin-jaune-fassenet)
+- **Monter au beurre** : Incorporer du beurre froid au fouet. → [Escargots de Bourgogne façon meurette](fiche:escargots-meurette-pelletier), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Poulet au vin jaune et aux morilles de Romuald Fassenet](fiche:poulet-vin-jaune-fassenet)
 - **Monts de Flandre** : Collines du nord de la Flandre française. → [Florent Ladeyn](fiche:florent-ladeyn)
 - **Morceaux du boucher** (en : *butcher's cuts*) : Petites pièces très goûteuses (onglet, hampe, araignée). → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Morfil** : Bavure de métal formée pendant l'affûtage. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux)

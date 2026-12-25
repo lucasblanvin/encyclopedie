@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 182 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 186 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -40,6 +40,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tartare** : Produit cru taillé en dés et assaisonné. → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru), [La viande hachée et le tartare : hacher, sécurité, steak, tartare au couteau](fiche:viande-hachee-tartare)
 - **Tasser** : Presser la mouture dans le porte-filtre. → [Le café](fiche:le-cafe)
 - **Tatemar** : Griller à sec jusqu'à noircir. → [Le Mexique](fiche:mexique)
+- **Tatin** : Tarte renversée aux pommes caramélisées. → [La cuisine du Berry et de la Sologne](fiche:cuisine-berry-sologne), [Tarte Tatin](fiche:tarte-tatin)
 - **Taux d'extraction** (en : *extraction rate*) : Quantité de farine obtenue avec 100 kg de blé. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Taux de cendres** (en : *ash content*) : Quantité de minéraux restant après combustion de la farine. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Tec** (en : *carcass weight equivalent*) : Tonne équivalent carcasse, unité de mesure de la production de viande. → [Le veau](fiche:veau)
@@ -69,7 +70,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Thymoquinone** : Molécule principale des graines. → [La nigelle](fiche:nigelle)
 - **TIAC** : Toxi-infection alimentaire collective. → [Traiteur, buffets et cocktails](fiche:traiteur-buffets)
 - **Tian** : Gratin de légumes provençal. → [Les herbes de Provence](fiche:herbes-de-provence)
-- **Timbale** (en : *timbale, deep serving dish*) : Récipient creux et rond de service. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Coupes glacées : pêche Melba, poire Hélène, Dame blanche](fiche:coupes-peche-melba), [Matelote d'anguille au vin rouge](fiche:matelote-anguille), [Œufs brouillés](fiche:oeufs-brouilles)
+- **Timbale** (en : *timbale, deep serving dish*) : Récipient creux et rond de service. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Carottes Vichy](fiche:carottes-vichy), [Coupes glacées : pêche Melba, poire Hélène, Dame blanche](fiche:coupes-peche-melba), [Matelote d'anguille au vin rouge](fiche:matelote-anguille)
 - **Tire d'érable** : Sirop cuit figé sur la neige. → [Le sirop d'érable et les autres sirops (agave, riz, datte)](fiche:sirop-erable)
 - **Tisane** : Boisson de plantes, préparée par infusion, décoction ou macération. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **TMS** : Troubles musculosquelettiques (douleurs du dos, des épaules, des poignets). → [La sécurité au travail en cuisine](fiche:securite-cuisine)
@@ -84,6 +85,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tome fraîche** : Caillé pressé non salé, non affiné. → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
 - **Tome**, **tomme** : Fromage de montagne, souvent de taille moyenne. → [La tome des Bauges (AOP)](fiche:tome-des-bauges)
 - **Tomme** : Caillé pressé avant le moulage. → [Le saint-nectaire (AOP)](fiche:saint-nectaire), [La tomme de Savoie (IGP)](fiche:tomme-de-savoie)
+- **Tomme fraîche** : Caillé pressé non affiné. → [Aligot de Cyril Attrazic](fiche:aligot-attrazic), [La cuisine d'Auvergne](fiche:cuisine-auvergne), [Cyril Attrazic](fiche:cyril-attrazic)
 - **Tomme noire** : Tomme des Pyrénées enrobée de noir, au lait pasteurisé. → [La tomme des Pyrénées (IGP)](fiche:tomme-des-pyrenees)
 - **Tonnelet** : Petit tonneau ; forme du charolais. → [Le charolais (AOP)](fiche:charolais-fromage)
 - **Top Chef** : Concours télévisé de cuisine (M6). → [Stéphanie Le Quellec](fiche:stephanie-le-quellec)
@@ -126,8 +128,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tronçon** (en : *tronçon, cross-section of flatfish*) : Morceau de gros poisson plat avec l'arête. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons), [Les taillages des légumes](fiche:taillages-legumes), [Waterzoï de poissons](fiche:waterzoi)
 - **Tronçonner** : Couper en tronçons. → [Homard à l'américaine](fiche:homard-americaine)
 - **Trou normand** : Verre de calvados pris au milieu du repas. → [La cuisine de Normandie](fiche:cuisine-normandie), [Sorbets, granités, marquises et spooms](fiche:sorbets-granites)
-- **Truffade** : Pommes de terre à la tome fondue (Auvergne). → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
+- **Truffade** : Pommes de terre en tranches et tomme fraîche à la poêle. → [La cuisine d'Auvergne](fiche:cuisine-auvergne), [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
 - **Truffé** (en : *truffled*) : Garni ou parfumé de truffe. → [Les truffes](fiche:truffes-produit)
+- **Truffiat** : Galette de pommes de terre du Berry (repère du manuel). → [Coq au vin](fiche:coq-au-vin)
 - **Trufficulture** (en : *truffle farming*) : Culture de la truffe. → [Les truffes](fiche:truffes-produit)
 - **Truffière** (en : *truffle orchard*) : Terrain où poussent des truffes. → [Les truffes](fiche:truffes-produit)
 - **Tsoureki** : Brioche tressée grecque. → [Le mahaleb](fiche:mahaleb)
@@ -172,6 +175,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Vermiculé** : Marqué de fines rides sinueuses. → [Le mothais sur feuille (AOP)](fiche:mothais-sur-feuille)
 - **Verrine** : Préparation servie en couches dans un verre. → [Philippe Conticini](fiche:philippe-conticini), [Les pièces cocktail : canapés, verrines, bouchées](fiche:pieces-cocktail)
 - **Vestiaire** : Local où l'on se change, séparé de la cuisine. → [L'hygiène du personnel et la tenue](fiche:hygiene-personnel)
+- **Vichy** : Apprêt aux carottes glacées. → [Carottes Vichy](fiche:carottes-vichy)
 - **Vide-pomme** (en : *apple corer*) : Outil qui retire le cœur. → [Les desserts de fruits : macédoine, fruits au four, Mont-Blanc](fiche:desserts-de-fruits), [Les fruits à pépins : pomme, poire, coing](fiche:fruits-pepins-agrumes)
 - **Vider** : Retirer les viscères. → [Habiller un poisson : ébarber, écailler, vider, laver](fiche:habiller-poissons)
 - **Vieil or** : Couleur d'un caramel blond foncé. → [Nougats et nougatine](fiche:nougats-nougatine)

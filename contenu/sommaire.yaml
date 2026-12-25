@@ -962,22 +962,22 @@ livres:
     chapitres:
     - id: ile-de-france
       titre: Île-de-France
-      fiches: []
+      fiches: [cuisine-ile-de-france, potage-saint-germain, potage-crecy, pommes-anna]
     - id: berry-sologne
       titre: Berry et Sologne
-      fiches: [tarte-tatin]
+      fiches: [cuisine-berry-sologne, tarte-tatin]
     - id: bourgogne
       titre: Bourgogne
-      fiches: [oeufs-en-meurette]
+      fiches: [cuisine-bourgogne, oeufs-en-meurette, escargots-meurette-pelletier, coq-au-vin, potee-bourguignonne]
     - id: lyonnais
       titre: Lyonnais, Bresse et Dombes
-      fiches: [poulet-au-vinaigre]
+      fiches: [cuisine-lyonnaise, quenelles-brochet-lyonnaise, poulet-au-vinaigre]
     - id: auvergne
       titre: Auvergne
-      fiches: [aligot-attrazic]
+      fiches: [cuisine-auvergne, aligot-attrazic, carottes-vichy, potage-conti]
     - id: limousin
       titre: Limousin
-      fiches: []
+      fiches: [cuisine-limousin, clafoutis-cerises]
   - id: sud-ouest
     titre: Le Sud-Ouest
     icone: france
@@ -1263,7 +1263,7 @@ livres:
       fiches: [paul-bocuse, freres-troisgros, michel-guerard, alain-chapel]
     - id: chefs-contemporains
       titre: Les contemporains
-      fiches: [joel-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic, raymond-blanc, stephanie-le-quellec, pierre-sang-boyer, yves-camdeborde, christopher-coutanceau, philippe-etchebest, arnaud-lallement, olivier-nasti, romuald-fassenet, olivier-roellinger, christophe-hay, julien-perrodin]
+      fiches: [joel-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic, raymond-blanc, stephanie-le-quellec, pierre-sang-boyer, yves-camdeborde, christopher-coutanceau, philippe-etchebest, arnaud-lallement, olivier-nasti, romuald-fassenet, olivier-roellinger, christophe-hay, julien-perrodin, cyril-attrazic]
     - id: chefs-nouvelle-generation
       titre: La nouvelle génération
       fiches: [romain-meder, frederic-le-guen-geffroy, claire-vallee, maxime-bouttier, olive-davoux, charlotte-bauduret, florent-ladeyn, francois-xavier-sailly, matthias-marc, baptiste-gautier]

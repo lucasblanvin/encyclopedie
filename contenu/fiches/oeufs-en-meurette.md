@@ -1,116 +1,227 @@
 ---
 id: oeufs-en-meurette
 type: recette
-titre: Œufs en meurette à la vigneronne
+charte: 2
+titre: "Œufs en meurette"
 niveau: CAP
 difficulte: 3
-resume: Œufs pochés sur croûtons aillés, nappés d'une sauce au vin rouge de Bourgogne montée sur une mirepoix de viandes et de légumes caramélisée, avec lardons, petits oignons glacés et champignons. Recette fidèle d'Olivier Walch (Château du Clos de Vougeot).
-saisons: [automne, hiver, toute-annee]
-allergenes: [oeufs, gluten, lait, sulfites, celeri]
-classement: France › Bourgogne › Entrées › Toute l'année
-tags: [bourgogne, oeuf, poche, meurette, vin-rouge, sauce, garniture-bourguignonne]
+badges: [examen]
+fidelite: reference
+resume: "Les œufs en meurette du Guide Hachette des Vins : sauce au vin rouge de Bourgogne aux lardons, oignons, ail et bouquet garni mijotée 25 minutes, passée et liée au beurre manié ; œufs pochés 3 minutes sur croûtons dorés, avec un carré de poitrine et une rondelle d'oignon frite."
+saisons: [toute-annee]
+allergenes: [oeufs, gluten, lait, sulfites]
+classement: "France › Le Centre › Bourgogne › Toute l'année"
+tags: [œufs pochés, meurette, Bourgogne, vin rouge, entrée]
 recette:
-  rendement: {valeur: 8, unite: couverts}
-  grammage: 2 œufs par couvert
-  temps_actif: 60
-  temps_total: 90
-  materiel: [Grande sauteuse, chinois, casseroles, grande casserole pour le pochage, écumoire, bac d'eau tiède, thermomètre]
+  rendement:
+    valeur: 6
+    unite: couverts
+  grammage: un œuf poché par personne
+  temps_actif: 45
+  temps_total: 75
+  materiel:
+  - Sauteuse avec couvercle
+  - Casserole large pour pocher
+  - Poêle
+  - Chinois
+  - Fouet
   ingredients:
-    - groupe: Sauce meurette
-      items:
-        - {id: poitrine, nom: Poitrine de porc fumée, qte: 150, unite: g}
-        - {id: veau, nom: Tendron de veau, qte: 150, unite: g}
-        - {id: jarret, nom: Jarret de bœuf, qte: 150, unite: g}
-        - {id: carottes, nom: Carottes, qte: 2, unite: pièces}
-        - {id: poireau, nom: Poireau, qte: 1, unite: pièce}
-        - {id: oignons, nom: Oignons, qte: 2, unite: pièces}
-        - {id: echalotes, nom: Échalotes, qte: 2, unite: pièces}
-        - {id: ail, nom: Tête d'ail, qte: 1, unite: pièce}
-        - {id: graisse, nom: Graisse de canard, qte: 3, unite: cuillères à soupe}
-        - {id: sucre, nom: Sucre, qte: 2, unite: cuillères à café}
-        - {id: farine, nom: Farine, qte: 70, unite: g}
-        - {id: fond, nom: Fond de volaille, qte: 1, unite: L}
-        - {id: vin, nom: "Vin rouge de Bourgogne charpenté (1 bouteille)", qte: 75, unite: cL}
-        - {id: bg, nom: Bouquet garni, qte: 1, unite: pièce}
-        - {id: persil, nom: "Persil (tiges pour la sauce, feuilles pour la finition)", qte: 1, unite: bouquet}
-        - {id: chocolat, nom: Carré de chocolat noir, qte: 1, unite: pièce}
-        - {id: sel, nom: Sel et poivre, unite: PM}
-    - groupe: Garniture
-      items:
-        - {id: beurre, nom: Beurre, qte: 100, unite: g}
-        - {id: lardons, nom: Lardons salés blanchis, qte: 300, unite: g}
-        - {id: petits-oignons, nom: Petits oignons blanchis, qte: 40, unite: pièces}
-        - {id: champignons, nom: Champignons de Paris, qte: 500, unite: g}
-        - {id: sucre-g, nom: Sucre, qte: 1, unite: pincée}
-    - groupe: Œufs et croûtons
-      items:
-        - {id: oeufs, nom: Œufs extra-frais, qte: 16, unite: pièces}
-        - {id: eau, nom: Eau, qte: 3, unite: L}
-        - {id: vinaigre, nom: Vinaigre de vin, qte: 45, unite: cL}
-        - {id: croutons, nom: Croûtons de pain frottés d'ail, qte: 16, unite: pièces}
+  - groupe: Sauce meurette
+    items:
+    - id: poitrine
+      nom: Poitrine fumée (3 tranches de 1 cm)
+      qte: 3
+      unite: tranches
+    - id: oignons
+      nom: Oignons
+      qte: 4
+      unite: pièces
+    - id: ail
+      nom: Gousse d'ail
+      qte: 1
+      unite: pièce
+    - id: vin
+      nom: Vin rouge de Bourgogne
+      qte: 55
+      unite: cL
+    - id: bg
+      nom: Bouquet garni
+      qte: 1
+      unite: pièce
+    - id: muscade
+      nom: Une pincée de muscade
+      unite: PM
+    - id: beurrem
+      nom: Beurre mou (liaison)
+      qte: 30
+      unite: g
+    - id: farinem
+      nom: Farine (liaison)
+      qte: 2
+      unite: cuillères à soupe
+    - id: sel
+      nom: Sel, poivre du moulin
+      unite: PM
+  - groupe: Garniture
+    items:
+    - id: pain
+      nom: Tranches de pain de mie
+      qte: 6
+      unite: tranches
+    - id: beurrep
+      nom: Beurre (croûtons)
+      qte: 50
+      unite: g
+    - id: huile
+      nom: Huile
+      qte: 4
+      unite: cuillères à soupe
+    - id: oeuf1
+      nom: Œuf (pâte à frire)
+      qte: 1
+      unite: pièce
+    - id: farinep
+      nom: Farine (pâte à frire)
+      qte: 2
+      unite: cuillères à soupe
+  - groupe: Œufs pochés
+    items:
+    - id: oeufs
+      nom: Œufs très frais
+      qte: 6
+      unite: pièces
+    - id: vinaigre
+      nom: Vinaigre
+      qte: 20
+      unite: cL
   phases:
-    - titre: La sauce
-      etapes:
-        - "Tailler en cubes d'environ 1 cm [[poitrine]] de poitrine fumée, [[veau]] de tendron, [[jarret]] de jarret, [[carottes]] carottes, [[poireau]] poireau, [[oignons]] oignons et [[echalotes]] échalotes."
-        - "Colorer viandes et légumes dans [[graisse]] de graisse de canard, caraméliser avec [[sucre]] de sucre, puis singer avec [[farine]] de farine et laisser blondir."
-        - "Mouiller avec [[fond]] de fond de volaille et [[vin]] de vin rouge. Ajouter la tête d'ail, [[bg]] bouquet garni, le sel, le poivre et les tiges de persil. Laisser mijoter 30 à 45 min."
-        - "Passer au chinois, ajouter [[chocolat]] carré de chocolat, porter à ébullition et rectifier l'assaisonnement."
-    - titre: La garniture
-      etapes:
-        - Faire revenir [[lardons]] de lardons dans 30 g de beurre et réserver.
-        - Glacer [[petits-oignons]] petits oignons dans 30 g de beurre avec [[sucre-g]] de sucre.
-        - "Étuver [[champignons]] de champignons dans le reste du beurre. Réunir la garniture et l'ajouter à la sauce."
-    - titre: Pocher les œufs
-      etapes:
-        - "Porter [[eau]] d'eau et [[vinaigre]] de vinaigre à petit frémissement. Créer un tourbillon avant chaque œuf et pocher [[oeufs]] œufs 3 à 5 min."
-        - "Les égoutter et les garder dans de l'eau à environ 50 °C jusqu'au service."
-    - titre: Dresser
-      etapes:
-        - "Poser chaque œuf sur un croûton aillé, ajouter la garniture, napper de sauce et parsemer de persil haché fin."
+  - titre: Sauce
+    etapes:
+    - 'Couper [[oignons]] oignons : garder une rondelle par oignon pour le décor, émincer le reste.'
+    - Tailler [[poitrine]] tranches de poitrine fumée en 6 carrés, les blondir dans un peu d'huile et les garder au chaud. Hacher le reste de poitrine et le faire revenir 3 à 4 min avec les oignons émincés, puis ajouter [[ail]] gousse d'ail entière.
+    - Mouiller avec [[vin]] de vin rouge, ajouter [[bg]] bouquet garni, sel, poivre et muscade. Couvrir et mijoter 25 min.
+  - titre: Croûtons et oignons frits
+    etapes:
+    - Dorer [[pain]] tranches de pain de mie dans [[beurrep]] de beurre et le reste de l'huile, à feu vif ; garder au chaud.
+    - Battre [[oeuf1]] œuf avec [[farinep]] cuillères à soupe de farine et du sel ; y tremper les rondelles d'oignon, les frire, les garder au chaud.
+  - titre: Œufs pochés
+    etapes:
+    - Pocher [[oeufs]] œufs 3 min dans l'eau frémissante additionnée de [[vinaigre]] de vinaigre ; les garder dans de l'eau tiède salée.
+  - titre: Lier et dresser
+    etapes:
+    - Passer la sauce au chinois. Hors du feu, la lier avec [[beurrem]] de beurre mou malaxé avec [[farinem]] cuillères à soupe de farine, puis porter à ébullition en fouettant.
+    - 'Sur assiettes chaudes : un croûton, un carré de poitrine, un œuf poché égoutté, une rondelle d''oignon frite, un peu de sauce. Servir le reste de sauce à part.'
+  progression:
+  - debut: 0
+    duree: 10
+    tache: Couper oignons et poitrine
+  - debut: 10
+    duree: 10
+    tache: Blondir les carrés ; revenir le reste avec les oignons et l'ail
+  - debut: 20
+    duree: 25
+    tache: Vin, aromates, mijoter 25 min ; croûtons et oignons frits
+  - debut: 45
+    duree: 15
+    tache: Pocher les œufs 3 min
+  - debut: 60
+    duree: 10
+    tache: Passer, lier au beurre manié
+  - debut: 70
+    duree: 5
+    tache: Dresser
 ---
-**Recette fidèle d'Olivier Walch**, chef des cuisines du Château du Clos de Vougeot, siège de la Confrérie des Chevaliers du Tastevin, publiée par France.fr (Atout France, l'agence de développement touristique de l'État) dans « Le Clos de Vougeot dévoile les secrets de ses œufs en meurette » (28 mai 2019). C'est la recette adaptée par le chef pour 8 personnes : pour les grands chapitres de la Confrérie, sa brigade en prépare 1 200 œufs à la fois. Le texte est réécrit avec nos mots ; ingrédients, proportions, temps et gestes sont les siens.
+**Recette de référence** du *Guide Hachette des Vins* (rubrique « Cuisine et vins », *Hachette Vins*), l'éditeur du guide des vins. Le texte est réécrit ; ingrédients, quantités et temps sont les siens. Elle remplace la version précédente du manuel. Le vin est présenté dans [Les vins de Bourgogne](fiche:vins-bourgogne), la province dans [La cuisine de Bourgogne](fiche:cuisine-bourgogne).
 
 ## Histoire {.histoire}
 
-La *meurette* est, en Bourgogne, une sauce au vin rouge liée, avec lardons, petits oignons et champignons : la garniture bourguignonne. On la sert avec des œufs pochés, du poisson de rivière, de la cervelle ou des escargots. Le Clos de Vougeot, vignoble clos par les moines cisterciens au Moyen Âge, est aujourd'hui le lieu des banquets de la Confrérie des Chevaliers du Tastevin. Voir le [bœuf bourguignon](fiche:boeuf-bourguignon) pour la même garniture.
+- **La meurette** est la sauce bourguignonne au vin rouge, montée sur des lardons et des oignons ; elle accompagne œufs, poissons de rivière ou cervelle (repère du manuel).
+- **Escoffier** donne des œufs pochés au vin rouge (n° 432), dressés sur croûtons frits au beurre et nappés de sauce au vin rouge (voir aussi [Les escargots façon meurette](fiche:escargots-meurette-pelletier)).
 
-## La science {.science}
+## Pourquoi ça marche {.science}
 
-Le vinaigre accélère la coagulation du blanc : l'œuf se tient mieux. Le tourbillon enroule le blanc autour du jaune. Un œuf poché se conserve dans de l'eau à 50 °C, trop froide pour poursuivre la cuisson du jaune mais assez chaude pour servir. La caramélisation des légumes et viandes au sucre puis le roux blond donnent couleur et liaison à la sauce ; le chocolat adoucit l'acidité du vin et donne de la profondeur. Voir [les cuissons des œufs](fiche:oeufs-cuissons).
+- **Le vinaigre** dans l'eau de pochage aide le blanc à coaguler vite autour du jaune.
+- **Le beurre manié** lie la sauce au vin sans grumeaux.
+- **L'eau tiède salée** garde les œufs pochés chauds sans les cuire davantage.
 
-## Le mot du chef {.chef}
+## Points critiques d'hygiène {.hygiene}
 
-Olivier Walch conseille de faire tourner l'eau avant chaque œuf, et de garder les œufs pochés à 50 °C pour pouvoir servir tout le monde en même temps : c'est ainsi que sa brigade sert 600 convives à température parfaite.
+| Point | Règle | Pourquoi et source |
+| --- | --- | --- |
+| Viandes, volailles, charcuteries crues | Au froid entre 0 et +4 °C, cuites à cœur | Arrêté du 21 décembre 2009 |
+| Plats préparés d'avance | Refroidis de +63 °C à moins de +10 °C en moins de 2 h, réchauffés à +63 °C en moins d'1 h | Arrêté du 21 décembre 2009 ; guide PMS (2021) |
+| Maintien au chaud | +63 °C au moins | Arrêté du 21 décembre 2009 |
+| Œufs pochés | Œufs extra-frais, servis aussitôt ; jaune coulant déconseillé aux personnes fragiles | Repère du manuel |
+| Friture | Huile propre, jamais au-delà de 180 °C | Repère du manuel |
+| Allergènes | Œufs, gluten (pain, farine), lait (beurre), sulfites (vin) | Règlement (UE) n° 1169/2011 |
 
-## Astuces {.astuce}
+## Critères de réussite {.criteres}
 
-- Des œufs très frais : le blanc épais reste groupé autour du jaune.
-- Casser chaque œuf dans une petite tasse avant de le glisser dans l'eau.
-- Le vin : un bourgogne rouge charpenté, celui qu'on boira avec le plat.
+- **Œufs** pochés réguliers, blanc pris, jaune coulant.
+- **Sauce** sombre, brillante, nappante, sans goût de farine.
+- **Croûtons** dorés et croustillants.
 
-## Hygiène {.hygiene}
+## Dressage {.dressage}
 
-Œufs extra-frais (moins de 9 jours), gardés au froid ; le jaune reste coulant, donc ne pas servir ce plat aux personnes fragiles (femmes enceintes, jeunes enfants, personnes âgées) sans cuire davantage. Sauce maintenue au-dessus de +63 °C pendant le service. Voir [les températures réglementaires](fiche:temperatures-reglementaires).
+- Assiette chaude : croûton, poitrine, œuf, oignon frit, sauce ; le reste en saucière (Hachette Vins).
+
+## Conservation {.conservation}
+
+- **Sauce** : 3 jours au froid. **Œufs pochés** : se pochent à l'avance, se gardent dans l'eau glacée et se réchauffent 1 min à l'eau chaude (repère du manuel).
 
 ## Adaptations {.adaptations}
 
-- **Halal** : sans porc (bœuf fumé à la place des lardons et de la poitrine) ; le vin rouge est au cœur de la recette et ne se remplace pas vraiment : un fond brun réduit avec un peu de vinaigre de vin et de jus de raisin rouge donne une version différente.
-- **Sans gluten** : lier la sauce à la fécule plutôt qu'à la farine ; croûtons de pain sans gluten.
-- **Végétarien** : sauce au vin sur mirepoix de légumes et champignons, sans viande ni lardons.
+- **Œufs pochés dans le vin** (Escoffier, n° 432), le vin servant ensuite à la sauce.
+- **Végétarien** : sauce sans lardons, avec champignons (repère du manuel).
 
-## À retenir {.retenir}
+## Rien ne se perd {.antigaspi}
 
-| Point | Repère |
-| --- | --- |
-| Sauce | Mirepoix de viandes et légumes caramélisée, singée, mouillée vin rouge et fond, 30 à 45 min |
-| Garniture | Lardons, petits oignons glacés, champignons étuvés (garniture bourguignonne) |
-| Pochage | Eau vinaigrée frémissante, 3 à 5 min ; attente à 50 °C |
-| Dressage | Croûton aillé, œuf, garniture, sauce, persil |
+- **Sauce restante** : pour un coq au vin ou des escargots.
+- **Pain rassis** : les croûtons.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Œufs qui s'étalent | Œufs pas assez frais, eau qui bout | Œufs extra-frais, frémissement | Ébarber le blanc |
+| Sauce grumeleuse | Liaison mal faite | Beurre manié incorporé hors du feu | Passer au chinois |
+| Sauce acide | Vin pas assez cuit | Mijoter 25 min | Une noix de beurre |
 
 ## À savoir pour l'examen {.examen}
 
-Le plat réunit des techniques du CAP : pocher des œufs, tailler une mirepoix, réaliser un roux par singeage, glacer à brun des petits oignons, étuver des champignons. Le jury regarde des œufs bien formés au jaune coulant, une sauce liée et brillante, une garniture régulière.
+- Pocher des œufs, réaliser une sauce au vin et la lier au beurre manié.
+
+## Questions possibles du jury {.jury}
+
+- **Pourquoi du vinaigre dans l'eau de pochage ?** Pour que le blanc coagule vite autour du jaune.
+- **Qu'est-ce qu'une meurette ?** Une sauce au vin rouge bourguignonne.
+
+## Compléments du manuel {.complements}
+
+- **Liaison** : la source donne 80 grammes de beurre et 4 cuillerées de farine en tout ; le manuel répartit 50 grammes pour les croûtons et 30 pour la liaison, et 2 cuillerées de farine pour chaque usage (repère du manuel).
+- **Changement de source** : l'ancienne version de cette fiche suivait une page d'un site touristique, que la charte n'accepte plus.
+
+## Vocabulaire
+
+- **Meurette** : sauce au vin rouge bourguignonne.
+- **Beurre manié** : beurre et farine malaxés pour lier.
+- **Pocher** : cuire dans un liquide frémissant.
+
+## Voir aussi {.voir}
+
+- [Les cuissons des œufs](fiche:oeufs-cuissons) · [Les vins de Bourgogne](fiche:vins-bourgogne) · [Le coq au vin](fiche:coq-au-vin) · [La cuisine de Bourgogne](fiche:cuisine-bourgogne)
+
+## À retenir {.retenir}
+
+| Point | À retenir |
+| --- | --- |
+| Sauce | 55 cL de bourgogne, lardons, oignons, ail, 25 min |
+| Liaison | Beurre manié, porter à ébullition |
+| Œufs | Pochés 3 min, eau vinaigrée |
+| Dressage | Croûton, poitrine, œuf, oignon frit |
+| Accord | Rouge proche du vin de la sauce |
 
 ## Sources {.sources}
 
-- Olivier Walch, « Œufs en meurette à la vigneronne » pour 8 personnes, dans « Le Clos de Vougeot dévoile les secrets de ses œufs en meurette », France.fr, 28 mai 2019 : ingrédients, quantités, méthode et conseil du chef.
+- *Hachette Vins* (*Guide Hachette des Vins*), « Œufs en meurette », rubrique Cuisine et vins : pour 6, ingrédients, étapes et temps ; conseil du sommelier (rouge proche du vin de la préparation : beaujolais, juliénas, bourgogne côte du couchois, coteaux-du-lyonnais).
+- A. Escoffier, *A Guide to Modern Cookery*, n° 432 « Œufs pochés au vin rouge » ; Project Gutenberg n° 71395.

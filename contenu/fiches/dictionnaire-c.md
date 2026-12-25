@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 269 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 274 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -41,6 +41,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Capsaïcine** (en : *capsaicin*) : Molécule qui donne le piquant aux piments. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits), [Les piments](fiche:les-piments), [Le piment d'Espelette](fiche:piment-espelette), [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments)
 - **Capucine** (en : *nasturtium*) : Fleur au goût poivré. → [Les fleurs comestibles](fiche:fleurs-comestibles)
 - **Caquelon** : Poêlon à fondue. → [Fondue franc-comtoise de Matthias Marc](fiche:fondue-comtoise-marc), [Matthias Marc](fiche:matthias-marc), [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)
+- **Caramel au beurre** : Sucre et beurre cuits ensemble. → [Tarte Tatin](fiche:tarte-tatin)
 - **Caramel filé** : Caramel coulé en fils fins. → [Œufs à la neige (îles flottantes)](fiche:iles-flottantes)
 - **Caramélisation** : Brunissement des sucres sous l'effet de la chaleur. → [Les caramels : mous, au beurre salé, durs](fiche:caramels-confiserie), [Ce que la chaleur fait aux aliments : protéines, collagène, amidon, Maillard, caramel](fiche:reactions-cuisson)
 - **Caraméliser** : Cuire du sucre jusqu'à la couleur caramel ; par extension, colorer en surface un aliment sucré ou glacé. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
@@ -144,7 +145,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Citronner** (en : *to brush with lemon juice*) : Arroser de jus de citron pour éviter le noircissement. → [Escaloper et émincer les champignons](fiche:escaloper-emincer-champignons), [Les familles de fruits](fiche:fruits-familles)
 - **Citrouille** (en : *pumpkin*) : Courge ronde de l'espèce *Cucurbita pepo*. → [Les courges](fiche:courges-produit)
 - **Civet** (en : *civet, game stew*) : Ragoût au vin rouge lié au sang. → [Le gibier à poil : chevreuil, cerf, sanglier, lièvre](fiche:gibier-poil-produit), [Lier aux protéines : jaunes et crème, sang, corail, foie](fiche:liaisons-proteines)
-- **Clafoutis** : Pâte d'œufs, de farine et de lait cuite sur des cerises. → [Les gâteaux de famille : clafoutis, far, flans aux fruits](fiche:gateaux-de-famille)
+- **Clafoutis** : Flan épais aux cerises. → [Clafoutis aux cerises](fiche:clafoutis-cerises), [La cuisine du Limousin](fiche:cuisine-limousin), [Les gâteaux de famille : clafoutis, far, flans aux fruits](fiche:gateaux-de-famille)
 - **Claire** (en : *claire, oyster pond*) : Bassin peu profond où l'on affine les huîtres. → [La cuisine du Poitou et des Charentes](fiche:cuisine-poitou-charentes), [Les huîtres](fiche:les-huitres)
 - **Clarifier** (en : *to clarify*) : Rendre limpide (beurre, consommé). → [Le consommé blanc et le consommé clarifié](fiche:consomme), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [L'œuf de poule](fiche:oeuf), [Tartare de langoustines, fine gelée et tête croustillante de Christopher Coutanceau](fiche:tartare-langoustines-coutanceau)
 - **Clavelin** : Bouteille de 62 cL du vin jaune. → [La cuisine de Franche-Comté](fiche:cuisine-franche-comte), [Romuald Fassenet](fiche:romuald-fassenet)
@@ -187,6 +188,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Consommé** (en : *consommé*) : Bouillon clarifié. → [Le consommé blanc et le consommé clarifié](fiche:consomme), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Les potages : familles, règles et service](fiche:potages-classification)
 - **Consommé double** : Bouillon clarifié très concentré. → [Soupe aux truffes noires VGE (Paul Bocuse)](fiche:soupe-vge-bocuse)
 - **Contamination croisée** : Présence non voulue d'un allergène par contact. → [Les allergènes en cuisine : servir un client allergique](fiche:allergenes-en-cuisine), [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
+- **Conti** : Apprêt aux lentilles. → [Potage Conti aux lentilles](fiche:potage-conti)
 - **Contraetiqueta** : Contre-étiquette numérotée du conseil régulateur. → [Le queso manchego (AOP)](fiche:manchego)
 - **Coque** : Petit coquillage bivalve des plages de sable. → [Tagliatelles aux coques, crème de sauge et citron vert](fiche:tagliatelles-coques-sailly)
 - **Corail** : Œufs et parties crémeuses du homard. → [Homard à l'américaine](fiche:homard-americaine), [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste), [Lier aux protéines : jaunes et crème, sang, corail, foie](fiche:liaisons-proteines), [Préparer les Saint-Jacques : ouvrir, nettoyer, noix et corail](fiche:preparer-saint-jacques)
@@ -221,6 +223,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cramaillotte** (en : *dandelion jelly*) : Gelée de fleurs de pissenlit. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Crapaudine** : Volaille ouverte et aplatie. → [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue), [Griller : grille, gril strié, salamandre, braises](fiche:griller)
 - **Craquelin** : Disque de beurre, sucre roux et farine posé sur le chou cru. → [Paris-Brest de Philippe Conticini](fiche:paris-brest-conticini), [Pâte à choux](fiche:pate-a-choux), [Philippe Conticini](fiche:philippe-conticini)
+- **Crécy** : Apprêt aux carottes. → [La cuisine d'Île-de-France](fiche:cuisine-ile-de-france), [Potage Crécy](fiche:potage-crecy)
 - **Crémage** : Beurre pommade et sucre mélangés en premier. → [Pâte sucrée, pâte sablée et sablé breton](fiche:pate-sucree-sablee)
 - **Crème** : Mousse noisette à la surface de l'espresso. → [Le café](fiche:le-cafe)
 - **Crème anglaise** : Crème cuite de lait, jaunes et sucre, cuite à la nappe, sans ébullition. → [Crème anglaise](fiche:creme-anglaise)
@@ -248,7 +251,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Croquembouche** : Pièce montée de choux collés au caramel. → [Pastillage et décors en sucre (filé, caramel, croquembouche)](fiche:pastillage-decors-sucre)
 - **Croquette** : Appareil façonné, pané, frit. → [Les appareils à croquettes, à soufflés et à beignets](fiche:appareils-croquettes-souffles)
 - **Crosta lavata** : Croûte lavée. → [Le taleggio (AOP)](fiche:taleggio)
-- **Crottin** : Petit fromage de chèvre rond et plat. → [Le crottin de Chavignol ou chavignol (AOP)](fiche:crottin-de-chavignol)
+- **Crottin** : Petit fromage de chèvre rond et plat. → [Le crottin de Chavignol ou chavignol (AOP)](fiche:crottin-de-chavignol), [La cuisine du Berry et de la Sologne](fiche:cuisine-berry-sologne)
 - **Croustillant** : Couche croquante (praliné, feuilletine, sablé). → [Les entremets de pâtissiers modernes : composer et construire](fiche:entremets-patissiers-modernes)
 - **Croûtage** : Séchage trop rapide de la surface. → [Le saucisson sec, étape par étape](fiche:saucisson-sec-etapes)
 - **Croûte** : Couche croustillante sur une viande ou un poisson. → [Le dukkah](fiche:dukkah)
@@ -256,7 +259,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Croûte lavée** : Croûte frottée en affinage. → [Flamiche au maroilles](fiche:flamiche-maroilles)
 - **Croûte tourmentée** : Croûte irrégulière, pleine de reliefs. → [La tome des Bauges (AOP)](fiche:tome-des-bauges)
 - **Croûter** : Laisser sécher en surface avant cuisson. → [Macaron Infiniment chocolat de Pierre Hermé](fiche:macaron-infiniment-chocolat-herme)
-- **Croûtons** : Petits morceaux de pain dorés au beurre ou à l'huile, servis avec potages ou garnitures. → [Les garnitures et appellations classiques](fiche:garnitures-classiques)
+- **Croûtons** : Petits morceaux de pain dorés au beurre ou à l'huile, servis avec potages ou garnitures. → [Potage Crécy](fiche:potage-crecy), [Les garnitures et appellations classiques](fiche:garnitures-classiques)
 - **Croûtons en cœur** : Pain de mie frit taillé en cœur. → [Sauté de veau Marengo](fiche:saute-veau-marengo)
 - **Cuajo vegetal** : Présure végétale. → [La torta del Casar (AOP)](fiche:torta-del-casar)
 - **Cucurbitacées** (en : *cucurbits, gourd family*) : Famille des courges, concombres, melons et pastèques. → [Les courges](fiche:courges-produit), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
@@ -272,8 +275,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cuisse** : Patte arrière, la plus charnue. → [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin)
 - **Cuisseau** (en : *leg of veal*) : Cuisse du veau, qui donne la noix, la sous-noix, la noix pâtissière et le quasi. → [Le veau](fiche:veau)
 - **Cuisson à blanc** : Cuisson qui garde la blancheur (eau, beurre, citron). → [Tourner et canneler un champignon](fiche:tourner-canneler-champignons)
+- **Cuisson à l'anglaise** : À l'eau bouillante salée. → [Potage Saint-Germain](fiche:potage-saint-germain)
 - **Cuisson combinée** : Coloration puis cuisson humide. → [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
 - **Cul-de-poule** : Bassine ronde à fond arrondi, en inox, pour mélanger et fouetter. → [Le matériel de cuisine](fiche:materiel-cuisine)
+- **Cul-noir** : Race de porc du Limousin, blanc à taches noires. → [La cuisine du Limousin](fiche:cuisine-limousin)
 - **Culotter** : Créer une couche protectrice en chauffant de l'huile. → [Wok et plancha : sauter à très haute température](fiche:wok-plancha)
 - **Cumberland** : Sauce à la gelée de groseille et au porto. → [Les sauces froides classiques : gribiche, ravigote, Cumberland, raifort](fiche:sauces-froides-classiques)
 - **Cumin des prés** : Le carvi. → [Le carvi](fiche:carvi), [Le cumin](fiche:cumin)

@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 142 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -56,15 +56,16 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Béchamel** : Sauce mère blanche : roux blanc mouillé au lait. → [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
 - **Beldi** : « Du pays », traditionnel, fermier. → [Le Maroc](fiche:maroc)
 - **Bellota** : Gland ; porc engraissé aux glands. → [L'Espagne](fiche:espagne)
+- **Bercy** : Sauce au vin blanc et aux échalotes. → [La cuisine d'Île-de-France](fiche:cuisine-ile-de-france)
 - **Bergamote** : Agrume dont l'essence parfume le bonbon de Nancy. → [La cuisine de Lorraine](fiche:cuisine-lorraine)
 - **Berthoud** : Plat chablaisien d'abondance fondu. → [L'abondance (AOP)](fiche:abondance)
 - **Beurrage** : Enfermer le beurre dans la détrempe. → [Pâte feuilletée](fiche:pate-feuilletee)
 - **Beurre blanc** : Réduction d'échalote, de vin blanc et de vinaigre, montée au beurre froid. → [Le beurre blanc](fiche:beurre-blanc), [Brochet au beurre blanc](fiche:brochet-beurre-blanc)
-- **Beurre clarifié** (en : *clarified butter*) : Beurre sans eau ni petit-lait. → [Les beurres composés, clarifiés et cuits](fiche:beurres-composes), [Madeleines, financiers et petits moelleux](fiche:madeleines-financiers), [Les roux (blanc, blond, brun)](fiche:roux), [La sauce hollandaise et ses dérivées](fiche:sauce-hollandaise)
+- **Beurre clarifié** (en : *clarified butter*) : Beurre sans eau ni petit-lait. → [Les beurres composés, clarifiés et cuits](fiche:beurres-composes), [Madeleines, financiers et petits moelleux](fiche:madeleines-financiers), [Pommes Anna](fiche:pommes-anna), [Les roux (blanc, blond, brun)](fiche:roux)
 - **Beurre clarifié** (en : *clarified butter*) ; **ghee** : Beurre clarifié cuit plus longuement, de la cuisine indienne. → [Le beurre et les matières grasses](fiche:beurre-matieres-grasses)
 - **Beurre de tonka** : Matière grasse de la fève. → [La fève tonka](fiche:feve-tonka)
 - **Beurre de tourage** : Beurre sec et plastique pour feuilleter. → [La pâte levée feuilletée : détrempe, beurrage, tours](fiche:pate-levee-feuilletee)
-- **Beurre manié** : Beurre mélangé à froid avec de la farine, ajouté en fin de cuisson pour lier rapidement une sauce. → [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants), [Matelote d'anguille au vin rouge](fiche:matelote-anguille), [Les roux (blanc, blond, brun)](fiche:roux)
+- **Beurre manié** : Beurre mélangé à froid avec de la farine, ajouté en fin de cuisson pour lier rapidement une sauce. → [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants), [Matelote d'anguille au vin rouge](fiche:matelote-anguille), [Œufs en meurette](fiche:oeufs-en-meurette), [Les roux (blanc, blond, brun)](fiche:roux)
 - **Beurre nantais** : Beurre blanc à la crème. → [Le beurre blanc](fiche:beurre-blanc)
 - **Beurre noisette** : Beurre cuit jusqu'à couleur et odeur de noisette. → [Les beurres composés, clarifiés et cuits](fiche:beurres-composes), [Cervelle de veau au beurre noisette](fiche:cervelle-beurre-noisette), [Madeleines, financiers et petits moelleux](fiche:madeleines-financiers), [La sauge](fiche:sauge)
 - **Beurre pommade** : Beurre ramolli, crémeux. → [Les beurres composés, clarifiés et cuits](fiche:beurres-composes), [La crème au beurre](fiche:creme-au-beurre), [Pâte sucrée, pâte sablée et sablé breton](fiche:pate-sucree-sablee)
@@ -111,6 +112,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bordelaise** (en : *à la bordelaise*) : Cèpes sautés à l'échalote ou à l'ail et au persil. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Botteler** (en : *to bundle*) : Lier en botte (asperges, herbes). → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Botulisme** : Intoxication grave par la toxine d'une bactérie qui se développe sans air. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Les procédés de conservation](fiche:procedes-conservation), [Sel, nitrite et sécurité en charcuterie](fiche:sel-nitrite)
+- **Bouchon** : Petit restaurant lyonnais traditionnel. → [La cuisine lyonnaise, de Bresse et des Dombes](fiche:cuisine-lyonnaise)
 - **Bouchot** : Pieu planté en mer sur lequel on élève les moules. → [Mouclade charentaise](fiche:mouclade)
 - **Bouillon** (en : *broth*) : Liquide de cuisson aromatique, souvent servi tel quel. → [Bouillon de légumes aromatique](fiche:bouillon-legumes)
 - **Boulgour** (en : *bulgur*) : Blé concassé précuit. → [Cuire les céréales et les graines : couscous, boulgour, quinoa, polenta, sarrasin, épeautre](fiche:cereales-graines-cuisson), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
@@ -132,7 +134,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Brassicacées** ou **crucifères** (en : *brassicas, crucifers*) : Famille du chou, du navet, du radis. → [Les choux](fiche:choux)
 - **Bréchet** (en : *keel bone*) : Os en V à l'avant du blanc. → [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles)
 - **Bredele** : Petits gâteaux secs de Noël. → [La cuisine d'Alsace](fiche:cuisine-alsace)
-- **Brenne** : Région naturelle d'étangs de l'Indre. → [Le pouligny-saint-pierre (AOP)](fiche:pouligny-saint-pierre)
+- **Brenne** : Pays d'étangs de l'Indre. → [La cuisine du Berry et de la Sologne](fiche:cuisine-berry-sologne), [Le pouligny-saint-pierre (AOP)](fiche:pouligny-saint-pierre)
 - **Brider** (en : *to truss*) : Ficeler une volaille ([volaille](fiche:habiller-decouper-volaille)). → [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles), [Oison à l'alsacienne](fiche:oison-alsacienne), [Poulet en cocotte bonne femme](fiche:poulet-bonne-femme)
 - **Brie noir** (en : *black brie*) : Brie affiné très longtemps. → [Le brie de Melun (AOP)](fiche:brie-de-melun)
 - **Brigade** : L'équipe de cuisine, organisée en postes. → [Auguste Escoffier](fiche:auguste-escoffier), [Yves Camdeborde](fiche:yves-camdeborde)
@@ -152,7 +154,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **¡Buen provecho!** : Bon appétit. → [Le Mexique](fiche:mexique)
 - **Bufflonne** : Femelle du buffle (race méditerranéenne italienne). → [La mozzarella di bufala campana (AOP)](fiche:mozzarella-di-bufala)
 - **Bulbe** (en : *bulb*) : Organe souterrain fait de feuilles serrées et gonflées de réserves. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
-- **Buron** : Abri d'estive en pierre où l'on fabriquait le fromage. → [Le cantal ou fourme de Cantal (AOP)](fiche:cantal), [Le laguiole (AOP)](fiche:laguiole), [Le salers (AOP)](fiche:salers)
+- **Buron** : Abri d'estive en pierre où l'on fabriquait le fromage. → [Le cantal ou fourme de Cantal (AOP)](fiche:cantal), [La cuisine d'Auvergne](fiche:cuisine-auvergne), [Le laguiole (AOP)](fiche:laguiole), [Le salers (AOP)](fiche:salers)
 - **Burrata** : De *burro*, beurre. → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Butternut** (en : *butternut squash*) : Courge musquée en forme de poire, à chair dense. → [Les courges](fiche:courges-produit)
 - **Byssus** : Filaments qui attachent la moule. → [Mouclade charentaise](fiche:mouclade), [Préparer les coquillages : huîtres, moules, palourdes, coques](fiche:preparer-coquillages)

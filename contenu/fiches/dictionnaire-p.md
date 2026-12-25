@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 244 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 246 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -21,6 +21,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Paille** : Julienne très fine de pomme de terre frite. → [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
 - **Paille gravée** : Marque d'authenticité du sainte-maure-de-touraine. → [Le sainte-maure-de-touraine (AOP)](fiche:sainte-maure-de-touraine)
 - **Pain azyme** : Feuille de pain sans levain qui habille le nougat. → [Nougats et nougatine](fiche:nougats-nougatine)
+- **Pain bis** : Pain de farine peu blutée. → [Potée bourguignonne](fiche:potee-bourguignonne)
 - **Pain d'épices** : Gâteau au miel et aux épices. → [Carbonnades flamandes de Gerald Watelet](fiche:carbonnade-watelet)
 - **Pain viennois** : Pain enrichi au lait (et souvent au sucre et au beurre). → [Les pains spéciaux : complets, seigle, enrichis, aromatiques](fiche:pains-speciaux)
 - **Pakora** : Beignet indien à la farine de pois chiche. → [L'ajowan](fiche:ajowan)
@@ -110,7 +111,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Périgueux**, **périgourdine** (en : *Périgueux sauce, à la périgourdine*) : Sauce et apprêts à la truffe. → [Les truffes](fiche:truffes-produit)
 - **Perler** : Laisser apparaître des gouttes de jus en surface. → [Contrôler la cuisson d'une viande : appoints, toucher, sonde, repos](fiche:controler-cuisson-viande)
 - **Persillade** (en : *persillade*) : Ail et persil hachés. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [Le persil](fiche:persil)
-- **Persillé** (en : *marbling*) : Pâte veinée de moisissures, qui rappellent le persil haché. → [Le roquefort (AOP)](fiche:roquefort), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
+- **Persillé** (en : *marbling*) : Se dit d'une préparation semée de persil (jambon persillé). → [La cuisine de Bourgogne](fiche:cuisine-bourgogne), [Le roquefort (AOP)](fiche:roquefort), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Pèse-sirop**, **densimètre** : Mesure la concentration d'un sirop (degrés Baumé). → [Sorbets, granités, marquises et spooms](fiche:sorbets-granites)
 - **Pesto** : De *pestare*, piler. → [Le basilic](fiche:basilic)
 - **Pétale de tomate** (en : *tomato petal*) : Quartier de tomate mondé et épépiné. → [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
@@ -221,6 +222,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Potage lié** : Potage épaissi par une liaison. → [Les potages liés : purées, coulis, bisques, veloutés, crèmes](fiche:potages-lies)
 - **Potage taillé** : Potage aux légumes en morceaux, non mixé. → [Les soupes et potages taillés : paysanne, cultivateur, soupe à l'oignon](fiche:soupes-potages-tailles)
 - **Potager** : Jardin de légumes. → [Alain Passard](fiche:alain-passard)
+- **Potée** : Plat de viandes et de légumes cuits ensemble dans un pot. → [Potée bourguignonne](fiche:potee-bourguignonne)
 - **Potiron** (en : *winter squash, pumpkin*) : Courge aplatie de l'espèce *Cucurbita maxima*. → [Les courges](fiche:courges-produit)
 - **Potjevleesch** : « petit pot de viande », terrine flamande en gelée. → [La cuisine de Flandre, d'Artois et de Picardie](fiche:cuisine-flandre-picardie), [Potjevleesch](fiche:potjevleesch)
 - **Pouding diplomate** : Couches de bavarois et de biscuits imbibés. → [Les charlottes : russe, diplomate, Malakoff, aux fruits](fiche:charlottes)

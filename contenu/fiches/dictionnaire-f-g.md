@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 233 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 234 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -59,7 +59,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fiel** (en : *gall bladder*) : Vésicule biliaire. → [Les abats](fiche:abats), [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin), [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Pâté grand-mère de Gilles et Nicolas Vérot](fiche:pate-grand-mere-verot)
 - **FIFO** : « Premier entré, premier sorti » : on utilise d'abord les produits les plus anciens. → [Valoriser les parures et épluchures](fiche:anti-gaspillage), [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
 - **Fil** : Le tranchant de la lame. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux), [Tenir son couteau et sa planche : la base de tous les taillages](fiche:tenue-couteau-planche)
-- **Filer** (en : *to string*) : S'étirer en fils élastiques. → [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
+- **Filer** (en : *to string*) : Former de longs fils élastiques. → [Aligot de Cyril Attrazic](fiche:aligot-attrazic), [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
 - **Filet** : Partie charnue levée le long de l'arête d'un poisson ; en boucherie, muscle tendre situé sous les lombes. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets)
 - **Fileter** : Lever les filets. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets)
 - **Filière en bronze** (en : *bronze die*) : Filière qui donne une surface rugueuse. → [Les pâtes sèches](fiche:pates-seches-produit)
@@ -69,7 +69,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fines herbes** : Persil, cerfeuil, ciboulette, estragon. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Le cerfeuil](fiche:cerfeuil), [Les herbes en cuisine pro : trier, laver, pluches, hacher, frire](fiche:herbes-cuisine-pro), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france)
 - **Finocchiona** : Salami toscan au fenouil. → [Les graines de fenouil](fiche:graines-fenouil)
 - **Fior di latte** : Mozzarella au lait de vache. → [La mozzarella di bufala campana (AOP)](fiche:mozzarella-di-bufala)
-- **Flamber** : Brûler le duvet d'une volaille ; ou enflammer un alcool. → [Coq au riesling](fiche:coq-au-riesling), [Crêpes, beignets et desserts chauds](fiche:crepes-beignets-desserts-chauds), [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Homard à l'américaine](fiche:homard-americaine)
+- **Flamber** : Brûler le duvet d'une volaille ; ou enflammer un alcool. → [Coq au riesling](fiche:coq-au-riesling), [Coq au vin](fiche:coq-au-vin), [Crêpes, beignets et desserts chauds](fiche:crepes-beignets-desserts-chauds), [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille)
 - **Flamiche** : Tarte salée du Nord. → [Flamiche au maroilles](fiche:flamiche-maroilles), [Le maroilles ou marolles (AOP)](fiche:maroilles)
 - **Flammekueche** : Tarte flambée. → [La cuisine d'Alsace](fiche:cuisine-alsace), [Flammekueche d'Andreas Caminada](fiche:flammekueche-caminada)
 - **Flanchet** : Partie mince du ventre. → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
@@ -85,6 +85,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fleuron** : Petite pièce de feuilletage en croissant. → [Fricassée de volaille à l'ancienne](fiche:fricassee-volaille)
 - **Flexitarien** : Qui réduit sans supprimer la viande. → [La cuisine végétale](fiche:cuisine-vegetale)
 - **Floculation** : Formation de flocons de protéines par la chaleur et l'acide. → [La brousse du Rove (AOP)](fiche:brousse-du-rove)
+- **Flognarde** : Clafoutis aux pommes ou aux poires. → [Clafoutis aux cerises](fiche:clafoutis-cerises), [La cuisine du Limousin](fiche:cuisine-limousin)
 - **Flor de cardo** : Fleur de chardon. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
 - **Florentine** : Avec des épinards. → [Œufs à la florentine](fiche:oeufs-florentine)
 - **Focaccia** : Pain plat italien à l'huile d'olive. → [Le romarin](fiche:romarin)
@@ -153,7 +154,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Garam masala** : Mélange d'épices « chaudes », sans piment. → [Garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey), [L'Inde](fiche:inde), [Madhur Jaffrey](fiche:madhur-jaffrey)
 - **Garde-manger** : Poste de la brigade chargé des préparations froides ; aussi : le local froid où l'on stocke. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere), [Tourner et canneler un champignon](fiche:tourner-canneler-champignons), [La brigade de cuisine](fiche:brigade)
 - **Gari** : Gingembre mariné au vinaigre de riz. → [Le gingembre](fiche:gingembre)
-- **Garniture aromatique** (en : *aromatic garnish, mirepoix*) : Légumes (oignon, carotte, céleri, poireau) qui parfument un fond ou une cuisson. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
+- **Garniture aromatique** (en : *aromatic garnish, mirepoix*) : Légumes (oignon, carotte, céleri, poireau) qui parfument un fond ou une cuisson. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [Potage Conti aux lentilles](fiche:potage-conti)
 - **Garniture bourguignonne** : Lardons, petits oignons, champignons. → [Bœuf bourguignon](fiche:boeuf-bourguignon)
 - **Garrigue** : Végétation basse et odorante du Midi. → [Les herbes de Provence](fiche:herbes-de-provence), [Le pélardon (AOP)](fiche:pelardon)
 - **Garum** : Sauce de poisson romaine. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie), [Le koji : cultiver Aspergillus oryzae](fiche:le-koji), [René Redzepi](fiche:rene-redzepi)
@@ -195,7 +196,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Glace de viande** : Fond brun réduit jusqu'à une consistance sirupeuse, qui se fige en refroidissant. → [Côtes de porc charcutière](fiche:cote-porc-charcutiere), [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
 - **Glace royale** : Blanc d'œuf et sucre glace. → [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages)
 - **Glacer** : Rendre brillant (légumes, viande, sauce dorée à la salamandre, glaçage). → [Œufs à la florentine](fiche:oeufs-florentine), [Papillote, étuver et glacer : les cuissons à l'étouffée](fiche:papillote-etuver), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson), [Sole (ou filets de sole) bonne femme](fiche:sole-bonne-femme)
-- **Glacer à blanc** (en : *to glaze without colouring*) : Cuire des légumes avec un peu d'eau, de beurre et de sucre jusqu'à évaporation, pour les enrober d'une pellicule brillante sans coloration. → [Les légumes racines et tubercules](fiche:legumes-racines), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
+- **Glacer à blanc** (en : *to glaze without colouring*) : Cuire des légumes avec un peu d'eau, de beurre et de sucre jusqu'à évaporation, pour les enrober d'une pellicule brillante sans coloration. → [Carottes Vichy](fiche:carottes-vichy), [Les légumes racines et tubercules](fiche:legumes-racines), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
 - **Glacer à brun** : Comme glacer à blanc, mais en poursuivant jusqu'à une légère coloration caramélisée. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
 - **Gluten** (en : *gluten*) : Réseau de protéines du blé. → [Céréales, farines et amidons](fiche:farines-cereales), [Le pain : ingrédients, farines et appellations](fiche:pain-ingredients-appellations)
 - **GN** : Gastronorme, format normalisé de bacs. → [Le matériel de cuisine](fiche:materiel-cuisine)

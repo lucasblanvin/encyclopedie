@@ -11414,7 +11414,8 @@
        "marques": [
         "Chef"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     },
@@ -11480,7 +11481,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     },
@@ -11506,7 +11508,8 @@
         "examen",
         "BP"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "petits-pois-le-quellec",
@@ -11550,7 +11553,8 @@
         "examen",
         "BP"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "cuisine-fusion",
@@ -11661,7 +11665,8 @@
        ],
        "numero": 762,
        "difficulte": 2,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     },
@@ -11778,7 +11783,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     },
@@ -11819,7 +11825,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     },
@@ -11930,7 +11937,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "gougeres-keller",
@@ -11973,7 +11981,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     }
@@ -12037,7 +12046,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     },
@@ -12059,7 +12069,8 @@
        "marques": [
         "BP"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     }
@@ -12296,7 +12307,8 @@
         "chefrec",
         "classique"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "oeufs-brouilles",
@@ -12319,7 +12331,8 @@
         "chefrec",
         "classique"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "omelette-fines-herbes",
@@ -12342,7 +12355,8 @@
         "chefrec",
         "classique"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "oeufs-florentine",
@@ -12365,7 +12379,8 @@
         "chefrec",
         "classique"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     },
@@ -12494,7 +12509,8 @@
         "classique",
         "BP"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "ecrevisses-bordelaise",
@@ -12518,7 +12534,8 @@
         "classique",
         "BP"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     },
@@ -12767,7 +12784,8 @@
         "classique",
         "BP"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "foie-veau-anglaise",
@@ -12790,7 +12808,8 @@
         "chefrec",
         "classique"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "cervelle-beurre-noisette",
@@ -12814,7 +12833,8 @@
         "classique",
         "BP"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     },
@@ -12945,7 +12965,8 @@
         "toute-annee"
        ],
        "numero": 788,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "carbonnade-watelet",
@@ -12991,7 +13012,8 @@
         "chefrec",
         "classique"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "potjevleesch",
@@ -13012,7 +13034,8 @@
         "examen",
         "BP"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "waterzoi",
@@ -13035,7 +13058,8 @@
         "chefrec",
         "classique"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "welsh-brahimi",
@@ -13056,7 +13080,8 @@
         "examen",
         "chefrec"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "flamiche-maroilles",
@@ -13076,7 +13101,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "poulet-maroilles",
@@ -13096,7 +13122,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "chicons-au-gratin",
@@ -13117,7 +13144,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "choux-bruxelles-ladeyn",
@@ -13139,7 +13167,8 @@
         "examen",
         "chefrec"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "ficelle-picarde",
@@ -13159,7 +13188,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "tartare-veau-sailly",
@@ -13181,7 +13211,8 @@
         "chefrec",
         "BP"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "tagliatelles-coques-sailly",
@@ -13202,7 +13233,8 @@
         "examen",
         "chefrec"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     },
@@ -13220,7 +13252,8 @@
         "toute-annee"
        ],
        "numero": 808,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "andouillette-moutarde",
@@ -13240,7 +13273,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "pate-croute-prunelle-gautier",
@@ -13262,7 +13296,8 @@
         "chefrec",
         "BP"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     },
@@ -13280,7 +13315,8 @@
         "toute-annee"
        ],
        "numero": 810,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "quiche-lorraine",
@@ -13321,7 +13357,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "potee-lorraine",
@@ -13342,7 +13379,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     },
@@ -13360,7 +13398,8 @@
         "toute-annee"
        ],
        "numero": 807,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "choucroute-garnie",
@@ -13381,7 +13420,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "baeckeoffe-nasti",
@@ -13424,7 +13464,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "flammekueche-caminada",
@@ -13445,7 +13486,8 @@
         "examen",
         "chefrec"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "oison-alsacienne",
@@ -13468,7 +13510,8 @@
         "chefrec",
         "BP"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     },
@@ -13486,7 +13529,8 @@
         "toute-annee"
        ],
        "numero": 809,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "poulet-vin-jaune-fassenet",
@@ -13508,7 +13552,8 @@
         "chefrec",
         "BP"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "morteau-briochee-morilles",
@@ -13529,7 +13574,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "fondue-comtoise-marc",
@@ -13551,7 +13597,8 @@
         "examen",
         "chefrec"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "souffle-comte-barnachon",
@@ -13571,7 +13618,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     }
@@ -13603,7 +13651,8 @@
         "toute-annee"
        ],
        "numero": 828,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "tripes-mode-caen",
@@ -13626,7 +13675,8 @@
         "chefrec",
         "BP"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "caneton-rouennais-presse",
@@ -13648,7 +13698,8 @@
         "chefrec",
         "BP"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "sole-dieppoise",
@@ -13669,7 +13720,8 @@
         "examen",
         "chefrec"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "paleron-cidre-fouchet",
@@ -13727,7 +13779,8 @@
         "examen",
         "chefrec"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "teurgoule",
@@ -13747,7 +13800,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     },
@@ -13765,7 +13819,8 @@
         "toute-annee"
        ],
        "numero": 827,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "kig-ha-farz",
@@ -13786,7 +13841,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "kouign-amann-le-calvez",
@@ -13806,7 +13862,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "far-breton-pavoine",
@@ -13836,7 +13893,8 @@
         "toute-annee"
        ],
        "numero": 829,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "brochet-beurre-blanc",
@@ -13856,7 +13914,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     },
@@ -13874,7 +13933,8 @@
         "toute-annee"
        ],
        "numero": 831,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "matelote-anguille",
@@ -13896,7 +13956,8 @@
         "examen",
         "chefrec"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     },
@@ -13914,7 +13975,8 @@
         "toute-annee"
        ],
        "numero": 830,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "mouclade",
@@ -13935,7 +13997,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     }
@@ -13956,12 +14019,101 @@
     {
      "id": "ile-de-france",
      "titre": "Île-de-France",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisine-ile-de-france",
+       "titre": "La cuisine d'Île-de-France",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine d'Île-de-France et de Paris : la cuisine des grands restaurants et des bistrots, les noms de lieux du répertoire (Crécy, Saint-Germain, Argenteuil, Clamart, Bercy), le brie de Meaux et de Melun, le champignon de Paris ; terroirs, produits, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 847,
+       "publie": "2026-12-25"
+      },
+      {
+       "id": "potage-saint-germain",
+       "titre": "Potage Saint-Germain",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le potage Saint-Germain d'Escoffier (n° 648) : petits pois frais cuits vivement à l'eau salée, écrasés, mouillés de consommé blanc, passés fin, beurrés au dernier moment, garnis de petits pois et de pluches de cerfeuil.",
+       "saisons": [
+        "printemps",
+        "ete"
+       ],
+       "numero": 855,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "publie": "2026-12-25"
+      },
+      {
+       "id": "potage-crecy",
+       "titre": "Potage Crécy",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le potage Crécy d'Escoffier (n° 630) : le rouge des carottes émincé, étuvé 20 minutes au beurre avec oignon et thym, lié au riz, mouillé de consommé blanc, passé, beurré au service et garni de croûtons.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 854,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "publie": "2026-12-25"
+      },
+      {
+       "id": "pommes-anna",
+       "titre": "Pommes Anna",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Les pommes Anna d'Escoffier (n° 2203) : rondelles de pommes de terre fines et séchées, rangées en cercles qui se chevauchent dans un moule beurré, en changeant de sens à chaque couche, cinq ou six couches beurrées, cuites 30 minutes à four chaud puis démoulées.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 852,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "publie": "2026-12-25"
+      }
+     ]
     },
     {
      "id": "berry-sologne",
      "titre": "Berry et Sologne",
      "fiches": [
+      {
+       "id": "cuisine-berry-sologne",
+       "titre": "La cuisine du Berry et de la Sologne",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine du Berry et de la Sologne : fromages de chèvre (crottin de Chavignol, valençay, selles-sur-cher, pouligny-saint-pierre), lentilles vertes du Berry, volailles, gibier et étangs de Sologne, sancerre et vins du Centre, tarte Tatin ; terroirs, produits, plats et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 845,
+       "publie": "2026-12-25"
+      },
       {
        "id": "tarte-tatin",
        "titre": "Tarte Tatin",
@@ -13973,7 +14125,15 @@
         "hiver"
        ],
        "numero": 391,
-       "difficulte": 2
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "traditionnelle",
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-25"
       }
      ]
     },
@@ -13982,18 +14142,99 @@
      "titre": "Bourgogne",
      "fiches": [
       {
+       "id": "cuisine-bourgogne",
+       "titre": "La cuisine de Bourgogne",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine de Bourgogne : le vin rouge en cuisine (bœuf bourguignon, coq au vin, œufs en meurette), escargots, jambon persillé, moutarde de Dijon, cassis, gougères, époisses et charolais, bœuf charolais ; terroirs, produits, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 846,
+       "publie": "2026-12-25"
+      },
+      {
        "id": "oeufs-en-meurette",
-       "titre": "Œufs en meurette à la vigneronne",
+       "titre": "Œufs en meurette",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Œufs pochés sur croûtons aillés, nappés d'une sauce au vin rouge de Bourgogne montée sur une mirepoix de viandes et de légumes caramélisée, avec lardons, petits oignons glacés et champignons. Recette fidèle d'Olivier Walch (Château du Clos de Vougeot).",
+       "resume": "Les œufs en meurette du Guide Hachette des Vins : sauce au vin rouge de Bourgogne aux lardons, oignons, ail et bouquet garni mijotée 25 minutes, passée et liée au beurre manié ; œufs pochés 3 minutes sur croûtons dorés, avec un carré de poitrine et une rondelle d'oignon frite.",
        "saisons": [
-        "automne",
-        "hiver",
         "toute-annee"
        ],
        "numero": 253,
-       "difficulte": 3
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-25"
+      },
+      {
+       "id": "escargots-meurette-pelletier",
+       "titre": "Escargots de Bourgogne façon meurette",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Les escargots en meurette de François Pelletier (Le Saint-Loup) : 30 escargots cuits, garniture de lardons, oignons grelots caramélisés et champignons, sauce au vin rouge flambé réduit d'un tiers, jus de veau réduit d'un tiers, passée et montée au beurre.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 851,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-25"
+      },
+      {
+       "id": "coq-au-vin",
+       "titre": "Coq au vin",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le coq au vin du Guide Hachette des Vins : un coq de 2 kg en morceaux, doré au beurre et flambé à la fine champagne, avec lardons, échalotes et champignons, marjolaine, chapelure et chocolat noir, mijoté 1 h 30 dans une bouteille de bourgogne rouge.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 843,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-25"
+      },
+      {
+       "id": "potee-bourguignonne",
+       "titre": "Potée bourguignonne",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La potée bourguignonne du Guide Hachette des Vins : plat de côtes, jarret et lard demi-sel rincés, oignons, carottes, navets, poireaux et chou frisé, ail et bouquet garni dans 3 litres d'eau, 45 minutes à frémissement, puis pommes de terre 45 minutes ; viandes à part, bouillon en soupière.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 856,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-25"
       }
      ]
     },
@@ -14001,6 +14242,40 @@
      "id": "lyonnais",
      "titre": "Lyonnais, Bresse et Dombes",
      "fiches": [
+      {
+       "id": "cuisine-lyonnaise",
+       "titre": "La cuisine lyonnaise, de Bresse et des Dombes",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine lyonnaise, de Bresse et des Dombes : les mères lyonnaises et les bouchons, quenelles de brochet, poulet au vinaigre, volaille de Bresse, grenouilles et poissons des étangs des Dombes, charcuterie lyonnaise, beaujolais ; Bocuse, Chapel, Troisgros ; terroirs, produits, plats et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 849,
+       "publie": "2026-12-25"
+      },
+      {
+       "id": "quenelles-brochet-lyonnaise",
+       "titre": "Quenelles de brochet à la lyonnaise",
+       "type": "recette",
+       "niveau": "BP",
+       "resume": "Les quenelles de brochet d'Escoffier (n° 1040) : chair de brochet et graisse de rognon de bœuf pilées, panade frangipane aux jaunes, blancs d'œufs, farce passée et travaillée, moulée à la cuillère, pochée à l'eau salée puis mijotée dans une sauce de poisson.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 857,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 4,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec",
+        "BP"
+       ],
+       "publie": "2026-12-25"
+      },
       {
        "id": "poulet-au-vinaigre",
        "titre": "Poulet au vinaigre",
@@ -14020,6 +14295,18 @@
      "titre": "Auvergne",
      "fiches": [
       {
+       "id": "cuisine-auvergne",
+       "titre": "La cuisine d'Auvergne",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine d'Auvergne et de l'Aubrac : cinq fromages AOP (cantal, salers, saint-nectaire, fourme d'Ambert, bleu d'Auvergne) et le laguiole, aligot et truffade, potée et chou farci, lentilles vertes du Puy, salaisons, Vichy ; terroirs, produits, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 844,
+       "publie": "2026-12-25"
+      },
+      {
        "id": "aligot-attrazic",
        "titre": "Aligot de Cyril Attrazic",
        "type": "recette",
@@ -14031,14 +14318,99 @@
         "toute-annee"
        ],
        "numero": 9,
-       "difficulte": 2
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "revu": "2026-12-25"
+      },
+      {
+       "id": "carottes-vichy",
+       "titre": "Carottes Vichy",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Les carottes Vichy d'Escoffier (n° 2061) : carottes en rondelles, cuites dans un peu d'eau avec sel, sucre et beurre jusqu'à ce que le liquide devienne sirop, roulées pour les glacer, dressées en timbale et parsemées de persil.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 841,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "publie": "2026-12-25"
+      },
+      {
+       "id": "potage-conti",
+       "titre": "Potage Conti aux lentilles",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le potage Conti d'Escoffier (n° 640) : lentilles trempées 2 heures, cuites dans le consommé blanc avec lard maigre blanchi, carotte, oignon et bouquet garni, mixées avec le lard, passées, beurrées et garnies de croûtons et de cerfeuil.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 853,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "publie": "2026-12-25"
       }
      ]
     },
     {
      "id": "limousin",
      "titre": "Limousin",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisine-limousin",
+       "titre": "La cuisine du Limousin",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine du Limousin : la viande limousine, le veau et l'agneau, le porc cul-noir, les châtaignes, les cèpes, le clafoutis aux cerises, le pâté de pommes de terre, la pomme du Limousin ; terroirs, produits, plats et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 848,
+       "publie": "2026-12-25"
+      },
+      {
+       "id": "clafoutis-cerises",
+       "titre": "Clafoutis aux cerises",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le clafoutis de Thomas Feller : un kilo de cerises dans un moule beurré et sucré, appareil de 8 œufs fouettés au sucre vanillé, lait entier, farine et sel, cuit 45 minutes à 190 °C, reposé une nuit au froid.",
+       "saisons": [
+        "ete"
+       ],
+       "numero": 842,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-25"
+      }
+     ]
     }
    ]
   },
@@ -15684,7 +16056,8 @@
         "toute-annee"
        ],
        "numero": 764,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "pierre-sang-boyer",
@@ -15696,7 +16069,8 @@
         "toute-annee"
        ],
        "numero": 761,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "yves-camdeborde",
@@ -15708,7 +16082,8 @@
         "toute-annee"
        ],
        "numero": 775,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "christopher-coutanceau",
@@ -15720,7 +16095,8 @@
         "toute-annee"
        ],
        "numero": 771,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "philippe-etchebest",
@@ -15732,7 +16108,8 @@
         "toute-annee"
        ],
        "numero": 774,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "arnaud-lallement",
@@ -15744,7 +16121,8 @@
         "toute-annee"
        ],
        "numero": 803,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "olivier-nasti",
@@ -15756,7 +16134,8 @@
         "toute-annee"
        ],
        "numero": 816,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "romuald-fassenet",
@@ -15768,7 +16147,8 @@
         "toute-annee"
        ],
        "numero": 821,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "olivier-roellinger",
@@ -15780,7 +16160,8 @@
         "toute-annee"
        ],
        "numero": 836,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "christophe-hay",
@@ -15792,7 +16173,8 @@
         "toute-annee"
        ],
        "numero": 825,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "julien-perrodin",
@@ -15804,7 +16186,20 @@
         "toute-annee"
        ],
        "numero": 840,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
+      },
+      {
+       "id": "cyril-attrazic",
+       "titre": "Cyril Attrazic",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Quatrième génération d'une maison familiale fondée par sa grand-mère à Aumont-Aubrac, passé chez Alain Ducasse à Londres et disciple de Michel Bras, il tient avec son épouse Karine une table deux étoiles qui ne cuisine que les produits locaux et de saison de l'Aubrac, à commencer par le bœuf.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 850,
+       "publie": "2026-12-25"
       }
      ]
     },
@@ -15848,7 +16243,8 @@
         "toute-annee"
        ],
        "numero": 756,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "maxime-bouttier",
@@ -15860,7 +16256,8 @@
         "toute-annee"
        ],
        "numero": 759,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "olive-davoux",
@@ -15872,7 +16269,8 @@
         "toute-annee"
        ],
        "numero": 773,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "charlotte-bauduret",
@@ -15884,7 +16282,8 @@
         "toute-annee"
        ],
        "numero": 776,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "florent-ladeyn",
@@ -15896,7 +16295,8 @@
         "toute-annee"
        ],
        "numero": 791,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "francois-xavier-sailly",
@@ -15908,7 +16308,8 @@
         "toute-annee"
        ],
        "numero": 792,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "matthias-marc",
@@ -15920,7 +16321,8 @@
         "toute-annee"
        ],
        "numero": 813,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "baptiste-gautier",
@@ -15932,7 +16334,8 @@
         "toute-annee"
        ],
        "numero": 804,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     }
@@ -15997,7 +16400,8 @@
         "toute-annee"
        ],
        "numero": 793,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       },
       {
        "id": "andreas-caminada",
@@ -16009,7 +16413,8 @@
         "toute-annee"
        ],
        "numero": 802,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     },
@@ -16069,7 +16474,8 @@
         "toute-annee"
        ],
        "numero": 760,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     },
@@ -16104,7 +16510,8 @@
         "toute-annee"
        ],
        "numero": 772,
-       "publie": "2026-12-24"
+       "publie": "2026-12-24",
+       "revu": "2026-12-25"
       }
      ]
     }
@@ -17253,7 +17660,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 123 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 125 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17264,7 +17671,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 142 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17275,7 +17682,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 269 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 274 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17286,7 +17693,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 87 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17308,7 +17715,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 233 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 234 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17319,7 +17726,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 162 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 164 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17330,7 +17737,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 146 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17341,7 +17748,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 70 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17352,7 +17759,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 244 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 246 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17363,7 +17770,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 108 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17385,7 +17792,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 182 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 186 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

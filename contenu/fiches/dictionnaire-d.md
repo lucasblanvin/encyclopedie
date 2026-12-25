@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 87 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -19,6 +19,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Daikon** : Grand radis blanc japonais. → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
 - **Dal** : Légumineuse sèche, et le plat qu'on en fait. → [L'Inde](fiche:inde), [Le panch phoron](fiche:panch-phoron)
 - **Daqu** : Levain de céréales chinois. → [Les vinaigres d'Asie : riz, Zhenjiang, Shanxi, Sichuan](fiche:vinaigres-asie)
+- **Dariole** : Petit moule cylindrique. → [Pommes Anna](fiche:pommes-anna)
 - **Darne** (en : *steak, cross-section cut*) : Tranche de gros poisson rond avec l'arête. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Dashi** (en : *dashi*) : Bouillon japonais de kombu et de bonite. → [Les algues](fiche:les-algues)
 - **Dauphine** : Duchesse et pâte à choux, frite. → [Les cuissons des pommes de terre : anglaise, purées, duchesse, sautées, tournées, gratins](fiche:pommes-de-terre-cuissons)
@@ -42,10 +43,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Degré Brix** : Pourcentage de sucre d'un liquide. → [Le sirop d'érable et les autres sirops (agave, riz, datte)](fiche:sirop-erable)
 - **Délactosage** : Lavage du caillé pour en retirer une partie du lactose. → [La raclette de Savoie (IGP)](fiche:raclette-de-savoie)
 - **Délayer** : Mélanger une poudre à un liquide froid. → [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon)
-- **Demi-deuil** : Volaille aux lamelles de truffe glissées sous la peau (noir sur blanc). → [Paul Bocuse](fiche:paul-bocuse)
+- **Demi-deuil** : Volaille aux lamelles de truffe glissées sous la peau. → [La cuisine lyonnaise, de Bresse et des Dombes](fiche:cuisine-lyonnaise), [Paul Bocuse](fiche:paul-bocuse)
 - **Demi-glace** : Espagnole et fond brun réduits ; aujourd'hui souvent fond brun réduit. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace), [L'espagnole et les sauces brunes](fiche:sauces-brunes)
 - **Demi-sec** (en : *semi-dried*) : Se dit d'un haricot récolté quand le grain commence à sécher, encore tendre. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
-- **Demi-sel** : Viande légèrement salée en saumure. → [Potée lorraine](fiche:potee-lorraine)
+- **Demi-sel** : Viande légèrement salée. → [Potée bourguignonne](fiche:potee-bourguignonne), [Potée lorraine](fiche:potee-lorraine)
 - **Dénaturation** : Changement de forme d'une protéine (chaleur, acide, fouet). → [Sciences appliquées aux aliments](fiche:sciences-aliments)
 - **Dendê** : Huile de palme rouge. → [Le Brésil](fiche:bresil), [Les huiles du monde : sésame, moutarde, coco, palme, avocat, beurre de karité](fiche:huiles-du-monde)
 - **Dénerver** : Retirer les nerfs. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes), [Pâté en croûte à la prunelle de Troyes de Baptiste Gautier](fiche:pate-croute-prunelle-gautier)
