@@ -985,22 +985,22 @@ livres:
     chapitres:
     - id: bordelais
       titre: Bordelais
-      fiches: []
+      fiches: [cuisine-bordelais, cepes-bordelaise, tournedos-bordelaise, canneles]
     - id: perigord-quercy
       titre: Périgord et Quercy
-      fiches: []
+      fiches: [cuisine-perigord-quercy, parmentier-confit-canard]
     - id: gascogne-landes
       titre: Gascogne et Landes
-      fiches: []
+      fiches: [cuisine-gascogne-landes, magrets-grilles-miel, salmis-magrets]
     - id: pays-basque-bearn
       titre: Pays basque et Béarn
-      fiches: []
+      fiches: [cuisine-pays-basque-bearn, poulet-basquaise, axoa, garbure, gateau-basque]
     - id: toulousain
       titre: Pays toulousain et Lauragais
-      fiches: [cassoulet-constant]
+      fiches: [cuisine-toulousain, cassoulet-constant]
     - id: rouergue
       titre: Rouergue et Aveyron
-      fiches: []
+      fiches: [cuisine-rouergue]
   - id: sud-est-corse
     titre: Le Sud-Est et la Corse
     icone: france
@@ -1263,7 +1263,7 @@ livres:
       fiches: [paul-bocuse, freres-troisgros, michel-guerard, alain-chapel]
     - id: chefs-contemporains
       titre: Les contemporains
-      fiches: [joel-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic, raymond-blanc, stephanie-le-quellec, pierre-sang-boyer, yves-camdeborde, christopher-coutanceau, philippe-etchebest, arnaud-lallement, olivier-nasti, romuald-fassenet, olivier-roellinger, christophe-hay, julien-perrodin, cyril-attrazic]
+      fiches: [joel-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic, raymond-blanc, stephanie-le-quellec, pierre-sang-boyer, yves-camdeborde, christopher-coutanceau, philippe-etchebest, arnaud-lallement, olivier-nasti, romuald-fassenet, olivier-roellinger, christophe-hay, julien-perrodin, cyril-attrazic, christian-constant, michel-bras]
     - id: chefs-nouvelle-generation
       titre: La nouvelle génération
       fiches: [romain-meder, frederic-le-guen-geffroy, claire-vallee, maxime-bouttier, olive-davoux, charlotte-bauduret, florent-ladeyn, francois-xavier-sailly, matthias-marc, baptiste-gautier]

@@ -3,7 +3,7 @@ id: dictionnaire-e
 type: article
 titre: "Dictionnaire : E"
 niveau: CAP
-resume: "Les termes de cuisine de E : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de E : 106 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -48,6 +48,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Effeuiller** : Détacher les feuilles des tiges. → [Le cerfeuil](fiche:cerfeuil), [Le thym](fiche:thym)
 - **Effilée** (en : *drawn, partially eviscerated*) : Volaille dont on a retiré les intestins. → [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles)
 - **Effiloché** : Viande longuement cuite, défaite en filaments. → [Charlotte Bauduret](fiche:charlotte-bauduret)
+- **Effilocher** : Défaire une viande en fibres. → [Parmentier de confit de canard](fiche:parmentier-confit-canard)
 - **Égrainer** : Séparer les grains à la fourchette. → [La cuisson du riz : créole, pilaf, risotto, riz japonais, riz au lait](fiche:cuisson-riz)
 - **Égrapper** (en : *to destem*) : Détacher les grains de la grappe. → [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques)
 - **Égrener** (en : *to fluff, to separate the grains*) : Détacher les grains (grenade, raisin). → [Préparer les fruits : ananas, mangue, grenade, passion, kiwi, agrumes, fruits à noyau](fiche:preparer-fruits), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)

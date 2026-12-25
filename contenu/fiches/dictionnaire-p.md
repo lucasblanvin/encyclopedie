@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 246 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 250 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -47,7 +47,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Parcelles** : Petits morceaux de beurre. → [Œufs brouillés](fiche:oeufs-brouilles)
 - **Parer** : Retirer les parties inutiles. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets), [Magret de canard séché](fiche:magret-seche), [Rognon de veau en cocotte](fiche:rognon-veau-cocotte), [Les taillages des légumes](fiche:taillages-legumes)
 - **Parfait** : Entremets glacé à base de jaunes, sirop et crème fouettée. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces), [Pâte à bombe, sabayon, bavarois et appareils à mousse](fiche:pate-bombe-appareils-mousse)
-- **Parmentier** (en : *Parmentier, with potatoes*) : Se dit d'un apprêt à base de pommes de terre. → [La pomme de terre](fiche:pomme-de-terre-produit), [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
+- **Parmentier** (en : *Parmentier, with potatoes*) : Plat à la pomme de terre. → [Parmentier de confit de canard](fiche:parmentier-confit-canard), [La pomme de terre](fiche:pomme-de-terre-produit), [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre)
 - **Parmesan** (en : *Parmesan*) : Traduction protégée dans l'Union européenne. → [Le parmigiano reggiano (AOP)](fiche:parmigiano-reggiano)
 - **Parrilla** : Gril argentin ; **asado** : repas de viandes grillées. → [La cuisine au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Partie** : Poste de travail spécialisé. → [La brigade de cuisine](fiche:brigade)
@@ -68,6 +68,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pâte à choux** : Panade d'eau ou de lait, de beurre et de farine, desséchée puis additionnée d'œufs ; elle gonfle et se creuse à la cuisson. → [Pâte à choux](fiche:pate-a-choux)
 - **Pâte à glacer** : Chocolat de couverture sans tempérage, pour glacer. → [L'opéra](fiche:opera)
 - **Pâte à pâté** : Pâte ferme pour pâtés et tourtes. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate)
+- **Pâte basque** : Pâte sablée riche du gâteau basque. → [Gâteau basque à la crème](fiche:gateau-basque)
 - **Pâte brisée** (en : *shortcrust pastry*) : Pâte friable de farine, beurre, eau et sel, peu travaillée, pour tartes et quiches. → [Pâte brisée et pâte à foncer](fiche:pate-brisee)
 - **Pâté chaud** : Pâté en pâte servi chaud. → [Pâté lorrain](fiche:pate-lorrain)
 - **Pâte crémée** : Pâte qui commence par beurre et sucre crémés. → [Cakes et quatre-quarts : les pâtes crémées](fiche:cakes-quatre-quarts)
@@ -109,6 +110,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Peralhièira** : Évier en pierre (occitan) qui a donné son nom au pérail. → [Le pérail (IGP)](fiche:perail)
 - **Perçage** (en : *piercing*) : Piquer la pâte pour faire entrer l'air. → [Le stilton (AOP)](fiche:stilton)
 - **Périgueux**, **périgourdine** (en : *Périgueux sauce, à la périgourdine*) : Sauce et apprêts à la truffe. → [Les truffes](fiche:truffes-produit)
+- **Périgueux, périgourdine** : Apprêt à la truffe. → [La cuisine du Périgord et du Quercy](fiche:cuisine-perigord-quercy)
 - **Perler** : Laisser apparaître des gouttes de jus en surface. → [Contrôler la cuisson d'une viande : appoints, toucher, sonde, repos](fiche:controler-cuisson-viande)
 - **Persillade** (en : *persillade*) : Ail et persil hachés. → [Ciseler, hacher, émincer](fiche:ciseler-hacher-emincer), [Le persil](fiche:persil)
 - **Persillé** (en : *marbling*) : Se dit d'une préparation semée de persil (jambon persillé). → [La cuisine de Bourgogne](fiche:cuisine-bourgogne), [Le roquefort (AOP)](fiche:roquefort), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
@@ -145,12 +147,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pilaf** (en : *pilaf, pilau*) : Riz nacré puis cuit à couvert dans un bouillon mesuré. → [Le riz](fiche:riz-produit)
 - **Pilat** : Massif au sud de Saint-Étienne. → [La rigotte de Condrieu (AOP)](fiche:rigotte-de-condrieu)
 - **Pilon** : Bas de la cuisse. → [Découper une volaille crue : en 4, en 8, suprêmes, crapaudine](fiche:decouper-volaille-crue)
+- **Piment d'Espagne** : Piment doux, long, vert ou rouge. → [Poulet basquaise](fiche:poulet-basquaise)
 - **Pimento** : Piment de la Jamaïque (Jamaïque). → [Le piment de la Jamaïque (toute-épice)](fiche:piment-jamaique)
 - **Pimentón** : Paprika espagnol. → [Les paprikas et le pimentón](fiche:paprikas-pimenton)
 - **Pince à arêtes** : Petite pince pour tirer les arêtes. → [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
 - **Pincer** (en : *to brown*) : Faire colorer les sucs ou le concentré de tomate. → [Fond brun de veau](fiche:fond-brun-veau), [Rôtir au four et à la broche](fiche:rotir)
 - **Pinocamphone** : Cétone de l'hysope, toxique à forte dose. → [L'hysope](fiche:hysope)
-- **Pipérade** (en : *piperade*) : Poivrons, tomates, œufs brouillés (Pays basque). → [Omelettes et œufs brouillés](fiche:omelettes-oeufs-brouilles), [Le piment d'Espelette](fiche:piment-espelette)
+- **Piperade** (en : *piperade*) : Fondue de poivrons, d'oignons et de tomates au piment d'Espelette. → [La cuisine du Pays basque et du Béarn](fiche:cuisine-pays-basque-bearn), [Omelettes et œufs brouillés](fiche:omelettes-oeufs-brouilles), [Le piment d'Espelette](fiche:piment-espelette)
 - **Pipérine** : Molécule piquante des poivres. → [Le poivre long et le cubèbe](fiche:poivre-long-cubebe), [Les poivres](fiche:poivres)
 - **Pippali** : Poivre long (sanskrit). → [Le poivre long et le cubèbe](fiche:poivre-long-cubebe)
 - **Piquage** : Perçage des fromages pour aérer la pâte. → [Le bleu d'Auvergne (AOP)](fiche:bleu-d-auvergne), [La fourme d'Ambert (AOP)](fiche:fourme-d-ambert), [Le roquefort (AOP)](fiche:roquefort)
@@ -252,6 +255,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Prise pincée** : Pouce et index pincent la lame au-dessus de la garde. → [Tenir son couteau et sa planche : la base de tous les taillages](fiche:tenue-couteau-planche)
 - **Projeter** : Lancer la pâte sur le plan pour lui donner de la force. → [Tourte de meule d'Éric Kayser, pétrie à la main](fiche:tourte-de-meule-kayser)
 - **Pruine** (en : *bloom*) : Voile cireux blanc sur certaines prunes et le raisin. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
+- **Prune d'ente** : Variété de prune séchée en pruneau. → [La cuisine de Gascogne et des Landes](fiche:cuisine-gascogne-landes)
 - **Prunelle** : Petit fruit sauvage du prunellier, très âpre, qui parfume liqueurs et eaux-de-vie. → [Baptiste Gautier](fiche:baptiste-gautier), [La cuisine de Champagne et des Ardennes](fiche:cuisine-champagne-ardennes)
 - **Pseudo-céréale** (en : *pseudocereal*) : Graine utilisée comme une céréale mais d'une autre famille (quinoa, sarrasin, amarante). → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Pul biber** : Piment en flocons (turc). → [Les piments turcs et d'Alep](fiche:piments-turcs-alep)

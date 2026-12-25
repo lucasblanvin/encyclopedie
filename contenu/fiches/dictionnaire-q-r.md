@@ -15,7 +15,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## Q
 
 - **Qahwa** : Café arabe, souvent parfumé à la cardamome. → [La cardamome](fiche:cardamome)
-- **Quadriller** : Marquer de stries croisées. → [Griller : grille, gril strié, salamandre, braises](fiche:griller), [Préparer les céphalopodes : calamar, seiche, encre](fiche:preparer-cephalopodes)
+- **Quadriller** : Marquer de stries croisées. → [Griller : grille, gril strié, salamandre, braises](fiche:griller), [Magrets de canard grillés au miel](fiche:magrets-grilles-miel), [Préparer les céphalopodes : calamar, seiche, encre](fiche:preparer-cephalopodes)
 - **Quasi** (en : *rump of veal*) : Morceau tendre du haut du cuisseau, à rôtir ou à poêler. → [Le veau](fiche:veau)
 - **¡Que aproveche!** : Bon appétit. → [L'Espagne](fiche:espagne)
 - **Queijo** : Fromage (portugais). → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
@@ -59,7 +59,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rectifier** : Corriger l'assaisonnement après avoir goûté. → [L'épicerie de base : sel, vinaigres, moutardes et condiments](fiche:sel-vinaigres-condiments)
 - **Réduction** : Liquide concentré par évaporation. → [Arnaud Lallement](fiche:arnaud-lallement), [L'estragon](fiche:estragon), [Les vinaigres](fiche:les-vinaigres), [La sauce béarnaise et ses dérivées](fiche:sauce-bearnaise)
 - **Réduction aromatique** : Échalote et vin réduits, base de sauce. → [L'espagnole et les sauces brunes](fiche:sauces-brunes)
-- **Réduire** : Faire évaporer pour concentrer. → [La mélasse de grenade](fiche:melasse-grenade), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire)
+- **Réduire** : Faire évaporer pour concentrer. → [La mélasse de grenade](fiche:melasse-grenade), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Salmis de magrets de canard](fiche:salmis-magrets)
 - **Réduire à glace** : Jusqu'à consistance sirupeuse. → [Escalope de saumon à l'oseille (Troisgros)](fiche:saumon-oseille-troisgros)
 - **Référentiel** : Texte officiel qui décrit le diplôme, les compétences et les épreuves. → [L'examen du CAP Cuisine](fiche:examen-cap-cuisine)
 - **Refettorio** : Réfectoire ; ici, cantine solidaire de Food for Soul. → [Massimo Bottura](fiche:massimo-bottura)
@@ -98,7 +98,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rillons** : Cubes de poitrine confits. → [Confits et rillettes : cuire et conserver dans la graisse](fiche:confits-rillettes), [La cuisine du Val de Loire](fiche:cuisine-val-de-loire)
 - **Ris** : Thymus du veau ou de l'agneau. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
 - **Riserva** : Réserve, affinage long. → [Le grana padano (AOP)](fiche:grana-padano)
-- **Rissoler** : Colorer dans un corps gras chaud. → [Les cuissons des pommes de terre : anglaise, purées, duchesse, sautées, tournées, gratins](fiche:pommes-de-terre-cuissons), [Cuire en ragoût : à brun et à blanc](fiche:ragouts), [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
+- **Rissoler** : Colorer dans un corps gras chaud. → [Cèpes à la bordelaise](fiche:cepes-bordelaise), [Les cuissons des pommes de terre : anglaise, purées, duchesse, sautées, tournées, gratins](fiche:pommes-de-terre-cuissons), [Cuire en ragoût : à brun et à blanc](fiche:ragouts), [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
 - **Riz à l'Impératrice** : Riz vanillé moulé avec fruits confits et crème bavaroise. → [Riz au lait et entremets de riz](fiche:riz-entremets)
 - **Riz créole** (en : *boiled rice*) : Riz cuit à grande eau puis égoutté. → [Le riz](fiche:riz-produit)
 - **Riz étuvé** (en : *parboiled rice*) : Riz précuit à la vapeur avant décorticage. → [Le riz](fiche:riz-produit)

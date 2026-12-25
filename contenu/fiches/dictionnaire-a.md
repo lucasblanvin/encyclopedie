@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 125 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 128 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -86,6 +86,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Aloo** : Pomme de terre (hindi). → [L'amchur (poudre de mangue verte)](fiche:amchur)
 - **Alpeggio** : Alpage. → [La fontina (AOP)](fiche:fontina)
 - **Alpine** : Race de chèvre laitière des Alpes. → [Le chevrotin (AOP)](fiche:chevrotin)
+- **Alvéolé** : Creusé de petits trous. → [Cannelés](fiche:canneles)
 - **Amanteigado** : Beurré, crémeux. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
 - **Amchur** : Poudre de mangue verte. → [L'amchur (poudre de mangue verte)](fiche:amchur)
 - **Américaine** : Sauce de crustacés au vin blanc, cognac et tomate. → [La sauce américaine et les coulis de crustacés](fiche:sauce-americaine)
@@ -135,11 +136,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Atomisé** : Séché en poudre. → [Les sucres de pâtisserie : glucose, sucre inverti, dextrose, isomalt, fondant](fiche:sucres-patisserie)
 - **Au bleu** (en : *au bleu, blue trout*) : Poché vivant au court-bouillon vinaigré. → [Les poissons d'eau douce et migrateurs : truite, sandre, brochet, perche, carpe, anguille, saumon sauvage…](fiche:poissons-eau-douce-produit)
 - **Au torchon** (en : *au torchon, cloth-wrapped*) : Roulé dans un linge et poché. → [Le foie gras](fiche:foie-gras-produit)
-- **Aubrac** : Haut plateau du Massif central, entre Cantal, Aveyron et Lozère. → [Cyril Attrazic](fiche:cyril-attrazic), [Le laguiole (AOP)](fiche:laguiole)
+- **Aubrac** : Haut plateau du Massif central, entre Cantal, Aveyron et Lozère. → [Cyril Attrazic](fiche:cyril-attrazic), [Le laguiole (AOP)](fiche:laguiole), [Michel Bras](fiche:michel-bras)
 - **Autoclave** : Appareil de stérilisation sous pression. → [Les conserves et l'appertisation](fiche:conserves-appertisation), [Conserves en bocaux : stériliser sans risque](fiche:conserves-bocaux)
 - **Autocontrôle** : Contrôle fait par le professionnel lui-même. → [La réception des marchandises et la traçabilité](fiche:reception-tracabilite)
 - **Autodidacte** : Qui a appris seul, sans école. → [Raymond Blanc](fiche:raymond-blanc)
 - **Autolyse** : Repos farine-eau avant pétrissage. → [Baguette de tradition d'Éric Kayser](fiche:baguette-kayser), [La panification, étape par étape](fiche:panification-etapes)
+- **Axoa** : Hachis de veau aux piments, plat d'Espelette. → [La cuisine du Pays basque et du Béarn](fiche:cuisine-pays-basque-bearn)
+- **Axoa (hachua)** : Hachis de veau aux piments. → [Axoa de veau](fiche:axoa)
 - **Azote liquide** : Azote à −196 °C. → [Les appareils de la cuisine moderne](fiche:appareils-cuisine-moderne)
 
 ## Sources {.sources}

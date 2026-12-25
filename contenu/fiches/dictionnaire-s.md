@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 167 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 169 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -37,7 +37,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Salambo** : Chou ovale glacé au sucre cuit. → [Religieuses, salambos, Saint-Honoré, profiteroles et chouquettes](fiche:choux-derives)
 - **Salicorne** (en : *samphire, sea bean*) : Plante comestible des prés salés (pas une algue). → [Les algues](fiche:les-algues), [Tartare de langoustines, fine gelée et tête croustillante de Christopher Coutanceau](fiche:tartare-langoustines-coutanceau)
 - **Saline** ou **salin** : Exploitation de sel marin. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
-- **Salmis** (en : *salmis*) : Ragoût de gibier à plume rôti puis fini en sauce avec la carcasse. → [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier), [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier)
+- **Salmis** (en : *salmis*) : Ragoût de gibier ou de volaille rôti puis fini en sauce au vin. → [La cuisine de Gascogne et des Landes](fiche:cuisine-gascogne-landes), [Le gibier à plume (et les règles communes du gibier)](fiche:le-gibier), [Préparer le gibier : recevoir, plumer, dépouiller, vider](fiche:preparer-gibier), [Salmis de magrets de canard](fiche:salmis-magrets)
 - **Salpicon** : Dés d'éléments cuits liés d'une sauce. → [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin), [Riz au lait et entremets de riz](fiche:riz-entremets), [Les taillages des légumes](fiche:taillages-legumes)
 - **Salsa** : Sauce (souvent pimentée). → [Le Mexique](fiche:mexique)
 - **Saltimbocca** : « saute en bouche », escalope roulée au jambon et à la sauge. → [La sauge](fiche:sauge)
@@ -47,6 +47,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sanshō** : Poivre japonais. → [Le shichimi tōgarashi](fiche:shichimi)
 - **Sanshool** : Molécule du fourmillement. → [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
 - **Saponine** (en : *saponin*) : Substance amère qui enrobe le quinoa. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
+- **Sarments** : Rameaux de vigne taillés, utilisés comme combustible pour griller. → [La cuisine du Bordelais](fiche:cuisine-bordelais)
 - **Sashimi** : Tranches de poisson cru (Japon). → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
 - **Satiner** : Plier et étirer le sucre pour qu'il prenne un aspect brillant et nacré. → [Le sucre d'art : coulé, tiré, soufflé, isomalt](fiche:sucre-tire-souffle-coule)
 - **Saturé** : Acide gras stable, solide à froid. → [Les huiles du monde : sésame, moutarde, coco, palme, avocat, beurre de karité](fiche:huiles-du-monde)
@@ -57,6 +58,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sauce vierge** : Huile d'olive, dés de légumes, citron, herbes. → [Saint-Jacques d'eryngii, douceur au charbon et sauce vierge au fenouil de Claire Vallée](fiche:saint-jacques-eryngii-vallee)
 - **Saucier** : Chef de partie chargé des sauces et des viandes en sauce. → [La brigade de cuisine](fiche:brigade)
 - **Saucisse de Strasbourg** : Saucisse fine de porc et de bœuf, fumée (la *knack*). → [Choucroute garnie au riesling](fiche:choucroute-garnie)
+- **Saucisse de Toulouse** : Saucisse fraîche pur porc, hachée gros. → [Cassoulet, dans l'esprit de Christian Constant](fiche:cassoulet-constant), [La cuisine du Pays toulousain et du Lauragais](fiche:cuisine-toulousain)
 - **Sauerbraten** : Bœuf mariné et braisé allemand. → [Le genièvre](fiche:genievre)
 - **Saumure** : Eau salée et parfois vinaigrée pour conserver. → [Les graines d'aneth](fiche:graines-aneth), [Lactofermenter des légumes et des fruits](fiche:lactofermenter), [Les sels](fiche:les-sels), [Les marinades et les saumures](fiche:marinades)
 - **Saumurer** (en : *to brine*) : Plonger un aliment dans une saumure (eau salée, parfois sucrée et aromatisée) pour le conserver ou l'assaisonner à cœur. → [Le porc](fiche:porc-produit), [Salaisons et saumures : saler à sec, saumurer, sécher](fiche:salaisons-saumures), [Les marinades et les saumures](fiche:marinades)

@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 164 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 166 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -65,6 +65,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Inuline** (en : *inulin*) : Sucre de réserve du topinambour et du salsifis, que l'intestin ne digère pas. → [Les légumes racines et tubercules](fiche:legumes-racines)
 - **Invecchiato** : Vieilli (IGP, au moins 3 ans). → [Le vinaigre balsamique : Modène et Reggio Emilia (IGP et AOP)](fiche:vinaigre-balsamique)
 - **Inventaire** : Comptage des stocks. → [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
+- **Irouléguy** : AOP de vins du Pays basque. → [Poulet basquaise](fiche:poulet-basquaise)
 - **Isomalt** : Polyol (E953) qui remplace le sucre en décor, peu sensible à l'humidité. → [Le sucre d'art : coulé, tiré, soufflé, isomalt](fiche:sucre-tire-souffle-coule)
 - **Isot** : Piment d'Urfa. → [Les piments turcs et d'Alep](fiche:piments-turcs-alep)
 - **Isothiocyanate** : Molécule piquante de la moutarde, du raifort et du wasabi. → [Les graines de moutarde](fiche:graines-moutarde)
@@ -108,6 +109,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Kimchi** : Légumes salés et fermentés. → [Le gochugaru](fiche:gochugaru), [Pierre Sang Boyer](fiche:pierre-sang-boyer)
 - **Kimjang** : Préparation collective du kimchi pour l'hiver. → [Maangchi (Emily Kim)](fiche:maangchi)
 - **Kinpira** : Légumes sautés-mijotés (bardane, carotte). → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)
+- **Kintoa** : Porc basque de race locale. → [La cuisine du Pays basque et du Béarn](fiche:cuisine-pays-basque-bearn)
 - **Kir** : Apéritif cassis et aligoté. → [La cuisine de Bourgogne](fiche:cuisine-bourgogne)
 - **Kirsch** : Eau-de-vie de cerise. → [La forêt-noire](fiche:foret-noire)
 - **Kōji** : Moisissure de fermentation japonaise. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie), [Le koji : cultiver Aspergillus oryzae](fiche:le-koji)

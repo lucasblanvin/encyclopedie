@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 234 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 239 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -26,6 +26,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Farce à gratin** : Foies, lard et veau saisis et pilés. → [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin)
 - **Farce fine** : Farce lisse de chair blanche. → [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
 - **Farcir** : Garnir l'intérieur d'un aliment avec une farce. → [Les farces : familles, règles et usages](fiche:farces)
+- **Farçous** : Galettes d'herbes, de blettes et de farine. → [La cuisine du Rouergue et de l'Aveyron](fiche:cuisine-rouergue)
 - **Farigoule** : Thym (provençal). → [Le thym](fiche:thym)
 - **Farine de gruau** : Farine de blé riche en gluten, pour les pâtes levées fines. → [Les pains spéciaux : complets, seigle, enrichis, aromatiques](fiche:pains-speciaux)
 - **Farine de meule** : Farine écrasée à la meule de pierre. → [Tourte de meule d'Éric Kayser, pétrie à la main](fiche:tourte-de-meule-kayser)
@@ -84,6 +85,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fleurines** : Fissures naturelles qui ventilent les caves. → [Le bleu des Causses (AOP)](fiche:bleu-des-causses), [Le roquefort (AOP)](fiche:roquefort)
 - **Fleuron** : Petite pièce de feuilletage en croissant. → [Fricassée de volaille à l'ancienne](fiche:fricassee-volaille)
 - **Flexitarien** : Qui réduit sans supprimer la viande. → [La cuisine végétale](fiche:cuisine-vegetale)
+- **Floc** : Apéritif de moût de raisin muté à l'armagnac. → [La cuisine de Gascogne et des Landes](fiche:cuisine-gascogne-landes)
 - **Floculation** : Formation de flocons de protéines par la chaleur et l'acide. → [La brousse du Rove (AOP)](fiche:brousse-du-rove)
 - **Flognarde** : Clafoutis aux pommes ou aux poires. → [Clafoutis aux cerises](fiche:clafoutis-cerises), [La cuisine du Limousin](fiche:cuisine-limousin)
 - **Flor de cardo** : Fleur de chardon. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
@@ -92,7 +94,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Foin** (en : *choke*) : Partie poilue au centre de l'artichaut. → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges), [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Foisonnement** : Part d'air dans la glace. → [Faire des glaces et des sorbets](fiche:faire-glaces-sorbets)
 - **Foisonner** (en : *to aerate, to whip*) : Incorporer de l'air en fouettant. → [Crème fouettée et crème Chantilly](fiche:creme-chantilly), [Les guimauves](fiche:guimauves), [Le lait et les crèmes](fiche:lait-creme)
-- **Foncer** : Garnir un moule de pâte. → [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Pâte brisée et pâte à foncer](fiche:pate-brisee), [Pâté en croûte à la prunelle de Troyes de Baptiste Gautier](fiche:pate-croute-prunelle-gautier), [Quiche lorraine](fiche:quiche-lorraine)
+- **Foncer** : Garnir un moule de pâte. → [Gâteau basque à la crème](fiche:gateau-basque), [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Pâte brisée et pâte à foncer](fiche:pate-brisee), [Pâté en croûte à la prunelle de Troyes de Baptiste Gautier](fiche:pate-croute-prunelle-gautier)
 - **Fond** (en : *stock*) : Bouillon de base, blanc ou brun, obtenu en cuisant os, parures et garniture aromatique ; il sert à mouiller et à faire les sauces. → [Fond blanc de veau](fiche:fond-blanc-veau), [Hachis Parmentier de Philippe Etchebest](fiche:hachis-parmentier-etchebest), [Fond brun de veau](fiche:fond-brun-veau)
 - **Fond blanc** (en : *white stock*) : Fond cuit sans coloration préalable des os et de la garniture. → [Fond blanc de veau](fiche:fond-blanc-veau), [Fond blanc de volaille](fiche:fond-blanc-volaille)
 - **Fond brun** (en : *brown stock*) : Fond dont les os et la garniture sont d'abord colorés au four ou au sautoir. → [Fond brun de veau](fiche:fond-brun-veau)
@@ -152,7 +154,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ganache montée** : Ganache allongée de crème froide, cristallisée au froid puis fouettée. → [Ganaches montées et crémeux au chocolat](fiche:ganaches-montees-cremeux)
 - **Ganglion** : Petite boule grasse du gigot, à retirer. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
 - **Garam masala** : Mélange d'épices « chaudes », sans piment. → [Garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey), [L'Inde](fiche:inde), [Madhur Jaffrey](fiche:madhur-jaffrey)
+- **Garbure** : Soupe épaisse de chou, de haricots et de confit. → [La cuisine du Pays basque et du Béarn](fiche:cuisine-pays-basque-bearn), [Garbure d'hiver au confit](fiche:garbure)
 - **Garde-manger** : Poste de la brigade chargé des préparations froides ; aussi : le local froid où l'on stocke. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere), [Tourner et canneler un champignon](fiche:tourner-canneler-champignons), [La brigade de cuisine](fiche:brigade)
+- **Gargouillou** : À l'origine, ragoût de pommes de terre au bouillon de l'Aubrac ; chez Michel Bras, assiette de jeunes légumes, herbes et fleurs. → [Michel Bras](fiche:michel-bras)
 - **Gari** : Gingembre mariné au vinaigre de riz. → [Le gingembre](fiche:gingembre)
 - **Garniture aromatique** (en : *aromatic garnish, mirepoix*) : Légumes (oignon, carotte, céleri, poireau) qui parfument un fond ou une cuisson. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [Potage Conti aux lentilles](fiche:potage-conti)
 - **Garniture bourguignonne** : Lardons, petits oignons, champignons. → [Bœuf bourguignon](fiche:boeuf-bourguignon)
@@ -193,7 +197,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Givre** : Cristaux de vanilline sur la gousse. → [La vanille](fiche:vanille)
 - **Glaçage miroir** : Glaçage brillant à la gélatine, coulé sur entremets congelé. → [Les finitions d'un entremets : glacer, napper, poudrer, décorer](fiche:finitions-entremets), [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages)
 - **Glace** (en : *glaze*) : Fond réduit sirupeux. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
-- **Glace de viande** : Fond brun réduit jusqu'à une consistance sirupeuse, qui se fige en refroidissant. → [Côtes de porc charcutière](fiche:cote-porc-charcutiere), [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
+- **Glace de viande** : Fond brun réduit jusqu'à une consistance sirupeuse, qui se fige en refroidissant. → [Côtes de porc charcutière](fiche:cote-porc-charcutiere), [Tournedos bordelaise](fiche:tournedos-bordelaise), [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
 - **Glace royale** : Blanc d'œuf et sucre glace. → [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages)
 - **Glacer** : Rendre brillant (légumes, viande, sauce dorée à la salamandre, glaçage). → [Œufs à la florentine](fiche:oeufs-florentine), [Papillote, étuver et glacer : les cuissons à l'étouffée](fiche:papillote-etuver), [Les sauces de poisson : velouté, vin blanc, Bercy, normande, cuisson réduite](fiche:sauces-poisson), [Sole (ou filets de sole) bonne femme](fiche:sole-bonne-femme)
 - **Glacer à blanc** (en : *to glaze without colouring*) : Cuire des légumes avec un peu d'eau, de beurre et de sucre jusqu'à évaporation, pour les enrober d'une pellicule brillante sans coloration. → [Carottes Vichy](fiche:carottes-vichy), [Les légumes racines et tubercules](fiche:legumes-racines), [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
@@ -225,6 +229,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gras de couverture** (en : *fat cover*) : Gras sous la peau. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Gras-double** : Panse de bœuf blanchie. → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
 - **Gratiner** : Faire dorer la surface d'un plat sous la salamandre ou au four (souvent avec fromage, chapelure ou sauce). → [Croque-monsieur de Guillaume Brahimi](fiche:croque-monsieur-brahimi), [Les gnocchis : pommes de terre, à la romaine, à la parisienne](fiche:gnocchis), [Hachis Parmentier de Philippe Etchebest](fiche:hachis-parmentier-etchebest), [Les soupes et potages taillés : paysanne, cultivateur, soupe à l'oignon](fiche:soupes-potages-tailles)
+- **Grattons** : Résidus croustillants de la fonte des graisses. → [La cuisine du Périgord et du Quercy](fiche:cuisine-perigord-quercy)
 - **Gravlax** (en : *gravlax*) : Saumon « enterré » (mariné), en suédois. → [L'aneth](fiche:aneth), [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit), [Noix de Saint-Jacques marinées au gingembre confit de Julien Perrodin](fiche:saint-jacques-gingembre-perrodin)
 - **Grelot** (en : *pearl onion, button onion*) : Petit oignon rond. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Grelots** : Petits oignons. → [Les pickles au vinaigre : rapides ou en bocaux](fiche:pickles-vinaigre)

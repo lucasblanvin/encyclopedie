@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -31,8 +31,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Nasi lemak** : Riz au lait de coco (Malaisie). → [Le pandan](fiche:pandan)
 - **Nationale 7** : La route des vacances de Paris à la Méditerranée, bordée de grandes tables (Pic, Point à Vienne). → [Anne-Sophie Pic](fiche:anne-sophie-pic)
 - **Naturalité** : Cuisine de Ducasse sans viande, autour des poissons, légumes et céréales. → [Alain Ducasse](fiche:alain-ducasse), [Bistronomie et naturalité](fiche:bistronomie-naturalite), [Les courants de la cuisine moderne](fiche:courants-cuisine-moderne), [Romain Meder](fiche:romain-meder)
-- **Navarin** (en : *navarin, lamb stew*) : Ragoût d'agneau aux légumes. → [L'agneau et le mouton](fiche:agneau-produit), [Navarin d'agneau printanier](fiche:navarin-printanier)
+- **Navarin** (en : *navarin, lamb stew*) : Ragoût d'agneau aux légumes. → [L'agneau et le mouton](fiche:agneau-produit), [Cassoulet, dans l'esprit de Christian Constant](fiche:cassoulet-constant), [Navarin d'agneau printanier](fiche:navarin-printanier)
 - **Nectar** : Liquide sucré des fleurs. → [Le miel](fiche:le-miel)
+- **Négrette** : Cépage rouge du Frontonnais. → [La cuisine du Pays toulousain et du Lauragais](fiche:cuisine-toulousain)
 - **Nigari** : Coagulant de l'eau de mer (chlorure de magnésium). → [Tofu, aquafaba et protéines végétales](fiche:proteines-vegetales)
 - **Nikkei** : Cuisine des Japonais du Pérou. → [La cuisine fusion](fiche:cuisine-fusion), [Nobu Matsuhisa](fiche:nobu-matsuhisa)
 - **Nimono** : Mijoté japonais. → [Les découpes japonaises des légumes](fiche:decoupes-japonaises)

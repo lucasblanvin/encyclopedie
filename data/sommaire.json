@@ -14429,27 +14429,300 @@
     {
      "id": "bordelais",
      "titre": "Bordelais",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisine-bordelais",
+       "titre": "La cuisine du Bordelais",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine du Bordelais et de la Gironde : une cuisine du vin (sauce bordelaise à l'échalote et à la moelle), de l'estuaire (lamproie, alose, caviar d'Aquitaine), du bassin d'Arcachon (huîtres), de l'agneau de Pauillac et du bœuf de Bazas, des cèpes et des cannelés ; terroirs, produits, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 862,
+       "publie": "2026-12-25"
+      },
+      {
+       "id": "cepes-bordelaise",
+       "titre": "Cèpes à la bordelaise",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Les cèpes à la bordelaise d'Escoffier (n° 2068) : cèpes émincés, assaisonnés, sautés à l'huile très chaude jusqu'à bien rissolés, finis avec les pieds hachés, l'échalote et une cuillerée de mie de pain qui boit l'huile en trop, un filet de citron et du persil.",
+       "saisons": [
+        "automne"
+       ],
+       "numero": 860,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "publie": "2026-12-25"
+      },
+      {
+       "id": "tournedos-bordelaise",
+       "titre": "Tournedos bordelaise",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le tournedos bordelaise d'Escoffier (n° 1084, sauce n° 32) : tournedos grillés, dressés en couronne, une tranche de moelle pochée sur chacun ; sauce bordelaise à part, au vin rouge réduit à l'échalote, mouillée de demi-glace, finie à la glace de viande, au citron et à la moelle.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 875,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "publie": "2026-12-25"
+      },
+      {
+       "id": "canneles",
+       "titre": "Cannelés",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Les cannelés du Guide Hachette des Vins : moules beurrés et sucrés deux fois, pâte fluide de farine, sucre, sel, rhum brun, un œuf et deux jaunes, détendue au lait bouillant et passée au tamis, cuite 50 minutes à 180 °C, démoulée à la sortie du four.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 859,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 2,
+       "fidelite": "reference",
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-25"
+      }
+     ]
     },
     {
      "id": "perigord-quercy",
      "titre": "Périgord et Quercy",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisine-perigord-quercy",
+       "titre": "La cuisine du Périgord et du Quercy",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine du Périgord et du Quercy (Dordogne, Lot, nord du Tarn-et-Garonne) : foie gras, confits et graisse de canard et d'oie, truffe noire, noix et huile de noix, cèpes, fraises, rocamadour, agneau du Quercy, chasselas de Moissac, vins de Bergerac et de Cahors ; terroirs, produits, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 865,
+       "publie": "2026-12-25"
+      },
+      {
+       "id": "parmentier-confit-canard",
+       "titre": "Parmentier de confit de canard",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le parmentier de confit de canard du Guide Hachette des Vins : purée de pommes de terre cuites à la vapeur, au lait et au beurre, sur un hachis de confit effiloché à l'ail, au persil et aux noix, plat graissé à la graisse de canard, chapelure, 15 minutes à 200 °C puis 5 minutes sous le gril.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 872,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-25"
+      }
+     ]
     },
     {
      "id": "gascogne-landes",
      "titre": "Gascogne et Landes",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisine-gascogne-landes",
+       "titre": "La cuisine de Gascogne et des Landes",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine de Gascogne (Gers, Lot-et-Garonne) et des Landes : canard et oie, magret, volailles des Landes et du Gers, bœuf de Chalosse, pruneaux d'Agen, asperges des sables, kiwi de l'Adour, ail de Lomagne, armagnac et floc de Gascogne, madiran et saint-mont ; terroirs, produits, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 863,
+       "publie": "2026-12-25"
+      },
+      {
+       "id": "magrets-grilles-miel",
+       "titre": "Magrets de canard grillés au miel",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Les magrets grillés du Guide Hachette des Vins : peau quadrillée, salés, cuits 10 minutes côté peau dans une poêle très chaude puis 5 minutes côté chair, reposés, servis en tranches nappées d'une sauce au miel caramélisé déglacé au vinaigre balsamique.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 870,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-25"
+      },
+      {
+       "id": "salmis-magrets",
+       "titre": "Salmis de magrets de canard",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le salmis de magrets du Guide Hachette des Vins : oignon, échalotes et foies de volaille hachés revenus à la graisse d'oie, mouillés de bordeaux rouge et de bouillon de volaille, réduits de moitié et filtrés ; magrets poêlés, tranchés, réchauffés dans la sauce citronnée et servis sur pain grillé.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 874,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-25"
+      }
+     ]
     },
     {
      "id": "pays-basque-bearn",
      "titre": "Pays basque et Béarn",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisine-pays-basque-bearn",
+       "titre": "La cuisine du Pays basque et du Béarn",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine du Pays basque, du Béarn et des Pyrénées : piment d'Espelette, piperade et plats « à la basquaise », jambon de Bayonne et porc kintoa, ossau-iraty, poissons de la côte (thon, merlu, chipirons, ttoro), garbure et poule au pot béarnaises, agneau des Pyrénées, gâteau basque ; vins d'Irouléguy et de Jurançon ; terroirs, produits, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 864,
+       "publie": "2026-12-25"
+      },
+      {
+       "id": "poulet-basquaise",
+       "titre": "Poulet basquaise",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le poulet basquaise du Guide Hachette des Vins : morceaux farinés revenus en cocotte, avec petits oignons, dés de jambon de Bayonne, poivrons et piments d'Espagne en rondelles ; irouléguy réduit, tomates et thym ; 50 minutes à couvert ; servi avec du riz.",
+       "saisons": [
+        "ete",
+        "automne"
+       ],
+       "numero": 873,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-25"
+      },
+      {
+       "id": "axoa",
+       "titre": "Axoa de veau",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "L'axoa (hachua) du Guide Hachette des Vins : steak et bas de carré de veau hachés, revenus après des oignons blondis à l'huile d'olive, poivrons en lanières et bouquet garni, 15 minutes à couvert, salé et relevé au piment d'Espelette, fini d'un trait de vin blanc ; servi avec des pommes de terre sautées.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 858,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-25"
+      },
+      {
+       "id": "garbure",
+       "titre": "Garbure d'hiver au confit",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La garbure du Guide Hachette des Vins : chou effeuillé, poireaux, pommes de terre, navet, carotte, oignon, ail, haricots secs, piment d'Espelette et thym mijotés 1 h 30 dans 2 litres d'eau, puis palette demi-sel et cuisses confites 30 minutes ; servie sur des tranches de pain rassis.",
+       "saisons": [
+        "hiver"
+       ],
+       "numero": 868,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-25"
+      },
+      {
+       "id": "gateau-basque",
+       "titre": "Gâteau basque à la crème",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le gâteau basque de l'École Valrhona (Rémi Montagne et Baptiste Sirand) : pâte basque au beurre, au sucre et au zeste de citron, crème basque (crème pâtissière à l'amande et au rhum) reposée une nuit, montage en cercle, dorure deux fois, une nuit au froid, cuisson 30 minutes à 160 °C puis 20 minutes à 150 °C.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 869,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 3,
+       "fidelite": "reference",
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-25"
+      }
+     ]
     },
     {
      "id": "toulousain",
      "titre": "Pays toulousain et Lauragais",
      "fiches": [
+      {
+       "id": "cuisine-toulousain",
+       "titre": "La cuisine du Pays toulousain et du Lauragais",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine de Toulouse, du Lauragais et du Montalbanais : cassoulet et saucisse de Toulouse, haricots de Castelnaudary et tarbais, ail violet de Cadours et ail rose de Lautrec, volailles du Lauragais, canard, violette de Toulouse, vins de Fronton et de Gaillac ; terroirs, produits, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 867,
+       "publie": "2026-12-25"
+      },
       {
        "id": "cassoulet-constant",
        "titre": "Cassoulet, dans l'esprit de Christian Constant",
@@ -14461,17 +14734,36 @@
         "hiver"
        ],
        "numero": 49,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 3,
+       "fidelite": "esprit",
        "marques": [
+        "examen",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-25"
       }
      ]
     },
     {
      "id": "rouergue",
      "titre": "Rouergue et Aveyron",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisine-rouergue",
+       "titre": "La cuisine du Rouergue et de l'Aveyron",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine du Rouergue et de l'Aveyron : roquefort, laguiole et bleu des Causses, tome fraîche de l'Aubrac et aligot, agneau de l'Aveyron, veau d'Aveyron et du Ségala, génisse Fleur d'Aubrac, tripoux, farçous, fouace et gâteau à la broche, vins de Marcillac ; Michel Bras à Laguiole ; terroirs, produits, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 866,
+       "publie": "2026-12-25"
+      }
+     ]
     }
    ]
   },
@@ -16200,6 +16492,30 @@
        ],
        "numero": 850,
        "publie": "2026-12-25"
+      },
+      {
+       "id": "christian-constant",
+       "titre": "Christian Constant",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Montalbanais formé par Guy Legay à Ledoyen puis au Ritz, chef des Ambassadeurs du Crillon (deux étoiles), il ouvre en 1995 le Violon d'Ingres et devient le grand défenseur de la cuisine de tradition du Sud-Ouest et du cassoulet ; il a formé une génération entière de chefs, d'Éric Fréchon à Yves Camdeborde.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 861,
+       "publie": "2026-12-25"
+      },
+      {
+       "id": "michel-bras",
+       "titre": "Michel Bras",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Cuisinier presque autodidacte de l'Aubrac, formé dans le restaurant familial de sa mère à Laguiole, il installe en 1992 avec son épouse Ginette Le Suquet sur les hauteurs du village ; inventeur du gargouillou de jeunes légumes (1980) et du coulant au chocolat (1981), il a placé le végétal et le paysage au centre de la grande cuisine.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 871,
+       "publie": "2026-12-25"
       }
      ]
     },
@@ -17660,7 +17976,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 125 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 128 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17671,7 +17987,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 147 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17682,7 +17998,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 274 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 281 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17704,7 +18020,7 @@
        "titre": "Dictionnaire : E",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de E : 105 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de E : 106 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17715,7 +18031,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 234 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 239 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17726,7 +18042,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 164 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 166 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17737,7 +18053,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 146 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 148 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17748,7 +18064,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 71 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17759,7 +18075,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 246 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 250 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17781,7 +18097,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 167 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 169 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17792,7 +18108,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 186 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 187 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

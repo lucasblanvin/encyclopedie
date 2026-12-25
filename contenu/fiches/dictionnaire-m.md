@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 146 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 148 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -22,7 +22,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Machboos**, **kabsa** : Riz épicés du Golfe. → [Le citron noir](fiche:citron-noir)
 - **Macis** : Arille de la muscade. → [Le girofle, la muscade et le macis](fiche:girofle-muscade), [La noix de muscade et le macis](fiche:muscade-macis)
 - **Mâconnais** : Région viticole du sud de la Bourgogne. → [Le mâconnais (AOP)](fiche:maconnais)
-- **Magret** (en : *duck breast*) : Filet de canard gras. → [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles), [Magret de canard séché](fiche:magret-seche), [Préparer un canard : magrets, cuisses, aiguillettes, carcasse](fiche:preparer-canard)
+- **Magret** (en : *duck breast*) : Filet de canard gras, avec sa peau et sa graisse. → [La cuisine de Gascogne et des Landes](fiche:cuisine-gascogne-landes), [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles), [Magret de canard séché](fiche:magret-seche), [Magrets de canard grillés au miel](fiche:magrets-grilles-miel)
 - **Maître d'hôtel** : Responsable de la salle. → [Gerald Watelet](fiche:gerald-watelet)
 - **Mala** : Engourdissant et piquant (Sichuan). → [Les piments d'Asie et du Cachemire](fiche:piments-asie-cachemire), [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
 - **Maladie cœliaque** : Intolérance permanente au gluten. → [Les régimes particuliers : sans gluten, sans lactose, prescriptions religieuses](fiche:regimes-particuliers)
@@ -38,6 +38,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Manech** : Race de brebis laitière basque. → [L'ossau-iraty (AOP)](fiche:ossau-iraty)
 - **Mange-tout** (en : *mangetout, snow pea*) : Pois ou haricot dont on mange la gousse entière. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
 - **Maniguette** : Graine de paradis, *Aframomum melegueta*. → [Les épices d'Afrique (maniguette, poivre de Selim et les autres)](fiche:epices-afrique)
+- **Mansois** : Nom local du cépage fer servadou. → [La cuisine du Rouergue et de l'Aveyron](fiche:cuisine-rouergue)
 - **Manteca** : Pâte filée garnie de beurre. → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Mantecare** (en : *to toss, to finish in the sauce*) : Lier un risotto au beurre et au parmesan. → [La cuisson du riz : créole, pilaf, risotto, riz japonais, riz au lait](fiche:cuisson-riz), [L'Italie](fiche:italie), [Les pâtes sèches](fiche:pates-seches-produit)
 - **Maqluba** : Riz « renversé ». → [Le baharat](fiche:baharat)
@@ -77,6 +78,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Mendiant** : Disque de chocolat garni de fruits secs. → [Rochers, roses des sables, mendiants et orangettes](fiche:rochers-mendiants-orangettes)
 - **Mention complémentaire** : Diplôme d'un an après le CAP pour se spécialiser. → [Maxime Bouttier](fiche:maxime-bouttier)
 - **Mention « peut contenir des traces »** : Étiquetage de précaution que certains fabricants ajoutent ; il n'est pas réglementé comme la liste des 14. → [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
+- **Mentor** : Chef qui transmet son savoir à un plus jeune. → [Christian Constant](fiche:christian-constant)
 - **Menu dégustation** : Suite de nombreuses petites portions. → [Thomas Keller](fiche:thomas-keller)
 - **Mère** : Cuisinière à la tête d'un restaurant lyonnais. → [La cuisine lyonnaise, de Bresse et des Dombes](fiche:cuisine-lyonnaise)
 - **Mère de vinaigre** : Voile de bactéries à la surface. → [Les vinaigres](fiche:les-vinaigres), [Vinaigre de courge butternut du Noma](fiche:vinaigre-butternut-noma)
@@ -109,7 +111,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Miso** : Pâte de soja fermentée. → [Charlotte Bauduret](fiche:charlotte-bauduret)
 - **Miso noir** : Miso fermenté longtemps. → [Parmentier de cochon au miso noir de Charlotte Bauduret](fiche:parmentier-cochon-miso-bauduret)
 - **Mix** : Mélange liquide avant turbinage. → [Faire des glaces et des sorbets](fiche:faire-glaces-sorbets)
-- **Moelle** : Graisse de l'intérieur des os à moelle. → [L'espagnole et les sauces brunes](fiche:sauces-brunes)
+- **Moelle** : Graisse au cœur des os longs du bœuf. → [La cuisine du Bordelais](fiche:cuisine-bordelais), [L'espagnole et les sauces brunes](fiche:sauces-brunes)
 - **MOF** : Meilleur Ouvrier de France, concours et titre des métiers d'art et d'artisanat. → [Arnaud Nicolas](fiche:arnaud-nicolas), [Olivier Nasti](fiche:olivier-nasti), [Paul Bocuse](fiche:paul-bocuse), [Philippe Etchebest](fiche:philippe-etchebest)
 - **Mogette** : Haricot blanc de Vendée. → [La cuisine du pays nantais et de Vendée](fiche:cuisine-pays-nantais)
 - **Moitié-moitié** : Fondue gruyère et vacherin fribourgeois. → [Le gruyère (AOP suisse et IGP française)](fiche:gruyere), [Le vacherin fribourgeois (AOP)](fiche:vacherin-fribourgeois)

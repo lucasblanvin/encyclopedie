@@ -1,6 +1,16 @@
 {
- "version": "3e34866026",
+ "version": "dbcf6b0589",
  "nouveautes": [
+  {
+   "date": "2026-12-25",
+   "titre": "Le Sud-Ouest : Bordeaux, Périgord, Gascogne, Pays basque, Toulouse, Aveyron",
+   "details": [
+    "Six nouvelles fiches province : Bordelais, Périgord et Quercy, Gascogne et Landes, Pays basque et Béarn, Pays toulousain et Lauragais, Rouergue et Aveyron",
+    "Nouvelles recettes : cèpes à la bordelaise, tournedos bordelaise, cannelés, parmentier de confit de canard, magrets grillés au miel, salmis de magrets, poulet basquaise, axoa, garbure, gâteau basque",
+    "Refait : le cassoulet de Christian Constant",
+    "Nouveaux portraits : Christian Constant, Michel Bras"
+   ]
+  },
   {
    "date": "2026-12-25",
    "titre": "Le Centre : Paris, Bourgogne, Lyon, Auvergne, Limousin, Berry",
@@ -1827,5 +1837,5 @@
    ]
   }
  ],
- "fiches": 857
+ "fiches": 875
 }

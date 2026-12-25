@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 274 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 281 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -15,7 +15,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## C
 
 - **Cabane à sucre** : Lieu où l'on fait bouillir la sève. → [Le sirop d'érable et les autres sirops (agave, riz, datte)](fiche:sirop-erable)
-- **Cabécou** : Petit fromage de chèvre (occitan). → [Le rocamadour (AOP)](fiche:rocamadour)
+- **Cabécou** : Petit fromage de chèvre. → [La cuisine du Périgord et du Quercy](fiche:cuisine-perigord-quercy), [Le rocamadour (AOP)](fiche:rocamadour)
 - **Cabosse** : Fruit du cacaoyer. → [Le cacao : de la fève à la poudre](fiche:le-cacao)
 - **Cacao en poudre** : Cacao dégraissé et moulu, sans sucre. → [Le chocolat chaud](fiche:chocolat-chaud)
 - **Cacasse à cul nu** : Ragoût ardennais de pommes de terre et d'oignons. → [La cuisine de Champagne et des Ardennes](fiche:cuisine-champagne-ardennes)
@@ -35,6 +35,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Campagne** : Saison de récolte et de fabrication. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
 - **Canapé** : Petite tranche garnie. → [Les pièces cocktail : canapés, verrines, bouchées](fiche:pieces-cocktail)
 - **Candir** : Couvrir d'une fine couche de cristaux de sucre. → [Fruits et écorces confits](fiche:fruits-confits)
+- **Cannelé (canelé)** : Petit gâteau à cannelures de Bordeaux. → [Cannelés](fiche:canneles)
 - **Canneler** : Creuser des sillons sur un légume ou un agrume. → [Tourner et canneler un champignon](fiche:tourner-canneler-champignons)
 - **Caprique** : Qui a le goût du chèvre. → [Le picodon (AOP)](fiche:picodon)
 - **Câpron** : Fruit du câprier. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles)
@@ -55,7 +56,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Carvacrol** : Molécule chaude et épicée de l'origan et de la sarriette. → [L'origan et la marjolaine](fiche:origan-marjolaine)
 - **Carvone** : Molécule du carvi. → [Le carvi](fiche:carvi)
 - **Casse** : Nom des cannelles autres que celle de Ceylan. → [La cannelle](fiche:cannelle), [Le cinq-épices chinois](fiche:cinq-epices)
-- **Cassonade** : Sucre roux de canne (ou vergeoise de betterave). → [Carbonnades flamandes de Gerald Watelet](fiche:carbonnade-watelet), [Crème brûlée](fiche:creme-brulee)
+- **Cassole** : Plat creux en terre d'Issel. → [Cassoulet, dans l'esprit de Christian Constant](fiche:cassoulet-constant), [Christian Constant](fiche:christian-constant), [La cuisine du Pays toulousain et du Lauragais](fiche:cuisine-toulousain)
+- **Cassonade** : Sucre roux de canne (ou vergeoise de betterave). → [Carbonnades flamandes de Gerald Watelet](fiche:carbonnade-watelet), [Crème brûlée](fiche:creme-brulee), [Gâteau basque à la crème](fiche:gateau-basque)
 - **Catégorie Extra** (en : *Extra class*) : La meilleure catégorie commerciale des fruits et légumes frais. → [Les familles de légumes](fiche:legumes-familles)
 - **Causses** : Plateaux calcaires du sud du Massif central. → [Le bleu des Causses (AOP)](fiche:bleu-des-causses)
 - **Cavage** (en : *truffle hunting*) : Recherche des truffes avec un chien ou un cochon. → [Les truffes](fiche:truffes-produit)
@@ -67,6 +69,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cellule de surgélation** : Appareil qui fait descendre très vite à −18 °C à cœur. → [Congélation, surgélation et décongélation](fiche:congelation-decongelation)
 - **Cendrage** : Saupoudrage de charbon de bois salé. → [Le selles-sur-cher (AOP)](fiche:selles-sur-cher)
 - **Cendré** : Couvert de poudre de charbon végétal salé. → [Le valençay (AOP)](fiche:valencay)
+- **Cèpe fermé** : Jeune cèpe dont le chapeau est encore serré sur le pied. → [Cèpes à la bordelaise](fiche:cepes-bordelaise)
 - **Cèpe**, **bolet** (en : *porcini, cep, bolete*) : Champignons à tubes sous le chapeau. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Céphalothorax** (en : *cephalothorax*) : Tête et thorax réunis. → [Le homard et la langouste : tuer, découper à cru, cuire, à l'américaine](fiche:homard-langouste), [Les crustacés (le produit)](fiche:les-crustaces)
 - **Cerclage** : Pose des lanières autour du fromage. → [Le livarot (AOP)](fiche:livarot)
@@ -79,6 +82,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chaat** : En-cas épicés de la rue indienne. → [L'amchur (poudre de mangue verte)](fiche:amchur)
 - **Chabi** : Ancien nom du fromage de chèvre poitevin. → [Le chabichou du Poitou (AOP)](fiche:chabichou-du-poitou)
 - **Chablonner** : Étaler une fine couche de chocolat fondu sur un biscuit ou une pâte pour l'imperméabiliser ou faciliter le démoulage. → [Mouler, tremper et enrober au chocolat](fiche:mouler-enrober-chocolat)
+- **Chabrot** : Vin versé dans le fond de soupe. → [Garbure d'hiver au confit](fiche:garbure)
 - **Chadon béni** : Nom antillais. → [La coriandre longue](fiche:coriandre-longue)
 - **Chai** : Thé au lait et aux épices. → [L'Inde](fiche:inde)
 - **Chaîne du froid** : Maintien continu d'un produit à sa température, de la fabrication à la consommation. → [Les températures réglementaires](fiche:temperatures-reglementaires)
@@ -111,7 +115,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cheddaring** : Empilage et retournement des blocs de caillé. → [Le cheddar (et le West Country Farmhouse Cheddar AOP)](fiche:cheddar)
 - **Chef de partie** : Responsable d'un poste (sauces, poissons, garde-manger…). → [Auguste Escoffier](fiche:auguste-escoffier), [Julien Perrodin](fiche:julien-perrodin), [Romain Meder](fiche:romain-meder)
 - **Cheminée** : Trou dans la croûte qui laisse sortir la vapeur. → [Frédéric Le Guen-Geffroy](fiche:frederic-le-guen-geffroy), [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate), [Pâté en croûte à la prunelle de Troyes de Baptiste Gautier](fiche:pate-croute-prunelle-gautier), [Le pâté en croûte : pâte, farce, montage, cuisson, gelée](fiche:pate-en-croute)
-- **Chemiser** : Tapisser un moule. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces), [Crème renversée au caramel](fiche:creme-caramel), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Monter un entremets : à l'endroit, à l'envers, en cadre](fiche:monter-entremets)
+- **Chemiser** : Tapisser un moule. → [Bombes, parfaits, biscuits et soufflés glacés](fiche:bombes-parfaits-glaces), [Cannelés](fiche:canneles), [Crème renversée au caramel](fiche:creme-caramel), [La gelée ordinaire et la clarification](fiche:gelees-clarification)
 - **Chéneau** : Gouttière, ici en bois d'épicéa, où s'égouttent les fourmes. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
 - **Chermoula** : Marinade maghrébine aux herbes et aux épices. → [La coriandre (feuilles)](fiche:coriandre)
 - **Cheville** : Bâtonnet de bois qui ferme la saucisse de Morteau. → [La cuisine de Franche-Comté](fiche:cuisine-franche-comte), [Saucisse de Morteau briochée aux morilles](fiche:morteau-briochee-morilles)
@@ -128,6 +132,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Chinoiser** : Passer au chinois. → [Les crèmes glacées : vanille, chocolat, café, pistache, praliné](fiche:cremes-glacees)
 - **Chipiron** : Petit calamar (Pays basque). → [Préparer les céphalopodes : calamar, seiche, encre](fiche:preparer-cephalopodes)
 - **Chipiron**, **supion** (en : *baby squid, baby cuttlefish*) : Noms régionaux des petits calmars et seiches. → [Les céphalopodes : seiche, calmar, encornet, poulpe](fiche:cephalopodes-produit)
+- **Chipirons** : Petits calamars. → [La cuisine du Pays basque et du Béarn](fiche:cuisine-pays-basque-bearn)
 - **Chlorophylle** : Pigment vert. → [Les cuissons des légumes : choisir la cuisson, garder couleur et goût](fiche:cuissons-legumes)
 - **Chlorure de sodium** : Le sel de cuisine. → [Les sels](fiche:les-sels)
 - **Chocolat de couverture** : Chocolat riche en beurre de cacao, pour la pâtisserie. → [Le chocolat chaud](fiche:chocolat-chaud)
@@ -182,7 +187,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Cône** : « fruit » des conifères. → [Le genièvre](fiche:genievre)
 - **Confire** : Cuire lentement et conserver un aliment dans une matière grasse (confit de canard), du sucre (fruits confits) ou du sel (citrons confits). → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Confits et rillettes : cuire et conserver dans la graisse](fiche:confits-rillettes), [Ficelles picardes](fiche:ficelle-picarde), [Cuisses de canard confites de Magali Martini](fiche:confit-canard-martini)
 - **Confisage** : Remplacer l'eau d'un fruit par du sucre. → [Fruits et écorces confits](fiche:fruits-confits)
-- **Confit** : Viande cuite et gardée dans sa graisse. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Préparer un canard : magrets, cuisses, aiguillettes, carcasse](fiche:preparer-canard)
+- **Confit** : Viande cuite et gardée dans sa graisse. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [La cuisine du Périgord et du Quercy](fiche:cuisine-perigord-quercy), [Parmentier de confit de canard](fiche:parmentier-confit-canard), [Préparer un canard : magrets, cuisses, aiguillettes, carcasse](fiche:preparer-canard)
 - **Conformation** (en : *conformation*) : Développement musculaire de la carcasse. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Congélation assainissante** : Congélation qui tue les parasites. → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
 - **Consommé** (en : *consommé*) : Bouillon clarifié. → [Le consommé blanc et le consommé clarifié](fiche:consomme), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Les potages : familles, règles et service](fiche:potages-classification)
@@ -203,6 +208,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Couche** : Toile de lin où l'on fait pousser les baguettes. → [Baguette de tradition d'Éric Kayser](fiche:baguette-kayser)
 - **Coucher** : Déposer à la poche. → [Les biscuits à œufs séparés : à la cuillère, de Savoie, roulé](fiche:biscuits), [Éclairs au chocolat et au café](fiche:eclairs), [Pâte à choux](fiche:pate-a-choux)
 - **Coudre** : Fermer à l'aiguille et à la ficelle. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere)
+- **Couenne** : Peau du porc, riche en collagène. → [Cassoulet, dans l'esprit de Christian Constant](fiche:cassoulet-constant)
+- **Coulant** : Biscuit cuit autour d'un cœur de ganache qui reste liquide. → [Michel Bras](fiche:michel-bras)
 - **Coulis** (en : *coulis*) : Purée de fruits fluide et passée. → [Coulis, compotes, marmelades et fruits pochés](fiche:coulis-compotes), [Les fruits rouges et le raisin](fiche:fruits-rouges-noyau-exotiques), [Les potages : familles, règles et service](fiche:potages-classification), [Les potages liés : purées, coulis, bisques, veloutés, crèmes](fiche:potages-lies)
 - **Coumarine** : Molécule odorante de la casse, à limiter. → [La cannelle](fiche:cannelle), [La fève tonka](fiche:feve-tonka), [Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou)
 - **Coumarou** : Autre nom de la tonka. → [La fève tonka](fiche:feve-tonka)

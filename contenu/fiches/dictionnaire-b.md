@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 144 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 147 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -40,7 +40,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Barigoule** : Préparation provençale d'artichauts braisés. → [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Barista** : Spécialiste de la préparation du café. → [Le café](fiche:le-cafe)
 - **Barre de chocolat** : Bâton de chocolat de boulangerie qui résiste à la cuisson. → [Pains au chocolat de Cédric Grolet](fiche:pain-au-chocolat-grolet)
+- **Bas de carré** : Morceau du veau à braiser ou hacher. → [Axoa de veau](fiche:axoa)
 - **Baserrikoa** : De ferme (basque). → [L'idiazabal (AOP)](fiche:idiazabal)
+- **Basquaise** : Avec poivrons, tomates, oignons et piment. → [Poulet basquaise](fiche:poulet-basquaise)
 - **Basse température** : Cuisson proche de la température à cœur voulue. → [Cuire sous vide et à basse température](fiche:sous-vide-basse-temperature)
 - **Bassinage** : Ajout d'eau en fin de pétrissage. → [La panification, étape par étape](fiche:panification-etapes)
 - **Bâtonnets** : Taillage en petites baguettes ; la jardinière mesure 4 à 5 mm d'épaisseur et 3,5 à 5 cm de long. → [Les taillages des légumes](fiche:taillages-legumes)
@@ -94,6 +96,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Blanchir des lardons** : Les cuire départ eau froide pour retirer sel et impuretés. → [Quiche lorraine](fiche:quiche-lorraine)
 - **Blanquette** : Ragoût blanc : viande cuite dans un fond blanc, sans coloration, liée à la crème et aux jaunes. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Cuire en ragoût : à brun et à blanc](fiche:ragouts)
 - **Blé noir** : Sarrasin, plante dont la graine donne une farine sans gluten. → [La cuisine de Bretagne](fiche:cuisine-bretagne)
+- **Blondir** : Colorer légèrement. → [Axoa de veau](fiche:axoa)
 - **Bloom** : Mesure de la force d'une gélatine. → [Les crèmes légères : mousseline, diplomate, chiboust](fiche:cremes-legeres), [Les épaississants et gélifiants : amidons, farines, gommes, algues, gélatine](fiche:epaississants-gelifiants), [Les guimauves](fiche:guimauves)
 - **Blue Stilton** / **White Stilton** : Bleu / non persillé. → [Le stilton (AOP)](fiche:stilton)
 - **Boerenkaas** : Fromage de ferme au lait cru. → [Le gouda (Gouda Holland IGP, Noord-Hollandse Gouda AOP)](fiche:gouda)
@@ -109,14 +112,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Bonbonnière** : Boîte en chocolat. → [Les pièces artistiques en chocolat](fiche:pieces-chocolat-artistiques)
 - **Bonde** : Bouchon de tonneau ; forme de petit tronc de cône. → [Le chabichou du Poitou (AOP)](fiche:chabichou-du-poitou), [Le neufchâtel (AOP)](fiche:neufchatel)
 - **Bonne femme** : Avec champignons et échalotes. → [Sole (ou filets de sole) bonne femme](fiche:sole-bonne-femme)
-- **Bordelaise** (en : *à la bordelaise*) : Cèpes sautés à l'échalote ou à l'ail et au persil. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
+- **Bordelaise** (en : *à la bordelaise*) : Cèpes sautés à l'échalote ou à l'ail et au persil. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit), [La cuisine du Bordelais](fiche:cuisine-bordelais)
 - **Botteler** (en : *to bundle*) : Lier en botte (asperges, herbes). → [Légumes feuilles, tiges et fleurs, salades](fiche:legumes-feuilles-tiges)
 - **Botulisme** : Intoxication grave par la toxine d'une bactérie qui se développe sans air. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Les procédés de conservation](fiche:procedes-conservation), [Sel, nitrite et sécurité en charcuterie](fiche:sel-nitrite)
 - **Bouchon** : Petit restaurant lyonnais traditionnel. → [La cuisine lyonnaise, de Bresse et des Dombes](fiche:cuisine-lyonnaise)
 - **Bouchot** : Pieu planté en mer sur lequel on élève les moules. → [Mouclade charentaise](fiche:mouclade)
 - **Bouillon** (en : *broth*) : Liquide de cuisson aromatique, souvent servi tel quel. → [Bouillon de légumes aromatique](fiche:bouillon-legumes)
 - **Boulgour** (en : *bulgur*) : Blé concassé précuit. → [Cuire les céréales et les graines : couscous, boulgour, quinoa, polenta, sarrasin, épeautre](fiche:cereales-graines-cuisson), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
-- **Bouquet garni** : Fagot d'herbes ficelé. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france)
+- **Bouquet garni** : Fagot d'herbes ficelé. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [Salmis de magrets de canard](fiche:salmis-magrets)
 - **Bouquet**, **sommité** (en : *floret*) : Petite partie de la tête d'un chou-fleur ou d'un brocoli. → [Les choux](fiche:choux)
 - **Bouquetière** : Légumes dressés en bouquets. → [Les garnitures et appellations classiques](fiche:garnitures-classiques)
 - **Bourdaloue** : Tarte poires et crème d'amande. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
@@ -137,7 +140,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Brenne** : Pays d'étangs de l'Indre. → [La cuisine du Berry et de la Sologne](fiche:cuisine-berry-sologne), [Le pouligny-saint-pierre (AOP)](fiche:pouligny-saint-pierre)
 - **Brider** (en : *to truss*) : Ficeler une volaille ([volaille](fiche:habiller-decouper-volaille)). → [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles), [Oison à l'alsacienne](fiche:oison-alsacienne), [Poulet en cocotte bonne femme](fiche:poulet-bonne-femme)
 - **Brie noir** (en : *black brie*) : Brie affiné très longtemps. → [Le brie de Melun (AOP)](fiche:brie-de-melun)
-- **Brigade** : L'équipe de cuisine, organisée en postes. → [Auguste Escoffier](fiche:auguste-escoffier), [Yves Camdeborde](fiche:yves-camdeborde)
+- **Brigade** : L'équipe de cuisine, organisée en postes. → [Auguste Escoffier](fiche:auguste-escoffier), [Christian Constant](fiche:christian-constant), [Yves Camdeborde](fiche:yves-camdeborde)
 - **Brioche à tête** : Brioche parisienne à petite tête. → [Brioches et pains au lait : les pâtes levées sucrées](fiche:brioches-pains-au-lait)
 - **Brionnais** : Pays voisin du Charolais. → [Le charolais (AOP)](fiche:charolais-fromage)
 - **Brix** : Mesure de la teneur en sucre. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
@@ -154,7 +157,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **¡Buen provecho!** : Bon appétit. → [Le Mexique](fiche:mexique)
 - **Bufflonne** : Femelle du buffle (race méditerranéenne italienne). → [La mozzarella di bufala campana (AOP)](fiche:mozzarella-di-bufala)
 - **Bulbe** (en : *bulb*) : Organe souterrain fait de feuilles serrées et gonflées de réserves. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
-- **Buron** : Abri d'estive en pierre où l'on fabriquait le fromage. → [Le cantal ou fourme de Cantal (AOP)](fiche:cantal), [La cuisine d'Auvergne](fiche:cuisine-auvergne), [Le laguiole (AOP)](fiche:laguiole), [Le salers (AOP)](fiche:salers)
+- **Buron** : Abri d'estive en pierre où l'on fabriquait le fromage. → [Le cantal ou fourme de Cantal (AOP)](fiche:cantal), [La cuisine d'Auvergne](fiche:cuisine-auvergne), [La cuisine du Rouergue et de l'Aveyron](fiche:cuisine-rouergue), [Le laguiole (AOP)](fiche:laguiole)
 - **Burrata** : De *burro*, beurre. → [La burrata (et la burrata di Andria IGP)](fiche:burrata)
 - **Butternut** (en : *butternut squash*) : Courge musquée en forme de poire, à chair dense. → [Les courges](fiche:courges-produit)
 - **Byssus** : Filaments qui attachent la moule. → [Mouclade charentaise](fiche:mouclade), [Préparer les coquillages : huîtres, moules, palourdes, coques](fiche:preparer-coquillages)
