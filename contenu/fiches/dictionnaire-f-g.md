@@ -3,7 +3,7 @@ id: dictionnaire-f-g
 type: article
 titre: "Dictionnaire : F à G"
 niveau: CAP
-resume: "Les termes de cuisine de F à G : 239 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de F à G : 245 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -25,6 +25,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Farce** (en : *stuffing, forcemeat*) : Hachis assaisonné pour garnir ou lier. → [Les farces : familles, règles et usages](fiche:farces), [Le quatre-épices](fiche:quatre-epices), [Terrines et pâtés : farces, cuisson au bain-marie, pressage](fiche:terrines-pates)
 - **Farce à gratin** : Foies, lard et veau saisis et pilés. → [La duxelles, la farce à gratin, la matignon et les salpicons](fiche:duxelles-farce-gratin)
 - **Farce fine** : Farce lisse de chair blanche. → [Farces fines, panades, godiveau et quenelles](fiche:quenelles-mousselines)
+- **Farcement** : Gâteau salé de pommes de terre râpées et de fruits secs, cuit au bain-marie. → [La cuisine de Savoie](fiche:cuisine-savoie)
 - **Farcir** : Garnir l'intérieur d'un aliment avec une farce. → [Les farces : familles, règles et usages](fiche:farces)
 - **Farçous** : Galettes d'herbes, de blettes et de farine. → [La cuisine du Rouergue et de l'Aveyron](fiche:cuisine-rouergue)
 - **Farigoule** : Thym (provençal). → [Le thym](fiche:thym)
@@ -59,6 +60,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fiche technique** : Document qui décrit une recette : ingrédients, quantités, étapes, coût et rendement. → [La fiche technique, le bon d'économat et le coût matière](fiche:fiche-technique-economat)
 - **Fiel** (en : *gall bladder*) : Vésicule biliaire. → [Les abats](fiche:abats), [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin), [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Pâté grand-mère de Gilles et Nicolas Vérot](fiche:pate-grand-mere-verot)
 - **FIFO** : « Premier entré, premier sorti » : on utilise d'abord les produits les plus anciens. → [Valoriser les parures et épluchures](fiche:anti-gaspillage), [Coûts, prix de vente et gestion des stocks](fiche:couts-prix-de-vente)
+- **Figatellu** : Saucisse de foie de porc fumée. → [La cuisine corse](fiche:cuisine-corse)
 - **Fil** : Le tranchant de la lame. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux), [Tenir son couteau et sa planche : la base de tous les taillages](fiche:tenue-couteau-planche)
 - **Filer** (en : *to string*) : Former de longs fils élastiques. → [Aligot de Cyril Attrazic](fiche:aligot-attrazic), [La tome fraîche de l'Aubrac (IGP)](fiche:tome-fraiche-aubrac)
 - **Filet** : Partie charnue levée le long de l'arête d'un poisson ; en boucherie, muscle tendre situé sous les lombes. → [Lever les filets d'un poisson rond et d'un poisson plat](fiche:lever-filets)
@@ -102,6 +104,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Fond de poêlage** : Sauce faite avec les sucs et la matignon. → [Poêler : à couvert, au four, sur matignon](fiche:poeler)
 - **Fondant** : Sucre cuit travaillé en pâte blanche. → [Éclairs au chocolat et au café](fiche:eclairs), [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages), [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
 - **Fondantes** : Cuites au four dans du fond. → [Les cuissons des pommes de terre : anglaise, purées, duchesse, sautées, tournées, gratins](fiche:pommes-de-terre-cuissons)
+- **Fondre** : Cuire doucement jusqu'à tendreté, sans coloration forte. → [Pissaladière](fiche:pissaladiere)
 - **Fondue d'oignons** : Oignons cuits doucement jusqu'à fondre. → [Pâté-croûte du champion du monde 2023](fiche:pate-croute-le-guen-geffroy)
 - **Fonduta** : Fondue valdôtaine liée aux jaunes d'œufs. → [La fontina (AOP)](fiche:fontina)
 - **Fontaine** : Farine disposée en cercle, avec un creux au centre où l'on verse les liquides avant de mélanger. → [Le langres (AOP)](fiche:langres), [Faire des pâtes fraîches : pâte aux œufs, laminage, formes, raviolis](fiche:pates-fraiches), [Pâte brisée et pâte à foncer](fiche:pate-brisee)
@@ -156,6 +159,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Garam masala** : Mélange d'épices « chaudes », sans piment. → [Garam masala de Madhur Jaffrey](fiche:garam-masala-jaffrey), [L'Inde](fiche:inde), [Madhur Jaffrey](fiche:madhur-jaffrey)
 - **Garbure** : Soupe épaisse de chou, de haricots et de confit. → [La cuisine du Pays basque et du Béarn](fiche:cuisine-pays-basque-bearn), [Garbure d'hiver au confit](fiche:garbure)
 - **Garde-manger** : Poste de la brigade chargé des préparations froides ; aussi : le local froid où l'on stocke. → [Désosser une volaille entière : galantine, ballottine, cuisse farcie](fiche:desosser-volaille-entiere), [Tourner et canneler un champignon](fiche:tourner-canneler-champignons), [La brigade de cuisine](fiche:brigade)
+- **Gardiane** : Daube de taureau au vin rouge. → [La cuisine du Languedoc et du Roussillon](fiche:cuisine-languedoc-roussillon)
 - **Gargouillou** : À l'origine, ragoût de pommes de terre au bouillon de l'Aubrac ; chez Michel Bras, assiette de jeunes légumes, herbes et fleurs. → [Michel Bras](fiche:michel-bras)
 - **Gari** : Gingembre mariné au vinaigre de riz. → [Le gingembre](fiche:gingembre)
 - **Garniture aromatique** (en : *aromatic garnish, mirepoix*) : Légumes (oignon, carotte, céleri, poireau) qui parfument un fond ou une cuisson. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees), [Potage Conti aux lentilles](fiche:potage-conti)
@@ -194,6 +198,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Gingérol**, **shogaol** : Molécules piquantes du gingembre. → [Le gingembre](fiche:gingembre)
 - **Giraumon** : Potiron des Antilles. → [Le curry en poudre et le colombo](fiche:curry-colombo)
 - **Girolle** (en : *chanterelle, girolle*) : Champignon jaune à plis. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit), [La tête de moine (AOP)](fiche:tete-de-moine)
+- **Gîte** : Morceau de la jambe du bœuf, riche en collagène. → [Daube provençale et sa macaronade](fiche:daube-provencale)
 - **Givre** : Cristaux de vanilline sur la gousse. → [La vanille](fiche:vanille)
 - **Glaçage miroir** : Glaçage brillant à la gélatine, coulé sur entremets congelé. → [Les finitions d'un entremets : glacer, napper, poudrer, décorer](fiche:finitions-entremets), [Glaçages, nappages et sauces de dessert](fiche:glacages-nappages)
 - **Glace** (en : *glaze*) : Fond réduit sirupeux. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace)
@@ -235,6 +240,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Grelots** : Petits oignons. → [Les pickles au vinaigre : rapides ou en bocaux](fiche:pickles-vinaigre)
 - **Gremolata** : Persil, ail et zeste de citron hachés (Italie). → [Le persil](fiche:persil)
 - **Grenadin** (en : *grenadin of veal*) : Petite tranche épaisse de filet de veau. → [Parer, dénerver et détailler les viandes](fiche:parer-detailler-viandes), [Le veau](fiche:veau)
+- **Grenailles** : Petites pommes de terre. → [Fondue de reblochon de René et Maxime Meilleur](fiche:fondue-reblochon-meilleur)
 - **Gribiche** : Sauce froide aux jaunes durs. → [Les sauces froides classiques : gribiche, ravigote, Cumberland, raifort](fiche:sauces-froides-classiques)
 - **Griffe** : Main qui guide, doigts repliés. → [Tenir son couteau et sa planche : la base de tous les taillages](fiche:tenue-couteau-planche)
 - **Grigne** : Incision à la lame. → [Baguette de tradition d'Éric Kayser](fiche:baguette-kayser), [La panification, étape par étape](fiche:panification-etapes)

@@ -3,7 +3,7 @@ id: dictionnaire-d
 type: article
 titre: "Dictionnaire : D"
 niveau: CAP
-resume: "Les termes de cuisine de D : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de D : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -22,7 +22,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dariole** : Petit moule cylindrique. → [Pommes Anna](fiche:pommes-anna)
 - **Darne** (en : *steak, cross-section cut*) : Tranche de gros poisson rond avec l'arête. → [Détailler un poisson : darnes, tronçons, pavés, goujonnettes, paupiettes](fiche:detailler-poissons), [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Dashi** (en : *dashi*) : Bouillon japonais de kombu et de bonite. → [Les algues](fiche:les-algues)
+- **Daube** : Bœuf mariné au vin et mijoté longuement. → [La cuisine de Provence](fiche:cuisine-provence), [Daube provençale et sa macaronade](fiche:daube-provencale)
+- **Daubière** : Pot à daube en terre ou en fonte. → [Daube provençale et sa macaronade](fiche:daube-provencale)
 - **Dauphine** : Duchesse et pâte à choux, frite. → [Les cuissons des pommes de terre : anglaise, purées, duchesse, sautées, tournées, gratins](fiche:pommes-de-terre-cuissons)
+- **Dauphinoise** : Pommes de terre cuites au lait et à la crème, à l'ail. → [La cuisine du Dauphiné](fiche:cuisine-dauphine), [Gratin dauphinois](fiche:gratin-dauphinois-gras)
 - **DDM** : Date de durabilité minimale. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage)
 - **DDPP** : Direction départementale de la protection des populations, qui contrôle les restaurants. → [La méthode HACCP et le plan de maîtrise sanitaire](fiche:haccp), [La réglementation de l'hygiène en restauration](fiche:reglementation-hygiene)
 - **Débarrasser** : Transvaser dans un récipient de stockage.
@@ -42,7 +45,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Degré** : Teneur en acide acétique. → [Les vinaigres](fiche:les-vinaigres)
 - **Degré Brix** : Pourcentage de sucre d'un liquide. → [Le sirop d'érable et les autres sirops (agave, riz, datte)](fiche:sirop-erable)
 - **Délactosage** : Lavage du caillé pour en retirer une partie du lactose. → [La raclette de Savoie (IGP)](fiche:raclette-de-savoie)
-- **Délayer** : Mélanger une poudre à un liquide froid. → [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon)
+- **Délayer** : Mélanger une poudre à un liquide froid. → [Lier à l'amidon : beurre manié, fécule, maïzena, purées, mie de pain](fiche:liaisons-amidon), [Pissaladière](fiche:pissaladiere)
 - **Demi-deuil** : Volaille aux lamelles de truffe glissées sous la peau. → [La cuisine lyonnaise, de Bresse et des Dombes](fiche:cuisine-lyonnaise), [Paul Bocuse](fiche:paul-bocuse)
 - **Demi-glace** : Espagnole et fond brun réduits ; aujourd'hui souvent fond brun réduit. → [Les glaces, les essences et la demi-glace](fiche:glace-demi-glace), [L'espagnole et les sauces brunes](fiche:sauces-brunes)
 - **Demi-sec** (en : *semi-dried*) : Se dit d'un haricot récolté quand le grain commence à sécher, encore tendre. → [Les légumineuses fraîches (petits pois, fèves, haricots)](fiche:legumineuses-fraiches-produit)
@@ -60,8 +63,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dés** : Cubes réguliers ; selon la taille : brunoise, macédoine, mirepoix. → [Les taillages des légumes](fiche:taillages-legumes)
 - **Désarêter** : Retirer les arêtes. → [Christophe Hay](fiche:christophe-hay), [Truite fumée maison de Romain Meder](fiche:truite-fumee-meder), [Vider par les ouïes et désarêter un poisson entier](fiche:vider-desareter-poissons)
 - **Désosser** : Retirer les os d'une pièce de viande ou de volaille sans abîmer la chair. → [Désosser une épaule, un gigot, une selle d'agneau](fiche:desosser)
-- **Dessaler** (en : *to desalt*) : Faire tremper pour retirer le sel. → [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles), [Les algues](fiche:les-algues), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
-- **Dessécher** : Évaporer l'eau sur le feu (panade, purée). → [Nougats et nougatine](fiche:nougats-nougatine), [Pâte à choux](fiche:pate-a-choux), [Purée de pommes de terre (Joël Robuchon)](fiche:puree-robuchon), [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
+- **Dessaler** (en : *to desalt*) : Retirer le sel par trempage. → [Brandade de morue](fiche:brandade-morue), [Câpres, cornichons et pickles](fiche:capres-cornichons-pickles), [Les algues](fiche:les-algues), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
+- **Dessécher** : Évaporer l'eau sur le feu (panade, purée). → [Nougats et nougatine](fiche:nougats-nougatine), [Panisses de Marseille d'Antonio Antoni](fiche:panisses-antoni), [Pâte à choux](fiche:pate-a-choux), [Purée de pommes de terre (Joël Robuchon)](fiche:puree-robuchon)
 - **Dessert à l'assiette** : Dessert assemblé à la minute. → [Le dessert à l'assiette : composer, dresser, envoyer](fiche:dessert-a-l-assiette)
 - **Détailler** : Couper en morceaux ou en portions. → [L'opéra](fiche:opera), [Les pièces cocktail : canapés, verrines, bouchées](fiche:pieces-cocktail), [Les taillages des légumes](fiche:taillages-legumes)
 - **Détalonné** : Aux bords légèrement arrondis. → [Le saint-nectaire (AOP)](fiche:saint-nectaire)
@@ -75,6 +78,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Dibs rumman** : Nom arabe de la mélasse de grenade. → [La mélasse de grenade](fiche:melasse-grenade)
 - **Dieppoise** : Garniture de moules et de crevettes. → [Sole dieppoise](fiche:sole-dieppoise)
 - **Dill** : Aneth (anglais). → [Les graines d'aneth](fiche:graines-aneth)
+- **Diot** : Saucisse de porc savoyarde. → [La cuisine de Savoie](fiche:cuisine-savoie), [Diots au vin blanc](fiche:diots-vin-blanc)
 - **Diplomate** : Pâtissière gélifiée allégée de crème fouettée. → [Les crèmes légères : mousseline, diplomate, chiboust](fiche:cremes-legeres)
 - **Djar** : Poivre de Selim (wolof). → [Le poivre de Selim (kili, djar)](fiche:poivre-selim)
 - **DLC** : Date limite de consommation. → [Les dates (DLC, DDM) et l'étiquetage en cuisine](fiche:dates-etiquetage)

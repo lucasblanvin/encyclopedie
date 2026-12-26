@@ -3,7 +3,7 @@ id: dictionnaire-n-o
 type: article
 titre: "Dictionnaire : N à O"
 niveau: CAP
-resume: "Les termes de cuisine de N à O : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de N à O : 73 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -52,6 +52,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Nouvelle cuisine nordique** : Mouvement scandinave né au début des années 2000, fondé sur les produits locaux et les saisons. → [René Redzepi](fiche:rene-redzepi)
 - **Noyau libre**, **adhérent** (en : *freestone, clingstone*) : Chair qui se détache ou non du noyau. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Nuoc-mâm** : Sauce de poisson vietnamienne. → [Les sauces et condiments d'Asie : soja, poisson, huître, miso, pâtes pimentées](fiche:condiments-asie)
+- **Nustrale** : « de chez nous », race locale de porc. → [La cuisine corse](fiche:cuisine-corse)
 - **Nutriment** : Substance de l'aliment utilisée par le corps. → [Les bases de la nutrition](fiche:nutrition-bases)
 ## O
 

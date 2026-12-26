@@ -3,7 +3,7 @@ id: dictionnaire-t-z
 type: article
 titre: "Dictionnaire : T à Z"
 niveau: CAP
-resume: "Les termes de cuisine de T à Z : 187 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de T à Z : 191 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -32,12 +32,15 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Tamari** : Sauce soja souvent faite sans blé. → [Les régimes particuliers : sans gluten, sans lactose, prescriptions religieuses](fiche:regimes-particuliers)
 - **Tamiser** (en : *to sift*) : Passer au tamis. → [Céréales, farines et amidons](fiche:farines-cereales)
 - **Tamponner** (en : *to dot with butter*) : Passer du beurre sur une sauce pour éviter la peau. → [Les roux (blanc, blond, brun)](fiche:roux), [Sauce béchamel et ses dérivées](fiche:sauce-bechamel)
+- **Tanche** : Olive noire de Nyons. → [La cuisine du Dauphiné](fiche:cuisine-dauphine)
 - **Tanin** : Molécule astringente qui servait à tanner les cuirs. → [Le sumac](fiche:sumac)
 - **Tant pour tant** : Poids égal de poudre d'amande et de sucre glace. → [Biscuit Joconde, dacquoise et biscuits meringués](fiche:biscuits-joconde-dacquoise), [Macaron Infiniment chocolat de Pierre Hermé](fiche:macaron-infiniment-chocolat-herme)
 - **Tapa, pintxo, ración** : Petite portion ; bouchée sur pain (Pays basque) ; portion à partager. → [L'Espagne](fiche:espagne)
 - **Taquería** : Échoppe de tacos. → [La street food, cuisine de rue du monde](fiche:street-food)
 - **Tarama** (en : *taramasalata*) : Crème d'œufs de cabillaud. → [Les œufs de poisson : caviar, œufs de saumon et de truite, poutargue, tarama, œufs de lompe](fiche:oeufs-poisson-produit)
+- **Tarentaise** : Vallée de l'Isère en Savoie, pays du beaufort. → [René et Maxime Meilleur](fiche:rene-meilleur)
 - **Tartare** : Produit cru taillé en dés et assaisonné. → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru), [La viande hachée et le tartare : hacher, sécurité, steak, tartare au couteau](fiche:viande-hachee-tartare)
+- **Tartifla** : Pomme de terre en savoyard. → [Tartiflette de Philippe Etchebest](fiche:tartiflette-etchebest)
 - **Tasser** : Presser la mouture dans le porte-filtre. → [Le café](fiche:le-cafe)
 - **Tatemar** : Griller à sec jusqu'à noircir. → [Le Mexique](fiche:mexique)
 - **Tatin** : Tarte renversée aux pommes caramélisées. → [La cuisine du Berry et de la Sologne](fiche:cuisine-berry-sologne), [Tarte Tatin](fiche:tarte-tatin)
@@ -70,7 +73,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Thymoquinone** : Molécule principale des graines. → [La nigelle](fiche:nigelle)
 - **TIAC** : Toxi-infection alimentaire collective. → [Traiteur, buffets et cocktails](fiche:traiteur-buffets)
 - **Tian** : Gratin de légumes provençal. → [Les herbes de Provence](fiche:herbes-de-provence)
-- **Timbale** (en : *timbale, deep serving dish*) : Récipient creux et rond de service. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Carottes Vichy](fiche:carottes-vichy), [Cèpes à la bordelaise](fiche:cepes-bordelaise), [Coupes glacées : pêche Melba, poire Hélène, Dame blanche](fiche:coupes-peche-melba)
+- **Tielle** : Tourte de poulpe à la tomate épicée. → [La cuisine du Languedoc et du Roussillon](fiche:cuisine-languedoc-roussillon)
+- **Timbale** (en : *timbale, deep serving dish*) : Récipient creux et rond de service. → [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau), [Brandade de morue](fiche:brandade-morue), [Carottes Vichy](fiche:carottes-vichy), [Cèpes à la bordelaise](fiche:cepes-bordelaise)
 - **Tire d'érable** : Sirop cuit figé sur la neige. → [Le sirop d'érable et les autres sirops (agave, riz, datte)](fiche:sirop-erable)
 - **Tisane** : Boisson de plantes, préparée par infusion, décoction ou macération. → [Les infusions et tisanes](fiche:infusions-tisanes)
 - **TMS** : Troubles musculosquelettiques (douleurs du dos, des épaules, des poignets). → [La sécurité au travail en cuisine](fiche:securite-cuisine)
@@ -207,7 +211,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 
 - **Za'atar** : Plante sauvage et mélange (za'atar, sumac, sésame). → [Le Liban](fiche:liban), [Les épices du Moyen-Orient (sumac, fenugrec, nigelle, mahaleb, citron noir)](fiche:sumac-fenugrec-nigelle)
 - **Zeste** (en : *zest*) : Partie colorée de l'écorce, parfumée. → [Les agrumes](fiche:agrumes-produit)
-- **Zester** : Prélever le zeste d'un agrume. → [Préparer les fruits : ananas, mangue, grenade, passion, kiwi, agrumes, fruits à noyau](fiche:preparer-fruits)
+- **Zester** : Prélever le zeste d'un agrume. → [Fiadone](fiche:fiadone), [Préparer les fruits : ananas, mangue, grenade, passion, kiwi, agrumes, fruits à noyau](fiche:preparer-fruits)
 - **Zesteur** (en : *zester*) : Ustensile qui prélève le zeste en filaments. → [Les agrumes](fiche:agrumes-produit)
 - **Zingibéracées** : La famille du gingembre. → [La badiane, le gingembre, le curcuma et le galanga](fiche:badiane-gingembre-curcuma)
 - **Ziste** : Peau blanche sous le zeste des agrumes. → [Préparer les légumes et les fruits : laver, éplucher, monder, peler à vif, canneler](fiche:preparer-legumes-fruits)

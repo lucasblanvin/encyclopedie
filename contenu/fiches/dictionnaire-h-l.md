@@ -3,7 +3,7 @@ id: dictionnaire-h-l
 type: article
 titre: "Dictionnaire : H à L"
 niveau: CAP
-resume: "Les termes de cuisine de H à L : 166 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de H à L : 167 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -148,6 +148,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Langue de chat** : Biscuit fin et allongé. → [Les petits fours secs : langues de chat, tuiles, éponges, sablés](fiche:petits-fours-secs)
 - **Lapin de garenne** : Lapin sauvage. → [Découper un lapin à cru : cuisses, épaules, râble](fiche:decouper-lapin)
 - **Laquer** : Glacer de sauce sucrée en cuisant. → [Le cinq-épices chinois](fiche:cinq-epices)
+- **Lard séché** : Poitrine de porc salée et séchée. → [Fondue de reblochon de René et Maxime Meilleur](fiche:fondue-reblochon-meilleur)
 - **Lardoire** : Grosse aiguille creuse pour larder. → [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder)
 - **Latxa** : Race de brebis basque. → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Lauracées** : Famille du laurier, de la cannelle et de l'avocat. → [Le laurier](fiche:laurier)

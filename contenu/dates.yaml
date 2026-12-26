@@ -32,7 +32,7 @@ arnaud-nicolas: {publie: 2026-12-23, revu: 2026-12-24}
 asa-foetida: {publie: 2026-12-19, revu: 2026-12-20}
 auguste-escoffier: {publie: avant-reprise}
 autres-coquillages: {publie: 2026-12-20, revu: 2026-12-22}
-axoa: {publie: 2026-12-25}
+axoa: {publie: 2026-12-25, revu: 2026-12-26}
 badiane: {publie: 2026-12-19, revu: 2026-12-20}
 badiane-gingembre-curcuma: {publie: avant-reprise, revu: 2026-12-19}
 baeckeoffe-nasti: {publie: avant-reprise, revu: 2026-12-24}
@@ -66,10 +66,11 @@ boeuf-bourguignon: {publie: avant-reprise, revu: 2026-12-24}
 boeuf-produit: {publie: 2026-12-17, revu: 2026-12-18}
 bombes-parfaits-glaces: {publie: 2026-12-23, revu: 2026-12-24}
 bonbons-chocolat: {publie: 2026-12-23, revu: 2026-12-24}
-bouillabaisse-passedat: {publie: avant-reprise}
+bouillabaisse-passedat: {publie: avant-reprise, revu: 2026-12-26}
 bouillon-legumes: {publie: avant-reprise, revu: 2026-12-22}
 bouquet-garni: {publie: 2026-12-19, revu: 2026-12-20}
 braiser: {publie: avant-reprise, revu: 2026-12-22}
+brandade-morue: {publie: 2026-12-26}
 bresil: {publie: avant-reprise}
 brie-de-meaux: {publie: avant-reprise, revu: 2026-12-18}
 brie-de-melun: {publie: 2026-12-18, revu: 2026-12-19}
@@ -88,7 +89,7 @@ calvados-eaux-de-vie-fruits: {publie: avant-reprise}
 camembert-de-normandie: {publie: avant-reprise, revu: 2026-12-18}
 cancoillotte: {publie: 2026-12-18, revu: 2026-12-19}
 caneton-rouennais-presse: {publie: 2026-12-24, revu: 2026-12-25}
-canneles: {publie: 2026-12-25}
+canneles: {publie: 2026-12-25, revu: 2026-12-26}
 cannelle: {publie: avant-reprise, revu: 2026-12-19}
 cantal: {publie: 2026-12-18, revu: 2026-12-19}
 capres-cornichons-pickles: {publie: 2026-12-19, revu: 2026-12-20}
@@ -96,14 +97,14 @@ caramels-confiserie: {publie: 2026-12-23, revu: 2026-12-24}
 carbonnade-watelet: {publie: avant-reprise, revu: 2026-12-24}
 cardamome: {publie: avant-reprise, revu: 2026-12-19}
 carotte-dog-berger: {publie: avant-reprise}
-carottes-vichy: {publie: 2026-12-25}
+carottes-vichy: {publie: 2026-12-25, revu: 2026-12-26}
 carre-agneau-fabignon: {publie: avant-reprise}
 carvi: {publie: 2026-12-19, revu: 2026-12-20}
 cassoulet-constant: {publie: avant-reprise, revu: 2026-12-25}
 cedric-grolet: {publie: avant-reprise}
 cepages-blancs: {publie: avant-reprise}
 cepages-rouges: {publie: avant-reprise}
-cepes-bordelaise: {publie: 2026-12-25}
+cepes-bordelaise: {publie: 2026-12-25, revu: 2026-12-26}
 cephalopodes-produit: {publie: 2026-12-17, revu: 2026-12-18}
 cereales-graines-cuisson: {publie: 2026-12-22, revu: 2026-12-23}
 cerfeuil: {publie: 2026-12-19, revu: 2026-12-20}
@@ -127,7 +128,7 @@ choucroute-garnie: {publie: 2026-12-24, revu: 2026-12-25}
 choux: {publie: avant-reprise, revu: 2026-12-17}
 choux-bruxelles-ladeyn: {publie: 2026-12-24, revu: 2026-12-25}
 choux-derives: {publie: 2026-12-23, revu: 2026-12-24}
-christian-constant: {publie: 2026-12-25}
+christian-constant: {publie: 2026-12-25, revu: 2026-12-26}
 christophe-hay: {publie: 2026-12-24, revu: 2026-12-25}
 christopher-coutanceau: {publie: 2026-12-24, revu: 2026-12-25}
 ciboulette: {publie: 2026-12-19, revu: 2026-12-20}
@@ -137,7 +138,7 @@ ciseler-hacher-emincer: {publie: avant-reprise, revu: 2026-12-20}
 citron-noir: {publie: 2026-12-19, revu: 2026-12-20}
 citronnelle: {publie: 2026-12-19, revu: 2026-12-20}
 citrons-confits: {publie: avant-reprise}
-clafoutis-cerises: {publie: 2026-12-25}
+clafoutis-cerises: {publie: 2026-12-25, revu: 2026-12-26}
 claire-vallee: {publie: 2026-12-24, revu: 2026-12-25}
 clou-de-girofle: {publie: 2026-12-19, revu: 2026-12-20}
 cochinita-pibil: {publie: avant-reprise}
@@ -164,7 +165,7 @@ conserves-bocaux: {publie: 2026-12-23, revu: 2026-12-24}
 consomme: {publie: 2026-12-22, revu: 2026-12-23}
 controler-cuisson-viande: {publie: 2026-12-22, revu: 2026-12-23}
 coq-au-riesling: {publie: 2026-12-24, revu: 2026-12-25}
-coq-au-vin: {publie: 2026-12-25}
+coq-au-vin: {publie: 2026-12-25, revu: 2026-12-26}
 coriandre: {publie: 2026-12-19, revu: 2026-12-20}
 coriandre-longue: {publie: 2026-12-19, revu: 2026-12-20}
 costoletta-milanese: {publie: avant-reprise}
@@ -195,29 +196,35 @@ crottin-de-chavignol: {publie: avant-reprise, revu: 2026-12-18}
 cuire-poissons: {publie: avant-reprise, revu: 2026-12-22}
 cuisine-alsace: {publie: 2026-12-24, revu: 2026-12-25}
 cuisine-au-feu: {publie: avant-reprise, revu: 2026-12-22}
-cuisine-auvergne: {publie: 2026-12-25}
-cuisine-berry-sologne: {publie: 2026-12-25}
-cuisine-bordelais: {publie: 2026-12-25}
+cuisine-auvergne: {publie: 2026-12-25, revu: 2026-12-26}
+cuisine-berry-sologne: {publie: 2026-12-25, revu: 2026-12-26}
+cuisine-bordelais: {publie: 2026-12-25, revu: 2026-12-26}
 cuisine-bourgeoise: {publie: avant-reprise, revu: 2026-12-24}
-cuisine-bourgogne: {publie: 2026-12-25}
+cuisine-bourgogne: {publie: 2026-12-25, revu: 2026-12-26}
 cuisine-bretagne: {publie: 2026-12-24, revu: 2026-12-25}
 cuisine-champagne-ardennes: {publie: 2026-12-24, revu: 2026-12-25}
+cuisine-corse: {publie: 2026-12-26}
+cuisine-dauphine: {publie: 2026-12-26}
 cuisine-flandre-picardie: {publie: 2026-12-24, revu: 2026-12-25}
 cuisine-franche-comte: {publie: 2026-12-24, revu: 2026-12-25}
 cuisine-fusion: {publie: avant-reprise, revu: 2026-12-24}
-cuisine-gascogne-landes: {publie: 2026-12-25}
-cuisine-ile-de-france: {publie: 2026-12-25}
-cuisine-limousin: {publie: 2026-12-25}
+cuisine-gascogne-landes: {publie: 2026-12-25, revu: 2026-12-26}
+cuisine-ile-de-france: {publie: 2026-12-25, revu: 2026-12-26}
+cuisine-languedoc-roussillon: {publie: 2026-12-26}
+cuisine-limousin: {publie: 2026-12-25, revu: 2026-12-26}
 cuisine-lorraine: {publie: 2026-12-24, revu: 2026-12-25}
-cuisine-lyonnaise: {publie: 2026-12-25}
+cuisine-lyonnaise: {publie: 2026-12-25, revu: 2026-12-26}
+cuisine-nice: {publie: 2026-12-26}
 cuisine-normandie: {publie: 2026-12-24, revu: 2026-12-25}
-cuisine-pays-basque-bearn: {publie: 2026-12-25}
+cuisine-pays-basque-bearn: {publie: 2026-12-25, revu: 2026-12-26}
 cuisine-pays-nantais: {publie: 2026-12-24, revu: 2026-12-25}
-cuisine-perigord-quercy: {publie: 2026-12-25}
+cuisine-perigord-quercy: {publie: 2026-12-25, revu: 2026-12-26}
 cuisine-poitou-charentes: {publie: 2026-12-24, revu: 2026-12-25}
-cuisine-rouergue: {publie: 2026-12-25}
+cuisine-provence: {publie: 2026-12-26}
+cuisine-rouergue: {publie: 2026-12-25, revu: 2026-12-26}
 cuisine-sante: {publie: avant-reprise, revu: 2026-12-24}
-cuisine-toulousain: {publie: 2026-12-25}
+cuisine-savoie: {publie: 2026-12-26}
+cuisine-toulousain: {publie: 2026-12-25, revu: 2026-12-26}
 cuisine-val-de-loire: {publie: 2026-12-24, revu: 2026-12-25}
 cuisine-vegetale: {publie: avant-reprise, revu: 2026-12-24}
 cuisiner-avec-les-alcools: {publie: avant-reprise}
@@ -229,11 +236,12 @@ cumin: {publie: 2026-12-19, revu: 2026-12-20}
 curcuma: {publie: 2026-12-19, revu: 2026-12-20}
 curry-colombo: {publie: 2026-12-19, revu: 2026-12-20}
 curry-poisson-kerala: {publie: avant-reprise}
-cyril-attrazic: {publie: 2026-12-25}
+cyril-attrazic: {publie: 2026-12-25, revu: 2026-12-26}
 dadinho-tapioca-oliveira: {publie: avant-reprise}
 dangers-alimentaires: {publie: avant-reprise}
 dashimaki-tamago: {publie: avant-reprise}
 dates-etiquetage: {publie: avant-reprise}
+daube-provencale: {publie: 2026-12-26}
 decors-en-chocolat: {publie: 2026-12-23, revu: 2026-12-24}
 decouper-lapin: {publie: 2026-12-20, revu: 2026-12-22}
 decouper-volaille-crue: {publie: 2026-12-20, revu: 2026-12-22}
@@ -259,6 +267,7 @@ dictionnaire-p: {publie: avant-reprise}
 dictionnaire-q-r: {publie: avant-reprise}
 dictionnaire-s: {publie: avant-reprise}
 dictionnaire-t-z: {publie: avant-reprise}
+diots-vin-blanc: {publie: 2026-12-26}
 dresser-creer-plat: {publie: 2026-12-24, revu: 2026-12-25}
 dukkah: {publie: 2026-12-19, revu: 2026-12-20}
 duxelles-farce-gratin: {publie: 2026-12-22, revu: 2026-12-23}
@@ -275,7 +284,7 @@ epoisses: {publie: avant-reprise, revu: 2026-12-18}
 equilibrer-glaces: {publie: 2026-12-23, revu: 2026-12-24}
 eric-kayser: {publie: 2026-12-23, revu: 2026-12-24}
 escaloper-emincer-champignons: {publie: 2026-12-20, revu: 2026-12-22}
-escargots-meurette-pelletier: {publie: 2026-12-25}
+escargots-meurette-pelletier: {publie: 2026-12-25, revu: 2026-12-26}
 espagne: {publie: avant-reprise}
 estragon: {publie: 2026-12-19, revu: 2026-12-20}
 examen-cap-cuisine: {publie: avant-reprise}
@@ -292,6 +301,7 @@ feta: {publie: avant-reprise, revu: 2026-12-18}
 feuilles-combava: {publie: 2026-12-19, revu: 2026-12-20}
 feuilles-curry: {publie: 2026-12-19, revu: 2026-12-20}
 feve-tonka: {publie: 2026-12-19, revu: 2026-12-20}
+fiadone: {publie: 2026-12-26}
 ficeler-barder-larder: {publie: avant-reprise, revu: 2026-12-20}
 ficelle-picarde: {publie: 2026-12-24, revu: 2026-12-25}
 fiche-technique-economat: {publie: avant-reprise}
@@ -309,7 +319,7 @@ fond-blanc-volaille: {publie: avant-reprise, revu: 2026-12-22}
 fond-brun-veau: {publie: avant-reprise, revu: 2026-12-22}
 fonds-bruns-volaille-gibier: {publie: 2026-12-22, revu: 2026-12-23}
 fondue-comtoise-marc: {publie: 2026-12-24, revu: 2026-12-25}
-fondue-reblochon-meilleur: {publie: avant-reprise}
+fondue-reblochon-meilleur: {publie: avant-reprise, revu: 2026-12-26}
 fontina: {publie: 2026-12-18, revu: 2026-12-19}
 foret-noire: {publie: 2026-12-23, revu: 2026-12-24}
 fourme-d-ambert: {publie: 2026-12-18, revu: 2026-12-19}
@@ -337,11 +347,11 @@ gambas-al-ajillo: {publie: avant-reprise}
 ganache-chocolat: {publie: avant-reprise, revu: 2026-12-23}
 ganaches-montees-cremeux: {publie: 2026-12-23, revu: 2026-12-24}
 garam-masala-jaffrey: {publie: avant-reprise, revu: 2026-12-19}
-garbure: {publie: 2026-12-25}
+garbure: {publie: 2026-12-25, revu: 2026-12-26}
 garnitures-classiques: {publie: avant-reprise, revu: 2026-12-24}
 gasteropodes-produit: {publie: 2026-12-17, revu: 2026-12-18}
 gaston-lenotre: {publie: avant-reprise}
-gateau-basque: {publie: 2026-12-25}
+gateau-basque: {publie: 2026-12-25, revu: 2026-12-26}
 gateaux-de-famille: {publie: 2026-12-23, revu: 2026-12-24}
 gazpacho-andaluz: {publie: avant-reprise}
 gelees-clarification: {publie: 2026-12-22, revu: 2026-12-23}
@@ -349,6 +359,7 @@ gelifiants: {publie: avant-reprise, revu: 2026-12-24}
 genievre: {publie: 2026-12-19, revu: 2026-12-20}
 genievre-moutarde-graines: {publie: avant-reprise, revu: 2026-12-19}
 genoise: {publie: avant-reprise, revu: 2026-12-22}
+gerald-passedat: {publie: 2026-12-26}
 gerald-watelet: {publie: 2026-12-24, revu: 2026-12-25}
 gerer-les-pertes: {publie: 2026-12-24, revu: 2026-12-25}
 gibier-poil-produit: {publie: 2026-12-17, revu: 2026-12-18}
@@ -369,7 +380,7 @@ graines-fenouil: {publie: 2026-12-19, revu: 2026-12-20}
 graines-moutarde: {publie: 2026-12-19, revu: 2026-12-20}
 graines-ombelliferes: {publie: avant-reprise, revu: 2026-12-19}
 grana-padano: {publie: 2026-12-18, revu: 2026-12-19}
-gratin-dauphinois-gras: {publie: avant-reprise}
+gratin-dauphinois-gras: {publie: avant-reprise, revu: 2026-12-26}
 griller: {publie: avant-reprise, revu: 2026-12-22}
 gruyere: {publie: avant-reprise, revu: 2026-12-18}
 guacamole: {publie: avant-reprise}
@@ -462,7 +473,7 @@ maconnais: {publie: 2026-12-18, revu: 2026-12-19}
 madeleines-financiers: {publie: 2026-12-23, revu: 2026-12-24}
 madhur-jaffrey: {publie: 2026-12-19, revu: 2026-12-20}
 magret-seche: {publie: avant-reprise, revu: 2026-12-23}
-magrets-grilles-miel: {publie: 2026-12-25}
+magrets-grilles-miel: {publie: 2026-12-25, revu: 2026-12-26}
 mahaleb: {publie: 2026-12-19, revu: 2026-12-20}
 manchego: {publie: avant-reprise, revu: 2026-12-18}
 maniguette: {publie: 2026-12-19, revu: 2026-12-20}
@@ -485,7 +496,7 @@ melasse-grenade: {publie: 2026-12-19, revu: 2026-12-20}
 menthe: {publie: 2026-12-19, revu: 2026-12-20}
 meringues: {publie: avant-reprise, revu: 2026-12-22}
 mexique: {publie: avant-reprise}
-michel-bras: {publie: 2026-12-25}
+michel-bras: {publie: 2026-12-25, revu: 2026-12-26}
 michel-guerard: {publie: avant-reprise}
 miso-shiru: {publie: avant-reprise}
 modes-de-cuisson: {publie: avant-reprise, revu: 2026-12-20}
@@ -549,14 +560,14 @@ pandan: {publie: 2026-12-19, revu: 2026-12-20}
 paneer: {publie: 2026-12-18, revu: 2026-12-19}
 paner-enrober: {publie: 2026-12-22, revu: 2026-12-23}
 panification-etapes: {publie: 2026-12-23, revu: 2026-12-24}
-panisses-antoni: {publie: avant-reprise}
+panisses-antoni: {publie: avant-reprise, revu: 2026-12-26}
 papillote-etuver: {publie: 2026-12-22, revu: 2026-12-23}
 paprikas-pimenton: {publie: avant-reprise, revu: 2026-12-19}
 parer-detailler-viandes: {publie: avant-reprise, revu: 2026-12-20}
 paris-brest: {publie: avant-reprise, revu: 2026-12-23}
 paris-brest-conticini: {publie: avant-reprise, revu: 2026-12-23}
 parmentier-cochon-miso-bauduret: {publie: avant-reprise, revu: 2026-12-24}
-parmentier-confit-canard: {publie: 2026-12-25}
+parmentier-confit-canard: {publie: 2026-12-25, revu: 2026-12-26}
 parmigiano-reggiano: {publie: avant-reprise, revu: 2026-12-18}
 pasteis-nata-van-der-kroft: {publie: avant-reprise}
 pasteuriser-sous-vide: {publie: 2026-12-22, revu: 2026-12-23}
@@ -606,6 +617,7 @@ piment-jamaique-roucou: {publie: avant-reprise, revu: 2026-12-19}
 piments-asie-cachemire: {publie: 2026-12-19, revu: 2026-12-20}
 piments-mexicains: {publie: 2026-12-19, revu: 2026-12-20}
 piments-turcs-alep: {publie: 2026-12-19, revu: 2026-12-20}
+pissaladiere: {publie: 2026-12-26}
 pizza-margherita: {publie: avant-reprise}
 plantes-sauvages: {publie: avant-reprise, revu: 2026-12-17}
 pocher-vapeur: {publie: avant-reprise, revu: 2026-12-22}
@@ -625,24 +637,25 @@ poivre-selim: {publie: 2026-12-19, revu: 2026-12-20}
 poivre-sichuan: {publie: 2026-12-19, revu: 2026-12-20}
 poivres: {publie: avant-reprise, revu: 2026-12-19}
 pomme-de-terre-produit: {publie: avant-reprise, revu: 2026-12-17}
-pommes-anna: {publie: 2026-12-25}
+pommes-anna: {publie: 2026-12-25, revu: 2026-12-26}
 pommes-de-terre-cuissons: {publie: avant-reprise, revu: 2026-12-22}
+pommes-savoyarde: {publie: 2026-12-26}
 pont-l-eveque: {publie: 2026-12-18, revu: 2026-12-19}
 porc-braise-rouge: {publie: avant-reprise}
 porc-produit: {publie: 2026-12-17, revu: 2026-12-18}
 pot-au-feu: {publie: avant-reprise, revu: 2026-12-24}
-potage-conti: {publie: 2026-12-25}
-potage-crecy: {publie: 2026-12-25}
+potage-conti: {publie: 2026-12-25, revu: 2026-12-26}
+potage-crecy: {publie: 2026-12-25, revu: 2026-12-26}
 potage-parmentier: {publie: avant-reprise, revu: 2026-12-24}
-potage-saint-germain: {publie: 2026-12-25}
+potage-saint-germain: {publie: 2026-12-25, revu: 2026-12-26}
 potages-classification: {publie: 2026-12-22, revu: 2026-12-23}
 potages-lies: {publie: 2026-12-22, revu: 2026-12-23}
-potee-bourguignonne: {publie: 2026-12-25}
+potee-bourguignonne: {publie: 2026-12-25, revu: 2026-12-26}
 potee-lorraine: {publie: 2026-12-24, revu: 2026-12-25}
 potjevleesch: {publie: 2026-12-24, revu: 2026-12-25}
 poulet-au-beurre: {publie: avant-reprise}
 poulet-au-vinaigre: {publie: avant-reprise}
-poulet-basquaise: {publie: 2026-12-25}
+poulet-basquaise: {publie: 2026-12-25, revu: 2026-12-26}
 poulet-bonne-femme: {publie: avant-reprise, revu: 2026-12-24}
 poulet-curry-rouge-basilic: {publie: avant-reprise}
 poulet-gong-bao: {publie: avant-reprise}
@@ -675,7 +688,7 @@ puree-robuchon: {publie: avant-reprise, revu: 2026-12-24}
 purees-legumes: {publie: 2026-12-22, revu: 2026-12-23}
 quatorze-allergenes: {publie: avant-reprise}
 quatre-epices: {publie: 2026-12-19, revu: 2026-12-20}
-quenelles-brochet-lyonnaise: {publie: 2026-12-25}
+quenelles-brochet-lyonnaise: {publie: 2026-12-25, revu: 2026-12-26}
 quenelles-mousselines: {publie: 2026-12-22, revu: 2026-12-23}
 quiche-lorraine: {publie: avant-reprise, revu: 2026-12-24}
 raclette-de-savoie: {publie: 2026-12-18, revu: 2026-12-19}
@@ -683,12 +696,14 @@ raclette-du-valais: {publie: 2026-12-18, revu: 2026-12-19}
 ragouts: {publie: avant-reprise, revu: 2026-12-22}
 ragu-bolognese: {publie: avant-reprise}
 ras-el-hanout: {publie: 2026-12-19, revu: 2026-12-20}
+ratatouille-nicoise: {publie: 2026-12-26}
 raymond-blanc: {publie: 2026-12-23, revu: 2026-12-24}
 reactions-cuisson: {publie: 2026-12-20, revu: 2026-12-22}
 reblochon: {publie: avant-reprise, revu: 2026-12-18}
 reception-tracabilite: {publie: avant-reprise}
 regimes-particuliers: {publie: avant-reprise, revu: 2026-12-24}
 reglementation-hygiene: {publie: avant-reprise}
+rene-meilleur: {publie: 2026-12-26}
 rene-redzepi: {publie: avant-reprise}
 rhums-gins-vodkas: {publie: avant-reprise}
 ricotta: {publie: 2026-12-18, revu: 2026-12-19}
@@ -720,10 +735,11 @@ sainte-maure-de-touraine: {publie: 2026-12-18, revu: 2026-12-19}
 salade-asperges-camdeborde: {publie: avant-reprise, revu: 2026-12-24}
 salaisons-saumures: {publie: 2026-12-23, revu: 2026-12-24}
 salers: {publie: 2026-12-18, revu: 2026-12-19}
-salmis-magrets: {publie: 2026-12-25}
+salmis-magrets: {publie: 2026-12-25, revu: 2026-12-26}
 salmorejo-cordobes: {publie: avant-reprise}
 salsa-verde-cruda: {publie: avant-reprise}
 sarriette: {publie: 2026-12-19, revu: 2026-12-20}
+sauce-aioli: {publie: 2026-12-26}
 sauce-americaine: {publie: 2026-12-22, revu: 2026-12-23}
 sauce-bearnaise: {publie: avant-reprise, revu: 2026-12-22}
 sauce-bechamel: {publie: avant-reprise, revu: 2026-12-22}
@@ -800,7 +816,7 @@ tarte-aux-pommes: {publie: avant-reprise, revu: 2026-12-23}
 tarte-citron-meringuee: {publie: avant-reprise, revu: 2026-12-23}
 tarte-tatin: {publie: avant-reprise, revu: 2026-12-25}
 tartes-techniques: {publie: 2026-12-23, revu: 2026-12-24}
-tartiflette-etchebest: {publie: avant-reprise}
+tartiflette-etchebest: {publie: avant-reprise, revu: 2026-12-26}
 techniques-du-bar: {publie: avant-reprise}
 temperatures-a-coeur: {publie: avant-reprise}
 temperatures-reglementaires: {publie: avant-reprise}
@@ -816,6 +832,7 @@ thomas-keller: {publie: avant-reprise}
 thym: {publie: 2026-12-19, revu: 2026-12-20}
 tiramisu: {publie: avant-reprise}
 tomates-en-bocaux: {publie: 2026-12-23, revu: 2026-12-24}
+tomates-provencale: {publie: 2026-12-26}
 tome-des-bauges: {publie: 2026-12-18, revu: 2026-12-19}
 tome-fraiche-aubrac: {publie: 2026-12-18, revu: 2026-12-19}
 tomme-de-savoie: {publie: 2026-12-18, revu: 2026-12-19}
@@ -824,7 +841,7 @@ tonkatsu: {publie: avant-reprise}
 torta-del-casar: {publie: 2026-12-18, revu: 2026-12-19}
 tortilla-de-patatas: {publie: avant-reprise}
 toum-abood: {publie: avant-reprise}
-tournedos-bordelaise: {publie: 2026-12-25}
+tournedos-bordelaise: {publie: 2026-12-25, revu: 2026-12-26}
 tourner-artichauts: {publie: 2026-12-20, revu: 2026-12-22}
 tourner-canneler-champignons: {publie: 2026-12-20, revu: 2026-12-22}
 tourner-legumes: {publie: avant-reprise, revu: 2026-12-20}
@@ -839,6 +856,7 @@ valencay: {publie: 2026-12-18, revu: 2026-12-19}
 vanille: {publie: avant-reprise, revu: 2026-12-19}
 veau: {publie: 2026-12-17, revu: 2026-12-18}
 veau-artichauts-risdonne: {publie: avant-reprise}
+veau-olives-corse: {publie: 2026-12-26}
 verveine-melisse: {publie: 2026-12-19, revu: 2026-12-20}
 viande-hachee-tartare: {publie: 2026-12-20, revu: 2026-12-22}
 viandes-boucherie: {publie: avant-reprise, revu: 2026-12-17}

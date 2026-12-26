@@ -58,7 +58,7 @@ Vins blancs corses (vermentinu), muscat du Cap Corse au dessert (repère du manu
 
 ## En cuisine
 
-**Fiadone** (gâteau au brocciu, citron et œufs), **beignets** (fritelli), **omelette au brocciu et à la menthe**, **cannelloni** et raviolis, farces de légumes (courgettes, aubergines), tartes. Frais, avec de la confiture de figues ou un trait d'eau-de-vie (repère du manuel). Voir le [chapon farci au brocciu](fiche:chapon-brocciu-andrews).
+**Fiadone** (gâteau au brocciu, citron et œufs), **beignets** (fritelli), **omelette au brocciu et à la menthe**, **cannelloni** et raviolis, farces de légumes (courgettes, aubergines), tartes. Frais, avec de la confiture de figues ou un trait d'eau-de-vie (repère du manuel). Voir le [fiadone](fiche:fiadone).
 
 ## Vocabulaire
 
@@ -69,7 +69,7 @@ Vins blancs corses (vermentinu), muscat du Cap Corse au dessert (repère du manu
 
 ## Recettes du manuel
 
-- [Le chapon farci au brocciu](fiche:chapon-brocciu-andrews)
+- [Le fiadone](fiche:fiadone)
 
 ## Voir aussi {.voir}
 

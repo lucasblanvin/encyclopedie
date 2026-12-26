@@ -1008,22 +1008,22 @@ livres:
     chapitres:
     - id: provence
       titre: Provence
-      fiches: [bouillabaisse-passedat, panisses-antoni]
+      fiches: [cuisine-provence, bouillabaisse-passedat, sauce-aioli, daube-provencale, panisses-antoni, tomates-provencale]
     - id: comte-de-nice
       titre: Comté de Nice
-      fiches: []
+      fiches: [cuisine-nice, ratatouille-nicoise, pissaladiere]
     - id: languedoc-roussillon
       titre: Languedoc et Roussillon
-      fiches: []
+      fiches: [cuisine-languedoc-roussillon, brandade-morue]
     - id: dauphine
       titre: Dauphiné
-      fiches: [gratin-dauphinois-gras]
+      fiches: [cuisine-dauphine, gratin-dauphinois-gras]
     - id: savoie
       titre: Savoie
-      fiches: [tartiflette-etchebest, fondue-reblochon-meilleur]
+      fiches: [cuisine-savoie, fondue-reblochon-meilleur, tartiflette-etchebest, diots-vin-blanc, pommes-savoyarde]
     - id: corse
       titre: Corse
-      fiches: [veau-artichauts-risdonne, chapon-brocciu-andrews]
+      fiches: [cuisine-corse, veau-olives-corse, fiadone]
   - id: outre-mer
     titre: L'Outre-mer
     icone: france
@@ -1263,7 +1263,7 @@ livres:
       fiches: [paul-bocuse, freres-troisgros, michel-guerard, alain-chapel]
     - id: chefs-contemporains
       titre: Les contemporains
-      fiches: [joel-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic, raymond-blanc, stephanie-le-quellec, pierre-sang-boyer, yves-camdeborde, christopher-coutanceau, philippe-etchebest, arnaud-lallement, olivier-nasti, romuald-fassenet, olivier-roellinger, christophe-hay, julien-perrodin, cyril-attrazic, christian-constant, michel-bras]
+      fiches: [joel-robuchon, alain-ducasse, pierre-gagnaire, alain-passard, anne-sophie-pic, raymond-blanc, stephanie-le-quellec, pierre-sang-boyer, yves-camdeborde, christopher-coutanceau, philippe-etchebest, arnaud-lallement, olivier-nasti, romuald-fassenet, olivier-roellinger, christophe-hay, julien-perrodin, cyril-attrazic, christian-constant, michel-bras, gerald-passedat, rene-meilleur]
     - id: chefs-nouvelle-generation
       titre: La nouvelle génération
       fiches: [romain-meder, frederic-le-guen-geffroy, claire-vallee, maxime-bouttier, olive-davoux, charlotte-bauduret, florent-ladeyn, francois-xavier-sailly, matthias-marc, baptiste-gautier]

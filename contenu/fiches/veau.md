@@ -225,7 +225,7 @@ Le veau est une viande **maigre** et riche en protéines. Il apporte de la **vit
 
 - [Blanquette de veau à l'ancienne](fiche:blanquette-de-veau)
 - [Sauté de veau Marengo](fiche:saute-veau-marengo)
-- [Veau et artichauts](fiche:veau-artichauts-risdonne)
+- [Veau aux olives à la corse](fiche:veau-olives-corse)
 - [Fond blanc de veau](fiche:fond-blanc-veau) · [Fond brun de veau](fiche:fond-brun-veau) · [Jus de veau](fiche:jus-de-veau)
 
 ## Voir aussi {.voir}

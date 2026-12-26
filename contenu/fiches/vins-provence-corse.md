@@ -70,7 +70,7 @@ D'autres cépages locaux existent : biancu gentile, barbarossa, carcajolo, codiv
 ### La Corse à table
 
 - **Vermentinu** : poissons grillés, langouste, fromage frais de brocciu, beignets de courgette.
-- **Patrimonio rouge** : civet de sanglier, charcuterie corse (lonzu, coppa, figatellu), [veau aux artichauts](fiche:veau-artichauts-risdonne).
+- **Patrimonio rouge** : civet de sanglier, charcuterie corse (lonzu, coppa, figatellu), [veau aux olives](fiche:veau-olives-corse).
 - **Ajaccio, Sartène** : agneau, cabri rôti, fromages de brebis.
 - **Muscat du Cap Corse** : fiadone, desserts aux agrumes, canistrelli.
 

@@ -3,7 +3,7 @@ id: dictionnaire-c
 type: article
 titre: "Dictionnaire : C"
 niveau: CAP
-resume: "Les termes de cuisine de C : 281 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de C : 285 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -28,6 +28,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Caïeu** ou **gousse d'ail** (en : *clove*) : Chacune des parties d'une tête d'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Caillage acide** : Coagulation par un acide, sans présure. → [Le paneer et les fromages frais du monde](fiche:paneer)
 - **Caillé lactique** (en : *lactic curd*) : Caillé obtenu surtout par l'acidification du lait, lent et friable. → [Le brie de Melun (AOP)](fiche:brie-de-melun)
+- **Cailletier** : Variété d'olive de Nice. → [La cuisine du comté de Nice](fiche:cuisine-nice)
 - **Cajun** : Cuisine et mélange d'épices de Louisiane. → [Le piment de Cayenne](fiche:piment-cayenne)
 - **Calibre** (en : *size grade*) : Taille ou poids d'un fruit ou d'un légume, selon une échelle. → [Les familles de légumes](fiche:legumes-familles)
 - **Calibrer** : Mettre à la même taille. → [Tourner les légumes : pommes cocotte, château, anglaise, carottes et navets tournés](fiche:tourner-legumes)
@@ -49,6 +50,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Carbonnade** : Bœuf braisé à la bière. → [Carbonnades flamandes de Gerald Watelet](fiche:carbonnade-watelet)
 - **Carbonnades** : Bœuf braisé à la bière, en Belgique et dans le Nord. → [Gerald Watelet](fiche:gerald-watelet)
 - **Carcasse** (en : *carcass*) : Squelette de la volaille après découpe. → [Fond blanc de volaille](fiche:fond-blanc-volaille), [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
+- **Cargolade** : Escargots grillés sur sarments. → [La cuisine du Languedoc et du Roussillon](fiche:cuisine-languedoc-roussillon)
 - **Carnassier** : Poisson prédateur. → [Brochet au beurre blanc](fiche:brochet-beurre-blanc), [Christophe Hay](fiche:christophe-hay)
 - **Carpaccio** : Tranches très fines de produit cru. → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
 - **Carré** : Série de côtes avec la noix. → [Préparer un carré, une selle, une côte de bœuf](fiche:preparer-carres-selles)
@@ -190,7 +192,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Confit** : Viande cuite et gardée dans sa graisse. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [La cuisine du Périgord et du Quercy](fiche:cuisine-perigord-quercy), [Parmentier de confit de canard](fiche:parmentier-confit-canard), [Préparer un canard : magrets, cuisses, aiguillettes, carcasse](fiche:preparer-canard)
 - **Conformation** (en : *conformation*) : Développement musculaire de la carcasse. → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Congélation assainissante** : Congélation qui tue les parasites. → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
-- **Consommé** (en : *consommé*) : Bouillon clarifié. → [Le consommé blanc et le consommé clarifié](fiche:consomme), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Les potages : familles, règles et service](fiche:potages-classification)
+- **Consommé** (en : *consommé*) : Bouillon clarifié. → [Le consommé blanc et le consommé clarifié](fiche:consomme), [La gelée ordinaire et la clarification](fiche:gelees-clarification), [Pommes savoyarde](fiche:pommes-savoyarde), [Les potages : familles, règles et service](fiche:potages-classification)
 - **Consommé double** : Bouillon clarifié très concentré. → [Soupe aux truffes noires VGE (Paul Bocuse)](fiche:soupe-vge-bocuse)
 - **Contamination croisée** : Présence non voulue d'un allergène par contact. → [Les allergènes en cuisine : servir un client allergique](fiche:allergenes-en-cuisine), [Les microbes et les dangers alimentaires](fiche:dangers-alimentaires), [La marche en avant et l'organisation des locaux](fiche:marche-en-avant), [Les 14 allergènes à déclaration obligatoire](fiche:quatorze-allergenes)
 - **Conti** : Apprêt aux lentilles. → [Potage Conti aux lentilles](fiche:potage-conti)
@@ -239,6 +241,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Crème catalane** : Cousine espagnole liée à la fécule. → [Crème brûlée](fiche:creme-brulee)
 - **Crème d'amande** : Beurre, sucre, poudre d'amande et œufs. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane)
 - **Crème épaisse** (en : *thick cream, crème fraîche*) : Crème maturée par des ferments lactiques. → [Le lait et les crèmes](fiche:lait-creme)
+- **Crème fleurette** : Crème liquide. → [Gratin dauphinois](fiche:gratin-dauphinois-gras)
 - **Crème mousseline** : Crème pâtissière enrichie de beurre. → [Le fraisier](fiche:fraisier)
 - **Crème mousseuse** : Crème fouettée souple. → [Bavarois et mousses](fiche:bavarois-mousses)
 - **Crème pâtissière** : Crème de lait, jaunes, sucre et amidon (farine ou poudre à crème), cuite jusqu'à ébullition. → [Crème pâtissière et ses dérivées](fiche:creme-patissiere)
@@ -268,6 +271,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Croûter** : Laisser sécher en surface avant cuisson. → [Macaron Infiniment chocolat de Pierre Hermé](fiche:macaron-infiniment-chocolat-herme)
 - **Croûtons** : Petits morceaux de pain dorés au beurre ou à l'huile, servis avec potages ou garnitures. → [Potage Crécy](fiche:potage-crecy), [Les garnitures et appellations classiques](fiche:garnitures-classiques)
 - **Croûtons en cœur** : Pain de mie frit taillé en cœur. → [Sauté de veau Marengo](fiche:saute-veau-marengo)
+- **Crozets** : Petites pâtes carrées. → [La cuisine de Savoie](fiche:cuisine-savoie), [René et Maxime Meilleur](fiche:rene-meilleur)
 - **Cuajo vegetal** : Présure végétale. → [La torta del Casar (AOP)](fiche:torta-del-casar)
 - **Cucurbitacées** (en : *cucurbits, gourd family*) : Famille des courges, concombres, melons et pastèques. → [Les courges](fiche:courges-produit), [Les légumes-fruits : tomate, aubergine, poivron, courgette, concombre](fiche:legumes-fruits)
 - **Cucurbitacines** (en : *cucurbitacins*) : Substances amères et toxiques de certaines courges. → [Les courges](fiche:courges-produit)

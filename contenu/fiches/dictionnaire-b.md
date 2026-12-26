@@ -3,7 +3,7 @@ id: dictionnaire-b
 type: article
 titre: "Dictionnaire : B"
 niveau: CAP
-resume: "Les termes de cuisine de B : 147 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de B : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -117,7 +117,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Botulisme** : Intoxication grave par la toxine d'une bactérie qui se développe sans air. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire), [Les procédés de conservation](fiche:procedes-conservation), [Sel, nitrite et sécurité en charcuterie](fiche:sel-nitrite)
 - **Bouchon** : Petit restaurant lyonnais traditionnel. → [La cuisine lyonnaise, de Bresse et des Dombes](fiche:cuisine-lyonnaise)
 - **Bouchot** : Pieu planté en mer sur lequel on élève les moules. → [Mouclade charentaise](fiche:mouclade)
+- **Bouille-abaisse** : Graphie ancienne, « quand ça bout, on abaisse » le feu. → [Gérald Passedat](fiche:gerald-passedat)
 - **Bouillon** (en : *broth*) : Liquide de cuisson aromatique, souvent servi tel quel. → [Bouillon de légumes aromatique](fiche:bouillon-legumes)
+- **Bouitte** : Petite maison, en savoyard. → [René et Maxime Meilleur](fiche:rene-meilleur)
 - **Boulgour** (en : *bulgur*) : Blé concassé précuit. → [Cuire les céréales et les graines : couscous, boulgour, quinoa, polenta, sarrasin, épeautre](fiche:cereales-graines-cuisson), [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Bouquet garni** : Fagot d'herbes ficelé. → [Le bouquet garni et les fines herbes](fiche:bouquet-garni), [Les mélanges français (quatre-épices, herbes de Provence, bouquet garni…)](fiche:melanges-france), [Salmis de magrets de canard](fiche:salmis-magrets)
 - **Bouquet**, **sommité** (en : *floret*) : Petite partie de la tête d'un chou-fleur ou d'un brocoli. → [Les choux](fiche:choux)
@@ -132,7 +134,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Braise** : Bois ou charbon incandescent, sans flamme. → [La cuisine au feu de bois et à la braise](fiche:cuisine-au-feu)
 - **Braiser** : Cuire longuement, à couvert, avec peu de liquide ([braiser](fiche:braiser)). → [Braiser à brun, à blanc, à court mouillement](fiche:braiser)
 - **Braisière** : Récipient à couvercle pour braiser. → [Braiser à brun, à blanc, à court mouillement](fiche:braiser)
-- **Brandade** (en : *brandade*) : Morue pilée à l'huile d'olive et au lait. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
+- **Brandade** (en : *brandade*) : Morue émulsionnée à l'huile et au lait. → [Brandade de morue](fiche:brandade-morue), [La cuisine du Languedoc et du Roussillon](fiche:cuisine-languedoc-roussillon), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Brasserie** : Restaurant servant en continu des plats simples. → [Philippe Etchebest](fiche:philippe-etchebest)
 - **Brassicacées** ou **crucifères** (en : *brassicas, crucifers*) : Famille du chou, du navet, du radis. → [Les choux](fiche:choux)
 - **Bréchet** (en : *keel bone*) : Os en V à l'avant du blanc. → [Habiller et brider une volaille : flamber, vider, brider](fiche:habiller-decouper-volaille), [Les volailles : poulet, poularde, chapon, pintade, canard, oie, dinde, pigeon, caille, lapin](fiche:les-volailles)
@@ -144,6 +146,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Brioche à tête** : Brioche parisienne à petite tête. → [Brioches et pains au lait : les pâtes levées sucrées](fiche:brioches-pains-au-lait)
 - **Brionnais** : Pays voisin du Charolais. → [Le charolais (AOP)](fiche:charolais-fromage)
 - **Brix** : Mesure de la teneur en sucre. → [Sirops, cuisson du sucre et caramel](fiche:sirops-caramel)
+- **Brocciu** : Fromage frais de lactosérum de brebis ou de chèvre. → [La cuisine corse](fiche:cuisine-corse), [Fiadone](fiche:fiadone)
 - **Brodo** : Bouillon. → [L'Italie](fiche:italie)
 - **Bromélaïne** (en : *bromelain*) : Enzyme de l'ananas qui coupe les protéines. → [Les fruits exotiques, la figue et les melons](fiche:fruits-exotiques-produit), [Préparer les fruits : ananas, mangue, grenade, passion, kiwi, agrumes, fruits à noyau](fiche:preparer-fruits)
 - **Brouiller** : Cuire des œufs battus en remuant. → [Œufs brouillés](fiche:oeufs-brouilles)

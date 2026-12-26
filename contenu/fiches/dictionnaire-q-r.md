@@ -3,7 +3,7 @@ id: dictionnaire-q-r
 type: article
 titre: "Dictionnaire : Q à R"
 niveau: CAP
-resume: "Les termes de cuisine de Q à R : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de Q à R : 112 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -48,7 +48,9 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Raphia** (en : *raffia*) : Fibre de palmier pour lier. → [Le banon (AOP)](fiche:banon)
 - **Ras el hanout** : « Tête de la boutique », mélange d'épices. → [Le Maroc](fiche:maroc), [Les mélanges du Maghreb, du Moyen-Orient et d'Éthiopie (ras el hanout, za'atar, baharat, dukkah, berbéré…)](fiche:melanges-orient-maghreb), [Le ras el hanout](fiche:ras-el-hanout)
 - **Ratafia** : Vin de liqueur (moût de raisin et eau-de-vie). → [La cuisine de Champagne et des Ardennes](fiche:cuisine-champagne-ardennes)
+- **Ratatouille** : Ragoût de légumes du soleil. → [Ratatouille niçoise](fiche:ratatouille-nicoise)
 - **Ravigote** : Vinaigrette aux câpres et aux herbes. → [Les sauces froides classiques : gribiche, ravigote, Cumberland, raifort](fiche:sauces-froides-classiques)
+- **Raviole** : Petit carré de pâte farci de fromage. → [La cuisine du Dauphiné](fiche:cuisine-dauphine)
 - **Rayer** : Dessiner à la pointe du couteau sur la dorure. → [Pains aux raisins, chaussons aux pommes et palmiers](fiche:viennoiseries-feuilletees)
 - **Rayon** : Plaque d'alvéoles de cire. → [Le miel](fiche:le-miel)
 - **Re-blocher** : Traire une seconde fois (savoyard). → [Le reblochon ou reblochon de Savoie (AOP)](fiche:reblochon)
@@ -117,6 +119,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Rôtir** : Cuire au four ou à la broche, à feu vif, avec de la matière grasse, en arrosant. → [Rôtir au four et à la broche](fiche:rotir)
 - **Rôtisseur** : Cuisinier spécialiste des rôtis (dans la brigade, le chef de partie rôtisseur). → [Alain Passard](fiche:alain-passard), [Rôtir au four et à la broche](fiche:rotir)
 - **Rouelle** : Tranche ronde. → [Oignons rouges en pickles](fiche:oignons-rouges-pickles)
+- **Rouille** : Sauce à l'ail, au piment et au safran servie avec la bouillabaisse (repère du manuel). → [Bouillabaisse classique de Gérald Passedat](fiche:bouillabaisse-passedat)
 - **Rouissage** : Trempage qui fait pourrir la peau des baies pour faire le poivre blanc. → [Le poivre de Penja (IGP)](fiche:poivre-penja), [Les poivres](fiche:poivres)
 - **Roulade** : Grande pièce farcie et roulée. → [Paupiettes, roulades et rôtis farcis : rouler, farcir, crépine](fiche:paupiettes-roulades)
 - **Rouler** : Replier l'omelette en cigare. → [Omelette aux fines herbes](fiche:omelette-fines-herbes)

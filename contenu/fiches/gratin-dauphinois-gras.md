@@ -1,87 +1,176 @@
 ---
 id: gratin-dauphinois-gras
 type: recette
-titre: Gratin dauphinois du Per'Gras
+charte: 2
+titre: "Gratin dauphinois"
 niveau: CAP
 difficulte: 1
-resume: Pommes de terre anciennes émincées finement et non rincées, en couches salées et poivrées dans un plat frotté d'ail et beurré, couvertes de lait entier et de crème ; 20 minutes à 180 °C puis environ 20 minutes à 160 °C. Sans fromage, sans muscade. Recette fidèle de Laurent Gras (Chez le Per'Gras, Grenoble).
-saisons: [automne, hiver, toute-annee]
+badges: [examen]
+fidelite: reference
+resume: "Le gratin dauphinois du Guide Hachette des Vins : pommes de terre farineuses en fines rondelles, non lavées après la coupe, précuites 10 minutes dans le lait cru bouilli à l'ail, puis versées dans un plat beurré, arrosées de crème fleurette, parsemées de beurre et cuites 1 h 30 à 170 °C. Sans fromage."
+saisons: [toute-annee]
 allergenes: [lait]
-classement: France › Savoie et Dauphiné › Garnitures › Toute l'année
-tags: [dauphine, grenoble, gratin, pommes-de-terre, creme, garniture]
+classement: "France › Le Sud-Est et la Corse › Dauphiné › Toute l'année"
+tags: [gratin dauphinois, pommes de terre, lait, crème, ail, Dauphiné, garniture]
 recette:
-  rendement: {valeur: 4, unite: couverts}
-  grammage: environ 200 g de pommes de terre par couvert
-  temps_actif: 20
-  temps_total: 60
-  materiel: [Plat à gratin en fonte si possible, mandoline ou couteau, éplucheur, casserole]
+  rendement:
+    valeur: 6
+    unite: couverts
+  grammage: 250 grammes de pommes de terre par personne
+  temps_actif: 25
+  temps_total: 115
+  materiel:
+  - Mandoline ou couteau
+  - Marmite
+  - Grand plat à gratin
+  - Four
   ingredients:
-    - groupe: Gratin
-      items:
-        - {id: pdt, nom: "Pommes de terre de variété ancienne (conseil du maraîcher)", qte: 800, unite: g}
-        - {id: ail, nom: Gousse d'ail, qte: 1, unite: pièce}
-        - {id: lait, nom: Lait entier, qte: 50, unite: cL}
-        - {id: creme, nom: Crème liquide entière, qte: 50, unite: cL}
-        - {id: beurre, nom: Noix de beurre, qte: 1, unite: pièce}
-        - {id: sel, nom: Sel et poivre, unite: PM}
+  - groupe: Gratin
+    items:
+    - id: pdt
+      nom: Pommes de terre farineuses
+      qte: 1.5
+      unite: kg
+    - id: ail
+      nom: Grosses gousses d'ail
+      qte: 5
+      unite: pièces
+    - id: lait
+      nom: Lait cru
+      qte: 1
+      unite: L
+    - id: creme
+      nom: Crème fleurette
+      qte: 30
+      unite: cL
+    - id: beurre
+      nom: Beurre mou
+      qte: 100
+      unite: g
+    - id: muscade
+      nom: Une bonne pincée de muscade (facultatif)
+      unite: PM
+    - id: sel
+      nom: Sel, poivre
+      unite: PM
   phases:
-    - titre: Préparer
-      etapes:
-        - Préchauffer le four à 160 °C.
-        - "Éplucher et laver [[pdt]] de pommes de terre, puis les émincer finement (à la mandoline si on la maîtrise). Ne pas les rincer ensuite."
-        - "Peler [[ail]] gousse d'ail, en frotter le plat, puis écraser le reste dans [[lait]] de lait. Beurrer le plat avec [[beurre]] noix de beurre."
-    - titre: Monter
-      etapes:
-        - "Disposer une première couche de pommes de terre, saler et poivrer. Recommencer couche par couche jusqu'à remplir le plat."
-        - Verser le lait et [[creme]] de crème jusqu'à recouvrir tout juste les pommes de terre.
-    - titre: Cuire
-      etapes:
-        - "Cuire 20 min à 180 °C, puis environ 20 min à 160 °C, en surveillant le dessus pour qu'il ne brûle pas."
-        - "Le gratin est cuit quand une fourchette s'enfonce sans effort dans les pommes de terre. Il est encore meilleur réchauffé."
+  - titre: Tailler
+    etapes:
+    - Éplucher, laver et essuyer [[pdt]] de pommes de terre ; les couper en fines rondelles et ne plus les laver, pour garder leur amidon.
+  - titre: Précuire au lait
+    etapes:
+    - Porter à ébullition [[lait]] de lait dans une marmite avec [[ail]] gousses d'ail hachées, la muscade, du sel et du poivre.
+    - 'Y plonger les pommes de terre et cuire 10 min à feu doux en surveillant : le mélange attache facilement.'
+  - titre: Cuire au four
+    etapes:
+    - Préchauffer le four à 170 °C.
+    - Beurrer un grand plat à gratin avec une partie de [[beurre]] de beurre ; y verser la préparation, arroser de [[creme]] de crème, saler et poivrer légèrement le dessus, parsemer du reste de beurre en flocons.
+    - Enfourner à mi-hauteur 1 h 30 ; servir en accompagnement d'une viande ou d'une volaille.
+  progression:
+  - debut: 0
+    duree: 20
+    tache: Éplucher, tailler sans laver
+  - debut: 20
+    duree: 15
+    tache: Lait bouilli à l'ail, précuire 10 min
+  - debut: 35
+    duree: 5
+    tache: Plat beurré, crème, flocons de beurre
+  - debut: 40
+    duree: 90
+    tache: 1 h 30 à 170 °C
 ---
-**Recette fidèle de Laurent Gras**, du restaurant « Chez le Per'Gras », sur les hauteurs de Grenoble, une institution où le gratin dauphinois est à la carte depuis 125 ans. Publiée dans « Le gratin dauphinois, le plat emblématique du Dauphiné » (*Mon séjour en montagne*). Le texte est réécrit avec nos mots ; ingrédients, proportions, temps et températures sont les siens. La source ne donne pas le nombre de parts : 800 g de pommes de terre font environ 4 couverts en garniture.
+**Recette de référence** du *Guide Hachette des Vins* (rubrique « Cuisine et vins », *Hachette Vins*), l'éditeur du guide des vins. Le texte est réécrit ; ingrédients, quantités et temps sont les siens. La province est présentée dans [La cuisine du Dauphiné](fiche:cuisine-dauphine).
 
 ## Histoire {.histoire}
 
-Le gratin dauphinois apparaît pour la première fois par écrit le 12 juillet 1788 : le duc de Clermont-Tonnerre, lieutenant général du Dauphiné, le sert lors d'un dîner offert aux officiers municipaux de Gap. Le directeur du Musée dauphinois rappelle qu'on ne sait pas si c'était bien un gratin de pommes de terre. La tradition est formelle sur un point : **pas de fromage**, qui en ferait un gratin savoyard, et pas d'œufs. La muscade divise : Laurent Gras n'en met pas.
+- **Le gratin dauphinois** apparaît dans les textes en 1788, servi à Gap (repère du manuel) ; en Dauphiné, il se fait **sans fromage** et sans œuf.
+- **Escoffier** en donne une version à l'œuf battu et au gruyère (n° 2222), plus proche de ce que le Dauphiné appelle un gratin savoyard ; ses **pommes savoyarde** (n° 2242) remplacent le lait par du consommé (voir [Les pommes savoyarde](fiche:pommes-savoyarde)).
+- **Le sommelier** d'Hachette Vins conseille un blanc frais et structuré de Savoie (chignin-bergeron, roussette), ou un rouge souple si le gratin accompagne un rôti.
 
-## La science {.science}
+## Pourquoi ça marche {.science}
 
-Ne pas rincer les rondelles garde l'amidon de surface : en cuisant, il épaissit le lait et la crème et lie le gratin, qui doit être fondant tout en se tenant à la coupe. L'ail frotté sur le plat parfume sans dominer. Le départ à 180 °C lance la cuisson, puis le four plus doux évite que la crème ne tourne et que le dessus ne brûle. Voir [les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons).
+- **L'amidon gardé** (pommes de terre non lavées) épaissit le lait et la crème : le gratin se tient sans fromage ni œuf.
+- **La précuisson au lait** lance la cuisson et libère l'amidon dans le lait.
+- **Four doux et long** : les pommes de terre confisent dans la crème, le dessus dore lentement.
 
-## Le mot du chef {.chef}
+## Points critiques d'hygiène {.hygiene}
 
-Laurent Gras dit que le gratin de sa grand-mère était imbattable parce qu'elle coupait les pommes de terre à la main, au couteau. Le chef deux étoiles Christophe Aribert (Les Terrasses d'Uriage) résume la règle du fromage à sa façon : celui qui en ajoute est savoyard, et fait une tartiflette.
+| Point | Règle | Pourquoi et source |
+| --- | --- | --- |
+| Viandes, volailles, charcuteries crues | Au froid entre 0 et +4 °C, cuites à cœur | Arrêté du 21 décembre 2009 |
+| Plats préparés d'avance | Refroidis de +63 °C à moins de +10 °C en moins de 2 h, réchauffés à +63 °C en moins d'1 h | Arrêté du 21 décembre 2009 ; guide PMS (2021) |
+| Maintien au chaud | +63 °C au moins | Arrêté du 21 décembre 2009 |
+| Lait cru | Porté à ébullition : la cuisson le rend sûr | Prudence |
+| Plat préparé d'avance | Refroidi vite, réchauffé à cœur | Arrêté du 21 décembre 2009 |
+| Allergènes | Lait | Règlement (UE) n° 1169/2011 |
 
-## Astuces {.astuce}
+## Critères de réussite {.criteres}
 
-- Des tranches fines et régulières : elles cuisent en même temps.
-- Un plat en fonte garde la chaleur et dore le fond.
-- Le gratin se prépare à l'avance : il est meilleur réchauffé.
+- **Pommes de terre** fondantes, crémeuses, qui se tiennent à la coupe.
+- **Dessus** doré, nappé.
+- **Goût** d'ail discret, de crème et de pomme de terre.
 
-## Hygiène {.hygiene}
+## Dressage {.dressage}
 
-Plat à base de lait et de crème : s'il n'est pas servi aussitôt, le refroidir rapidement (moins de +10 °C en moins de 2 h), le garder entre 0 et +3 °C et le réchauffer à cœur. Voir [les températures réglementaires](fiche:temperatures-reglementaires).
+- En accompagnement d'une viande rôtie ou d'une volaille, servi dans son plat (Hachette Vins).
+
+## Conservation {.conservation}
+
+- **2 jours au froid** ; réchauffé au four à cœur (repère du manuel).
 
 ## Adaptations {.adaptations}
 
-- **Sans lactose** : lait et crème végétaux (avoine, soja) et matière grasse végétale ; la texture change.
-- **Végétarien, sans gluten, halal** : la recette l'est naturellement.
+- **Sans muscade**, comme beaucoup de Dauphinois (la source la donne facultative).
+- **À l'avance** : cuit la veille, il se tranche en parts nettes, réchauffées au four (repère du manuel).
 
-## À retenir {.retenir}
+## Rien ne se perd {.antigaspi}
 
-| Point | Repère |
-| --- | --- |
-| Pommes de terre | 800 g émincées finement, jamais rincées |
-| Liquide | 50 cL de lait entier, 50 cL de crème, à hauteur |
-| Plat | Frotté d'ail et beurré |
-| Cuisson | 20 min à 180 °C, puis environ 20 min à 160 °C |
-| Interdits | Fromage, œufs |
+- **Lait de cuisson en trop** : un potage aux pommes de terre.
+- **Reste de gratin** : poêlé en galette.
+
+## Erreurs fréquentes {.erreurs}
+
+| Erreur | Cause | Comment l'éviter | Comment rattraper |
+| --- | --- | --- | --- |
+| Gratin liquide | Pommes de terre lavées après coupe | Ne pas laver | Prolonger la cuisson |
+| Lait tourné ou brûlé au fond | Feu trop fort pendant la précuisson | Feu doux, remuer | — |
+| Pommes de terre fermes | Variété à chair ferme | Variété farineuse | — |
 
 ## À savoir pour l'examen {.examen}
 
-Le gratin dauphinois fait partie des cuissons de pommes de terre du CAP. Retenir : rondelles non lavées, plat aillé et beurré, lait et crème, sans fromage, four doux, cuisson vérifiée à la pointe du couteau.
+- Tailler des pommes de terre, conduire un gratin.
+
+## Questions possibles du jury {.jury}
+
+- **Pourquoi ne pas laver les pommes de terre après la coupe ?** Pour garder leur amidon, qui lie le gratin.
+- **Met-on du fromage dans le gratin dauphinois ?** Non, en Dauphiné il se fait sans fromage.
+
+## Compléments du manuel {.complements}
+
+- **Fiche réécrite** : l'ancienne version reposait sur une source qui n'est plus retenue.
+
+## Vocabulaire
+
+- **Dauphinoise** : cuite au lait et à la crème, à l'ail.
+- **Amidon** : sucre complexe de la pomme de terre, qui épaissit en cuisant.
+- **Crème fleurette** : crème liquide.
+
+## Voir aussi {.voir}
+
+- [Les cuissons des pommes de terre](fiche:pommes-de-terre-cuissons) · [Les taillages des pommes de terre](fiche:taillages-pommes-de-terre) · [Les pommes savoyarde](fiche:pommes-savoyarde) · [La cuisine du Dauphiné](fiche:cuisine-dauphine)
+
+## À retenir {.retenir}
+
+| Point | À retenir |
+| --- | --- |
+| Pommes de terre | 1,5 kg farineuses, en fines rondelles, non lavées |
+| Précuisson | 10 min dans 1 L de lait bouilli à l'ail |
+| Four | Plat beurré, 30 cL de crème, flocons de beurre |
+| Cuisson | 1 h 30 à 170 °C |
+| Règle | Sans fromage |
 
 ## Sources {.sources}
 
-- Laurent Gras (Chez le Per'Gras, Grenoble), recette du gratin dauphinois, dans « Le gratin dauphinois, le plat emblématique du Dauphiné », *Mon séjour en montagne* : ingrédients, quantités, températures et méthode ; propos de Christophe Aribert et d'Olivier Cogne (Musée dauphinois).
+- *Hachette Vins* (*Guide Hachette des Vins*), « Gratin dauphinois », rubrique Cuisine et vins : pour 6, ingrédients, étapes, temps et température ; conseil du sommelier (vin de Savoie, roussette-de-savoie, saint-pourçain, côtes-d'auvergne).
+- A. Escoffier, *A Guide to Modern Cookery*, n° 2222 et n° 2242 ; Project Gutenberg n° 71395.

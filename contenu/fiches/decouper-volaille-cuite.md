@@ -76,7 +76,6 @@ tags: [volaille, découper, poulet rôti, canard, guéridon, service, repos]
 ## Recettes d'application {.application}
 
 - [Rôtir](fiche:rotir) : rôtir avant de découper.
-- [Le chapon farci](fiche:chapon-brocciu-andrews) : volaille de fête.
 - [Le confit de canard](fiche:confit-canard-martini) : cuisses de canard.
 - [Poêler](fiche:poeler) : volaille poêlée.
 

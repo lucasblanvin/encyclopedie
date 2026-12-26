@@ -72,7 +72,6 @@ tags: [artichaut, fond d'artichaut, poivrade, tourner, citronner, blanc, barigou
 
 ## Recettes d'application {.application}
 
-- [Le veau aux artichauts](fiche:veau-artichauts-risdonne) : artichauts tournés.
 - [Les garnitures classiques](fiche:garnitures-classiques) : fonds d'artichaut en garniture.
 - [La salade d'asperges d'Yves Camdeborde](fiche:salade-asperges-camdeborde) : légumes printaniers crus.
 

@@ -3,7 +3,7 @@ id: dictionnaire-m
 type: article
 titre: "Dictionnaire : M"
 niveau: CAP
-resume: "Les termes de cuisine de M : 148 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de M : 151 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -15,6 +15,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 ## M
 
 - **Macaron** : Petit gâteau de meringue aux amandes, en deux coques garnies. → [Pierre Hermé](fiche:pierre-herme)
+- **Macaronade** : Macaronis au jus de daube. → [Daube provençale et sa macaronade](fiche:daube-provencale)
 - **Macaronner** : Faire retomber la pâte à la maryse. → [Macaron Infiniment chocolat de Pierre Hermé](fiche:macaron-infiniment-chocolat-herme)
 - **Macédoine** : Dés de 4 à 5 mm de côté ; aussi le mélange de légumes taillés ainsi. → [Les desserts de fruits : macédoine, fruits au four, Mont-Blanc](fiche:desserts-de-fruits), [Les taillages des légumes](fiche:taillages-legumes)
 - **Macération** : Plante trempée à froid. → [Les infusions et tisanes](fiche:infusions-tisanes)
@@ -125,8 +126,8 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Monofloral** : Issu surtout d'une plante. → [Le miel](fiche:le-miel)
 - **Mont-Blanc** : Purée de marrons en vermicelles et Chantilly. → [Les desserts de fruits : macédoine, fruits au four, Mont-Blanc](fiche:desserts-de-fruits)
 - **Montbéliarde** : Race laitière de l'Est de la France. → [Le morbier (AOP)](fiche:morbier)
-- **Monter** : Fouetter pour incorporer de l'air ; ou incorporer du beurre. → [La sauce hollandaise et ses dérivées](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
-- **Monter au beurre** : Incorporer du beurre froid au fouet. → [Escargots de Bourgogne façon meurette](fiche:escargots-meurette-pelletier), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Poulet au vin jaune et aux morilles de Romuald Fassenet](fiche:poulet-vin-jaune-fassenet)
+- **Monter** : Fouetter pour incorporer de l'air ; ou incorporer du beurre. → [Aïoli](fiche:sauce-aioli), [La sauce hollandaise et ses dérivées](fiche:sauce-hollandaise), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
+- **Monter au beurre** : Incorporer du beurre froid hors du feu. → [Diots au vin blanc](fiche:diots-vin-blanc), [Escargots de Bourgogne façon meurette](fiche:escargots-meurette-pelletier), [Réduire, monter au beurre, lier à la crème](fiche:monter-au-beurre-reduire), [Poulet au vin jaune et aux morilles de Romuald Fassenet](fiche:poulet-vin-jaune-fassenet)
 - **Monts de Flandre** : Collines du nord de la Flandre française. → [Florent Ladeyn](fiche:florent-ladeyn)
 - **Morceaux du boucher** (en : *butcher's cuts*) : Petites pièces très goûteuses (onglet, hampe, araignée). → [Les viandes de boucherie : catégories, classement, signes de qualité, maturation, origine](fiche:viandes-boucherie)
 - **Morfil** : Bavure de métal formée pendant l'affûtage. → [Affûter et entretenir ses couteaux](fiche:affuter-couteaux)
@@ -134,13 +135,15 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Morille** (en : *morel*) : Champignon de printemps à chapeau alvéolé. → [Les champignons sauvages : cèpes, girolles, morilles… et la sécurité](fiche:champignons-sauvages-produit)
 - **Mornay** : Béchamel au fromage. → [Chicons au gratin](fiche:chicons-au-gratin), [Œufs à la florentine](fiche:oeufs-florentine)
 - **Morteau** : Saucisse fumée du Haut-Doubs, IGP. → [Saucisse de Morteau briochée aux morilles](fiche:morteau-briochee-morilles)
-- **Morue** (en : *salt cod*) : Cabillaud salé. → [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
+- **Mortier** : Récipient où l'on pile au pilon. → [Aïoli](fiche:sauce-aioli)
+- **Morue** (en : *salt cod*) : Cabillaud salé et séché. → [Brandade de morue](fiche:brandade-morue), [Poissons salés, séchés, fumés et marinés : morue, haddock, saumon fumé, harengs, anchois](fiche:poissons-transformes-produit)
 - **Mou** : Poumon. → [Préparer les abats rouges : foie, rognons, cœur, langue, joues](fiche:preparer-abats-rouges)
 - **Mouclade** : Moules à la crème, souvent au curry. → [La cuisine du Poitou et des Charentes](fiche:cuisine-poitou-charentes), [Mouclade charentaise](fiche:mouclade)
 - **Mouillement** : Liquide de cuisson. → [Braiser à brun, à blanc, à court mouillement](fiche:braiser)
 - **Mouiller** (en : *to add liquid*) : Ajouter un liquide. → [Les roux (blanc, blond, brun)](fiche:roux)
 - **Mouillette** : Bâtonnet de pain. → [Œufs en cocotte à la crème](fiche:oeufs-cocotte-creme)
 - **Moulage à la louche** : Caillé déposé à la louche dans les moules. → [Le pouligny-saint-pierre (AOP)](fiche:pouligny-saint-pierre)
+- **Moule à manqué** : Moule rond à bords hauts. → [Fiadone](fiche:fiadone)
 - **Moulin** : Lieu où l'on fait l'huile. → [L'huile d'olive et ses AOP françaises](fiche:huile-olive)
 - **Moulin à légumes** : Ustensile à grille pour écraser. → [Les purées de légumes : pomme de terre, céleri, carotte, petits pois, mousselines](fiche:purees-legumes)
 - **Mouliné** : Haché fin et lubrifié (niveau 5). → [Les textures modifiées : cuisiner pour la dysphagie](fiche:textures-modifiees)

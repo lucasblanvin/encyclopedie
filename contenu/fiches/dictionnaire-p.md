@@ -3,7 +3,7 @@ id: dictionnaire-p
 type: article
 titre: "Dictionnaire : P"
 niveau: CAP
-resume: "Les termes de cuisine de P : 250 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de P : 260 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -30,11 +30,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Paloise** : Béarnaise à la menthe. → [La sauce béarnaise et ses dérivées](fiche:sauce-bearnaise)
 - **Palomino** : Cépage principal des vins de Jerez. → [Le vinaigre de Xérès (Vinagre de Jerez, AOP)](fiche:vinaigre-xeres)
 - **Paludier** : Récoltant de sel des marais de l'Atlantique. → [La fleur de sel et les sels de l'Atlantique et de Camargue (IGP)](fiche:fleur-de-sel-guerande)
+- **Pan bagnat** : Pain rond garni de salade niçoise. → [La cuisine du comté de Nice](fiche:cuisine-nice)
 - **Panade** : Mélange d'eau, de beurre et de farine desséché. → [Éclairs au chocolat et au café](fiche:eclairs), [Gougères au gruyère (Thomas Keller)](fiche:gougeres-keller), [Pâte à choux](fiche:pate-a-choux), [Pâté grand-mère de Gilles et Nicolas Vérot](fiche:pate-grand-mere-verot)
 - **Panch phoron** : Mélange bengali de cinq graines. → [La nigelle](fiche:nigelle), [Le panch phoron](fiche:panch-phoron)
 - **Paneer** : Fromage frais indien pressé. → [Le paneer et les fromages frais du monde](fiche:paneer)
 - **Paner** : Enrober de farine, d'œuf battu (anglaise) puis de chapelure avant de cuire. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober), [Costoletta alla milanese](fiche:costoletta-milanese)
 - **Paner à l'anglaise** : Farine, œuf battu, chapelure. → [Les appareils à croquettes, à soufflés et à beignets](fiche:appareils-croquettes-souffles)
+- **Panisse** : Frite de farine de pois chiche. → [Panisses de Marseille d'Antonio Antoni](fiche:panisses-antoni)
 - **Panko** : Chapelure japonaise en grosses miettes. → [Paner et enrober : farine, anglaise, milanaise, pâtes à frire, tempura](fiche:paner-enrober)
 - **Pans de bois** : Maisons à colombages du vieux Troyes. → [Baptiste Gautier](fiche:baptiste-gautier)
 - **Panse, bonnet, feuillet, caillette** : Les quatre estomacs du bœuf. → [Tripes à la mode de Caen](fiche:tripes-mode-caen)
@@ -62,6 +64,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pasteurisation** : Traitement thermique modéré qui réduit fortement le nombre de microbes. → [Pasteuriser et refroidir sous vide : couples temps-température, durées de vie](fiche:pasteuriser-sous-vide)
 - **Pasteuriser** (en : *to pasteurize*) : Chauffer pour détruire les microbes sans cuire. → [Faire des glaces et des sorbets](fiche:faire-glaces-sorbets), [Le lait et les crèmes](fiche:lait-creme)
 - **Pastillage** : Pâte de sucre glace et de gélatine (ou gomme), qui durcit en séchant ; sert aux décors. → [Antonin Carême](fiche:antonin-careme), [Pastillage et décors en sucre (filé, caramel, croquembouche)](fiche:pastillage-decors-sucre)
+- **Pastille verte** : Marque du reblochon fermier. → [Fondue de reblochon de René et Maxime Meilleur](fiche:fondue-reblochon-meilleur), [Tartiflette de Philippe Etchebest](fiche:tartiflette-etchebest)
 - **Pastoreo** : Pâturage. → [L'idiazabal (AOP)](fiche:idiazabal)
 - **Pâte à bombe** : Jaunes montés avec un sirop cuit. → [La crème au beurre](fiche:creme-au-beurre), [Pâte à bombe, sabayon, bavarois et appareils à mousse](fiche:pate-bombe-appareils-mousse)
 - **Pâte à brioche** : Pâte levée enrichie d'œufs et de beurre. → [Saucisse de Morteau briochée aux morilles](fiche:morteau-briochee-morilles)
@@ -100,6 +103,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Pédoncule** : Petite queue qui relie le fruit à la plante. → [Le poivre long et le cubèbe](fiche:poivre-long-cubebe), [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments)
 - **Pedro Ximénez (PX)** : Cépage de vins très doux. → [Le vinaigre de Xérès (Vinagre de Jerez, AOP)](fiche:vinaigre-xeres)
 - **Peigne** : Spatule dentée pour faire des stries. → [Les décors en chocolat](fiche:decors-en-chocolat)
+- **Péla** : Plat ancien des Aravis, cuit dans une poêle à long manche. → [Tartiflette de Philippe Etchebest](fiche:tartiflette-etchebest)
 - **Peler** (en : *to skin*) : Retirer la peau. → [Les poissons plats : sole, turbot, barbue, limande, plie, flétan, raie](fiche:poissons-plats-produit)
 - **Peler à vif** (en : *to peel to the flesh*) : Retirer écorce et peau blanche au couteau. → [Les agrumes](fiche:agrumes-produit), [Salade d'asperges vertes, pamplemousse et œuf poché d'Yves Camdeborde](fiche:salade-asperges-camdeborde)
 - **Pelle à brie** (en : *brie shovel*) : Grande pelle perforée pour mouler le caillé. → [Le brie de Meaux (AOP)](fiche:brie-de-meaux)
@@ -160,9 +164,10 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Piquant** : Affiné longtemps. → [Le fromage de Herve (AOP)](fiche:herve)
 - **Piquer** : Introduire de petits lardons en surface. → [Ficeler, barder, larder et piquer une viande](fiche:ficeler-barder-larder), [Les tartes : foncer, cuire, garnir](fiche:tartes-techniques)
 - **Pirão** : Bouillie de farine de manioc cuite dans un bouillon de poisson. → [Le Brésil](fiche:bresil)
+- **Pissala** : Purée d'anchois et de petits poissons salés. → [La cuisine du comté de Nice](fiche:cuisine-nice), [Pissaladière](fiche:pissaladiere)
 - **Pissenlit** (en : *dandelion*) : Feuilles amères de printemps. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages)
 - **Pistoles**, **callets** : Pastilles de chocolat. → [Tempérer le chocolat : tablage, ensemencement, bain-marie](fiche:temperer-chocolat)
-- **Pistou** : Sauce provençale au basilic, sans pignons. → [Le basilic](fiche:basilic)
+- **Pistou** : Sauce provençale au basilic, sans pignons. → [Le basilic](fiche:basilic), [La cuisine de Provence](fiche:cuisine-provence)
 - **Pithiviers** : Feuilleté rond garni de crème d'amande. → [Crème d'amande et frangipane](fiche:creme-amande-frangipane), [La cuisine du Val de Loire](fiche:cuisine-val-de-loire)
 - **Placenta** : Membrane blanche intérieure, la plus piquante. → [Les piments](fiche:les-piments), [Préparer les poivrons et les piments : peler, épépiner, tailler](fiche:preparer-poivrons-piments)
 - **Plágano** : Érable sycomore (*Acer pseudoplatanus*). → [Le cabrales (AOP)](fiche:cabrales)
@@ -187,6 +192,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **POD** : Pouvoir sucrant (saccharose = 100). → [Équilibrer une glace : sucres, extrait sec, PAC et POD](fiche:equilibrer-glaces)
 - **Poêle culottée** : Poêle à surface noircie qui n'attache plus. → [Omelette aux fines herbes](fiche:omelette-fines-herbes)
 - **Poêler** : Cuire au four à couvert, au beurre, sur matignon. → [Poêler : à couvert, au four, sur matignon](fiche:poeler)
+- **Pogne** : Brioche de Romans. → [La cuisine du Dauphiné](fiche:cuisine-dauphine)
 - **Poids brut**, **poids net** : Avant et après préparation. → [Gérer et réduire les pertes](fiche:gerer-les-pertes)
 - **Point de fumée** : Température où une graisse commence à fumer. → [Frire : bains, températures, frites en deux bains, sécurité](fiche:frire), [Les huiles : choisir, cuire, conserver](fiche:les-huiles)
 - **Point focal** : Élément qui attire l'œil. → [Dresser et créer un plat](fiche:dresser-creer-plat)
@@ -198,6 +204,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Poisson plat** (en : *flatfish*) : Poisson à quatre filets. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Poisson rond** (en : *roundfish*) : Poisson à deux filets. → [Les poissons : familles, fraîcheur, étiquette, durabilité](fiche:les-poissons)
 - **Poissonnière** : Marmite longue à grille pour pocher un poisson entier. → [Les court-bouillons et la nage](fiche:court-bouillon-nage)
+- **Poissons de roche** : Rascasse, chapon, vive, congre, grondin, roucaou. → [Bouillabaisse classique de Gérald Passedat](fiche:bouillabaisse-passedat), [Gérald Passedat](fiche:gerald-passedat)
 - **Poivrade** : Sauce brune au poivre pour le gibier. → [Les poivres](fiche:poivres), [Tourner un artichaut : fonds d'artichaut et artichauts poivrade](fiche:tourner-artichauts)
 - **Poivre d'âne** : Sarriette (Provence) ; aussi un fromage de chèvre qui en est couvert. → [La sarriette](fiche:sarriette)
 - **Poivre de Sichuan** : Baie aromatique qui picote la langue. → [Oignons rouges en pickles](fiche:oignons-rouges-pickles)
@@ -253,12 +260,15 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Printanier** : Aux légumes nouveaux. → [Navarin d'agneau printanier](fiche:navarin-printanier)
 - **Prise** : Moment où la confiture gélifie. → [Confiture de fraises, sans pectine ajoutée](fiche:confiture-fraises)
 - **Prise pincée** : Pouce et index pincent la lame au-dessus de la garde. → [Tenir son couteau et sa planche : la base de tous les taillages](fiche:tenue-couteau-planche)
+- **Prisuttu** : Jambon sec corse. → [Veau aux olives à la corse](fiche:veau-olives-corse)
 - **Projeter** : Lancer la pâte sur le plan pour lui donner de la force. → [Tourte de meule d'Éric Kayser, pétrie à la main](fiche:tourte-de-meule-kayser)
+- **Provençale** : Apprêt à la tomate, à l'ail et à l'huile d'olive. → [La cuisine de Provence](fiche:cuisine-provence), [Tomates à la provençale](fiche:tomates-provencale)
 - **Pruine** (en : *bloom*) : Voile cireux blanc sur certaines prunes et le raisin. → [Les fruits à noyau : cerise, abricot, pêche, prune](fiche:fruits-noyau-produit)
 - **Prune d'ente** : Variété de prune séchée en pruneau. → [La cuisine de Gascogne et des Landes](fiche:cuisine-gascogne-landes)
 - **Prunelle** : Petit fruit sauvage du prunellier, très âpre, qui parfume liqueurs et eaux-de-vie. → [Baptiste Gautier](fiche:baptiste-gautier), [La cuisine de Champagne et des Ardennes](fiche:cuisine-champagne-ardennes)
 - **Pseudo-céréale** (en : *pseudocereal*) : Graine utilisée comme une céréale mais d'une autre famille (quinoa, sarrasin, amarante). → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
 - **Pul biber** : Piment en flocons (turc). → [Les piments turcs et d'Alep](fiche:piments-turcs-alep)
+- **Pulenda** : Bouillie de farine de châtaigne. → [La cuisine corse](fiche:cuisine-corse)
 - **Pulpe** : Chair de fruit mixée et tamisée. → [Les pâtes de fruits](fiche:pates-de-fruits)
 - **Pulpo a feira** : Poulpe « à la foire », à la galicienne. → [Le poulpe : attendrir et cuire](fiche:le-poulpe)
 - **Puncher** : Imbiber de sirop. → [Le fraisier](fiche:fraisier)

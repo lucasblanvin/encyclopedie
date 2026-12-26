@@ -3,7 +3,7 @@ id: dictionnaire-s
 type: article
 titre: "Dictionnaire : S"
 niveau: CAP
-resume: "Les termes de cuisine de S : 169 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de S : 171 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -27,7 +27,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Saindoux** : Graisse de porc fondue. → [Arnaud Nicolas](fiche:arnaud-nicolas), [Confits et rillettes : cuire et conserver dans la graisse](fiche:confits-rillettes), [Flammekueche d'Andreas Caminada](fiche:flammekueche-caminada), [La pâte à pâté d'Escoffier (au beurre ou au saindoux)](fiche:pate-a-pate)
 - **Saint-Germain** (en : *Saint-Germain, with peas*) : Apprêt aux petits pois. → [La cuisine d'Île-de-France](fiche:cuisine-ile-de-france), [Les légumineuses sèches (légumes secs)](fiche:legumineuses), [Potage Saint-Germain](fiche:potage-saint-germain)
 - **Saint-Honoré** : Fond de pâte, couronne et choux au caramel, crème Chiboust. → [Religieuses, salambos, Saint-Honoré, profiteroles et chouquettes](fiche:choux-derives)
-- **Saisir** : Colorer rapidement à forte chaleur. → [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson)
+- **Saisir** : Colorer rapidement à forte chaleur. → [Les modes de cuisson : avec et sans brunissement, combinés](fiche:modes-de-cuisson), [Veau aux olives à la corse](fiche:veau-olives-corse)
 - **Saj** : Dôme métallique pour cuire le pain fin. → [Le Liban](fiche:liban)
 - **Salage à sec** : Couvrir de sel pendant quelques heures. → [Confire dans la graisse : canard, gésiers, porc, légumes](fiche:confire)
 - **Salage dans la masse** : Sel mélangé au caillé avant moulage. → [La fourme de Montbrison (AOP)](fiche:fourme-de-montbrison)
@@ -47,7 +47,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Sanshō** : Poivre japonais. → [Le shichimi tōgarashi](fiche:shichimi)
 - **Sanshool** : Molécule du fourmillement. → [Le poivre de Sichuan et le timut](fiche:poivre-sichuan)
 - **Saponine** (en : *saponin*) : Substance amère qui enrobe le quinoa. → [Semoules et graines : couscous, boulgour, polenta, quinoa, sarrasin…](fiche:semoules-graines-produit)
-- **Sarments** : Rameaux de vigne taillés, utilisés comme combustible pour griller. → [La cuisine du Bordelais](fiche:cuisine-bordelais)
+- **Sarments** : Rameaux de vigne taillés, utilisés comme combustible pour griller. → [La cuisine du Bordelais](fiche:cuisine-bordelais), [Diots au vin blanc](fiche:diots-vin-blanc)
 - **Sashimi** : Tranches de poisson cru (Japon). → [Le poisson cru : anisakis, congélation, tartare, carpaccio, sashimi](fiche:poisson-cru)
 - **Satiner** : Plier et étirer le sucre pour qu'il prenne un aspect brillant et nacré. → [Le sucre d'art : coulé, tiré, soufflé, isomalt](fiche:sucre-tire-souffle-coule)
 - **Saturé** : Acide gras stable, solide à froid. → [Les huiles du monde : sésame, moutarde, coco, palme, avocat, beurre de karité](fiche:huiles-du-monde)
@@ -65,12 +65,13 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Saumuromètre** : Instrument qui mesure la concentration d'une saumure. → [Salaisons et saumures : saler à sec, saumurer, sécher](fiche:salaisons-saumures)
 - **Saunerie** : Fabrication du sel par ébullition. → [Les sels du monde (Maldon, sel rose, kala namak, sels fumés…)](fiche:sels-du-monde)
 - **Saunf** : Fenouil (hindi). → [Les graines de fenouil](fiche:graines-fenouil)
-- **Sauté** : Ragoût de pièces de viande saisies puis cuites dans une sauce (sauté de veau) ; aussi : cuit à feu vif dans une sauteuse. → [Sauter et sauter-déglacer](fiche:sauter)
+- **Sauté** : Ragoût de pièces de viande saisies puis cuites dans une sauce (sauté de veau) ; aussi : cuit à feu vif dans une sauteuse. → [Veau aux olives à la corse](fiche:veau-olives-corse), [Sauter et sauter-déglacer](fiche:sauter)
 - **Sauter** : Cuire vivement dans peu de matière grasse. → [Crêpes à la normande](fiche:crepes-normandes), [Foie de veau à l'anglaise](fiche:foie-veau-anglaise)
 - **Sauteuse** : Récipient à bords évasés. → [Sauter et sauter-déglacer](fiche:sauter)
 - **Sautoir** : Récipient à bords droits. → [Sauter et sauter-déglacer](fiche:sauter)
 - **Savagnin** : Cépage blanc du Jura. → [Poulet au vin jaune et aux morilles de Romuald Fassenet](fiche:poulet-vin-jaune-fassenet), [Romuald Fassenet](fiche:romuald-fassenet)
 - **Savarin** : Couronne nommée en hommage à Brillat-Savarin. → [Pâte à savarin et pâte à baba](fiche:savarin-baba)
+- **Savoyarde** : Apprêt au fromage et au bouillon, à la mode de Savoie. → [Pommes savoyarde](fiche:pommes-savoyarde)
 - **SBM** : Société des bains de mer de Monaco, propriétaire de l'Hôtel de Paris. → [Alain Ducasse](fiche:alain-ducasse)
 - **Scarpetta** : Le pain qu'on passe dans l'assiette pour saucer. → [L'Italie](fiche:italie)
 - **Schorre** : Partie haute d'un marais littoral, couverte aux grandes marées. → [François-Xavier Sailly](fiche:francois-xavier-sailly)
@@ -117,6 +118,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Soba** : Nouilles de sarrasin. → [Le shichimi tōgarashi](fiche:shichimi)
 - **Sobremesa** : Le temps passé à table après le repas. → [L'Espagne](fiche:espagne)
 - **Socarrat** (en : *socarrat*) : Riz légèrement grillé au fond de la paella. → [L'Espagne](fiche:espagne), [Le riz](fiche:riz-produit)
+- **Socca** : Galette de farine de pois chiche cuite au four. → [La cuisine du comté de Nice](fiche:cuisine-nice), [Panisses de Marseille d'Antonio Antoni](fiche:panisses-antoni)
 - **Socle** : Base épaisse d'une pièce. → [Les pièces artistiques en chocolat](fiche:pieces-chocolat-artistiques)
 - **Soffritto** : Base aromatique d'oignon, carotte, céleri. → [L'Italie](fiche:italie)
 - **Sofrito** : Base d'oignon, ail, poivron, tomate cuits à l'huile. → [L'Espagne](fiche:espagne)

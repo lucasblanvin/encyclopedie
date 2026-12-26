@@ -14030,7 +14030,8 @@
         "toute-annee"
        ],
        "numero": 847,
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "potage-saint-germain",
@@ -14052,7 +14053,8 @@
         "examen",
         "chefrec"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "potage-crecy",
@@ -14073,7 +14075,8 @@
         "examen",
         "chefrec"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "pommes-anna",
@@ -14094,7 +14097,8 @@
         "examen",
         "chefrec"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       }
      ]
     },
@@ -14112,7 +14116,8 @@
         "toute-annee"
        ],
        "numero": 845,
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "tarte-tatin",
@@ -14151,7 +14156,8 @@
         "toute-annee"
        ],
        "numero": 846,
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "oeufs-en-meurette",
@@ -14192,7 +14198,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "coq-au-vin",
@@ -14213,7 +14220,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "potee-bourguignonne",
@@ -14234,7 +14242,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       }
      ]
     },
@@ -14252,7 +14261,8 @@
         "toute-annee"
        ],
        "numero": 849,
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "quenelles-brochet-lyonnaise",
@@ -14274,7 +14284,8 @@
         "chefrec",
         "BP"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "poulet-au-vinaigre",
@@ -14304,7 +14315,8 @@
         "toute-annee"
        ],
        "numero": 844,
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "aligot-attrazic",
@@ -14348,7 +14360,8 @@
         "examen",
         "chefrec"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "potage-conti",
@@ -14370,7 +14383,8 @@
         "examen",
         "chefrec"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       }
      ]
     },
@@ -14388,7 +14402,8 @@
         "toute-annee"
        ],
        "numero": 848,
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "clafoutis-cerises",
@@ -14408,7 +14423,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       }
      ]
     }
@@ -14440,7 +14456,8 @@
         "toute-annee"
        ],
        "numero": 862,
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "cepes-bordelaise",
@@ -14461,7 +14478,8 @@
         "examen",
         "chefrec"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "tournedos-bordelaise",
@@ -14482,7 +14500,8 @@
         "examen",
         "chefrec"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "canneles",
@@ -14504,7 +14523,8 @@
         "examen",
         "classique"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       }
      ]
     },
@@ -14522,7 +14542,8 @@
         "toute-annee"
        ],
        "numero": 865,
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "parmentier-confit-canard",
@@ -14543,7 +14564,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       }
      ]
     },
@@ -14561,7 +14583,8 @@
         "toute-annee"
        ],
        "numero": 863,
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "magrets-grilles-miel",
@@ -14581,7 +14604,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "salmis-magrets",
@@ -14602,7 +14626,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       }
      ]
     },
@@ -14620,7 +14645,8 @@
         "toute-annee"
        ],
        "numero": 864,
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "poulet-basquaise",
@@ -14641,7 +14667,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "axoa",
@@ -14661,7 +14688,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "garbure",
@@ -14681,7 +14709,8 @@
        "marques": [
         "examen"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "gateau-basque",
@@ -14703,7 +14732,8 @@
         "examen",
         "classique"
        ],
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       }
      ]
     },
@@ -14721,7 +14751,8 @@
         "toute-annee"
        ],
        "numero": 867,
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "cassoulet-constant",
@@ -14761,7 +14792,8 @@
         "toute-annee"
        ],
        "numero": 866,
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       }
      ]
     }
@@ -14784,6 +14816,18 @@
      "titre": "Provence",
      "fiches": [
       {
+       "id": "cuisine-provence",
+       "titre": "La cuisine de Provence",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine de Provence (Bouches-du-Rhône, Var, Vaucluse, Alpes-de-Haute-Provence) : huile d'olive, ail, tomate, herbes, poissons de roche ; bouillabaisse, aïoli, daube, panisses, tomates à la provençale, tapenade, soupe au pistou, treize desserts, calissons, nougat ; banon, brousse du Rove, agneau de Sisteron, taureau de Camargue ; vins de Bandol, Cassis, côtes-de-provence ; terroirs, produits, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 881,
+       "publie": "2026-12-26"
+      },
+      {
        "id": "bouillabaisse-passedat",
        "titre": "Bouillabaisse classique de Gérald Passedat",
        "type": "recette",
@@ -14794,10 +14838,59 @@
         "automne"
        ],
        "numero": 34,
+       "badges": [
+        "examen"
+       ],
        "difficulte": 3,
+       "fidelite": "fidele",
        "marques": [
+        "examen",
+        "chefrec",
         "BP"
-       ]
+       ],
+       "revu": "2026-12-26"
+      },
+      {
+       "id": "sauce-aioli",
+       "titre": "Aïoli",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "L'aïoli d'Escoffier (n° 121, « beurre de Provence ») : ail pilé très finement au mortier, un jaune d'œuf cru, une pincée de sel, puis l'huile versée en mince filet en tournant le pilon ; quelques gouttes de citron et d'eau froide pour qu'il ne tourne pas ; reprendre sur un jaune neuf s'il tranche.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 891,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "publie": "2026-12-26"
+      },
+      {
+       "id": "daube-provencale",
+       "titre": "Daube provençale et sa macaronade",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La daube du Guide Hachette des Vins : gîte de bœuf mariné 12 heures au vin rouge de Provence, au vinaigre et à l'eau, revenu avec un hachis de lard et d'oignons, mijoté 3 h 30 avec la marinade, l'ail, le bouquet garni et le zeste d'orange séché ; macaronade de macaronis liés au jus de daube et aux fromages râpés.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 883,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-26"
       },
       {
        "id": "panisses-antoni",
@@ -14809,37 +14902,172 @@
         "toute-annee"
        ],
        "numero": 264,
-       "difficulte": 1
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-26"
+      },
+      {
+       "id": "tomates-provencale",
+       "titre": "Tomates à la provençale",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Les tomates à la provençale d'Escoffier (n° 2266) : demi-tomates épépinées saisies côté coupé à l'huile très chaude, garnies d'une farce d'oignon, de tomates concassées, d'ail et de persil liée à la mie de pain et aux anchois, couvertes de chapelure au fromage, arrosées d'huile et gratinées.",
+       "saisons": [
+        "ete"
+       ],
+       "numero": 892,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 2,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "publie": "2026-12-26"
       }
      ]
     },
     {
      "id": "comte-de-nice",
      "titre": "Comté de Nice",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisine-nice",
+       "titre": "La cuisine du comté de Nice",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine de Nice et du comté de Nice, jusqu'à Menton : olive de Nice (cailletier), huile, pâte d'olive, citron de Menton ; ratatouille, pissaladière, socca, salade niçoise, pan bagnat, farcis, beignets de fleurs de courgette, tourte de blettes, daube et raviolis ; vin de Bellet ; terroirs, produits, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 880,
+       "publie": "2026-12-26"
+      },
+      {
+       "id": "ratatouille-nicoise",
+       "titre": "Ratatouille niçoise",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La ratatouille du Guide Hachette des Vins : aubergines, courgettes, poivrons et oignons revenus séparément à l'huile d'olive, réunis en cocotte avec les tomates mondées, l'ail, le thym et le basilic, mijotés environ 2 heures à feu très doux, couvercle entrouvert, puis dégraissés.",
+       "saisons": [
+        "ete"
+       ],
+       "numero": 889,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-26"
+      },
+      {
+       "id": "pissaladiere",
+       "titre": "Pissaladière",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La pissaladière du Guide Hachette des Vins : pâte à pizza à l'huile d'olive garnie d'oignons fondus 10 à 12 minutes, mêlés à une crème d'anchois pilés et aux olives noires hachées, couverte de fines tranches de tomate, de thym, de muscade et de poivre, cuite 35 minutes au four.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 887,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-26"
+      }
+     ]
     },
     {
      "id": "languedoc-roussillon",
      "titre": "Languedoc et Roussillon",
-     "fiches": []
+     "fiches": [
+      {
+       "id": "cuisine-languedoc-roussillon",
+       "titre": "La cuisine du Languedoc et du Roussillon",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine du Languedoc (Gard, Hérault, Aude) et du Roussillon (Pyrénées-Orientales) : brandade de Nîmes, gardiane de taureau, tielle et bourride sétoises, huîtres de Bouzigues, anchois de Collioure, cargolade, crème catalane, pélardon, oignon doux et châtaigne des Cévennes, abricot rouge du Roussillon ; vins doux de Banyuls et Rivesaltes ; terroirs, produits, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 879,
+       "publie": "2026-12-26"
+      },
+      {
+       "id": "brandade-morue",
+       "titre": "Brandade de morue",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "La brandade d'Escoffier (n° 1027) : morue bien dessalée, pochée 8 minutes, défaite à la spatule dans l'huile fumante avec une pointe d'ail, puis montée hors du feu à l'huile ajoutée peu à peu et au lait bouillant, jusqu'à la consistance d'une purée ; dressée en pyramide, couronnée de croûtons frits au beurre.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 876,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 3,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "publie": "2026-12-26"
+      }
+     ]
     },
     {
      "id": "dauphine",
      "titre": "Dauphiné",
      "fiches": [
       {
+       "id": "cuisine-dauphine",
+       "titre": "La cuisine du Dauphiné",
+       "type": "region",
+       "niveau": "CAP",
+       "resume": "La cuisine du Dauphiné (Isère, Drôme, Hautes-Alpes) : gratin dauphinois, ravioles du Royans, noix de Grenoble, saint-marcellin, bleu du Vercors-Sassenage, picodon, pogne de Romans, pintadeau de la Drôme, olives de Nyons, clairette de Die, chartreuse ; terroirs, produits, plats, chefs et fêtes.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 878,
+       "publie": "2026-12-26"
+      },
+      {
        "id": "gratin-dauphinois-gras",
-       "titre": "Gratin dauphinois du Per'Gras",
+       "titre": "Gratin dauphinois",
        "type": "recette",
        "niveau": "CAP",
-       "resume": "Pommes de terre anciennes émincées finement et non rincées, en couches salées et poivrées dans un plat frotté d'ail et beurré, couvertes de lait entier et de crème ; 20 minutes à 180 °C puis environ 20 minutes à 160 °C. Sans fromage, sans muscade. Recette fidèle de Laurent Gras (Chez le Per'Gras, Grenoble).",
+       "resume": "Le gratin dauphinois du Guide Hachette des Vins : pommes de terre farineuses en fines rondelles, non lavées après la coupe, précuites 10 minutes dans le lait cru bouilli à l'ail, puis versées dans un plat beurré, arrosées de crème fleurette, parsemées de beurre et cuites 1 h 30 à 170 °C. Sans fromage.",
        "saisons": [
-        "automne",
-        "hiver",
         "toute-annee"
        ],
        "numero": 170,
-       "difficulte": 1
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "revu": "2026-12-26"
       }
      ]
     },
@@ -14848,16 +15076,16 @@
      "titre": "Savoie",
      "fiches": [
       {
-       "id": "tartiflette-etchebest",
-       "titre": "Tartiflette de Philippe Etchebest",
-       "type": "recette",
+       "id": "cuisine-savoie",
+       "titre": "La cuisine de Savoie",
+       "type": "region",
        "niveau": "CAP",
-       "resume": "Oignons, ail et poitrine de porc revenus à l'huile d'olive, pommes de terre en dés colorées à part ; la moitié du reblochon fondue au vin blanc pour napper, l'autre moitié posée dessus ; 20 à 40 minutes à 200 °C. Recette fidèle de Philippe Etchebest.",
+       "resume": "La cuisine de Savoie et de Haute-Savoie : fromages (beaufort, reblochon, abondance, tome des Bauges, chevrotin, tomme et raclette de Savoie), fondue, raclette, tartiflette, diots, crozets, farcement, pormonier, poissons des lacs (féra, omble), gâteau de Savoie ; vins de Savoie, roussette, mondeuse ; terroirs, produits, plats, chefs et fêtes.",
        "saisons": [
-        "hiver"
+        "toute-annee"
        ],
-       "numero": 392,
-       "difficulte": 1
+       "numero": 882,
+       "publie": "2026-12-26"
       },
       {
        "id": "fondue-reblochon-meilleur",
@@ -14869,7 +15097,80 @@
         "hiver"
        ],
        "numero": 144,
-       "difficulte": 1
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "revu": "2026-12-26"
+      },
+      {
+       "id": "tartiflette-etchebest",
+       "titre": "Tartiflette de Philippe Etchebest",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Oignons, ail et poitrine de porc revenus à l'huile d'olive, pommes de terre en dés colorées à part ; la moitié du reblochon fondue au vin blanc pour napper, l'autre moitié posée dessus ; 20 à 40 minutes à 200 °C. Recette fidèle de Philippe Etchebest.",
+       "saisons": [
+        "hiver"
+       ],
+       "numero": 392,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "revu": "2026-12-26"
+      },
+      {
+       "id": "diots-vin-blanc",
+       "titre": "Diots au vin blanc",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Les diots du Guide Hachette des Vins : pommes de terre couvertes de sarments de vigne et de vin blanc de Savoie, diots posés sur les sarments, cuits 1 heure à couvert à petite ébullition sans baigner ; servis dans la marmite avec une sauce à l'échalote, au vin blanc et au concentré de tomate montée au beurre.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 884,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "reference",
+       "marques": [
+        "examen"
+       ],
+       "publie": "2026-12-26"
+      },
+      {
+       "id": "pommes-savoyarde",
+       "titre": "Pommes savoyarde",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Les pommes savoyarde d'Escoffier (n° 2242, d'après le n° 2222) : pommes de terre émincées, mêlées à un œuf battu, au gruyère râpé, au sel, au poivre et à la muscade, mouillées de consommé au lieu du lait, versées dans des plats en terre frottés d'ail et beurrés, couvertes de gruyère et de beurre, cuites 40 à 45 minutes à four moyen.",
+       "saisons": [
+        "automne",
+        "hiver"
+       ],
+       "numero": 888,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "fidele",
+       "marques": [
+        "examen",
+        "chefrec"
+       ],
+       "publie": "2026-12-26"
       }
      ]
     },
@@ -14878,33 +15179,60 @@
      "titre": "Corse",
      "fiches": [
       {
-       "id": "veau-artichauts-risdonne",
-       "titre": "Sauté de veau corse aux artichauts de Sergio Risdonne",
-       "type": "recette",
+       "id": "cuisine-corse",
+       "titre": "La cuisine corse",
+       "type": "region",
        "niveau": "CAP",
-       "resume": "Un sauté de veau corse (gîte et jarret) saisi, mouillé au vin rouge et au bouillon de légumes sur une brunoise, parfumé de sauge, thym et romarin, braisé au four à 120 °C, avec des artichauts violets ajoutés en fin de cuisson. Recette fidèle du chef Sergio Risdonne.",
+       "resume": "La cuisine corse : herbes du maquis (origan, marjolaine, menthe, nepita), brocciu, charcuteries (prisuttu, lonzu, coppa, figatellu), châtaigne et farine de châtaigne, huile d'olive, agrumes ; veau aux olives, civet de sanglier, storzapretti, aubergines à la bonifacienne, pulenda, fiadone, canistrelli ; vins de Patrimonio, d'Ajaccio et muscat du Cap Corse ; terroirs, produits, plats, chefs et fêtes.",
        "saisons": [
-        "printemps",
-        "automne"
+        "toute-annee"
        ],
-       "numero": 409,
-       "difficulte": 2
+       "numero": 877,
+       "publie": "2026-12-26"
       },
       {
-       "id": "chapon-brocciu-andrews",
-       "titre": "Filet de chapon, raviole au brocciu et blettes à la nepita de Simon Andrews",
+       "id": "veau-olives-corse",
+       "titre": "Veau aux olives à la corse",
        "type": "recette",
-       "niveau": "BP",
-       "resume": "Une assiette de chef corse : filets de chapon (rascasse) poêlés côté peau, une raviole au brocciu fermier et à la nepita, des blettes à l'oignon de Sisco, une purée de céleri au lait et à la crème et un jus de bouillabaisse au safran d'Ucciani. Recette fidèle du chef Simon Andrews (A Nepita), complétée là où la source se tait.",
+       "niveau": "CAP",
+       "resume": "Le veau aux olives du livre Cuisine corse (Hachette Cuisine) : sauté de veau saisi à feu vif à l'huile d'olive, prisuttu, ail et oignon revenus, concentré de tomate et vin rouge 10 minutes, mouillé d'eau à mi-hauteur avec thym et laurier, puis olives vertes, mijoté à couvert.",
        "saisons": [
-        "printemps",
-        "automne"
+        "toute-annee"
        ],
-       "numero": 54,
-       "difficulte": 3,
+       "numero": 893,
+       "badges": [
+        "examen"
+       ],
+       "difficulte": 1,
+       "fidelite": "reference",
        "marques": [
-        "BP"
-       ]
+        "examen"
+       ],
+       "publie": "2026-12-26"
+      },
+      {
+       "id": "fiadone",
+       "titre": "Fiadone",
+       "type": "recette",
+       "niveau": "CAP",
+       "resume": "Le fiadone du livre Mes obsessions sucrées (Hachette) : brocciu très frais écrasé à la fourchette avec les œufs, le sucre, le zeste de citron et une cuillerée d'eau-de-vie, versé dans un moule à manqué beurré et sucré, cuit environ 30 minutes à 180 °C, servi froid ou tiède.",
+       "saisons": [
+        "automne",
+        "hiver",
+        "printemps"
+       ],
+       "numero": 885,
+       "badges": [
+        "examen",
+        "classique"
+       ],
+       "difficulte": 1,
+       "fidelite": "reference",
+       "marques": [
+        "examen",
+        "classique"
+       ],
+       "publie": "2026-12-26"
       }
      ]
     }
@@ -16491,7 +16819,8 @@
         "toute-annee"
        ],
        "numero": 850,
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "christian-constant",
@@ -16503,7 +16832,8 @@
         "toute-annee"
        ],
        "numero": 861,
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
       },
       {
        "id": "michel-bras",
@@ -16515,7 +16845,32 @@
         "toute-annee"
        ],
        "numero": 871,
-       "publie": "2026-12-25"
+       "publie": "2026-12-25",
+       "revu": "2026-12-26"
+      },
+      {
+       "id": "gerald-passedat",
+       "titre": "Gérald Passedat",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Petit-fils des fondateurs du Petit Nice, sur la corniche de Marseille, formé au Bristol, au Crillon, chez Troisgros et chez Michel Guérard, il reprend la maison familiale en 1984-1985 et la hisse aux trois étoiles en 2008 avec une cuisine entièrement tournée vers les poissons et les fonds de la Méditerranée.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 886,
+       "publie": "2026-12-26"
+      },
+      {
+       "id": "rene-meilleur",
+       "titre": "René et Maxime Meilleur",
+       "type": "chef",
+       "niveau": "CAP",
+       "resume": "Père et fils autodidactes de la vallée des Belleville, en Tarentaise : René et Marie-Louise Meilleur ouvrent La Bouitte en 1976 dans un hameau sans remontées mécaniques ; Maxime les rejoint en 1996 et la maison gagne trois étoiles en 2015 avec une cuisine savoyarde réinventée.",
+       "saisons": [
+        "toute-annee"
+       ],
+       "numero": 890,
+       "publie": "2026-12-26"
       }
      ]
     },
@@ -17976,7 +18331,7 @@
        "titre": "Dictionnaire : A",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de A : 128 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de A : 130 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17987,7 +18342,7 @@
        "titre": "Dictionnaire : B",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de B : 147 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de B : 150 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -17998,7 +18353,7 @@
        "titre": "Dictionnaire : C",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de C : 281 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de C : 285 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -18009,7 +18364,7 @@
        "titre": "Dictionnaire : D",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de D : 88 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de D : 92 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -18031,7 +18386,7 @@
        "titre": "Dictionnaire : F à G",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de F à G : 239 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de F à G : 245 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -18042,7 +18397,7 @@
        "titre": "Dictionnaire : H à L",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de H à L : 166 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de H à L : 167 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -18053,7 +18408,7 @@
        "titre": "Dictionnaire : M",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de M : 148 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de M : 151 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -18064,7 +18419,7 @@
        "titre": "Dictionnaire : N à O",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de N à O : 72 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de N à O : 73 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -18075,7 +18430,7 @@
        "titre": "Dictionnaire : P",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de P : 250 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de P : 260 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -18086,7 +18441,7 @@
        "titre": "Dictionnaire : Q à R",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de Q à R : 109 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de Q à R : 112 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -18097,7 +18452,7 @@
        "titre": "Dictionnaire : S",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de S : 169 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de S : 171 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],
@@ -18108,7 +18463,7 @@
        "titre": "Dictionnaire : T à Z",
        "type": "article",
        "niveau": "CAP",
-       "resume": "Les termes de cuisine de T à Z : 187 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
+       "resume": "Les termes de cuisine de T à Z : 191 définitions courtes, chacune avec un lien vers la fiche qui en parle.",
        "saisons": [
         "toute-annee"
        ],

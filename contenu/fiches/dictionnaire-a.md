@@ -3,7 +3,7 @@ id: dictionnaire-a
 type: article
 titre: "Dictionnaire : A"
 niveau: CAP
-resume: "Les termes de cuisine de A : 128 définitions courtes, chacune avec un lien vers la fiche qui en parle."
+resume: "Les termes de cuisine de A : 130 définitions courtes, chacune avec un lien vers la fiche qui en parle."
 saisons: [toute-annee]
 allergenes: []
 tags: [dictionnaire, vocabulaire, lexique, annexe]
@@ -65,7 +65,7 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Ail des ours** (en : *wild garlic, ramsons*) : *Allium ursinum*, ail sauvage des sous-bois. → [Cueillir et cuisiner les plantes sauvages](fiche:plantes-sauvages), [Tartare de veau au petit-lait, ail des ours et lamier](fiche:tartare-veau-sailly)
 - **Aile de raie** : Nageoire pectorale de la raie. → [Les poissons particuliers : lotte, raie, anguille, saumon entier, saint-pierre](fiche:poissons-particuliers)
 - **Ailerons** (en : *wing tips*) : Extrémités des ailes. → [Fond blanc de volaille](fiche:fond-blanc-volaille)
-- **Aïoli** : Émulsion d'ail et d'huile d'olive. → [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
+- **Aïoli** : Émulsion d'ail pilé et d'huile d'olive. → [La cuisine de Provence](fiche:cuisine-provence), [La mayonnaise et ses dérivées](fiche:sauce-mayonnaise)
 - **Ajwain** : Ajowan. → [L'ajowan](fiche:ajowan)
 - **Akvavit** : Eau-de-vie scandinave au carvi ou à l'aneth. → [Le carvi](fiche:carvi)
 - **Al ajillo** : À l'ail (dans l'huile chaude). → [L'Espagne](fiche:espagne)
@@ -84,12 +84,14 @@ Définitions courtes ; le détail est dans la fiche indiquée par la flèche. Le
 - **Allicine** (en : *allicin*) : Composé soufré au goût puissant formé quand on écrase l'ail. → [Ail, oignon, échalote, poireau et autres alliacées](fiche:alliacees)
 - **Allspice** : Piment de la Jamaïque. → [Les épices des Amériques (vanille, piment de la Jamaïque, roucou, tonka…)](fiche:piment-jamaique-roucou), [Le piment de la Jamaïque (toute-épice)](fiche:piment-jamaique)
 - **Aloo** : Pomme de terre (hindi). → [L'amchur (poudre de mangue verte)](fiche:amchur)
+- **Alpage** : Pâturage d'altitude où l'on monte les troupeaux l'été. → [La cuisine de Savoie](fiche:cuisine-savoie)
 - **Alpeggio** : Alpage. → [La fontina (AOP)](fiche:fontina)
 - **Alpine** : Race de chèvre laitière des Alpes. → [Le chevrotin (AOP)](fiche:chevrotin)
 - **Alvéolé** : Creusé de petits trous. → [Cannelés](fiche:canneles)
 - **Amanteigado** : Beurré, crémeux. → [Le queijo Serra da Estrela (AOP)](fiche:serra-da-estrela)
 - **Amchur** : Poudre de mangue verte. → [L'amchur (poudre de mangue verte)](fiche:amchur)
 - **Américaine** : Sauce de crustacés au vin blanc, cognac et tomate. → [La sauce américaine et les coulis de crustacés](fiche:sauce-americaine)
+- **Amidon** : Sucre complexe de la pomme de terre, qui épaissit en cuisant. → [Gratin dauphinois](fiche:gratin-dauphinois-gras)
 - **Amlou** : Pâte marocaine d'amandes, miel et huile d'argan. → [Les huiles de noix, de noisette et autres huiles de finition](fiche:huiles-noix-noisette)
 - **Amourettes** : Moelle épinière (de veau ou d'agneau, selon la réglementation). → [Préparer les abats blancs : ris de veau, cervelle, tête, pieds, tripes](fiche:preparer-abats-blancs)
 - **Amylose** (en : *amylose*) : Molécule d'amidon qui rend les grains fermes et séparés. → [Le riz](fiche:riz-produit)
